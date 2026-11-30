@@ -819,6 +819,7 @@
   "blog.mailingList.verify.title": "Kinnitage esmalt oma e-post",
   "blog.widget.mailingList": "Postiloend",
   "blog.widget.mailingList.hint": "Siin liituvad lugejad teie postiloendiga. Lülitage loend ajaveebi seadetes sisse, muidu ei näe lugejad midagi.",
+  "blog.widget.readingLists.hint": "Valige avalikud lugemisnimekirjad, et näidata neid koos teostega.",
   "blog.section.mailingList": "Postiloend",
   "blog.pages.templates.mailingList": "Postiloend",
   "blog.pages.templates.mailingList.hint": "Liitumisvorm teie postiloendi jaoks.",

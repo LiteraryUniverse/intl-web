@@ -1099,6 +1099,7 @@
   "blog.mailingList.verify.title": "Verifikasi email Anda dulu",
   "blog.widget.mailingList": "Milis",
   "blog.widget.mailingList.hint": "Pembaca bergabung di milis Anda dari sini. Aktifkan milis di pengaturan blog, atau pembaca tidak melihat apa pun.",
+  "blog.widget.readingLists.hint": "Pilih daftar bacaan publik untuk menampilkannya beserta karya di dalamnya.",
   "blog.section.mailingList": "Milis",
   "blog.pages.templates.mailingList": "Milis",
   "blog.pages.templates.mailingList.hint": "Formulir pendaftaran untuk milis Anda.",

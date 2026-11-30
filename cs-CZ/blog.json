@@ -819,6 +819,7 @@
   "blog.mailingList.verify.title": "Nejdřív ověřte e-mail",
   "blog.widget.mailingList": "Seznam odběratelů",
   "blog.widget.mailingList.hint": "Tady se čtenáři přihlašují k vašemu seznamu odběratelů. Seznam zapněte v nastavení blogu, jinak čtenáři neuvidí nic.",
+  "blog.widget.readingLists.hint": "Vyberte veřejné seznamy četby, zobrazí se tu i s díly.",
   "blog.section.mailingList": "Seznam odběratelů",
   "blog.pages.templates.mailingList": "Seznam odběratelů",
   "blog.pages.templates.mailingList.hint": "Přihlašovací formulář k vašemu seznamu odběratelů.",

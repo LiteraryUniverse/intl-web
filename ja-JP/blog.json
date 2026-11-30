@@ -819,6 +819,7 @@
   "blog.mailingList.verify.title": "先にメールアドレスを確認してください",
   "blog.widget.mailingList": "メーリングリスト",
   "blog.widget.mailingList.hint": "ここで読者があなたのメーリングリストに参加します。ブログ設定でリストをオンにしないと、読者には何も表示されません。",
+  "blog.widget.readingLists.hint": "公開されている読書リストを選ぶと、作品と一緒にここに表示されます。",
   "blog.section.mailingList": "メーリングリスト",
   "blog.pages.templates.mailingList": "メーリングリスト",
   "blog.pages.templates.mailingList.hint": "メーリングリストの登録フォームです。",

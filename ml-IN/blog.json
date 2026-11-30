@@ -819,6 +819,7 @@
   "blog.mailingList.verify.title": "ആദ്യം നിങ്ങളുടെ ഇമെയിൽ സ്ഥിരീകരിക്കുക",
   "blog.widget.mailingList": "മെയിലിംഗ് ലിസ്റ്റ്",
   "blog.widget.mailingList.hint": "വായനക്കാർ ഇവിടെ നിങ്ങളുടെ മെയിലിംഗ് ലിസ്റ്റിൽ ചേരുന്നു. ബ്ലോഗ് ക്രമീകരണങ്ങളിൽ ലിസ്റ്റ് ഓണാക്കുക, അല്ലെങ്കിൽ വായനക്കാർക്ക് ഒന്നും കാണില്ല.",
+  "blog.widget.readingLists.hint": "പൊതു റീഡിങ് ലിസ്റ്റുകൾ തിരഞ്ഞെടുക്കുക, അവ കൃതികളോടൊപ്പം ഇവിടെ കാണിക്കും.",
   "blog.section.mailingList": "മെയിലിംഗ് ലിസ്റ്റ്",
   "blog.pages.templates.mailingList": "മെയിലിംഗ് ലിസ്റ്റ്",
   "blog.pages.templates.mailingList.hint": "നിങ്ങളുടെ മെയിലിംഗ് ലിസ്റ്റിനുള്ള ഒരു സൈൻ-അപ്പ് ഫോം.",

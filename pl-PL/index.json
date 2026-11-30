@@ -1099,6 +1099,7 @@
   "blog.mailingList.verify.title": "Najpierw zweryfikuj swój e-mail",
   "blog.widget.mailingList": "Lista mailingowa",
   "blog.widget.mailingList.hint": "Czytelnicy dołączają tutaj do Twojej listy mailingowej. Włącz listę w ustawieniach bloga, inaczej czytelnicy nic nie zobaczą.",
+  "blog.widget.readingLists.hint": "Wybierz publiczne listy czytelnicze, aby pokazać je wraz z utworami.",
   "blog.section.mailingList": "Lista mailingowa",
   "blog.pages.templates.mailingList": "Lista mailingowa",
   "blog.pages.templates.mailingList.hint": "Formularz zapisu na Twoją listę mailingową.",

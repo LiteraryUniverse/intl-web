@@ -819,6 +819,7 @@
   "blog.mailingList.verify.title": "ჯერ დაადასტურეთ ელფოსტა",
   "blog.widget.mailingList": "საფოსტო სია",
   "blog.widget.mailingList.hint": "აქ მკითხველები უერთდებიან თქვენს საფოსტო სიას. ჩართეთ სია ბლოგის პარამეტრებში, თორემ მკითხველები ვერაფერს დაინახავენ.",
+  "blog.widget.readingLists.hint": "აირჩიეთ საჯარო საკითხავი სიები, რომ ნაწარმოებებთან ერთად გამოჩნდეს.",
   "blog.section.mailingList": "საფოსტო სია",
   "blog.pages.templates.mailingList": "საფოსტო სია",
   "blog.pages.templates.mailingList.hint": "რეგისტრაციის ფორმა თქვენი საფოსტო სიისთვის.",

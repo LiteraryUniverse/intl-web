@@ -1099,6 +1099,7 @@
   "blog.mailingList.verify.title": "Önce e-postanızı doğrulayın",
   "blog.widget.mailingList": "E-posta listesi",
   "blog.widget.mailingList.hint": "Okurlar e-posta listenize buradan katılır. Listeyi blog ayarlarından açın, yoksa okurlar hiçbir şey görmez.",
+  "blog.widget.readingLists.hint": "Eserleriyle birlikte göstermek için halka açık okuma listeleri seçin.",
   "blog.section.mailingList": "E-posta listesi",
   "blog.pages.templates.mailingList": "E-posta listesi",
   "blog.pages.templates.mailingList.hint": "E-posta listeniz için bir kayıt formu.",

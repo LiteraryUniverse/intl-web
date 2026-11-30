@@ -1099,6 +1099,7 @@
   "blog.mailingList.verify.title": "Bestätigen Sie zuerst Ihre E-Mail-Adresse",
   "blog.widget.mailingList": "Mailingliste",
   "blog.widget.mailingList.hint": "Hier treten Leser Ihrer Mailingliste bei. Aktivieren Sie die Liste in den Blog-Einstellungen, sonst sehen Leser nichts.",
+  "blog.widget.readingLists.hint": "Wählen Sie öffentliche Leselisten aus, um sie mit ihren Werken anzuzeigen.",
   "blog.section.mailingList": "Mailingliste",
   "blog.pages.templates.mailingList": "Mailingliste",
   "blog.pages.templates.mailingList.hint": "Ein Anmeldeformular für Ihre Mailingliste.",

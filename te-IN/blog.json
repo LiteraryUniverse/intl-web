@@ -819,6 +819,7 @@
   "blog.mailingList.verify.title": "ముందు మీ ఇమెయిల్‌ను ధృవీకరించండి",
   "blog.widget.mailingList": "మెయిలింగ్ జాబితా",
   "blog.widget.mailingList.hint": "పాఠకులు ఇక్కడ మీ మెయిలింగ్ జాబితాలో చేరతారు. బ్లాగ్ సెట్టింగ్‌లలో జాబితాను ఆన్ చేయండి, లేకపోతే పాఠకులకు ఏమీ కనిపించదు.",
+  "blog.widget.readingLists.hint": "పబ్లిక్ పఠన జాబితాలను ఎంచుకోండి, అవి రచనలతో పాటు ఇక్కడ కనిపిస్తాయి.",
   "blog.section.mailingList": "మెయిలింగ్ జాబితా",
   "blog.pages.templates.mailingList": "మెయిలింగ్ జాబితా",
   "blog.pages.templates.mailingList.hint": "మీ మెయిలింగ్ జాబితా కోసం సైన్-అప్ ఫారమ్.",

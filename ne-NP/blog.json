@@ -819,6 +819,7 @@
   "blog.mailingList.verify.title": "पहिले आफ्नो इमेल प्रमाणित गर्नुहोस्",
   "blog.widget.mailingList": "मेलिङ लिस्ट",
   "blog.widget.mailingList.hint": "पाठकहरू यहाँ तपाईंको मेलिङ लिस्टमा जोडिन्छन्। ब्लग सेटिङमा सूची खोल्नुहोस्, नत्र पाठकहरूले केही देख्दैनन्।",
+  "blog.widget.readingLists.hint": "सार्वजनिक पढ्ने सूचीहरू छान्नुहोस्, ती कृतिहरूसँगै यहाँ देखिनेछन्।",
   "blog.section.mailingList": "मेलिङ लिस्ट",
   "blog.pages.templates.mailingList": "मेलिङ लिस्ट",
   "blog.pages.templates.mailingList.hint": "तपाईंको मेलिङ लिस्टका लागि साइन-अप फारम।",

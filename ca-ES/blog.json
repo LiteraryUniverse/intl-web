@@ -819,6 +819,7 @@
   "blog.mailingList.verify.title": "Primer verifica el teu correu",
   "blog.widget.mailingList": "Llista de correu",
   "blog.widget.mailingList.hint": "Aquí els lectors s'apunten a la teva llista de correu. Activa la llista a la configuració del blog, o els lectors no veuran res.",
+  "blog.widget.readingLists.hint": "Tria llistes de lectura públiques per mostrar-les amb les seves obres.",
   "blog.section.mailingList": "Llista de correu",
   "blog.pages.templates.mailingList": "Llista de correu",
   "blog.pages.templates.mailingList.hint": "Un formulari de subscripció per a la teva llista de correu.",

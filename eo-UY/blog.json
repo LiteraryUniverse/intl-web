@@ -819,6 +819,7 @@
   "blog.mailingList.verify.title": "Unue kontrolu vian retpoŝton",
   "blog.widget.mailingList": "Dissendolisto",
   "blog.widget.mailingList.hint": "Ĉi tie legantoj aliĝas al via dissendolisto. Ŝaltu la liston en la blogaj agordoj, alie legantoj vidas nenion.",
+  "blog.widget.readingLists.hint": "Elektu publikajn leglistojn por montri ilin kun iliaj verkoj.",
   "blog.section.mailingList": "Dissendolisto",
   "blog.pages.templates.mailingList": "Dissendolisto",
   "blog.pages.templates.mailingList.hint": "Aliĝilo por via dissendolisto.",

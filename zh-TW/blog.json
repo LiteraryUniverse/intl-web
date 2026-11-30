@@ -819,6 +819,7 @@
   "blog.mailingList.verify.title": "請先驗證您的電子郵件",
   "blog.widget.mailingList": "郵寄名單",
   "blog.widget.mailingList.hint": "讀者在這裡加入您的郵寄名單。請在部落格設定中開啟名單，否則讀者看不到任何內容。",
+  "blog.widget.readingLists.hint": "選擇公開閱讀清單，即可連同其中的作品一起顯示。",
   "blog.section.mailingList": "郵寄名單",
   "blog.pages.templates.mailingList": "郵寄名單",
   "blog.pages.templates.mailingList.hint": "您的郵寄名單訂閱表單。",

@@ -28,7 +28,7 @@
   "readingList.delete.confirm.button": "リスト削除",
   "readingList.delete.deleting": "削除...",
   "readingList.public.title": "公開リーディング・リスト",
-  "readingList.public.noLists": "読書リストはまだ公開されていない",
+  "readingList.public.noLists": "公開されている読書リストはまだありません",
   "readingList.public.seo.title": "{username}読書リスト",
   "readingList.public.seo.description": "{username}「Literary Universe」で、ストーリーやユニバースのキュレーションによるリーディングリストを閲覧。",
   "readingList.public.list.seo.title": "{listName} - {username}の読書リスト",

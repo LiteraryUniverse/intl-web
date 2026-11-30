@@ -1099,6 +1099,7 @@
   "blog.mailingList.verify.title": "Pirmiausia patvirtinkite el. paštą",
   "blog.widget.mailingList": "Pašto sąrašas",
   "blog.widget.mailingList.hint": "Čia skaitytojai prisijungia prie jūsų pašto sąrašo. Įjunkite sąrašą tinklaraščio nustatymuose, kitaip skaitytojai nieko nematys.",
+  "blog.widget.readingLists.hint": "Pasirinkite viešus skaitymo sąrašus, kad jie būtų rodomi su kūriniais.",
   "blog.section.mailingList": "Pašto sąrašas",
   "blog.pages.templates.mailingList": "Pašto sąrašas",
   "blog.pages.templates.mailingList.hint": "Jūsų pašto sąrašo registracijos forma.",

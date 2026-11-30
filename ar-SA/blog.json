@@ -819,6 +819,7 @@
   "blog.mailingList.verify.title": "تحقق من بريدك الإلكتروني أولًا",
   "blog.widget.mailingList": "القائمة البريدية",
   "blog.widget.mailingList.hint": "ينضم القراء إلى قائمتك البريدية هنا. شغّل القائمة من إعدادات المدونة، وإلا فلن يرى القراء شيئًا.",
+  "blog.widget.readingLists.hint": "اختر قوائم قراءة عامة لعرضها مع أعمالها.",
   "blog.section.mailingList": "القائمة البريدية",
   "blog.pages.templates.mailingList": "القائمة البريدية",
   "blog.pages.templates.mailingList.hint": "نموذج اشتراك للقائمة البريدية الخاصة بك.",

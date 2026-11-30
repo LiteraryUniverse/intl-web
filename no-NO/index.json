@@ -1099,6 +1099,7 @@
   "blog.mailingList.verify.title": "Verifiser e-posten din først",
   "blog.widget.mailingList": "E-postliste",
   "blog.widget.mailingList.hint": "Her blir lesere med på e-postlisten din. Slå på listen i bloggens innstillinger, ellers ser ikke leserne noe.",
+  "blog.widget.readingLists.hint": "Velg offentlige leselister for å vise dem med verkene i dem.",
   "blog.section.mailingList": "E-postliste",
   "blog.pages.templates.mailingList": "E-postliste",
   "blog.pages.templates.mailingList.hint": "Et påmeldingsskjema for e-postlisten din.",

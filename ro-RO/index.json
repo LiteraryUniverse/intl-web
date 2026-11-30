@@ -1099,6 +1099,7 @@
   "blog.mailingList.verify.title": "Verifică mai întâi e-mailul",
   "blog.widget.mailingList": "Listă de corespondență",
   "blog.widget.mailingList.hint": "Cititorii se alătură aici listei tale de corespondență. Activează lista din setările blogului, altfel cititorii nu văd nimic.",
+  "blog.widget.readingLists.hint": "Alege liste de lectură publice ca să le afișezi împreună cu operele lor.",
   "blog.section.mailingList": "Listă de corespondență",
   "blog.pages.templates.mailingList": "Listă de corespondență",
   "blog.pages.templates.mailingList.hint": "Un formular de abonare la lista ta de corespondență.",

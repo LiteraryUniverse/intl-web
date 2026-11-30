@@ -1099,6 +1099,7 @@
   "blog.mailingList.verify.title": "Vérifiez d'abord votre e-mail",
   "blog.widget.mailingList": "Liste de diffusion",
   "blog.widget.mailingList.hint": "Les lecteurs s'inscrivent ici à votre liste de diffusion. Activez la liste dans les paramètres du blog, sinon les lecteurs ne verront rien.",
+  "blog.widget.readingLists.hint": "Choisissez des listes de lecture publiques pour les afficher avec leurs œuvres.",
   "blog.section.mailingList": "Liste de diffusion",
   "blog.pages.templates.mailingList": "Liste de diffusion",
   "blog.pages.templates.mailingList.hint": "Un formulaire d'inscription à votre liste de diffusion.",

@@ -1099,6 +1099,7 @@
   "blog.mailingList.verify.title": "Επαληθεύστε πρώτα το email σας",
   "blog.widget.mailingList": "Λίστα αλληλογραφίας",
   "blog.widget.mailingList.hint": "Εδώ οι αναγνώστες εγγράφονται στη λίστα αλληλογραφίας σας. Ενεργοποιήστε τη λίστα στις ρυθμίσεις του ιστολογίου, αλλιώς οι αναγνώστες δεν θα βλέπουν τίποτα.",
+  "blog.widget.readingLists.hint": "Επιλέξτε δημόσιες λίστες ανάγνωσης για να εμφανιστούν με τα έργα τους.",
   "blog.section.mailingList": "Λίστα αλληλογραφίας",
   "blog.pages.templates.mailingList": "Λίστα αλληλογραφίας",
   "blog.pages.templates.mailingList.hint": "Μια φόρμα εγγραφής για τη λίστα αλληλογραφίας σας.",

@@ -819,6 +819,7 @@
   "blog.mailingList.verify.title": "Verify your email first",
   "blog.widget.mailingList": "Mailing list",
   "blog.widget.mailingList.hint": "Readers join your mailing list here. Turn the list on in the blog settings, or readers see nothing.",
+  "blog.widget.readingLists.hint": "Choose public reading lists to show them with their works.",
   "blog.section.mailingList": "Mailing list",
   "blog.pages.templates.mailingList": "Mailing list",
   "blog.pages.templates.mailingList.hint": "A sign-up form for your mailing list.",

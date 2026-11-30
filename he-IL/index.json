@@ -1099,6 +1099,7 @@
   "blog.mailingList.verify.title": "תחילה אמתו את הדוא\"ל",
   "blog.widget.mailingList": "רשימת תפוצה",
   "blog.widget.mailingList.hint": "קוראים מצטרפים לרשימת התפוצה שלכם כאן. הפעילו את הרשימה בהגדרות הבלוג, אחרת הקוראים לא יראו דבר.",
+  "blog.widget.readingLists.hint": "בחרו רשימות קריאה ציבוריות כדי להציג אותן עם היצירות שבהן.",
   "blog.section.mailingList": "רשימת תפוצה",
   "blog.pages.templates.mailingList": "רשימת תפוצה",
   "blog.pages.templates.mailingList.hint": "טופס הרשמה לרשימת התפוצה שלכם.",

@@ -1099,6 +1099,7 @@
   "blog.mailingList.verify.title": "Hãy xác minh email của bạn trước",
   "blog.widget.mailingList": "Danh sách gửi thư",
   "blog.widget.mailingList.hint": "Độc giả tham gia danh sách gửi thư của bạn tại đây. Hãy bật danh sách trong cài đặt blog, nếu không độc giả sẽ không thấy gì.",
+  "blog.widget.readingLists.hint": "Chọn danh sách đọc công khai để hiển thị cùng các tác phẩm trong đó.",
   "blog.section.mailingList": "Danh sách gửi thư",
   "blog.pages.templates.mailingList": "Danh sách gửi thư",
   "blog.pages.templates.mailingList.hint": "Biểu mẫu đăng ký vào danh sách gửi thư của bạn.",

@@ -1099,6 +1099,7 @@
   "blog.mailingList.verify.title": "Спершу підтвердьте пошту",
   "blog.widget.mailingList": "Список розсилки",
   "blog.widget.mailingList.hint": "Тут читачі підписуються на ваш список розсилки. Увімкніть список у налаштуваннях блогу, інакше читачі нічого не побачать.",
+  "blog.widget.readingLists.hint": "Виберіть публічні списки для читання, щоб показати їх разом із творами.",
   "blog.section.mailingList": "Список розсилки",
   "blog.pages.templates.mailingList": "Список розсилки",
   "blog.pages.templates.mailingList.hint": "Форма підписки на ваш список розсилки.",

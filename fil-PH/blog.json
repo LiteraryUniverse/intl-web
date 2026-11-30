@@ -819,6 +819,7 @@
   "blog.mailingList.verify.title": "I-verify muna ang iyong email",
   "blog.widget.mailingList": "Mailing list",
   "blog.widget.mailingList.hint": "Dito sumasali ang mga mambabasa sa iyong mailing list. I-on ang listahan sa mga setting ng blog, kung hindi ay walang makikita ang mga mambabasa.",
+  "blog.widget.readingLists.hint": "Pumili ng mga pampublikong listahan ng pagbasa para ipakita kasama ang mga akda.",
   "blog.section.mailingList": "Mailing list",
   "blog.pages.templates.mailingList": "Mailing list",
   "blog.pages.templates.mailingList.hint": "Isang sign-up form para sa iyong mailing list.",

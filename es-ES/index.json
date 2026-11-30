@@ -1099,6 +1099,7 @@
   "blog.mailingList.verify.title": "Verifique primero su correo electrónico",
   "blog.widget.mailingList": "Lista de correo",
   "blog.widget.mailingList.hint": "Aquí los lectores se unen a su lista de correo. Active la lista en los ajustes del blog o los lectores no verán nada.",
+  "blog.widget.readingLists.hint": "Elija listas de lectura públicas para mostrarlas con sus obras.",
   "blog.section.mailingList": "Lista de correo",
   "blog.pages.templates.mailingList": "Lista de correo",
   "blog.pages.templates.mailingList.hint": "Un formulario de suscripción para su lista de correo.",

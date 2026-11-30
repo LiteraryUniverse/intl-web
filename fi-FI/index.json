@@ -1099,6 +1099,7 @@
   "blog.mailingList.verify.title": "Vahvista ensin sähköpostisi",
   "blog.widget.mailingList": "Postituslista",
   "blog.widget.mailingList.hint": "Täällä lukijat liittyvät postituslistallesi. Ota lista käyttöön blogin asetuksissa, muuten lukijat eivät näe mitään.",
+  "blog.widget.readingLists.hint": "Valitse julkisia lukulistoja, niin ne näkyvät tässä teoksineen.",
   "blog.section.mailingList": "Postituslista",
   "blog.pages.templates.mailingList": "Postituslista",
   "blog.pages.templates.mailingList.hint": "Liittymislomake postituslistallesi.",

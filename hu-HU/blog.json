@@ -819,6 +819,7 @@
   "blog.mailingList.verify.title": "Előbb erősítse meg az e-mail-címét",
   "blog.widget.mailingList": "Levelezőlista",
   "blog.widget.mailingList.hint": "Az olvasók itt csatlakoznak a levelezőlistájához. Kapcsolja be a listát a blog beállításaiban, különben az olvasók nem látnak semmit.",
+  "blog.widget.readingLists.hint": "Válasszon nyilvános olvasási listákat, hogy a műveikkel együtt jelenjenek meg.",
   "blog.section.mailingList": "Levelezőlista",
   "blog.pages.templates.mailingList": "Levelezőlista",
   "blog.pages.templates.mailingList.hint": "Feliratkozási űrlap a levelezőlistájához.",

@@ -28,7 +28,7 @@
   "readingList.delete.confirm.button": "Odstranit seznam",
   "readingList.delete.deleting": "Odstranění...",
   "readingList.public.title": "Seznamy veřejného čtení",
-  "readingList.public.noLists": "Zatím žádné seznamy veřejné četby",
+  "readingList.public.noLists": "Zatím žádné veřejné seznamy četby",
   "readingList.public.seo.title": "{username}Seznamy četby",
   "readingList.public.seo.description": "Projděte si seznamy příběhů a vesmírů na stránkách {username}'s kurátorem Literary Universe.",
   "readingList.public.list.seo.title": "{listName} - Seznam četby podle {username}",

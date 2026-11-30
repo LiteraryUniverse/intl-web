@@ -28,7 +28,7 @@
   "readingList.delete.confirm.button": "Delete List",
   "readingList.delete.deleting": "Deleting...",
   "readingList.public.title": "Public Reading Lists",
-  "readingList.public.noLists": "No public reading lists yet",
+  "readingList.public.noLists": "હજી કોઈ સાર્વજનિક વાંચન યાદી નથી",
   "readingList.public.seo.title": "{username}'s Reading Lists",
   "readingList.public.seo.description": "Browse {username}'s curated reading lists of stories and universes on Literary Universe.",
   "readingList.public.list.seo.title": "{listName} - Reading List by {username}",
