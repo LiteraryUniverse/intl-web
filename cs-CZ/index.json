@@ -7614,6 +7614,7 @@
   "violations.case.why.tos": "Moderátoři zjistili, že {type, select, universe {tento vesmír} other {tento příběh}} není tvůrčí dílo, ale jiný obsah vydávaný za ně. To porušuje naše Podmínky užívání.",
   "violations.case.whyRemoved": "Proč byl váš {type, select, universe {vesmír} other {příběh}} odstraněn?",
   "violations.case.whyRestricted": "Proč je váš {type, select, universe {vesmír} other {příběh}} omezen?",
+  "violations.case.workDeleted": "Toto dílo bylo trvale smazáno.",
   "violations.case.workMeta": "{type, select, universe {Váš vesmír} other {Váš příběh}}{chapters, plural, =0 {} one { · # kapitola} few { · # kapitoly} many { · # kapitoly} other { · # kapitol}} · {state, select, removed {Skryto před všemi} published {Publikováno} other {Nepublikováno}}",
   "violations.case.wrong": "Myslíte si, že je to chybně?",
   "violations.case.wrongBody": "Pokud vaše dílo tyto zákony neporušuje, požádejte nás o přezkum omezení.",

@@ -56,6 +56,7 @@
   "violations.case.why.tos": "मॉडरेटरों ने पाया कि यह {type, select, universe {ब्रह्मांड} other {कहानी}} रचनात्मक कृति नहीं है, बल्कि अन्य सामग्री है जिसे रचना के रूप में पेश किया गया है। यह हमारी सेवा की शर्तों का उल्लंघन है।",
   "violations.case.whyRemoved": "आपका {type, select, universe {ब्रह्मांड} other {कहानी}} क्यों हटाया गया?",
   "violations.case.whyRestricted": "आपका {type, select, universe {ब्रह्मांड} other {कहानी}} क्यों प्रतिबंधित है?",
+  "violations.case.workDeleted": "यह रचना स्थायी रूप से हटा दी गई है।",
   "violations.case.workMeta": "{type, select, universe {आपका ब्रह्मांड} other {आपकी कहानी}}{chapters, plural, =0 {} one { · # अध्याय} other { · # अध्याय}} · {state, select, removed {सभी से छिपा है} published {प्रकाशित} other {अप्रकाशित}}",
   "violations.case.wrong": "क्या आपको लगता है कि यह गलत है?",
   "violations.case.wrongBody": "अगर आपकी रचना इन कानूनों का उल्लंघन नहीं करती, तो हमसे प्रतिबंध की समीक्षा करने को कहें।",

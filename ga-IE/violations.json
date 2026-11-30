@@ -56,6 +56,7 @@
   "violations.case.why.tos": "Moderators found that this {type, select, universe {universe} other {story}} isn't a creative work but other content presented as one. This breaks our Terms of Service.",
   "violations.case.whyRemoved": "Why was your {type, select, universe {universe} other {story}} removed?",
   "violations.case.whyRestricted": "Why is your {type, select, universe {universe} other {story}} restricted?",
+  "violations.case.workDeleted": "This work was permanently deleted.",
   "violations.case.workMeta": "{type, select, universe {Your universe} other {Your story}}{chapters, plural, =0 {} one { · # chapter} other { · # chapters}} · {state, select, removed {Hidden from everyone} published {Published} other {Not published}}",
   "violations.case.wrong": "Think this is wrong?",
   "violations.case.wrongBody": "If your work doesn't break these laws, ask us to review the restriction.",

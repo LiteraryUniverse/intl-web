@@ -56,6 +56,7 @@
   "violations.case.why.tos": "Moderátori zistili, že {type, select, universe {tento vesmír nie je tvorivé dielo} other {tento príbeh nie je tvorivé dielo}}, ale iný obsah vydávaný za dielo. To porušuje naše Podmienky služby.",
   "violations.case.whyRemoved": "Prečo {type, select, universe {bol váš vesmír odstránený} other {bol váš príbeh odstránený}}?",
   "violations.case.whyRestricted": "Prečo {type, select, universe {je váš vesmír obmedzený} other {je váš príbeh obmedzený}}?",
+  "violations.case.workDeleted": "Toto dielo bolo natrvalo odstránené.",
   "violations.case.workMeta": "{type, select, universe {Váš vesmír} other {Váš príbeh}}{chapters, plural, =0 {} one { · # kapitola} few { · # kapitoly} many { · # kapitoly} other { · # kapitol}} · {state, select, removed {Skryté pred všetkými} published {Zverejnené} other {Nezverejnené}}",
   "violations.case.wrong": "Myslíte si, že je to nesprávne?",
   "violations.case.wrongBody": "Ak vaše dielo tieto zákony neporušuje, požiadajte nás o opätovné preskúmanie obmedzenia.",

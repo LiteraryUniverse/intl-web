@@ -7614,6 +7614,7 @@
   "violations.case.why.tos": "{type, select, universe {இந்த உலகம்} other {இந்தக் கதை}} படைப்பாக்கப் படைப்பு அல்ல, படைப்பாகக் காட்டப்படும் வேறு உள்ளடக்கம் என்று மதிப்பீட்டாளர்கள் கண்டறிந்தனர். இது எங்கள் சேவை விதிகளை மீறுகிறது.",
   "violations.case.whyRemoved": "{type, select, universe {உங்கள் உலகம்} other {உங்கள் கதை}} ஏன் நீக்கப்பட்டது?",
   "violations.case.whyRestricted": "{type, select, universe {உங்கள் உலகம்} other {உங்கள் கதை}} ஏன் கட்டுப்படுத்தப்பட்டது?",
+  "violations.case.workDeleted": "இந்தப் படைப்பு நிரந்தரமாக நீக்கப்பட்டது.",
   "violations.case.workMeta": "{type, select, universe {உங்கள் உலகம்} other {உங்கள் கதை}}{chapters, plural, =0 {} one { · # அத்தியாயம்} other { · # அத்தியாயங்கள்}} · {state, select, removed {அனைவரிடமிருந்தும் மறைக்கப்பட்டது} published {வெளியிடப்பட்டது} other {வெளியிடப்படவில்லை}}",
   "violations.case.wrong": "இது தவறு என்று நினைக்கிறீர்களா?",
   "violations.case.wrongBody": "உங்கள் படைப்பு இந்தச் சட்டங்களை மீறவில்லை என்றால், கட்டுப்பாட்டை மறுஆய்வு செய்யும்படி எங்களிடம் கேளுங்கள்.",

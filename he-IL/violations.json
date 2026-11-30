@@ -56,6 +56,7 @@
   "violations.case.why.tos": "המנהלים מצאו ש{type, select, universe {היקום הזה} other {הסיפור הזה}} אינו יצירה יצירתית אלא תוכן אחר המוצג ככזה. זה מפר את תנאי השימוש שלנו.",
   "violations.case.whyRemoved": "{type, select, universe {מדוע היקום שלך הוסר?} other {מדוע הסיפור שלך הוסר?}}",
   "violations.case.whyRestricted": "{type, select, universe {מדוע היקום שלך מוגבל?} other {מדוע הסיפור שלך מוגבל?}}",
+  "violations.case.workDeleted": "היצירה הזו נמחקה לצמיתות.",
   "violations.case.workMeta": "{type, select, universe {היקום שלך} other {הסיפור שלך}}{chapters, plural, =0 {} one { · פרק אחד} two { · שני פרקים} other { · # פרקים}} · {state, select, removed {מוסתר מכולם} published {מפורסם} other {לא מפורסם}}",
   "violations.case.wrong": "חושב שזה לא נכון?",
   "violations.case.wrongBody": "אם היצירה שלך אינה מפרה את החוקים האלה, בקש מאיתנו לבדוק מחדש את ההגבלה.",

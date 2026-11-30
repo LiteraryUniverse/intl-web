@@ -56,6 +56,7 @@
   "violations.case.why.tos": "Người kiểm duyệt nhận thấy {type, select, universe {vũ trụ} other {câu chuyện}} này không phải là tác phẩm sáng tạo mà là nội dung khác được trình bày như một tác phẩm. Điều này vi phạm Điều khoản Dịch vụ của chúng tôi.",
   "violations.case.whyRemoved": "Vì sao {type, select, universe {vũ trụ} other {câu chuyện}} của bạn bị gỡ?",
   "violations.case.whyRestricted": "Vì sao {type, select, universe {vũ trụ} other {câu chuyện}} của bạn bị hạn chế?",
+  "violations.case.workDeleted": "Tác phẩm này đã bị xóa vĩnh viễn.",
   "violations.case.workMeta": "{type, select, universe {Vũ trụ của bạn} other {Câu chuyện của bạn}}{chapters, plural, =0 {} other { · # chương}} · {state, select, removed {Bị ẩn với mọi người} published {Đã xuất bản} other {Chưa xuất bản}}",
   "violations.case.wrong": "Bạn nghĩ điều này là sai?",
   "violations.case.wrongBody": "Nếu tác phẩm của bạn không vi phạm các luật này, hãy yêu cầu chúng tôi xem xét lại hạn chế.",

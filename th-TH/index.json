@@ -7614,6 +7614,7 @@
   "violations.case.why.tos": "ผู้ดูแลพบว่า{type, select, universe {จักรวาลนี้} other {เรื่องนี้}}ไม่ใช่งานสร้างสรรค์ แต่เป็นเนื้อหาอื่นที่แสดงเป็นงานสร้างสรรค์ ซึ่งฝ่าฝืนข้อกำหนดการให้บริการของเรา",
   "violations.case.whyRemoved": "ทำไม{type, select, universe {จักรวาลของคุณ} other {เรื่องของคุณ}}จึงถูกลบ",
   "violations.case.whyRestricted": "ทำไม{type, select, universe {จักรวาลของคุณ} other {เรื่องของคุณ}}จึงถูกจำกัด",
+  "violations.case.workDeleted": "ผลงานนี้ถูกลบอย่างถาวรแล้ว",
   "violations.case.workMeta": "{type, select, universe {จักรวาลของคุณ} other {เรื่องของคุณ}}{chapters, plural, =0 {} other { · # ตอน}} · {state, select, removed {ซ่อนจากทุกคน} published {เผยแพร่แล้ว} other {ยังไม่เผยแพร่}}",
   "violations.case.wrong": "คิดว่าไม่ถูกต้องหรือไม่",
   "violations.case.wrongBody": "หากผลงานของคุณไม่ได้ฝ่าฝืนกฎหมายเหล่านี้ ขอให้เราทบทวนข้อจำกัดนี้ได้",

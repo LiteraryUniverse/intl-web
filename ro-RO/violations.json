@@ -56,6 +56,7 @@
   "violations.case.why.tos": "Moderatorii au constatat că {type, select, universe {acest univers nu este o operă creativă} other {această poveste nu este o operă creativă}}, ci alt tip de conținut prezentat ca atare. Aceasta încalcă Termenii și condițiile noastre.",
   "violations.case.whyRemoved": "De ce {type, select, universe {a fost eliminat universul tău} other {a fost eliminată povestea ta}}?",
   "violations.case.whyRestricted": "De ce {type, select, universe {este restricționat universul tău} other {este restricționată povestea ta}}?",
+  "violations.case.workDeleted": "Această lucrare a fost ștearsă definitiv.",
   "violations.case.workMeta": "{type, select, universe {Universul tău} other {Povestea ta}}{chapters, plural, =0 {} one { · # capitol} few { · # capitole} other { · # de capitole}} · {state, select, removed {Ascuns de toată lumea} published {Publicat} other {Nepublicat}}",
   "violations.case.wrong": "Crezi că este o greșeală?",
   "violations.case.wrongBody": "Dacă lucrarea ta nu încalcă aceste legi, cere-ne să reanalizăm restricția.",

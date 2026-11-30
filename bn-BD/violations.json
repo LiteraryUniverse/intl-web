@@ -56,6 +56,7 @@
   "violations.case.why.tos": "মডারেটররা দেখেছেন যে এই {type, select, universe {বিশ্ব} other {গল্প}} কোনো সৃজনশীল কাজ নয়, বরং অন্য কনটেন্টকে সৃজনশীল কাজ হিসেবে দেখানো হয়েছে। এটি আমাদের সেবার শর্তাবলি লঙ্ঘন করে।",
   "violations.case.whyRemoved": "আপনার {type, select, universe {বিশ্ব} other {গল্প}} কেন সরানো হয়েছে?",
   "violations.case.whyRestricted": "আপনার {type, select, universe {বিশ্ব} other {গল্প}} কেন সীমিত করা হয়েছে?",
+  "violations.case.workDeleted": "এই কাজটি স্থায়ীভাবে মুছে ফেলা হয়েছে।",
   "violations.case.workMeta": "{type, select, universe {আপনার বিশ্ব} other {আপনার গল্প}}{chapters, plural, =0 {} one { · # অধ্যায়} other { · # অধ্যায়}} · {state, select, removed {সবার কাছ থেকে লুকানো} published {প্রকাশিত} other {অপ্রকাশিত}}",
   "violations.case.wrong": "মনে করছেন এটি অন্যায্য?",
   "violations.case.wrongBody": "আপনার লেখা যদি এই আইন লঙ্ঘন না করে, তাহলে নিষেধাজ্ঞাটি পর্যালোচনা করতে বলুন।",

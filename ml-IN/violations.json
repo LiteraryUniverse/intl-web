@@ -56,6 +56,7 @@
   "violations.case.why.tos": "ഈ {type, select, universe {ബ്രഹ്മാണ്ഡം} other {കഥ}} ഒരു സർഗ്ഗാത്മക സൃഷ്ടിയല്ലെന്നും സൃഷ്ടിയായി അവതരിപ്പിച്ച മറ്റ് ഉള്ളടക്കമാണെന്നും മോഡറേറ്റർമാർ കണ്ടെത്തി. ഇത് ഞങ്ങളുടെ സേവന നിബന്ധനകൾ ലംഘിക്കുന്നു.",
   "violations.case.whyRemoved": "നിങ്ങളുടെ {type, select, universe {ബ്രഹ്മാണ്ഡം} other {കഥ}} എന്തുകൊണ്ട് നീക്കം ചെയ്തു?",
   "violations.case.whyRestricted": "നിങ്ങളുടെ {type, select, universe {ബ്രഹ്മാണ്ഡം} other {കഥ}} എന്തുകൊണ്ട് നിയന്ത്രിച്ചിരിക്കുന്നു?",
+  "violations.case.workDeleted": "ഈ കൃതി ശാശ്വതമായി ഇല്ലാതാക്കി.",
   "violations.case.workMeta": "{type, select, universe {നിങ്ങളുടെ ബ്രഹ്മാണ്ഡം} other {നിങ്ങളുടെ കഥ}}{chapters, plural, =0 {} one { · # അധ്യായം} other { · # അധ്യായങ്ങൾ}} · {state, select, removed {എല്ലാവരിൽ നിന്നും മറച്ചിരിക്കുന്നു} published {പ്രസിദ്ധീകരിച്ചു} other {പ്രസിദ്ധീകരിച്ചിട്ടില്ല}}",
   "violations.case.wrong": "ഇത് തെറ്റാണെന്ന് തോന്നുന്നുണ്ടോ?",
   "violations.case.wrongBody": "നിങ്ങളുടെ സൃഷ്ടി ഈ നിയമങ്ങൾ ലംഘിക്കുന്നില്ലെങ്കിൽ, നിയന്ത്രണം അവലോകനം ചെയ്യാൻ ഞങ്ങളോട് ആവശ്യപ്പെടുക.",

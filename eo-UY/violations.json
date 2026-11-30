@@ -56,6 +56,7 @@
   "violations.case.why.tos": "Moderigantoj trovis, ke ĉi tiu {type, select, universe {universo} other {rakonto}} ne estas kreiva verko, sed alia enhavo prezentita kiel tia. Tio malobservas niajn Kondiĉojn de Servado.",
   "violations.case.whyRemoved": "Kial via {type, select, universe {universo} other {rakonto}} estis forigita?",
   "violations.case.whyRestricted": "Kial via {type, select, universe {universo} other {rakonto}} estas limigita?",
+  "violations.case.workDeleted": "Ĉi tiu verko estis definitive forigita.",
   "violations.case.workMeta": "{type, select, universe {Via universo} other {Via rakonto}}{chapters, plural, =0 {} one { · # ĉapitro} other { · # ĉapitroj}} · {state, select, removed {Kaŝita for de ĉiuj} published {Publikigita} other {Ne publikigita}}",
   "violations.case.wrong": "Ĉu vi opinias, ke tio estas malĝusta?",
   "violations.case.wrongBody": "Se via verko ne malobservas ĉi tiujn leĝojn, petu nin kontroli la limigon.",

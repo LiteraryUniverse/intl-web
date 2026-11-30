@@ -56,6 +56,7 @@
   "violations.case.why.tos": "Moderator menemukan bahwa {type, select, universe {universe} other {cerita}} ini bukan karya kreatif, melainkan konten lain yang disajikan sebagai karya kreatif. Hal ini melanggar Ketentuan Layanan kami.",
   "violations.case.whyRemoved": "Mengapa {type, select, universe {universe} other {cerita}} Anda dihapus?",
   "violations.case.whyRestricted": "Mengapa {type, select, universe {universe} other {cerita}} Anda dibatasi?",
+  "violations.case.workDeleted": "Karya ini telah dihapus secara permanen.",
   "violations.case.workMeta": "{type, select, universe {Universe Anda} other {Cerita Anda}}{chapters, plural, =0 {} other { · # bab}} · {state, select, removed {Disembunyikan dari semua orang} published {Diterbitkan} other {Belum diterbitkan}}",
   "violations.case.wrong": "Merasa ini salah?",
   "violations.case.wrongBody": "Jika karya Anda tidak melanggar hukum ini, minta kami meninjau pembatasan tersebut.",

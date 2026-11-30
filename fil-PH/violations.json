@@ -56,6 +56,7 @@
   "violations.case.why.tos": "Natuklasan ng mga moderator na ang {type, select, universe {uniberso na ito} other {kuwentong ito}} ay hindi malikhaing akda kundi ibang nilalamang ipinapakilalang ganoon. Lumalabag ito sa aming Mga Tuntunin ng Serbisyo.",
   "violations.case.whyRemoved": "Bakit inalis ang iyong {type, select, universe {uniberso} other {kuwento}}?",
   "violations.case.whyRestricted": "Bakit nilimitahan ang iyong {type, select, universe {uniberso} other {kuwento}}?",
+  "violations.case.workDeleted": "Permanenteng binura ang akdang ito.",
   "violations.case.workMeta": "{type, select, universe {Iyong uniberso} other {Iyong kuwento}}{chapters, plural, =0 {} one { · # kabanata} other { · # kabanata}} · {state, select, removed {Nakatago sa lahat} published {Nailathala} other {Hindi nailathala}}",
   "violations.case.wrong": "Sa tingin mo ba ay mali ito?",
   "violations.case.wrongBody": "Kung hindi lumalabag ang iyong akda sa mga batas na ito, hilingin sa aming suriin ang limitasyon.",

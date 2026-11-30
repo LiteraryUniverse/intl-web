@@ -7614,6 +7614,7 @@
   "violations.case.why.tos": "Os moderadores concluíram que {type, select, universe {este universo não é uma obra criativa} other {esta história não é uma obra criativa}}, mas outro tipo de conteúdo apresentado como tal. Isto infringe os nossos Termos de Utilização.",
   "violations.case.whyRemoved": "Porque é que {type, select, universe {o seu universo foi removido} other {a sua história foi removida}}?",
   "violations.case.whyRestricted": "Porque é que {type, select, universe {o seu universo está restrito} other {a sua história está restrita}}?",
+  "violations.case.workDeleted": "Esta obra foi eliminada definitivamente.",
   "violations.case.workMeta": "{type, select, universe {O seu universo} other {A sua história}}{chapters, plural, =0 {} one { · # capítulo} other { · # capítulos}} · {state, select, removed {Oculto para todos} published {Publicado} other {Não publicado}}",
   "violations.case.wrong": "Acha que está errado?",
   "violations.case.wrongBody": "Se a sua obra não infringe estas leis, peça-nos que revejamos a restrição.",

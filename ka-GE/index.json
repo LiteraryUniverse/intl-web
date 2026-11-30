@@ -7614,6 +7614,7 @@
   "violations.case.why.tos": "მოდერატორებმა დაადგინეს, რომ ეს {type, select, universe {უნივერსუმი} other {ისტორია}} არ არის შემოქმედებითი ნაწარმოები, არამედ სხვა კონტენტია, რომელიც ნაწარმოებად არის წარმოდგენილი. ეს არღვევს ჩვენს მომსახურების პირობებს.",
   "violations.case.whyRemoved": "რატომ წაიშალა თქვენი {type, select, universe {უნივერსუმი} other {ისტორია}}?",
   "violations.case.whyRestricted": "რატომ არის შეზღუდული თქვენი {type, select, universe {უნივერსუმი} other {ისტორია}}?",
+  "violations.case.workDeleted": "ეს ნაწარმოები სამუდამოდ წაიშალა.",
   "violations.case.workMeta": "{type, select, universe {თქვენი უნივერსუმი} other {თქვენი ისტორია}}{chapters, plural, =0 {} one { · # თავი} other { · # თავი}} · {state, select, removed {დამალულია ყველასგან} published {გამოქვეყნებულია} other {გამოუქვეყნებელია}}",
   "violations.case.wrong": "ფიქრობთ, რომ ეს არასწორია?",
   "violations.case.wrongBody": "თუ თქვენი ნაწარმოები ამ კანონებს არ არღვევს, მოგვთხოვეთ შეზღუდვის გადახედვა.",

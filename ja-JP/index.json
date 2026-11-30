@@ -7614,6 +7614,7 @@
   "violations.case.why.tos": "モデレーターは、この{type, select, universe {ユニバース} other {ストーリー}}が創作物ではなく、創作物を装った別のコンテンツであると判断しました。これは利用規約に違反します。",
   "violations.case.whyRemoved": "あなたの{type, select, universe {ユニバース} other {ストーリー}}が削除された理由",
   "violations.case.whyRestricted": "あなたの{type, select, universe {ユニバース} other {ストーリー}}が制限されている理由",
+  "violations.case.workDeleted": "この作品は完全に削除されました。",
   "violations.case.workMeta": "{type, select, universe {あなたのユニバース} other {あなたのストーリー}}{chapters, plural, =0 {} other { · #章}} · {state, select, removed {全員に非表示} published {公開中} other {未公開}}",
   "violations.case.wrong": "誤りだと思いますか？",
   "violations.case.wrongBody": "作品がこれらの法律に違反していない場合は、制限の再審査を依頼してください。",

@@ -56,6 +56,7 @@
   "violations.case.why.tos": "Les modérateurs ont constaté que {type, select, universe {cet univers} other {cette histoire}} n’est pas une œuvre créative, mais un autre contenu présenté comme tel. Cela enfreint nos Conditions d’Utilisation.",
   "violations.case.whyRemoved": "{type, select, universe {Pourquoi votre univers a-t-il été supprimé ?} other {Pourquoi votre histoire a-t-elle été supprimée ?}}",
   "violations.case.whyRestricted": "{type, select, universe {Pourquoi votre univers est-il restreint ?} other {Pourquoi votre histoire est-elle restreinte ?}}",
+  "violations.case.workDeleted": "Cette œuvre a été définitivement supprimée.",
   "violations.case.workMeta": "{type, select, universe {Votre univers} other {Votre histoire}}{chapters, plural, =0 {} one { · # chapitre} many { · # de chapitres} other { · # chapitres}} · {state, select, removed {Masqué pour tout le monde} published {Publié} other {Non publié}}",
   "violations.case.wrong": "Vous pensez que c’est à tort ?",
   "violations.case.wrongBody": "Si votre œuvre n’enfreint pas ces lois, demandez-nous de réexaminer la restriction.",

@@ -7614,6 +7614,7 @@
   "violations.case.why.tos": "ਮਾਡਰੇਟਰਾਂ ਨੇ ਪਾਇਆ ਕਿ {type, select, universe {ਇਹ ਬ੍ਰਹਮੰਡ} other {ਇਹ ਕਹਾਣੀ}} ਕੋਈ ਰਚਨਾਤਮਕ ਕਿਰਤ ਨਹੀਂ ਹੈ, ਸਗੋਂ ਹੋਰ ਸਮੱਗਰੀ ਹੈ ਜੋ ਰਚਨਾ ਵਜੋਂ ਪੇਸ਼ ਕੀਤੀ ਗਈ ਹੈ। ਇਹ ਸਾਡੀਆਂ ਸੇਵਾ ਦੀਆਂ ਸ਼ਰਤਾਂ ਦੀ ਉਲੰਘਣਾ ਹੈ।",
   "violations.case.whyRemoved": "{type, select, universe {ਤੁਹਾਡਾ ਬ੍ਰਹਮੰਡ} other {ਤੁਹਾਡੀ ਕਹਾਣੀ}} ਕਿਉਂ ਹਟਾਈ ਗਈ?",
   "violations.case.whyRestricted": "{type, select, universe {ਤੁਹਾਡਾ ਬ੍ਰਹਮੰਡ} other {ਤੁਹਾਡੀ ਕਹਾਣੀ}} ਕਿਉਂ ਪਾਬੰਦ ਕੀਤੀ ਗਈ?",
+  "violations.case.workDeleted": "ਇਹ ਰਚਨਾ ਪੱਕੇ ਤੌਰ ’ਤੇ ਮਿਟਾ ਦਿੱਤੀ ਗਈ ਹੈ।",
   "violations.case.workMeta": "{type, select, universe {ਤੁਹਾਡਾ ਬ੍ਰਹਮੰਡ} other {ਤੁਹਾਡੀ ਕਹਾਣੀ}}{chapters, plural, =0 {} one { · # ਅਧਿਆਇ} other { · # ਅਧਿਆਇ}} · {state, select, removed {ਸਾਰਿਆਂ ਤੋਂ ਲੁਕਿਆ ਹੋਇਆ} published {ਪ੍ਰਕਾਸ਼ਿਤ} other {ਅਣਪ੍ਰਕਾਸ਼ਿਤ}}",
   "violations.case.wrong": "ਕੀ ਤੁਹਾਨੂੰ ਲੱਗਦਾ ਹੈ ਕਿ ਇਹ ਗ਼ਲਤ ਹੈ?",
   "violations.case.wrongBody": "ਜੇ ਤੁਹਾਡੀ ਰਚਨਾ ਇਨ੍ਹਾਂ ਕਾਨੂੰਨਾਂ ਦੀ ਉਲੰਘਣਾ ਨਹੀਂ ਕਰਦੀ, ਤਾਂ ਸਾਨੂੰ ਇਸ ਪਾਬੰਦੀ ਦੀ ਸਮੀਖਿਆ ਕਰਨ ਲਈ ਕਹੋ।",

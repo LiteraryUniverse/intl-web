@@ -56,6 +56,7 @@
   "violations.case.why.tos": "운영자가 이 {type, select, universe {유니버스} other {스토리}}가 창작물이 아니라 창작물로 위장한 다른 콘텐츠라고 판단했어요. 이는 서비스 약관을 위반해요.",
   "violations.case.whyRemoved": "내 {type, select, universe {유니버스} other {스토리}}가 삭제된 이유",
   "violations.case.whyRestricted": "내 {type, select, universe {유니버스} other {스토리}}가 제한된 이유",
+  "violations.case.workDeleted": "이 작품은 영구적으로 삭제되었어요.",
   "violations.case.workMeta": "{type, select, universe {내 유니버스} other {내 스토리}}{chapters, plural, =0 {} other { · #개 챕터}} · {state, select, removed {모든 사람에게 숨김} published {게시됨} other {게시되지 않음}}",
   "violations.case.wrong": "잘못되었다고 생각하시나요?",
   "violations.case.wrongBody": "작품이 이러한 법을 위반하지 않는다면 제한 조치를 다시 검토해 달라고 요청해 주세요.",

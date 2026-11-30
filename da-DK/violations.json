@@ -56,6 +56,7 @@
   "violations.case.why.tos": "Moderatorerne fandt, at {type, select, universe {dette univers} other {denne historie}} ikke er et kreativt værk, men andet indhold, der fremstilles som et. Det overtræder vores servicevilkår.",
   "violations.case.whyRemoved": "Hvorfor blev {type, select, universe {dit univers} other {din historie}} fjernet?",
   "violations.case.whyRestricted": "Hvorfor er {type, select, universe {dit univers} other {din historie}} begrænset?",
+  "violations.case.workDeleted": "Dette værk er blevet slettet permanent.",
   "violations.case.workMeta": "{type, select, universe {Dit univers} other {Din historie}}{chapters, plural, =0 {} one { · # kapitel} other { · # kapitler}} · {state, select, removed {Skjult for alle} published {Udgivet} other {Ikke udgivet}}",
   "violations.case.wrong": "Tror du, det er forkert?",
   "violations.case.wrongBody": "Hvis dit værk ikke overtræder disse love, kan du bede os gennemgå begrænsningen.",

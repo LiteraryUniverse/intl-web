@@ -56,6 +56,7 @@
   "violations.case.why.tos": "Moderators het bevind dat hierdie {type, select, universe {heelal} other {storie}} nie 'n kreatiewe werk is nie, maar ander inhoud wat as een voorgehou word. Dit oortree ons Terme van diens.",
   "violations.case.whyRemoved": "Hoekom is jou {type, select, universe {heelal} other {storie}} verwyder?",
   "violations.case.whyRestricted": "Hoekom is jou {type, select, universe {heelal} other {storie}} beperk?",
+  "violations.case.workDeleted": "Hierdie werk is permanent uitgevee.",
   "violations.case.workMeta": "{type, select, universe {Jou heelal} other {Jou storie}}{chapters, plural, =0 {} one { · # hoofstuk} other { · # hoofstukke}} · {state, select, removed {Vir almal versteek} published {Gepubliseer} other {Nie gepubliseer nie}}",
   "violations.case.wrong": "Dink jy dit is verkeerd?",
   "violations.case.wrongBody": "As jou werk nie hierdie wette oortree nie, vra ons om die beperking te hersien.",

@@ -7614,6 +7614,7 @@
   "violations.case.why.tos": "Moderator mendapati bahawa {type, select, universe {univers} other {cerita}} ini bukan karya kreatif, tetapi kandungan lain yang dipersembahkan sebagai karya kreatif. Ini melanggar Terma Perkhidmatan kami.",
   "violations.case.whyRemoved": "Mengapa {type, select, universe {univers} other {cerita}} anda dialih keluar?",
   "violations.case.whyRestricted": "Mengapa {type, select, universe {univers} other {cerita}} anda dihadkan?",
+  "violations.case.workDeleted": "Karya ini telah dipadamkan secara kekal.",
   "violations.case.workMeta": "{type, select, universe {Univers anda} other {Cerita anda}}{chapters, plural, =0 {} other { · # bab}} · {state, select, removed {Disembunyikan daripada semua orang} published {Diterbitkan} other {Belum diterbitkan}}",
   "violations.case.wrong": "Rasa ini salah?",
   "violations.case.wrongBody": "Jika karya anda tidak melanggar undang-undang ini, minta kami menyemak semula sekatan tersebut.",

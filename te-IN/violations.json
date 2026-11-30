@@ -56,6 +56,7 @@
   "violations.case.why.tos": "{type, select, universe {ఈ యూనివర్స్} other {ఈ కథ}} సృజనాత్మక రచన కాదని, రచనగా చూపబడుతున్న ఇతర కంటెంట్ అని మోడరేటర్లు గుర్తించారు. ఇది మా సేవా నిబంధనలను ఉల్లంఘిస్తుంది.",
   "violations.case.whyRemoved": "{type, select, universe {మీ యూనివర్స్} other {మీ కథ}} ఎందుకు తొలగించబడింది?",
   "violations.case.whyRestricted": "{type, select, universe {మీ యూనివర్స్} other {మీ కథ}} ఎందుకు పరిమితం చేయబడింది?",
+  "violations.case.workDeleted": "ఈ రచన శాశ్వతంగా తొలగించబడింది.",
   "violations.case.workMeta": "{type, select, universe {మీ యూనివర్స్} other {మీ కథ}}{chapters, plural, =0 {} one { · # అధ్యాయం} other { · # అధ్యాయాలు}} · {state, select, removed {అందరికీ దాచబడింది} published {ప్రచురితం} other {ప్రచురితం కాలేదు}}",
   "violations.case.wrong": "ఇది తప్పు అని అనుకుంటున్నారా?",
   "violations.case.wrongBody": "మీ రచన ఈ చట్టాలను ఉల్లంఘించకపోతే, ఆ పరిమితిని సమీక్షించమని మమ్మల్ని అడగండి.",

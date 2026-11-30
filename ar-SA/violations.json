@@ -56,6 +56,7 @@
   "violations.case.why.tos": "وجد المشرفون أن {type, select, universe {هذا الكون} other {هذه القصة}} ليس عملًا إبداعيًا بل محتوى آخر يُقدَّم على أنه كذلك. وهذا يخالف شروط الخدمة لدينا.",
   "violations.case.whyRemoved": "لماذا أُزيل {type, select, universe {كونك} other {قصتك}}؟",
   "violations.case.whyRestricted": "لماذا تم تقييد {type, select, universe {كونك} other {قصتك}}؟",
+  "violations.case.workDeleted": "حُذف هذا العمل نهائيًا.",
   "violations.case.workMeta": "{type, select, universe {كونك} other {قصتك}}{chapters, plural, =0 {} zero { · # فصل} one { · فصل واحد} two { · فصلان} few { · # فصول} many { · # فصلًا} other { · # فصل}} · {state, select, removed {مخفي عن الجميع} published {منشور} other {غير منشور}}",
   "violations.case.wrong": "هل تعتقد أن هذا غير صحيح؟",
   "violations.case.wrongBody": "إذا كان عملك لا يخالف هذه القوانين، فاطلب منا مراجعة التقييد.",

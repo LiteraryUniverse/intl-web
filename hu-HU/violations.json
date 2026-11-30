@@ -56,6 +56,7 @@
   "violations.case.why.tos": "A moderátorok megállapították, hogy {type, select, universe {ez az univerzum} other {ez a történet}} nem alkotás, hanem alkotásnak álcázott egyéb tartalom. Ez megsérti a Felhasználási feltételeinket.",
   "violations.case.whyRemoved": "Miért távolítottuk el {type, select, universe {az univerzumodat} other {a történetedet}}?",
   "violations.case.whyRestricted": "Miért korlátozott {type, select, universe {az univerzumod} other {a történeted}}?",
+  "violations.case.workDeleted": "Ezt a művet véglegesen töröltük.",
   "violations.case.workMeta": "{type, select, universe {Az univerzumod} other {A történeted}}{chapters, plural, =0 {} one { · # fejezet} other { · # fejezet}} · {state, select, removed {Mindenki elől rejtve} published {Közzétéve} other {Nincs közzétéve}}",
   "violations.case.wrong": "Szerinted ez helytelen?",
   "violations.case.wrongBody": "Ha a műved nem sérti ezeket a törvényeket, kérd a korlátozás felülvizsgálatát.",

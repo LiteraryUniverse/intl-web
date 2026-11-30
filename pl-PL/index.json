@@ -7614,6 +7614,7 @@
   "violations.case.why.tos": "Moderatorzy stwierdzili, że {type, select, universe {to uniwersum nie jest dziełem twórczym} other {ta opowieść nie jest dziełem twórczym}}, lecz inną treścią podaną jako dzieło. Narusza to nasze Warunki użytkowania.",
   "violations.case.whyRemoved": "Dlaczego {type, select, universe {Twoje uniwersum zostało usunięte} other {Twoja opowieść została usunięta}}?",
   "violations.case.whyRestricted": "Dlaczego {type, select, universe {Twoje uniwersum jest ograniczone} other {Twoja opowieść jest ograniczona}}?",
+  "violations.case.workDeleted": "To dzieło zostało trwale usunięte.",
   "violations.case.workMeta": "{type, select, universe {Twoje uniwersum} other {Twoja opowieść}}{chapters, plural, =0 {} one { · # rozdział} few { · # rozdziały} many { · # rozdziałów} other { · # rozdziału}} · {state, select, removed {Ukryte przed wszystkimi} published {Opublikowane} other {Nieopublikowane}}",
   "violations.case.wrong": "Uważasz, że to błąd?",
   "violations.case.wrongBody": "Jeśli Twoja praca nie narusza tych przepisów, poproś nas o ponowne rozpatrzenie ograniczenia.",

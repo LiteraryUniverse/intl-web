@@ -56,6 +56,7 @@
   "violations.case.why.tos": "Moderatoriai nustatė, kad ši {type, select, universe {visata} other {istorija}} nėra kūrybinis kūrinys, o kitas turinys, pateikiamas kaip kūrinys. Tai pažeidžia mūsų Paslaugų teikimo sąlygas.",
   "violations.case.whyRemoved": "Kodėl jūsų {type, select, universe {visata} other {istorija}} pašalinta?",
   "violations.case.whyRestricted": "Kodėl jūsų {type, select, universe {visata} other {istorija}} apribota?",
+  "violations.case.workDeleted": "Šis kūrinys visam laikui ištrintas.",
   "violations.case.workMeta": "{type, select, universe {Jūsų visata} other {Jūsų istorija}}{chapters, plural, =0 {} one { · # skyrius} few { · # skyriai} other { · # skyrių}} · {state, select, removed {Paslėpta nuo visų} published {Paskelbta} other {Nepaskelbta}}",
   "violations.case.wrong": "Manote, kad tai neteisinga?",
   "violations.case.wrongBody": "Jei jūsų kūrinys nepažeidžia šių įstatymų, paprašykite mūsų peržiūrėti apribojimą.",

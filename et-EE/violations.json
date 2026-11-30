@@ -56,6 +56,7 @@
   "violations.case.why.tos": "Modereerijad leidsid, et {type, select, universe {see universum} other {see lugu}} ei ole loominguline teos, vaid muu sisu, mis esitatakse loomingulise teosena. See rikub meie teenuse tingimusi.",
   "violations.case.whyRemoved": "{type, select, universe {Miks sinu universum eemaldati?} other {Miks sinu lugu eemaldati?}}",
   "violations.case.whyRestricted": "{type, select, universe {Miks sinu universum on piiratud?} other {Miks sinu lugu on piiratud?}}",
+  "violations.case.workDeleted": "See teos on jäädavalt kustutatud.",
   "violations.case.workMeta": "{type, select, universe {Sinu universum} other {Sinu lugu}}{chapters, plural, =0 {} one { · # peatükk} other { · # peatükki}} · {state, select, removed {Kõigi eest peidetud} published {Avaldatud} other {Avaldamata}}",
   "violations.case.wrong": "Kas arvad, et see on vale?",
   "violations.case.wrongBody": "Kui sinu teos neid seadusi ei riku, palu meil piirang üle vaadata.",

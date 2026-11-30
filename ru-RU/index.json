@@ -7614,6 +7614,7 @@
   "violations.case.why.tos": "Модераторы установили, что {type, select, universe {эта вселенная не является творческим произведением} other {эта история не является творческим произведением}}, а представляет собой иной контент, выдаваемый за таковое. Это нарушает наши Условия использования.",
   "violations.case.whyRemoved": "Почему {type, select, universe {ваша вселенная удалена} other {ваша история удалена}}?",
   "violations.case.whyRestricted": "Почему {type, select, universe {ваша вселенная ограничена} other {ваша история ограничена}}?",
+  "violations.case.workDeleted": "Это произведение удалено навсегда.",
   "violations.case.workMeta": "{type, select, universe {Ваша вселенная} other {Ваша история}}{chapters, plural, =0 {} one { · # глава} few { · # главы} many { · # глав} other { · # главы}} · {state, select, removed {Скрыто от всех} published {Опубликовано} other {Не опубликовано}}",
   "violations.case.wrong": "Думаете, это неправильно?",
   "violations.case.wrongBody": "Если ваша работа не нарушает эти законы, попросите нас пересмотреть ограничение.",

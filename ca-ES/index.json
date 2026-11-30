@@ -7614,6 +7614,7 @@
   "violations.case.why.tos": "Els moderadors han determinat que {type, select, universe {aquest univers} other {aquesta història}} no és una obra creativa, sinó un altre contingut presentat com a tal. Això infringeix els nostres Termes del Servei.",
   "violations.case.whyRemoved": "Per què s'ha eliminat {type, select, universe {el teu univers} other {la teva història}}?",
   "violations.case.whyRestricted": "{type, select, universe {Per què està restringit el teu univers?} other {Per què està restringida la teva història?}}",
+  "violations.case.workDeleted": "Aquesta obra s’ha eliminat definitivament.",
   "violations.case.workMeta": "{type, select, universe {El teu univers} other {La teva història}}{chapters, plural, =0 {} one { · # capítol} other { · # capítols}} · {state, select, removed {Amagat per a tothom} published {Publicat} other {No publicat}}",
   "violations.case.wrong": "Creus que no és correcte?",
   "violations.case.wrongBody": "Si la teva obra no infringeix aquestes lleis, demana'ns que revisem la restricció.",

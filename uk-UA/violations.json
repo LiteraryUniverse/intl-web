@@ -56,6 +56,7 @@
   "violations.case.why.tos": "Модератори встановили, що {type, select, universe {цей всесвіт не є творчим твором} other {ця історія не є творчим твором}}, а є іншим контентом, поданим як твір. Це порушує наші Умови використання.",
   "violations.case.whyRemoved": "Чому {type, select, universe {ваш всесвіт видалено} other {вашу історію видалено}}?",
   "violations.case.whyRestricted": "Чому {type, select, universe {ваш всесвіт обмежено} other {вашу історію обмежено}}?",
+  "violations.case.workDeleted": "Цей твір остаточно видалено.",
   "violations.case.workMeta": "{type, select, universe {Ваш всесвіт} other {Ваша історія}}{chapters, plural, =0 {} one { · # розділ} few { · # розділи} many { · # розділів} other { · # розділу}} · {state, select, removed {Приховано від усіх} published {Опубліковано} other {Не опубліковано}}",
   "violations.case.wrong": "Вважаєте, що це неправильно?",
   "violations.case.wrongBody": "Якщо ваш твір не порушує ці закони, попросіть нас переглянути обмеження.",

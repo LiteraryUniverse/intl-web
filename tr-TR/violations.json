@@ -56,6 +56,7 @@
   "violations.case.why.tos": "Moderatörler bu {type, select, universe {evrenin} other {hikayenin}} yaratıcı bir eser olmadığını, eser gibi sunulan başka bir içerik olduğunu tespit etti. Bu, Hizmet Şartları'mızı ihlal eder.",
   "violations.case.whyRemoved": "{type, select, universe {Evreniniz} other {Hikayeniz}} neden kaldırıldı?",
   "violations.case.whyRestricted": "{type, select, universe {Evreniniz} other {Hikayeniz}} neden kısıtlandı?",
+  "violations.case.workDeleted": "Bu eser kalıcı olarak silindi.",
   "violations.case.workMeta": "{type, select, universe {Evreniniz} other {Hikayeniz}}{chapters, plural, =0 {} other { · # bölüm}} · {state, select, removed {Herkesten gizli} published {Yayında} other {Yayında değil}}",
   "violations.case.wrong": "Bunun yanlış olduğunu mu düşünüyorsunuz?",
   "violations.case.wrongBody": "Eseriniz bu yasaları ihlal etmiyorsa kısıtlamayı yeniden incelememizi isteyin.",

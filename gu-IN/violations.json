@@ -56,6 +56,7 @@
   "violations.case.why.tos": "મોડરેટરોને જાણવા મળ્યું કે {type, select, universe {આ બ્રહ્માંડ} other {આ કથા}} સર્જનાત્મક કૃતિ નથી, પરંતુ અન્ય સામગ્રી છે જેને કૃતિ તરીકે રજૂ કરવામાં આવી છે. આ અમારી સેવાની શરતોનો ભંગ કરે છે.",
   "violations.case.whyRemoved": "તમારું {type, select, universe {બ્રહ્માંડ} other {કથા}} કેમ દૂર કરવામાં આવ્યું?",
   "violations.case.whyRestricted": "તમારું {type, select, universe {બ્રહ્માંડ} other {કથા}} કેમ પ્રતિબંધિત છે?",
+  "violations.case.workDeleted": "આ કૃતિ કાયમ માટે કાઢી નાખવામાં આવી છે.",
   "violations.case.workMeta": "{type, select, universe {તમારું બ્રહ્માંડ} other {તમારી કથા}}{chapters, plural, =0 {} one { · # પ્રકરણ} other { · # પ્રકરણો}} · {state, select, removed {બધાથી છુપાયેલ} published {પ્રકાશિત} other {અપ્રકાશિત}}",
   "violations.case.wrong": "શું તમને લાગે છે કે આ ખોટું છે?",
   "violations.case.wrongBody": "જો તમારી કૃતિ આ કાયદાઓનો ભંગ કરતી ન હોય, તો અમને પ્રતિબંધની સમીક્ષા કરવા કહો.",

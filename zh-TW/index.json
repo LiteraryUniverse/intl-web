@@ -7614,6 +7614,7 @@
   "violations.case.why.tos": "審核員發現此{type, select, universe {宇宙} other {故事}}並非創作作品，而是偽裝成作品的其他內容，這違反了我們的服務條款。",
   "violations.case.whyRemoved": "你的{type, select, universe {宇宙} other {故事}}為何被移除？",
   "violations.case.whyRestricted": "你的{type, select, universe {宇宙} other {故事}}為何受到限制？",
+  "violations.case.workDeleted": "此作品已永久刪除。",
   "violations.case.workMeta": "你的{type, select, universe {宇宙} other {故事}}{chapters, plural, =0 {} other { · # 章}} · {state, select, removed {已對所有人隱藏} published {已發布} other {未發布}}",
   "violations.case.wrong": "認為這有誤嗎？",
   "violations.case.wrongBody": "如果你的作品並未違反這些法律，請要求我們重新審查此限制。",

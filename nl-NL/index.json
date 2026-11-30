@@ -7614,6 +7614,7 @@
   "violations.case.why.tos": "Moderators hebben vastgesteld dat dit {type, select, universe {universum} other {verhaal}} geen creatief werk is, maar andere inhoud die als creatief werk wordt gepresenteerd. Dit overtreedt onze Algemene voorwaarden.",
   "violations.case.whyRemoved": "Waarom is je {type, select, universe {universum} other {verhaal}} verwijderd?",
   "violations.case.whyRestricted": "Waarom is je {type, select, universe {universum} other {verhaal}} beperkt?",
+  "violations.case.workDeleted": "Dit werk is permanent verwijderd.",
   "violations.case.workMeta": "{type, select, universe {Je universum} other {Je verhaal}}{chapters, plural, =0 {} one { · # hoofdstuk} other { · # hoofdstukken}} · {state, select, removed {Verborgen voor iedereen} published {Gepubliceerd} other {Niet gepubliceerd}}",
   "violations.case.wrong": "Denk je dat dit niet klopt?",
   "violations.case.wrongBody": "Als je werk deze wetten niet overtreedt, vraag ons dan de beperking opnieuw te beoordelen.",

@@ -7614,6 +7614,7 @@
   "violations.case.why.tos": "Moderaattorit totesivat, että {type, select, universe {tämä universumi} other {tämä tarina}} ei ole luova teos vaan muuta sisältöä, joka esitetään sellaisena. Tämä rikkoo käyttöehtojamme.",
   "violations.case.whyRemoved": "{type, select, universe {Miksi universumisi poistettiin?} other {Miksi tarinasi poistettiin?}}",
   "violations.case.whyRestricted": "{type, select, universe {Miksi universumisi on rajoitettu?} other {Miksi tarinasi on rajoitettu?}}",
+  "violations.case.workDeleted": "Tämä teos on poistettu pysyvästi.",
   "violations.case.workMeta": "{type, select, universe {Universumisi} other {Tarinasi}}{chapters, plural, =0 {} one { · # luku} other { · # lukua}} · {state, select, removed {Piilotettu kaikilta} published {Julkaistu} other {Ei julkaistu}}",
   "violations.case.wrong": "Onko tämä mielestäsi väärin?",
   "violations.case.wrongBody": "Jos teoksesi ei riko näitä lakeja, pyydä meitä tarkistamaan rajoitus.",

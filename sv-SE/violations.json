@@ -56,6 +56,7 @@
   "violations.case.why.tos": "Moderatorerna fann att {type, select, universe {det här universumet} other {den här berättelsen}} inte är ett kreativt verk utan annat innehåll som framställs som ett. Det bryter mot våra användarvillkor.",
   "violations.case.whyRemoved": "Varför togs {type, select, universe {ditt universum} other {din berättelse}} bort?",
   "violations.case.whyRestricted": "Varför är {type, select, universe {ditt universum} other {din berättelse}} begränsad?",
+  "violations.case.workDeleted": "Det här verket har raderats permanent.",
   "violations.case.workMeta": "{type, select, universe {Ditt universum} other {Din berättelse}}{chapters, plural, =0 {} one { · # kapitel} other { · # kapitel}} · {state, select, removed {Dold för alla} published {Publicerad} other {Inte publicerad}}",
   "violations.case.wrong": "Tror du att det är fel?",
   "violations.case.wrongBody": "Om ditt verk inte bryter mot dessa lagar kan du be oss granska begränsningen.",

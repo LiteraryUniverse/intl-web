@@ -7614,6 +7614,7 @@
   "violations.case.why.tos": "Moderatorene fant at {type, select, universe {dette universet} other {denne historien}} ikke er et kreativt verk, men annet innhold som presenteres som ett. Dette bryter vilkårene for bruk.",
   "violations.case.whyRemoved": "Hvorfor ble {type, select, universe {universet ditt} other {historien din}} fjernet?",
   "violations.case.whyRestricted": "Hvorfor er {type, select, universe {universet ditt} other {historien din}} begrenset?",
+  "violations.case.workDeleted": "Dette verket er slettet permanent.",
   "violations.case.workMeta": "{type, select, universe {Universet ditt} other {Historien din}}{chapters, plural, =0 {} one { · # kapittel} other { · # kapitler}} · {state, select, removed {Skjult for alle} published {Publisert} other {Ikke publisert}}",
   "violations.case.wrong": "Tror du dette er feil?",
   "violations.case.wrongBody": "Hvis verket ditt ikke bryter disse lovene, kan du be oss vurdere begrensningen på nytt.",

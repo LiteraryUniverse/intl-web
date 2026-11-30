@@ -7614,6 +7614,7 @@
   "violations.case.why.tos": "Οι συντονιστές διαπίστωσαν ότι {type, select, universe {αυτό το σύμπαν} other {αυτή η ιστορία}} δεν είναι δημιουργικό έργο, αλλά άλλο περιεχόμενο που παρουσιάζεται ως τέτοιο. Αυτό παραβιάζει τους Όρους Χρήσης μας.",
   "violations.case.whyRemoved": "Γιατί αφαιρέθηκε {type, select, universe {το σύμπαν σου} other {η ιστορία σου}};",
   "violations.case.whyRestricted": "Γιατί περιορίστηκε {type, select, universe {το σύμπαν σου} other {η ιστορία σου}};",
+  "violations.case.workDeleted": "Αυτό το έργο διαγράφηκε οριστικά.",
   "violations.case.workMeta": "{type, select, universe {Το σύμπαν σου} other {Η ιστορία σου}}{chapters, plural, =0 {} one { · # κεφάλαιο} other { · # κεφάλαια}} · {state, select, removed {Κρυφό από όλους} published {Δημοσιευμένο} other {Μη δημοσιευμένο}}",
   "violations.case.wrong": "Νομίζεις ότι είναι λανθασμένο;",
   "violations.case.wrongBody": "Αν το έργο σου δεν παραβιάζει αυτούς τους νόμους, ζήτησε μας να επανεξετάσουμε τον περιορισμό.",
