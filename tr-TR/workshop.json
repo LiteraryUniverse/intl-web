@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Tümünü Otomatik yap",
   "workshop.ai.context.added": "Tam metin olarak ayarladığınız bölümler ve belgeler her mesaja yaklaşık {count, plural, one {# kelime} other {# kelime}} ekler.",
   "workshop.ai.context.error": "Bağlam kaydedilemedi. Tekrar deneyin.",
-  "workshop.ai.context.plan": "Hikayeci üyeliğiyle asistanın hangi bölümleri, ansiklopedi girişlerini ve belgeleri okuyacağını siz seçersiniz."
+  "workshop.ai.context.plan": "Hikayeci üyeliğiyle asistanın hangi bölümleri, ansiklopedi girişlerini ve belgeleri okuyacağını siz seçersiniz.",
+  "workshop.feedback.title": "Okur geri bildirimi",
+  "workshop.feedback.preference": "Nasıl bir tepki bekliyorsunuz?",
+  "workshop.feedback.unset": "Ayarlanmadı",
+  "workshop.feedback.unset.help": "Okurlar geri bildirimle ilgili bir not görmez.",
+  "workshop.feedback.sharing": "Sadece paylaşıyorum",
+  "workshop.feedback.sharing.help": "Hikayenin okunmasını istiyorsunuz. Okurlar yine de yorum yapabilir.",
+  "workshop.feedback.impressions": "İzlenimler memnuniyetle karşılanır",
+  "workshop.feedback.impressions.help": "Hikayeyi okurken nasıl hissettirdiğini duymak istiyorsunuz.",
+  "workshop.feedback.critique": "Ayrıntılı eleştiri memnuniyetle karşılanır",
+  "workshop.feedback.critique.help": "Neyin işlediğini, neyin işlemediğini ve nedenini bilmek istiyorsunuz.",
+  "workshop.feedback.typos": "Okurların yazım hatası düzeltmesi önermesine izin ver",
+  "workshop.feedback.typos.help": "Okurlar yayımlanmış bir bölümde bir cümleyi işaretleyip size düzeltilmiş halini gönderebilir. Her öneriyi bölüm düzenleyicisinde, yorumların yanında uygular ya da reddedersiniz.",
+  "workshop.feedback.typos.commentsOff": "Bu hikaye için yorumlar kapalı, bu yüzden okurlar düzeltme öneremez."
 }

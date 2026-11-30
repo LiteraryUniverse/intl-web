@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Återställ till Auto",
   "workshop.ai.context.added": "Kapitlen och dokumenten som du har ställt in på I sin helhet lägger till ungefär {count, plural, one {# ord} other {# ord}} i varje meddelande.",
   "workshop.ai.context.error": "Kontexten kunde inte sparas. Försök igen.",
-  "workshop.ai.context.plan": "Med medlemskapet Berättare väljer du vilka kapitel, encyklopediinlägg och dokument assistenten läser."
+  "workshop.ai.context.plan": "Med medlemskapet Berättare väljer du vilka kapitel, encyklopediinlägg och dokument assistenten läser.",
+  "workshop.feedback.title": "Återkoppling från läsare",
+  "workshop.feedback.preference": "Vilken respons hoppas du på?",
+  "workshop.feedback.unset": "Inte angivet",
+  "workshop.feedback.unset.help": "Läsarna ser ingen notering om återkoppling.",
+  "workshop.feedback.sharing": "Delar bara",
+  "workshop.feedback.sharing.help": "Du vill att berättelsen blir läst. Läsarna kan fortfarande kommentera.",
+  "workshop.feedback.impressions": "Intryck välkomna",
+  "workshop.feedback.impressions.help": "Du vill veta hur det var att läsa berättelsen.",
+  "workshop.feedback.critique": "Detaljerad kritik välkommen",
+  "workshop.feedback.critique.help": "Du vill veta vad som fungerar, vad som inte gör det och varför.",
+  "workshop.feedback.typos": "Låt läsare föreslå rättelser av skrivfel",
+  "workshop.feedback.typos.help": "Läsare kan peka ut en mening i ett publicerat kapitel och skicka en rättad version till dig. Du infogar eller avvisar varje förslag i kapitelredigeraren, bredvid kommentarerna.",
+  "workshop.feedback.typos.commentsOff": "Kommentarer är avstängda för den här berättelsen, så läsarna kan inte föreslå rättningar."
 }

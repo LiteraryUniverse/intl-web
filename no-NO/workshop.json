@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Tilbakestill til Auto",
   "workshop.ai.context.added": "Kapitlene og dokumentene du har satt til Full tekst, legger til omtrent {count, plural, one {# ord} other {# ord}} i hver melding.",
   "workshop.ai.context.error": "Konteksten kunne ikke lagres. Prøv igjen.",
-  "workshop.ai.context.plan": "Med Storyteller-abonnementet velger du hvilke kapitler, leksikonoppføringer og dokumenter assistenten leser."
+  "workshop.ai.context.plan": "Med Storyteller-abonnementet velger du hvilke kapitler, leksikonoppføringer og dokumenter assistenten leser.",
+  "workshop.feedback.title": "Tilbakemeldinger fra lesere",
+  "workshop.feedback.preference": "Hvilken respons håper du på?",
+  "workshop.feedback.unset": "Ikke angitt",
+  "workshop.feedback.unset.help": "Leserne ser ingen merknad om tilbakemeldinger.",
+  "workshop.feedback.sharing": "Bare deler",
+  "workshop.feedback.sharing.help": "Du vil at historien skal leses. Leserne kan fortsatt kommentere.",
+  "workshop.feedback.impressions": "Inntrykk er velkomne",
+  "workshop.feedback.impressions.help": "Du vil høre hvordan det var å lese historien.",
+  "workshop.feedback.critique": "Detaljert kritikk er velkommen",
+  "workshop.feedback.critique.help": "Du vil vite hva som fungerer, hva som ikke gjør det, og hvorfor.",
+  "workshop.feedback.typos": "La lesere foreslå rettelser av skrivefeil",
+  "workshop.feedback.typos.help": "Lesere kan peke på en setning i et publisert kapittel og sende deg en rettet versjon. Du bruker eller avviser hvert forslag i kapittelredigereren, ved siden av kommentarene.",
+  "workshop.feedback.typos.commentsOff": "Kommentarer er slått av for denne historien, så lesere kan ikke foreslå rettelser."
 }

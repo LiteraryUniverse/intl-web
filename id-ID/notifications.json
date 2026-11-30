@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} tidak terdaftar di Integrasi. Peninjau menulis: {note}",
   "notification.appReview.subject": "Tinjauan aplikasi Anda {name}",
   "notificationExtra.appReview.open": "Buka aplikasi Anda",
-  "notifications.workflow.appReview": "Tinjauan aplikasi"
+  "notifications.workflow.appReview": "Tinjauan aplikasi",
+  "notification.story.newFix.subject": "Perbaikan disarankan untuk “{contentTitle}”",
+  "notification.story.newFix.body": "{commenterName} menyarankan perbaikan di “{contentTitle}”: {commentText}",
+  "notification.typoFix.applied.subject": "Perbaikan Anda diterapkan di “{title}”",
+  "notification.typoFix.applied.body": "Penulis memakai perbaikan Anda: {change}. Pembaca akan melihatnya setelah bab ini diterbitkan ulang.",
+  "notification.typoFix.rejected.subject": "Perbaikan Anda tidak dipakai di “{title}”",
+  "notification.typoFix.rejected.body": "Penulis sudah membaca perbaikan Anda dan tetap mempertahankan teks aslinya: {change}",
+  "notifications.workflow.typoFix": "Saran perbaikan salah ketik"
 }

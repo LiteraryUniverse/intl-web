@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} 未列入「整合」。審核者留言：{note}",
   "notification.appReview.subject": "你的應用程式 {name} 的審核結果",
   "notificationExtra.appReview.open": "開啟你的應用程式",
-  "notifications.workflow.appReview": "應用程式審核"
+  "notifications.workflow.appReview": "應用程式審核",
+  "notification.story.newFix.subject": "「{contentTitle}」有一項修正建議",
+  "notification.story.newFix.body": "{commenterName}在「{contentTitle}」中建議了一項修正：{commentText}",
+  "notification.typoFix.applied.subject": "你的修正已套用於「{title}」",
+  "notification.typoFix.applied.body": "作者採用了你的修正：{change}。章節重新發布後，讀者就會看到。",
+  "notification.typoFix.rejected.subject": "你的修正未被「{title}」採用",
+  "notification.typoFix.rejected.body": "作者讀過你的修正，並維持原文不變：{change}",
+  "notifications.workflow.typoFix": "錯字修正建議"
 }

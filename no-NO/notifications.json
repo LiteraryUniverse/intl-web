@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} er ikke oppført under Integrasjoner. Vurderingen sier: {note}",
   "notification.appReview.subject": "Vurdering av appen din {name}",
   "notificationExtra.appReview.open": "Åpne appen din",
-  "notifications.workflow.appReview": "Appvurderinger"
+  "notifications.workflow.appReview": "Appvurderinger",
+  "notification.story.newFix.subject": "Rettelse foreslått for «{contentTitle}»",
+  "notification.story.newFix.body": "{commenterName} foreslo en rettelse i «{contentTitle}»: {commentText}",
+  "notification.typoFix.applied.subject": "Rettelsen din ble brukt i «{title}»",
+  "notification.typoFix.applied.body": "Forfatteren brukte rettelsen din: {change}. Leserne ser den når kapittelet publiseres på nytt.",
+  "notification.typoFix.rejected.subject": "Rettelsen din ble ikke brukt i «{title}»",
+  "notification.typoFix.rejected.body": "Forfatteren leste rettelsen din og lot teksten stå som den var: {change}",
+  "notifications.workflow.typoFix": "Foreslåtte rettelser av skrivefeil"
 }

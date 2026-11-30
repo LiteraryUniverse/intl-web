@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} no aparece en Integraciones. El revisor escribió: {note}",
   "notification.appReview.subject": "Revisión de tu aplicación {name}",
   "notificationExtra.appReview.open": "Abrir tu aplicación",
-  "notifications.workflow.appReview": "Revisiones de aplicaciones"
+  "notifications.workflow.appReview": "Revisiones de aplicaciones",
+  "notification.story.newFix.subject": "Corrección sugerida para «{contentTitle}»",
+  "notification.story.newFix.body": "{commenterName} ha sugerido una corrección en «{contentTitle}»: {commentText}",
+  "notification.typoFix.applied.subject": "Tu corrección se aplicó en «{title}»",
+  "notification.typoFix.applied.body": "El autor o la autora usó tu corrección: {change}. Los lectores la verán cuando el capítulo se vuelva a publicar.",
+  "notification.typoFix.rejected.subject": "Tu corrección no se usó en «{title}»",
+  "notification.typoFix.rejected.body": "El autor o la autora leyó tu corrección y dejó el texto como estaba: {change}",
+  "notifications.workflow.typoFix": "Correcciones de erratas sugeridas"
 }

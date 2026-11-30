@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} Entegrasyonlar'da listelenmiyor. İnceleyicinin notu: {note}",
   "notification.appReview.subject": "{name} uygulamanızın incelemesi",
   "notificationExtra.appReview.open": "Uygulamanızı açın",
-  "notifications.workflow.appReview": "Uygulama incelemeleri"
+  "notifications.workflow.appReview": "Uygulama incelemeleri",
+  "notification.story.newFix.subject": "“{contentTitle}” için bir düzeltme önerildi",
+  "notification.story.newFix.body": "{commenterName}, “{contentTitle}” içinde bir düzeltme önerdi: {commentText}",
+  "notification.typoFix.applied.subject": "Düzeltmeniz “{title}” içinde uygulandı",
+  "notification.typoFix.applied.body": "Yazar düzeltmenizi kullandı: {change}. Okurlar bölüm yeniden yayımlandığında görür.",
+  "notification.typoFix.rejected.subject": "Düzeltmeniz “{title}” içinde kullanılmadı",
+  "notification.typoFix.rejected.body": "Yazar düzeltmenizi okudu ve metni olduğu gibi bıraktı: {change}",
+  "notifications.workflow.typoFix": "Önerilen yazım hatası düzeltmeleri"
 }

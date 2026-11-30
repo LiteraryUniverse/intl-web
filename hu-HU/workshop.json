@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Visszaállítás Automatikusra",
   "workshop.ai.context.added": "A Teljes állapotra állított fejezetek és dokumentumok körülbelül {count, plural, one {# szót} other {# szót}} adnak hozzá minden üzenethez.",
   "workshop.ai.context.error": "A kontextust nem sikerült menteni. Próbáld újra.",
-  "workshop.ai.context.plan": "A Történetmesélő tagsággal te választod ki, mely fejezeteket, enciklopédia-bejegyzéseket és dokumentumokat olvassa az asszisztens."
+  "workshop.ai.context.plan": "A Történetmesélő tagsággal te választod ki, mely fejezeteket, enciklopédia-bejegyzéseket és dokumentumokat olvassa az asszisztens.",
+  "workshop.feedback.title": "Visszajelzések az olvasóktól",
+  "workshop.feedback.preference": "Milyen reakciót szeretnél?",
+  "workshop.feedback.unset": "Nincs megadva",
+  "workshop.feedback.unset.help": "Az olvasók nem látnak megjegyzést a visszajelzésről.",
+  "workshop.feedback.sharing": "Csak megosztom",
+  "workshop.feedback.sharing.help": "Azt szeretnéd, hogy elolvassák a történetet. Az olvasók ettől még kommentálhatnak.",
+  "workshop.feedback.impressions": "Benyomásokat szívesen fogadok",
+  "workshop.feedback.impressions.help": "Szeretnéd hallani, milyen érzés volt olvasni a történetet.",
+  "workshop.feedback.critique": "Részletes kritikát szívesen fogadok",
+  "workshop.feedback.critique.help": "Szeretnéd tudni, mi működik, mi nem, és miért.",
+  "workshop.feedback.typos": "Az olvasók javasolhassanak elírásjavításokat",
+  "workshop.feedback.typos.help": "Az olvasók rámutathatnak egy közzétett fejezet egy mondatára, és elküldhetnek neked egy javított változatot. Mindegyiket a fejezetszerkesztőben, a kommentek mellett alkalmazod vagy utasítod el.",
+  "workshop.feedback.typos.commentsOff": "Ennél a történetnél ki vannak kapcsolva a kommentek, ezért az olvasók nem javasolhatnak javításokat."
 }

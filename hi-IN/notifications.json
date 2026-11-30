@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} इंटीग्रेशन में सूचीबद्ध नहीं है। समीक्षक ने लिखा: {note}",
   "notification.appReview.subject": "आपके ऐप {name} की समीक्षा",
   "notificationExtra.appReview.open": "अपना ऐप खोलें",
-  "notifications.workflow.appReview": "ऐप समीक्षाएँ"
+  "notifications.workflow.appReview": "ऐप समीक्षाएँ",
+  "notification.story.newFix.subject": "“{contentTitle}” के लिए एक सुधार सुझाया गया",
+  "notification.story.newFix.body": "{commenterName} ने “{contentTitle}” में एक सुधार सुझाया: {commentText}",
+  "notification.typoFix.applied.subject": "“{title}” में आपका सुधार लागू किया गया",
+  "notification.typoFix.applied.body": "लेखक ने आपका सुधार अपनाया: {change}। अध्याय दोबारा प्रकाशित होने पर पाठकों को यह दिखेगा।",
+  "notification.typoFix.rejected.subject": "“{title}” में आपका सुधार नहीं अपनाया गया",
+  "notification.typoFix.rejected.body": "लेखक ने आपका सुधार पढ़ा और पाठ को जैसा था वैसा ही रखा: {change}",
+  "notifications.workflow.typoFix": "सुझाए गए टाइपो सुधार"
 }

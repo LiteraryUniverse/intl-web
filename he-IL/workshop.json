@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "איפוס לאוטומטי",
   "workshop.ai.context.added": "הפרקים והמסמכים שהגדרתם למצב במלואו מוסיפים בערך {count, plural, one {מילה אחת} two {# מילים} other {# מילים}} לכל הודעה.",
   "workshop.ai.context.error": "לא ניתן היה לשמור את ההקשר. נסו שוב.",
-  "workshop.ai.context.plan": "עם מינוי Storyteller אתם בוחרים אילו פרקים, ערכי אנציקלופדיה ומסמכים העוזר קורא."
+  "workshop.ai.context.plan": "עם מינוי Storyteller אתם בוחרים אילו פרקים, ערכי אנציקלופדיה ומסמכים העוזר קורא.",
+  "workshop.feedback.title": "משוב מקוראים",
+  "workshop.feedback.preference": "איזו תגובה אתם מקווים לקבל?",
+  "workshop.feedback.unset": "לא הוגדר",
+  "workshop.feedback.unset.help": "הקוראים לא רואים הערה על משוב.",
+  "workshop.feedback.sharing": "רק משתפים",
+  "workshop.feedback.sharing.help": "אתם רוצים שהסיפור יקרא. הקוראים עדיין יכולים להגיב.",
+  "workshop.feedback.impressions": "רשמים יתקבלו בברכה",
+  "workshop.feedback.impressions.help": "אתם רוצים לשמוע איך היה לקרוא את הסיפור.",
+  "workshop.feedback.critique": "ביקורת מפורטת מתקבלת בברכה",
+  "workshop.feedback.critique.help": "אתם רוצים לדעת מה עובד, מה לא ולמה.",
+  "workshop.feedback.typos": "אפשרו לקוראים להציע תיקוני שגיאות",
+  "workshop.feedback.typos.help": "קוראים יכולים לסמן משפט בפרק שפורסם ולשלוח לכם גרסה מתוקנת. אתם מחילים או דוחים כל הצעה בעורך הפרקים, לצד התגובות.",
+  "workshop.feedback.typos.commentsOff": "התגובות כבויות בסיפור הזה, ולכן קוראים לא יכולים להציע תיקונים."
 }

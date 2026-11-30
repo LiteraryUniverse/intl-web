@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Restableix a Automàtic",
   "workshop.ai.context.added": "Els capítols i documents que has posat a Complet afegeixen aproximadament {count, plural, one {# paraula} many {# de paraules} other {# paraules}} a cada missatge.",
   "workshop.ai.context.error": "No s'ha pogut desar el context. Torna-ho a provar.",
-  "workshop.ai.context.plan": "Amb el pla Narrador tries quins capítols, entrades de l'enciclopèdia i documents llegeix l'assistent."
+  "workshop.ai.context.plan": "Amb el pla Narrador tries quins capítols, entrades de l'enciclopèdia i documents llegeix l'assistent.",
+  "workshop.feedback.title": "Comentaris dels lectors",
+  "workshop.feedback.preference": "Quina resposta esperes?",
+  "workshop.feedback.unset": "Sense definir",
+  "workshop.feedback.unset.help": "Els lectors no veuen cap nota sobre els comentaris.",
+  "workshop.feedback.sharing": "Només compartir",
+  "workshop.feedback.sharing.help": "Vols que la història sigui llegida. Els lectors encara poden comentar.",
+  "workshop.feedback.impressions": "Benvingudes les impressions",
+  "workshop.feedback.impressions.help": "Vols saber què han sentit els lectors en llegir la història.",
+  "workshop.feedback.critique": "Benvinguda la crítica detallada",
+  "workshop.feedback.critique.help": "Vols saber què funciona, què no i per què.",
+  "workshop.feedback.typos": "Deixa que els lectors suggereixin correccions de faltes",
+  "workshop.feedback.typos.help": "Els lectors poden assenyalar una frase d'un capítol publicat i enviar-te una versió corregida. Tu aplicaràs o rebutjaràs cada suggeriment a l'editor de capítols, al costat dels comentaris.",
+  "workshop.feedback.typos.commentsOff": "Els comentaris estan desactivats per a aquesta història, així que els lectors no poden suggerir correccions."
 }

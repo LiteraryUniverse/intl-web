@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} v Integracích není. Recenzent napsal: {note}",
   "notification.appReview.subject": "Posouzení vaší aplikace {name}",
   "notificationExtra.appReview.open": "Otevřít aplikaci",
-  "notifications.workflow.appReview": "Posouzení aplikací"
+  "notifications.workflow.appReview": "Posouzení aplikací",
+  "notification.story.newFix.subject": "Navržena oprava v díle „{contentTitle}“",
+  "notification.story.newFix.body": "{commenterName} navrhl(a) opravu v díle „{contentTitle}“: {commentText}",
+  "notification.typoFix.applied.subject": "Vaše oprava byla použita v díle „{title}“",
+  "notification.typoFix.applied.body": "Autor využil vaši opravu: {change}. Čtenáři ji uvidí, až bude kapitola znovu zveřejněna.",
+  "notification.typoFix.rejected.subject": "Vaše oprava nebyla použita v díle „{title}“",
+  "notification.typoFix.rejected.body": "Autor si vaši opravu přečetl a nechal text beze změny: {change}",
+  "notifications.workflow.typoFix": "Navržené opravy překlepů"
 }

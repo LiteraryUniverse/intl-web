@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Auf Auto zurücksetzen",
   "workshop.ai.context.added": "Die Kapitel und Dokumente, die Sie auf Vollständig gesetzt haben, fügen jeder Nachricht etwa {count, plural, one {# Wort} other {# Wörter}} hinzu.",
   "workshop.ai.context.error": "Der Kontext konnte nicht gespeichert werden. Bitte versuchen Sie es erneut.",
-  "workshop.ai.context.plan": "Mit dem Plan Geschichtenerzähler legen Sie fest, welche Kapitel, Enzyklopädie-Einträge und Dokumente der Assistent liest."
+  "workshop.ai.context.plan": "Mit dem Plan Geschichtenerzähler legen Sie fest, welche Kapitel, Enzyklopädie-Einträge und Dokumente der Assistent liest.",
+  "workshop.feedback.title": "Feedback von Lesenden",
+  "workshop.feedback.preference": "Welche Reaktion wünschst du dir?",
+  "workshop.feedback.unset": "Nicht festgelegt",
+  "workshop.feedback.unset.help": "Lesende sehen keinen Hinweis zum Feedback.",
+  "workshop.feedback.sharing": "Nur teilen",
+  "workshop.feedback.sharing.help": "Du möchtest, dass die Geschichte gelesen wird. Lesende können trotzdem kommentieren.",
+  "workshop.feedback.impressions": "Eindrücke willkommen",
+  "workshop.feedback.impressions.help": "Du möchtest hören, wie sich die Geschichte beim Lesen angefühlt hat.",
+  "workshop.feedback.critique": "Ausführliche Kritik willkommen",
+  "workshop.feedback.critique.help": "Du möchtest wissen, was funktioniert, was nicht und warum.",
+  "workshop.feedback.typos": "Lesenden Tippfehler-Korrekturen vorschlagen lassen",
+  "workshop.feedback.typos.help": "Lesende können auf einen Satz in einem veröffentlichten Kapitel zeigen und dir eine korrigierte Fassung senden. Du übernimmst oder lehnst jede im Kapitel-Editor ab, neben den Kommentaren.",
+  "workshop.feedback.typos.commentsOff": "Kommentare sind für diese Geschichte deaktiviert, daher können Lesende keine Korrekturen vorschlagen."
 }

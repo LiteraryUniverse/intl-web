@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} ist nicht unter Integrationen gelistet. Die Prüfung ergab: {note}",
   "notification.appReview.subject": "Prüfung Ihrer App {name}",
   "notificationExtra.appReview.open": "Ihre App öffnen",
-  "notifications.workflow.appReview": "App-Prüfungen"
+  "notifications.workflow.appReview": "App-Prüfungen",
+  "notification.story.newFix.subject": "Korrektur für „{contentTitle}“ vorgeschlagen",
+  "notification.story.newFix.body": "{commenterName} hat in „{contentTitle}“ eine Korrektur vorgeschlagen: {commentText}",
+  "notification.typoFix.applied.subject": "Deine Korrektur wurde in „{title}“ übernommen",
+  "notification.typoFix.applied.body": "Die Autorin oder der Autor hat deine Korrektur übernommen: {change}. Leserinnen und Leser sehen sie, sobald das Kapitel erneut veröffentlicht wird.",
+  "notification.typoFix.rejected.subject": "Deine Korrektur wurde in „{title}“ nicht übernommen",
+  "notification.typoFix.rejected.body": "Die Autorin oder der Autor hat deine Korrektur gelesen und den Text unverändert gelassen: {change}",
+  "notifications.workflow.typoFix": "Vorgeschlagene Tippfehler-Korrekturen"
 }

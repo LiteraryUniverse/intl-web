@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} no apareix a Integracions. El revisor ha escrit: {note}",
   "notification.appReview.subject": "Revisió de la teva aplicació {name}",
   "notificationExtra.appReview.open": "Obre la teva aplicació",
-  "notifications.workflow.appReview": "Revisions d'aplicacions"
+  "notifications.workflow.appReview": "Revisions d'aplicacions",
+  "notification.story.newFix.subject": "S'ha suggerit una correcció per a «{contentTitle}»",
+  "notification.story.newFix.body": "{commenterName} ha suggerit una correcció a «{contentTitle}»: {commentText}",
+  "notification.typoFix.applied.subject": "S'ha aplicat la teva correcció a «{title}»",
+  "notification.typoFix.applied.body": "L'autor o l'autora ha fet servir la teva correcció: {change}. Els lectors ho veuran quan el capítol es torni a publicar.",
+  "notification.typoFix.rejected.subject": "La teva correcció no s'ha fet servir a «{title}»",
+  "notification.typoFix.rejected.body": "L'autor o l'autora ha llegit la teva correcció i ha deixat el text tal com era: {change}",
+  "notifications.workflow.typoFix": "Correccions de faltes suggerides"
 }

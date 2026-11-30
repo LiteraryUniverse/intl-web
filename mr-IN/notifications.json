@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} इंटिग्रेशनमध्ये सूचीबद्ध नाही. परीक्षकांनी लिहिले: {note}",
   "notification.appReview.subject": "तुमच्या ॲप {name} चे परीक्षण",
   "notificationExtra.appReview.open": "तुमचे ॲप उघडा",
-  "notifications.workflow.appReview": "ॲप परीक्षणे"
+  "notifications.workflow.appReview": "ॲप परीक्षणे",
+  "notification.story.newFix.subject": "“{contentTitle}” साठी दुरुस्ती सुचवली",
+  "notification.story.newFix.body": "{commenterName} यांनी “{contentTitle}” मध्ये दुरुस्ती सुचवली: {commentText}",
+  "notification.typoFix.applied.subject": "“{title}” मध्ये तुमची दुरुस्ती लागू केली",
+  "notification.typoFix.applied.body": "लेखकाने तुमची दुरुस्ती वापरली: {change}. प्रकरण पुन्हा प्रकाशित झाल्यावर वाचकांना ते दिसेल.",
+  "notification.typoFix.rejected.subject": "“{title}” मध्ये तुमची दुरुस्ती वापरली गेली नाही",
+  "notification.typoFix.rejected.body": "लेखकाने तुमची दुरुस्ती वाचली आणि मजकूर होता तसाच ठेवला: {change}",
+  "notifications.workflow.typoFix": "सुचवलेल्या टायपो दुरुस्त्या"
 }

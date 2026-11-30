@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Grąžinti į Automatiškai",
   "workshop.ai.context.added": "Skyriai ir dokumentai, kuriems nustatėte Visas tekstas, prie kiekvieno pranešimo prideda apie {count, plural, one {# žodį} few {# žodžius} many {# žodžio} other {# žodžių}}.",
   "workshop.ai.context.error": "Nepavyko įrašyti konteksto. Bandykite dar kartą.",
-  "workshop.ai.context.plan": "Su Pasakotojo planu galite pasirinkti, kuriuos skyrius, enciklopedijos įrašus ir dokumentus skaito asistentas."
+  "workshop.ai.context.plan": "Su Pasakotojo planu galite pasirinkti, kuriuos skyrius, enciklopedijos įrašus ir dokumentus skaito asistentas.",
+  "workshop.feedback.title": "Skaitytojų atsiliepimai",
+  "workshop.feedback.preference": "Kokio atsako tikitės?",
+  "workshop.feedback.unset": "Nenustatyta",
+  "workshop.feedback.unset.help": "Skaitytojai nemato pastabos apie atsiliepimus.",
+  "workshop.feedback.sharing": "Tik dalijuosi",
+  "workshop.feedback.sharing.help": "Norite, kad istorija būtų skaitoma. Skaitytojai vis tiek gali komentuoti.",
+  "workshop.feedback.impressions": "Įspūdžiai laukiami",
+  "workshop.feedback.impressions.help": "Norite sužinoti, kaip buvo skaityti istoriją.",
+  "workshop.feedback.critique": "Išsami kritika laukiama",
+  "workshop.feedback.critique.help": "Norite sužinoti, kas veikia, kas ne ir kodėl.",
+  "workshop.feedback.typos": "Leisti skaitytojams siūlyti rašybos klaidų taisymus",
+  "workshop.feedback.typos.help": "Skaitytojai gali nurodyti sakinį paskelbtame skyriuje ir atsiųsti pataisytą variantą. Kiekvieną pasiūlymą pritaikote arba atmetate skyrių redaktoriuje, šalia komentarų.",
+  "workshop.feedback.typos.commentsOff": "Šios istorijos komentarai išjungti, todėl skaitytojai negali siūlyti taisymų."
 }

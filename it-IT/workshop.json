@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Reimposta su Automatico",
   "workshop.ai.context.added": "I capitoli e i documenti impostati su Per intero aggiungono circa {count, plural, one {# parola} many {# di parole} other {# parole}} a ogni messaggio.",
   "workshop.ai.context.error": "Non è stato possibile salvare il contesto. Riprova.",
-  "workshop.ai.context.plan": "Con il piano Narratore scegli quali capitoli, voci dell'enciclopedia e documenti legge l'assistente."
+  "workshop.ai.context.plan": "Con il piano Narratore scegli quali capitoli, voci dell'enciclopedia e documenti legge l'assistente.",
+  "workshop.feedback.title": "Riscontri dei lettori",
+  "workshop.feedback.preference": "Che tipo di risposta speri di ricevere?",
+  "workshop.feedback.unset": "Non impostato",
+  "workshop.feedback.unset.help": "I lettori non vedono alcuna nota sui riscontri.",
+  "workshop.feedback.sharing": "Solo condivisione",
+  "workshop.feedback.sharing.help": "Vuoi che la storia venga letta. I lettori possono comunque commentare.",
+  "workshop.feedback.impressions": "Impressioni gradite",
+  "workshop.feedback.impressions.help": "Vuoi sapere come è stato leggere la storia.",
+  "workshop.feedback.critique": "Critiche dettagliate gradite",
+  "workshop.feedback.critique.help": "Vuoi sapere cosa funziona, cosa no e perché.",
+  "workshop.feedback.typos": "Consenti ai lettori di suggerire correzioni di refusi",
+  "workshop.feedback.typos.help": "I lettori possono indicare una frase di un capitolo pubblicato e inviarti una versione corretta. Applichi o rifiuti ogni suggerimento nell'editor dei capitoli, accanto ai commenti.",
+  "workshop.feedback.typos.commentsOff": "I commenti sono disattivati per questa storia, quindi i lettori non possono suggerire correzioni."
 }

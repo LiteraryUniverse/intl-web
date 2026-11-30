@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "\"स्वतः\" पर रीसेट करू",
   "workshop.ai.context.added": "जे अध्याय आ दस्तावेज अहाँ \"पूरा\" पर सेट कयने छी, से हर संदेशमे लगभग {count, plural, one {# शब्द} other {# शब्द}} जोड़ैत अछि।",
   "workshop.ai.context.error": "संदर्भ सहेजल नहि जा सकल। फेर प्रयास करू।",
-  "workshop.ai.context.plan": "कथाकार प्लानक संग अहाँ चुनैत छी जे सहायक कोन अध्याय, विश्वकोशक प्रविष्टि आ दस्तावेज पढ़त।"
+  "workshop.ai.context.plan": "कथाकार प्लानक संग अहाँ चुनैत छी जे सहायक कोन अध्याय, विश्वकोशक प्रविष्टि आ दस्तावेज पढ़त।",
+  "workshop.feedback.title": "Feedback from readers",
+  "workshop.feedback.preference": "What response are you hoping for?",
+  "workshop.feedback.unset": "Not set",
+  "workshop.feedback.unset.help": "Readers see no note about feedback.",
+  "workshop.feedback.sharing": "Just sharing",
+  "workshop.feedback.sharing.help": "You want the story read. Readers can still comment.",
+  "workshop.feedback.impressions": "Impressions welcome",
+  "workshop.feedback.impressions.help": "You want to hear how the story felt to read.",
+  "workshop.feedback.critique": "Detailed critique welcome",
+  "workshop.feedback.critique.help": "You want to know what works, what doesn't, and why.",
+  "workshop.feedback.typos": "Let readers suggest typo fixes",
+  "workshop.feedback.typos.help": "Readers can point at a sentence in a published chapter and send you a corrected version. You apply or reject each one in the chapter editor, next to the comments.",
+  "workshop.feedback.typos.commentsOff": "Comments are turned off for this story, so readers can't suggest fixes."
 }

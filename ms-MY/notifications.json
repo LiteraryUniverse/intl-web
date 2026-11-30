@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} tidak disenaraikan dalam Integrasi. Penyemak menulis: {note}",
   "notification.appReview.subject": "Semakan aplikasi anda {name}",
   "notificationExtra.appReview.open": "Buka aplikasi anda",
-  "notifications.workflow.appReview": "Semakan aplikasi"
+  "notifications.workflow.appReview": "Semakan aplikasi",
+  "notification.story.newFix.subject": "Pembetulan dicadangkan untuk “{contentTitle}”",
+  "notification.story.newFix.body": "{commenterName} mencadangkan pembetulan dalam “{contentTitle}”: {commentText}",
+  "notification.typoFix.applied.subject": "Pembetulan anda diterapkan dalam “{title}”",
+  "notification.typoFix.applied.body": "Penulis menggunakan pembetulan anda: {change}. Pembaca akan melihatnya apabila bab ini diterbitkan semula.",
+  "notification.typoFix.rejected.subject": "Pembetulan anda tidak digunakan dalam “{title}”",
+  "notification.typoFix.rejected.body": "Penulis telah membaca pembetulan anda dan mengekalkan teks seperti asal: {change}",
+  "notifications.workflow.typoFix": "Pembetulan salah taip yang dicadangkan"
 }

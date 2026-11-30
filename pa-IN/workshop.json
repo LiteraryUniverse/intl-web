@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "ਆਟੋ ਉੱਤੇ ਰੀਸੈੱਟ ਕਰੋ",
   "workshop.ai.context.added": "ਜਿਹੜੇ ਅਧਿਆਇ ਅਤੇ ਦਸਤਾਵੇਜ਼ ਤੁਸੀਂ ਪੂਰਾ ਉੱਤੇ ਸੈੱਟ ਕੀਤੇ ਹਨ, ਉਹ ਹਰ ਸੁਨੇਹੇ ਵਿੱਚ ਲਗਭਗ {count, plural, one {# ਸ਼ਬਦ} other {# ਸ਼ਬਦ}} ਜੋੜਦੇ ਹਨ।",
   "workshop.ai.context.error": "ਸੰਦਰਭ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
-  "workshop.ai.context.plan": "Storyteller ਮੈਂਬਰਸ਼ਿਪ ਨਾਲ ਤੁਸੀਂ ਚੁਣਦੇ ਹੋ ਕਿ ਸਹਾਇਕ ਕਿਹੜੇ ਅਧਿਆਇ, ਵਿਸ਼ਵਕੋਸ਼ ਇੰਦਰਾਜ਼ ਅਤੇ ਦਸਤਾਵੇਜ਼ ਪੜ੍ਹਦਾ ਹੈ।"
+  "workshop.ai.context.plan": "Storyteller ਮੈਂਬਰਸ਼ਿਪ ਨਾਲ ਤੁਸੀਂ ਚੁਣਦੇ ਹੋ ਕਿ ਸਹਾਇਕ ਕਿਹੜੇ ਅਧਿਆਇ, ਵਿਸ਼ਵਕੋਸ਼ ਇੰਦਰਾਜ਼ ਅਤੇ ਦਸਤਾਵੇਜ਼ ਪੜ੍ਹਦਾ ਹੈ।",
+  "workshop.feedback.title": "ਪਾਠਕਾਂ ਦੀ ਪ੍ਰਤੀਕਿਰਿਆ",
+  "workshop.feedback.preference": "ਤੁਸੀਂ ਕਿਸ ਤਰ੍ਹਾਂ ਦੀ ਪ੍ਰਤੀਕਿਰਿਆ ਚਾਹੁੰਦੇ ਹੋ?",
+  "workshop.feedback.unset": "ਤੈਅ ਨਹੀਂ",
+  "workshop.feedback.unset.help": "ਪਾਠਕਾਂ ਨੂੰ ਪ੍ਰਤੀਕਿਰਿਆ ਬਾਰੇ ਕੋਈ ਨੋਟ ਨਹੀਂ ਦਿਸਦਾ।",
+  "workshop.feedback.sharing": "ਸਿਰਫ਼ ਸਾਂਝਾ ਕਰਨਾ",
+  "workshop.feedback.sharing.help": "ਤੁਸੀਂ ਚਾਹੁੰਦੇ ਹੋ ਕਿ ਕਹਾਣੀ ਪੜ੍ਹੀ ਜਾਵੇ। ਪਾਠਕ ਫਿਰ ਵੀ ਟਿੱਪਣੀ ਕਰ ਸਕਦੇ ਹਨ।",
+  "workshop.feedback.impressions": "ਪ੍ਰਭਾਵ ਦਾ ਸਵਾਗਤ ਹੈ",
+  "workshop.feedback.impressions.help": "ਤੁਸੀਂ ਜਾਣਨਾ ਚਾਹੁੰਦੇ ਹੋ ਕਿ ਕਹਾਣੀ ਪੜ੍ਹਦਿਆਂ ਕਿਹੋ ਜਿਹਾ ਲੱਗਿਆ।",
+  "workshop.feedback.critique": "ਵਿਸਤ੍ਰਿਤ ਆਲੋਚਨਾ ਦਾ ਸਵਾਗਤ ਹੈ",
+  "workshop.feedback.critique.help": "ਤੁਸੀਂ ਜਾਣਨਾ ਚਾਹੁੰਦੇ ਹੋ ਕਿ ਕੀ ਚੰਗਾ ਹੈ, ਕੀ ਨਹੀਂ, ਅਤੇ ਕਿਉਂ।",
+  "workshop.feedback.typos": "ਪਾਠਕਾਂ ਨੂੰ ਗਲਤੀਆਂ ਦੇ ਸੁਧਾਰ ਸੁਝਾਉਣ ਦਿਓ",
+  "workshop.feedback.typos.help": "ਪਾਠਕ ਪ੍ਰਕਾਸ਼ਿਤ ਅਧਿਆਇ ਦੇ ਕਿਸੇ ਵਾਕ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰ ਕੇ ਤੁਹਾਨੂੰ ਸੁਧਰਿਆ ਰੂਪ ਭੇਜ ਸਕਦੇ ਹਨ। ਹਰ ਸੁਝਾਅ ਨੂੰ ਤੁਸੀਂ ਅਧਿਆਇ ਸੰਪਾਦਕ ਵਿੱਚ, ਟਿੱਪਣੀਆਂ ਦੇ ਕੋਲ, ਲਾਗੂ ਜਾਂ ਰੱਦ ਕਰਦੇ ਹੋ।",
+  "workshop.feedback.typos.commentsOff": "ਇਸ ਕਹਾਣੀ ਲਈ ਟਿੱਪਣੀਆਂ ਬੰਦ ਹਨ, ਇਸ ਲਈ ਪਾਠਕ ਸੁਧਾਰ ਨਹੀਂ ਸੁਝਾ ਸਕਦੇ।"
 }

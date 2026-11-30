@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} ഇന്റഗ്രേഷനുകളിൽ ലിസ്റ്റ് ചെയ്തിട്ടില്ല. റിവ്യൂവർ എഴുതിയത്: {note}",
   "notification.appReview.subject": "നിങ്ങളുടെ ആപ്പ് {name}-ന്റെ റിവ്യൂ",
   "notificationExtra.appReview.open": "നിങ്ങളുടെ ആപ്പ് തുറക്കുക",
-  "notifications.workflow.appReview": "ആപ്പ് റിവ്യൂകൾ"
+  "notifications.workflow.appReview": "ആപ്പ് റിവ്യൂകൾ",
+  "notification.story.newFix.subject": "“{contentTitle}” എന്നതിന് ഒരു തിരുത്ത് നിർദ്ദേശിച്ചു",
+  "notification.story.newFix.body": "{commenterName} “{contentTitle}” എന്നതിൽ ഒരു തിരുത്ത് നിർദ്ദേശിച്ചു: {commentText}",
+  "notification.typoFix.applied.subject": "“{title}” എന്നതിൽ നിങ്ങളുടെ തിരുത്ത് പ്രയോഗിച്ചു",
+  "notification.typoFix.applied.body": "രചയിതാവ് നിങ്ങളുടെ തിരുത്ത് ഉപയോഗിച്ചു: {change}. അധ്യായം വീണ്ടും പ്രസിദ്ധീകരിക്കുമ്പോൾ വായനക്കാർ അത് കാണും.",
+  "notification.typoFix.rejected.subject": "“{title}” എന്നതിൽ നിങ്ങളുടെ തിരുത്ത് ഉപയോഗിച്ചില്ല",
+  "notification.typoFix.rejected.body": "രചയിതാവ് നിങ്ങളുടെ തിരുത്ത് വായിച്ചു, വാചകം മാറ്റമില്ലാതെ നിലനിർത്തി: {change}",
+  "notifications.workflow.typoFix": "നിർദ്ദേശിച്ച അക്ഷരത്തെറ്റ് തിരുത്തലുകൾ"
 }

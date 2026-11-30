@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} vises ikke under Integrationer. Anmelderen skrev: {note}",
   "notification.appReview.subject": "Gennemgang af din app {name}",
   "notificationExtra.appReview.open": "Åbn din app",
-  "notifications.workflow.appReview": "Appgennemgange"
+  "notifications.workflow.appReview": "Appgennemgange",
+  "notification.story.newFix.subject": "En rettelse er foreslået til «{contentTitle}»",
+  "notification.story.newFix.body": "{commenterName} foreslog en rettelse i «{contentTitle}»: {commentText}",
+  "notification.typoFix.applied.subject": "Din rettelse blev anvendt i «{title}»",
+  "notification.typoFix.applied.body": "Forfatteren brugte din rettelse: {change}. Læserne ser den, når kapitlet udgives igen.",
+  "notification.typoFix.rejected.subject": "Din rettelse blev ikke brugt i «{title}»",
+  "notification.typoFix.rejected.body": "Forfatteren læste din rettelse og lod teksten stå, som den var: {change}",
+  "notifications.workflow.typoFix": "Foreslåede rettelser af slåfejl"
 }

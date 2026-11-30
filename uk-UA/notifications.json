@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} немає в розділі «Інтеграції». Коментар рецензента: {note}",
   "notification.appReview.subject": "Перевірка вашого застосунку {name}",
   "notificationExtra.appReview.open": "Відкрити застосунок",
-  "notifications.workflow.appReview": "Перевірка застосунків"
+  "notifications.workflow.appReview": "Перевірка застосунків",
+  "notification.story.newFix.subject": "Запропоновано виправлення в «{contentTitle}»",
+  "notification.story.newFix.body": "{commenterName} запропонував(-ла) виправлення в «{contentTitle}»: {commentText}",
+  "notification.typoFix.applied.subject": "Ваше виправлення застосовано в «{title}»",
+  "notification.typoFix.applied.body": "Автор скористався вашим виправленням: {change}. Читачі побачать його після повторної публікації розділу.",
+  "notification.typoFix.rejected.subject": "Ваше виправлення не використано в «{title}»",
+  "notification.typoFix.rejected.body": "Автор прочитав ваше виправлення й залишив текст як був: {change}",
+  "notifications.workflow.typoFix": "Запропоновані виправлення помилок"
 }

@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name}は連携に掲載されていません。審査担当者のコメント：{note}",
   "notification.appReview.subject": "アプリ「{name}」の審査結果",
   "notificationExtra.appReview.open": "アプリを開く",
-  "notifications.workflow.appReview": "アプリの審査"
+  "notifications.workflow.appReview": "アプリの審査",
+  "notification.story.newFix.subject": "「{contentTitle}」に修正が提案されました",
+  "notification.story.newFix.body": "{commenterName}さんが「{contentTitle}」に修正を提案しました: {commentText}",
+  "notification.typoFix.applied.subject": "「{title}」であなたの修正が適用されました",
+  "notification.typoFix.applied.body": "作者があなたの修正を採用しました: {change}。章が再公開されると読者に反映されます。",
+  "notification.typoFix.rejected.subject": "「{title}」であなたの修正は採用されませんでした",
+  "notification.typoFix.rejected.body": "作者はあなたの修正を読み、本文はそのままにしました: {change}",
+  "notifications.workflow.typoFix": "誤字の修正提案"
 }

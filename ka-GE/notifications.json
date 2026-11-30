@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} ინტეგრაციებში განთავსებული არ არის. განმხილველმა დაწერა: {note}",
   "notification.appReview.subject": "თქვენი აპის {name} განხილვა",
   "notificationExtra.appReview.open": "გახსენით თქვენი აპი",
-  "notifications.workflow.appReview": "აპების განხილვები"
+  "notifications.workflow.appReview": "აპების განხილვები",
+  "notification.story.newFix.subject": "შესწორება შემოთავაზებულია ისტორიისთვის „{contentTitle}“",
+  "notification.story.newFix.body": "{commenterName}-მა შესწორება შესთავაზა ისტორიაში „{contentTitle}“: {commentText}",
+  "notification.typoFix.applied.subject": "თქვენი შესწორება გამოყენებულია ისტორიაში „{title}“",
+  "notification.typoFix.applied.body": "ავტორმა თქვენი შესწორება გამოიყენა: {change}. მკითხველები ამას დაინახავენ, როცა თავი ხელახლა გამოქვეყნდება.",
+  "notification.typoFix.rejected.subject": "თქვენი შესწორება არ გამოიყენეს ისტორიაში „{title}“",
+  "notification.typoFix.rejected.body": "ავტორმა თქვენი შესწორება გაეცნო და ტექსტი უცვლელი დატოვა: {change}",
+  "notifications.workflow.typoFix": "შემოთავაზებული შესწორებები"
 }

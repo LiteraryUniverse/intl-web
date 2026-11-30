@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "स्वतःमा रिसेट गर्नुहोस्",
   "workshop.ai.context.added": "तपाईंले पूरैमा राख्नुभएका अध्याय र कागजातहरूले हरेक सन्देशमा लगभग {count, plural, one {# शब्द} other {# शब्द}} थप्छन्।",
   "workshop.ai.context.error": "सन्दर्भ सुरक्षित गर्न सकिएन। फेरि प्रयास गर्नुहोस्।",
-  "workshop.ai.context.plan": "Storyteller सदस्यतासँग सहायकले कुन अध्याय, विश्वकोशका प्रविष्टि र कागजातहरू पढ्छ भनेर तपाईं छान्नुहुन्छ।"
+  "workshop.ai.context.plan": "Storyteller सदस्यतासँग सहायकले कुन अध्याय, विश्वकोशका प्रविष्टि र कागजातहरू पढ्छ भनेर तपाईं छान्नुहुन्छ।",
+  "workshop.feedback.title": "पाठकहरूको प्रतिक्रिया",
+  "workshop.feedback.preference": "तपाईं कस्तो प्रतिक्रियाको आशा गर्नुहुन्छ?",
+  "workshop.feedback.unset": "सेट गरिएको छैन",
+  "workshop.feedback.unset.help": "पाठकहरूले प्रतिक्रियाबारे कुनै टिप्पणी देख्दैनन्।",
+  "workshop.feedback.sharing": "साझा मात्र गर्दै",
+  "workshop.feedback.sharing.help": "तपाईं कथा पढियोस् भन्ने चाहनुहुन्छ। पाठकहरूले अझै टिप्पणी गर्न सक्छन्।",
+  "workshop.feedback.impressions": "अनुभूति स्वागतयोग्य",
+  "workshop.feedback.impressions.help": "कथा पढ्दा कस्तो लाग्यो भनी तपाईं सुन्न चाहनुहुन्छ।",
+  "workshop.feedback.critique": "विस्तृत समालोचना स्वागतयोग्य",
+  "workshop.feedback.critique.help": "के राम्रो छ, के छैन र किन, तपाईं जान्न चाहनुहुन्छ।",
+  "workshop.feedback.typos": "पाठकहरूलाई टाइपो सुधार सुझाउन दिनुहोस्",
+  "workshop.feedback.typos.help": "पाठकहरूले प्रकाशित अध्यायको कुनै वाक्य औँल्याएर सच्याइएको रूप पठाउन सक्छन्। तपाईंले हरेक सुझाव अध्याय सम्पादकमा, टिप्पणीहरूको छेउमा, लागू वा अस्वीकार गर्नुहुन्छ।",
+  "workshop.feedback.typos.commentsOff": "यो कथामा टिप्पणी बन्द छ, त्यसैले पाठकहरूले सुधार सुझाउन सक्दैनन्।"
 }

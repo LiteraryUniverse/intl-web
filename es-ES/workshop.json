@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Restablecer a Automático",
   "workshop.ai.context.added": "Los capítulos y documentos que ha puesto en Completo añaden aproximadamente {count, plural, one {# palabra} many {# de palabras} other {# palabras}} a cada mensaje.",
   "workshop.ai.context.error": "No se ha podido guardar el contexto. Inténtelo de nuevo.",
-  "workshop.ai.context.plan": "Con la membresía Cuentacuentos puede elegir qué capítulos, entradas de la enciclopedia y documentos lee el asistente."
+  "workshop.ai.context.plan": "Con la membresía Cuentacuentos puede elegir qué capítulos, entradas de la enciclopedia y documentos lee el asistente.",
+  "workshop.feedback.title": "Comentarios de los lectores",
+  "workshop.feedback.preference": "¿Qué respuesta esperas?",
+  "workshop.feedback.unset": "Sin definir",
+  "workshop.feedback.unset.help": "Los lectores no ven ninguna nota sobre los comentarios.",
+  "workshop.feedback.sharing": "Solo compartir",
+  "workshop.feedback.sharing.help": "Quieres que la historia se lea. Los lectores aún pueden comentar.",
+  "workshop.feedback.impressions": "Se agradecen las impresiones",
+  "workshop.feedback.impressions.help": "Quieres saber cómo se sintió leer la historia.",
+  "workshop.feedback.critique": "Se agradece la crítica detallada",
+  "workshop.feedback.critique.help": "Quieres saber qué funciona, qué no y por qué.",
+  "workshop.feedback.typos": "Permitir que los lectores sugieran correcciones de erratas",
+  "workshop.feedback.typos.help": "Los lectores pueden señalar una frase de un capítulo publicado y enviarte una versión corregida. Tú aplicas o rechazas cada una en el editor de capítulos, junto a los comentarios.",
+  "workshop.feedback.typos.commentsOff": "Los comentarios están desactivados para esta historia, así que los lectores no pueden sugerir correcciones."
 }

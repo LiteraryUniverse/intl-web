@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} એકીકરણોમાં સૂચિબદ્ધ નથી. સમીક્ષકે લખ્યું: {note}",
   "notification.appReview.subject": "તમારી એપ {name}ની સમીક્ષા",
   "notificationExtra.appReview.open": "તમારી એપ ખોલો",
-  "notifications.workflow.appReview": "એપ સમીક્ષાઓ"
+  "notifications.workflow.appReview": "એપ સમીક્ષાઓ",
+  "notification.story.newFix.subject": "«{contentTitle}» માટે સુધારો સૂચવાયો",
+  "notification.story.newFix.body": "{commenterName} એ «{contentTitle}» માં સુધારો સૂચવ્યો: {commentText}",
+  "notification.typoFix.applied.subject": "«{title}» માં તમારો સુધારો લાગુ કરાયો",
+  "notification.typoFix.applied.body": "લેખકે તમારા સુધારાનો ઉપયોગ કર્યો: {change}. પ્રકરણ ફરીથી પ્રકાશિત થશે ત્યારે વાચકો તે જોશે.",
+  "notification.typoFix.rejected.subject": "«{title}» માં તમારા સુધારાનો ઉપયોગ થયો નથી",
+  "notification.typoFix.rejected.body": "લેખકે તમારો સુધારો વાંચ્યો અને લખાણ જેમ હતું તેમ રહેવા દીધું: {change}",
+  "notifications.workflow.typoFix": "સૂચવેલા જોડણી સુધારા"
 }

@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name}은(는) 연동에 등록되지 않았습니다. 검토자 의견: {note}",
   "notification.appReview.subject": "앱 {name} 검토 결과",
   "notificationExtra.appReview.open": "앱 열기",
-  "notifications.workflow.appReview": "앱 검토"
+  "notifications.workflow.appReview": "앱 검토",
+  "notification.story.newFix.subject": "“{contentTitle}”에 수정이 제안되었습니다",
+  "notification.story.newFix.body": "{commenterName} 님이 “{contentTitle}”에 수정을 제안했습니다: {commentText}",
+  "notification.typoFix.applied.subject": "“{title}”에 내 수정이 반영되었습니다",
+  "notification.typoFix.applied.body": "작가가 내 수정을 반영했습니다: {change}. 챕터가 다시 게시되면 독자에게 보입니다.",
+  "notification.typoFix.rejected.subject": "“{title}”에 내 수정이 반영되지 않았습니다",
+  "notification.typoFix.rejected.body": "작가가 내 수정을 읽어 보고 본문을 그대로 두었습니다: {change}",
+  "notifications.workflow.typoFix": "제안된 오타 수정"
 }

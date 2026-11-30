@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} visas inte under Integrationer. Granskaren skrev: {note}",
   "notification.appReview.subject": "Granskning av din app {name}",
   "notificationExtra.appReview.open": "Öppna din app",
-  "notifications.workflow.appReview": "Appgranskningar"
+  "notifications.workflow.appReview": "Appgranskningar",
+  "notification.story.newFix.subject": "En rättning föreslogs för ”{contentTitle}”",
+  "notification.story.newFix.body": "{commenterName} föreslog en rättning i ”{contentTitle}”: {commentText}",
+  "notification.typoFix.applied.subject": "Din rättning infördes i ”{title}”",
+  "notification.typoFix.applied.body": "Författaren använde din rättning: {change}. Läsarna ser den när kapitlet publiceras igen.",
+  "notification.typoFix.rejected.subject": "Din rättning användes inte i ”{title}”",
+  "notification.typoFix.rejected.body": "Författaren läste din rättning och behöll texten som den var: {change}",
+  "notifications.workflow.typoFix": "Föreslagna rättelser av skrivfel"
 }

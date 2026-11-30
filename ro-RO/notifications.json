@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} nu apare în Integrări. Evaluatorul a scris: {note}",
   "notification.appReview.subject": "Evaluarea aplicației tale {name}",
   "notificationExtra.appReview.open": "Deschide aplicația ta",
-  "notifications.workflow.appReview": "Evaluări de aplicații"
+  "notifications.workflow.appReview": "Evaluări de aplicații",
+  "notification.story.newFix.subject": "O corectură sugerată pentru „{contentTitle}”",
+  "notification.story.newFix.body": "{commenterName} a sugerat o corectură în „{contentTitle}”: {commentText}",
+  "notification.typoFix.applied.subject": "Corectura ta a fost aplicată în „{title}”",
+  "notification.typoFix.applied.body": "Autorul a folosit corectura ta: {change}. Cititorii o văd după ce capitolul este publicat din nou.",
+  "notification.typoFix.rejected.subject": "Corectura ta nu a fost folosită în „{title}”",
+  "notification.typoFix.rejected.body": "Autorul ți-a citit corectura și a păstrat textul neschimbat: {change}",
+  "notifications.workflow.typoFix": "Corecturi sugerate pentru greșeli"
 }

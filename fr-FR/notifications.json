@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} ne figure pas dans Intégrations. Commentaire de l'examinateur : {note}",
   "notification.appReview.subject": "Examen de votre application {name}",
   "notificationExtra.appReview.open": "Ouvrir votre application",
-  "notifications.workflow.appReview": "Examens d'applications"
+  "notifications.workflow.appReview": "Examens d'applications",
+  "notification.story.newFix.subject": "Correction suggérée pour « {contentTitle} »",
+  "notification.story.newFix.body": "{commenterName} a suggéré une correction dans « {contentTitle} » : {commentText}",
+  "notification.typoFix.applied.subject": "Votre correction a été appliquée dans « {title} »",
+  "notification.typoFix.applied.body": "L'auteur ou l'autrice a retenu votre correction : {change}. Les lecteurs la verront lors de la prochaine publication du chapitre.",
+  "notification.typoFix.rejected.subject": "Votre correction n'a pas été retenue dans « {title} »",
+  "notification.typoFix.rejected.body": "L'auteur ou l'autrice a lu votre correction et laissé le texte tel quel : {change}",
+  "notifications.workflow.typoFix": "Corrections de coquilles suggérées"
 }

@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "স্বয়ংক্রিয়তে রিসেট করুন",
   "workshop.ai.context.added": "আপনি যে অধ্যায় ও ডকুমেন্টগুলো \"সম্পূর্ণ\" করেছেন, সেগুলো প্রতিটি বার্তায় প্রায় {count, plural, one {#টি শব্দ} other {#টি শব্দ}} যোগ করে।",
   "workshop.ai.context.error": "প্রসঙ্গ সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।",
-  "workshop.ai.context.plan": "গল্পকার প্ল্যানে আপনি বেছে নেন সহকারী কোন অধ্যায়, এনসাইক্লোপিডিয়া এন্ট্রি ও ডকুমেন্ট পড়বে।"
+  "workshop.ai.context.plan": "গল্পকার প্ল্যানে আপনি বেছে নেন সহকারী কোন অধ্যায়, এনসাইক্লোপিডিয়া এন্ট্রি ও ডকুমেন্ট পড়বে।",
+  "workshop.feedback.title": "পাঠকদের মতামত",
+  "workshop.feedback.preference": "আপনি কেমন সাড়া আশা করছেন?",
+  "workshop.feedback.unset": "নির্ধারিত নয়",
+  "workshop.feedback.unset.help": "পাঠকেরা মতামত নিয়ে কোনো নোট দেখতে পাবেন না।",
+  "workshop.feedback.sharing": "শুধু শেয়ার করছি",
+  "workshop.feedback.sharing.help": "আপনি চান গল্পটি পড়া হোক। পাঠকেরা তবুও মন্তব্য করতে পারবেন।",
+  "workshop.feedback.impressions": "অনুভূতি জানালে ভালো",
+  "workshop.feedback.impressions.help": "গল্পটি পড়তে কেমন লেগেছে তা আপনি শুনতে চান।",
+  "workshop.feedback.critique": "বিস্তারিত সমালোচনা স্বাগত",
+  "workshop.feedback.critique.help": "কী ভালো কাজ করছে, কী করছে না এবং কেন, তা আপনি জানতে চান।",
+  "workshop.feedback.typos": "পাঠকদের বানান ভুল সংশোধনের প্রস্তাব দিতে দিন",
+  "workshop.feedback.typos.help": "পাঠকেরা প্রকাশিত অধ্যায়ের কোনো বাক্য চিহ্নিত করে আপনাকে সংশোধিত রূপ পাঠাতে পারবেন। অধ্যায় এডিটরে মন্তব্যের পাশেই আপনি প্রতিটি প্রয়োগ বা প্রত্যাখ্যান করবেন।",
+  "workshop.feedback.typos.commentsOff": "এই গল্পে মন্তব্য বন্ধ আছে, তাই পাঠকেরা সংশোধনের প্রস্তাব দিতে পারবেন না।"
 }

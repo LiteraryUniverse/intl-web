@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Redefinir para Automático",
   "workshop.ai.context.added": "Os capítulos e documentos que você definiu como Na íntegra adicionam cerca de {count, plural, one {# palavra} many {# palavras} other {# palavras}} a cada mensagem.",
   "workshop.ai.context.error": "Não foi possível salvar o contexto. Tente novamente.",
-  "workshop.ai.context.plan": "Com a assinatura Storyteller, você escolhe quais capítulos, verbetes da enciclopédia e documentos o assistente lê."
+  "workshop.ai.context.plan": "Com a assinatura Storyteller, você escolhe quais capítulos, verbetes da enciclopédia e documentos o assistente lê.",
+  "workshop.feedback.title": "Feedback dos leitores",
+  "workshop.feedback.preference": "Que tipo de retorno você espera?",
+  "workshop.feedback.unset": "Não definido",
+  "workshop.feedback.unset.help": "Os leitores não veem nenhum aviso sobre feedback.",
+  "workshop.feedback.sharing": "Só compartilhando",
+  "workshop.feedback.sharing.help": "Você quer que a história seja lida. Os leitores ainda podem comentar.",
+  "workshop.feedback.impressions": "Impressões são bem-vindas",
+  "workshop.feedback.impressions.help": "Você quer saber como foi a experiência de ler a história.",
+  "workshop.feedback.critique": "Críticas detalhadas são bem-vindas",
+  "workshop.feedback.critique.help": "Você quer saber o que funciona, o que não funciona e por quê.",
+  "workshop.feedback.typos": "Deixar os leitores sugerirem correções de erros de digitação",
+  "workshop.feedback.typos.help": "Os leitores podem apontar uma frase de um capítulo publicado e enviar uma versão corrigida. Você aplica ou recusa cada uma no editor de capítulos, ao lado dos comentários.",
+  "workshop.feedback.typos.commentsOff": "Os comentários estão desativados nesta história, então os leitores não podem sugerir correções."
 }

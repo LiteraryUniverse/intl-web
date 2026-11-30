@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Terugzetten naar Automatisch",
   "workshop.ai.context.added": "De hoofdstukken en documenten die je op Volledig hebt gezet, voegen ongeveer {count, plural, one {# woord} other {# woorden}} toe aan elk bericht.",
   "workshop.ai.context.error": "De context kon niet worden opgeslagen. Probeer het opnieuw.",
-  "workshop.ai.context.plan": "Met het Storyteller-abonnement kies je welke hoofdstukken, encyclopedie-items en documenten de assistent leest."
+  "workshop.ai.context.plan": "Met het Storyteller-abonnement kies je welke hoofdstukken, encyclopedie-items en documenten de assistent leest.",
+  "workshop.feedback.title": "Feedback van lezers",
+  "workshop.feedback.preference": "Wat voor reactie hoop je te krijgen?",
+  "workshop.feedback.unset": "Niet ingesteld",
+  "workshop.feedback.unset.help": "Lezers zien geen opmerking over feedback.",
+  "workshop.feedback.sharing": "Alleen delen",
+  "workshop.feedback.sharing.help": "Je wilt dat het verhaal gelezen wordt. Lezers kunnen nog steeds reageren.",
+  "workshop.feedback.impressions": "Indrukken welkom",
+  "workshop.feedback.impressions.help": "Je wilt horen hoe het was om het verhaal te lezen.",
+  "workshop.feedback.critique": "Uitgebreide kritiek welkom",
+  "workshop.feedback.critique.help": "Je wilt weten wat werkt, wat niet en waarom.",
+  "workshop.feedback.typos": "Laat lezers verbeteringen van typfouten voorstellen",
+  "workshop.feedback.typos.help": "Lezers kunnen een zin in een gepubliceerd hoofdstuk aanwijzen en je een verbeterde versie sturen. Je past elk voorstel toe of wijst het af in de hoofdstukeditor, naast de reacties.",
+  "workshop.feedback.typos.commentsOff": "Reacties zijn uitgeschakeld voor dit verhaal, dus lezers kunnen geen verbeteringen voorstellen."
 }

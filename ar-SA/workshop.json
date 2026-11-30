@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "إعادة التعيين إلى تلقائي",
   "workshop.ai.context.added": "الفصول والمستندات التي ضبطتها على \"بالكامل\" تضيف نحو {count, plural, zero {# كلمة} one {كلمة واحدة} two {كلمتين} few {# كلمات} many {# كلمة} other {# كلمة}} إلى كل رسالة.",
   "workshop.ai.context.error": "تعذّر حفظ السياق. حاول مرة أخرى.",
-  "workshop.ai.context.plan": "مع خطة الروائي تختار الفصول وإدخالات الموسوعة والمستندات التي يقرؤها المساعد."
+  "workshop.ai.context.plan": "مع خطة الروائي تختار الفصول وإدخالات الموسوعة والمستندات التي يقرؤها المساعد.",
+  "workshop.feedback.title": "ملاحظات القرّاء",
+  "workshop.feedback.preference": "ما نوع الاستجابة التي تأمل فيها؟",
+  "workshop.feedback.unset": "غير محدد",
+  "workshop.feedback.unset.help": "لا يرى القرّاء أي ملاحظة بشأن التعليقات.",
+  "workshop.feedback.sharing": "مشاركة فقط",
+  "workshop.feedback.sharing.help": "تريد أن تُقرأ القصة. يمكن للقرّاء التعليق مع ذلك.",
+  "workshop.feedback.impressions": "الانطباعات مرحّب بها",
+  "workshop.feedback.impressions.help": "تريد أن تسمع كيف كان شعور القرّاء أثناء قراءة القصة.",
+  "workshop.feedback.critique": "النقد المفصّل مرحّب به",
+  "workshop.feedback.critique.help": "تريد أن تعرف ما ينجح وما لا ينجح ولماذا.",
+  "workshop.feedback.typos": "السماح للقرّاء باقتراح تصحيح الأخطاء الإملائية",
+  "workshop.feedback.typos.help": "يمكن للقرّاء الإشارة إلى جملة في فصل منشور وإرسال نسخة مصحّحة إليك. تطبّق كل اقتراح أو ترفضه في محرر الفصول، بجانب التعليقات.",
+  "workshop.feedback.typos.commentsOff": "التعليقات معطّلة لهذه القصة، لذا لا يمكن للقرّاء اقتراح تصحيحات."
 }

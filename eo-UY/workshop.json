@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Restarigi al Aŭtomate",
   "workshop.ai.context.added": "La ĉapitroj kaj dokumentoj, kiujn vi agordis al Plene, aldonas ĉirkaŭ {count, plural, one {# vorton} other {# vortojn}} al ĉiu mesaĝo.",
   "workshop.ai.context.error": "Ne eblis konservi la kuntekston. Bonvolu reprovi.",
-  "workshop.ai.context.plan": "Kun la membreco Rakontanto vi elektas, kiujn ĉapitrojn, enciklopediajn erojn kaj dokumentojn la asistanto legas."
+  "workshop.ai.context.plan": "Kun la membreco Rakontanto vi elektas, kiujn ĉapitrojn, enciklopediajn erojn kaj dokumentojn la asistanto legas.",
+  "workshop.feedback.title": "Komentoj de legantoj",
+  "workshop.feedback.preference": "Kian reagon vi esperas?",
+  "workshop.feedback.unset": "Ne difinita",
+  "workshop.feedback.unset.help": "Legantoj ne vidas noton pri komentoj.",
+  "workshop.feedback.sharing": "Nur dividi",
+  "workshop.feedback.sharing.help": "Vi volas, ke la rakonto estu legata. Legantoj ankoraŭ povas komenti.",
+  "workshop.feedback.impressions": "Impresoj bonvenaj",
+  "workshop.feedback.impressions.help": "Vi volas aŭdi, kiel la rakonto sentiĝis dum legado.",
+  "workshop.feedback.critique": "Detala kritiko bonvena",
+  "workshop.feedback.critique.help": "Vi volas scii, kio funkcias, kio ne, kaj kial.",
+  "workshop.feedback.typos": "Lasi legantojn proponi korektojn de tajperaroj",
+  "workshop.feedback.typos.help": "Legantoj povas montri frazon en publikigita ĉapitro kaj sendi al vi korektitan version. Vi aplikas aŭ malakceptas ĉiun en la ĉapitra redaktilo, apud la komentoj.",
+  "workshop.feedback.typos.commentsOff": "Komentoj estas malŝaltitaj por ĉi tiu rakonto, do legantoj ne povas proponi korektojn."
 }

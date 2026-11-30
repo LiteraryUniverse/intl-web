@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "ઑટો પર રીસેટ કરો",
   "workshop.ai.context.added": "તમે સંપૂર્ણ પર સેટ કરેલા અધ્યાયો અને દસ્તાવેજો દરેક સંદેશમાં આશરે {count, plural, one {# શબ્દ} other {# શબ્દો}} ઉમેરે છે.",
   "workshop.ai.context.error": "સંદર્ભ સાચવી શકાયો નથી. ફરી પ્રયાસ કરો.",
-  "workshop.ai.context.plan": "વાર્તાકાર સભ્યપદ સાથે તમે પસંદ કરો છો કે સહાયક કયા અધ્યાયો, મહાકોશની એન્ટ્રીઓ અને દસ્તાવેજો વાંચે."
+  "workshop.ai.context.plan": "વાર્તાકાર સભ્યપદ સાથે તમે પસંદ કરો છો કે સહાયક કયા અધ્યાયો, મહાકોશની એન્ટ્રીઓ અને દસ્તાવેજો વાંચે.",
+  "workshop.feedback.title": "વાચકો તરફથી પ્રતિભાવ",
+  "workshop.feedback.preference": "તમે કેવા પ્રતિભાવની આશા રાખો છો?",
+  "workshop.feedback.unset": "સેટ કર્યું નથી",
+  "workshop.feedback.unset.help": "વાચકોને પ્રતિભાવ વિશે કોઈ નોંધ દેખાતી નથી.",
+  "workshop.feedback.sharing": "ફક્ત વહેંચી રહ્યો છું",
+  "workshop.feedback.sharing.help": "તમે ઇચ્છો છો કે વાર્તા વંચાય. વાચકો હજી પણ ટિપ્પણી કરી શકે છે.",
+  "workshop.feedback.impressions": "અભિપ્રાયોનું સ્વાગત છે",
+  "workshop.feedback.impressions.help": "વાર્તા વાંચવાનો અનુભવ કેવો રહ્યો તે તમે સાંભળવા ઇચ્છો છો.",
+  "workshop.feedback.critique": "વિગતવાર ટીકાનું સ્વાગત છે",
+  "workshop.feedback.critique.help": "શું સારું કામ કરે છે, શું નથી કરતું અને શા માટે, તે તમે જાણવા ઇચ્છો છો.",
+  "workshop.feedback.typos": "વાચકોને જોડણીની ભૂલના સુધારા સૂચવવા દો",
+  "workshop.feedback.typos.help": "વાચકો પ્રકાશિત પ્રકરણના કોઈ વાક્ય તરફ નિર્દેશ કરીને તમને સુધારેલી આવૃત્તિ મોકલી શકે છે. તમે દરેકને પ્રકરણ એડિટરમાં, ટિપ્પણીઓની બાજુમાં, લાગુ કરો છો અથવા નામંજૂર કરો છો.",
+  "workshop.feedback.typos.commentsOff": "આ વાર્તા માટે ટિપ્પણીઓ બંધ છે, તેથી વાચકો સુધારા સૂચવી શકતા નથી."
 }

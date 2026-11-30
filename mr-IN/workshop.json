@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "स्वयंचलित वर रीसेट करा",
   "workshop.ai.context.added": "तुम्ही संपूर्ण वर सेट केलेले अध्याय आणि दस्तऐवज प्रत्येक संदेशात सुमारे {count, plural, one {# शब्द} other {# शब्द}} जोडतात.",
   "workshop.ai.context.error": "संदर्भ सेव्ह करता आला नाही. पुन्हा प्रयत्न करा.",
-  "workshop.ai.context.plan": "Storyteller सदस्यतेसह सहाय्यक कोणते अध्याय, विश्वकोशातील नोंदी आणि दस्तऐवज वाचतो ते तुम्ही निवडता."
+  "workshop.ai.context.plan": "Storyteller सदस्यतेसह सहाय्यक कोणते अध्याय, विश्वकोशातील नोंदी आणि दस्तऐवज वाचतो ते तुम्ही निवडता.",
+  "workshop.feedback.title": "वाचकांकडून अभिप्राय",
+  "workshop.feedback.preference": "तुम्हाला कोणत्या प्रकारची प्रतिक्रिया हवी आहे?",
+  "workshop.feedback.unset": "सेट केलेले नाही",
+  "workshop.feedback.unset.help": "वाचकांना अभिप्रायाबद्दल कोणतीही टीप दिसत नाही.",
+  "workshop.feedback.sharing": "फक्त शेअर करत आहे",
+  "workshop.feedback.sharing.help": "तुम्हाला कथा वाचली जावी असे वाटते. वाचक तरीही टिप्पणी करू शकतात.",
+  "workshop.feedback.impressions": "अनुभव सांगणे स्वागतार्ह",
+  "workshop.feedback.impressions.help": "कथा वाचताना कसे वाटले ते तुम्हाला ऐकायचे आहे.",
+  "workshop.feedback.critique": "सविस्तर समीक्षा स्वागतार्ह",
+  "workshop.feedback.critique.help": "काय चांगले आहे, काय नाही आणि का, हे तुम्हाला जाणून घ्यायचे आहे.",
+  "workshop.feedback.typos": "वाचकांना टायपो दुरुस्त्या सुचवू द्या",
+  "workshop.feedback.typos.help": "वाचक प्रकाशित प्रकरणातील एखाद्या वाक्याकडे निर्देश करून तुम्हाला दुरुस्त केलेली आवृत्ती पाठवू शकतात. प्रत्येक सूचना तुम्ही प्रकरण एडिटरमध्ये, टिप्पण्यांच्या शेजारी, लागू करता किंवा नाकारता.",
+  "workshop.feedback.typos.commentsOff": "या कथेसाठी टिप्पण्या बंद आहेत, त्यामुळे वाचक दुरुस्त्या सुचवू शकत नाहीत."
 }

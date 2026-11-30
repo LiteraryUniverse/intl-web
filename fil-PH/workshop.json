@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "I-reset sa Auto",
   "workshop.ai.context.added": "Ang mga kabanata at dokumentong itinakda mo sa Buo ay nagdaragdag ng humigit-kumulang {count, plural, one {# salita} other {# salita}} sa bawat mensahe.",
   "workshop.ai.context.error": "Hindi ma-save ang konteksto. Subukang muli.",
-  "workshop.ai.context.plan": "Sa Kuwentista membership, ikaw ang pumipili kung aling mga kabanata, entry sa ensiklopedya, at dokumento ang babasahin ng assistant."
+  "workshop.ai.context.plan": "Sa Kuwentista membership, ikaw ang pumipili kung aling mga kabanata, entry sa ensiklopedya, at dokumento ang babasahin ng assistant.",
+  "workshop.feedback.title": "Feedback mula sa mga mambabasa",
+  "workshop.feedback.preference": "Anong tugon ang inaasahan mo?",
+  "workshop.feedback.unset": "Hindi nakatakda",
+  "workshop.feedback.unset.help": "Walang makikitang tala tungkol sa feedback ang mga mambabasa.",
+  "workshop.feedback.sharing": "Ibinabahagi lang",
+  "workshop.feedback.sharing.help": "Gusto mong mabasa ang kuwento. Maaari pa ring magkomento ang mga mambabasa.",
+  "workshop.feedback.impressions": "Welcome ang mga impresyon",
+  "workshop.feedback.impressions.help": "Gusto mong marinig kung ano ang pakiramdam ng pagbasa sa kuwento.",
+  "workshop.feedback.critique": "Welcome ang detalyadong puna",
+  "workshop.feedback.critique.help": "Gusto mong malaman kung ano ang gumagana, ano ang hindi, at bakit.",
+  "workshop.feedback.typos": "Payagan ang mga mambabasang magmungkahi ng pagwawasto ng typo",
+  "workshop.feedback.typos.help": "Maaaring ituro ng mga mambabasa ang isang pangungusap sa nailathalang kabanata at padalhan ka ng naitamang bersyon. Ilalapat o tatanggihan mo ang bawat isa sa editor ng kabanata, sa tabi ng mga komento.",
+  "workshop.feedback.typos.commentsOff": "Naka-off ang mga komento para sa kuwentong ito, kaya hindi makapagmumungkahi ng pagwawasto ang mga mambabasa."
 }

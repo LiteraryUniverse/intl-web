@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} nerodoma Integracijose. Peržiūrėtojas rašė: {note}",
   "notification.appReview.subject": "Jūsų programėlės {name} peržiūra",
   "notificationExtra.appReview.open": "Atidaryti programėlę",
-  "notifications.workflow.appReview": "Programėlių peržiūros"
+  "notifications.workflow.appReview": "Programėlių peržiūros",
+  "notification.story.newFix.subject": "Pasiūlytas taisymas: „{contentTitle}“",
+  "notification.story.newFix.body": "{commenterName} pasiūlė taisymą istorijoje „{contentTitle}“: {commentText}",
+  "notification.typoFix.applied.subject": "Jūsų taisymas pritaikytas istorijoje „{title}“",
+  "notification.typoFix.applied.body": "Autorius panaudojo jūsų taisymą: {change}. Skaitytojai jį pamatys, kai skyrius bus paskelbtas iš naujo.",
+  "notification.typoFix.rejected.subject": "Jūsų taisymas nepanaudotas istorijoje „{title}“",
+  "notification.typoFix.rejected.body": "Autorius perskaitė jūsų taisymą ir paliko tekstą nepakeistą: {change}",
+  "notifications.workflow.typoFix": "Pasiūlyti rašybos klaidų taisymai"
 }

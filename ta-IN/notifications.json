@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} ஒருங்கிணைப்புகளில் பட்டியலிடப்படவில்லை. மதிப்பாய்வாளர் எழுதியது: {note}",
   "notification.appReview.subject": "உங்கள் செயலி {name} மதிப்பாய்வு",
   "notificationExtra.appReview.open": "உங்கள் செயலியைத் திறக்கவும்",
-  "notifications.workflow.appReview": "செயலி மதிப்பாய்வுகள்"
+  "notifications.workflow.appReview": "செயலி மதிப்பாய்வுகள்",
+  "notification.story.newFix.subject": "“{contentTitle}” பகுதிக்கு ஒரு திருத்தம் பரிந்துரைக்கப்பட்டது",
+  "notification.story.newFix.body": "{commenterName} “{contentTitle}” பகுதியில் ஒரு திருத்தத்தைப் பரிந்துரைத்தார்: {commentText}",
+  "notification.typoFix.applied.subject": "“{title}” பகுதியில் உங்கள் திருத்தம் பயன்படுத்தப்பட்டது",
+  "notification.typoFix.applied.body": "ஆசிரியர் உங்கள் திருத்தத்தைப் பயன்படுத்தினார்: {change}. அத்தியாயம் மீண்டும் வெளியிடப்படும்போது வாசகர்கள் அதைப் பார்ப்பார்கள்.",
+  "notification.typoFix.rejected.subject": "“{title}” பகுதியில் உங்கள் திருத்தம் பயன்படுத்தப்படவில்லை",
+  "notification.typoFix.rejected.body": "ஆசிரியர் உங்கள் திருத்தத்தைப் படித்து, உரையை அப்படியே வைத்திருந்தார்: {change}",
+  "notifications.workflow.typoFix": "பரிந்துரைக்கப்பட்ட எழுத்துப் பிழைத் திருத்தங்கள்"
 }

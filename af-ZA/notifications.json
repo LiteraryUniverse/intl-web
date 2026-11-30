@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} is nie in Integrasies gelys nie. Die beoordelaar het geskryf: {note}",
   "notification.appReview.subject": "Beoordeling van jou toep {name}",
   "notificationExtra.appReview.open": "Maak jou toep oop",
-  "notifications.workflow.appReview": "Toepbeoordelings"
+  "notifications.workflow.appReview": "Toepbeoordelings",
+  "notification.story.newFix.subject": "'n Regstelling is voorgestel vir «{contentTitle}»",
+  "notification.story.newFix.body": "{commenterName} het 'n regstelling voorgestel in «{contentTitle}»: {commentText}",
+  "notification.typoFix.applied.subject": "Jou regstelling is toegepas in «{title}»",
+  "notification.typoFix.applied.body": "Die skrywer het jou regstelling gebruik: {change}. Lesers sien dit wanneer die hoofstuk weer gepubliseer word.",
+  "notification.typoFix.rejected.subject": "Jou regstelling is nie gebruik in «{title}» nie",
+  "notification.typoFix.rejected.body": "Die skrywer het jou regstelling gelees en die teks gelaat soos dit was: {change}",
+  "notifications.workflow.typoFix": "Voorgestelde tikfoutregstellings"
 }

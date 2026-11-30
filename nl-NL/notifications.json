@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} staat niet bij Integraties. De beoordelaar schreef: {note}",
   "notification.appReview.subject": "Beoordeling van je app {name}",
   "notificationExtra.appReview.open": "Je app openen",
-  "notifications.workflow.appReview": "App-beoordelingen"
+  "notifications.workflow.appReview": "App-beoordelingen",
+  "notification.story.newFix.subject": "Verbetering voorgesteld voor “{contentTitle}”",
+  "notification.story.newFix.body": "{commenterName} heeft een verbetering voorgesteld in “{contentTitle}”: {commentText}",
+  "notification.typoFix.applied.subject": "Je verbetering is toegepast in “{title}”",
+  "notification.typoFix.applied.body": "De auteur heeft je verbetering overgenomen: {change}. Lezers zien het zodra het hoofdstuk opnieuw wordt gepubliceerd.",
+  "notification.typoFix.rejected.subject": "Je verbetering is niet overgenomen in “{title}”",
+  "notification.typoFix.rejected.body": "De auteur heeft je verbetering gelezen en de tekst gelaten zoals die was: {change}",
+  "notifications.workflow.typoFix": "Voorgestelde verbeteringen van typfouten"
 }

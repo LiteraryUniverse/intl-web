@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} ei näy Integraatioissa. Tarkastaja kirjoitti: {note}",
   "notification.appReview.subject": "Sovelluksesi {name} tarkastus",
   "notificationExtra.appReview.open": "Avaa sovelluksesi",
-  "notifications.workflow.appReview": "Sovellusten tarkastukset"
+  "notifications.workflow.appReview": "Sovellusten tarkastukset",
+  "notification.story.newFix.subject": "Korjausta ehdotettu teokseen ”{contentTitle}”",
+  "notification.story.newFix.body": "{commenterName} ehdotti korjausta teoksessa ”{contentTitle}”: {commentText}",
+  "notification.typoFix.applied.subject": "Korjauksesi otettiin käyttöön teoksessa ”{title}”",
+  "notification.typoFix.applied.body": "Kirjoittaja otti korjauksesi käyttöön: {change}. Lukijat näkevät sen, kun luku julkaistaan uudelleen.",
+  "notification.typoFix.rejected.subject": "Korjaustasi ei otettu käyttöön teoksessa ”{title}”",
+  "notification.typoFix.rejected.body": "Kirjoittaja luki korjauksesi ja jätti tekstin ennalleen: {change}",
+  "notifications.workflow.typoFix": "Ehdotetut kirjoitusvirheiden korjaukset"
 }

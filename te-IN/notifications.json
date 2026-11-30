@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} ఇంటిగ్రేషన్‌లులో జాబితా చేయబడలేదు. సమీక్షకులు రాశారు: {note}",
   "notification.appReview.subject": "మీ యాప్ {name} సమీక్ష",
   "notificationExtra.appReview.open": "మీ యాప్‌ను తెరవండి",
-  "notifications.workflow.appReview": "యాప్ సమీక్షలు"
+  "notifications.workflow.appReview": "యాప్ సమీక్షలు",
+  "notification.story.newFix.subject": "“{contentTitle}” కోసం ఒక దిద్దుబాటును సూచించారు",
+  "notification.story.newFix.body": "{commenterName} “{contentTitle}”లో ఒక దిద్దుబాటును సూచించారు: {commentText}",
+  "notification.typoFix.applied.subject": "“{title}”లో మీ దిద్దుబాటును వర్తింపజేశారు",
+  "notification.typoFix.applied.body": "రచయిత మీ దిద్దుబాటును ఉపయోగించారు: {change}. అధ్యాయాన్ని మళ్లీ ప్రచురించినప్పుడు పాఠకులు దాన్ని చూస్తారు.",
+  "notification.typoFix.rejected.subject": "“{title}”లో మీ దిద్దుబాటును ఉపయోగించలేదు",
+  "notification.typoFix.rejected.body": "రచయిత మీ దిద్దుబాటును చదివి, పాఠాన్ని యథాతథంగా ఉంచారు: {change}",
+  "notifications.workflow.typoFix": "సూచించిన అచ్చుతప్పుల దిద్దుబాట్లు"
 }

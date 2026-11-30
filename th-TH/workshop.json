@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "รีเซ็ตเป็นอัตโนมัติ",
   "workshop.ai.context.added": "ตอนและเอกสารที่คุณตั้งเป็น \"ฉบับเต็ม\" จะเพิ่มประมาณ {count, plural, other {# คำ}} ในทุกข้อความ",
   "workshop.ai.context.error": "บันทึกบริบทไม่สำเร็จ โปรดลองอีกครั้ง",
-  "workshop.ai.context.plan": "สมาชิกระดับนักเล่าเรื่องเลือกได้ว่าจะให้ผู้ช่วยอ่านตอน รายการสารานุกรม และเอกสารใดบ้าง"
+  "workshop.ai.context.plan": "สมาชิกระดับนักเล่าเรื่องเลือกได้ว่าจะให้ผู้ช่วยอ่านตอน รายการสารานุกรม และเอกสารใดบ้าง",
+  "workshop.feedback.title": "คำติชมจากผู้อ่าน",
+  "workshop.feedback.preference": "คุณอยากได้ปฏิกิริยาแบบไหน",
+  "workshop.feedback.unset": "ยังไม่ได้ตั้งค่า",
+  "workshop.feedback.unset.help": "ผู้อ่านจะไม่เห็นข้อความเกี่ยวกับคำติชม",
+  "workshop.feedback.sharing": "แค่แบ่งปัน",
+  "workshop.feedback.sharing.help": "คุณอยากให้เรื่องนี้ถูกอ่าน ผู้อ่านยังคงแสดงความคิดเห็นได้",
+  "workshop.feedback.impressions": "ยินดีรับความรู้สึก",
+  "workshop.feedback.impressions.help": "คุณอยากรู้ว่าการอ่านเรื่องนี้รู้สึกอย่างไร",
+  "workshop.feedback.critique": "ยินดีรับคำวิจารณ์อย่างละเอียด",
+  "workshop.feedback.critique.help": "คุณอยากรู้ว่าอะไรได้ผล อะไรไม่ได้ผล และเพราะอะไร",
+  "workshop.feedback.typos": "ให้ผู้อ่านเสนอการแก้คำผิด",
+  "workshop.feedback.typos.help": "ผู้อ่านชี้ประโยคในบทที่เผยแพร่แล้วและส่งฉบับที่แก้ไขมาให้คุณได้ คุณเลือกนำไปใช้หรือปฏิเสธแต่ละรายการในตัวแก้ไขบท ข้างความคิดเห็น",
+  "workshop.feedback.typos.commentsOff": "เรื่องนี้ปิดความคิดเห็นอยู่ ผู้อ่านจึงเสนอการแก้ไขไม่ได้"
 }

@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "རང་འགུལ་དུ་བསྐྱར་སྒྲིག",
   "workshop.ai.context.added": "ཁྱེད་ཀྱིས་ \"ཆ་ཚང\" དུ་བཀོད་པའི་ལེའུ་དང་ཡིག་ཆ་ཚོས་འཕྲིན་རེ་རེར་ཧ་ལམ་ {count, plural, other {ཚིག་ #}} སྣོན་གྱི་ཡོད།",
   "workshop.ai.context.error": "སྐབས་དོན་ཉར་ཚགས་བྱེད་མ་ཐུབ། ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།",
-  "workshop.ai.context.plan": "Storyteller ཚོགས་མིའི་ཐོབ་ཐང་ཡོད་ན། རོགས་པས་ལེའུ་དང་བརྡ་འཚོལ་གྱི་ཐོ་འགོད། ཡིག་ཆ་གང་དག་ཀློག་དགོས་པ་ཁྱེད་ཀྱིས་འདེམས་ཆོག"
+  "workshop.ai.context.plan": "Storyteller ཚོགས་མིའི་ཐོབ་ཐང་ཡོད་ན། རོགས་པས་ལེའུ་དང་བརྡ་འཚོལ་གྱི་ཐོ་འགོད། ཡིག་ཆ་གང་དག་ཀློག་དགོས་པ་ཁྱེད་ཀྱིས་འདེམས་ཆོག",
+  "workshop.feedback.title": "Feedback from readers",
+  "workshop.feedback.preference": "What response are you hoping for?",
+  "workshop.feedback.unset": "Not set",
+  "workshop.feedback.unset.help": "Readers see no note about feedback.",
+  "workshop.feedback.sharing": "Just sharing",
+  "workshop.feedback.sharing.help": "You want the story read. Readers can still comment.",
+  "workshop.feedback.impressions": "Impressions welcome",
+  "workshop.feedback.impressions.help": "You want to hear how the story felt to read.",
+  "workshop.feedback.critique": "Detailed critique welcome",
+  "workshop.feedback.critique.help": "You want to know what works, what doesn't, and why.",
+  "workshop.feedback.typos": "Let readers suggest typo fixes",
+  "workshop.feedback.typos.help": "Readers can point at a sentence in a published chapter and send you a corrected version. You apply or reject each one in the chapter editor, next to the comments.",
+  "workshop.feedback.typos.commentsOff": "Comments are turned off for this story, so readers can't suggest fixes."
 }

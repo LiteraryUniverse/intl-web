@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "ସ୍ୱୟଂଚାଳିତକୁ ରିସେଟ୍ କରନ୍ତୁ",
   "workshop.ai.context.added": "ଆପଣ ସମ୍ପୂର୍ଣ୍ଣରେ ସେଟ୍ କରିଥିବା ଅଧ୍ୟାୟ ଏବଂ ଦଲିଲଗୁଡ଼ିକ ପ୍ରତ୍ୟେକ ବାର୍ତ୍ତାରେ ପ୍ରାୟ {count, plural, one {# ଶବ୍ଦ} other {# ଶବ୍ଦ}} ଯୋଡ଼େ।",
   "workshop.ai.context.error": "ପ୍ରସଙ୍ଗ ସଂରକ୍ଷଣ କରିହେଲା ନାହିଁ। ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
-  "workshop.ai.context.plan": "Storyteller ସଦସ୍ୟତା ସହିତ ସହାୟକ କେଉଁ ଅଧ୍ୟାୟ, ବିଶ୍ୱକୋଷ ପ୍ରବିଷ୍ଟି ଏବଂ ଦଲିଲ ପଢ଼ିବ ତାହା ଆପଣ ବାଛନ୍ତି।"
+  "workshop.ai.context.plan": "Storyteller ସଦସ୍ୟତା ସହିତ ସହାୟକ କେଉଁ ଅଧ୍ୟାୟ, ବିଶ୍ୱକୋଷ ପ୍ରବିଷ୍ଟି ଏବଂ ଦଲିଲ ପଢ଼ିବ ତାହା ଆପଣ ବାଛନ୍ତି।",
+  "workshop.feedback.title": "Feedback from readers",
+  "workshop.feedback.preference": "What response are you hoping for?",
+  "workshop.feedback.unset": "Not set",
+  "workshop.feedback.unset.help": "Readers see no note about feedback.",
+  "workshop.feedback.sharing": "Just sharing",
+  "workshop.feedback.sharing.help": "You want the story read. Readers can still comment.",
+  "workshop.feedback.impressions": "Impressions welcome",
+  "workshop.feedback.impressions.help": "You want to hear how the story felt to read.",
+  "workshop.feedback.critique": "Detailed critique welcome",
+  "workshop.feedback.critique.help": "You want to know what works, what doesn't, and why.",
+  "workshop.feedback.typos": "Let readers suggest typo fixes",
+  "workshop.feedback.typos.help": "Readers can point at a sentence in a published chapter and send you a corrected version. You apply or reject each one in the chapter editor, next to the comments.",
+  "workshop.feedback.typos.commentsOff": "Comments are turned off for this story, so readers can't suggest fixes."
 }

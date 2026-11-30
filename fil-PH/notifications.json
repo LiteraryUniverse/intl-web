@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "Hindi nakalista ang {name} sa Mga Integrasyon. Isinulat ng reviewer: {note}",
   "notification.appReview.subject": "Review ng iyong app na {name}",
   "notificationExtra.appReview.open": "Buksan ang iyong app",
-  "notifications.workflow.appReview": "Mga review ng app"
+  "notifications.workflow.appReview": "Mga review ng app",
+  "notification.story.newFix.subject": "May iminungkahing pagwawasto para sa \"{contentTitle}\"",
+  "notification.story.newFix.body": "Nagmungkahi si {commenterName} ng pagwawasto sa \"{contentTitle}\": {commentText}",
+  "notification.typoFix.applied.subject": "Nailapat ang iyong pagwawasto sa \"{title}\"",
+  "notification.typoFix.applied.body": "Ginamit ng may-akda ang iyong pagwawasto: {change}. Makikita ito ng mga mambabasa kapag muling inilathala ang kabanata.",
+  "notification.typoFix.rejected.subject": "Hindi ginamit ang iyong pagwawasto sa \"{title}\"",
+  "notification.typoFix.rejected.body": "Binasa ng may-akda ang iyong pagwawasto at iniwan ang teksto gaya ng dati: {change}",
+  "notifications.workflow.typoFix": "Mga iminungkahing pagwawasto ng typo"
 }

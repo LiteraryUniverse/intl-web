@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Nulstil til Auto",
   "workshop.ai.context.added": "De kapitler og dokumenter, du har sat til Fuld tekst, føjer cirka {count, plural, one {# ord} other {# ord}} til hver besked.",
   "workshop.ai.context.error": "Konteksten kunne ikke gemmes. Prøv igen.",
-  "workshop.ai.context.plan": "Med Fortæller-abonnementet vælger du, hvilke kapitler, encyklopædiopslag og dokumenter assistenten læser."
+  "workshop.ai.context.plan": "Med Fortæller-abonnementet vælger du, hvilke kapitler, encyklopædiopslag og dokumenter assistenten læser.",
+  "workshop.feedback.title": "Feedback fra læsere",
+  "workshop.feedback.preference": "Hvilken respons håber du på?",
+  "workshop.feedback.unset": "Ikke angivet",
+  "workshop.feedback.unset.help": "Læserne ser ingen note om feedback.",
+  "workshop.feedback.sharing": "Deler bare",
+  "workshop.feedback.sharing.help": "Du vil gerne have historien læst. Læserne kan stadig kommentere.",
+  "workshop.feedback.impressions": "Indtryk er velkomne",
+  "workshop.feedback.impressions.help": "Du vil gerne høre, hvordan historien føltes at læse.",
+  "workshop.feedback.critique": "Detaljeret kritik er velkommen",
+  "workshop.feedback.critique.help": "Du vil gerne vide, hvad der virker, hvad der ikke gør, og hvorfor.",
+  "workshop.feedback.typos": "Lad læsere foreslå rettelser af slåfejl",
+  "workshop.feedback.typos.help": "Læserne kan pege på en sætning i et udgivet kapitel og sende dig en rettet version. Du anvender eller afviser hver enkelt i kapiteleditoren ved siden af kommentarerne.",
+  "workshop.feedback.typos.commentsOff": "Kommentarer er slået fra for denne historie, så læserne kan ikke foreslå rettelser."
 }

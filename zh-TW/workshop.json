@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "重設為自動",
   "workshop.ai.context.added": "您設為「全文」的章節與文件會讓每則訊息增加約 {count, plural, other {# 字}}。",
   "workshop.ai.context.error": "無法儲存脈絡。請再試一次。",
-  "workshop.ai.context.plan": "加入「故事創作者」會員後，您可以選擇助理要讀取哪些章節、百科全書條目與文件。"
+  "workshop.ai.context.plan": "加入「故事創作者」會員後，您可以選擇助理要讀取哪些章節、百科全書條目與文件。",
+  "workshop.feedback.title": "讀者回饋",
+  "workshop.feedback.preference": "你希望得到什麼樣的回應？",
+  "workshop.feedback.unset": "未設定",
+  "workshop.feedback.unset.help": "讀者不會看到任何關於回饋的說明。",
+  "workshop.feedback.sharing": "僅分享",
+  "workshop.feedback.sharing.help": "你希望故事被閱讀。讀者仍然可以評論。",
+  "workshop.feedback.impressions": "歡迎分享感想",
+  "workshop.feedback.impressions.help": "你想知道讀這篇故事的感受。",
+  "workshop.feedback.critique": "歡迎詳細批評",
+  "workshop.feedback.critique.help": "你想知道哪些地方成功、哪些不成功，以及原因。",
+  "workshop.feedback.typos": "讓讀者建議錯字修正",
+  "workshop.feedback.typos.help": "讀者可以指出已發布章節中的某個句子，並送給你修正後的版本。你可以在章節編輯器中，於評論旁逐一套用或拒絕。",
+  "workshop.feedback.typos.commentsOff": "這篇故事已關閉評論，因此讀者無法建議修正。"
 }

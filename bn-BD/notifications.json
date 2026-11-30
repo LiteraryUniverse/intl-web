@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} ইন্টিগ্রেশনে তালিকাভুক্ত নয়। পর্যালোচক লিখেছেন: {note}",
   "notification.appReview.subject": "আপনার অ্যাপ {name}-এর পর্যালোচনা",
   "notificationExtra.appReview.open": "আপনার অ্যাপ খুলুন",
-  "notifications.workflow.appReview": "অ্যাপ পর্যালোচনা"
+  "notifications.workflow.appReview": "অ্যাপ পর্যালোচনা",
+  "notification.story.newFix.subject": "«{contentTitle}»-এর জন্য একটি সংশোধন প্রস্তাব করা হয়েছে",
+  "notification.story.newFix.body": "{commenterName} «{contentTitle}»-এ একটি সংশোধন প্রস্তাব করেছেন: {commentText}",
+  "notification.typoFix.applied.subject": "«{title}»-এ আপনার সংশোধন প্রয়োগ করা হয়েছে",
+  "notification.typoFix.applied.body": "লেখক আপনার সংশোধন ব্যবহার করেছেন: {change}। অধ্যায়টি আবার প্রকাশিত হলে পাঠকেরা তা দেখতে পাবেন।",
+  "notification.typoFix.rejected.subject": "«{title}»-এ আপনার সংশোধন ব্যবহার করা হয়নি",
+  "notification.typoFix.rejected.body": "লেখক আপনার সংশোধন পড়েছেন এবং লেখাটি আগের মতোই রেখেছেন: {change}",
+  "notifications.workflow.typoFix": "প্রস্তাবিত বানান সংশোধন"
 }

@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} v Integráciách nie je. Posudzovateľ napísal: {note}",
   "notification.appReview.subject": "Posúdenie vašej aplikácie {name}",
   "notificationExtra.appReview.open": "Otvoriť aplikáciu",
-  "notifications.workflow.appReview": "Posúdenia aplikácií"
+  "notifications.workflow.appReview": "Posúdenia aplikácií",
+  "notification.story.newFix.subject": "Navrhnutá oprava v „{contentTitle}“",
+  "notification.story.newFix.body": "{commenterName} navrhol(a) opravu v „{contentTitle}“: {commentText}",
+  "notification.typoFix.applied.subject": "Vaša oprava bola použitá v „{title}“",
+  "notification.typoFix.applied.body": "Autor použil vašu opravu: {change}. Čitatelia ju uvidia po opätovnom zverejnení kapitoly.",
+  "notification.typoFix.rejected.subject": "Vaša oprava nebola použitá v „{title}“",
+  "notification.typoFix.rejected.body": "Autor si vašu opravu prečítal a text nechal tak, ako bol: {change}",
+  "notifications.workflow.typoFix": "Navrhnuté opravy preklepov"
 }

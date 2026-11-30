@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} ei ole Integratsioonides nähtav. Ülevaataja kirjutas: {note}",
   "notification.appReview.subject": "Sinu rakenduse {name} ülevaatus",
   "notificationExtra.appReview.open": "Ava oma rakendus",
-  "notifications.workflow.appReview": "Rakenduste ülevaatused"
+  "notifications.workflow.appReview": "Rakenduste ülevaatused",
+  "notification.story.newFix.subject": "Parandus pakutud teosele „{contentTitle}“",
+  "notification.story.newFix.body": "{commenterName} pakkus teoses „{contentTitle}“ parandust: {commentText}",
+  "notification.typoFix.applied.subject": "Sinu parandus rakendati teoses „{title}“",
+  "notification.typoFix.applied.body": "Autor kasutas sinu parandust: {change}. Lugejad näevad seda, kui peatükk uuesti avaldatakse.",
+  "notification.typoFix.rejected.subject": "Sinu parandust ei kasutatud teoses „{title}“",
+  "notification.typoFix.rejected.body": "Autor luges sinu parandust ja jättis teksti samaks: {change}",
+  "notifications.workflow.typoFix": "Pakutud trükivigade parandused"
 }

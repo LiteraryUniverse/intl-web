@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} לא מופיעה באינטגרציות. הבודק כתב: {note}",
   "notification.appReview.subject": "בדיקת האפליקציה שלך {name}",
   "notificationExtra.appReview.open": "פתיחת האפליקציה שלך",
-  "notifications.workflow.appReview": "בדיקות אפליקציות"
+  "notifications.workflow.appReview": "בדיקות אפליקציות",
+  "notification.story.newFix.subject": "הוצע תיקון ל־“{contentTitle}”",
+  "notification.story.newFix.body": "{commenterName} הציע תיקון ב־“{contentTitle}”: {commentText}",
+  "notification.typoFix.applied.subject": "התיקון שלכם הוחל ב־“{title}”",
+  "notification.typoFix.applied.body": "המחבר השתמש בתיקון שלכם: {change}. הקוראים יראו אותו כשהפרק יפורסם שוב.",
+  "notification.typoFix.rejected.subject": "בתיקון שלכם לא נעשה שימוש ב־“{title}”",
+  "notification.typoFix.rejected.body": "המחבר קרא את התיקון שלכם והשאיר את הטקסט כפי שהיה: {change}",
+  "notifications.workflow.typoFix": "תיקוני שגיאות מוצעים"
 }

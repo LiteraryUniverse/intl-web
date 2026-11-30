@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Tetapkan semula kepada Auto",
   "workshop.ai.context.added": "Bab dan dokumen yang anda tetapkan kepada Penuh menambah kira-kira {count, plural, other {# perkataan}} pada setiap mesej.",
   "workshop.ai.context.error": "Konteks tidak dapat disimpan. Cuba lagi.",
-  "workshop.ai.context.plan": "Dengan langganan Storyteller, anda memilih bab, entri ensiklopedia dan dokumen yang dibaca oleh pembantu."
+  "workshop.ai.context.plan": "Dengan langganan Storyteller, anda memilih bab, entri ensiklopedia dan dokumen yang dibaca oleh pembantu.",
+  "workshop.feedback.title": "Maklum balas daripada pembaca",
+  "workshop.feedback.preference": "Apakah respons yang anda harapkan?",
+  "workshop.feedback.unset": "Belum ditetapkan",
+  "workshop.feedback.unset.help": "Pembaca tidak melihat sebarang nota tentang maklum balas.",
+  "workshop.feedback.sharing": "Sekadar berkongsi",
+  "workshop.feedback.sharing.help": "Anda mahu cerita ini dibaca. Pembaca masih boleh memberi komen.",
+  "workshop.feedback.impressions": "Kesan dialu-alukan",
+  "workshop.feedback.impressions.help": "Anda ingin tahu bagaimana rasanya membaca cerita ini.",
+  "workshop.feedback.critique": "Kritikan terperinci dialu-alukan",
+  "workshop.feedback.critique.help": "Anda ingin tahu apa yang menjadi, apa yang tidak, dan sebabnya.",
+  "workshop.feedback.typos": "Benarkan pembaca mencadangkan pembetulan salah taip",
+  "workshop.feedback.typos.help": "Pembaca boleh menunjuk satu ayat dalam bab yang telah diterbitkan dan menghantar versi yang dibetulkan. Anda menerapkan atau menolak setiap cadangan dalam editor bab, bersebelahan komen.",
+  "workshop.feedback.typos.commentsOff": "Komen dimatikan untuk cerita ini, jadi pembaca tidak boleh mencadangkan pembetulan."
 }

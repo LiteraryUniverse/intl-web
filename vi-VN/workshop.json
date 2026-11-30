@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Đặt lại về Tự động",
   "workshop.ai.context.added": "Các chương và tài liệu bạn đặt là Toàn văn thêm khoảng {count, plural, other {# từ}} vào mọi tin nhắn.",
   "workshop.ai.context.error": "Không thể lưu ngữ cảnh. Hãy thử lại.",
-  "workshop.ai.context.plan": "Với gói thành viên Người kể chuyện, bạn chọn những chương, mục bách khoa và tài liệu mà trợ lý đọc."
+  "workshop.ai.context.plan": "Với gói thành viên Người kể chuyện, bạn chọn những chương, mục bách khoa và tài liệu mà trợ lý đọc.",
+  "workshop.feedback.title": "Góp ý từ độc giả",
+  "workshop.feedback.preference": "Bạn mong nhận được phản hồi như thế nào?",
+  "workshop.feedback.unset": "Chưa đặt",
+  "workshop.feedback.unset.help": "Độc giả không thấy ghi chú nào về góp ý.",
+  "workshop.feedback.sharing": "Chỉ chia sẻ",
+  "workshop.feedback.sharing.help": "Bạn muốn truyện được đọc. Độc giả vẫn có thể bình luận.",
+  "workshop.feedback.impressions": "Hoan nghênh cảm nhận",
+  "workshop.feedback.impressions.help": "Bạn muốn biết đọc truyện cảm thấy thế nào.",
+  "workshop.feedback.critique": "Hoan nghênh phê bình chi tiết",
+  "workshop.feedback.critique.help": "Bạn muốn biết điều gì hay, điều gì chưa hay và vì sao.",
+  "workshop.feedback.typos": "Cho phép độc giả đề xuất sửa lỗi chính tả",
+  "workshop.feedback.typos.help": "Độc giả có thể chỉ vào một câu trong chương đã xuất bản và gửi bản đã sửa cho bạn. Bạn áp dụng hoặc từ chối từng đề xuất trong trình soạn thảo chương, ngay cạnh các bình luận.",
+  "workshop.feedback.typos.commentsOff": "Truyện này đã tắt bình luận nên độc giả không thể đề xuất sửa lỗi."
 }

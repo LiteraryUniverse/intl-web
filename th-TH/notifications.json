@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} ไม่ได้แสดงอยู่ในการเชื่อมต่อ ผู้ตรวจสอบเขียนว่า: {note}",
   "notification.appReview.subject": "ผลการตรวจสอบแอป {name} ของคุณ",
   "notificationExtra.appReview.open": "เปิดแอปของคุณ",
-  "notifications.workflow.appReview": "การตรวจสอบแอป"
+  "notifications.workflow.appReview": "การตรวจสอบแอป",
+  "notification.story.newFix.subject": "มีการเสนอการแก้ไขใน “{contentTitle}”",
+  "notification.story.newFix.body": "{commenterName} เสนอการแก้ไขใน “{contentTitle}”: {commentText}",
+  "notification.typoFix.applied.subject": "การแก้ไขของคุณถูกนำไปใช้ใน “{title}”",
+  "notification.typoFix.applied.body": "ผู้แต่งนำการแก้ไขของคุณไปใช้: {change} ผู้อ่านจะเห็นเมื่อมีการเผยแพร่บทนี้อีกครั้ง",
+  "notification.typoFix.rejected.subject": "การแก้ไขของคุณไม่ได้ถูกใช้ใน “{title}”",
+  "notification.typoFix.rejected.body": "ผู้แต่งอ่านการแก้ไขของคุณแล้วคงข้อความเดิมไว้: {change}",
+  "notifications.workflow.typoFix": "การแก้คำผิดที่มีผู้เสนอ"
 }

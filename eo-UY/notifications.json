@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} ne aperas en Integriĝoj. La recenzanto skribis: {note}",
   "notification.appReview.subject": "Recenzo de via aplikaĵo {name}",
   "notificationExtra.appReview.open": "Malfermi vian aplikaĵon",
-  "notifications.workflow.appReview": "Recenzoj de aplikaĵoj"
+  "notifications.workflow.appReview": "Recenzoj de aplikaĵoj",
+  "notification.story.newFix.subject": "Korekto proponita por «{contentTitle}»",
+  "notification.story.newFix.body": "{commenterName} proponis korekton en «{contentTitle}»: {commentText}",
+  "notification.typoFix.applied.subject": "Via korekto estis aplikita en «{title}»",
+  "notification.typoFix.applied.body": "La aŭtoro uzis vian korekton: {change}. Legantoj vidos ĝin kiam la ĉapitro denove estos publikigita.",
+  "notification.typoFix.rejected.subject": "Via korekto ne estis uzata en «{title}»",
+  "notification.typoFix.rejected.body": "La aŭtoro legis vian korekton kaj lasis la tekston kiel ĝi estis: {change}",
+  "notifications.workflow.typoFix": "Proponitaj korektoj de tajperaroj"
 }

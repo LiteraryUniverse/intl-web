@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} غير مدرج في التكاملات. كتب المراجع: {note}",
   "notification.appReview.subject": "مراجعة تطبيقك {name}",
   "notificationExtra.appReview.open": "افتح تطبيقك",
-  "notifications.workflow.appReview": "مراجعات التطبيقات"
+  "notifications.workflow.appReview": "مراجعات التطبيقات",
+  "notification.story.newFix.subject": "تصحيح مقترح لـ «{contentTitle}»",
+  "notification.story.newFix.body": "اقترح {commenterName} تصحيحًا في «{contentTitle}»: {commentText}",
+  "notification.typoFix.applied.subject": "طُبّق تصحيحك في «{title}»",
+  "notification.typoFix.applied.body": "اعتمد المؤلف تصحيحك: {change}. يراه القرّاء عند إعادة نشر الفصل.",
+  "notification.typoFix.rejected.subject": "لم يُعتمد تصحيحك في «{title}»",
+  "notification.typoFix.rejected.body": "قرأ المؤلف تصحيحك وأبقى النص كما كان: {change}",
+  "notifications.workflow.typoFix": "تصحيحات الأخطاء الإملائية المقترحة"
 }

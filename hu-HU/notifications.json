@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "A(z) {name} nem szerepel az Integrációk között. A bíráló megjegyzése: {note}",
   "notification.appReview.subject": "A(z) {name} alkalmazásod bírálata",
   "notificationExtra.appReview.open": "Alkalmazásod megnyitása",
-  "notifications.workflow.appReview": "Alkalmazásbírálatok"
+  "notifications.workflow.appReview": "Alkalmazásbírálatok",
+  "notification.story.newFix.subject": "Javítást javasoltak ehhez: „{contentTitle}”",
+  "notification.story.newFix.body": "{commenterName} javítást javasolt ebben: „{contentTitle}”: {commentText}",
+  "notification.typoFix.applied.subject": "A javításodat alkalmazták ebben: „{title}”",
+  "notification.typoFix.applied.body": "A szerző felhasználta a javításodat: {change}. Az olvasók akkor látják, amikor a fejezetet újra közzéteszik.",
+  "notification.typoFix.rejected.subject": "A javításodat nem használták fel ebben: „{title}”",
+  "notification.typoFix.rejected.body": "A szerző elolvasta a javításodat, és meghagyta a szöveget úgy, ahogy volt: {change}",
+  "notifications.workflow.typoFix": "Javasolt elírásjavítások"
 }

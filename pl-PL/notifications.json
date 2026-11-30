@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} nie jest widoczna w Integracjach. Recenzent napisał: {note}",
   "notification.appReview.subject": "Ocena Twojej aplikacji {name}",
   "notificationExtra.appReview.open": "Otwórz swoją aplikację",
-  "notifications.workflow.appReview": "Oceny aplikacji"
+  "notifications.workflow.appReview": "Oceny aplikacji",
+  "notification.story.newFix.subject": "Zaproponowano poprawkę w „{contentTitle}”",
+  "notification.story.newFix.body": "{commenterName} zaproponował(a) poprawkę w „{contentTitle}”: {commentText}",
+  "notification.typoFix.applied.subject": "Twoja poprawka została zastosowana w „{title}”",
+  "notification.typoFix.applied.body": "Autor skorzystał z Twojej poprawki: {change}. Czytelnicy zobaczą ją po ponownym opublikowaniu rozdziału.",
+  "notification.typoFix.rejected.subject": "Twoja poprawka nie została użyta w „{title}”",
+  "notification.typoFix.rejected.body": "Autor przeczytał Twoją poprawkę i zostawił tekst bez zmian: {change}",
+  "notifications.workflow.typoFix": "Proponowane poprawki literówek"
 }

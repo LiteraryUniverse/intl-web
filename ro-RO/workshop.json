@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Resetează la Automat",
   "workshop.ai.context.added": "Capitolele și documentele setate pe Integral adaugă aproximativ {count, plural, one {# cuvânt} few {# cuvinte} other {# de cuvinte}} la fiecare mesaj.",
   "workshop.ai.context.error": "Contextul nu a putut fi salvat. Încearcă din nou.",
-  "workshop.ai.context.plan": "Cu abonamentul Povestitor alegi ce capitole, intrări din enciclopedie și documente citește asistentul."
+  "workshop.ai.context.plan": "Cu abonamentul Povestitor alegi ce capitole, intrări din enciclopedie și documente citește asistentul.",
+  "workshop.feedback.title": "Păreri de la cititori",
+  "workshop.feedback.preference": "Ce fel de răspuns speri să primești?",
+  "workshop.feedback.unset": "Nesetat",
+  "workshop.feedback.unset.help": "Cititorii nu văd nicio notă despre păreri.",
+  "workshop.feedback.sharing": "Doar împărtășesc",
+  "workshop.feedback.sharing.help": "Vrei ca povestea să fie citită. Cititorii pot comenta în continuare.",
+  "workshop.feedback.impressions": "Impresiile sunt binevenite",
+  "workshop.feedback.impressions.help": "Vrei să afli cum a fost să citească povestea.",
+  "workshop.feedback.critique": "Critica detaliată este binevenită",
+  "workshop.feedback.critique.help": "Vrei să afli ce funcționează, ce nu și de ce.",
+  "workshop.feedback.typos": "Permite cititorilor să sugereze corecturi de greșeli",
+  "workshop.feedback.typos.help": "Cititorii pot indica o propoziție dintr-un capitol publicat și pot trimite o variantă corectată. Fiecare sugestie o aplici sau o respingi în editorul de capitole, lângă comentarii.",
+  "workshop.feedback.typos.commentsOff": "Comentariile sunt dezactivate pentru această poveste, așa că cititorii nu pot sugera corecturi."
 }

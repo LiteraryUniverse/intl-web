@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "自動に戻す",
   "workshop.ai.context.added": "「全文」に設定した章とドキュメントにより、すべてのメッセージに約{count, plural, other {#語}}が追加されます。",
   "workshop.ai.context.error": "コンテキストを保存できませんでした。もう一度お試しください。",
-  "workshop.ai.context.plan": "語り部向けプランでは、アシスタントが読む章、エンサイクロペディアの項目、ドキュメントを選べます。"
+  "workshop.ai.context.plan": "語り部向けプランでは、アシスタントが読む章、エンサイクロペディアの項目、ドキュメントを選べます。",
+  "workshop.feedback.title": "読者からのフィードバック",
+  "workshop.feedback.preference": "どのような反応を望みますか?",
+  "workshop.feedback.unset": "未設定",
+  "workshop.feedback.unset.help": "フィードバックに関するメモは読者に表示されません。",
+  "workshop.feedback.sharing": "共有のみ",
+  "workshop.feedback.sharing.help": "物語を読んでもらいたい。読者はコメントもできます。",
+  "workshop.feedback.impressions": "感想を歓迎",
+  "workshop.feedback.impressions.help": "物語を読んでどう感じたかを知りたい。",
+  "workshop.feedback.critique": "詳しい批評を歓迎",
+  "workshop.feedback.critique.help": "何がうまくいき、何がそうでないか、その理由を知りたい。",
+  "workshop.feedback.typos": "読者による誤字の修正提案を許可",
+  "workshop.feedback.typos.help": "読者は公開済みの章の文を指定して、修正版を送れます。各提案は、章のエディターでコメントの横から適用または却下できます。",
+  "workshop.feedback.typos.commentsOff": "この物語ではコメントがオフになっているため、読者は修正を提案できません。"
 }

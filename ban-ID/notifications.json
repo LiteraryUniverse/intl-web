@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} nenten kadaftarang ring Integrations. Sang pamriksa nyurat: {note}",
   "notification.appReview.subject": "Pamriksan aplikasi ragane {name}",
   "notificationExtra.appReview.open": "Ungkab aplikasi ragane",
-  "notifications.workflow.appReview": "Pamriksan aplikasi"
+  "notifications.workflow.appReview": "Pamriksan aplikasi",
+  "notification.story.newFix.subject": "A fix suggested for \"{contentTitle}\"",
+  "notification.story.newFix.body": "{commenterName} suggested a fix in \"{contentTitle}\": {commentText}",
+  "notification.typoFix.applied.subject": "Your fix was applied in \"{title}\"",
+  "notification.typoFix.applied.body": "The author used your fix: {change}. Readers see it when the chapter is published again.",
+  "notification.typoFix.rejected.subject": "Your fix wasn't used in \"{title}\"",
+  "notification.typoFix.rejected.body": "The author read your fix and kept the text as it was: {change}",
+  "notifications.workflow.typoFix": "Suggested typo fixes"
 }

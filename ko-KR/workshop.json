@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "자동으로 재설정",
   "workshop.ai.context.added": "'전문'으로 설정한 장과 문서는 모든 메시지에 약 {count, plural, other {#단어}}를 추가합니다.",
   "workshop.ai.context.error": "컨텍스트를 저장하지 못했습니다. 다시 시도해 주세요.",
-  "workshop.ai.context.plan": "작가 요금제에서는 어시스턴트가 읽을 장, 백과사전 항목, 문서를 직접 선택할 수 있습니다."
+  "workshop.ai.context.plan": "작가 요금제에서는 어시스턴트가 읽을 장, 백과사전 항목, 문서를 직접 선택할 수 있습니다.",
+  "workshop.feedback.title": "독자 피드백",
+  "workshop.feedback.preference": "어떤 반응을 원하시나요?",
+  "workshop.feedback.unset": "설정 안 함",
+  "workshop.feedback.unset.help": "독자에게 피드백에 관한 안내가 표시되지 않습니다.",
+  "workshop.feedback.sharing": "공유만 할게요",
+  "workshop.feedback.sharing.help": "이야기가 읽히기를 바랍니다. 독자는 여전히 댓글을 달 수 있습니다.",
+  "workshop.feedback.impressions": "감상 환영",
+  "workshop.feedback.impressions.help": "이야기를 읽은 느낌을 듣고 싶습니다.",
+  "workshop.feedback.critique": "자세한 비평 환영",
+  "workshop.feedback.critique.help": "무엇이 좋고 무엇이 아쉬운지, 그 이유를 알고 싶습니다.",
+  "workshop.feedback.typos": "독자의 오타 수정 제안 허용",
+  "workshop.feedback.typos.help": "독자는 게시된 챕터의 문장을 짚어 수정본을 보낼 수 있습니다. 각 제안은 챕터 에디터에서 댓글 옆에 표시되며, 적용하거나 거절할 수 있습니다.",
+  "workshop.feedback.typos.commentsOff": "이 이야기는 댓글이 꺼져 있어서 독자가 수정을 제안할 수 없습니다."
 }

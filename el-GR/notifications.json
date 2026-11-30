@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "Η εφαρμογή {name} δεν εμφανίζεται στις Ενσωματώσεις. Ο ελεγκτής έγραψε: {note}",
   "notification.appReview.subject": "Έλεγχος της εφαρμογής σας {name}",
   "notificationExtra.appReview.open": "Άνοιγμα της εφαρμογής σας",
-  "notifications.workflow.appReview": "Έλεγχοι εφαρμογών"
+  "notifications.workflow.appReview": "Έλεγχοι εφαρμογών",
+  "notification.story.newFix.subject": "Προτάθηκε διόρθωση για το «{contentTitle}»",
+  "notification.story.newFix.body": "Ο/Η {commenterName} πρότεινε διόρθωση στο «{contentTitle}»: {commentText}",
+  "notification.typoFix.applied.subject": "Η διόρθωσή σου εφαρμόστηκε στο «{title}»",
+  "notification.typoFix.applied.body": "Ο συγγραφέας χρησιμοποίησε τη διόρθωσή σου: {change}. Οι αναγνώστες θα τη δουν όταν το κεφάλαιο δημοσιευτεί ξανά.",
+  "notification.typoFix.rejected.subject": "Η διόρθωσή σου δεν χρησιμοποιήθηκε στο «{title}»",
+  "notification.typoFix.rejected.body": "Ο συγγραφέας διάβασε τη διόρθωσή σου και άφησε το κείμενο όπως ήταν: {change}",
+  "notifications.workflow.typoFix": "Προτεινόμενες διορθώσεις τυπογραφικών"
 }

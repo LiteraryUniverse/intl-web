@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} không có trong Tích hợp. Người duyệt ghi: {note}",
   "notification.appReview.subject": "Kết quả duyệt ứng dụng {name} của bạn",
   "notificationExtra.appReview.open": "Mở ứng dụng của bạn",
-  "notifications.workflow.appReview": "Duyệt ứng dụng"
+  "notifications.workflow.appReview": "Duyệt ứng dụng",
+  "notification.story.newFix.subject": "Có đề xuất sửa lỗi cho “{contentTitle}”",
+  "notification.story.newFix.body": "{commenterName} đã đề xuất sửa lỗi trong “{contentTitle}”: {commentText}",
+  "notification.typoFix.applied.subject": "Đề xuất sửa của bạn đã được áp dụng trong “{title}”",
+  "notification.typoFix.applied.body": "Tác giả đã dùng đề xuất sửa của bạn: {change}. Độc giả sẽ thấy thay đổi khi chương được xuất bản lại.",
+  "notification.typoFix.rejected.subject": "Đề xuất sửa của bạn không được dùng trong “{title}”",
+  "notification.typoFix.rejected.body": "Tác giả đã đọc đề xuất sửa của bạn và giữ nguyên văn bản: {change}",
+  "notifications.workflow.typoFix": "Đề xuất sửa lỗi chính tả"
 }

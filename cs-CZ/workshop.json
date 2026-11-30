@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Vrátit na Automaticky",
   "workshop.ai.context.added": "Kapitoly a dokumenty nastavené na Celý text přidají ke každé zprávě přibližně {count, plural, one {# slovo} few {# slova} many {# slova} other {# slov}}.",
   "workshop.ai.context.error": "Kontext se nepodařilo uložit. Zkuste to znovu.",
-  "workshop.ai.context.plan": "S tarifem Vypravěč si vybíráte, které kapitoly, hesla encyklopedie a dokumenty asistent čte."
+  "workshop.ai.context.plan": "S tarifem Vypravěč si vybíráte, které kapitoly, hesla encyklopedie a dokumenty asistent čte.",
+  "workshop.feedback.title": "Zpětná vazba od čtenářů",
+  "workshop.feedback.preference": "Jakou odezvu si přejete?",
+  "workshop.feedback.unset": "Nenastaveno",
+  "workshop.feedback.unset.help": "Čtenáři nevidí žádnou poznámku o zpětné vazbě.",
+  "workshop.feedback.sharing": "Jen sdílím",
+  "workshop.feedback.sharing.help": "Chcete, aby si příběh někdo přečetl. Čtenáři mohou stále komentovat.",
+  "workshop.feedback.impressions": "Dojmy vítány",
+  "workshop.feedback.impressions.help": "Chcete slyšet, jaké to bylo příběh číst.",
+  "workshop.feedback.critique": "Podrobná kritika vítána",
+  "workshop.feedback.critique.help": "Chcete vědět, co funguje, co ne a proč.",
+  "workshop.feedback.typos": "Nechat čtenáře navrhovat opravy překlepů",
+  "workshop.feedback.typos.help": "Čtenáři mohou ukázat na větu ve zveřejněné kapitole a poslat vám opravenou verzi. Každou opravu použijete nebo zamítnete v editoru kapitol, vedle komentářů.",
+  "workshop.feedback.typos.commentsOff": "U tohoto příběhu jsou komentáře vypnuté, takže čtenáři nemohou navrhovat opravy."
 }

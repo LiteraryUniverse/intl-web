@@ -243,5 +243,12 @@
   "notification.appReview.rejected": "{name} нет в разделе «Интеграции». Комментарий проверяющего: {note}",
   "notification.appReview.subject": "Проверка вашего приложения {name}",
   "notificationExtra.appReview.open": "Открыть приложение",
-  "notifications.workflow.appReview": "Проверка приложений"
+  "notifications.workflow.appReview": "Проверка приложений",
+  "notification.story.newFix.subject": "Предложено исправление в «{contentTitle}»",
+  "notification.story.newFix.body": "{commenterName} предложил(а) исправление в «{contentTitle}»: {commentText}",
+  "notification.typoFix.applied.subject": "Ваше исправление применено в «{title}»",
+  "notification.typoFix.applied.body": "Автор воспользовался вашим исправлением: {change}. Читатели увидят его после повторной публикации главы.",
+  "notification.typoFix.rejected.subject": "Ваше исправление не использовано в «{title}»",
+  "notification.typoFix.rejected.body": "Автор прочитал ваше исправление и оставил текст как был: {change}",
+  "notifications.workflow.typoFix": "Предложенные исправления опечаток"
 }

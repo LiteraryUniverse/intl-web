@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Palauta tilaan Automaattinen",
   "workshop.ai.context.added": "Luvut ja asiakirjat, joiden tilaksi valitsit Kokonaan, lisäävät jokaiseen viestiin noin {count, plural, one {# sanan} other {# sanaa}}.",
   "workshop.ai.context.error": "Kontekstia ei voitu tallentaa. Yritä uudelleen.",
-  "workshop.ai.context.plan": "Kertomusten kertoja -jäsenyydellä valitset, mitkä luvut, tietosanakirjan merkinnät ja asiakirjat avustaja lukee."
+  "workshop.ai.context.plan": "Kertomusten kertoja -jäsenyydellä valitset, mitkä luvut, tietosanakirjan merkinnät ja asiakirjat avustaja lukee.",
+  "workshop.feedback.title": "Lukijoiden palaute",
+  "workshop.feedback.preference": "Millaista vastakaikua toivot?",
+  "workshop.feedback.unset": "Ei asetettu",
+  "workshop.feedback.unset.help": "Lukijat eivät näe palautteeseen liittyvää huomautusta.",
+  "workshop.feedback.sharing": "Jaan vain",
+  "workshop.feedback.sharing.help": "Haluat, että tarina luetaan. Lukijat voivat silti kommentoida.",
+  "workshop.feedback.impressions": "Vaikutelmat ovat tervetulleita",
+  "workshop.feedback.impressions.help": "Haluat kuulla, millaista tarinan lukeminen oli.",
+  "workshop.feedback.critique": "Yksityiskohtainen kritiikki on tervetullutta",
+  "workshop.feedback.critique.help": "Haluat tietää, mikä toimii, mikä ei ja miksi.",
+  "workshop.feedback.typos": "Anna lukijoiden ehdottaa kirjoitusvirheiden korjauksia",
+  "workshop.feedback.typos.help": "Lukijat voivat osoittaa lauseen julkaistussa luvussa ja lähettää sinulle korjatun version. Otat jokaisen käyttöön tai hylkäät sen lukueditorissa kommenttien vieressä.",
+  "workshop.feedback.typos.commentsOff": "Kommentit on poistettu käytöstä tässä tarinassa, joten lukijat eivät voi ehdottaa korjauksia."
 }

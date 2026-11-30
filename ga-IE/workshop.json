@@ -1489,5 +1489,18 @@
   "workshop.ai.context.reset": "Athshocraigh go Uathoibríoch",
   "workshop.ai.context.added": "Cuireann na caibidlí agus na doiciméid a shocraigh tú ar Go hiomlán thart ar {count, plural, one {# fhocal} two {# fhocal} few {# fhocal} many {# bhfocal} other {# focal}} le gach teachtaireacht.",
   "workshop.ai.context.error": "Níorbh fhéidir an comhthéacs a shábháil. Bain triail eile as.",
-  "workshop.ai.context.plan": "Le ballraíocht Storyteller, roghnaíonn tú na caibidlí, na hiontrálacha eagnaíochta agus na doiciméid a léann an cúntóir."
+  "workshop.ai.context.plan": "Le ballraíocht Storyteller, roghnaíonn tú na caibidlí, na hiontrálacha eagnaíochta agus na doiciméid a léann an cúntóir.",
+  "workshop.feedback.title": "Feedback from readers",
+  "workshop.feedback.preference": "What response are you hoping for?",
+  "workshop.feedback.unset": "Not set",
+  "workshop.feedback.unset.help": "Readers see no note about feedback.",
+  "workshop.feedback.sharing": "Just sharing",
+  "workshop.feedback.sharing.help": "You want the story read. Readers can still comment.",
+  "workshop.feedback.impressions": "Impressions welcome",
+  "workshop.feedback.impressions.help": "You want to hear how the story felt to read.",
+  "workshop.feedback.critique": "Detailed critique welcome",
+  "workshop.feedback.critique.help": "You want to know what works, what doesn't, and why.",
+  "workshop.feedback.typos": "Let readers suggest typo fixes",
+  "workshop.feedback.typos.help": "Readers can point at a sentence in a published chapter and send you a corrected version. You apply or reject each one in the chapter editor, next to the comments.",
+  "workshop.feedback.typos.commentsOff": "Comments are turned off for this story, so readers can't suggest fixes."
 }
