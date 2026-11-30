@@ -1,5 +1,6 @@
 {
   "comment.write": "Tulis komen anda",
+  "comment.quote.missing": "Petikan yang dipetik tiada lagi dalam bab ini. Buang petikan itu atau pilih petikan lain.",
   "comments.none": "Maaf, tiada komen untuk ditunjukkan.",
   "comments.total": "Tiada komen {count, plural,\n    =0 {ada 1 komen}\n    one {ada 1 komen}\n    other {ada # komen}\n  }.",
   "comments.show.older": "Tunjukkan komen yang lebih lama"

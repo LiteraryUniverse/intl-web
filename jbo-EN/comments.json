@@ -1,5 +1,6 @@
 {
   "comment.write": ".i piku do cusku lo se pilno",
+  "comment.quote.missing": "The quoted passage is not in this chapter anymore. Remove the quote or pick another passage.",
   "comments.none": ".i je'u klama le nu do na djuno lo nu do pu cusku vau li'o",
   "comments.total": "{count, plural,\n    =0 {no pinka}\n    one {pa pinka}\n    other {# pinka}\n  } cu zvati.",
   "comments.show.older": ".i jarco lo purdi cusku"

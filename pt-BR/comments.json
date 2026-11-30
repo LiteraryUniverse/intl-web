@@ -1,5 +1,6 @@
 {
   "comment.write": "Escreva seu comentário",
+  "comment.quote.missing": "O trecho citado não está mais neste capítulo. Remova a citação ou escolha outro trecho.",
   "comments.none": "Desculpe, não há comentários para mostrar.",
   "comments.total": "Ai {count, plural,\n    =0 {não há comentários}\n    one {é um comentário}\n    other {são # comentários}\n  }.",
   "comments.show.older": "Mostrar comentários mais antigos"

@@ -1,5 +1,6 @@
 {
   "comment.write": "Escriu el teu comentari",
+  "comment.quote.missing": "El passatge citat ja no és en aquest capítol. Elimina la cita o tria un altre passatge.",
   "comments.none": "Ho sentim, no hi ha cap comentari per mostrar.",
   "comments.total": "{count, plural,\n    =0 {No hi ha cap comentari}\n    one {Hi ha 1 comentari}\n    other {Hi ha # comentaris}\n  }.",
   "comments.show.older": "Mostra els comentaris més antics"

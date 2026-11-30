@@ -1,5 +1,6 @@
 {
   "comment.write": "Isulat ang iyong komento",
+  "comment.quote.missing": "Wala na sa kabanatang ito ang siniping bahagi. Alisin ang sipi o pumili ng ibang bahagi.",
   "comments.none": "Pasensya na, walang mga komento na ipinapakita.",
   "comments.total": "{count, plural,\n    =0 {Walang komento}\n    one {Mayroong 1 komento}\n    other {Mayroong # na komento}\n  }.",
   "comments.show.older": "Ipakita ang mas lumang mga komento"

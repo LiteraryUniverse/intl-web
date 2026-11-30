@@ -1,5 +1,6 @@
 {
   "comment.write": "Scrieți comentariul dumneavoastră",
+  "comment.quote.missing": "Pasajul citat nu mai este în acest capitol. Elimină citatul sau alege alt pasaj.",
   "comments.none": "Ne pare rău, nu există comentarii de afișat.",
   "comments.total": "Acolo {count, plural,\n    =0 {nu sunt comentarii}\n    one {este 1 comentariu}\n    other {sunt # comentarii}\n  }.",
   "comments.show.older": "Afișați comentariile mai vechi"

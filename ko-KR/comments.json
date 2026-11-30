@@ -1,5 +1,6 @@
 {
   "comment.write": "댓글 작성",
+  "comment.quote.missing": "인용한 구절이 더 이상 이 챕터에 없습니다. 인용을 지우거나 다른 구절을 선택하세요.",
   "comments.none": "표시할 댓글이 없습니다.",
   "comments.total": "여기 {count, plural,\n    =0 {댓글이 없습니다}\n    other {댓글 #개입니다}\n  }.",
   "comments.show.older": "이전 댓글 표시"

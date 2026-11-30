@@ -1,5 +1,6 @@
 {
   "comment.write": "Schreiben Sie Ihren Kommentar",
+  "comment.quote.missing": "Die zitierte Passage steht nicht mehr in diesem Kapitel. Entfernen Sie das Zitat oder wählen Sie eine andere Passage.",
   "comments.none": "Leider können keine Kommentare angezeigt werden.",
   "comments.total": "Es {count, plural,\n    =0 {sind keine Kommentare}\n    one {ist ein Kommentar}\n    other {sind # Kommentare}\n  }.",
   "comments.show.older": "Ältere Kommentare anzeigen"

@@ -1,5 +1,6 @@
 {
   "comment.write": "Kirjoita kommenttisi",
+  "comment.quote.missing": "Lainattua kohtaa ei enää ole tässä luvussa. Poista lainaus tai valitse toinen kohta.",
   "comments.none": "Anteeksi, ei kommentteja näytettäväksi.",
   "comments.total": "{count, plural,\n    =0 {Ei kommentteja}\n    one {On 1 kommentti}\n    other {On # kommenttia}\n  }.",
   "comments.show.older": "Näytä vanhemmat kommentit"

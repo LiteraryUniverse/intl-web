@@ -1,5 +1,6 @@
 {
   "comment.write": "Write your comment",
+  "comment.quote.missing": "The quoted passage is not in this chapter anymore. Remove the quote or pick another passage.",
   "comments.none": "Sorry, no comments to show.",
   "comments.total": "There {count, plural,\n    =0 {are no comments}\n    one {is 1 comment}\n    other {are # comments}\n  }.",
   "comments.show.older": "Show older comments"

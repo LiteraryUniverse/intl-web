@@ -1,5 +1,6 @@
 {
   "comment.write": "Scrivi il tuo commento",
+  "comment.quote.missing": "Il passaggio citato non è più in questo capitolo. Rimuovi la citazione o scegli un altro passaggio.",
   "comments.none": "Spiacente, nessun commento da mostrare.",
   "comments.total": "Hai{count, plural,\n    =0 {zero commenti}\n    one {un commento}\n    other {# commenti}\n  }.",
   "comments.show.older": "Mostra i commenti più vecchi"

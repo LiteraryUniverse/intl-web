@@ -1,5 +1,6 @@
 {
   "comment.write": "Suratang komentar ragané",
+  "comment.quote.missing": "The quoted passage is not in this chapter anymore. Remove the quote or pick another passage.",
   "comments.none": "Ampura, nenten wenten komentar sane prasida kaedengang.",
   "comments.total": "{count, plural,\n    =0 {Nenten wenten komentar}\n    one {Wenten 1 komentar}\n    other {Wenten # komentar}\n  }.",
   "comments.show.older": "Edengang komentar sane lawas"

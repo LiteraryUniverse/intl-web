@@ -1,5 +1,6 @@
 {
   "comment.write": "Írja meg a kommentjét",
+  "comment.quote.missing": "Az idézett rész már nincs benne ebben a fejezetben. Távolítsd el az idézetet, vagy válassz másik részt.",
   "comments.none": "Sajnáljuk, nincsenek megjeleníthető kommentek.",
   "comments.total": "{count, plural,\n    =0 {Nincsenek hozzászólások}\n    one {1 hozzászólás van}\n    other {# hozzászólás van}\n  }.",
   "comments.show.older": "Régebbi kommentek megjelenítése"

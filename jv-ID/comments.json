@@ -1,5 +1,6 @@
 {
   "comment.write": "Tulis komentar sampeyan",
+  "comment.quote.missing": "The quoted passage is not in this chapter anymore. Remove the quote or pick another passage.",
   "comments.none": "Nuwun sewu, ora ana komentar sing bisa dituduhake.",
   "comments.total": "{count, plural,\n    =0 {Ora ana komentar}\n    one {Ana 1 komentar}\n    other {Ana # komentar}\n  }.",
   "comments.show.older": "Tuduhake komentar sing luwih lawas"

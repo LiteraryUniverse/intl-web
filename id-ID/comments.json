@@ -1,5 +1,6 @@
 {
   "comment.write": "Tulis komentar Anda",
+  "comment.quote.missing": "Bagian yang dikutip tidak ada lagi di bab ini. Hapus kutipannya atau pilih bagian lain.",
   "comments.none": "Maaf, tidak ada komentar yang tersedia.",
   "comments.total": "Ada {count, plural,\n    =0 {are no comments}\n    one {is 1 comment}\n    other {are # comments}\n  }.",
   "comments.show.older": "Tampilkan komentar terdahulu"

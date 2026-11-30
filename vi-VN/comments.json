@@ -1,5 +1,6 @@
 {
   "comment.write": "Viết bình luận của bạn",
+  "comment.quote.missing": "Đoạn được trích dẫn không còn trong chương này. Hãy bỏ trích dẫn hoặc chọn đoạn khác.",
   "comments.none": "Xin lỗi, không có bình luận để hiển thị.",
   "comments.total": "Hiện có {count, plural,\n    =0 {bình luận}\n    one {có 1 bình luận}\n    other {có # bình luận}\n  }.",
   "comments.show.older": "Hiển thị các bình luận cũ hơn"
