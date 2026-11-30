@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "આમને દેખાય છે",
   "violations.case.hidden": "છુપાયેલ",
   "violations.case.hiddenIn": "{count, plural, one {# દેશમાં} other {# દેશોમાં}} છુપાયેલ",
-  "violations.case.hiddenInHint": "આ દેશોમાંથી બ્રાઉઝ કરતા વાચકો “તમારા દેશમાં ઉપલબ્ધ નથી” એવી સ્ક્રીન જુએ છે. બીજે બધે વાચકોને કોઈ અસર થતી નથી.",
+  "violations.case.hiddenInHint": "આ દેશોમાંથી બ્રાઉઝ કરતા વાચકો “તમારા દેશમાં બ્લૉક છે” એવી સ્ક્રીન જુએ છે. બીજે બધે વાચકોને કોઈ અસર થતી નથી.",
   "violations.case.hiddenSince": "{date} થી છુપાયેલ · સ્થાનિક વાણી કાયદો",
   "violations.case.history": "કેસનો ઇતિહાસ",
   "violations.case.leadLifted": "આ નિર્ણય રદ કરવામાં આવ્યો છે. {type, select, universe {તમારું બ્રહ્માંડ} other {તમારી કથા}} ફરીથી દેખાય છે.",

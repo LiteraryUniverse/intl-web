@@ -7579,7 +7579,7 @@
   "violations.case.glance.visibleTo": "Vizibil pentru",
   "violations.case.hidden": "Ascuns",
   "violations.case.hiddenIn": "Ascuns în {count, plural, one {# țară} few {# țări} other {# de țări}}",
-  "violations.case.hiddenInHint": "Cititorii care navighează din aceste țări văd un ecran „indisponibil în țara ta”. Cititorii din restul lumii nu sunt afectați.",
+  "violations.case.hiddenInHint": "Cititorii care navighează din aceste țări văd un ecran „blocat în țara ta”. Cititorii din restul lumii nu sunt afectați.",
   "violations.case.hiddenSince": "Ascuns din {date} · lege locală privind libertatea de exprimare",
   "violations.case.history": "Istoricul cazului",
   "violations.case.leadLifted": "Această decizie a fost anulată. {type, select, universe {Universul tău este} other {Povestea ta este}} din nou vizibil{type, select, universe {} other {ă}}.",

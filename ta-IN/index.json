@@ -7579,7 +7579,7 @@
   "violations.case.glance.visibleTo": "யாருக்குத் தெரியும்",
   "violations.case.hidden": "மறைக்கப்பட்டது",
   "violations.case.hiddenIn": "{count, plural, one {# நாட்டில்} other {# நாடுகளில்}} மறைக்கப்பட்டது",
-  "violations.case.hiddenInHint": "இந்த நாடுகளிலிருந்து உலாவும் வாசகர்கள் “உங்கள் நாட்டில் கிடைக்கவில்லை” திரையைக் காண்பார்கள். மற்ற இடங்களில் உள்ள வாசகர்கள் பாதிக்கப்படுவதில்லை.",
+  "violations.case.hiddenInHint": "இந்த நாடுகளிலிருந்து உலாவும் வாசகர்கள் “உங்கள் நாட்டில் தடுக்கப்பட்டுள்ளது” திரையைக் காண்பார்கள். மற்ற இடங்களில் உள்ள வாசகர்கள் பாதிக்கப்படுவதில்லை.",
   "violations.case.hiddenSince": "{date} முதல் மறைக்கப்பட்டது · உள்ளூர் பேச்சுச் சட்டம்",
   "violations.case.history": "வழக்கு வரலாறு",
   "violations.case.leadLifted": "இந்த முடிவு நீக்கப்பட்டது. {type, select, universe {உங்கள் உலகம்} other {உங்கள் கதை}} மீண்டும் தெரிகிறது.",

@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "यिनलाई देखिन्छ",
   "violations.case.hidden": "लुकाइएको",
   "violations.case.hiddenIn": "{count, plural, one {# देशमा} other {# देशमा}} लुकाइएको",
-  "violations.case.hiddenInHint": "यी देशहरूबाट ब्राउज गर्ने पाठकहरूले “तपाईंको देशमा उपलब्ध छैन” भन्ने स्क्रिन देख्छन्। अन्य सबै ठाउँका पाठकहरूलाई असर पर्दैन।",
+  "violations.case.hiddenInHint": "यी देशहरूबाट ब्राउज गर्ने पाठकहरूले “तपाईंको देशमा अवरुद्ध छ” भन्ने स्क्रिन देख्छन्। अन्य सबै ठाउँका पाठकहरूलाई असर पर्दैन।",
   "violations.case.hiddenSince": "{date} देखि लुकाइएको · स्थानीय अभिव्यक्ति कानुन",
   "violations.case.history": "केसको इतिहास",
   "violations.case.leadLifted": "यो निर्णय फिर्ता गरियो। तपाईंको {type, select, universe {ब्रह्माण्ड} other {कथा}} फेरि देखिन्छ।",

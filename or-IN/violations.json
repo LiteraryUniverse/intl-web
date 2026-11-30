@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "Visible to",
   "violations.case.hidden": "Hidden",
   "violations.case.hiddenIn": "Hidden in {count, plural, one {# country} other {# countries}}",
-  "violations.case.hiddenInHint": "Readers browsing from these countries see a “not available in your country” screen. Readers everywhere else are not affected.",
+  "violations.case.hiddenInHint": "Readers browsing from these countries see a “blocked in your country” screen. Readers everywhere else are not affected.",
   "violations.case.hiddenSince": "Hidden since {date} · local speech law",
   "violations.case.history": "Case history",
   "violations.case.leadLifted": "This decision was lifted. Your {type, select, universe {universe} other {story}} is visible again.",

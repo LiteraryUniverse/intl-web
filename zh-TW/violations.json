@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "可見對象",
   "violations.case.hidden": "已隱藏",
   "violations.case.hiddenIn": "已在 {count, plural, other {# 個國家／地區}}隱藏",
-  "violations.case.hiddenInHint": "從這些國家／地區瀏覽的讀者會看到「在你所在的國家／地區無法使用」的畫面。其他地方的讀者不受影響。",
+  "violations.case.hiddenInHint": "從這些國家／地區瀏覽的讀者會看到「在你所在的國家／地區已遭封鎖」的畫面。其他地方的讀者不受影響。",
   "violations.case.hiddenSince": "自 {date} 起隱藏 · 當地言論法規",
   "violations.case.history": "案件記錄",
   "violations.case.leadLifted": "此決定已撤銷。你的{type, select, universe {宇宙} other {故事}}已恢復顯示。",

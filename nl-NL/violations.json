@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "Zichtbaar voor",
   "violations.case.hidden": "Verborgen",
   "violations.case.hiddenIn": "Verborgen in {count, plural, one {# land} other {# landen}}",
-  "violations.case.hiddenInHint": "Lezers die vanuit deze landen browsen, zien een scherm “niet beschikbaar in jouw land”. Lezers overal elders merken hier niets van.",
+  "violations.case.hiddenInHint": "Lezers die vanuit deze landen browsen, zien een scherm “geblokkeerd in jouw land”. Lezers overal elders merken hier niets van.",
   "violations.case.hiddenSince": "Verborgen sinds {date} · lokale wet op de vrijheid van meningsuiting",
   "violations.case.history": "Geschiedenis van de zaak",
   "violations.case.leadLifted": "Deze beslissing is ingetrokken. Je {type, select, universe {universum} other {verhaal}} is weer zichtbaar.",

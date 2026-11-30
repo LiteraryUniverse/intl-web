@@ -7579,7 +7579,7 @@
   "violations.case.glance.visibleTo": "Látható nekik",
   "violations.case.hidden": "Rejtett",
   "violations.case.hiddenIn": "Rejtett {count, plural, one {# országban} other {# országban}}",
-  "violations.case.hiddenInHint": "Az ezekből az országokból böngésző olvasók egy „Nem érhető el az országodban” képernyőt látnak. Az összes többi országban az olvasókat ez nem érinti.",
+  "violations.case.hiddenInHint": "Az ezekből az országokból böngésző olvasók egy „Blokkolva az országodban” képernyőt látnak. Az összes többi országban az olvasókat ez nem érinti.",
   "violations.case.hiddenSince": "Rejtett {date} óta · helyi szólásszabadság-törvény",
   "violations.case.history": "Az ügy előzményei",
   "violations.case.leadLifted": "Ezt a döntést visszavontuk. {type, select, universe {Az univerzumod} other {A történeted}} újra látható.",

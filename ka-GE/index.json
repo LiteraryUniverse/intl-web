@@ -7579,7 +7579,7 @@
   "violations.case.glance.visibleTo": "ჩანს ვისთვის",
   "violations.case.hidden": "დამალულია",
   "violations.case.hiddenIn": "დამალულია {count, plural, one {# ქვეყანაში} other {# ქვეყანაში}}",
-  "violations.case.hiddenInHint": "ამ ქვეყნებიდან მომხმარებლები ხედავენ ეკრანს „თქვენს ქვეყანაში მიუწვდომელია“. სხვა ქვეყნების მკითხველებს ეს არ ეხებათ.",
+  "violations.case.hiddenInHint": "ამ ქვეყნებიდან მომხმარებლები ხედავენ ეკრანს „თქვენს ქვეყანაში დაბლოკილია“. სხვა ქვეყნების მკითხველებს ეს არ ეხებათ.",
   "violations.case.hiddenSince": "დამალულია {date}-დან · ადგილობრივი კანონი გამოხატვის თავისუფლებაზე",
   "violations.case.history": "საქმის ისტორია",
   "violations.case.leadLifted": "ეს გადაწყვეტილება გაუქმდა. თქვენი {type, select, universe {უნივერსუმი} other {ისტორია}} ისევ ჩანს.",

@@ -7579,7 +7579,7 @@
   "violations.case.glance.visibleTo": "Visível para",
   "violations.case.hidden": "Oculto",
   "violations.case.hiddenIn": "Oculto em {count, plural, one {# país} other {# países}}",
-  "violations.case.hiddenInHint": "Os leitores que navegam a partir destes países veem um ecrã de “não disponível no seu país”. Os leitores de todos os outros locais não são afetados.",
+  "violations.case.hiddenInHint": "Os leitores que navegam a partir destes países veem um ecrã de “bloqueado no seu país”. Os leitores de todos os outros locais não são afetados.",
   "violations.case.hiddenSince": "Oculto desde {date} · lei local sobre liberdade de expressão",
   "violations.case.history": "Histórico do caso",
   "violations.case.leadLifted": "Esta decisão foi revogada. {type, select, universe {O seu universo está} other {A sua história está}} novamente visível.",

@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "มองเห็นได้โดย",
   "violations.case.hidden": "ซ่อนอยู่",
   "violations.case.hiddenIn": "ซ่อนอยู่ใน {count, plural, other {# ประเทศ}}",
-  "violations.case.hiddenInHint": "ผู้อ่านที่เข้าชมจากประเทศเหล่านี้จะเห็นหน้าจอ “ไม่พร้อมใช้งานในประเทศของคุณ” ส่วนผู้อ่านในที่อื่นไม่ได้รับผลกระทบ",
+  "violations.case.hiddenInHint": "ผู้อ่านที่เข้าชมจากประเทศเหล่านี้จะเห็นหน้าจอ “ถูกบล็อกในประเทศของคุณ” ส่วนผู้อ่านในที่อื่นไม่ได้รับผลกระทบ",
   "violations.case.hiddenSince": "ซ่อนตั้งแต่ {date} · กฎหมายท้องถิ่นว่าด้วยการแสดงความคิดเห็น",
   "violations.case.history": "ประวัติเรื่อง",
   "violations.case.leadLifted": "การตัดสินนี้ถูกยกเลิกแล้ว{type, select, universe {จักรวาลของคุณ} other {เรื่องของคุณ}}กลับมาแสดงให้เห็นอีกครั้ง",

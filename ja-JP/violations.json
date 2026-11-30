@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "表示対象",
   "violations.case.hidden": "非表示",
   "violations.case.hiddenIn": "{count, plural, other {#か国}}で非表示",
-  "violations.case.hiddenInHint": "これらの国から閲覧している読者には「お住まいの国では利用できません」という画面が表示されます。それ以外の国の読者には影響しません。",
+  "violations.case.hiddenInHint": "これらの国から閲覧している読者には「お住まいの国でブロックされています」という画面が表示されます。それ以外の国の読者には影響しません。",
   "violations.case.hiddenSince": "{date}から非表示 · 現地の表現規制法",
   "violations.case.history": "ケースの履歴",
   "violations.case.leadLifted": "この判断は取り消されました。あなたの{type, select, universe {ユニバース} other {ストーリー}}は再び表示されています。",

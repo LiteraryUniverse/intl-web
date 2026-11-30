@@ -7579,7 +7579,7 @@
   "violations.case.glance.visibleTo": "Synligt för",
   "violations.case.hidden": "Dolt",
   "violations.case.hiddenIn": "Dolt i {count, plural, one {# land} other {# länder}}",
-  "violations.case.hiddenInHint": "Läsare som surfar från dessa länder ser en skärm med texten ”inte tillgängligt i ditt land”. Läsare i övriga länder påverkas inte.",
+  "violations.case.hiddenInHint": "Läsare som surfar från dessa länder ser en skärm med texten ”blockerat i ditt land”. Läsare i övriga länder påverkas inte.",
   "violations.case.hiddenSince": "Dolt sedan {date} · lokal yttrandelag",
   "violations.case.history": "Ärendehistorik",
   "violations.case.leadLifted": "Beslutet har hävts. {type, select, universe {Ditt universum} other {Din berättelse}} är synlig igen.",

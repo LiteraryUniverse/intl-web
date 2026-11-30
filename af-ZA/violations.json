@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "Sigbaar vir",
   "violations.case.hidden": "Versteek",
   "violations.case.hiddenIn": "Versteek in {count, plural, one {# land} other {# lande}}",
-  "violations.case.hiddenInHint": "Lesers wat vanuit hierdie lande blaai, sien 'n “nie beskikbaar in jou land nie”-skerm. Lesers elders word nie geraak nie.",
+  "violations.case.hiddenInHint": "Lesers wat vanuit hierdie lande blaai, sien 'n “geblokkeer in jou land”-skerm. Lesers elders word nie geraak nie.",
   "violations.case.hiddenSince": "Versteek sedert {date} · plaaslike spraakwet",
   "violations.case.history": "Saakgeskiedenis",
   "violations.case.leadLifted": "Hierdie besluit is opgehef. Jou {type, select, universe {heelal} other {storie}} is weer sigbaar.",

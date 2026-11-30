@@ -7579,7 +7579,7 @@
   "violations.case.glance.visibleTo": "Näkyvissä kenelle",
   "violations.case.hidden": "Piilotettu",
   "violations.case.hiddenIn": "Piilotettu {count, plural, one {# maassa} other {# maassa}}",
-  "violations.case.hiddenInHint": "Näistä maista selaavat lukijat näkevät näkymän ”ei saatavilla maassasi”. Muualla olevia lukijoita tämä ei koske.",
+  "violations.case.hiddenInHint": "Näistä maista selaavat lukijat näkevät näkymän ”estetty maassasi”. Muualla olevia lukijoita tämä ei koske.",
   "violations.case.hiddenSince": "Piilotettu {date} alkaen · paikallinen sananvapauslaki",
   "violations.case.history": "Tapauksen historia",
   "violations.case.leadLifted": "Tämä päätös on peruttu. {type, select, universe {Universumisi on taas näkyvissä.} other {Tarinasi on taas näkyvissä.}}",

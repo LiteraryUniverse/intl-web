@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "Videbla al",
   "violations.case.hidden": "Kaŝita",
   "violations.case.hiddenIn": "Kaŝita en {count, plural, one {# lando} other {# landoj}}",
-  "violations.case.hiddenInHint": "Legantoj, kiuj foliumas el ĉi tiuj landoj, vidas ekranon “ne disponebla en via lando”. Legantoj ĉie alie ne estas tuŝitaj.",
+  "violations.case.hiddenInHint": "Legantoj, kiuj foliumas el ĉi tiuj landoj, vidas ekranon “blokita en via lando”. Legantoj ĉie alie ne estas tuŝitaj.",
   "violations.case.hiddenSince": "Kaŝita ekde {date} · loka leĝo pri esprimlibereco",
   "violations.case.history": "Historio de la kazo",
   "violations.case.leadLifted": "Ĉi tiu decido estis nuligita. Via {type, select, universe {universo} other {rakonto}} denove estas videbla.",

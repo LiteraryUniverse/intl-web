@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "Widoczne dla",
   "violations.case.hidden": "Ukryte",
   "violations.case.hiddenIn": "Ukryte w: {count, plural, one {# kraj} few {# kraje} many {# krajów} other {# kraju}}",
-  "violations.case.hiddenInHint": "Czytelnicy przeglądający z tych krajów widzą ekran „niedostępne w Twoim kraju”. Czytelnicy w pozostałych krajach nie odczuwają zmian.",
+  "violations.case.hiddenInHint": "Czytelnicy przeglądający z tych krajów widzą ekran „zablokowane w Twoim kraju”. Czytelnicy w pozostałych krajach nie odczuwają zmian.",
   "violations.case.hiddenSince": "Ukryte od {date} · lokalne prawo dotyczące wypowiedzi",
   "violations.case.history": "Historia sprawy",
   "violations.case.leadLifted": "Ta decyzja została uchylona. {type, select, universe {Twoje uniwersum jest} other {Twoja opowieść jest}} znów widoczne.",

@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "Visibile a",
   "violations.case.hidden": "Nascosto",
   "violations.case.hiddenIn": "Nascosto in {count, plural, one {# paese} other {# paesi}}",
-  "violations.case.hiddenInHint": "I lettori che navigano da questi paesi vedono una schermata “non disponibile nel tuo paese”. I lettori di tutti gli altri paesi non sono interessati.",
+  "violations.case.hiddenInHint": "I lettori che navigano da questi paesi vedono una schermata “bloccato nel tuo paese”. I lettori di tutti gli altri paesi non sono interessati.",
   "violations.case.hiddenSince": "Nascosto dal {date} · legge locale sulla libertà di espressione",
   "violations.case.history": "Cronologia del caso",
   "violations.case.leadLifted": "Questa decisione è stata revocata. {type, select, universe {Il tuo universo è di nuovo visibile.} other {La tua storia è di nuovo visibile.}}",

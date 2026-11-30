@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "גלוי ל",
   "violations.case.hidden": "מוסתר",
   "violations.case.hiddenIn": "מוסתר ב{count, plural, one {מדינה אחת} two {שתי מדינות} other {-# מדינות}}",
-  "violations.case.hiddenInHint": "קוראים שגולשים מהמדינות האלה רואים מסך “לא זמין במדינה שלך”. קוראים בכל מקום אחר אינם מושפעים.",
+  "violations.case.hiddenInHint": "קוראים שגולשים מהמדינות האלה רואים מסך “חסום במדינה שלך”. קוראים בכל מקום אחר אינם מושפעים.",
   "violations.case.hiddenSince": "מוסתר מאז {date} · חוק מקומי בנושא חופש הביטוי",
   "violations.case.history": "היסטוריית התיק",
   "violations.case.leadLifted": "ההחלטה בוטלה. {type, select, universe {היקום שלך גלוי} other {הסיפור שלך גלוי}} שוב.",

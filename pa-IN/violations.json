@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "ਇਨ੍ਹਾਂ ਨੂੰ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ",
   "violations.case.hidden": "ਲੁਕਿਆ ਹੋਇਆ",
   "violations.case.hiddenIn": "{count, plural, one {# ਦੇਸ਼} other {# ਦੇਸ਼ਾਂ}} ਵਿੱਚ ਲੁਕਿਆ ਹੋਇਆ",
-  "violations.case.hiddenInHint": "ਇਨ੍ਹਾਂ ਦੇਸ਼ਾਂ ਤੋਂ ਬ੍ਰਾਊਜ਼ ਕਰਨ ਵਾਲੇ ਪਾਠਕਾਂ ਨੂੰ “ਤੁਹਾਡੇ ਦੇਸ਼ ਵਿੱਚ ਉਪਲਬਧ ਨਹੀਂ” ਸਕ੍ਰੀਨ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ। ਹੋਰ ਥਾਵਾਂ ਦੇ ਪਾਠਕਾਂ ’ਤੇ ਕੋਈ ਅਸਰ ਨਹੀਂ ਪੈਂਦਾ।",
+  "violations.case.hiddenInHint": "ਇਨ੍ਹਾਂ ਦੇਸ਼ਾਂ ਤੋਂ ਬ੍ਰਾਊਜ਼ ਕਰਨ ਵਾਲੇ ਪਾਠਕਾਂ ਨੂੰ “ਤੁਹਾਡੇ ਦੇਸ਼ ਵਿੱਚ ਬਲੌਕ ਹੈ” ਸਕ੍ਰੀਨ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ। ਹੋਰ ਥਾਵਾਂ ਦੇ ਪਾਠਕਾਂ ’ਤੇ ਕੋਈ ਅਸਰ ਨਹੀਂ ਪੈਂਦਾ।",
   "violations.case.hiddenSince": "{date} ਤੋਂ ਲੁਕਿਆ ਹੋਇਆ · ਸਥਾਨਕ ਪ੍ਰਗਟਾਵੇ ਸੰਬੰਧੀ ਕਾਨੂੰਨ",
   "violations.case.history": "ਮਾਮਲੇ ਦਾ ਇਤਿਹਾਸ",
   "violations.case.leadLifted": "ਇਹ ਫ਼ੈਸਲਾ ਹਟਾ ਦਿੱਤਾ ਗਿਆ ਹੈ। {type, select, universe {ਤੁਹਾਡਾ ਬ੍ਰਹਮੰਡ} other {ਤੁਹਾਡੀ ਕਹਾਣੀ}} ਦੁਬਾਰਾ ਦਿਖਾਈ ਦੇ ਰਹੀ ਹੈ।",

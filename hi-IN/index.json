@@ -7579,7 +7579,7 @@
   "violations.case.glance.visibleTo": "इन्हें दिखता है",
   "violations.case.hidden": "छिपा हुआ",
   "violations.case.hiddenIn": "{count, plural, one {# देश} other {# देशों}} में छिपा है",
-  "violations.case.hiddenInHint": "इन देशों से ब्राउज़ करने वाले पाठकों को “आपके देश में उपलब्ध नहीं है” स्क्रीन दिखती है। बाकी सभी जगह के पाठकों पर कोई असर नहीं पड़ता।",
+  "violations.case.hiddenInHint": "इन देशों से ब्राउज़ करने वाले पाठकों को “आपके देश में ब्लॉक है” स्क्रीन दिखती है। बाकी सभी जगह के पाठकों पर कोई असर नहीं पड़ता।",
   "violations.case.hiddenSince": "{date} से छिपा है · स्थानीय अभिव्यक्ति कानून",
   "violations.case.history": "केस का इतिहास",
   "violations.case.leadLifted": "यह निर्णय हटा लिया गया। आपका {type, select, universe {ब्रह्मांड} other {कहानी}} फिर से दिख रहा है।",

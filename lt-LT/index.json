@@ -7579,7 +7579,7 @@
   "violations.case.glance.visibleTo": "Matoma",
   "violations.case.hidden": "Paslėpta",
   "violations.case.hiddenIn": "Paslėpta {count, plural, one {# šalyje} few {# šalyse} other {# šalių}}",
-  "violations.case.hiddenInHint": "Skaitytojai, naršantys iš šių šalių, mato ekraną „nepasiekiama jūsų šalyje“. Kitų šalių skaitytojams tai neturi įtakos.",
+  "violations.case.hiddenInHint": "Skaitytojai, naršantys iš šių šalių, mato ekraną „užblokuota jūsų šalyje“. Kitų šalių skaitytojams tai neturi įtakos.",
   "violations.case.hiddenSince": "Paslėpta nuo {date} · vietos įstatymas dėl žodžio laisvės",
   "violations.case.history": "Bylos istorija",
   "violations.case.leadLifted": "Šis sprendimas panaikintas. Jūsų {type, select, universe {visata} other {istorija}} vėl matoma.",

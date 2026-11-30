@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "Visible per a",
   "violations.case.hidden": "Amagat",
   "violations.case.hiddenIn": "Amagat a {count, plural, one {# país} other {# països}}",
-  "violations.case.hiddenInHint": "Els lectors que naveguen des d'aquests països veuen una pantalla de «no disponible al teu país». Els lectors de la resta de llocs no es veuen afectats.",
+  "violations.case.hiddenInHint": "Els lectors que naveguen des d'aquests països veuen una pantalla de «bloquejat al teu país». Els lectors de la resta de llocs no es veuen afectats.",
   "violations.case.hiddenSince": "Amagat des del {date} · llei local d'expressió",
   "violations.case.history": "Historial del cas",
   "violations.case.leadLifted": "Aquesta decisió s'ha revocat. {type, select, universe {El teu univers torna a ser visible.} other {La teva història torna a ser visible.}}",

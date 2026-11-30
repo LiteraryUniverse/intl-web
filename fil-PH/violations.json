@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "Nakikita ng",
   "violations.case.hidden": "Nakatago",
   "violations.case.hiddenIn": "Nakatago sa {count, plural, one {# bansa} other {# bansa}}",
-  "violations.case.hiddenInHint": "Ang mga mambabasang nagba-browse mula sa mga bansang ito ay makakakita ng screen na “hindi available sa iyong bansa.” Hindi apektado ang mga mambabasa sa lahat ng iba pang lugar.",
+  "violations.case.hiddenInHint": "Ang mga mambabasang nagba-browse mula sa mga bansang ito ay makakakita ng screen na “naka-block sa iyong bansa.” Hindi apektado ang mga mambabasa sa lahat ng iba pang lugar.",
   "violations.case.hiddenSince": "Nakatago mula {date} · lokal na batas sa pananalita",
   "violations.case.history": "Kasaysayan ng kaso",
   "violations.case.leadLifted": "Binawi ang desisyong ito. {type, select, universe {Nakikita na ulit ang iyong uniberso.} other {Nakikita na ulit ang iyong kuwento.}}",

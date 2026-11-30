@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "यांना दिसते",
   "violations.case.hidden": "लपवलेले",
   "violations.case.hiddenIn": "{count, plural, one {# देशात} other {# देशांत}} लपवलेले",
-  "violations.case.hiddenInHint": "या देशांतून ब्राउझ करणाऱ्या वाचकांना “तुमच्या देशात उपलब्ध नाही” अशी स्क्रीन दिसते. इतर सर्व ठिकाणच्या वाचकांवर परिणाम होत नाही.",
+  "violations.case.hiddenInHint": "या देशांतून ब्राउझ करणाऱ्या वाचकांना “तुमच्या देशात ब्लॉक आहे” अशी स्क्रीन दिसते. इतर सर्व ठिकाणच्या वाचकांवर परिणाम होत नाही.",
   "violations.case.hiddenSince": "{date} पासून लपवलेले · स्थानिक अभिव्यक्ती कायदा",
   "violations.case.history": "केसचा इतिहास",
   "violations.case.leadLifted": "हा निर्णय मागे घेण्यात आला. तुमची {type, select, universe {ब्रह्मांड} other {कथा}} पुन्हा दिसत आहे.",

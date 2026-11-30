@@ -7579,7 +7579,7 @@
   "violations.case.glance.visibleTo": "ఎవరికి కనిపిస్తుంది",
   "violations.case.hidden": "దాచబడింది",
   "violations.case.hiddenIn": "{count, plural, one {# దేశంలో} other {# దేశాల్లో}} దాచబడింది",
-  "violations.case.hiddenInHint": "ఈ దేశాల నుండి బ్రౌజ్ చేసే పాఠకులకు “మీ దేశంలో అందుబాటులో లేదు” స్క్రీన్ కనిపిస్తుంది. ఇతర చోట్ల ఉన్న పాఠకులపై ప్రభావం ఉండదు.",
+  "violations.case.hiddenInHint": "ఈ దేశాల నుండి బ్రౌజ్ చేసే పాఠకులకు “మీ దేశంలో బ్లాక్ చేయబడింది” స్క్రీన్ కనిపిస్తుంది. ఇతర చోట్ల ఉన్న పాఠకులపై ప్రభావం ఉండదు.",
   "violations.case.hiddenSince": "{date} నుండి దాచబడింది · స్థానిక వాక్ స్వాతంత్ర్య చట్టం",
   "violations.case.history": "కేసు చరిత్ర",
   "violations.case.leadLifted": "ఈ నిర్ణయం ఎత్తివేయబడింది. {type, select, universe {మీ యూనివర్స్} other {మీ కథ}} మళ్లీ కనిపిస్తోంది.",

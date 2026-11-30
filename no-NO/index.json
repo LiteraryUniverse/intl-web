@@ -7579,7 +7579,7 @@
   "violations.case.glance.visibleTo": "Synlig for",
   "violations.case.hidden": "Skjult",
   "violations.case.hiddenIn": "Skjult i {count, plural, one {# land} other {# land}}",
-  "violations.case.hiddenInHint": "Lesere som surfer fra disse landene ser en skjerm med «ikke tilgjengelig i landet ditt». Lesere alle andre steder påvirkes ikke.",
+  "violations.case.hiddenInHint": "Lesere som surfer fra disse landene ser en skjerm med «blokkert i landet ditt». Lesere alle andre steder påvirkes ikke.",
   "violations.case.hiddenSince": "Skjult siden {date} · lokal lov om ytringsfrihet",
   "violations.case.history": "Sakshistorikk",
   "violations.case.leadLifted": "Denne avgjørelsen er opphevet. {type, select, universe {Universet ditt} other {Historien din}} er synlig igjen.",

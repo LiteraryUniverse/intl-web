@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "Viditeľné pre",
   "violations.case.hidden": "Skryté",
   "violations.case.hiddenIn": "Skryté v {count, plural, one {# krajine} few {# krajinách} many {# krajiny} other {# krajinách}}",
-  "violations.case.hiddenInHint": "Čitatelia, ktorí prehliadajú z týchto krajín, uvidia obrazovku „nedostupné vo vašej krajine“. Čitateľov v ostatných krajinách sa to netýka.",
+  "violations.case.hiddenInHint": "Čitatelia, ktorí prehliadajú z týchto krajín, uvidia obrazovku „zablokované vo vašej krajine“. Čitateľov v ostatných krajinách sa to netýka.",
   "violations.case.hiddenSince": "Skryté od {date} · miestny zákon o slobode prejavu",
   "violations.case.history": "História prípadu",
   "violations.case.leadLifted": "Toto rozhodnutie bolo zrušené. {type, select, universe {Váš vesmír je opäť viditeľný} other {Váš príbeh je opäť viditeľný}}.",

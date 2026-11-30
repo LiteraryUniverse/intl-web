@@ -7579,7 +7579,7 @@
   "violations.case.glance.visibleTo": "Synligt for",
   "violations.case.hidden": "Skjult",
   "violations.case.hiddenIn": "Skjult i {count, plural, one {# land} other {# lande}}",
-  "violations.case.hiddenInHint": "Læsere, der browser fra disse lande, ser en skærm med “ikke tilgængelig i dit land”. Læsere alle andre steder er upåvirkede.",
+  "violations.case.hiddenInHint": "Læsere, der browser fra disse lande, ser en skærm med “blokeret i dit land”. Læsere alle andre steder er upåvirkede.",
   "violations.case.hiddenSince": "Skjult siden {date} · lokal ytringslov",
   "violations.case.history": "Sagshistorik",
   "violations.case.leadLifted": "Denne afgørelse er ophævet. {type, select, universe {Dit univers er synligt igen.} other {Din historie er synlig igen.}}",

@@ -7579,7 +7579,7 @@
   "violations.case.glance.visibleTo": "Видно для",
   "violations.case.hidden": "Скрыто",
   "violations.case.hiddenIn": "Скрыто в {count, plural, one {# стране} few {# странах} many {# странах} other {# стране}}",
-  "violations.case.hiddenInHint": "Читатели из этих стран видят экран «недоступно в вашей стране». Читатели из остальных стран это не затрагивает.",
+  "violations.case.hiddenInHint": "Читатели из этих стран видят экран «заблокировано в вашей стране». Читатели из остальных стран это не затрагивает.",
   "violations.case.hiddenSince": "Скрыто с {date} · местный закон об ограничении свободы слова",
   "violations.case.history": "История дела",
   "violations.case.leadLifted": "Это решение отменено. {type, select, universe {Ваша вселенная снова видна} other {Ваша история снова видна}}.",

@@ -7579,7 +7579,7 @@
   "violations.case.glance.visibleTo": "ظاهر لـ",
   "violations.case.hidden": "مخفي",
   "violations.case.hiddenIn": "مخفي في {count, plural, zero {# دولة} one {دولة واحدة} two {دولتين} few {# دول} many {# دولة} other {# دولة}}",
-  "violations.case.hiddenInHint": "يرى القرّاء الذين يتصفحون من هذه الدول شاشة «غير متاح في بلدك». ولا يتأثر القرّاء في أي مكان آخر.",
+  "violations.case.hiddenInHint": "يرى القرّاء الذين يتصفحون من هذه الدول شاشة «محجوب في بلدك». ولا يتأثر القرّاء في أي مكان آخر.",
   "violations.case.hiddenSince": "مخفي منذ {date} · قانون محلي بشأن حرية التعبير",
   "violations.case.history": "سجل الحالة",
   "violations.case.leadLifted": "تم رفع هذا القرار. {type, select, universe {كونك ظاهر} other {قصتك ظاهرة}} من جديد.",

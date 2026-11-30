@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "Ορατό σε",
   "violations.case.hidden": "Κρυφό",
   "violations.case.hiddenIn": "Κρυφό σε {count, plural, one {# χώρα} other {# χώρες}}",
-  "violations.case.hiddenInHint": "Οι αναγνώστες που περιηγούνται από αυτές τις χώρες βλέπουν μια οθόνη «δεν είναι διαθέσιμο στη χώρα σου». Οι αναγνώστες παντού αλλού δεν επηρεάζονται.",
+  "violations.case.hiddenInHint": "Οι αναγνώστες που περιηγούνται από αυτές τις χώρες βλέπουν μια οθόνη «αποκλεισμένο στη χώρα σου». Οι αναγνώστες παντού αλλού δεν επηρεάζονται.",
   "violations.case.hiddenSince": "Κρυφό από {date} · τοπικός νόμος για την ελευθερία έκφρασης",
   "violations.case.history": "Ιστορικό υπόθεσης",
   "violations.case.leadLifted": "Αυτή η απόφαση ανακλήθηκε. {type, select, universe {Το σύμπαν σου είναι ξανά ορατό.} other {Η ιστορία σου είναι ξανά ορατή.}}",

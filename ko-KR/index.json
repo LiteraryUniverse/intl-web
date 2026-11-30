@@ -7579,7 +7579,7 @@
   "violations.case.glance.visibleTo": "공개 대상",
   "violations.case.hidden": "숨김",
   "violations.case.hiddenIn": "{count, plural, other {#개국}}에서 숨김",
-  "violations.case.hiddenInHint": "이 국가에서 접속한 독자에게는 “해당 국가에서 이용할 수 없음” 화면이 표시돼요. 그 외 지역의 독자에게는 영향이 없어요.",
+  "violations.case.hiddenInHint": "이 국가에서 접속한 독자에게는 “회원님의 국가에서 차단됨” 화면이 표시돼요. 그 외 지역의 독자에게는 영향이 없어요.",
   "violations.case.hiddenSince": "{date}부터 숨김 · 현지 표현 규제법",
   "violations.case.history": "케이스 기록",
   "violations.case.leadLifted": "이 결정은 철회되었어요. 회원님의 {type, select, universe {유니버스} other {스토리}}가 다시 표시돼요.",

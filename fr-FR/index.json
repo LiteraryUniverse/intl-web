@@ -7579,7 +7579,7 @@
   "violations.case.glance.visibleTo": "Visible par",
   "violations.case.hidden": "Masqué",
   "violations.case.hiddenIn": "Masqué dans {count, plural, one {# pays} many {# de pays} other {# pays}}",
-  "violations.case.hiddenInHint": "Les lecteurs qui naviguent depuis ces pays voient un écran « non disponible dans votre pays ». Les lecteurs de tous les autres pays ne sont pas concernés.",
+  "violations.case.hiddenInHint": "Les lecteurs qui naviguent depuis ces pays voient un écran « bloqué dans votre pays ». Les lecteurs de tous les autres pays ne sont pas concernés.",
   "violations.case.hiddenSince": "Masqué depuis le {date} · loi locale sur la liberté d’expression",
   "violations.case.history": "Historique du dossier",
   "violations.case.leadLifted": "Cette décision a été levée. {type, select, universe {Votre univers est de nouveau visible.} other {Votre histoire est de nouveau visible.}}",

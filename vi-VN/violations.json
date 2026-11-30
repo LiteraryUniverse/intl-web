@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "Hiển thị với",
   "violations.case.hidden": "Đã ẩn",
   "violations.case.hiddenIn": "Bị ẩn ở {count, plural, other {# quốc gia}}",
-  "violations.case.hiddenInHint": "Độc giả truy cập từ các quốc gia này sẽ thấy màn hình “không khả dụng ở quốc gia của bạn”. Độc giả ở những nơi khác không bị ảnh hưởng.",
+  "violations.case.hiddenInHint": "Độc giả truy cập từ các quốc gia này sẽ thấy màn hình “bị chặn ở quốc gia của bạn”. Độc giả ở những nơi khác không bị ảnh hưởng.",
   "violations.case.hiddenSince": "Bị ẩn từ {date} · luật địa phương về phát ngôn",
   "violations.case.history": "Lịch sử vụ việc",
   "violations.case.leadLifted": "Quyết định này đã được gỡ bỏ. {type, select, universe {Vũ trụ của bạn} other {Câu chuyện của bạn}} đã hiển thị trở lại.",

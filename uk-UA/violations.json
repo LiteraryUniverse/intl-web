@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "Видно для",
   "violations.case.hidden": "Приховано",
   "violations.case.hiddenIn": "Приховано в {count, plural, one {# країні} few {# країнах} many {# країнах} other {# країні}}",
-  "violations.case.hiddenInHint": "Читачі з цих країн бачать екран «недоступно у вашій країні». Читачів в інших країнах це не стосується.",
+  "violations.case.hiddenInHint": "Читачі з цих країн бачать екран «заблоковано у вашій країні». Читачів в інших країнах це не стосується.",
   "violations.case.hiddenSince": "Приховано з {date} · місцевий закон про обмеження висловлювань",
   "violations.case.history": "Історія справи",
   "violations.case.leadLifted": "Це рішення скасовано. {type, select, universe {Ваш всесвіт знову видно} other {Вашу історію знову видно}}.",

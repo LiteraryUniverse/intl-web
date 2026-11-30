@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "Terlihat oleh",
   "violations.case.hidden": "Disembunyikan",
   "violations.case.hiddenIn": "Disembunyikan di {count, plural, other {# negara}}",
-  "violations.case.hiddenInHint": "Pembaca yang menjelajah dari negara-negara ini akan melihat layar “tidak tersedia di negara Anda”. Pembaca di tempat lain tidak terpengaruh.",
+  "violations.case.hiddenInHint": "Pembaca yang menjelajah dari negara-negara ini akan melihat layar “diblokir di negara Anda”. Pembaca di tempat lain tidak terpengaruh.",
   "violations.case.hiddenSince": "Disembunyikan sejak {date} · hukum kebebasan berbicara setempat",
   "violations.case.history": "Riwayat kasus",
   "violations.case.leadLifted": "Keputusan ini telah dicabut. {type, select, universe {Universe} other {Cerita}} Anda terlihat kembali.",

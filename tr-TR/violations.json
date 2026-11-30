@@ -21,7 +21,7 @@
   "violations.case.glance.visibleTo": "Görenler",
   "violations.case.hidden": "Gizli",
   "violations.case.hiddenIn": "{count, plural, other {# ülkede}} gizli",
-  "violations.case.hiddenInHint": "Bu ülkelerden göz atan okurlar “ülkenizde kullanılamıyor” ekranını görür. Diğer ülkelerdeki okurlar etkilenmez.",
+  "violations.case.hiddenInHint": "Bu ülkelerden göz atan okurlar “ülkenizde engellendi” ekranını görür. Diğer ülkelerdeki okurlar etkilenmez.",
   "violations.case.hiddenSince": "{date} tarihinden beri gizli · yerel ifade özgürlüğü yasası",
   "violations.case.history": "Dosya geçmişi",
   "violations.case.leadLifted": "Bu karar kaldırıldı. {type, select, universe {Evreniniz} other {Hikayeniz}} yeniden görünür.",

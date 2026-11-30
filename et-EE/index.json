@@ -7579,7 +7579,7 @@
   "violations.case.glance.visibleTo": "Nähtav kellele",
   "violations.case.hidden": "Peidetud",
   "violations.case.hiddenIn": "Peidetud {count, plural, one {# riigis} other {# riigis}}",
-  "violations.case.hiddenInHint": "Nende riikide lugejad näevad ekraani „Teie riigis pole saadaval“. Kõikjal mujal lugejaid see ei mõjuta.",
+  "violations.case.hiddenInHint": "Nende riikide lugejad näevad ekraani „Sinu riigis blokeeritud“. Kõikjal mujal lugejaid see ei mõjuta.",
   "violations.case.hiddenSince": "Peidetud alates {date} · kohalik sõnavabaduse seadus",
   "violations.case.history": "Juhtumi ajalugu",
   "violations.case.leadLifted": "See otsus tühistati. {type, select, universe {Sinu universum on taas nähtav.} other {Sinu lugu on taas nähtav.}}",
