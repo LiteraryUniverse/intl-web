@@ -1100,6 +1100,8 @@
   "blog.widget.mailingList": "Postiloend",
   "blog.widget.mailingList.hint": "Siin liituvad lugejad teie postiloendiga. Lülitage loend ajaveebi seadetes sisse, muidu ei näe lugejad midagi.",
   "blog.widget.readingLists.hint": "Valige avalikud lugemisnimekirjad, et näidata neid koos teostega.",
+  "blog.widget.readingLists.heading": "Pealkiri (asendab nime, kui loend on ainult üks)",
+  "blog.widget.readingLists.description": "Tekst (asendab kirjelduse, kui loend on ainult üks)",
   "blog.section.mailingList": "Postiloend",
   "blog.pages.templates.mailingList": "Postiloend",
   "blog.pages.templates.mailingList.hint": "Liitumisvorm teie postiloendi jaoks.",

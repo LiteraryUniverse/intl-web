@@ -1100,6 +1100,8 @@
   "blog.widget.mailingList": "মেইলিং লিস্ট",
   "blog.widget.mailingList.hint": "পাঠকেরা এখানে আপনার মেইলিং লিস্টে যোগ দেন। ব্লগ সেটিংসে তালিকাটি চালু করুন, নইলে পাঠকেরা কিছুই দেখবেন না।",
   "blog.widget.readingLists.hint": "সর্বজনীন পড়ার তালিকা বেছে নিন, সেগুলো রচনাসহ এখানে দেখানো হবে।",
+  "blog.widget.readingLists.heading": "শিরোনাম (একটিমাত্র তালিকা থাকলে তার নামের বদলে)",
+  "blog.widget.readingLists.description": "লেখা (একটিমাত্র তালিকা থাকলে তার বিবরণের বদলে)",
   "blog.section.mailingList": "মেইলিং লিস্ট",
   "blog.pages.templates.mailingList": "মেইলিং লিস্ট",
   "blog.pages.templates.mailingList.hint": "আপনার মেইলিং লিস্টের জন্য একটি সাইন-আপ ফর্ম।",

@@ -1100,6 +1100,8 @@
   "blog.widget.mailingList": "Mailingliste",
   "blog.widget.mailingList.hint": "Hier treten Leser Ihrer Mailingliste bei. Aktivieren Sie die Liste in den Blog-Einstellungen, sonst sehen Leser nichts.",
   "blog.widget.readingLists.hint": "Wählen Sie öffentliche Leselisten aus, um sie mit ihren Werken anzuzeigen.",
+  "blog.widget.readingLists.heading": "Überschrift (ersetzt den Namen, wenn es nur eine Liste ist)",
+  "blog.widget.readingLists.description": "Text (ersetzt die Beschreibung, wenn es nur eine Liste ist)",
   "blog.section.mailingList": "Mailingliste",
   "blog.pages.templates.mailingList": "Mailingliste",
   "blog.pages.templates.mailingList.hint": "Ein Anmeldeformular für Ihre Mailingliste.",

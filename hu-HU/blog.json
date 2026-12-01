@@ -820,6 +820,8 @@
   "blog.widget.mailingList": "Levelezőlista",
   "blog.widget.mailingList.hint": "Az olvasók itt csatlakoznak a levelezőlistájához. Kapcsolja be a listát a blog beállításaiban, különben az olvasók nem látnak semmit.",
   "blog.widget.readingLists.hint": "Válasszon nyilvános olvasási listákat, hogy a műveikkel együtt jelenjenek meg.",
+  "blog.widget.readingLists.heading": "Címsor (egyetlen lista esetén a neve helyett)",
+  "blog.widget.readingLists.description": "Szöveg (egyetlen lista esetén a leírása helyett)",
   "blog.section.mailingList": "Levelezőlista",
   "blog.pages.templates.mailingList": "Levelezőlista",
   "blog.pages.templates.mailingList.hint": "Feliratkozási űrlap a levelezőlistájához.",

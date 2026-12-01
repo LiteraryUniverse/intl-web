@@ -1100,6 +1100,8 @@
   "blog.widget.mailingList": "Danh sách gửi thư",
   "blog.widget.mailingList.hint": "Độc giả tham gia danh sách gửi thư của bạn tại đây. Hãy bật danh sách trong cài đặt blog, nếu không độc giả sẽ không thấy gì.",
   "blog.widget.readingLists.hint": "Chọn danh sách đọc công khai để hiển thị cùng các tác phẩm trong đó.",
+  "blog.widget.readingLists.heading": "Tiêu đề (thay cho tên khi chỉ có một danh sách)",
+  "blog.widget.readingLists.description": "Văn bản (thay cho mô tả khi chỉ có một danh sách)",
   "blog.section.mailingList": "Danh sách gửi thư",
   "blog.pages.templates.mailingList": "Danh sách gửi thư",
   "blog.pages.templates.mailingList.hint": "Biểu mẫu đăng ký vào danh sách gửi thư của bạn.",

@@ -1100,6 +1100,8 @@
   "blog.widget.mailingList": "القائمة البريدية",
   "blog.widget.mailingList.hint": "ينضم القراء إلى قائمتك البريدية هنا. شغّل القائمة من إعدادات المدونة، وإلا فلن يرى القراء شيئًا.",
   "blog.widget.readingLists.hint": "اختر قوائم قراءة عامة لعرضها مع أعمالها.",
+  "blog.widget.readingLists.heading": "عنوان (يحل محل اسم القائمة إن كانت واحدة)",
+  "blog.widget.readingLists.description": "نص (يحل محل وصف القائمة إن كانت واحدة)",
   "blog.section.mailingList": "القائمة البريدية",
   "blog.pages.templates.mailingList": "القائمة البريدية",
   "blog.pages.templates.mailingList.hint": "نموذج اشتراك للقائمة البريدية الخاصة بك.",

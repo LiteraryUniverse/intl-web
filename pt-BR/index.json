@@ -1100,6 +1100,8 @@
   "blog.widget.mailingList": "Lista de e-mails",
   "blog.widget.mailingList.hint": "Os leitores entram na sua lista de e-mails aqui. Ative a lista nas configurações do blog, ou os leitores não verão nada.",
   "blog.widget.readingLists.hint": "Escolha listas de leitura públicas para mostrá-las com as obras.",
+  "blog.widget.readingLists.heading": "Título (substitui o nome quando há uma única lista)",
+  "blog.widget.readingLists.description": "Texto (substitui a descrição quando há uma única lista)",
   "blog.section.mailingList": "Lista de e-mails",
   "blog.pages.templates.mailingList": "Lista de e-mails",
   "blog.pages.templates.mailingList.hint": "Um formulário de inscrição para a sua lista de e-mails.",

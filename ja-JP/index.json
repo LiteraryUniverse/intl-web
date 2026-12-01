@@ -1100,6 +1100,8 @@
   "blog.widget.mailingList": "メーリングリスト",
   "blog.widget.mailingList.hint": "ここで読者があなたのメーリングリストに参加します。ブログ設定でリストをオンにしないと、読者には何も表示されません。",
   "blog.widget.readingLists.hint": "公開されている読書リストを選ぶと、作品と一緒にここに表示されます。",
+  "blog.widget.readingLists.heading": "見出し（リストが1つのとき、名前の代わりに表示）",
+  "blog.widget.readingLists.description": "テキスト（リストが1つのとき、説明の代わりに表示）",
   "blog.section.mailingList": "メーリングリスト",
   "blog.pages.templates.mailingList": "メーリングリスト",
   "blog.pages.templates.mailingList.hint": "メーリングリストの登録フォームです。",

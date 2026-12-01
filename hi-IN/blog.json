@@ -820,6 +820,8 @@
   "blog.widget.mailingList": "मेलिंग लिस्ट",
   "blog.widget.mailingList.hint": "पाठक यहाँ आपकी मेलिंग लिस्ट से जुड़ते हैं। ब्लॉग सेटिंग्स में सूची चालू करें, वरना पाठकों को कुछ नहीं दिखेगा।",
   "blog.widget.readingLists.hint": "सार्वजनिक पढ़ने की सूचियाँ चुनें, वे अपनी रचनाओं के साथ यहाँ दिखेंगी।",
+  "blog.widget.readingLists.heading": "शीर्षक (केवल एक सूची होने पर उसके नाम की जगह)",
+  "blog.widget.readingLists.description": "पाठ (केवल एक सूची होने पर उसके विवरण की जगह)",
   "blog.section.mailingList": "मेलिंग लिस्ट",
   "blog.pages.templates.mailingList": "मेलिंग लिस्ट",
   "blog.pages.templates.mailingList.hint": "आपकी मेलिंग लिस्ट के लिए साइन-अप फ़ॉर्म।",

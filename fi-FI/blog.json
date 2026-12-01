@@ -820,6 +820,8 @@
   "blog.widget.mailingList": "Postituslista",
   "blog.widget.mailingList.hint": "Täällä lukijat liittyvät postituslistallesi. Ota lista käyttöön blogin asetuksissa, muuten lukijat eivät näe mitään.",
   "blog.widget.readingLists.hint": "Valitse julkisia lukulistoja, niin ne näkyvät tässä teoksineen.",
+  "blog.widget.readingLists.heading": "Otsikko (korvaa nimen, kun listoja on vain yksi)",
+  "blog.widget.readingLists.description": "Teksti (korvaa kuvauksen, kun listoja on vain yksi)",
   "blog.section.mailingList": "Postituslista",
   "blog.pages.templates.mailingList": "Postituslista",
   "blog.pages.templates.mailingList.hint": "Liittymislomake postituslistallesi.",

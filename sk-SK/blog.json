@@ -820,6 +820,8 @@
   "blog.widget.mailingList": "Zoznam adresátov",
   "blog.widget.mailingList.hint": "Čitatelia sa tu pridávajú do vášho zoznamu adresátov. Zoznam zapnite v nastaveniach blogu, inak čitatelia nič neuvidia.",
   "blog.widget.readingLists.hint": "Vyberte verejné zoznamy čítania, zobrazia sa tu aj s dielami.",
+  "blog.widget.readingLists.heading": "Nadpis (nahradí názov, ak je zoznam len jeden)",
+  "blog.widget.readingLists.description": "Text (nahradí popis, ak je zoznam len jeden)",
   "blog.section.mailingList": "Zoznam adresátov",
   "blog.pages.templates.mailingList": "Zoznam adresátov",
   "blog.pages.templates.mailingList.hint": "Prihlasovací formulár do vášho zoznamu adresátov.",

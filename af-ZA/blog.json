@@ -820,6 +820,8 @@
   "blog.widget.mailingList": "Possery",
   "blog.widget.mailingList.hint": "Lesers sluit hier by jou possery aan. Skakel die lys aan in die blog-instellings, anders sien lesers niks nie.",
   "blog.widget.readingLists.hint": "Kies openbare leeslyste om hulle saam met hul werke te wys.",
+  "blog.widget.readingLists.heading": "Opskrif (vervang die naam van ’n enkele lys)",
+  "blog.widget.readingLists.description": "Teks (vervang die beskrywing van ’n enkele lys)",
   "blog.section.mailingList": "Possery",
   "blog.pages.templates.mailingList": "Possery",
   "blog.pages.templates.mailingList.hint": "'n Inskrywingsvorm vir jou possery.",

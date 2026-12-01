@@ -820,6 +820,8 @@
   "blog.widget.mailingList": "Mailingliste",
   "blog.widget.mailingList.hint": "Her tilmelder læsere sig din mailingliste. Slå listen til i bloggens indstillinger, ellers ser læserne ingenting.",
   "blog.widget.readingLists.hint": "Vælg offentlige læselister for at vise dem med deres værker.",
+  "blog.widget.readingLists.heading": "Overskrift (erstatter navnet, når der kun er én liste)",
+  "blog.widget.readingLists.description": "Tekst (erstatter beskrivelsen, når der kun er én liste)",
   "blog.section.mailingList": "Mailingliste",
   "blog.pages.templates.mailingList": "Mailingliste",
   "blog.pages.templates.mailingList.hint": "En tilmeldingsformular til din mailingliste.",

@@ -1100,6 +1100,8 @@
   "blog.widget.mailingList": "मेलिंग लिस्ट",
   "blog.widget.mailingList.hint": "वाचक येथे तुमच्या मेलिंग लिस्टमध्ये सामील होतात. ब्लॉग सेटिंग्जमध्ये यादी चालू करा, नाहीतर वाचकांना काहीही दिसणार नाही.",
   "blog.widget.readingLists.hint": "सार्वजनिक वाचन सूची निवडा, त्या त्यांच्या साहित्यकृतींसह येथे दिसतील.",
+  "blog.widget.readingLists.heading": "शीर्षक (एकच यादी असल्यास तिच्या नावाऐवजी)",
+  "blog.widget.readingLists.description": "मजकूर (एकच यादी असल्यास तिच्या वर्णनाऐवजी)",
   "blog.section.mailingList": "मेलिंग लिस्ट",
   "blog.pages.templates.mailingList": "मेलिंग लिस्ट",
   "blog.pages.templates.mailingList.hint": "तुमच्या मेलिंग लिस्टसाठी साइन-अप फॉर्म.",

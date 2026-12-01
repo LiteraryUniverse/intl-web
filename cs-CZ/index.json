@@ -1100,6 +1100,8 @@
   "blog.widget.mailingList": "Seznam odběratelů",
   "blog.widget.mailingList.hint": "Tady se čtenáři přihlašují k vašemu seznamu odběratelů. Seznam zapněte v nastavení blogu, jinak čtenáři neuvidí nic.",
   "blog.widget.readingLists.hint": "Vyberte veřejné seznamy četby, zobrazí se tu i s díly.",
+  "blog.widget.readingLists.heading": "Nadpis (nahradí název, je-li seznam jen jeden)",
+  "blog.widget.readingLists.description": "Text (nahradí popis, je-li seznam jen jeden)",
   "blog.section.mailingList": "Seznam odběratelů",
   "blog.pages.templates.mailingList": "Seznam odběratelů",
   "blog.pages.templates.mailingList.hint": "Přihlašovací formulář k vašemu seznamu odběratelů.",

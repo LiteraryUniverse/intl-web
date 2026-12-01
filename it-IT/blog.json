@@ -820,6 +820,8 @@
   "blog.widget.mailingList": "Mailing list",
   "blog.widget.mailingList.hint": "Qui i lettori si iscrivono alla sua mailing list. Attivi la lista nelle impostazioni del blog, altrimenti i lettori non vedono nulla.",
   "blog.widget.readingLists.hint": "Scelga liste di lettura pubbliche per mostrarle con le loro opere.",
+  "blog.widget.readingLists.heading": "Titolo (sostituisce il nome se c’è una sola lista)",
+  "blog.widget.readingLists.description": "Testo (sostituisce la descrizione se c’è una sola lista)",
   "blog.section.mailingList": "Mailing list",
   "blog.pages.templates.mailingList": "Mailing list",
   "blog.pages.templates.mailingList.hint": "Un modulo di iscrizione per la sua mailing list.",

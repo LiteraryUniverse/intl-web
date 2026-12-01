@@ -820,6 +820,8 @@
   "blog.widget.mailingList": "Pašto sąrašas",
   "blog.widget.mailingList.hint": "Čia skaitytojai prisijungia prie jūsų pašto sąrašo. Įjunkite sąrašą tinklaraščio nustatymuose, kitaip skaitytojai nieko nematys.",
   "blog.widget.readingLists.hint": "Pasirinkite viešus skaitymo sąrašus, kad jie būtų rodomi su kūriniais.",
+  "blog.widget.readingLists.heading": "Antraštė (pakeičia pavadinimą, kai sąrašas tik vienas)",
+  "blog.widget.readingLists.description": "Tekstas (pakeičia aprašymą, kai sąrašas tik vienas)",
   "blog.section.mailingList": "Pašto sąrašas",
   "blog.pages.templates.mailingList": "Pašto sąrašas",
   "blog.pages.templates.mailingList.hint": "Jūsų pašto sąrašo registracijos forma.",

@@ -820,6 +820,8 @@
   "blog.widget.mailingList": "Список рассылки",
   "blog.widget.mailingList.hint": "Здесь читатели подписываются на ваш список рассылки. Включите список в настройках блога, иначе читатели ничего не увидят.",
   "blog.widget.readingLists.hint": "Выберите открытые списки для чтения, чтобы показать их вместе с произведениями.",
+  "blog.widget.readingLists.heading": "Заголовок (заменяет название, если список один)",
+  "blog.widget.readingLists.description": "Текст (заменяет описание, если список один)",
   "blog.section.mailingList": "Список рассылки",
   "blog.pages.templates.mailingList": "Список рассылки",
   "blog.pages.templates.mailingList.hint": "Форма подписки на ваш список рассылки.",

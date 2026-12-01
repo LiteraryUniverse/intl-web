@@ -820,6 +820,8 @@
   "blog.widget.mailingList": "Lista mailingowa",
   "blog.widget.mailingList.hint": "Czytelnicy dołączają tutaj do Twojej listy mailingowej. Włącz listę w ustawieniach bloga, inaczej czytelnicy nic nie zobaczą.",
   "blog.widget.readingLists.hint": "Wybierz publiczne listy czytelnicze, aby pokazać je wraz z utworami.",
+  "blog.widget.readingLists.heading": "Nagłówek (zastępuje nazwę, gdy lista jest tylko jedna)",
+  "blog.widget.readingLists.description": "Tekst (zastępuje opis, gdy lista jest tylko jedna)",
   "blog.section.mailingList": "Lista mailingowa",
   "blog.pages.templates.mailingList": "Lista mailingowa",
   "blog.pages.templates.mailingList.hint": "Formularz zapisu na Twoją listę mailingową.",

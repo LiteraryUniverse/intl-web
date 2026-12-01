@@ -1100,6 +1100,8 @@
   "blog.widget.mailingList": "E-postlista",
   "blog.widget.mailingList.hint": "Här går läsare med i din e-postlista. Slå på listan i bloggens inställningar, annars ser läsarna ingenting.",
   "blog.widget.readingLists.hint": "Välj offentliga läslistor för att visa dem med sina verk.",
+  "blog.widget.readingLists.heading": "Rubrik (ersätter namnet när det bara finns en lista)",
+  "blog.widget.readingLists.description": "Text (ersätter beskrivningen när det bara finns en lista)",
   "blog.section.mailingList": "E-postlista",
   "blog.pages.templates.mailingList": "E-postlista",
   "blog.pages.templates.mailingList.hint": "Ett anmälningsformulär till din e-postlista.",

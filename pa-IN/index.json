@@ -1100,6 +1100,8 @@
   "blog.widget.mailingList": "ਮੇਲਿੰਗ ਸੂਚੀ",
   "blog.widget.mailingList.hint": "ਪਾਠਕ ਇੱਥੇ ਤੁਹਾਡੀ ਮੇਲਿੰਗ ਸੂਚੀ ਵਿੱਚ ਜੁੜਦੇ ਹਨ। ਬਲੌਗ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਸੂਚੀ ਚਾਲੂ ਕਰੋ, ਨਹੀਂ ਤਾਂ ਪਾਠਕਾਂ ਨੂੰ ਕੁਝ ਨਹੀਂ ਦਿਸੇਗਾ।",
   "blog.widget.readingLists.hint": "ਜਨਤਕ ਪੜ੍ਹਨ ਦੀਆਂ ਸੂਚੀਆਂ ਚੁਣੋ, ਉਹ ਆਪਣੀਆਂ ਰਚਨਾਵਾਂ ਸਮੇਤ ਇੱਥੇ ਦਿਖਣਗੀਆਂ।",
+  "blog.widget.readingLists.heading": "ਸਿਰਲੇਖ (ਇੱਕੋ ਸੂਚੀ ਹੋਣ ’ਤੇ ਉਸ ਦੇ ਨਾਮ ਦੀ ਥਾਂ)",
+  "blog.widget.readingLists.description": "ਲਿਖਤ (ਇੱਕੋ ਸੂਚੀ ਹੋਣ ’ਤੇ ਉਸ ਦੇ ਵੇਰਵੇ ਦੀ ਥਾਂ)",
   "blog.section.mailingList": "ਮੇਲਿੰਗ ਸੂਚੀ",
   "blog.pages.templates.mailingList": "ਮੇਲਿੰਗ ਸੂਚੀ",
   "blog.pages.templates.mailingList.hint": "ਤੁਹਾਡੀ ਮੇਲਿੰਗ ਸੂਚੀ ਲਈ ਇੱਕ ਸਾਈਨ-ਅੱਪ ਫਾਰਮ।",

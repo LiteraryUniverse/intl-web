@@ -1100,6 +1100,8 @@
   "blog.widget.mailingList": "Senarai mel",
   "blog.widget.mailingList.hint": "Pembaca menyertai senarai mel anda di sini. Hidupkan senarai dalam tetapan blog, jika tidak pembaca tidak melihat apa-apa.",
   "blog.widget.readingLists.hint": "Pilih senarai bacaan awam untuk memaparkannya bersama karya di dalamnya.",
+  "blog.widget.readingLists.heading": "Tajuk (menggantikan nama jika hanya ada satu senarai)",
+  "blog.widget.readingLists.description": "Teks (menggantikan penerangan jika hanya ada satu senarai)",
   "blog.section.mailingList": "Senarai mel",
   "blog.pages.templates.mailingList": "Senarai mel",
   "blog.pages.templates.mailingList.hint": "Borang pendaftaran untuk senarai mel anda.",

@@ -1100,6 +1100,8 @@
   "blog.widget.mailingList": "Mailinglijst",
   "blog.widget.mailingList.hint": "Hier melden lezers zich aan voor uw mailinglijst. Schakel de lijst in bij de blogsinstellingen, anders zien lezers niets.",
   "blog.widget.readingLists.hint": "Kies openbare leeslijsten om ze met hun werken te tonen.",
+  "blog.widget.readingLists.heading": "Kop (vervangt de naam als er maar één lijst is)",
+  "blog.widget.readingLists.description": "Tekst (vervangt de beschrijving als er maar één lijst is)",
   "blog.section.mailingList": "Mailinglijst",
   "blog.pages.templates.mailingList": "Mailinglijst",
   "blog.pages.templates.mailingList.hint": "Een aanmeldformulier voor uw mailinglijst.",

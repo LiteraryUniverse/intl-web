@@ -820,6 +820,8 @@
   "blog.widget.mailingList": "메일링 리스트",
   "blog.widget.mailingList.hint": "독자가 여기에서 메일링 리스트에 참여합니다. 블로그 설정에서 리스트를 켜지 않으면 독자에게 아무것도 표시되지 않습니다.",
   "blog.widget.readingLists.hint": "공개 읽기 목록을 선택하면 작품과 함께 여기에 표시됩니다.",
+  "blog.widget.readingLists.heading": "제목 (목록이 하나일 때 이름 대신 표시)",
+  "blog.widget.readingLists.description": "텍스트 (목록이 하나일 때 설명 대신 표시)",
   "blog.section.mailingList": "메일링 리스트",
   "blog.pages.templates.mailingList": "메일링 리스트",
   "blog.pages.templates.mailingList.hint": "메일링 리스트 가입 양식입니다.",

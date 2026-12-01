@@ -820,6 +820,8 @@
   "blog.widget.mailingList": "அஞ்சல் பட்டியல்",
   "blog.widget.mailingList.hint": "வாசகர்கள் இங்கே உங்கள் அஞ்சல் பட்டியலில் இணைகிறார்கள். வலைப்பதிவு அமைப்புகளில் பட்டியலை இயக்கவும், இல்லையெனில் வாசகர்களுக்கு எதுவும் தெரியாது.",
   "blog.widget.readingLists.hint": "பொது வாசிப்புப் பட்டியல்களைத் தேர்ந்தெடுக்கவும், அவை படைப்புகளுடன் இங்கே காட்டப்படும்.",
+  "blog.widget.readingLists.heading": "தலைப்பு (ஒரே ஒரு பட்டியல் இருந்தால் பெயருக்குப் பதிலாக)",
+  "blog.widget.readingLists.description": "உரை (ஒரே ஒரு பட்டியல் இருந்தால் விளக்கத்திற்குப் பதிலாக)",
   "blog.section.mailingList": "அஞ்சல் பட்டியல்",
   "blog.pages.templates.mailingList": "அஞ்சல் பட்டியல்",
   "blog.pages.templates.mailingList.hint": "உங்கள் அஞ்சல் பட்டியலுக்கான பதிவுப் படிவம்.",
