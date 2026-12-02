@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "Create a new thread in {categoryName}",
   "forums.forumRestriction.usersOnly": "Only allow access to registered users",
   "forums.forumRestrictionsMessages.usersOnlyForum": "This forum is accessible only to registered users.",
+  "forums.group.plan": "The group's forum is open while one of its admins has the {adventurer} or {storyteller} plan. Organization groups always have one.",
   "forums.noPosts": "No one has replied yet. Be the first!",
   "forums.noThreads": "Nothing to see here. It is up to you to start conversation.",
   "forums.openingPost": "Opening post",

@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "Opret en ny tråd i {categoryName}",
   "forums.forumRestriction.usersOnly": "Tillad kun adgang for registrerede brugere",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Dette forum er kun tilgængeligt for registrerede brugere.",
+  "forums.group.plan": "Gruppens forum er åbent, så længe en af dens administratorer har {adventurer}- eller {storyteller}-abonnementet. Organisationsgrupper har altid et.",
   "forums.noPosts": "Ingen har svaret endnu. Vær den første!",
   "forums.noThreads": "Intet at se her. Det er op til dig at starte samtalen.",
   "forums.openingPost": "Åbningsindlæg",

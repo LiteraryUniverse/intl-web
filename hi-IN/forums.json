@@ -38,6 +38,7 @@
   "forums.createThreadIn": "{categoryName}में नई थ्रेड बनाएं",
   "forums.forumRestriction.usersOnly": "केवल पंजीकृत उपयोगकर्ताओं को पहुँच दें",
   "forums.forumRestrictionsMessages.usersOnlyForum": "यह फोरम केवल पंजीकृत उपयोगकर्ताओं के लिए ही उपलब्ध है।",
+  "forums.group.plan": "समूह का फ़ोरम तब तक खुला रहता है जब तक उसके किसी एक एडमिन के पास {adventurer} या {storyteller} प्लान हो। संगठन के समूहों में फ़ोरम हमेशा रहता है।",
   "forums.noPosts": "अभी तक कोई जवाब नहीं आया है। पहले आप ही जवाब दें!",
   "forums.noThreads": "यहाँ कुछ देखने के लिए नहीं है। चर्चा शुरू करना आप पर ही है।",
   "forums.openingPost": "ओपनिंग पोस्ट",

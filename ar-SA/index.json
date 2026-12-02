@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "إنشاء موضوع جديد في {categoryName}",
   "forums.forumRestriction.usersOnly": "السماح فقط بالوصول للمستخدمين المسجلين",
   "forums.forumRestrictionsMessages.usersOnlyForum": "هذا المنتدى متاح فقط للمستخدمين المسجلين.",
+  "forums.group.plan": "يبقى منتدى المجموعة مفتوحًا ما دام لدى أحد مشرفيها خطة {adventurer} أو {storyteller}. لمجموعات المؤسسات منتدى دائمًا.",
   "forums.noPosts": "لم يرد أحد بعد. كن الأول!",
   "forums.noThreads": "لا يوجد شيء للعرض هنا. من الأمر بيدك أن تبدأ المحادثة.",
   "forums.openingPost": "المشاركة الافتتاحية",

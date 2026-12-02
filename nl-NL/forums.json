@@ -38,6 +38,7 @@
   "forums.createThreadIn": "Een nieuwe thread aanmaken in {categoryName}",
   "forums.forumRestriction.usersOnly": "Alleen toegang toestaan aan geregistreerde gebruikers",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Dit forum is alleen toegankelijk voor geregistreerde gebruikers.",
+  "forums.group.plan": "Het forum van de groep is open zolang een van de beheerders het {adventurer}- of {storyteller}-abonnement heeft. Groepen van een organisatie hebben er altijd een.",
   "forums.noPosts": "Niemand heeft nog gereageerd. Wees de eerste!",
   "forums.noThreads": "Hier valt niets te zien. Het is aan jou om het gesprek te beginnen.",
   "forums.openingPost": "Openingsbericht",

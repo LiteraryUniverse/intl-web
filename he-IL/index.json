@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "צור טראד חדש ב {categoryName}",
   "forums.forumRestriction.usersOnly": "אפשר גישה רק למשתמשים רשומים",
   "forums.forumRestrictionsMessages.usersOnlyForum": "פורום זה נגיש רק למשתמשים רשומים.",
+  "forums.group.plan": "הפורום של הקבוצה פתוח כל עוד לאחד ממנהליה יש תוכנית {adventurer} או {storyteller}. לקבוצות של ארגון יש תמיד פורום.",
   "forums.noPosts": "עדיין אין תגובות. היה הראשון!",
   "forums.noThreads": "אין כאן דבר. עליך להתחיל שיחה.",
   "forums.openingPost": "פוסט פתיחה",

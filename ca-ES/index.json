@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "Crear un nou fil a {categoryName}",
   "forums.forumRestriction.usersOnly": "Permetre l'accés només als usuaris registrats",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Aquest fòrum només és accessible per a usuaris registrats.",
+  "forums.group.plan": "El fòrum del grup està obert mentre un dels seus administradors tingui el pla {adventurer} o {storyteller}. Els grups d'una organització sempre en tenen un.",
   "forums.noPosts": "Encara ningú ha contestat. Sigues el primer!",
   "forums.noThreads": "Res a veure aquí. Depèn de tu començar la conversa.",
   "forums.openingPost": "Publicació d'obertura",

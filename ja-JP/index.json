@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "{categoryName}に新しいスレッドを作成します。",
   "forums.forumRestriction.usersOnly": "登録されたユーザーのみアクセスが許可されます",
   "forums.forumRestrictionsMessages.usersOnlyForum": "このフォーラムは、登録されたユーザーのみアクセスできます。",
+  "forums.group.plan": "グループの管理者のうち 1 人が {adventurer} または {storyteller} プランに加入している間、グループのフォーラムが開きます。組織のグループには常にフォーラムがあります。",
   "forums.noPosts": "まだ誰も返信していません。一番乗りを目指しましょう。",
   "forums.noThreads": "何も掲示するものはありません。会話を始めるのはあなた次第です。",
   "forums.openingPost": "オープニングポスト",

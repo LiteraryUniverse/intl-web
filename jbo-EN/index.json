@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "Create a new thread in {categoryName}",
   "forums.forumRestriction.usersOnly": "do pu'o pilno lo cilre be lo jbocre be lo nu do se zvati",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Ti forum cu zifre lo nu zukte lo se zukte be lo se cusku",
+  "forums.group.plan": "The group's forum is open while one of its admins has the {adventurer} or {storyteller} plan. Organization groups always have one.",
   "forums.noPosts": "Nimre cu na'o zgana .i ko cusku la .ui. pe la .ei.",
   "forums.noThreads": "Notci ni'o na zvati. Lo nu do cusku cu do",
   "forums.openingPost": "Temci be lo nu ciksi",

@@ -38,6 +38,7 @@
   "forums.createThreadIn": "Tạo một chủ đề mới trong {categoryName}",
   "forums.forumRestriction.usersOnly": "Chỉ cho phép truy cập cho người dùng đã đăng ký",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Diễn đàn này chỉ dành cho người dùng đã đăng ký.",
+  "forums.group.plan": "Diễn đàn của nhóm mở khi một trong các quản trị viên của nhóm có gói {adventurer} hoặc {storyteller}. Nhóm của tổ chức luôn có diễn đàn.",
   "forums.noPosts": "Chưa ai trả lời. Hãy là người đầu tiên!",
   "forums.noThreads": "Không có gì để xem ở đây. Điều này tùy thuộc vào bạn để bắt đầu cuộc trò chuyện.",
   "forums.openingPost": "Bài viết mở đầu",

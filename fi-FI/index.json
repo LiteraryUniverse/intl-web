@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "Luo uusi keskustelu kohteessa {categoryName}",
   "forums.forumRestriction.usersOnly": "Salli pääsy vain rekisteröityneille käyttäjille",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Tämä foorumi on saatavilla vain rekisteröityneille käyttäjille.",
+  "forums.group.plan": "Ryhmän foorumi on auki niin kauan kuin jollakin sen ylläpitäjistä on {adventurer}- tai {storyteller}-tilaus. Organisaation ryhmillä se on aina.",
   "forums.noPosts": "Kukaan ei ole vielä vastannut. Ole ensimmäinen!",
   "forums.noThreads": "Ei mitään nähtävää täällä. On sinusta kiinni aloittaa keskustelu.",
   "forums.openingPost": "Aloitusviesti",

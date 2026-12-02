@@ -38,6 +38,7 @@
   "forums.createThreadIn": "Sukurti naują giją {categoryName}",
   "forums.forumRestriction.usersOnly": "Leisti prieigą tik registruotiems vartotojams",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Šis forumas prieinamas tik registruotiems vartotojams.",
+  "forums.group.plan": "Grupės forumas atviras, kol vienas iš jos administratorių turi {adventurer} arba {storyteller} planą. Organizacijų grupės jį turi visada.",
   "forums.noPosts": "Dar niekas neatsakė. Būkite pirmas!",
   "forums.noThreads": "Čia nieko nėra. Tai priklauso nuo jūsų, kad pradėtumėte pokalbį.",
   "forums.openingPost": "Pradinis įrašas",

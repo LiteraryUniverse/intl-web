@@ -38,6 +38,7 @@
   "forums.createThreadIn": "Crear un nuevo hilo en {categoryName}",
   "forums.forumRestriction.usersOnly": "Permitir el acceso solo a los usuarios registrados",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Este foro solo es accesible para los usuarios registrados.",
+  "forums.group.plan": "El foro del grupo está abierto mientras uno de sus administradores tenga el plan {adventurer} o {storyteller}. Los grupos de una organización siempre tienen uno.",
   "forums.noPosts": "Nadie ha respondido aún. ¡Sé el primero!",
   "forums.noThreads": "Esto está un poco vacío. Te tocará iniciar a ti una conversación.",
   "forums.openingPost": "Publicación inicial",

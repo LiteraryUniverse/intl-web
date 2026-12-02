@@ -38,6 +38,7 @@
   "forums.createThreadIn": "Krei novan fadenon en {categoryName}",
   "forums.forumRestriction.usersOnly": "Permesi aliri nur al registritaj uzantoj",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Ĉi tiu forumo estas alirebla nur al registritaj uzantoj.",
+  "forums.group.plan": "La forumo de la grupo estas malfermita dum unu el ĝiaj administrantoj havas la planon {adventurer} aŭ {storyteller}. Grupoj de organizoj ĉiam havas unu.",
   "forums.noPosts": "Neniu ankoraŭ respondis. Estu la unua!",
   "forums.noThreads": "Nenio por vidi ĉi tie. Estas via decido komenci konversacion.",
   "forums.openingPost": "Malferma afiŝo",

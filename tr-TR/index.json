@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "{categoryName}içinde yeni bir konu oluştur",
   "forums.forumRestriction.usersOnly": "Sadece kayıtlı kullanıcılara erişime izin ver",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Bu forum yalnızca kayıtlı kullanıcılara erişilebilir.",
+  "forums.group.plan": "Grubun forumu, yöneticilerinden biri {adventurer} veya {storyteller} planına sahip olduğu sürece açıktır. Kuruluş gruplarının her zaman bir forumu vardır.",
   "forums.noPosts": "Henüz kimse yanıt vermedi. İlk siz olun!",
   "forums.noThreads": "Burada görülecek bir şey yok. Konuşmayı başlatmak size bağlı.",
   "forums.openingPost": "Açılış mesajı",

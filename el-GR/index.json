@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "Δημιουργία νέου νήματος σε {categoryName}",
   "forums.forumRestriction.usersOnly": "Να επιτρέπεται η πρόσβαση μόνο σε εγγεγραμμένους χρήστες",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Αυτό το φόρουμ είναι προσβάσιμο μόνο σε εγγεγραμμένους χρήστες.",
+  "forums.group.plan": "Το φόρουμ της ομάδας είναι ανοιχτό όσο ένας από τους διαχειριστές της έχει το πρόγραμμα {adventurer} ή {storyteller}. Οι ομάδες οργανισμών έχουν πάντα φόρουμ.",
   "forums.noPosts": "Κανείς δεν έχει απαντήσει ακόμα. Να είστε ο πρώτος!",
   "forums.noThreads": "Δεν υπάρχει τίποτα να δείτε εδώ. Είναι δική σας ευθύνη να ξεκινήσετε συζήτηση.",
   "forums.openingPost": "Ανοικτή ανάρτηση",

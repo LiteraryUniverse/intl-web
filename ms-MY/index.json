@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "Cipta benang baru dalam {categoryName}",
   "forums.forumRestriction.usersOnly": "Hanya benarkan akses kepada pengguna berdaftar",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Forum ini hanya boleh diakses oleh pengguna yang berdaftar.",
+  "forums.group.plan": "Forum kumpulan dibuka selagi salah seorang pentadbirnya mempunyai pelan {adventurer} atau {storyteller}. Kumpulan organisasi sentiasa mempunyai forum.",
   "forums.noPosts": "Tiada sesiapa yang telah menjawab lagi. Jadilah yang pertama!",
   "forums.noThreads": "Tiada apa-apa untuk dilihat di sini. Ia bergantung kepada anda untuk memulakan perbincangan.",
   "forums.openingPost": "Pos pembukaan",

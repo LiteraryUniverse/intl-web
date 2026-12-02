@@ -38,6 +38,7 @@
   "forums.createThreadIn": "Создать новую тему в {categoryName}",
   "forums.forumRestriction.usersOnly": "Разрешить доступ только зарегистрированным пользователям",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Этот форум доступен только зарегистрированным пользователям.",
+  "forums.group.plan": "Форум группы открыт, пока у одного из её администраторов есть тариф {adventurer} или {storyteller}. У групп организаций форум есть всегда.",
   "forums.noPosts": "Никто ещё не ответил. Будьте первыми!",
   "forums.noThreads": "Здесь не на что смотреть. Вы сами должны начать обсуждение.",
   "forums.openingPost": "Открытие публикации",

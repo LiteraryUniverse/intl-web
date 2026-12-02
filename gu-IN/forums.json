@@ -38,6 +38,7 @@
   "forums.createThreadIn": "{categoryName}માં નવી થ્રેડ બનાવો",
   "forums.forumRestriction.usersOnly": "ફક્ત નોંધાયેલ વપરાશકર્તાઓને પ્રવેશ આપો",
   "forums.forumRestrictionsMessages.usersOnlyForum": "આ ફોરમ માત્ર નોંધાયેલા વપરાશકર્તાઓ માટે પ્રાપ્ત છે.",
+  "forums.group.plan": "જ્યાં સુધી ગ્રુપના કોઈ એક એડમિન પાસે {adventurer} અથવા {storyteller} પ્લાન હોય ત્યાં સુધી ગ્રુપનું ફોરમ ખુલ્લું રહે છે. સંસ્થાના ગ્રુપ પાસે હંમેશાં ફોરમ હોય છે.",
   "forums.noPosts": "કોઈએ હજી સુધી જવાબ આપ્યો નથી. પ્રથમ બનો!",
   "forums.noThreads": "અહીં કોઈ વાત જોવા મળે નથી. તેનું આપ પર છે કે શરૂ કરો.",
   "forums.openingPost": "ખોલવાનો પોસ્ટ",

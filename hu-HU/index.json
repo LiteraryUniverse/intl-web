@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "Új téma létrehozása {categoryName}",
   "forums.forumRestriction.usersOnly": "Csak regisztrált felhasználóknak engedélyezett hozzáférés",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Ez a fórum csak regisztrált felhasználók számára elérhető.",
+  "forums.group.plan": "A csoport fóruma addig nyitva van, amíg valamelyik adminisztrátorának {adventurer} vagy {storyteller} csomagja van. A szervezetek csoportjainak mindig van fóruma.",
   "forums.noPosts": "Még senki sem válaszolt. Légy Te az első!",
   "forums.noThreads": "Nincs itt semmi látnivaló. Rajtad múlik, hogy elindítod a beszélgetést.",
   "forums.openingPost": "Nyitó bejegyzés",

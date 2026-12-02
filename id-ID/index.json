@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "Buat thread baru di {categoryName}",
   "forums.forumRestriction.usersOnly": "Hanya izinkan akses untuk pengguna terdaftar",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Forum ini hanya dapat diakses oleh pengguna terdaftar.",
+  "forums.group.plan": "Forum grup tetap terbuka selama salah satu adminnya memiliki paket {adventurer} atau {storyteller}. Grup milik organisasi selalu memiliki forum.",
   "forums.noPosts": "Belum ada yang membalas. Jadilah yang pertama!",
   "forums.noThreads": "Tidak ada yang bisa dilihat di sini. Bergantung pada Anda untuk memulai percakapan.",
   "forums.openingPost": "Posting pembuka",

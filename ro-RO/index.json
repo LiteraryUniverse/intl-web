@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "Creează un fir nou în {categoryName}",
   "forums.forumRestriction.usersOnly": "Permite accesul doar utilizatorilor înregistrați",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Acest forum este accesibil doar utilizatorilor înregistrați.",
+  "forums.group.plan": "Forumul grupului este deschis cât timp unul dintre administratorii săi are planul {adventurer} sau {storyteller}. Grupurile unei organizații au întotdeauna unul.",
   "forums.noPosts": "Nimeni nu a răspuns încă. Fii primul!",
   "forums.noThreads": "Nu este nimic de văzut aici. Depinde de tine să începi o conversație.",
   "forums.openingPost": "Mesajul de deschidere",

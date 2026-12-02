@@ -38,6 +38,7 @@
   "forums.createThreadIn": "Create a new thread in {categoryName}",
   "forums.forumRestriction.usersOnly": "Only allow access to registered users",
   "forums.forumRestrictionsMessages.usersOnlyForum": "This forum is accessible only to registered users.",
+  "forums.group.plan": "ഗ്രൂപ്പിന്റെ അഡ്മിൻമാരിൽ ഒരാൾക്ക് {adventurer} അല്ലെങ്കിൽ {storyteller} പ്ലാൻ ഉള്ളിടത്തോളം ഗ്രൂപ്പിന്റെ ഫോറം തുറന്നിരിക്കും. സ്ഥാപനങ്ങളുടെ ഗ്രൂപ്പുകൾക്ക് എപ്പോഴും ഫോറം ഉണ്ടാകും.",
   "forums.noPosts": "No one has replied yet. Be the first!",
   "forums.noThreads": "Nothing to see here. It is up to you to start conversation.",
   "forums.openingPost": "Opening post",

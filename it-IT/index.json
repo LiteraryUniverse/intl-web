@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "Crea un nuovo thread in {categoryName}",
   "forums.forumRestriction.usersOnly": "Consenti l'accesso solo agli utenti registrati",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Questo forum è accessibile solo agli utenti registrati.",
+  "forums.group.plan": "Il forum del gruppo è aperto finché uno dei suoi amministratori ha il piano {adventurer} o {storyteller}. I gruppi di un'organizzazione ne hanno sempre uno.",
   "forums.noPosts": "Ancora nessuna risposta. Sii il primo!",
   "forums.noThreads": "Niente da vedere qui. Sta a te iniziare la conversazione.",
   "forums.openingPost": "Post di apertura",

@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "Erstellen Sie ein neues Thema in {categoryName}",
   "forums.forumRestriction.usersOnly": "Zugang nur für registrierte Benutzer erlauben",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Dieses Forum ist nur für registrierte Benutzer zugänglich.",
+  "forums.group.plan": "Das Forum der Gruppe ist geöffnet, solange einer ihrer Admins den Tarif {adventurer} oder {storyteller} hat. Gruppen einer Organisation haben immer eines.",
   "forums.noPosts": "Es hat noch niemand geantwortet. Seien Sie der Erste!",
   "forums.noThreads": "Hier gibt es nichts zu sehen. Es liegt an Ihnen, ein Gespräch zu beginnen.",
   "forums.openingPost": "Eröffnungsposten",

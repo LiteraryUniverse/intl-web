@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "{categoryName}मा नयाँ थ्रेड सिर्जना गर्नुहोस्",
   "forums.forumRestriction.usersOnly": "केवल पंजीकृत उपयोगकर्ताओं को पहुँच दें",
   "forums.forumRestrictionsMessages.usersOnlyForum": "यो फोरम मात्र पंजीकृत प्रयोगकर्तालाई हीन गरिएको छ।",
+  "forums.group.plan": "The group's forum is open while one of its admins has the {adventurer} or {storyteller} plan. Organization groups always have one.",
   "forums.noPosts": "अझै कसैले पनि उत्तर दिएको छैन। पहिलो हुनुहोस्!",
   "forums.noThreads": "यहाँ केहि हेर्न छैन। बातचीत सुरु गर्नु तपाईंलाई मात्रै हो।",
   "forums.openingPost": "खुलाउने पोस्ट",

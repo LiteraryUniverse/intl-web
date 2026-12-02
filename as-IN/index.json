@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "{categoryName}ত নতুন থ্ৰেড সৃষ্টি কৰক",
   "forums.forumRestriction.usersOnly": "কেৱল নিবন্ধিত ব্যৱহাৰকাৰীসকলৰ প্ৰবেশ দিয়ক",
   "forums.forumRestrictionsMessages.usersOnlyForum": "এই ফোৰামটো কেৱল নিবন্ধিত ব্যৱহাৰকাৰীসকলৰ বাবে প্ৰৱেশযোগ্য।",
+  "forums.group.plan": "The group's forum is open while one of its admins has the {adventurer} or {storyteller} plan. Organization groups always have one.",
   "forums.noPosts": "এতিয়ালৈ কোনোবা উত্তৰ দিয়া হোৱা নাই। প্ৰথম হৈ অহা হয়তে পাৰি!",
   "forums.noThreads": "ইয়াত কিছুমান নাই। কোনো কথাৰ আৰম্ভ কৰিবলৈ আপুনি স্বীকৃতি দিব লাগিব।",
   "forums.openingPost": "উদ্ঘাটনী পষ্ট",

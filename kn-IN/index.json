@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "{categoryName}ನಲ್ಲಿ ಹೊಸ ಸೂಚನೆ ತೆರವುಗೊಳಿಸು",
   "forums.forumRestriction.usersOnly": "Only allow access to registered users",
   "forums.forumRestrictionsMessages.usersOnlyForum": "ಈ ಫೋರಮ್ ನೆನಪಿನಿಂದ ಮಾತ್ರ ಪ್ರವೇಶಿಸಲು ಸಾಧ್ಯ. ದಯವಿಟ್ಟು ನೆನಪಿನಿಂದ ಪ್ರವೇಶಿಸಿ.",
+  "forums.group.plan": "The group's forum is open while one of its admins has the {adventurer} or {storyteller} plan. Organization groups always have one.",
   "forums.noPosts": "ಯಾರೂ ಇನ್ನೂ ಉತ್ತರಿಸಿಲ್ಲ. ಮೊದಲಾದವರಾಗಿರಿ!",
   "forums.noThreads": "ಇಲ್ಲಿ ನೋಡಲು ಯಾವುದೇ ವಿಷಯವಿಲ್ಲ. ಮಾತನಾಡಲು ನೀವೇ ಪ್ರಾರಂಭಿಸಬೇಕು.",
   "forums.openingPost": "ಪ್ರಾರಂಭ ಪೋಸ್ಟ್",

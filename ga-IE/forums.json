@@ -38,6 +38,7 @@
   "forums.createThreadIn": "Cruthaigh téama nua in {categoryName}",
   "forums.forumRestriction.usersOnly": "Ná cheadaigh rochtain ach do úsáideoirí cláraithe",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Níl rochtain ar an bhfóram seo ach do ghnóthóirí cláraithe.",
+  "forums.group.plan": "The group's forum is open while one of its admins has the {adventurer} or {storyteller} plan. Organization groups always have one.",
   "forums.noPosts": "Níl aon duine tar éis freagra go fóill. Bí an chéad duine!",
   "forums.noThreads": "Níl aon rud le feiceáil anseo. Is féidir leat tús a chur le comhrá.",
   "forums.openingPost": "Príomhthéacs",

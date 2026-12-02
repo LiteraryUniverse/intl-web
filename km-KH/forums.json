@@ -38,6 +38,7 @@
   "forums.createThreadIn": "បង្កើតប្រធានាថ្មីនៅក្នុង {categoryName}",
   "forums.forumRestriction.usersOnly": "អនុញ្ញាតឲ្យចូលដំណើរការទៅអ្នកប្រើប្រាស់ចុះឈ្មោះប៉ុណ្ណោះ",
   "forums.forumRestrictionsMessages.usersOnlyForum": "វេទិកានេះអាចមានប្រើប្រាស់បានតែមានអ្នកប្រើប្រាស់ប៉ុណ្ណោះ។",
+  "forums.group.plan": "The group's forum is open while one of its admins has the {adventurer} or {storyteller} plan. Organization groups always have one.",
   "forums.noPosts": "គ្មាននរណាម្នាក់បានឆ្លើយតបនៅឡើយទេ។ ត្រូវបើកជាមុនសិន!",
   "forums.noThreads": "គ្មានអ្វីដែលអាចមើលឃើញនៅទីនេះ។ នេះគឺជាពិធីការរស់នៅរបស់អ្នកដើម្បីចាប់ផ្តើមការសរសេរ។",
   "forums.openingPost": "ការបែកចំហរដែលបានបើក",

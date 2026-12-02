@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "Lumikha ng bagong talakayan sa {categoryName}",
   "forums.forumRestriction.usersOnly": "Pahintulutan lamang ang pag-access ng mga naka-rehistrong user",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Ang forum na ito ay ma-access lamang ng mga rehistradong gumagamit.",
+  "forums.group.plan": "Bukas ang forum ng grupo habang may {adventurer} o {storyteller} na plan ang isa sa mga admin nito. Laging may forum ang mga grupo ng organisasyon.",
   "forums.noPosts": "Walang sumagot pa. Ikaw na ang unang sumagot!",
   "forums.noThreads": "Walang makikita dito. Nasa iyo na ang desisyon kung mag-uumpisa ka ng pag-uusap.",
   "forums.openingPost": "Pagsisimula ng talakayan",

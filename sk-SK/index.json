@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "Vytvorenie nového vlákna v kategórii {categoryName}",
   "forums.forumRestriction.usersOnly": "Povoliť prístup len registrovaným používateľom",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Toto fórum je prístupné len registrovaným používateľom.",
+  "forums.group.plan": "Fórum skupiny je otvorené, kým má niektorý z jej správcov plán {adventurer} alebo {storyteller}. Skupiny organizácií ho majú vždy.",
   "forums.noPosts": "Zatiaľ nikto neodpovedal. Buďte prvý!",
   "forums.noThreads": "Nič tu nie je vidieť. Je na vás, aby ste začali konverzáciu.",
   "forums.openingPost": "Úvodný príspevok",

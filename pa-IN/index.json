@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "ਨਵੀਂ ਥਰੈਡ ਬਣਾਓ {categoryName}ਵਿੱਚ",
   "forums.forumRestriction.usersOnly": "ਕੇਵਲ ਰਜਿਸਟਰਡ ਯੂਜ਼ਰਾਂ ਦੀ ਪਹੁੰਚ ਦੀ ਇਜ਼ਾਜ਼ਤ ਦਿਓ",
   "forums.forumRestrictionsMessages.usersOnlyForum": "ਇਹ ਫੋਰਮ ਸਿਰਫ ਰਜਿਸਟਰਡ ਯੂਜ਼ਰਾਂ ਲਈ ਪਹੁੰਚਯੋਗ ਹੈ।",
+  "forums.group.plan": "ਜਦੋਂ ਤੱਕ ਗਰੁੱਪ ਦੇ ਕਿਸੇ ਇੱਕ ਐਡਮਿਨ ਕੋਲ {adventurer} ਜਾਂ {storyteller} ਪਲਾਨ ਹੈ, ਗਰੁੱਪ ਦਾ ਫੋਰਮ ਖੁੱਲ੍ਹਾ ਰਹਿੰਦਾ ਹੈ। ਸੰਸਥਾ ਦੇ ਗਰੁੱਪਾਂ ਕੋਲ ਹਮੇਸ਼ਾ ਫੋਰਮ ਹੁੰਦਾ ਹੈ।",
   "forums.noPosts": "ਕਿਸੇ ਨੇ ਹਾਲੇ ਜਵਾਬ ਨਹੀਂ ਦਿੱਤਾ। ਪਹਿਲਾਂ ਤੁਸੀਂ ਦਿਓ!",
   "forums.noThreads": "ਇੱਥੇ ਕੁਝ ਵੇਖਣ ਲਈ ਨਹੀਂ ਹੈ। ਤੁਸੀਂ ਸਾਂਝਾ ਕਰਨ ਲਈ ਹੋਵੋਗੇ।",
   "forums.openingPost": "ਖੋਲਣ ਦਾ ਪੋਸਟ",

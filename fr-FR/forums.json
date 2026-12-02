@@ -38,6 +38,7 @@
   "forums.createThreadIn": "Créer un nouveau fil de discussion dans {categoryName}",
   "forums.forumRestriction.usersOnly": "N'autoriser l'accès qu'aux utilisateurs enregistrés",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Ce forum n'est accessible qu'aux utilisateurs enregistrés.",
+  "forums.group.plan": "Le forum du groupe reste ouvert tant qu'un de ses administrateurs a l'offre {adventurer} ou {storyteller}. Les groupes d'une organisation en ont toujours un.",
   "forums.noPosts": "Personne n'a encore répondu. Soyez le premier !",
   "forums.noThreads": "Rien à voir ici. C'est à vous de commencer la conversation.",
   "forums.openingPost": "Ouverture d'un post",

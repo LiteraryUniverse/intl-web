@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "在 {categoryName}中創建新主題",
   "forums.forumRestriction.usersOnly": "僅允許註冊用戶訪問",
   "forums.forumRestrictionsMessages.usersOnlyForum": "此論壇僅限註冊用戶訪問。",
+  "forums.group.plan": "只要群組有一位管理員擁有 {adventurer} 或 {storyteller} 方案，群組論壇就會開放。組織的群組一律設有論壇。",
   "forums.noPosts": "還沒有回覆。成為第一個！",
   "forums.noThreads": "這裡沒有任何內容。由您來開始對話。",
   "forums.openingPost": "開場白",

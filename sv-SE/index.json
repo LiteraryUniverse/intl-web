@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "Skapa en ny tråd i {categoryName}",
   "forums.forumRestriction.usersOnly": "Tillåt endast åtkomst för registrerade användare",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Det här forumet är endast tillgängligt för registrerade användare.",
+  "forums.group.plan": "Gruppens forum är öppet så länge en av dess administratörer har {adventurer}- eller {storyteller}-planen. Organisationsgrupper har alltid ett.",
   "forums.noPosts": "Ingen har svarat än. Var den första!",
   "forums.noThreads": "Inget att se här. Det är upp till dig att starta en konversation.",
   "forums.openingPost": "Inläggets öppning",

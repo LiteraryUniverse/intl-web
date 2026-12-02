@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "ନୂତନ ଥ୍ରେଡ୍ ତିଆରି କରନ୍ତୁ {categoryName}",
   "forums.forumRestriction.usersOnly": "Only allow access to registered users",
   "forums.forumRestrictionsMessages.usersOnlyForum": "ଏହି ଫୋରମ୍ କେବଳ ନିବନ୍ଧିତ ବ୍ୟବହାରକାରୀଙ୍କ ପାଇଁ ପ୍ରାପ୍ତ",
+  "forums.group.plan": "The group's forum is open while one of its admins has the {adventurer} or {storyteller} plan. Organization groups always have one.",
   "forums.noPosts": "କୌଣସି ଉତ୍ତର ଦେଇନଥିବା ନାହିଁ। ପ୍ରଥମ ହେବା ଆପଣଙ୍କ ଉପରେ ନିର୍ଭର କରନ୍ତୁ!",
   "forums.noThreads": "କିଛି ଦେଖାଯିବା ନାହିଁ। ଆପଣଙ୍କର ସଂସାରକୁ ଆରମ୍ଭ କରିବା ଆପଣଙ୍କ ଉପରେ ନିର୍ଭର କରିଛି।",
   "forums.openingPost": "ଓପେନିଂ ପୋଷ୍ଟ୍",

@@ -38,6 +38,7 @@
   "forums.createThreadIn": "Criar um novo tópico em {categoryName}",
   "forums.forumRestriction.usersOnly": "Só permitir o acesso a utilizadores registados",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Este fórum é acessível apenas para usuários registrados.",
+  "forums.group.plan": "O fórum do grupo está aberto enquanto um dos administradores tiver o plano {adventurer} ou {storyteller}. Os grupos de uma organização têm sempre um.",
   "forums.noPosts": "Ainda ninguém respondeu. Seja o primeiro!",
   "forums.noThreads": "Nada para ver aqui. Cabe a si iniciar a conversa.",
   "forums.openingPost": "Publicação de abertura",

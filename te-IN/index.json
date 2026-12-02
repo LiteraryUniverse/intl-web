@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "{categoryName}లో కొత్త థ్రెడ్ సృష్టించండి",
   "forums.forumRestriction.usersOnly": "Only allow access to registered users",
   "forums.forumRestrictionsMessages.usersOnlyForum": "ఈ ఫోరం కేవలం నమోదు చేసిన వాడకందారులకే అందుబాటులో ఉంది.",
+  "forums.group.plan": "గ్రూప్ అడ్మిన్‌లలో ఒకరికి {adventurer} లేదా {storyteller} ప్లాన్ ఉన్నంత వరకు గ్రూప్ ఫోరం తెరిచి ఉంటుంది. సంస్థ గ్రూపులకు ఎప్పుడూ ఫోరం ఉంటుంది.",
   "forums.noPosts": "ఎవరూ ఇంకా జవాబు ఇవ్వలేదు. మొదటివారిగా మీరే జవాబు ఇవ్వండి!",
   "forums.noThreads": "ఇక్కడ చూడటం కోసం ఏదైనా వాటిని ప్రారంభించండి.",
   "forums.openingPost": "ప్రారంభ పోస్టు",

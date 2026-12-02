@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "{categoryName}এ নতুন থ্রেড তৈরি করুন",
   "forums.forumRestriction.usersOnly": "কেবল নিবন্ধিত ব্যবহারকারীদের অ্যাক্সেস দিন",
   "forums.forumRestrictionsMessages.usersOnlyForum": "এই ফোরামটি শুধুমাত্র নিবন্ধিত ব্যবহারকারীদের জন্য অ্যাক্সেসযোগ্য।",
+  "forums.group.plan": "গ্রুপের ফোরাম খোলা থাকে যতক্ষণ এর কোনো একজন অ্যাডমিনের {adventurer} বা {storyteller} প্ল্যান থাকে। সংগঠনের গ্রুপে সবসময় ফোরাম থাকে।",
   "forums.noPosts": "এখনও কেউ উত্তর দেননি। প্রথম হতে চলে আসুন!",
   "forums.noThreads": "এখানে কিছুই নেই। আপনার কাছে আলোচনা শুরু করা আছে কিনা তা আপনার উপর নির্ভর করবে।",
   "forums.openingPost": "উদ্ঘাটনী পোস্ট",

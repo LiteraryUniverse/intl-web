@@ -38,6 +38,7 @@
   "forums.createThreadIn": "ახალი თემა {categoryName}",
   "forums.forumRestriction.usersOnly": "მხოლოდ რეგისტრირებულ მომხმარებლებს მიეცეთ წვდომა",
   "forums.forumRestrictionsMessages.usersOnlyForum": "ამ ფორუმს ხელმისაწვდომია მხოლოდ რეგისტრირებულ მომხმარებლებს.",
+  "forums.group.plan": "ჯგუფის ფორუმი ღიაა, სანამ მის ერთ-ერთ ადმინისტრატორს აქვს {adventurer} ან {storyteller} გეგმა. ორგანიზაციის ჯგუფებს ფორუმი ყოველთვის აქვთ.",
   "forums.noPosts": "არავისთვის არაფერი უპასუხარია. იყავით პირველი!",
   "forums.noThreads": "აქ არაფერია ნაჩვენები. თქვენ ხართ იმას მიმართავი, რომ დაიწყოთ კონვერსაცია.",
   "forums.openingPost": "საწყისი პოსტი",

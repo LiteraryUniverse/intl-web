@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "Створити нову тему в {categoryName}",
   "forums.forumRestriction.usersOnly": "Дозволити доступ лише зареєстрованим користувачам",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Цей форум доступний лише зареєстрованим користувачам.",
+  "forums.group.plan": "Форум групи відкритий, поки в одного з її адміністраторів є тариф {adventurer} або {storyteller}. Групи організацій мають форум завжди.",
   "forums.noPosts": "Ще ніхто не відповів. Будьте першим!",
   "forums.noThreads": "Тут нічого немає. Вам належить розпочати розмову.",
   "forums.openingPost": "Відкриваючий пост",

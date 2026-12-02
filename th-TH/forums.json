@@ -38,6 +38,7 @@
   "forums.createThreadIn": "สร้างกระทู้ใหม่ใน {categoryName}",
   "forums.forumRestriction.usersOnly": "อนุญาตเฉพาะผู้ใช้ที่ลงทะเบียนเท่านั้น",
   "forums.forumRestrictionsMessages.usersOnlyForum": "ฟอรั่มนี้สามารถเข้าถึงได้เฉพาะผู้ใช้ที่ลงทะเบียนเท่านั้น",
+  "forums.group.plan": "ฟอรั่มของกลุ่มจะเปิดอยู่ตราบที่ผู้ดูแลคนใดคนหนึ่งของกลุ่มมีแผน {adventurer} หรือ {storyteller} กลุ่มขององค์กรมีฟอรั่มเสมอ",
   "forums.noPosts": "ยังไม่มีใครตอบ มาเป็นคนแรกเถอะ!",
   "forums.noThreads": "ไม่มีอะไรให้ดูที่นี่ ขึ้นอยู่กับคุณในการเริ่มสนทนา",
   "forums.openingPost": "โพสต์เปิด",

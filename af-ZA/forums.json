@@ -38,6 +38,7 @@
   "forums.createThreadIn": "Skep 'n nuwe draad in {categoryName}",
   "forums.forumRestriction.usersOnly": "Laat slegs toegang toe vir geregistreerde gebruikers",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Hierdie forum is slegs toeganklik vir geregistreerde gebruikers.",
+  "forums.group.plan": "Die groep se forum is oop solank een van sy administrateurs die {adventurer}- of {storyteller}-plan het. Organisasiegroepe het altyd een.",
   "forums.noPosts": "Niemand het nog geantwoord nie. Wees die eerste!",
   "forums.noThreads": "Niks om hier te sien nie. Dit is aan jou om 'n gesprek te begin.",
   "forums.openingPost": "Openingspos",

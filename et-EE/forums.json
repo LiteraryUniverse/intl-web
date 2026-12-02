@@ -38,6 +38,7 @@
   "forums.createThreadIn": "Loo uus teema {categoryName}",
   "forums.forumRestriction.usersOnly": "Luba juurdepääs ainult registreeritud kasutajatele",
   "forums.forumRestrictionsMessages.usersOnlyForum": "See foorum on kättesaadav ainult registreeritud kasutajatele.",
+  "forums.group.plan": "Grupi foorum on avatud seni, kuni ühel selle administraatoril on pakett {adventurer} või {storyteller}. Organisatsiooni gruppidel on see alati olemas.",
   "forums.noPosts": "Keegi pole veel vastanud. Ole esimene!",
   "forums.noThreads": "Siin pole midagi näha. Sinust sõltub vestluse alustamine.",
   "forums.openingPost": "Algpostitus",

@@ -3504,6 +3504,7 @@
   "forums.createThreadIn": "Utwórz nowy wątek w kategorii {categoryName}",
   "forums.forumRestriction.usersOnly": "Zezwalaj na dostęp tylko zarejestrowanym użytkownikom",
   "forums.forumRestrictionsMessages.usersOnlyForum": "To forum jest dostępne tylko dla zarejestrowanych użytkowników.",
+  "forums.group.plan": "Forum grupy jest otwarte, dopóki jeden z jej administratorów ma plan {adventurer} lub {storyteller}. Grupy organizacji zawsze je mają.",
   "forums.noPosts": "Nikt jeszcze nie odpowiedział. Bądź pierwszy!",
   "forums.noThreads": "Nie ma tu nic do oglądania. Od Ciebie zależy, czy rozpoczniesz rozmowę.",
   "forums.openingPost": "Stanowisko otwierające",

@@ -38,6 +38,7 @@
   "forums.createThreadIn": "Vytvořit novou diskusi v {categoryName}",
   "forums.forumRestriction.usersOnly": "Povolit přístup pouze registrovaným uživatelům",
   "forums.forumRestrictionsMessages.usersOnlyForum": "Toto fórum je přístupné pouze registrovaným uživatelům.",
+  "forums.group.plan": "Fórum skupiny je otevřené, dokud má některý z jejích správců tarif {adventurer} nebo {storyteller}. Skupiny organizací ho mají vždy.",
   "forums.noPosts": "Zatím nikdo neodpověděl. Buďte první!",
   "forums.noThreads": "Zatím tu nic není. Je na Vás něco začít.",
   "forums.openingPost": "Úvodní příspěvek",
