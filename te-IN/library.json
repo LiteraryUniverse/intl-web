@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "మీరు అనుసరించే రచయిత బ్లాగ్ ప్రారంభించినప్పుడు, అది ఇక్కడ కనిపిస్తుంది.",
   "library.blogs.saved": "సేవ్ చేసిన వ్యాసాలు",
   "library.blogs.saved.empty": "బ్లాగ్ పోస్ట్‌లోని బుక్‌మార్క్ బటన్‌తో మీరు సేవ్ చేసిన వ్యాసాలు ఇక్కడ కనిపిస్తాయి.",
-  "library.blogs.saved.locked": "ఈ వ్యాసానికి మీకు ఇకపై ప్రాప్యత లేదు."
+  "library.blogs.saved.locked": "ఈ వ్యాసానికి మీకు ఇకపై ప్రాప్యత లేదు.",
+  "library.readerLevel": "పాఠక స్థాయి"
 }

@@ -4318,6 +4318,7 @@
   "library.blogs.saved": "Articles desats",
   "library.blogs.saved.empty": "Els articles que desis amb el botó de marcador d'una entrada del blog apareixeran aquí.",
   "library.blogs.saved.locked": "Ja no tens accés a aquest article.",
+  "library.readerLevel": "Nivell de lector",
   "licenses.about": "Sobre les llicències",
   "licenses.more": "Més informació",
   "licenses.legal": "Document legal",

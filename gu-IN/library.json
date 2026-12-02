@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "તમે જે લેખકને અનુસરો છો તે બ્લોગ શરૂ કરે ત્યારે તે અહીં દેખાશે.",
   "library.blogs.saved": "સાચવેલા લેખો",
   "library.blogs.saved.empty": "બ્લોગ પોસ્ટ પરના બુકમાર્ક બટનથી તમે સાચવેલા લેખો અહીં દેખાશે.",
-  "library.blogs.saved.locked": "હવે તમારી પાસે આ લેખની ઍક્સેસ નથી."
+  "library.blogs.saved.locked": "હવે તમારી પાસે આ લેખની ઍક્સેસ નથી.",
+  "library.readerLevel": "વાચક સ્તર"
 }

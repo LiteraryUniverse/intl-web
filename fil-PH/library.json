@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "Kapag nagsimula ng blog ang isang manunulat na sinusundan mo, lalabas ito rito.",
   "library.blogs.saved": "Mga naka-save na artikulo",
   "library.blogs.saved.empty": "Lalabas dito ang mga artikulong sine-save mo gamit ang bookmark button sa isang blog post.",
-  "library.blogs.saved.locked": "Wala ka nang access sa artikulong ito."
+  "library.blogs.saved.locked": "Wala ka nang access sa artikulong ito.",
+  "library.readerLevel": "Antas ng mambabasa"
 }

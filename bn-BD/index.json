@@ -4318,6 +4318,7 @@
   "library.blogs.saved": "সংরক্ষিত নিবন্ধ",
   "library.blogs.saved.empty": "ব্লগ পোস্টের বুকমার্ক বোতামে আপনি যে নিবন্ধ সংরক্ষণ করেন তা এখানে দেখা যাবে।",
   "library.blogs.saved.locked": "এই নিবন্ধে আপনার আর প্রবেশাধিকার নেই।",
+  "library.readerLevel": "পাঠক স্তর",
   "licenses.about": "লাইসেন্স সম্পর্কে",
   "licenses.more": "আরও তথ্য",
   "licenses.legal": "আইনি দলিল",

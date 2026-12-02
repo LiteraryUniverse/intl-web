@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "როცა თქვენ მიერ გამოწერილი ავტორი ბლოგს დაიწყებს, ის აქ გამოჩნდება.",
   "library.blogs.saved": "შენახული სტატიები",
   "library.blogs.saved.empty": "სტატიები, რომლებსაც ბლოგის პოსტზე სანიშნის ღილაკით შეინახავთ, აქ გამოჩნდება.",
-  "library.blogs.saved.locked": "ამ სტატიაზე წვდომა თქვენ აღარ გაქვთ."
+  "library.blogs.saved.locked": "ამ სტატიაზე წვდომა თქვენ აღარ გაქვთ.",
+  "library.readerLevel": "მკითხველის დონე"
 }

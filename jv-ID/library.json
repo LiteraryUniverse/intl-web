@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "When a writer you follow starts a blog, it appears here.",
   "library.blogs.saved": "Saved articles",
   "library.blogs.saved.empty": "Articles you save with the bookmark button on a blog post appear here.",
-  "library.blogs.saved.locked": "You no longer have access to this article."
+  "library.blogs.saved.locked": "You no longer have access to this article.",
+  "library.readerLevel": "Tingkat pamaca"
 }

@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "Quando um autor que você segue iniciar um blog, ele aparecerá aqui.",
   "library.blogs.saved": "Artigos salvos",
   "library.blogs.saved.empty": "Os artigos que você salva com o botão de favorito em uma publicação do blog aparecem aqui.",
-  "library.blogs.saved.locked": "Você não tem mais acesso a este artigo."
+  "library.blogs.saved.locked": "Você não tem mais acesso a este artigo.",
+  "library.readerLevel": "Nível de leitor"
 }

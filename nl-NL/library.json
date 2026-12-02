@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "Als een schrijver die je volgt een blog start, verschijnt die hier.",
   "library.blogs.saved": "Opgeslagen artikelen",
   "library.blogs.saved.empty": "Artikelen die je opslaat met de bladwijzerknop bij een blogbericht, verschijnen hier.",
-  "library.blogs.saved.locked": "Je hebt geen toegang meer tot dit artikel."
+  "library.blogs.saved.locked": "Je hebt geen toegang meer tot dit artikel.",
+  "library.readerLevel": "Lezersniveau"
 }

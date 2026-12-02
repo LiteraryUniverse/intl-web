@@ -4318,6 +4318,7 @@
   "library.blogs.saved": "Tallennetut artikkelit",
   "library.blogs.saved.empty": "Blogikirjoituksen kirjanmerkkipainikkeella tallentamasi artikkelit näkyvät tässä.",
   "library.blogs.saved.locked": "Sinulla ei ole enää pääsyä tähän artikkeliin.",
+  "library.readerLevel": "Lukijataso",
   "licenses.about": "Tietoja lisensseistä",
   "licenses.more": "Lisätietoja",
   "licenses.legal": "Oikeudellinen asiakirja",

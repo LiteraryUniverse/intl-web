@@ -4318,6 +4318,7 @@
   "library.blogs.saved": "Artículos guardados",
   "library.blogs.saved.empty": "Los artículos que guardes con el botón de marcador en una entrada del blog aparecerán aquí.",
   "library.blogs.saved.locked": "Ya no tienes acceso a este artículo.",
+  "library.readerLevel": "Nivel de lector",
   "licenses.about": "Sobre las licencias",
   "licenses.more": "Más información",
   "licenses.legal": "Documento legal",

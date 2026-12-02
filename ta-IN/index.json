@@ -4318,6 +4318,7 @@
   "library.blogs.saved": "சேமித்த கட்டுரைகள்",
   "library.blogs.saved.empty": "வலைப்பதிவுப் பதிவில் உள்ள புத்தகக்குறி பொத்தானால் நீங்கள் சேமிக்கும் கட்டுரைகள் இங்கே தோன்றும்.",
   "library.blogs.saved.locked": "இந்தக் கட்டுரையை அணுகும் உரிமை உங்களுக்கு இனி இல்லை.",
+  "library.readerLevel": "வாசகர் நிலை",
   "licenses.about": "உரிமங்கள் பற்றி",
   "licenses.more": "மேலும் தகவல்",
   "licenses.legal": "சட்டப்பூர்வ ஆவணம்",

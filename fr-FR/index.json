@@ -4318,6 +4318,7 @@
   "library.blogs.saved": "Articles sauvegardés",
   "library.blogs.saved.empty": "Les articles que vous sauvegardez avec le bouton marque-page d'un article de blog apparaissent ici.",
   "library.blogs.saved.locked": "Vous n'avez plus accès à cet article.",
+  "library.readerLevel": "Niveau de lecteur",
   "licenses.about": "À propos des licences",
   "licenses.more": "Plus d'informations",
   "licenses.legal": "Document légal",

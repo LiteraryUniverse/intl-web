@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "Kui kirjanik, keda jälgid, alustab blogi, ilmub see siia.",
   "library.blogs.saved": "Salvestatud artiklid",
   "library.blogs.saved.empty": "Artiklid, mille salvestad blogipostituse järjehoidjanupuga, ilmuvad siia.",
-  "library.blogs.saved.locked": "Sul pole sellele artiklile enam juurdepääsu."
+  "library.blogs.saved.locked": "Sul pole sellele artiklile enam juurdepääsu.",
+  "library.readerLevel": "Lugejatase"
 }

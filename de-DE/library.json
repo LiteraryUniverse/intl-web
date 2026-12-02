@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "Wenn ein Autor, dem du folgst, einen Blog startet, erscheint dieser hier.",
   "library.blogs.saved": "Gespeicherte Artikel",
   "library.blogs.saved.empty": "Artikel, die du mit dem Lesezeichen-Button bei einem Blogbeitrag speicherst, erscheinen hier.",
-  "library.blogs.saved.locked": "Du hast keinen Zugriff mehr auf diesen Artikel."
+  "library.blogs.saved.locked": "Du hast keinen Zugriff mehr auf diesen Artikel.",
+  "library.readerLevel": "Leser-Level"
 }

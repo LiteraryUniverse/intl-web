@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "Når en forfatter, du følger, starter en blog, vises den her.",
   "library.blogs.saved": "Gemte artikler",
   "library.blogs.saved.empty": "Artikler, du gemmer med bogmærkeknappen på et blogindlæg, vises her.",
-  "library.blogs.saved.locked": "Du har ikke længere adgang til denne artikel."
+  "library.blogs.saved.locked": "Du har ikke længere adgang til denne artikel.",
+  "library.readerLevel": "Læserniveau"
 }

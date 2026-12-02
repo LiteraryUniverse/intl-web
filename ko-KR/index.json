@@ -4318,6 +4318,7 @@
   "library.blogs.saved": "저장한 글",
   "library.blogs.saved.empty": "블로그 글의 북마크 버튼으로 저장한 글이 여기에 표시됩니다.",
   "library.blogs.saved.locked": "이 글에 더 이상 접근할 수 없습니다.",
+  "library.readerLevel": "독자 레벨",
   "licenses.about": "라이선스 정보",
   "licenses.more": "자세한 정보",
   "licenses.legal": "법률 문서",

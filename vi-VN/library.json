@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "Khi người viết bạn theo dõi bắt đầu một blog, blog đó sẽ xuất hiện ở đây.",
   "library.blogs.saved": "Bài viết đã lưu",
   "library.blogs.saved.empty": "Các bài viết bạn lưu bằng nút đánh dấu trên một bài đăng blog sẽ xuất hiện ở đây.",
-  "library.blogs.saved.locked": "Bạn không còn quyền truy cập bài viết này."
+  "library.blogs.saved.locked": "Bạn không còn quyền truy cập bài viết này.",
+  "library.readerLevel": "Cấp độ độc giả"
 }

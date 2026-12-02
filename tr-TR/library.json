@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "Takip ettiğiniz bir yazar blog başlattığında burada görünür.",
   "library.blogs.saved": "Kaydedilen yazılar",
   "library.blogs.saved.empty": "Bir blog gönderisindeki yer imi düğmesiyle kaydettiğiniz yazılar burada görünür.",
-  "library.blogs.saved.locked": "Bu yazıya artık erişiminiz yok."
+  "library.blogs.saved.locked": "Bu yazıya artık erişiminiz yok.",
+  "library.readerLevel": "Okuyucu seviyesi"
 }

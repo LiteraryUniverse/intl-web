@@ -4318,6 +4318,7 @@
   "library.blogs.saved": "Salvestatud artiklid",
   "library.blogs.saved.empty": "Artiklid, mille salvestad blogipostituse järjehoidjanupuga, ilmuvad siia.",
   "library.blogs.saved.locked": "Sul pole sellele artiklile enam juurdepääsu.",
+  "library.readerLevel": "Lugejatase",
   "licenses.about": "Litsentsidest",
   "licenses.more": "Rohkem infot",
   "licenses.legal": "Õiguslik dokument",

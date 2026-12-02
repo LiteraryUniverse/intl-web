@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "Amikor egy követett író blogot indít, itt jelenik meg.",
   "library.blogs.saved": "Mentett cikkek",
   "library.blogs.saved.empty": "A blogbejegyzések könyvjelző gombjával mentett cikkek itt jelennek meg.",
-  "library.blogs.saved.locked": "Ehhez a cikkhez már nincs hozzáférés."
+  "library.blogs.saved.locked": "Ehhez a cikkhez már nincs hozzáférés.",
+  "library.readerLevel": "Olvasói szint"
 }

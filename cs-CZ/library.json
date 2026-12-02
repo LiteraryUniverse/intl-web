@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "Když autor, kterého sledujete, založí blog, objeví se zde.",
   "library.blogs.saved": "Uložené články",
   "library.blogs.saved.empty": "Články, které uložíte tlačítkem se záložkou u příspěvku na blogu, se zobrazí zde.",
-  "library.blogs.saved.locked": "K tomuto článku už nemáte přístup."
+  "library.blogs.saved.locked": "K tomuto článku už nemáte přístup.",
+  "library.readerLevel": "Čtenářská úroveň"
 }

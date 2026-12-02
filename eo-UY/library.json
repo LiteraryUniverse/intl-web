@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "Kiam skribanto, kiun vi sekvas, komencas blogon, ĝi aperos ĉi tie.",
   "library.blogs.saved": "Konservitaj artikoloj",
   "library.blogs.saved.empty": "Artikoloj, kiujn vi konservas per la legosigna butono ĉe blogafiŝo, aperas ĉi tie.",
-  "library.blogs.saved.locked": "Vi ne plu havas aliron al ĉi tiu artikolo."
+  "library.blogs.saved.locked": "Vi ne plu havas aliron al ĉi tiu artikolo.",
+  "library.readerLevel": "Leganta nivelo"
 }

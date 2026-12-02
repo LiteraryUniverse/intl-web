@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "Lorsqu'un auteur que vous suivez crée un blog, il apparaît ici.",
   "library.blogs.saved": "Articles sauvegardés",
   "library.blogs.saved.empty": "Les articles que vous sauvegardez avec le bouton marque-page d'un article de blog apparaissent ici.",
-  "library.blogs.saved.locked": "Vous n'avez plus accès à cet article."
+  "library.blogs.saved.locked": "Vous n'avez plus accès à cet article.",
+  "library.readerLevel": "Niveau de lecteur"
 }

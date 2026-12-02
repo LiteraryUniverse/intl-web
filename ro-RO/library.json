@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "Când un scriitor pe care îl urmărești începe un blog, acesta apare aici.",
   "library.blogs.saved": "Articole salvate",
   "library.blogs.saved.empty": "Articolele pe care le salvezi cu butonul de marcaj de pe o postare de blog apar aici.",
-  "library.blogs.saved.locked": "Nu mai ai acces la acest articol."
+  "library.blogs.saved.locked": "Nu mai ai acces la acest articol.",
+  "library.readerLevel": "Nivel de cititor"
 }

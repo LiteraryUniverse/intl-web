@@ -4318,6 +4318,7 @@
   "library.blogs.saved": "सुरक्षित गरिएका लेखहरू",
   "library.blogs.saved.empty": "ब्लग पोस्टमा रहेको बुकमार्क बटनले तपाईंले सुरक्षित गर्नुभएका लेखहरू यहाँ देखिन्छन्।",
   "library.blogs.saved.locked": "तपाईंसँग अब यो लेखको पहुँच छैन।",
+  "library.readerLevel": "पाठक स्तर",
   "licenses.about": "लाइसेन्सहरूको बारेमा",
   "licenses.more": "थप जानकारी",
   "licenses.legal": "कानुनी कागजात",

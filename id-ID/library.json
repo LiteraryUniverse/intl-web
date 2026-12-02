@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "Jika penulis yang Anda ikuti memulai blog, blognya akan muncul di sini.",
   "library.blogs.saved": "Artikel tersimpan",
   "library.blogs.saved.empty": "Artikel yang Anda simpan dengan tombol bookmark pada tulisan blog akan muncul di sini.",
-  "library.blogs.saved.locked": "Anda tidak lagi memiliki akses ke artikel ini."
+  "library.blogs.saved.locked": "Anda tidak lagi memiliki akses ke artikel ini.",
+  "library.readerLevel": "Level pembaca"
 }

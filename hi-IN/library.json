@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "जब आपके द्वारा फ़ॉलो किया गया कोई लेखक ब्लॉग शुरू करता है, तो वह यहाँ दिखाई देता है।",
   "library.blogs.saved": "सहेजे गए लेख",
   "library.blogs.saved.empty": "ब्लॉग पोस्ट पर बुकमार्क बटन से आप जो लेख सहेजते हैं, वे यहाँ दिखाई देते हैं।",
-  "library.blogs.saved.locked": "अब आपके पास इस लेख की पहुँच नहीं है।"
+  "library.blogs.saved.locked": "अब आपके पास इस लेख की पहुँच नहीं है।",
+  "library.readerLevel": "पाठक स्तर"
 }

@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "팔로우한 작가가 블로그를 시작하면 여기에 표시됩니다.",
   "library.blogs.saved": "저장한 글",
   "library.blogs.saved.empty": "블로그 글의 북마크 버튼으로 저장한 글이 여기에 표시됩니다.",
-  "library.blogs.saved.locked": "이 글에 더 이상 접근할 수 없습니다."
+  "library.blogs.saved.locked": "이 글에 더 이상 접근할 수 없습니다.",
+  "library.readerLevel": "독자 레벨"
 }

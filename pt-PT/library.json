@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "Quando um autor seguido criar um blogue, aparece aqui.",
   "library.blogs.saved": "Artigos guardados",
   "library.blogs.saved.empty": "Os artigos guardados com o botão de marcador numa publicação do blogue aparecem aqui.",
-  "library.blogs.saved.locked": "Já não é possível aceder a este artigo."
+  "library.blogs.saved.locked": "Já não é possível aceder a este artigo.",
+  "library.readerLevel": "Nível de leitor"
 }

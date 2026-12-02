@@ -4318,6 +4318,7 @@
   "library.blogs.saved": "Lagrede artikler",
   "library.blogs.saved.empty": "Artikler du lagrer med bokmerkeknappen på et blogginnlegg, vises her.",
   "library.blogs.saved.locked": "Du har ikke lenger tilgang til denne artikkelen.",
+  "library.readerLevel": "Lesernivå",
   "licenses.about": "Om lisenser",
   "licenses.more": "Mer informasjon",
   "licenses.legal": "Juridisk dokument",

@@ -37,5 +37,6 @@
   "library.blogs.writers.empty": "عندما يبدأ كاتب تتابعه مدونة، ستظهر هنا.",
   "library.blogs.saved": "المقالات المحفوظة",
   "library.blogs.saved.empty": "تظهر هنا المقالات التي تحفظها بزر الإشارة المرجعية في إحدى مقالات المدونة.",
-  "library.blogs.saved.locked": "لم يعد بإمكانك الوصول إلى هذه المقالة."
+  "library.blogs.saved.locked": "لم يعد بإمكانك الوصول إلى هذه المقالة.",
+  "library.readerLevel": "مستوى القارئ"
 }

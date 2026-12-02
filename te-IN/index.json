@@ -4318,6 +4318,7 @@
   "library.blogs.saved": "సేవ్ చేసిన వ్యాసాలు",
   "library.blogs.saved.empty": "బ్లాగ్ పోస్ట్‌లోని బుక్‌మార్క్ బటన్‌తో మీరు సేవ్ చేసిన వ్యాసాలు ఇక్కడ కనిపిస్తాయి.",
   "library.blogs.saved.locked": "ఈ వ్యాసానికి మీకు ఇకపై ప్రాప్యత లేదు.",
+  "library.readerLevel": "పాఠక స్థాయి",
   "licenses.about": "About licenses",
   "licenses.more": "More information",
   "licenses.legal": "Legal document",

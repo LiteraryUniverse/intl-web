@@ -4318,6 +4318,7 @@
   "library.blogs.saved": "保存した記事",
   "library.blogs.saved.empty": "ブログ記事のブックマークボタンで保存した記事がここに表示されます。",
   "library.blogs.saved.locked": "この記事にはアクセスできなくなりました。",
+  "library.readerLevel": "読者レベル",
   "licenses.about": "ライセンスについて",
   "licenses.more": "詳しくは",
   "licenses.legal": "法的書類",
