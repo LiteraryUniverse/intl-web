@@ -6471,6 +6471,7 @@
   "settings.delete.cancel": "لا أرغب في حذف حسابي",
   "settings.delete.submit": "حذف حسابي",
   "settings.delete.error": "واجهت عملية حذف الحساب خطأ. يرجى الاتصال بالدعم إذا استمرت المشكلة.",
+  "settings.delete.passwordIncorrect": "كلمة المرور هذه غير صحيحة.",
   "settings.legal.title": "اتفاقيات موافقة المستخدم",
   "settings.legal.explained": "هنا يمكنك إدارة موافقتك على مستندات قانونية مختلفة.",
   "settings.legal.analytics.title": "التحليلات والتتبع",

@@ -6471,6 +6471,7 @@
   "settings.delete.cancel": "মই আপোনাৰ একাউণ্ট বিলোপ কৰিব বিচাৰো নহয়",
   "settings.delete.submit": "মই আপোনাৰ একাউণ্ট বিলোপ কৰক",
   "settings.delete.error": "Account deletion encountered an error. Please contact support if the problem persists.",
+  "settings.delete.passwordIncorrect": "That password is not right.",
   "settings.legal.title": "ব্যৱহাৰকাৰীৰ সনমান চুক্তিসমূহ",
   "settings.legal.explained": "ইয়াত আপুনি বিভিন্ন আইনি নথিৰ সম্পৰ্কে আপোনাৰ চুক্তি পৰিচালনা কৰিব পাৰিব।",
   "settings.legal.analytics.title": "Analytics and tracking",

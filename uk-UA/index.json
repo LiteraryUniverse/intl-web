@@ -6471,6 +6471,7 @@
   "settings.delete.cancel": "Я не хочу видаляти свій обліковий запис",
   "settings.delete.submit": "Видалити мій обліковий запис",
   "settings.delete.error": "При видаленні облікового запису виникла помилка. Якщо проблема не зникне, зверніться до служби підтримки.",
+  "settings.delete.passwordIncorrect": "Цей пароль неправильний.",
   "settings.legal.title": "Угоди про надання згоди користувача",
   "settings.legal.explained": "Тут ви можете керувати своєю угодою щодо різних юридичних документів.",
   "settings.legal.analytics.title": "Аналітика та відстеження",

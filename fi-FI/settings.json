@@ -40,6 +40,7 @@
   "settings.delete.cancel": "En halua poistaa tiliäni",
   "settings.delete.submit": "Poista tili",
   "settings.delete.error": "Tilin poistamisessa tapahtui virhe. Ota yhteyttä asiakaspalveluun, jos ongelma jatkuu.",
+  "settings.delete.passwordIncorrect": "Salasana ei ole oikein.",
   "settings.legal.title": "Käyttäjän suostumussopimukset",
   "settings.legal.explained": "Täällä voit hallita suostumustasi erilaisiin oikeudellisiin asiakirjoihin.",
   "settings.legal.analytics.title": "Analytiikka ja seuranta",

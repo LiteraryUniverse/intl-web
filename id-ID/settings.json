@@ -40,6 +40,7 @@
   "settings.delete.cancel": "Saya tidak ingin menghapus akun saya",
   "settings.delete.submit": "Hapus akun saya",
   "settings.delete.error": "Penghapusan akun mengalami kesalahan. Silakan hubungi dukungan jika masalah berlanjut.",
+  "settings.delete.passwordIncorrect": "Kata sandi itu salah.",
   "settings.legal.title": "Perjanjian persetujuan pengguna",
   "settings.legal.explained": "Di sini Anda dapat mengelola persetujuan Anda terhadap berbagai dokumen hukum.",
   "settings.legal.analytics.title": "Analisis dan pelacakan",

@@ -6471,6 +6471,7 @@
   "settings.delete.cancel": "I don't want to delete my account",
   "settings.delete.submit": "Delete my account",
   "settings.delete.error": "Account deletion encountered an error. Please contact support if the problem persists.",
+  "settings.delete.passwordIncorrect": "ആ പാസ്‌വേഡ് ശരിയല്ല.",
   "settings.legal.title": "User consent agreements",
   "settings.legal.explained": "Here you can manage your agreement to various legal documents.",
   "settings.legal.analytics.title": "Analytics and tracking",

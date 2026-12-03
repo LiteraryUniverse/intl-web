@@ -6471,6 +6471,7 @@
   "settings.delete.cancel": "Eu não quero apagar a minha conta",
   "settings.delete.submit": "Apagar a minha conta",
   "settings.delete.error": "A eliminação da conta encontrou um erro. Contacte a assistência se o problema persistir.",
+  "settings.delete.passwordIncorrect": "Essa palavra-passe não está correta.",
   "settings.legal.title": "Acordos de consentimento do utilizador",
   "settings.legal.explained": "Aqui pode gerir o seu acordo com vários documentos legais.",
   "settings.legal.analytics.title": "Análise e acompanhamento",

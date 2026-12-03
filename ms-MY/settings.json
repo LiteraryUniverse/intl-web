@@ -40,6 +40,7 @@
   "settings.delete.cancel": "Saya tidak mahu memadam akaun saya",
   "settings.delete.submit": "Padam akaun saya",
   "settings.delete.error": "Pemadaman akaun menghadapi ralat. Sila hubungi sokongan jika masalah berterusan.",
+  "settings.delete.passwordIncorrect": "Kata laluan itu tidak betul.",
   "settings.legal.title": "Perjanjian persetujuan pengguna",
   "settings.legal.explained": "Di sini anda boleh menguruskan persetujuan anda terhadap pelbagai dokumen undang-undang.",
   "settings.legal.analytics.title": "Analitik dan penjejakan",

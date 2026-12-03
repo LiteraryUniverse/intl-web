@@ -40,6 +40,7 @@
   "settings.delete.cancel": "Eu não quero apagar minha conta",
   "settings.delete.submit": "Apagar minha conta",
   "settings.delete.error": "A exclusão da conta encontrou um erro. Entre em contato com o suporte se o problema persistir.",
+  "settings.delete.passwordIncorrect": "Essa senha não está correta.",
   "settings.legal.title": "Acordos de consentimento do usuário",
   "settings.legal.explained": "Aqui você pode administrar seu acordo com vários documentos legais.",
   "settings.legal.analytics.title": "Análise e rastreamento",

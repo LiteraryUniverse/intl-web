@@ -40,6 +40,7 @@
   "settings.delete.cancel": "アカウントを削除したくありません。",
   "settings.delete.submit": "アカウントを削除します。",
   "settings.delete.error": "アカウント削除でエラーが発生しました。問題が解決しない場合は、サポートにお問い合わせください。",
+  "settings.delete.passwordIncorrect": "パスワードが正しくありません。",
   "settings.legal.title": "ユーザーの同意契約",
   "settings.legal.explained": "ここでは、様々な法的文書への同意を管理することができます。",
   "settings.legal.analytics.title": "アナリティクスとトラッキング",

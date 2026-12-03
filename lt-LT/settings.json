@@ -40,6 +40,7 @@
   "settings.delete.cancel": "Aš nenoriu ištrinti savo paskyros",
   "settings.delete.submit": "Ištrinti mano paskyrą",
   "settings.delete.error": "Pašalinant paskyrą pasitaikė klaida. Jei problema išlieka, kreipkitės į palaikymo tarnybą.",
+  "settings.delete.passwordIncorrect": "Šis slaptažodis neteisingas.",
   "settings.legal.title": "Vartotojo sutartys",
   "settings.legal.explained": "Čia galite valdyti savo sutarimus su įvairiais teisiniais dokumentais.",
   "settings.legal.analytics.title": "Analizė ir stebėjimas",

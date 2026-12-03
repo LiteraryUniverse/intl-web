@@ -6471,6 +6471,7 @@
   "settings.delete.cancel": "मैं अपना खाता हटाना नहीं चाहता हूँ",
   "settings.delete.submit": "मेरा खाता हटाएं",
   "settings.delete.error": "खाता हटाने में त्रुटि हुई। यदि समस्या बनी रहती है तो कृपया सहायता से संपर्क करें।",
+  "settings.delete.passwordIncorrect": "यह पासवर्ड सही नहीं है।",
   "settings.legal.title": "उपयोगकर्ता सहमति समझौते",
   "settings.legal.explained": "यहां आप विभिन्न कानूनी दस्तावेजों के समझौते का प्रबंधन कर सकते हैं।",
   "settings.legal.analytics.title": "एनालिटिक्स और ट्रैकिंग",

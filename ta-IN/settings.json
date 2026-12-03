@@ -40,6 +40,7 @@
   "settings.delete.cancel": "எனது கணக்கை நீக்க விரும்பவில்லை",
   "settings.delete.submit": "எனது கணக்கை நீக்கவும்",
   "settings.delete.error": "கணக்கு நீக்கத்தில் ஒரு பிழை ஏற்பட்டது. சிக்கல் தொடர்ந்தால், தயவுசெய்து ஆதரவு மையத்தைத் தொடர்பு கொள்ளவும்.",
+  "settings.delete.passwordIncorrect": "அந்தக் கடவுச்சொல் சரியில்லை.",
   "settings.legal.title": "பயனர் ஒப்புதல் ஒப்பந்தங்கள்",
   "settings.legal.explained": "இங்கு நீங்கள் பல்வேறு சட்ட ஆவணங்களுக்கான உங்கள் ஒப்புதலை நிர்வகிக்கலாம்.",
   "settings.legal.analytics.title": "Analytics and tracking",

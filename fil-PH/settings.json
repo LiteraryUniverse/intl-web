@@ -40,6 +40,7 @@
   "settings.delete.cancel": "Hindi ko nais tanggalin ang aking account",
   "settings.delete.submit": "Tanggalin ang aking account",
   "settings.delete.error": "Nagka-error sa pagtanggal ng account. Mangyaring makipag-ugnayan sa support kung magpapatuloy ang problema.",
+  "settings.delete.passwordIncorrect": "Hindi tama ang password na iyan.",
   "settings.legal.title": "Mga kasunduan sa pagsang-ayon ng user",
   "settings.legal.explained": "Dito maaari mong pamahalaan ang iyong pagsang-ayon sa iba't ibang legal na mga dokumento.",
   "settings.legal.analytics.title": "Analytics at pagsubaybay",

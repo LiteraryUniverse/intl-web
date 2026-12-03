@@ -6471,6 +6471,7 @@
   "settings.delete.cancel": "არ მინდა ჩემი ანგარიშის წაშლა",
   "settings.delete.submit": "ჩემი ანგარიშის წაშლა",
   "settings.delete.error": "ანგარიშის წაშლისას შეცდომა მოხდა. თუ პრობლემა შენარჩუნდება, გთხოვთ, დაუკავშირდეთ მხარდაჭერას.",
+  "settings.delete.passwordIncorrect": "ეს პაროლი არასწორია.",
   "settings.legal.title": "მომხმარებლის თანხმობის ხელშეკრულებები",
   "settings.legal.explained": "აქ შეგიძლიათ მართოთ თქვენი თანხმობა სხვადასხვა სამართლებრივ დოკუმენტზე.",
   "settings.legal.analytics.title": "Analytics and tracking",

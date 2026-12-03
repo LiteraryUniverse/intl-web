@@ -40,6 +40,7 @@
   "settings.delete.cancel": "Ich möchte mein Konto nicht löschen",
   "settings.delete.submit": "Mein Konto löschen",
   "settings.delete.error": "Bei der Kontolöschung ist ein Fehler aufgetreten. Bitte kontaktieren Sie den Support, wenn das Problem weiterhin besteht.",
+  "settings.delete.passwordIncorrect": "Dieses Passwort ist nicht richtig.",
   "settings.legal.title": "Einverständniserklärungen der Benutzer",
   "settings.legal.explained": "Hier können Sie Ihre Zustimmung zu verschiedenen rechtlichen Dokumenten verwalten.",
   "settings.legal.analytics.title": "Analytik und Verfolgung",

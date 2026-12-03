@@ -40,6 +40,7 @@
   "settings.delete.cancel": "ฉันไม่ต้องการลบบัญชีของฉัน",
   "settings.delete.submit": "ลบบัญชีของฉัน",
   "settings.delete.error": "การลบบัญชีพบข้อผิดพลาด โปรดติดต่อฝ่ายสนับสนุนหากปัญหายังคงอยู่",
+  "settings.delete.passwordIncorrect": "รหัสผ่านไม่ถูกต้อง",
   "settings.legal.title": "ข้อตกลงความยินยอมของผู้ใช้",
   "settings.legal.explained": "ที่นี่คุณสามารถจัดการข้อตกลงต่างๆ ทางกฎหมายได้",
   "settings.legal.analytics.title": "การวิเคราะห์และการติดตาม",

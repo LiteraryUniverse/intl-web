@@ -40,6 +40,7 @@
   "settings.delete.cancel": "Non voglio eliminare il mio account",
   "settings.delete.submit": "Elimina il mio profilo",
   "settings.delete.error": "L'eliminazione dell'account ha riscontrato un errore. Contatti l'assistenza se il problema persiste.",
+  "settings.delete.passwordIncorrect": "La password non è corretta.",
   "settings.legal.title": "Accordi di consenso utente",
   "settings.legal.explained": "Qui puoi gestire i tuoi accordi su vari documenti legali.",
   "settings.legal.analytics.title": "Analisi e monitoraggio",

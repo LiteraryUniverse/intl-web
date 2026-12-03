@@ -6471,6 +6471,7 @@
   "settings.delete.cancel": "계정을 삭제하지 않겠습니다",
   "settings.delete.submit": "계정 삭제",
   "settings.delete.error": "계정 삭제 중 오류가 발생했습니다. 문제가 지속되면 지원팀에 문의하세요.",
+  "settings.delete.passwordIncorrect": "비밀번호가 올바르지 않습니다.",
   "settings.legal.title": "사용자 동의 약관",
   "settings.legal.explained": "다양한 법적 문서에 대한 동의를 관리할 수 있습니다.",
   "settings.legal.analytics.title": "분석 및 추적",

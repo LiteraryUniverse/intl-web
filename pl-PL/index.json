@@ -6471,6 +6471,7 @@
   "settings.delete.cancel": "Nie chcę usuwać swojego konta",
   "settings.delete.submit": "Usuń moje konto",
   "settings.delete.error": "Usunięcie konta napotkało błąd. Proszę skontaktować się z pomocą techniczną, jeśli problem będzie się powtarzał.",
+  "settings.delete.passwordIncorrect": "To hasło jest nieprawidłowe.",
   "settings.legal.title": "Zgody",
   "settings.legal.explained": "Tutaj możesz zarządzać swoimi zgodami na różne dokumenty prawne.",
   "settings.legal.analytics.title": "Analityka i śledzenie",

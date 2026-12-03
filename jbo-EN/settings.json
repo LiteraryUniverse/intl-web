@@ -40,6 +40,7 @@
   "settings.delete.cancel": ".i mi na djica lo nu se spaji lo do jorne",
   "settings.delete.submit": ".i mi'o se spaji lo nu se spaji lo do jorne",
   "settings.delete.error": "Account deletion encountered an error. Please contact support if the problem persists.",
+  "settings.delete.passwordIncorrect": "That password is not right.",
   "settings.legal.title": ".i lo cmima be lo nu do se spaji cu se spaji",
   "settings.legal.explained": ".i ti se sidbo be lo ka do zukte lo nu fapro lo drata ctile",
   "settings.legal.analytics.title": "Analytics and tracking",

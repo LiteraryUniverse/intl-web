@@ -6471,6 +6471,7 @@
   "settings.delete.cancel": "আমি আমার অ্যাকাউন্ট মুছতে চাই না",
   "settings.delete.submit": "আমার অ্যাকাউন্ট মুছে ফেলুন",
   "settings.delete.error": "অ্যাকাউন্ট মুছে ফেলাতে একটি ত্রুটি দেখা দিয়েছে। সমস্যা অব্যাহত থাকলে অনুগ্রহ করে সাপোর্টের সাথে যোগাযোগ করুন।",
+  "settings.delete.passwordIncorrect": "পাসওয়ার্ডটি সঠিক নয়।",
   "settings.legal.title": "ব্যবহারকারী সম্মতি চুক্তিসমূহ",
   "settings.legal.explained": "এখানে আপনি বিভিন্ন আইনি নথির সাথে আপনার চুক্তি পরিচালনা করতে পারেন।",
   "settings.legal.analytics.title": "অ্যানালিটিক্স ও ট্র্যাকিং",

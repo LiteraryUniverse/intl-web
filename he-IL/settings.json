@@ -40,6 +40,7 @@
   "settings.delete.cancel": "אני לא רוצה למחוק את החשבון שלי",
   "settings.delete.submit": "מחק את החשבון שלי",
   "settings.delete.error": "אירעה שגיאה במהלך מחיקת החשבון. אם הבעיה נמשכת, אנא פנה לתמיכה.",
+  "settings.delete.passwordIncorrect": "הסיסמה הזו שגויה.",
   "settings.legal.title": "הסכמים להסכמות משתמש",
   "settings.legal.explained": "כאן תוכל לנהל את ההסכמה שלך למסמכים משפטיים שונים.",
   "settings.legal.analytics.title": "ניתוח נתונים ומעקב",

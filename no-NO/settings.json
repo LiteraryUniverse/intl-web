@@ -40,6 +40,7 @@
   "settings.delete.cancel": "Jeg vil ikke slette kontoen min",
   "settings.delete.submit": "Slett kontoen min",
   "settings.delete.error": "Det oppstod en feil under sletting av kontoen. Kontakt brukerstøtte hvis problemet vedvarer.",
+  "settings.delete.passwordIncorrect": "Det passordet er feil.",
   "settings.legal.title": "Brukergodkjennelsesavtaler",
   "settings.legal.explained": "Her kan du administrere samtykke til ulike juridiske dokumenter.",
   "settings.legal.analytics.title": "Analyse og sporing",

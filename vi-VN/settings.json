@@ -40,6 +40,7 @@
   "settings.delete.cancel": "Tôi không muốn xóa tài khoản của mình",
   "settings.delete.submit": "Xóa tài khoản của tôi",
   "settings.delete.error": "Quá trình xóa tài khoản đã gặp sự cố. Vui lòng liên hệ bộ phận hỗ trợ nếu vấn đề vẫn tiếp diễn.",
+  "settings.delete.passwordIncorrect": "Mật khẩu đó không đúng.",
   "settings.legal.title": "Thỏa thuận về sự đồng ý của người dùng",
   "settings.legal.explained": "Ở đây bạn có thể quản lý sự đồng ý của mình đối với các tài liệu pháp lý khác nhau.",
   "settings.legal.analytics.title": "Phân tích và theo dõi",

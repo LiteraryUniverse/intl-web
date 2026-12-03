@@ -6471,6 +6471,7 @@
   "settings.delete.cancel": "Ek wil nie my rekening verwyder nie",
   "settings.delete.submit": "Verwyder my rekening",
   "settings.delete.error": "'n Fout het tydens die uitvee van die rekening voorgekom. Kontak asseblief ondersteuning as die probleem voortduur.",
+  "settings.delete.passwordIncorrect": "Daardie wagwoord is nie reg nie.",
   "settings.legal.title": "Gebruikerstoestemmings ooreenkomste",
   "settings.legal.explained": "Hier kan jy jou ooreenkoms met verskeie regsdokumente bestuur.",
   "settings.legal.analytics.title": "Analise en naspeuring",

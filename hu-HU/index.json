@@ -6471,6 +6471,7 @@
   "settings.delete.cancel": "Nem szeretném törölni a fiókomat",
   "settings.delete.submit": "Fiókom törlése",
   "settings.delete.error": "Hiba lépett fel a fiók törlése során. Kérjük, forduljon az ügyfélszolgálathoz, ha a probléma továbbra is fennáll.",
+  "settings.delete.passwordIncorrect": "Ez a jelszó nem megfelelő.",
   "settings.legal.title": "Felhasználói hozzájárulási megállapodások",
   "settings.legal.explained": "Itt kezelheti a különböző jogi dokumentumokkal kapcsolatos megállapodásait.",
   "settings.legal.analytics.title": "Analitika és nyomon követés",

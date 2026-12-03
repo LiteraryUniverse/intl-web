@@ -6471,6 +6471,7 @@
   "settings.delete.cancel": "Hesabımı silmek istemiyorum",
   "settings.delete.submit": "Hesabımı sil",
   "settings.delete.error": "Hesap silme işlemi bir hatayla karşılaştı. Sorun devam ederse lütfen destek ekibiyle iletişime geçin.",
+  "settings.delete.passwordIncorrect": "Bu şifre doğru değil.",
   "settings.legal.title": "Kullanıcı onay anlaşmaları",
   "settings.legal.explained": "Burada çeşitli yasal belgelere olan onayınızı yönetebilirsiniz.",
   "settings.legal.analytics.title": "Analitik ve izleme",

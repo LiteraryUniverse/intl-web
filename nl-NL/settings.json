@@ -40,6 +40,7 @@
   "settings.delete.cancel": "Ik wil mijn account niet verwijderen",
   "settings.delete.submit": "Verwijder mijn account",
   "settings.delete.error": "Er is een fout opgetreden bij het verwijderen van de account. Neem contact op met support als het probleem zich blijft voordoen.",
+  "settings.delete.passwordIncorrect": "Dat wachtwoord klopt niet.",
   "settings.legal.title": "Gebruikers toestemmingsverklaringen",
   "settings.legal.explained": "Hier kunt u uw akkoord beheren met verschillende juridische documenten.",
   "settings.legal.analytics.title": "Analytics en tracering",

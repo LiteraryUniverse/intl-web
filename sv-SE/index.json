@@ -6471,6 +6471,7 @@
   "settings.delete.cancel": "Jag vill inte ta bort mitt konto",
   "settings.delete.submit": "Ta bort mitt konto",
   "settings.delete.error": "Ett fel uppstod vid borttagning av konto. Vänligen kontakta support om problemet kvarstår.",
+  "settings.delete.passwordIncorrect": "Det lösenordet stämmer inte.",
   "settings.legal.title": "Användarvillkor",
   "settings.legal.explained": "Här kan du hantera ditt samtycke till olika juridiska dokument.",
   "settings.legal.analytics.title": "Analys och spårning",

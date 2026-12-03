@@ -40,6 +40,7 @@
   "settings.delete.cancel": "Ma ei soovi oma kontot kustutada",
   "settings.delete.submit": "Kustuta minu konto",
   "settings.delete.error": "Konto kustutamisel ilmnes viga. Palun võtke ühendust klienditoega, kui probleem püsib.",
+  "settings.delete.passwordIncorrect": "See parool ei ole õige.",
   "settings.legal.title": "Kasutaja nõusoleku lepingud",
   "settings.legal.explained": "Siin saad hallata oma nõusolekut erinevatele õigusdokumentidele.",
   "settings.legal.analytics.title": "Analüütika ja jälgimine",

@@ -6471,6 +6471,7 @@
   "settings.delete.cancel": "ਮੈਂ ਆਪਣਾ ਖਾਤਾ ਮਿਟਾਉਣਾ ਨਹੀਂ ਚਾਹੁੰਦਾ।",
   "settings.delete.submit": "ਮੇਰਾ ਖਾਤਾ ਮਿਟਾਓ",
   "settings.delete.error": "ਖਾਤਾ ਮਿਟਾਉਣ ਦੌਰਾਨ ਇੱਕ ਗਲਤੀ ਆਈ। ਜੇ ਸਮੱਸਿਆ ਜਾਰੀ ਰਹਿੰਦੀ ਹੈ ਤਾਂ ਕਿਰਪਾ ਕਰਕੇ ਸਹਾਇਤਾ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।",
+  "settings.delete.passwordIncorrect": "ਉਹ ਪਾਸਵਰਡ ਸਹੀ ਨਹੀਂ ਹੈ।",
   "settings.legal.title": "ਉਪਭੋਗਤਾ ਸਹਿਮਤੀ ਸਮਝੌਤੇ",
   "settings.legal.explained": "ਇੱਥੇ ਤੁਸੀਂ ਵੱਖ-ਵੱਖ ਕਾਨੂੰਨੀ ਦਸਤਾਵੇਜ਼ਾਂ ਨਾਲ ਆਪਣੀ ਸਹਿਮਤੀ ਦਾ ਪ੍ਰਬੰਧ ਕਰ ਸਕਦੇ ਹੋ।",
   "settings.legal.analytics.title": "Analytics and tracking",

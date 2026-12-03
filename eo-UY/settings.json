@@ -40,6 +40,7 @@
   "settings.delete.cancel": "Mi ne volas forigi mian konton",
   "settings.delete.submit": "Forigi mian konton",
   "settings.delete.error": "Dum la forigo de la konto okazis eraro. Bonvolu kontakti la subtenon, se la problemo daŭras.",
+  "settings.delete.passwordIncorrect": "Tiu pasvorto ne estas ĝusta.",
   "settings.legal.title": "Konsentoj de uzanto",
   "settings.legal.explained": "Ĉi tie vi povas administri vian konsenton al diversaj jurecaj dokumentoj.",
   "settings.legal.analytics.title": "Analizo kaj spurado",

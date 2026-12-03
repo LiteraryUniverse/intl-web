@@ -40,6 +40,7 @@
   "settings.delete.cancel": "No vull eliminar el meu compte",
   "settings.delete.submit": "Elimina el meu compte",
   "settings.delete.error": "S'ha produït un error en eliminar el compte. Contacta amb el suport si el problema persisteix.",
+  "settings.delete.passwordIncorrect": "Aquesta contrasenya no és correcta.",
   "settings.legal.title": "Acords de consentiment de l'usuari",
   "settings.legal.explained": "Aquí pots gestionar el teu consentiment a diversos documents legals.",
   "settings.legal.analytics.title": "Analítica i seguiment",

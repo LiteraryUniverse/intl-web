@@ -6471,6 +6471,7 @@
   "settings.delete.cancel": "Nechcem vymazať svoje konto",
   "settings.delete.submit": "Odstrániť môj účet",
   "settings.delete.error": "Pri odstraňovaní účtu sa vyskytla chyba. Ak problém pretrváva, obráťte sa na podporu.",
+  "settings.delete.passwordIncorrect": "Toto heslo nie je správne.",
   "settings.legal.title": "Dohody o súhlase používateľa",
   "settings.legal.explained": "Tu môžete spravovať svoj súhlas s rôznymi právnymi dokumentmi.",
   "settings.legal.analytics.title": "Analýza a sledovanie",

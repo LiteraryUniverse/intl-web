@@ -6471,6 +6471,7 @@
   "settings.delete.cancel": "我不想刪除我的帳戶",
   "settings.delete.submit": "刪除我的帳戶",
   "settings.delete.error": "帳戶刪除遇到錯誤。如果問題仍然存在，請聯絡支援人員。",
+  "settings.delete.passwordIncorrect": "密碼不正確。",
   "settings.legal.title": "用戶同意協議",
   "settings.legal.explained": "在這裡您可以管理您對各種法律文件的同意。",
   "settings.legal.analytics.title": "分析與追蹤",
