@@ -6471,7 +6471,7 @@
   "settings.delete.cancel": "Ní mian liom mo chuntas a scriosadh",
   "settings.delete.submit": "Scrios mo chuntas",
   "settings.delete.error": "Tharla earráid agus an cuntas á scriosadh. Téigh i dteagmháil leis an tacaíocht má leanann an fhadhb.",
-  "settings.delete.passwordIncorrect": "That password is not right.",
+  "settings.delete.passwordIncorrect": "Níl an pasfhocal sin ceart.",
   "settings.legal.title": "Comhaontuithe cheadúnaithe úsáideora",
   "settings.legal.explained": "Anseo is féidir leat do chomhaontú a bhainistiú le cáipéisí dlí éagsúla.",
   "settings.legal.analytics.title": "Analytics and tracking",
