@@ -11,7 +11,7 @@
   "comments.fix.list": "Önerilen düzeltmeler ({count})",
   "comments.fix.existing": "Okurlar bu cümle için zaten düzeltme önerdi. Biri sizinkiyle aynıysa yenisini göndermek yerine ona oy verin.",
   "comments.fix.text": "Düzeltilmiş cümle",
-  "comments.fix.note": "Yazara not (isteğe bağlı)",
+  "comments.fix.note": "Not (isteğe bağlı, diğer okurlar da görür)",
   "comments.fix.send": "Düzeltmeyi gönder",
   "comments.fix.sent.added": "Düzeltmeniz yazara ulaştı. Kullanılıp kullanılmadığını size bildireceğiz.",
   "comments.fix.sent.upvoted": "Biri aynısını zaten önermişti, bu yüzden öneriniz bir oy olarak sayılıyor.",

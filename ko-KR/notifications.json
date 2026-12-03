@@ -195,6 +195,8 @@
   "notification.comment.digest": "“{title}”에 {count, plural, one {새 댓글 #개} other {새 댓글 #개}}",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "지난 알림 이후 사람들이 “{title}”에 대해 남긴 이야기입니다.",
+  "notification.fix.digest": "“{title}”에 {count, plural, other {수정 제안 #건}}",
+  "notification.fix.digest.intro": "지난 알림 이후 독자들이 “{title}”에 제안한 수정 사항입니다.",
   "notifications.workflow.reportResolution": "신고 및 처리 결과",
   "notification.reportResolution.received": "회원님의 콘텐츠가 신고되었습니다. 신고 내용을 검토하고 문제를 수정했는지 또는 동의하지 않는지 알려 주세요.",
   "notification.reportResolution.status": "회원님의 콘텐츠에 대한 신고가 {status} 상태로 업데이트되었습니다. {resolution} 해결 센터를 열어 결정을 확인하세요.",

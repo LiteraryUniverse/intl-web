@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, one {# nový komentář} few {# nové komentáře} many {# nového komentáře} other {# nových komentářů}} u díla „{title}“",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Tady je, co lidé napsali k dílu „{title}“ od naší poslední zprávy.",
+  "notification.fix.digest": "{count, plural, one {# navržená oprava} few {# navržené opravy} many {# navržené opravy} other {# navržených oprav}} u díla „{title}“",
+  "notification.fix.digest.intro": "Tady jsou opravy, které čtenáři navrhli k dílu „{title}“ od naší poslední zprávy.",
   "notifications.workflow.reportResolution": "Hlášení a jejich řešení",
   "notification.reportResolution.received": "Váš obsah byl nahlášen. Projděte si hlášení a dejte nám vědět, zda jste problém opravili, nebo s hlášením nesouhlasíte.",
   "notification.reportResolution.status": "Stav hlášení na Váš obsah se změnil na: {status}. {resolution} Rozhodnutí si můžete projít v Centru pro řešení problémů.",

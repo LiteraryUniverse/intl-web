@@ -195,6 +195,8 @@
   "notification.comment.digest": "「{title}」に{count, plural, other {新しいコメントが#件}}",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "前回のお知らせ以降に「{title}」に寄せられた声をお届けします。",
+  "notification.fix.digest": "「{title}」に{count, plural, other {修正の提案が#件}}",
+  "notification.fix.digest.intro": "前回のお知らせ以降に「{title}」に読者から寄せられた修正の提案をお届けします。",
   "notifications.workflow.reportResolution": "報告と解決",
   "notification.reportResolution.received": "あなたのコンテンツが報告されました。報告を確認し、問題を修正したか、または同意できないかをお知らせください。",
   "notification.reportResolution.status": "あなたのコンテンツに関する報告が「{status}」に更新されました。{resolution} 決定を確認するには解決センターを開いてください。",

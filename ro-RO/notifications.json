@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, one {# comentariu nou} few {# comentarii noi} other {# de comentarii noi}} la „{title}”",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Iată ce s-a spus despre „{title}” de la ultimul nostru mesaj.",
+  "notification.fix.digest": "{count, plural, one {# corectură sugerată} few {# corecturi sugerate} other {# de corecturi sugerate}} pentru „{title}”",
+  "notification.fix.digest.intro": "Iată corecturile sugerate de cititori pentru „{title}” de la ultimul nostru mesaj.",
   "notifications.workflow.reportResolution": "Raportări și rezoluții",
   "notification.reportResolution.received": "Conținutul tău a fost raportat. Examinează raportarea și spune-ne dacă ai remediat problema sau dacă nu ești de acord.",
   "notification.reportResolution.status": "O raportare privind conținutul tău a fost actualizată la {status}. {resolution} Deschide centrul de rezoluție pentru a examina decizia.",

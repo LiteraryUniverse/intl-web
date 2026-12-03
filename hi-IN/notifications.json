@@ -195,6 +195,8 @@
   "notification.comment.digest": "“{title}” पर {count, plural, one {# नई टिप्पणी} other {# नई टिप्पणियाँ}}",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "पिछली बार हमारे संपर्क करने के बाद से लोगों ने “{title}” के बारे में यह कहा है।",
+  "notification.fix.digest": "“{title}” के लिए {count, plural, one {# सुझाया गया सुधार} other {# सुझाए गए सुधार}}",
+  "notification.fix.digest.intro": "पिछली बार हमारे संपर्क करने के बाद से पाठकों ने “{title}” के लिए ये सुधार सुझाए हैं।",
   "notifications.workflow.reportResolution": "रिपोर्ट और समाधान",
   "notification.reportResolution.received": "आपकी सामग्री की रिपोर्ट की गई है। रिपोर्ट देखें और हमें बताएँ कि आपने समस्या ठीक कर दी है या आप असहमत हैं।",
   "notification.reportResolution.status": "आपकी सामग्री पर की गई एक रिपोर्ट की स्थिति बदलकर {status} हो गई। {resolution} निर्णय देखने के लिए समाधान केंद्र खोलें।",

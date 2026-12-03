@@ -11,7 +11,7 @@
   "comments.fix.list": "Perbaikan yang disarankan ({count})",
   "comments.fix.existing": "Pembaca sudah menyarankan perbaikan berikut untuk kalimat ini. Jika ada yang sama dengan usul Anda, berikan suara dukungan alih-alih mengirim yang baru.",
   "comments.fix.text": "Kalimat yang diperbaiki",
-  "comments.fix.note": "Catatan untuk penulis (opsional)",
+  "comments.fix.note": "Catatan (opsional, pembaca lain juga dapat melihatnya)",
   "comments.fix.send": "Kirim perbaikan",
   "comments.fix.sent.added": "Perbaikan Anda sudah sampai ke penulis. Anda akan diberi tahu apakah perbaikan itu dipakai.",
   "comments.fix.sent.upvoted": "Seseorang sudah menyarankan hal yang persis sama, jadi saran Anda dihitung sebagai dukungan.",

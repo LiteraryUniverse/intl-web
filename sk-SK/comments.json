@@ -11,7 +11,7 @@
   "comments.fix.list": "Navrhnuté opravy ({count})",
   "comments.fix.existing": "Čitatelia už navrhli opravy tejto vety. Ak niektorá zodpovedá vašej, radšej za ňu hlasujte, než by ste posielali ďalšiu.",
   "comments.fix.text": "Opravená veta",
-  "comments.fix.note": "Odkaz autorovi (nepovinné)",
+  "comments.fix.note": "Poznámka (nepovinné, uvidia ju aj ostatní čitatelia)",
   "comments.fix.send": "Odoslať opravu",
   "comments.fix.sent.added": "Vaša oprava je u autora. Dozviete sa, či ju použije.",
   "comments.fix.sent.upvoted": "Niekto už navrhol presne toto, takže váš návrh sa počíta ako hlas.",

@@ -11,7 +11,7 @@
   "comments.fix.list": "Correccions suggerides ({count})",
   "comments.fix.existing": "Altres lectors ja han suggerit aquestes correccions per a aquesta frase. Si alguna coincideix amb la teva, dona-li suport en lloc d'enviar-ne una altra.",
   "comments.fix.text": "Frase corregida",
-  "comments.fix.note": "Nota per a l'autor o l'autora (opcional)",
+  "comments.fix.note": "Nota (opcional, també la veuen altres lectors)",
   "comments.fix.send": "Envia la correcció",
   "comments.fix.sent.added": "La teva correcció ja és a mans de l’autor o l’autora. Sabràs si la fa servir.",
   "comments.fix.sent.upvoted": "Algú ja havia suggerit exactament això, així que el teu suggeriment compta com un vot a favor.",

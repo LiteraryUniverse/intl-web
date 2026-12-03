@@ -195,6 +195,8 @@
   "notification.comment.digest": "“{title}” için {count, plural, one {# yeni yorum} other {# yeni yorum}}",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Size son yazdığımızdan bu yana insanların “{title}” hakkında söyledikleri.",
+  "notification.fix.digest": "“{title}” için {count, plural, one {# düzeltme önerisi} other {# düzeltme önerisi}}",
+  "notification.fix.digest.intro": "Size son yazdığımızdan bu yana okurların “{title}” için önerdiği düzeltmeler.",
   "notifications.workflow.reportResolution": "Raporlar ve çözümler",
   "notification.reportResolution.received": "İçeriğiniz rapor edildi. Raporu inceleyin ve sorunu giderdiyseniz veya katılmıyorsanız bize bildirin.",
   "notification.reportResolution.status": "İçeriğinizle ilgili bir rapor {status} olarak güncellendi. {resolution} Kararı incelemek için çözüm merkezini açın.",

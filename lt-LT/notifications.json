@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, one {# naujas komentaras} few {# nauji komentarai} many {# naujo komentaro} other {# naujų komentarų}} prie „{title}“",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Štai ką žmonės pasakė apie „{title}“ nuo mūsų paskutinio pranešimo.",
+  "notification.fix.digest": "{count, plural, one {# pasiūlytas taisymas} few {# pasiūlyti taisymai} many {# pasiūlyto taisymo} other {# pasiūlytų taisymų}} „{title}“",
+  "notification.fix.digest.intro": "Štai taisymai, kuriuos skaitytojai pasiūlė „{title}“ nuo mūsų paskutinio pranešimo.",
   "notifications.workflow.reportResolution": "Pranešimai ir sprendimai",
   "notification.reportResolution.received": "Apie jūsų turinį pranešta. Peržiūrėkite pranešimą ir pasakykite mums, ar problemą ištaisėte, ar nesutinkate.",
   "notification.reportResolution.status": "Pranešimo apie jūsų turinį būsena pakeista į {status}. {resolution} Atidarykite sprendimų priėmimo centrą ir peržiūrėkite sprendimą.",

@@ -11,7 +11,7 @@
   "comments.fix.list": "Pakutud parandused ({count})",
   "comments.fix.existing": "Teised lugejad on selle lause jaoks juba need parandused pakkunud. Kui mõni sobib sinu omaga, anna sellele hääl, selle asemel et saata uus.",
   "comments.fix.text": "Parandatud lause",
-  "comments.fix.note": "Märkus autorile (valikuline)",
+  "comments.fix.note": "Märkus (valikuline, näevad ka teised lugejad)",
   "comments.fix.send": "Saada parandus",
   "comments.fix.sent.added": "Sinu parandus on autori käes. Sa saad teada, kas ta seda kasutab.",
   "comments.fix.sent.upvoted": "Keegi on täpselt sama juba pakkunud, seega loetakse sinu ettepanek hääleks.",

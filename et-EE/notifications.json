@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, one {# uus kommentaar} other {# uut kommentaari}} teosele „{title}“",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Siin on, mida inimesed on teose „{title}“ kohta öelnud pärast meie viimast teadet.",
+  "notification.fix.digest": "{count, plural, one {# pakutud parandus} other {# pakutud parandust}} teosele „{title}“",
+  "notification.fix.digest.intro": "Siin on parandused, mida lugejad on teose „{title}“ jaoks pakkunud pärast meie viimast teadet.",
   "notifications.workflow.reportResolution": "Kaebused ja lahendused",
   "notification.reportResolution.received": "Teie sisu kohta esitati kaebus. Vaadake kaebus üle ja andke meile teada, kas olete probleemi lahendanud või ei nõustu sellega.",
   "notification.reportResolution.status": "Teie sisu kohta esitatud kaebuse uus olek on {status}. {resolution} Otsuse ülevaatamiseks avage resolutsioonikeskus.",

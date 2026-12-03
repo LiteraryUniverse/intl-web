@@ -195,6 +195,8 @@
   "notification.comment.digest": "「{title}」有 {count, plural, other {# 則新留言}}",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "以下是自上次通知您以來，大家對「{title}」的留言。",
+  "notification.fix.digest": "「{title}」有 {count, plural, other {# 則修正建議}}",
+  "notification.fix.digest.intro": "以下是自上次通知您以來，讀者對「{title}」提出的修正建議。",
   "notifications.workflow.reportResolution": "檢舉與處理結果",
   "notification.reportResolution.received": "您的內容遭到檢舉。請檢視檢舉內容，並告訴我們您是否已修正問題或不同意。",
   "notification.reportResolution.status": "針對您內容的一項檢舉已更新為 {status}。{resolution} 請開啟爭議處理中心檢視決定。",

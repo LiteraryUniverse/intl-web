@@ -11,7 +11,7 @@
   "comments.fix.list": "Voorgestelde regstellings ({count})",
   "comments.fix.existing": "Lesers het reeds hierdie regstellings vir hierdie sin voorgestel. As een met joune ooreenstem, stem eerder daarvoor in plaas van nog een te stuur.",
   "comments.fix.text": "Reggemaakte sin",
-  "comments.fix.note": "Nota aan die skrywer (opsioneel)",
+  "comments.fix.note": "Nota (opsioneel, ander lesers sien dit ook)",
   "comments.fix.send": "Stuur die regstelling",
   "comments.fix.sent.added": "Jou regstelling is by die skrywer. Jy sal hoor of dit gebruik word.",
   "comments.fix.sent.upvoted": "Iemand het presies dit reeds voorgestel, so jou voorstel tel as 'n stem.",

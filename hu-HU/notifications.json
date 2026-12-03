@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, one {# új hozzászólás} other {# új hozzászólás}} – „{title}”",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Íme, mit mondtak a(z) „{title}” műről, amióta utoljára jelentkeztünk.",
+  "notification.fix.digest": "{count, plural, one {# javasolt javítás} other {# javasolt javítás}} – „{title}”",
+  "notification.fix.digest.intro": "Íme, milyen javításokat javasoltak az olvasók a(z) „{title}” műhöz, amióta utoljára jelentkeztünk.",
   "notifications.workflow.reportResolution": "Jelentések és döntések",
   "notification.reportResolution.received": "A tartalmadat jelentették. Nézd át a jelentést, és jelezd nekünk, ha kijavítottad a problémát, vagy ha nem értesz egyet.",
   "notification.reportResolution.status": "A tartalmadra vonatkozó jelentés állapota erre változott: {status}. {resolution} A döntés áttekintéséhez nyisd meg a megoldási központot.",

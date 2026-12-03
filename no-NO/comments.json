@@ -11,7 +11,7 @@
   "comments.fix.list": "Foreslåtte rettelser ({count})",
   "comments.fix.existing": "Lesere har allerede foreslått disse rettelsene for denne setningen. Hvis en av dem stemmer med din, kan du stemme på den i stedet for å sende en ny.",
   "comments.fix.text": "Rettet setning",
-  "comments.fix.note": "Melding til forfatteren (valgfritt)",
+  "comments.fix.note": "Merknad (valgfritt, andre lesere ser den også)",
   "comments.fix.send": "Send rettelsen",
   "comments.fix.sent.added": "Rettelsen din er hos forfatteren. Du får vite om den blir brukt.",
   "comments.fix.sent.upvoted": "Noen hadde allerede foreslått akkurat dette, så forslaget ditt teller som en stemme.",

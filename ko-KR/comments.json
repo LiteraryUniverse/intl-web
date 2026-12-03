@@ -11,7 +11,7 @@
   "comments.fix.list": "제안된 수정 ({count})",
   "comments.fix.existing": "이 문장에 대해 다른 독자들이 이미 수정을 제안했습니다. 같은 내용이 있다면 새로 보내는 대신 추천해 주세요.",
   "comments.fix.text": "수정한 문장",
-  "comments.fix.note": "작가에게 남기는 메모 (선택)",
+  "comments.fix.note": "메모 (선택, 다른 독자에게도 보입니다)",
   "comments.fix.send": "수정 보내기",
   "comments.fix.sent.added": "수정 제안이 작가에게 전달되었습니다. 반영 여부를 알려 드릴게요.",
   "comments.fix.sent.upvoted": "이미 똑같은 수정이 제안되어 있어서 내 제안은 추천으로 집계됩니다.",

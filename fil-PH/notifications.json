@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, one {# bagong komento} other {# bagong komento}} sa “{title}”",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Narito ang mga sinabi ng mga tao tungkol sa “{title}” mula noong huli ka naming binalitaan.",
+  "notification.fix.digest": "{count, plural, one {# iminungkahing pagwawasto} other {# iminungkahing pagwawasto}} sa “{title}”",
+  "notification.fix.digest.intro": "Narito ang mga pagwawasto na iminungkahi ng mga mambabasa para sa “{title}” mula noong huli ka naming binalitaan.",
   "notifications.workflow.reportResolution": "Mga ulat at resolusyon",
   "notification.reportResolution.received": "May nag-ulat sa iyong nilalaman. Suriin ang ulat at sabihin sa amin kung naayos mo na ang isyu o kung hindi ka sumasang-ayon.",
   "notification.reportResolution.status": "Na-update sa {status} ang isang ulat sa iyong nilalaman. {resolution} Buksan ang Resolution Center para suriin ang desisyon.",

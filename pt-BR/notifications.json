@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, one {# novo comentário} other {# novos comentários}} em “{title}”",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Veja o que as pessoas disseram sobre “{title}” desde a nossa última mensagem.",
+  "notification.fix.digest": "{count, plural, one {# correção sugerida} other {# correções sugeridas}} em “{title}”",
+  "notification.fix.digest.intro": "Veja as correções que os leitores sugeriram para “{title}” desde a nossa última mensagem.",
   "notifications.workflow.reportResolution": "Denúncias e resoluções",
   "notification.reportResolution.received": "Seu conteúdo foi denunciado. Revise a denúncia e diga-nos se você corrigiu o problema ou se discorda.",
   "notification.reportResolution.status": "Uma denúncia sobre o seu conteúdo foi atualizada para {status}. {resolution} Abra a central de resolução para revisar a decisão.",

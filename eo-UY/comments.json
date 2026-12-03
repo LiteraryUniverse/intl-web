@@ -11,7 +11,7 @@
   "comments.fix.list": "Proponitaj korektoj ({count})",
   "comments.fix.existing": "Aliaj legantoj jam proponis ĉi tiujn korektojn por ĉi tiu frazo. Se unu kongruas kun la via, voĉdonu por ĝi anstataŭ sendi alian.",
   "comments.fix.text": "Korektita frazo",
-  "comments.fix.note": "Noto por la aŭtoro (nedeviga)",
+  "comments.fix.note": "Noto (nedeviga, aliaj legantoj ankaŭ vidas ĝin)",
   "comments.fix.send": "Sendi la korekton",
   "comments.fix.sent.added": "Via korekto estas ĉe la aŭtoro. Vi ekscios ĉu ĝi estos uzata.",
   "comments.fix.sent.upvoted": "Iu jam proponis ĝuste tion, do via propono validas kiel voĉo.",

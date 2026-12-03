@@ -11,7 +11,7 @@
   "comments.fix.list": "Correzioni suggerite ({count})",
   "comments.fix.existing": "Altri lettori hanno già suggerito queste correzioni per questa frase. Se una corrisponde alla tua, votala invece di inviarne un'altra.",
   "comments.fix.text": "Frase corretta",
-  "comments.fix.note": "Nota per l'autore (facoltativa)",
+  "comments.fix.note": "Nota (facoltativa, la vedono anche gli altri lettori)",
   "comments.fix.send": "Invia la correzione",
   "comments.fix.sent.added": "La tua correzione è arrivata all'autore. Saprai se verrà usata.",
   "comments.fix.sent.upvoted": "Qualcuno aveva già suggerito esattamente questo, quindi il tuo suggerimento conta come voto.",

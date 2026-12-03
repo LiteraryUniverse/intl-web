@@ -11,7 +11,7 @@
   "comments.fix.list": "Vorgeschlagene Korrekturen ({count})",
   "comments.fix.existing": "Andere Leserinnen und Leser haben für diesen Satz bereits Korrekturen vorgeschlagen. Wenn eine deiner entspricht, stimme lieber dafür, statt eine weitere zu senden.",
   "comments.fix.text": "Korrigierter Satz",
-  "comments.fix.note": "Hinweis an die Autorin oder den Autor (optional)",
+  "comments.fix.note": "Hinweis (optional, auch andere Lesende sehen ihn)",
   "comments.fix.send": "Korrektur senden",
   "comments.fix.sent.added": "Deine Korrektur liegt jetzt bei der Autorin oder dem Autor. Du erfährst, ob sie übernommen wird.",
   "comments.fix.sent.upvoted": "Jemand hat genau das schon vorgeschlagen, daher zählt dein Vorschlag als Zustimmung.",

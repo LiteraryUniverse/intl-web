@@ -11,7 +11,7 @@
   "comments.fix.list": "Các đề xuất sửa lỗi ({count})",
   "comments.fix.existing": "Độc giả đã đề xuất các cách sửa này cho câu này. Nếu có cách trùng với ý bạn, hãy bình chọn cho nó thay vì gửi thêm.",
   "comments.fix.text": "Câu đã sửa",
-  "comments.fix.note": "Lời nhắn cho tác giả (không bắt buộc)",
+  "comments.fix.note": "Ghi chú (không bắt buộc, độc giả khác cũng thấy)",
   "comments.fix.send": "Gửi đề xuất sửa",
   "comments.fix.sent.added": "Đề xuất sửa của bạn đã đến tay tác giả. Bạn sẽ được báo nếu tác giả dùng nó.",
   "comments.fix.sent.upvoted": "Đã có người đề xuất đúng như vậy, nên đề xuất của bạn được tính là một lượt bình chọn.",

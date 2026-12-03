@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, zero {لا تعليقات جديدة} one {تعليق جديد واحد} two {تعليقان جديدان} few {# تعليقات جديدة} many {# تعليقًا جديدًا} other {# تعليق جديد}} على “{title}”",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "إليك ما قاله الناس عن “{title}” منذ آخر رسالة منا.",
+  "notification.fix.digest": "{count, plural, zero {لا تصحيحات مقترحة} one {تصحيح مقترح واحد} two {تصحيحان مقترحان} few {# تصحيحات مقترحة} many {# تصحيحًا مقترحًا} other {# تصحيح مقترح}} لـ “{title}”",
+  "notification.fix.digest.intro": "إليك التصحيحات التي اقترحها القرّاء لـ “{title}” منذ آخر رسالة منا.",
   "notifications.workflow.reportResolution": "البلاغات والقرارات",
   "notification.reportResolution.received": "تم الإبلاغ عن محتواك. راجع البلاغ وأخبرنا إن كنت قد أصلحت المشكلة أو لا توافق.",
   "notification.reportResolution.status": "حُدّث بلاغ عن محتواك إلى الحالة {status}. {resolution} افتح مركز الحلول لمراجعة القرار.",

@@ -11,7 +11,7 @@
   "comments.fix.list": "Voorgestelde verbeteringen ({count})",
   "comments.fix.existing": "Lezers hebben voor deze zin al verbeteringen voorgesteld. Komt er een overeen met die van jou, geef die dan een stem in plaats van een nieuwe te sturen.",
   "comments.fix.text": "Verbeterde zin",
-  "comments.fix.note": "Opmerking voor de auteur (optioneel)",
+  "comments.fix.note": "Opmerking (optioneel, andere lezers zien deze ook)",
   "comments.fix.send": "Verbetering versturen",
   "comments.fix.sent.added": "Je verbetering ligt bij de auteur. Je hoort of die wordt overgenomen.",
   "comments.fix.sent.upvoted": "Iemand had precies dit al voorgesteld, dus jouw voorstel telt als stem.",

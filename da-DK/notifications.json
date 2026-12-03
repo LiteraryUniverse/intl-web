@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, one {# ny kommentar} other {# nye kommentarer}} til “{title}”",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Her er, hvad folk har sagt om “{title}”, siden du sidst hørte fra os.",
+  "notification.fix.digest": "{count, plural, one {# foreslået rettelse} other {# foreslåede rettelser}} til “{title}”",
+  "notification.fix.digest.intro": "Her er de rettelser, læsere har foreslået til “{title}”, siden du sidst hørte fra os.",
   "notifications.workflow.reportResolution": "Rapporter og afgørelser",
   "notification.reportResolution.received": "Dit indhold er blevet rapporteret. Gennemgå rapporten, og fortæl os, om du har løst problemet eller er uenig.",
   "notification.reportResolution.status": "En rapport om dit indhold er blevet opdateret til {status}. {resolution} Åbn løsningscenteret for at gennemgå afgørelsen.",

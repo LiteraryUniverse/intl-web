@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, one {# νέο σχόλιο} other {# νέα σχόλια}} στο «{title}»",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Δείτε τι ειπώθηκε για το «{title}» από την τελευταία φορά που σας ενημερώσαμε.",
+  "notification.fix.digest": "{count, plural, one {# προτεινόμενη διόρθωση} other {# προτεινόμενες διορθώσεις}} για το «{title}»",
+  "notification.fix.digest.intro": "Δείτε τις διορθώσεις που πρότειναν οι αναγνώστες για το «{title}» από την τελευταία φορά που σας ενημερώσαμε.",
   "notifications.workflow.reportResolution": "Αναφορές και επιλύσεις",
   "notification.reportResolution.received": "Το περιεχόμενό σας αναφέρθηκε. Εξετάστε την αναφορά και πείτε μας αν διορθώσατε το ζήτημα ή αν διαφωνείτε.",
   "notification.reportResolution.status": "Μια αναφορά για το περιεχόμενό σας ενημερώθηκε σε {status}. {resolution} Ανοίξτε το κέντρο επίλυσης για να δείτε την απόφαση.",

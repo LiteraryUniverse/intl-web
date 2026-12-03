@@ -11,7 +11,7 @@
   "comments.fix.list": "Pembetulan yang dicadangkan ({count})",
   "comments.fix.existing": "Pembaca telah mencadangkan pembetulan ini untuk ayat ini. Jika ada yang sama dengan cadangan anda, undi sokong pembetulan itu dan jangan hantar yang baharu.",
   "comments.fix.text": "Ayat yang dibetulkan",
-  "comments.fix.note": "Nota untuk penulis (pilihan)",
+  "comments.fix.note": "Nota (pilihan, pembaca lain turut melihatnya)",
   "comments.fix.send": "Hantar pembetulan",
   "comments.fix.sent.added": "Pembetulan anda sudah sampai kepada penulis. Anda akan dimaklumkan sama ada ia digunakan.",
   "comments.fix.sent.upvoted": "Seseorang sudah mencadangkan perkara yang sama, jadi cadangan anda dikira sebagai undi sokongan.",

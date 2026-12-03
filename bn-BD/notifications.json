@@ -195,6 +195,8 @@
   "notification.comment.digest": "“{title}”-এ {count, plural, one {#টি নতুন মন্তব্য} other {#টি নতুন মন্তব্য}}",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "আমাদের শেষ বার্তার পর থেকে “{title}” সম্পর্কে লোকে যা বলেছে, তা এখানে দেওয়া হলো।",
+  "notification.fix.digest": "“{title}”-এর জন্য {count, plural, one {#টি প্রস্তাবিত সংশোধন} other {#টি প্রস্তাবিত সংশোধন}}",
+  "notification.fix.digest.intro": "আমাদের শেষ বার্তার পর থেকে “{title}”-এর জন্য পাঠকেরা যে সংশোধনগুলো প্রস্তাব করেছেন, তা এখানে দেওয়া হলো।",
   "notifications.workflow.reportResolution": "রিপোর্ট ও নিষ্পত্তি",
   "notification.reportResolution.received": "আপনার কনটেন্ট রিপোর্ট করা হয়েছে। রিপোর্টটি পর্যালোচনা করুন এবং আমাদের জানান আপনি সমস্যাটি ঠিক করেছেন নাকি দ্বিমত পোষণ করছেন।",
   "notification.reportResolution.status": "আপনার কনটেন্টের ওপর একটি রিপোর্ট {status} অবস্থায় আপডেট হয়েছে। {resolution} সিদ্ধান্তটি পর্যালোচনা করতে নিষ্পত্তি কেন্দ্র খুলুন।",

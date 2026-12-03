@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, other {# komentar baru}} pada “{title}”",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Inilah yang dikatakan orang tentang “{title}” sejak kabar terakhir dari kami.",
+  "notification.fix.digest": "{count, plural, other {# perbaikan yang disarankan}} untuk “{title}”",
+  "notification.fix.digest.intro": "Inilah perbaikan yang disarankan pembaca untuk “{title}” sejak kabar terakhir dari kami.",
   "notifications.workflow.reportResolution": "Laporan dan penyelesaian",
   "notification.reportResolution.received": "Konten Anda dilaporkan. Tinjau laporannya dan beri tahu kami apakah Anda telah memperbaiki masalahnya atau tidak setuju.",
   "notification.reportResolution.status": "Laporan atas konten Anda diperbarui menjadi {status}. {resolution} Buka pusat penyelesaian untuk meninjau keputusannya.",

@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, one {# uusi kommentti} other {# uutta kommenttia}} teoksessa ”{title}”",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Tässä on, mitä teoksesta ”{title}” on sanottu sen jälkeen, kun viimeksi kuulit meistä.",
+  "notification.fix.digest": "{count, plural, one {# ehdotettu korjaus} other {# ehdotettua korjausta}} teokseen ”{title}”",
+  "notification.fix.digest.intro": "Tässä ovat korjaukset, joita lukijat ovat ehdottaneet teokseen ”{title}” sen jälkeen, kun viimeksi kuulit meistä.",
   "notifications.workflow.reportResolution": "Raportit ja ratkaisut",
   "notification.reportResolution.received": "Sisällöstäsi tehtiin raportti. Tarkista raportti ja kerro meille, oletko korjannut ongelman vai oletko eri mieltä.",
   "notification.reportResolution.status": "Sisältöäsi koskevan raportin tilaksi päivitettiin {status}. {resolution} Avaa ratkaisukeskus tarkastellaksesi päätöstä.",

@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, one {# nieuwe reactie} other {# nieuwe reacties}} op “{title}”",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Dit is wat mensen over “{title}” hebben gezegd sinds je voor het laatst van ons hoorde.",
+  "notification.fix.digest": "{count, plural, one {# voorgestelde verbetering} other {# voorgestelde verbeteringen}} voor “{title}”",
+  "notification.fix.digest.intro": "Dit zijn de verbeteringen die lezers hebben voorgesteld voor “{title}” sinds je voor het laatst van ons hoorde.",
   "notifications.workflow.reportResolution": "Meldingen en besluiten",
   "notification.reportResolution.received": "Je inhoud is gemeld. Bekijk de melding en laat ons weten of je het probleem hebt opgelost of het er niet mee eens bent.",
   "notification.reportResolution.status": "Een melding over je inhoud is bijgewerkt naar {status}. {resolution} Open het Oplossingscentrum om het besluit te bekijken.",

@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, one {תגובה חדשה אחת} two {שתי תגובות חדשות} other {# תגובות חדשות}} על “{title}”",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "הנה מה שאמרו על “{title}” מאז העדכון האחרון ששלחנו לך.",
+  "notification.fix.digest": "{count, plural, one {תיקון מוצע אחד} two {שני תיקונים מוצעים} other {# תיקונים מוצעים}} ל־“{title}”",
+  "notification.fix.digest.intro": "הנה התיקונים שקוראים הציעו ל־“{title}” מאז העדכון האחרון ששלחנו לך.",
   "notifications.workflow.reportResolution": "דיווחים והחלטות",
   "notification.reportResolution.received": "התוכן שלך דווח. עיין בדיווח וספר לנו אם תיקנת את הבעיה או אם אינך מסכים.",
   "notification.reportResolution.status": "דיווח על התוכן שלך עודכן לסטטוס {status}. {resolution} פתח את מרכז הפתרונות כדי לעיין בהחלטה.",

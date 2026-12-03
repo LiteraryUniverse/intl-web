@@ -11,7 +11,7 @@
   "comments.fix.list": "Javasolt javítások ({count})",
   "comments.fix.existing": "Olvasók már javasoltak javításokat ehhez a mondathoz. Ha valamelyik megegyezik a tiédével, inkább szavazz rá, ne küldj újat.",
   "comments.fix.text": "Javított mondat",
-  "comments.fix.note": "Megjegyzés a szerzőnek (nem kötelező)",
+  "comments.fix.note": "Megjegyzés (nem kötelező, a többi olvasó is látja)",
   "comments.fix.send": "Javítás elküldése",
   "comments.fix.sent.added": "A javításod eljutott a szerzőhöz. Értesítünk, ha felhasználja.",
   "comments.fix.sent.upvoted": "Valaki már pontosan ezt javasolta, ezért a javaslatod szavazatnak számít.",

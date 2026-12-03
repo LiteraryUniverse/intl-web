@@ -11,7 +11,7 @@
   "comments.fix.list": "Pasiūlyti taisymai ({count})",
   "comments.fix.existing": "Skaitytojai šiam sakiniui jau pasiūlė šiuos taisymus. Jei kuris nors sutampa su jūsų, pabalsuokite už jį, užuot siuntę dar vieną.",
   "comments.fix.text": "Pataisytas sakinys",
-  "comments.fix.note": "Pastaba autoriui (neprivaloma)",
+  "comments.fix.note": "Pastaba (neprivaloma, ją mato ir kiti skaitytojai)",
   "comments.fix.send": "Siųsti taisymą",
   "comments.fix.sent.added": "Jūsų taisymas pateko pas autorių. Pranešime, ar jis bus panaudotas.",
   "comments.fix.sent.upvoted": "Kažkas jau pasiūlė lygiai tą patį, todėl jūsų pasiūlymas skaičiuojamas kaip balsas.",

@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, one {# новий коментар} few {# нові коментарі} many {# нових коментарів} other {# нового коментаря}} до «{title}»",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Ось що люди сказали про «{title}» з часу нашого останнього листа.",
+  "notification.fix.digest": "{count, plural, one {# запропоноване виправлення} few {# запропоновані виправлення} many {# запропонованих виправлень} other {# запропонованого виправлення}} до «{title}»",
+  "notification.fix.digest.intro": "Ось виправлення, які читачі запропонували до «{title}» з часу нашого останнього листа.",
   "notifications.workflow.reportResolution": "Скарги та рішення",
   "notification.reportResolution.received": "На ваш вміст надійшла скарга. Перегляньте її та повідомте нам, чи ви усунули проблему, чи не погоджуєтеся.",
   "notification.reportResolution.status": "Статус скарги на ваш вміст змінено на {status}. {resolution} Відкрийте Центр вирішення спорів, щоб переглянути рішення.",

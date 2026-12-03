@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, one {# new comment} other {# new comments}} on “{title}”",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Here is what people said about “{title}” since you last heard from us.",
+  "notification.fix.digest": "“{title}” માટે {count, plural, one {# સૂચવાયેલ સુધારો} other {# સૂચવાયેલા સુધારા}}",
+  "notification.fix.digest.intro": "તમને છેલ્લે અમારી તરફથી સંદેશ મળ્યો ત્યારથી વાચકોએ “{title}” માટે સૂચવેલા સુધારા અહીં છે.",
   "notifications.workflow.reportResolution": "Reports and resolutions",
   "notification.reportResolution.received": "Your content was reported. Review the report and tell us if you have fixed the issue or disagree.",
   "notification.reportResolution.status": "A report on your content was updated to {status}. {resolution} Open the resolution center to review the decision.",

@@ -11,7 +11,7 @@
   "comments.fix.list": "Corrections suggérées ({count})",
   "comments.fix.existing": "D'autres lecteurs ont déjà suggéré ces corrections pour cette phrase. Si l'une correspond à la vôtre, votez pour elle plutôt que d'en envoyer une autre.",
   "comments.fix.text": "Phrase corrigée",
-  "comments.fix.note": "Note pour l'auteur ou l'autrice (facultatif)",
+  "comments.fix.note": "Note (facultatif, les autres lecteurs la voient aussi)",
   "comments.fix.send": "Envoyer la correction",
   "comments.fix.sent.added": "Votre correction est entre les mains de l'auteur ou de l'autrice. Vous saurez si elle est retenue.",
   "comments.fix.sent.upvoted": "Quelqu'un avait déjà suggéré exactement cela : votre suggestion compte comme un vote.",

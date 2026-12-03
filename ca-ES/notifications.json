@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, one {# comentari nou} other {# comentaris nous}} a “{title}”",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Això és el que s'ha dit sobre “{title}” des de l'última vegada que et vam escriure.",
+  "notification.fix.digest": "{count, plural, one {# correcció suggerida} other {# correccions suggerides}} a “{title}”",
+  "notification.fix.digest.intro": "Aquestes són les correccions que els lectors han suggerit per a “{title}” des de l'última vegada que et vam escriure.",
   "notifications.workflow.reportResolution": "Informes i resolucions",
   "notification.reportResolution.received": "S'ha informat sobre el teu contingut. Revisa l'informe i digues-nos si has solucionat el problema o si no hi estàs d'acord.",
   "notification.reportResolution.status": "Un informe sobre el teu contingut s'ha actualitzat a {status}. {resolution} Obre el centre de resolució per revisar la decisió.",

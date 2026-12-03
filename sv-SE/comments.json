@@ -11,7 +11,7 @@
   "comments.fix.list": "Föreslagna rättningar ({count})",
   "comments.fix.existing": "Andra läsare har redan föreslagit de här rättningarna för meningen. Om någon stämmer med din, rösta på den i stället för att skicka en till.",
   "comments.fix.text": "Rättad mening",
-  "comments.fix.note": "Meddelande till författaren (valfritt)",
+  "comments.fix.note": "Anteckning (valfri, andra läsare ser den också)",
   "comments.fix.send": "Skicka rättningen",
   "comments.fix.sent.added": "Din rättning har nått författaren. Du får veta om den används.",
   "comments.fix.sent.upvoted": "Någon hade redan föreslagit precis det här, så ditt förslag räknas som en röst.",

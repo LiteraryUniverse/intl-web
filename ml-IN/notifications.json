@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, one {# new comment} other {# new comments}} on “{title}”",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Here is what people said about “{title}” since you last heard from us.",
+  "notification.fix.digest": "“{title}” എന്നതിന് {count, plural, one {# തിരുത്ത് നിർദ്ദേശം} other {# തിരുത്ത് നിർദ്ദേശങ്ങൾ}}",
+  "notification.fix.digest.intro": "നിങ്ങൾക്ക് ഞങ്ങളിൽ നിന്ന് അവസാനമായി വിവരം ലഭിച്ചതിനു ശേഷം “{title}” എന്നതിന് വായനക്കാർ നിർദ്ദേശിച്ച തിരുത്തുകൾ ഇതാ.",
   "notifications.workflow.reportResolution": "Reports and resolutions",
   "notification.reportResolution.received": "Your content was reported. Review the report and tell us if you have fixed the issue or disagree.",
   "notification.reportResolution.status": "A report on your content was updated to {status}. {resolution} Open the resolution center to review the decision.",

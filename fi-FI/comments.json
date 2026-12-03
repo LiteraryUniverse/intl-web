@@ -11,7 +11,7 @@
   "comments.fix.list": "Ehdotetut korjaukset ({count})",
   "comments.fix.existing": "Muut lukijat ovat jo ehdottaneet näitä korjauksia tähän lauseeseen. Jos jokin vastaa omaasi, äänestä sitä uuden lähettämisen sijaan.",
   "comments.fix.text": "Korjattu lause",
-  "comments.fix.note": "Viesti kirjoittajalle (valinnainen)",
+  "comments.fix.note": "Huomautus (valinnainen, muutkin lukijat näkevät sen)",
   "comments.fix.send": "Lähetä korjaus",
   "comments.fix.sent.added": "Korjauksesi on kirjoittajalla. Saat tietää, otetaanko se käyttöön.",
   "comments.fix.sent.upvoted": "Joku oli jo ehdottanut täsmälleen samaa, joten ehdotuksesi lasketaan äänenä.",

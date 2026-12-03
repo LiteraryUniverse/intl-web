@@ -11,7 +11,7 @@
   "comments.fix.list": "Navržené opravy ({count})",
   "comments.fix.existing": "Čtenáři již pro tuto větu navrhli tyto opravy. Pokud některá odpovídá vaší, raději ji podpořte, místo abyste posílali další.",
   "comments.fix.text": "Opravená věta",
-  "comments.fix.note": "Poznámka pro autora (volitelné)",
+  "comments.fix.note": "Poznámka (volitelné, uvidí ji i ostatní čtenáři)",
   "comments.fix.send": "Odeslat opravu",
   "comments.fix.sent.added": "Vaše oprava je u autora. Dozvíte se, zda ji využije.",
   "comments.fix.sent.upvoted": "Někdo už navrhl přesně to samé, takže se váš návrh počítá jako podpora.",

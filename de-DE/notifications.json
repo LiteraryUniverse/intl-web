@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, one {# neuer Kommentar} other {# neue Kommentare}} zu „{title}“",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Das wurde über „{title}“ gesagt, seit Sie zuletzt von uns gehört haben.",
+  "notification.fix.digest": "{count, plural, one {# Korrekturvorschlag} other {# Korrekturvorschläge}} zu „{title}“",
+  "notification.fix.digest.intro": "Das sind die Korrekturen, die Leserinnen und Leser für „{title}“ vorgeschlagen haben, seit Sie zuletzt von uns gehört haben.",
   "notifications.workflow.reportResolution": "Meldungen und Entscheidungen",
   "notification.reportResolution.received": "Ihr Inhalt wurde gemeldet. Sehen Sie sich die Meldung an und teilen Sie uns mit, ob Sie das Problem behoben haben oder nicht einverstanden sind.",
   "notification.reportResolution.status": "Eine Meldung zu Ihrem Inhalt wurde auf {status} aktualisiert. {resolution} Öffnen Sie das Auflösungszentrum, um die Entscheidung einzusehen.",

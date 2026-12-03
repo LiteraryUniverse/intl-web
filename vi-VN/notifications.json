@@ -195,6 +195,8 @@
   "notification.comment.digest": "{count, plural, other {# bình luận mới}} về “{title}”",
   "notification.comment.digest.line": "{name}: {text}",
   "notification.comment.digest.intro": "Đây là những gì mọi người đã nói về “{title}” kể từ lần gần nhất chúng tôi liên lạc với bạn.",
+  "notification.fix.digest": "{count, plural, other {# đề xuất sửa lỗi}} cho “{title}”",
+  "notification.fix.digest.intro": "Đây là những chỉnh sửa mà độc giả đã đề xuất cho “{title}” kể từ lần gần nhất chúng tôi liên lạc với bạn.",
   "notifications.workflow.reportResolution": "Báo cáo và giải quyết",
   "notification.reportResolution.received": "Nội dung của bạn đã bị báo cáo. Hãy xem xét báo cáo và cho chúng tôi biết bạn đã khắc phục vấn đề hay không đồng ý.",
   "notification.reportResolution.status": "Một báo cáo về nội dung của bạn đã được cập nhật thành {status}. {resolution} Hãy mở trung tâm giải quyết để xem xét quyết định.",

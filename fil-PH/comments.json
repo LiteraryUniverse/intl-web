@@ -11,7 +11,7 @@
   "comments.fix.list": "Mga iminungkahing pagwawasto ({count})",
   "comments.fix.existing": "May nagmungkahi na ng mga pagwawasto na ito para sa pangungusap na ito. Kung may tugma sa iyo, i-upvote ito sa halip na magpadala ng isa pa.",
   "comments.fix.text": "Naitamang pangungusap",
-  "comments.fix.note": "Tala para sa may-akda (opsyonal)",
+  "comments.fix.note": "Tala (opsyonal, nakikita rin ito ng ibang mambabasa)",
   "comments.fix.send": "Ipadala ang pagwawasto",
   "comments.fix.sent.added": "Nasa may-akda na ang iyong pagwawasto. Malalaman mo kung gagamitin nila ito.",
   "comments.fix.sent.upvoted": "May nagmungkahi na ng eksaktong ito, kaya bilang upvote ang bilang ng iyong mungkahi.",

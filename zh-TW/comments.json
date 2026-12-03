@@ -11,7 +11,7 @@
   "comments.fix.list": "建議的修正（{count}）",
   "comments.fix.existing": "其他讀者已針對這句提出修正。如果有與你相同的，請直接為它投票，不必再送一則。",
   "comments.fix.text": "修正後的句子",
-  "comments.fix.note": "給作者的備註（選填）",
+  "comments.fix.note": "備註（選填，其他讀者也看得到）",
   "comments.fix.send": "送出修正",
   "comments.fix.sent.added": "你的修正已送到作者手上，作者是否採用，你會收到通知。",
   "comments.fix.sent.upvoted": "已有人提出完全相同的修正，所以你的建議會算作一票。",
