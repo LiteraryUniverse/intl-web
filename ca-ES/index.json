@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "Restableix a Automàtic",
   "workshop.ai.context.added": "Els capítols i documents que has posat a Complet afegeixen aproximadament {count, plural, one {# paraula} many {# de paraules} other {# paraules}} a cada missatge.",
   "workshop.ai.context.error": "No s'ha pogut desar el context. Torna-ho a provar.",
+  "workshop.ai.context.limit": "Això supera el límit. Entrades a Complet: {entries} com a màxim. Documents a Complet: {documents} com a màxim. Canvis en total: {rows} com a màxim.",
   "workshop.ai.context.plan": "Amb el pla Narrador tries quins capítols, entrades de l'enciclopèdia i documents llegeix l'assistent.",
   "workshop.feedback.title": "Comentaris dels lectors",
   "workshop.feedback.preference": "Quina resposta esperes?",

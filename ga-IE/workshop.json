@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "Athshocraigh go Uathoibríoch",
   "workshop.ai.context.added": "Cuireann na caibidlí agus na doiciméid a shocraigh tú ar Go hiomlán thart ar {count, plural, one {# fhocal} two {# fhocal} few {# fhocal} many {# bhfocal} other {# focal}} le gach teachtaireacht.",
   "workshop.ai.context.error": "Níorbh fhéidir an comhthéacs a shábháil. Bain triail eile as.",
+  "workshop.ai.context.limit": "Tá sé sin thar an teorainn. Iontrálacha ar Go hiomlán: {entries} ar a mhéad. Doiciméid ar Go hiomlán: {documents} ar a mhéad. Athruithe san iomlán: {rows} ar a mhéad.",
   "workshop.ai.context.plan": "Le ballraíocht Storyteller, roghnaíonn tú na caibidlí, na hiontrálacha eagnaíochta agus na doiciméid a léann an cúntóir.",
   "workshop.feedback.title": "Feedback from readers",
   "workshop.feedback.preference": "What response are you hoping for?",

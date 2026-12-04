@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "ਆਟੋ ਉੱਤੇ ਰੀਸੈੱਟ ਕਰੋ",
   "workshop.ai.context.added": "ਜਿਹੜੇ ਅਧਿਆਇ ਅਤੇ ਦਸਤਾਵੇਜ਼ ਤੁਸੀਂ ਪੂਰਾ ਉੱਤੇ ਸੈੱਟ ਕੀਤੇ ਹਨ, ਉਹ ਹਰ ਸੁਨੇਹੇ ਵਿੱਚ ਲਗਭਗ {count, plural, one {# ਸ਼ਬਦ} other {# ਸ਼ਬਦ}} ਜੋੜਦੇ ਹਨ।",
   "workshop.ai.context.error": "ਸੰਦਰਭ ਸੰਭਾਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+  "workshop.ai.context.limit": "ਇਹ ਹੱਦ ਤੋਂ ਵੱਧ ਹੈ। ਪੂਰਾ ਉੱਤੇ ਸੈੱਟ ਕੀਤੇ ਇੰਦਰਾਜ਼: ਵੱਧ ਤੋਂ ਵੱਧ {entries}। ਪੂਰਾ ਉੱਤੇ ਸੈੱਟ ਕੀਤੇ ਦਸਤਾਵੇਜ਼: ਵੱਧ ਤੋਂ ਵੱਧ {documents}। ਕੁੱਲ ਤਬਦੀਲੀਆਂ: ਵੱਧ ਤੋਂ ਵੱਧ {rows}।",
   "workshop.ai.context.plan": "Storyteller ਮੈਂਬਰਸ਼ਿਪ ਨਾਲ ਤੁਸੀਂ ਚੁਣਦੇ ਹੋ ਕਿ ਸਹਾਇਕ ਕਿਹੜੇ ਅਧਿਆਇ, ਵਿਸ਼ਵਕੋਸ਼ ਇੰਦਰਾਜ਼ ਅਤੇ ਦਸਤਾਵੇਜ਼ ਪੜ੍ਹਦਾ ਹੈ।",
   "workshop.feedback.title": "ਪਾਠਕਾਂ ਦੀ ਪ੍ਰਤੀਕਿਰਿਆ",
   "workshop.feedback.preference": "ਤੁਸੀਂ ਕਿਸ ਤਰ੍ਹਾਂ ਦੀ ਪ੍ਰਤੀਕਿਰਿਆ ਚਾਹੁੰਦੇ ਹੋ?",

@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "Palauta tilaan Automaattinen",
   "workshop.ai.context.added": "Luvut ja asiakirjat, joiden tilaksi valitsit Kokonaan, lisäävät jokaiseen viestiin noin {count, plural, one {# sanan} other {# sanaa}}.",
   "workshop.ai.context.error": "Kontekstia ei voitu tallentaa. Yritä uudelleen.",
+  "workshop.ai.context.limit": "Tämä ylittää rajan. Merkintöjä tilassa Kokonaan: enintään {entries}. Asiakirjoja tilassa Kokonaan: enintään {documents}. Muutoksia yhteensä: enintään {rows}.",
   "workshop.ai.context.plan": "Kertomusten kertoja -jäsenyydellä valitset, mitkä luvut, tietosanakirjan merkinnät ja asiakirjat avustaja lukee.",
   "workshop.feedback.title": "Lukijoiden palaute",
   "workshop.feedback.preference": "Millaista vastakaikua toivot?",

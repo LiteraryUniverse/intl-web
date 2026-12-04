@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "Visszaállítás Automatikusra",
   "workshop.ai.context.added": "A Teljes állapotra állított fejezetek és dokumentumok körülbelül {count, plural, one {# szót} other {# szót}} adnak hozzá minden üzenethez.",
   "workshop.ai.context.error": "A kontextust nem sikerült menteni. Próbáld újra.",
+  "workshop.ai.context.limit": "Ez meghaladja a korlátot. Teljes állapotú bejegyzések: legfeljebb {entries}. Teljes állapotú dokumentumok: legfeljebb {documents}. Módosítások összesen: legfeljebb {rows}.",
   "workshop.ai.context.plan": "A Történetmesélő tagsággal te választod ki, mely fejezeteket, enciklopédia-bejegyzéseket és dokumentumokat olvassa az asszisztens.",
   "workshop.feedback.title": "Visszajelzések az olvasóktól",
   "workshop.feedback.preference": "Milyen reakciót szeretnél?",

@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "Tümünü Otomatik yap",
   "workshop.ai.context.added": "Tam metin olarak ayarladığınız bölümler ve belgeler her mesaja yaklaşık {count, plural, one {# kelime} other {# kelime}} ekler.",
   "workshop.ai.context.error": "Bağlam kaydedilemedi. Tekrar deneyin.",
+  "workshop.ai.context.limit": "Bu, sınırı aşıyor. Tam metin olarak ayarlanan girişler: en fazla {entries}. Tam metin olarak ayarlanan belgeler: en fazla {documents}. Toplam değişiklik: en fazla {rows}.",
   "workshop.ai.context.plan": "Hikayeci üyeliğiyle asistanın hangi bölümleri, ansiklopedi girişlerini ve belgeleri okuyacağını siz seçersiniz.",
   "workshop.feedback.title": "Okur geri bildirimi",
   "workshop.feedback.preference": "Nasıl bir tepki bekliyorsunuz?",

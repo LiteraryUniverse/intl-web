@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "Återställ till Auto",
   "workshop.ai.context.added": "Kapitlen och dokumenten som du har ställt in på I sin helhet lägger till ungefär {count, plural, one {# ord} other {# ord}} i varje meddelande.",
   "workshop.ai.context.error": "Kontexten kunde inte sparas. Försök igen.",
+  "workshop.ai.context.limit": "Det är över gränsen. Inlägg inställda på I sin helhet: högst {entries}. Dokument inställda på I sin helhet: högst {documents}. Ändringar totalt: högst {rows}.",
   "workshop.ai.context.plan": "Med medlemskapet Berättare väljer du vilka kapitel, encyklopediinlägg och dokument assistenten läser.",
   "workshop.feedback.title": "Återkoppling från läsare",
   "workshop.feedback.preference": "Vilken respons hoppas du på?",

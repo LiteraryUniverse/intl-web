@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "Nulstil til Auto",
   "workshop.ai.context.added": "De kapitler og dokumenter, du har sat til Fuld tekst, føjer cirka {count, plural, one {# ord} other {# ord}} til hver besked.",
   "workshop.ai.context.error": "Konteksten kunne ikke gemmes. Prøv igen.",
+  "workshop.ai.context.limit": "Det er over grænsen. Opslag sat til Fuld tekst: højst {entries}. Dokumenter sat til Fuld tekst: højst {documents}. Ændringer i alt: højst {rows}.",
   "workshop.ai.context.plan": "Med Fortæller-abonnementet vælger du, hvilke kapitler, encyklopædiopslag og dokumenter assistenten læser.",
   "workshop.feedback.title": "Feedback fra læsere",
   "workshop.feedback.preference": "Hvilken respons håber du på?",

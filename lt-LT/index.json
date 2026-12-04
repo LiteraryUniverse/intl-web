@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "Grąžinti į Automatiškai",
   "workshop.ai.context.added": "Skyriai ir dokumentai, kuriems nustatėte Visas tekstas, prie kiekvieno pranešimo prideda apie {count, plural, one {# žodį} few {# žodžius} many {# žodžio} other {# žodžių}}.",
   "workshop.ai.context.error": "Nepavyko įrašyti konteksto. Bandykite dar kartą.",
+  "workshop.ai.context.limit": "Tai viršija limitą. Įrašai su nustatymu Visas tekstas: daugiausia {entries}. Dokumentai su nustatymu Visas tekstas: daugiausia {documents}. Pakeitimų iš viso: daugiausia {rows}.",
   "workshop.ai.context.plan": "Su Pasakotojo planu galite pasirinkti, kuriuos skyrius, enciklopedijos įrašus ir dokumentus skaito asistentas.",
   "workshop.feedback.title": "Skaitytojų atsiliepimai",
   "workshop.feedback.preference": "Kokio atsako tikitės?",

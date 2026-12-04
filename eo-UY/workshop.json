@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "Restarigi al Aŭtomate",
   "workshop.ai.context.added": "La ĉapitroj kaj dokumentoj, kiujn vi agordis al Plene, aldonas ĉirkaŭ {count, plural, one {# vorton} other {# vortojn}} al ĉiu mesaĝo.",
   "workshop.ai.context.error": "Ne eblis konservi la kuntekston. Bonvolu reprovi.",
+  "workshop.ai.context.limit": "Tio superas la limon. Eroj agorditaj al Plene: maksimume {entries}. Dokumentoj agorditaj al Plene: maksimume {documents}. Ŝanĝoj entute: maksimume {rows}.",
   "workshop.ai.context.plan": "Kun la membreco Rakontanto vi elektas, kiujn ĉapitrojn, enciklopediajn erojn kaj dokumentojn la asistanto legas.",
   "workshop.feedback.title": "Komentoj de legantoj",
   "workshop.feedback.preference": "Kian reagon vi esperas?",

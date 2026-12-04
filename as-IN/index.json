@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "স্বয়ংক্ৰিয়লৈ ৰিছেট কৰক",
   "workshop.ai.context.added": "আপুনি \"সম্পূৰ্ণ\" হিচাপে ছেট কৰা অধ্যায় আৰু নথিপত্ৰসমূহে প্ৰতিটো বাৰ্তাত প্ৰায় {count, plural, one {# টা শব্দ} other {# টা শব্দ}} যোগ কৰে।",
   "workshop.ai.context.error": "প্ৰসংগ সংৰক্ষণ কৰিব পৰা নগ'ল। পুনৰ চেষ্টা কৰক।",
+  "workshop.ai.context.limit": "এইটো সীমাতকৈ বেছি। \"সম্পূৰ্ণ\" প্ৰৱিষ্টি: সৰ্বাধিক {entries}। \"সম্পূৰ্ণ\" নথিপত্ৰ: সৰ্বাধিক {documents}। মুঠ সালসলনি: সৰ্বাধিক {rows}।",
   "workshop.ai.context.plan": "Storyteller সদস্যপদৰ সৈতে সহায়কে কোনবোৰ অধ্যায়, বিশ্বকোষৰ প্ৰৱিষ্টি আৰু নথিপত্ৰ পঢ়িব সেয়া আপুনি বাছনি কৰে।",
   "workshop.feedback.title": "Feedback from readers",
   "workshop.feedback.preference": "What response are you hoping for?",

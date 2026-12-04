@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "Lähtesta valikule Automaatne",
   "workshop.ai.context.added": "Peatükid ja dokumendid, mille olekuks määrasid Täielikult, lisavad igale sõnumile umbes {count, plural, one {# sõna} other {# sõna}}.",
   "workshop.ai.context.error": "Konteksti ei õnnestunud salvestada. Proovi uuesti.",
+  "workshop.ai.context.limit": "See ületab piiri. Kirjed olekus Täielikult: kuni {entries}. Dokumendid olekus Täielikult: kuni {documents}. Muudatusi kokku: kuni {rows}.",
   "workshop.ai.context.plan": "Jutuvestja liikmesusega valid, milliseid peatükke, entsüklopeedia kirjeid ja dokumente abiline loeb.",
   "workshop.feedback.title": "Lugejate tagasiside",
   "workshop.feedback.preference": "Millist vastukaja sa ootad?",

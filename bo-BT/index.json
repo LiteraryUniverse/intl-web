@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "རང་འགུལ་དུ་བསྐྱར་སྒྲིག",
   "workshop.ai.context.added": "ཁྱེད་ཀྱིས་ \"ཆ་ཚང\" དུ་བཀོད་པའི་ལེའུ་དང་ཡིག་ཆ་ཚོས་འཕྲིན་རེ་རེར་ཧ་ལམ་ {count, plural, other {ཚིག་ #}} སྣོན་གྱི་ཡོད།",
   "workshop.ai.context.error": "སྐབས་དོན་ཉར་ཚགས་བྱེད་མ་ཐུབ། ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།",
+  "workshop.ai.context.limit": "འདི་ཚད་གཞི་ལས་བརྒལ་འདུག \"ཆ་ཚང\" གི་ཐོ་འགོད། མང་ཤོས་ {entries}། \"ཆ་ཚང\" གི་ཡིག་ཆ། མང་ཤོས་ {documents}། བསྒྱུར་བཅོས་ཁྱོན་བསྡོམས། མང་ཤོས་ {rows}།",
   "workshop.ai.context.plan": "Storyteller ཚོགས་མིའི་ཐོབ་ཐང་ཡོད་ན། རོགས་པས་ལེའུ་དང་བརྡ་འཚོལ་གྱི་ཐོ་འགོད། ཡིག་ཆ་གང་དག་ཀློག་དགོས་པ་ཁྱེད་ཀྱིས་འདེམས་ཆོག",
   "workshop.feedback.title": "Feedback from readers",
   "workshop.feedback.preference": "What response are you hoping for?",

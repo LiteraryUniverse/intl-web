@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "xruti fi zo zmiku",
   "workshop.ai.context.added": "le ckupau jo'u le vreji poi do cuxna zo mulno ke'a cu jmina ji'i {count, plural, one {# valsi} other {# valsi}} ro se benji",
   "workshop.ai.context.error": "le vanbi na se rejgau .i ko za'ure'u troci",
+  "workshop.ai.context.limit": "ti dukse le jimte .i le datni pagbu poi do cuxna zo mulno ke'a cu su'e {entries} mei .i le vreji poi do cuxna zo mulno ke'a cu su'e {documents} mei .i le se galfi cu su'e {rows} mei",
   "workshop.ai.context.plan": "sepi'o la'o gy. Storyteller gy. do cuxna le ckupau jo'u le vlaste datni pagbu jo'u le vreji poi le sidju cu tcidu ke'a",
   "workshop.feedback.title": "Feedback from readers",
   "workshop.feedback.preference": "What response are you hoping for?",

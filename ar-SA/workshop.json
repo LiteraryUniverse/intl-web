@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "إعادة التعيين إلى تلقائي",
   "workshop.ai.context.added": "الفصول والمستندات التي ضبطتها على \"بالكامل\" تضيف نحو {count, plural, zero {# كلمة} one {كلمة واحدة} two {كلمتين} few {# كلمات} many {# كلمة} other {# كلمة}} إلى كل رسالة.",
   "workshop.ai.context.error": "تعذّر حفظ السياق. حاول مرة أخرى.",
+  "workshop.ai.context.limit": "هذا يتجاوز الحد. الإدخالات بوضع \"بالكامل\": {entries} كحد أقصى. المستندات بوضع \"بالكامل\": {documents} كحد أقصى. إجمالي التغييرات: {rows} كحد أقصى.",
   "workshop.ai.context.plan": "مع خطة الروائي تختار الفصول وإدخالات الموسوعة والمستندات التي يقرؤها المساعد.",
   "workshop.feedback.title": "ملاحظات القرّاء",
   "workshop.feedback.preference": "ما نوع الاستجابة التي تأمل فيها؟",

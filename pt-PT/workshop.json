@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "Repor para Automático",
   "workshop.ai.context.added": "Os capítulos e documentos que definiu como Na íntegra acrescentam cerca de {count, plural, one {# palavra} many {# palavras} other {# palavras}} a cada mensagem.",
   "workshop.ai.context.error": "Não foi possível guardar o contexto. Tente novamente.",
+  "workshop.ai.context.limit": "Isso ultrapassa o limite. Entradas definidas como Na íntegra: no máximo {entries}. Documentos definidos como Na íntegra: no máximo {documents}. Alterações no total: no máximo {rows}.",
   "workshop.ai.context.plan": "Com a subscrição Storyteller, escolhe que capítulos, entradas da enciclopédia e documentos o assistente lê.",
   "workshop.feedback.title": "Comentários dos leitores",
   "workshop.feedback.preference": "Que tipo de resposta espera?",

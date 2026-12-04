@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "Vrátit na Automaticky",
   "workshop.ai.context.added": "Kapitoly a dokumenty nastavené na Celý text přidají ke každé zprávě přibližně {count, plural, one {# slovo} few {# slova} many {# slova} other {# slov}}.",
   "workshop.ai.context.error": "Kontext se nepodařilo uložit. Zkuste to znovu.",
+  "workshop.ai.context.limit": "To je přes limit. Hesla nastavená na Celý text: nejvýše {entries}. Dokumenty nastavené na Celý text: nejvýše {documents}. Změny celkem: nejvýše {rows}.",
   "workshop.ai.context.plan": "S tarifem Vypravěč si vybíráte, které kapitoly, hesla encyklopedie a dokumenty asistent čte.",
   "workshop.feedback.title": "Zpětná vazba od čtenářů",
   "workshop.feedback.preference": "Jakou odezvu si přejete?",

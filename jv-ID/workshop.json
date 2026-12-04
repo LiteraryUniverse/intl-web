@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "Balekake menyang Otomatis",
   "workshop.ai.context.added": "Bab lan dokumen sing sampeyan setel Wutuh nambahake kira-kira {count, plural, other {# tembung}} ing saben pesen.",
   "workshop.ai.context.error": "Konteks ora bisa disimpen. Coba maneh.",
+  "workshop.ai.context.limit": "Iki ngluwihi wates. Entri sing disetel Wutuh: paling akeh {entries}. Dokumen sing disetel Wutuh: paling akeh {documents}. Gunggung owah-owahan: paling akeh {rows}.",
   "workshop.ai.context.plan": "Nganggo paket Storyteller, sampeyan bisa milih bab, entri ensiklopedia, lan dokumen sing diwaca asisten.",
   "workshop.feedback.title": "Feedback from readers",
   "workshop.feedback.preference": "What response are you hoping for?",

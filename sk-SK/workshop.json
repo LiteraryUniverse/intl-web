@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "Obnoviť na Automaticky",
   "workshop.ai.context.added": "Kapitoly a dokumenty nastavené na Celé pridajú ku každej správe približne {count, plural, one {# slovo} few {# slová} many {# slova} other {# slov}}.",
   "workshop.ai.context.error": "Kontext sa nepodarilo uložiť. Skúste to znova.",
+  "workshop.ai.context.limit": "To je nad limit. Heslá nastavené na Celé: najviac {entries}. Dokumenty nastavené na Celé: najviac {documents}. Zmeny spolu: najviac {rows}.",
   "workshop.ai.context.plan": "S členstvom Rozprávač si vyberáte, ktoré kapitoly, heslá encyklopédie a dokumenty asistent číta.",
   "workshop.feedback.title": "Spätná väzba od čitateľov",
   "workshop.feedback.preference": "Akú odozvu si želáte?",

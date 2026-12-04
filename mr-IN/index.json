@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "स्वयंचलित वर रीसेट करा",
   "workshop.ai.context.added": "तुम्ही संपूर्ण वर सेट केलेले अध्याय आणि दस्तऐवज प्रत्येक संदेशात सुमारे {count, plural, one {# शब्द} other {# शब्द}} जोडतात.",
   "workshop.ai.context.error": "संदर्भ सेव्ह करता आला नाही. पुन्हा प्रयत्न करा.",
+  "workshop.ai.context.limit": "हे मर्यादेपेक्षा जास्त आहे. संपूर्ण वर सेट केलेल्या नोंदी: कमाल {entries}. संपूर्ण वर सेट केलेले दस्तऐवज: कमाल {documents}. एकूण बदल: कमाल {rows}.",
   "workshop.ai.context.plan": "Storyteller सदस्यतेसह सहाय्यक कोणते अध्याय, विश्वकोशातील नोंदी आणि दस्तऐवज वाचतो ते तुम्ही निवडता.",
   "workshop.feedback.title": "वाचकांकडून अभिप्राय",
   "workshop.feedback.preference": "तुम्हाला कोणत्या प्रकारची प्रतिक्रिया हवी आहे?",

@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "Đặt lại về Tự động",
   "workshop.ai.context.added": "Các chương và tài liệu bạn đặt là Toàn văn thêm khoảng {count, plural, other {# từ}} vào mọi tin nhắn.",
   "workshop.ai.context.error": "Không thể lưu ngữ cảnh. Hãy thử lại.",
+  "workshop.ai.context.limit": "Mức này vượt quá giới hạn. Mục đặt là Toàn văn: tối đa {entries}. Tài liệu đặt là Toàn văn: tối đa {documents}. Tổng số thay đổi: tối đa {rows}.",
   "workshop.ai.context.plan": "Với gói thành viên Người kể chuyện, bạn chọn những chương, mục bách khoa và tài liệu mà trợ lý đọc.",
   "workshop.feedback.title": "Góp ý từ độc giả",
   "workshop.feedback.preference": "Bạn mong nhận được phản hồi như thế nào?",

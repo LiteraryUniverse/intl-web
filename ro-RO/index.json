@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "Resetează la Automat",
   "workshop.ai.context.added": "Capitolele și documentele setate pe Integral adaugă aproximativ {count, plural, one {# cuvânt} few {# cuvinte} other {# de cuvinte}} la fiecare mesaj.",
   "workshop.ai.context.error": "Contextul nu a putut fi salvat. Încearcă din nou.",
+  "workshop.ai.context.limit": "Aceasta depășește limita. Intrări setate pe Integral: cel mult {entries}. Documente setate pe Integral: cel mult {documents}. Modificări în total: cel mult {rows}.",
   "workshop.ai.context.plan": "Cu abonamentul Povestitor alegi ce capitole, intrări din enciclopedie și documente citește asistentul.",
   "workshop.feedback.title": "Păreri de la cititori",
   "workshop.feedback.preference": "Ce fel de răspuns speri să primești?",

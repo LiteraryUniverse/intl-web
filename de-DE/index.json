@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "Auf Auto zurücksetzen",
   "workshop.ai.context.added": "Die Kapitel und Dokumente, die Sie auf Vollständig gesetzt haben, fügen jeder Nachricht etwa {count, plural, one {# Wort} other {# Wörter}} hinzu.",
   "workshop.ai.context.error": "Der Kontext konnte nicht gespeichert werden. Bitte versuchen Sie es erneut.",
+  "workshop.ai.context.limit": "Das überschreitet das Limit. Einträge auf Vollständig: höchstens {entries}. Dokumente auf Vollständig: höchstens {documents}. Änderungen insgesamt: höchstens {rows}.",
   "workshop.ai.context.plan": "Mit dem Plan Geschichtenerzähler legen Sie fest, welche Kapitel, Enzyklopädie-Einträge und Dokumente der Assistent liest.",
   "workshop.feedback.title": "Feedback von Lesenden",
   "workshop.feedback.preference": "Welche Reaktion wünschst du dir?",

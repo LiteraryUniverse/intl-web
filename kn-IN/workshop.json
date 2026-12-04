@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "\"ಸ್ವಯಂ\" ಗೆ ಮರುಹೊಂದಿಸಿ",
   "workshop.ai.context.added": "ನೀವು \"ಪೂರ್ಣವಾಗಿ\" ಎಂದು ಹೊಂದಿಸಿದ ಅಧ್ಯಾಯಗಳು ಮತ್ತು ದಾಖಲೆಗಳು ಪ್ರತಿ ಸಂದೇಶಕ್ಕೆ ಸುಮಾರು {count, plural, one {# ಪದವನ್ನು} other {# ಪದಗಳನ್ನು}} ಸೇರಿಸುತ್ತವೆ.",
   "workshop.ai.context.error": "ಸಂದರ್ಭವನ್ನು ಉಳಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+  "workshop.ai.context.limit": "ಇದು ಮಿತಿಯನ್ನು ಮೀರಿದೆ. \"ಪೂರ್ಣವಾಗಿ\" ಎಂದು ಹೊಂದಿಸಿದ ನಮೂದುಗಳು: ಗರಿಷ್ಠ {entries}. \"ಪೂರ್ಣವಾಗಿ\" ಎಂದು ಹೊಂದಿಸಿದ ದಾಖಲೆಗಳು: ಗರಿಷ್ಠ {documents}. ಒಟ್ಟು ಬದಲಾವಣೆಗಳು: ಗರಿಷ್ಠ {rows}.",
   "workshop.ai.context.plan": "Storyteller ಪ್ಲಾನ್ ಮೂಲಕ, ಸಹಾಯಕನು ಯಾವ ಅಧ್ಯಾಯಗಳು, ವಿಶ್ವಕೋಶದ ನಮೂದುಗಳು ಮತ್ತು ದಾಖಲೆಗಳನ್ನು ಓದಬೇಕು ಎಂಬುದನ್ನು ನೀವು ಆಯ್ಕೆಮಾಡುತ್ತೀರಿ.",
   "workshop.feedback.title": "Feedback from readers",
   "workshop.feedback.preference": "What response are you hoping for?",

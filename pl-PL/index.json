@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "Przywróć Automatyczny",
   "workshop.ai.context.added": "Rozdziały i dokumenty ustawione na Pełny dodają około {count, plural, one {# słowo} few {# słowa} many {# słów} other {# słowa}} do każdej wiadomości.",
   "workshop.ai.context.error": "Nie udało się zapisać kontekstu. Spróbuj ponownie.",
+  "workshop.ai.context.limit": "To przekracza limit. Wpisy ustawione na Pełny: najwyżej {entries}. Dokumenty ustawione na Pełny: najwyżej {documents}. Zmiany łącznie: najwyżej {rows}.",
   "workshop.ai.context.plan": "Z subskrypcją Storyteller wybierasz, które rozdziały, wpisy encyklopedii i dokumenty czyta asystent.",
   "workshop.feedback.title": "Opinie czytelników",
   "workshop.feedback.preference": "Jakiej reakcji oczekujesz?",

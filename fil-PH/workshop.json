@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "I-reset sa Auto",
   "workshop.ai.context.added": "Ang mga kabanata at dokumentong itinakda mo sa Buo ay nagdaragdag ng humigit-kumulang {count, plural, one {# salita} other {# salita}} sa bawat mensahe.",
   "workshop.ai.context.error": "Hindi ma-save ang konteksto. Subukang muli.",
+  "workshop.ai.context.limit": "Lampas ito sa limitasyon. Mga entry na nakatakda sa Buo: hanggang {entries}. Mga dokumentong nakatakda sa Buo: hanggang {documents}. Kabuuang pagbabago: hanggang {rows}.",
   "workshop.ai.context.plan": "Sa Kuwentista membership, ikaw ang pumipili kung aling mga kabanata, entry sa ensiklopedya, at dokumento ang babasahin ng assistant.",
   "workshop.feedback.title": "Feedback mula sa mga mambabasa",
   "workshop.feedback.preference": "Anong tugon ang inaasahan mo?",

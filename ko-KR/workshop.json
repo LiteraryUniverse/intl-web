@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "자동으로 재설정",
   "workshop.ai.context.added": "'전문'으로 설정한 장과 문서는 모든 메시지에 약 {count, plural, other {#단어}}를 추가합니다.",
   "workshop.ai.context.error": "컨텍스트를 저장하지 못했습니다. 다시 시도해 주세요.",
+  "workshop.ai.context.limit": "한도를 초과했습니다. '전문'으로 설정한 항목: 최대 {entries}개. '전문'으로 설정한 문서: 최대 {documents}개. 전체 변경: 최대 {rows}개.",
   "workshop.ai.context.plan": "작가 요금제에서는 어시스턴트가 읽을 장, 백과사전 항목, 문서를 직접 선택할 수 있습니다.",
   "workshop.feedback.title": "독자 피드백",
   "workshop.feedback.preference": "어떤 반응을 원하시나요?",

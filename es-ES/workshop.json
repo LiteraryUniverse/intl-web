@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "Restablecer a Automático",
   "workshop.ai.context.added": "Los capítulos y documentos que ha puesto en Completo añaden aproximadamente {count, plural, one {# palabra} many {# de palabras} other {# palabras}} a cada mensaje.",
   "workshop.ai.context.error": "No se ha podido guardar el contexto. Inténtelo de nuevo.",
+  "workshop.ai.context.limit": "Eso supera el límite. Entradas en Completo: {entries} como máximo. Documentos en Completo: {documents} como máximo. Cambios en total: {rows} como máximo.",
   "workshop.ai.context.plan": "Con la membresía Cuentacuentos puede elegir qué capítulos, entradas de la enciclopedia y documentos lee el asistente.",
   "workshop.feedback.title": "Comentarios de los lectores",
   "workshop.feedback.preference": "¿Qué respuesta esperas?",

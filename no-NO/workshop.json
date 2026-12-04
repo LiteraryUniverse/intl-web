@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "Tilbakestill til Auto",
   "workshop.ai.context.added": "Kapitlene og dokumentene du har satt til Full tekst, legger til omtrent {count, plural, one {# ord} other {# ord}} i hver melding.",
   "workshop.ai.context.error": "Konteksten kunne ikke lagres. Prøv igjen.",
+  "workshop.ai.context.limit": "Det er over grensen. Oppføringer satt til Full tekst: maks {entries}. Dokumenter satt til Full tekst: maks {documents}. Endringer totalt: maks {rows}.",
   "workshop.ai.context.plan": "Med Storyteller-abonnementet velger du hvilke kapitler, leksikonoppføringer og dokumenter assistenten leser.",
   "workshop.feedback.title": "Tilbakemeldinger fra lesere",
   "workshop.feedback.preference": "Hvilken respons håper du på?",

@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "Stel terug na Outo",
   "workshop.ai.context.added": "Die hoofstukke en dokumente wat jy op Volledig gestel het, voeg ongeveer {count, plural, one {# woord} other {# woorde}} by elke boodskap.",
   "workshop.ai.context.error": "Die konteks kon nie gestoor word nie. Probeer weer.",
+  "workshop.ai.context.limit": "Dit is oor die perk. Inskrywings op Volledig: hoogstens {entries}. Dokumente op Volledig: hoogstens {documents}. Veranderings altesaam: hoogstens {rows}.",
   "workshop.ai.context.plan": "Met die Storieverteller-plan kies jy watter hoofstukke, ensiklopedie-inskrywings en dokumente die assistent lees.",
   "workshop.feedback.title": "Terugvoer van lesers",
   "workshop.feedback.preference": "Watter reaksie hoop jy op?",

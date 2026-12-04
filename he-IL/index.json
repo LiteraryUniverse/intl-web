@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "איפוס לאוטומטי",
   "workshop.ai.context.added": "הפרקים והמסמכים שהגדרתם למצב במלואו מוסיפים בערך {count, plural, one {מילה אחת} two {# מילים} other {# מילים}} לכל הודעה.",
   "workshop.ai.context.error": "לא ניתן היה לשמור את ההקשר. נסו שוב.",
+  "workshop.ai.context.limit": "זה חורג מהמגבלה. ערכים במצב במלואו: עד {entries}. מסמכים במצב במלואו: עד {documents}. שינויים בסך הכול: עד {rows}.",
   "workshop.ai.context.plan": "עם מינוי Storyteller אתם בוחרים אילו פרקים, ערכי אנציקלופדיה ומסמכים העוזר קורא.",
   "workshop.feedback.title": "משוב מקוראים",
   "workshop.feedback.preference": "איזו תגובה אתם מקווים לקבל?",

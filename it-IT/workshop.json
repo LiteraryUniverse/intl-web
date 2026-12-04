@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "Reimposta su Automatico",
   "workshop.ai.context.added": "I capitoli e i documenti impostati su Per intero aggiungono circa {count, plural, one {# parola} many {# di parole} other {# parole}} a ogni messaggio.",
   "workshop.ai.context.error": "Non è stato possibile salvare il contesto. Riprova.",
+  "workshop.ai.context.limit": "Questo supera il limite. Voci impostate su Per intero: al massimo {entries}. Documenti impostati su Per intero: al massimo {documents}. Modifiche in totale: al massimo {rows}.",
   "workshop.ai.context.plan": "Con il piano Narratore scegli quali capitoli, voci dell'enciclopedia e documenti legge l'assistente.",
   "workshop.feedback.title": "Riscontri dei lettori",
   "workshop.feedback.preference": "Che tipo di risposta speri di ricevere?",

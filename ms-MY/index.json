@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "Tetapkan semula kepada Auto",
   "workshop.ai.context.added": "Bab dan dokumen yang anda tetapkan kepada Penuh menambah kira-kira {count, plural, other {# perkataan}} pada setiap mesej.",
   "workshop.ai.context.error": "Konteks tidak dapat disimpan. Cuba lagi.",
+  "workshop.ai.context.limit": "Ini melebihi had. Entri yang ditetapkan kepada Penuh: paling banyak {entries}. Dokumen yang ditetapkan kepada Penuh: paling banyak {documents}. Jumlah perubahan: paling banyak {rows}.",
   "workshop.ai.context.plan": "Dengan langganan Storyteller, anda memilih bab, entri ensiklopedia dan dokumen yang dibaca oleh pembantu.",
   "workshop.feedback.title": "Maklum balas daripada pembaca",
   "workshop.feedback.preference": "Apakah respons yang anda harapkan?",

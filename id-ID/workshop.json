@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "Atur ulang ke Otomatis",
   "workshop.ai.context.added": "Bab dan dokumen yang Anda atur ke Lengkap menambahkan sekitar {count, plural, other {# kata}} ke setiap pesan.",
   "workshop.ai.context.error": "Konteks tidak dapat disimpan. Silakan coba lagi.",
+  "workshop.ai.context.limit": "Ini melebihi batas. Entri yang diatur ke Lengkap: paling banyak {entries}. Dokumen yang diatur ke Lengkap: paling banyak {documents}. Total perubahan: paling banyak {rows}.",
   "workshop.ai.context.plan": "Dengan paket Pencerita, Anda memilih bab, entri ensiklopedia, dan dokumen mana yang dibaca asisten.",
   "workshop.feedback.title": "Masukan dari pembaca",
   "workshop.feedback.preference": "Tanggapan seperti apa yang Anda harapkan?",

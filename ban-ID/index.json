@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "Waliang ka Otomatis",
   "workshop.ai.context.added": "Bab lan dokumen sané kasetel ragané dados Jangkep nambahang sawatara {count, plural, one {# kruna} other {# kruna}} ring nyabran pesen.",
   "workshop.ai.context.error": "Konteks nenten prasida kasimpen. Ledang indayang malih.",
+  "workshop.ai.context.limit": "Niki lintang ring wates. Entri Jangkep: paling akéh {entries}. Dokumen Jangkep: paling akéh {documents}. Sami pagentosan: paling akéh {rows}.",
   "workshop.ai.context.plan": "Sareng kaanggotaan Storyteller, ragané milih bab, entri ensiklopedi, lan dokumen sané kawacen olih asisten.",
   "workshop.feedback.title": "Feedback from readers",
   "workshop.feedback.preference": "What response are you hoping for?",

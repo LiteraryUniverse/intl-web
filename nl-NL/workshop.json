@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "Terugzetten naar Automatisch",
   "workshop.ai.context.added": "De hoofdstukken en documenten die je op Volledig hebt gezet, voegen ongeveer {count, plural, one {# woord} other {# woorden}} toe aan elk bericht.",
   "workshop.ai.context.error": "De context kon niet worden opgeslagen. Probeer het opnieuw.",
+  "workshop.ai.context.limit": "Dat is boven de limiet. Items op Volledig: maximaal {entries}. Documenten op Volledig: maximaal {documents}. Wijzigingen in totaal: maximaal {rows}.",
   "workshop.ai.context.plan": "Met het Storyteller-abonnement kies je welke hoofdstukken, encyclopedie-items en documenten de assistent leest.",
   "workshop.feedback.title": "Feedback van lezers",
   "workshop.feedback.preference": "Wat voor reactie hoop je te krijgen?",

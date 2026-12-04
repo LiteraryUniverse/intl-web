@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "स्वतःमा रिसेट गर्नुहोस्",
   "workshop.ai.context.added": "तपाईंले पूरैमा राख्नुभएका अध्याय र कागजातहरूले हरेक सन्देशमा लगभग {count, plural, one {# शब्द} other {# शब्द}} थप्छन्।",
   "workshop.ai.context.error": "सन्दर्भ सुरक्षित गर्न सकिएन। फेरि प्रयास गर्नुहोस्।",
+  "workshop.ai.context.limit": "यो सीमाभन्दा बढी छ। पूरैमा राखिएका प्रविष्टिहरू: बढीमा {entries}। पूरैमा राखिएका कागजातहरू: बढीमा {documents}। जम्मा परिवर्तन: बढीमा {rows}।",
   "workshop.ai.context.plan": "Storyteller सदस्यतासँग सहायकले कुन अध्याय, विश्वकोशका प्रविष्टि र कागजातहरू पढ्छ भनेर तपाईं छान्नुहुन्छ।",
   "workshop.feedback.title": "पाठकहरूको प्रतिक्रिया",
   "workshop.feedback.preference": "तपाईं कस्तो प्रतिक्रियाको आशा गर्नुहुन्छ?",

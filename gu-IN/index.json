@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "ઑટો પર રીસેટ કરો",
   "workshop.ai.context.added": "તમે સંપૂર્ણ પર સેટ કરેલા અધ્યાયો અને દસ્તાવેજો દરેક સંદેશમાં આશરે {count, plural, one {# શબ્દ} other {# શબ્દો}} ઉમેરે છે.",
   "workshop.ai.context.error": "સંદર્ભ સાચવી શકાયો નથી. ફરી પ્રયાસ કરો.",
+  "workshop.ai.context.limit": "આ મર્યાદાથી વધુ છે. સંપૂર્ણ પર સેટ કરેલી એન્ટ્રીઓ: વધુમાં વધુ {entries}. સંપૂર્ણ પર સેટ કરેલા દસ્તાવેજો: વધુમાં વધુ {documents}. કુલ ફેરફારો: વધુમાં વધુ {rows}.",
   "workshop.ai.context.plan": "વાર્તાકાર સભ્યપદ સાથે તમે પસંદ કરો છો કે સહાયક કયા અધ્યાયો, મહાકોશની એન્ટ્રીઓ અને દસ્તાવેજો વાંચે.",
   "workshop.feedback.title": "વાચકો તરફથી પ્રતિભાવ",
   "workshop.feedback.preference": "તમે કેવા પ્રતિભાવની આશા રાખો છો?",

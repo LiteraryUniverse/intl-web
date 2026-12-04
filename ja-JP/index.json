@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "自動に戻す",
   "workshop.ai.context.added": "「全文」に設定した章とドキュメントにより、すべてのメッセージに約{count, plural, other {#語}}が追加されます。",
   "workshop.ai.context.error": "コンテキストを保存できませんでした。もう一度お試しください。",
+  "workshop.ai.context.limit": "上限を超えています。「全文」に設定できる項目: 最大{entries}件。「全文」に設定できるドキュメント: 最大{documents}件。変更の合計: 最大{rows}件。",
   "workshop.ai.context.plan": "語り部向けプランでは、アシスタントが読む章、エンサイクロペディアの項目、ドキュメントを選べます。",
   "workshop.feedback.title": "読者からのフィードバック",
   "workshop.feedback.preference": "どのような反応を望みますか?",

@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "កំណត់ឡើងវិញទៅ ស្វ័យប្រវត្តិ",
   "workshop.ai.context.added": "ជំពូក និងឯកសារដែលអ្នកកំណត់ជា \"ពេញលេញ\" បន្ថែមប្រហែល {count, plural, other {# ពាក្យ}} ទៅក្នុងគ្រប់សារ។",
   "workshop.ai.context.error": "មិនអាចរក្សាទុកបរិបទបានទេ។ សូមព្យាយាមម្តងទៀត។",
+  "workshop.ai.context.limit": "នេះលើសដែនកំណត់។ ធាតុដែលកំណត់ជា \"ពេញលេញ\"៖ ច្រើនបំផុត {entries}។ ឯកសារដែលកំណត់ជា \"ពេញលេញ\"៖ ច្រើនបំផុត {documents}។ ការផ្លាស់ប្ដូរសរុប៖ ច្រើនបំផុត {rows}។",
   "workshop.ai.context.plan": "ជាមួយផែនការ Storyteller អ្នកអាចជ្រើសរើសជំពូក ធាតុសព្វវចនាធិប្បាយ និងឯកសារដែលជំនួយការអាន។",
   "workshop.feedback.title": "Feedback from readers",
   "workshop.feedback.preference": "What response are you hoping for?",

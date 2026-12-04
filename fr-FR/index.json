@@ -9173,6 +9173,7 @@
   "workshop.ai.context.reset": "Réinitialiser sur Auto",
   "workshop.ai.context.added": "Les chapitres et documents que vous avez réglés sur En entier ajoutent environ {count, plural, one {# mot} many {# de mots} other {# mots}} à chaque message.",
   "workshop.ai.context.error": "Le contexte n'a pas pu être enregistré. Réessayez.",
+  "workshop.ai.context.limit": "Cela dépasse la limite. Entrées réglées sur En entier : {entries} au maximum. Documents réglés sur En entier : {documents} au maximum. Modifications au total : {rows} au maximum.",
   "workshop.ai.context.plan": "Avec l'abonnement Conteur d'histoires, vous choisissez les chapitres, les entrées d'encyclopédie et les documents que lit l'assistant.",
   "workshop.feedback.title": "Retours des lecteurs",
   "workshop.feedback.preference": "Quel type de réaction espérez-vous ?",

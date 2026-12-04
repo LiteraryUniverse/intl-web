@@ -1489,6 +1489,7 @@
   "workshop.ai.context.reset": "重設為自動",
   "workshop.ai.context.added": "您設為「全文」的章節與文件會讓每則訊息增加約 {count, plural, other {# 字}}。",
   "workshop.ai.context.error": "無法儲存脈絡。請再試一次。",
+  "workshop.ai.context.limit": "已超過上限。設為「全文」的條目：最多 {entries} 個。設為「全文」的文件：最多 {documents} 個。變更總數：最多 {rows} 個。",
   "workshop.ai.context.plan": "加入「故事創作者」會員後，您可以選擇助理要讀取哪些章節、百科全書條目與文件。",
   "workshop.feedback.title": "讀者回饋",
   "workshop.feedback.preference": "你希望得到什麼樣的回應？",
