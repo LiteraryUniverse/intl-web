@@ -5,7 +5,7 @@
   "form.validator.minNumber": "חייב להיות גדול מ־{min, number}",
   "form.validator.maxNumber": "חייב להיות קטן מ־{max, number}",
   "form.validator.maxLength": "חייב להיות פחות מ־{max, number} {what, select,\n    characters {תווים}\n    tags {תגיות}\n    genres {ז'אנרים}\n    numbers {מספרים}\n    other {}\n  }",
-  "form.validator.minLength": "Must be at least {min, number} {what, select,\n    characters {characters}\n    tags {tags}\n    genres {genres}\n    genre {genre}\n    numbers {numbers}\n    other {}\n  }",
+  "form.validator.minLength": "נדרשים לפחות {min, number} {what, select, characters {תווים} tags {תגיות} genres {ז׳אנרים} genre {ז׳אנר} numbers {ספרות} other {}}",
   "form.validator.email": "יש להזין כתובת אימייל תקנית",
   "form.validator.url": "יש להזין כתובת URL תקנית",
   "form.validator.slug": "יש להזין חלק תקני של כתובת URL",

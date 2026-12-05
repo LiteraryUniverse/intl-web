@@ -26,12 +26,12 @@
   "readingList.delete.warning": "क्या आप वाकई \"{name}\" सूची हटाना चाहते हैं? यह कार्रवाई पूर्ववत नहीं की जा सकती।",
   "readingList.delete.itemsInfo": "इससे सूची हट जाएगी, लेकिन कहानियाँ या ब्रह्मांड नहीं हटेंगे।",
   "readingList.delete.confirm.button": "सूची हटाएँ",
-  "readingList.delete.deleting": "Deleting...",
+  "readingList.delete.deleting": "हटाया जा रहा है...",
   "readingList.public.title": "सार्वजनिक पढ़ने की सूचियाँ",
   "readingList.public.noLists": "अभी कोई सार्वजनिक पढ़ने की सूची नहीं",
   "readingList.public.seo.title": "{username} की पढ़ने की सूचियाँ",
   "readingList.public.seo.description": "Literary Universe पर {username} की चुनी हुई कहानियों और ब्रह्मांडों की पढ़ने की सूचियाँ देखें।",
   "readingList.public.list.seo.title": "{listName} - {username} की पढ़ने की सूची",
   "readingList.public.list.seo.description": "Literary Universe पर {username} की चुनी हुई पढ़ने की सूची “{listName}” देखें, जिसमें कहानियाँ और ब्रह्मांड शामिल हैं।",
-  "readingList.public.list.description": "Description: {description}"
+  "readingList.public.list.description": "विवरण: {description}"
 }

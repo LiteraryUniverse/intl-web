@@ -113,7 +113,7 @@
   "audiobook.team.voiceActors": "སྐད་གདངས་འཁྲབ་སྟོན་པ",
   "audiobook.team.you": "ཁྱེད",
   "audiobook.whereToListen": "གང་དུ་ཉན་དགོས",
-  "audiobook.team.members": "Team members",
-  "audiobook.team.noMembers": "No team members yet.",
-  "audiobook.orgFeatureDisabled": "Audio books are not enabled for this organization."
+  "audiobook.team.members": "ཚོ་ཆུང་གི་ཚོགས་མི།",
+  "audiobook.team.noMembers": "ད་དུང་ཚོ་ཆུང་གི་ཚོགས་མི་མེད།",
+  "audiobook.orgFeatureDisabled": "ཚོགས་པ་འདིར་སྒྲ་དེབ་འགོ་བཙུགས་མེད།"
 }

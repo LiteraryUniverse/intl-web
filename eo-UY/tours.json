@@ -1,11 +1,11 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
+    "next": "Sekva",
+    "previous": "Antaŭa",
     "skip": "Preterlasi la rondiron",
     "close": "Fermi la rondiron",
     "end": "Fini la rondiron",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Paŝo {current, number} el {total, number}",
     "keyboardHint": "Uzu la sagoklavojn por navigi, ESC por fermi",
     "start": "Komenci la rondiron"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Panelo",
         "content": "Via persona hejmpaĝo kun novaĵoj pri agado kaj aliro al via verkstato, biblioteko kaj sociaj funkcioj."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Eltrovo",
         "content": "Esploru rakontojn kaj universojn kreitajn de aliaj uzantoj. Legu la aŭtorajn afiŝojn pri la kulisoj kaj detalajn blogaĵojn. Trovu vian sekvan plej ŝatatan legaĵon!"
       },
       "social": {
-        "title": "Social",
+        "title": "Socia",
         "content": "Dividita ĝojo estas dekobla ĝojo! Trovu grupojn de samideanoj, aliĝu al nia Discord kaj malkovru, kiu alia estas ĉe Literary Universe!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Notbloko",
         "content": "La Notbloko estas via persona kajero, ĉiam disponebla por noti ideojn, rimarkojn kaj pensojn."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Sciigoj",
         "content": "Restu informita pri komentoj, novaj sekvantoj kaj aliaj interagoj de la komunumo."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Mesaĝoj",
         "content": "Komuniku kun aliaj verkistoj kaj beta-legantoj, kaj kunlaboru pri projektoj."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profilo",
         "content": "Administru viajn personajn informojn, preferojn kaj kontajn agordojn."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Verkstato",
         "content": "Via krea spaco por verki, redakti kaj administri viajn rakontojn kaj universojn."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Ĉi tiu flanka panelo donas rapidan aliron al gravaj funkcioj kaj iloj."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Ĉu preta por krei?",
       "content": "Por verkisto, la Verkstato estas la loko, kie okazas la magio! Komencu novan rakonton, daŭrigu jam komencitan aŭ konstruu vian universon. Viaj legantoj atendas!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Ĉu preta por esplori?",
       "content": "Por leganto, Eltrovo estas la pordo al mirindaj rakontoj! Esploru novajn ĝenrojn, sekvu viajn plej ŝatatajn aŭtorojn kaj kreu viajn leglistojn. Agrablan legadon!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Iri al Verkstato",
+    "readerActionButton": "Iri al Eltrovo",
     "takeTour": "Ĉu vi estas nova ĉi tie? Faru rapidan rondiron tra via panelo!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "Alklaku la titolon por redakti ĝin."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Notoj de la aŭtoro",
       "content": "Skribu personajn notojn pri via ĉapitro aŭ simple mesaĝon al la publiko. Ĝi estos montrata al viaj legantoj antaŭ la ĉapitro (same kiel ĉi tie) kaj estas efika maniero fari anoncojn aŭ dividi pensojn pri la ĝisnuna rakonto."
     },
     "storyText": {
@@ -328,7 +328,7 @@
       "content": "Vidu la komentojn pri ĉi tiu ĉapitro de beta-legantoj, kunlaborantoj kaj aliaj legantoj, kaj respondu al ili. Rilatu kun via publiko kaj ricevu valorajn rimarkojn."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Farendaĵoj kaj taskoj",
       "content": "Antaŭ ol publikigi, indas kontroli kelkajn gravajn aferojn. Ĉi tie kaŝiĝas antaŭpublikiga farendaĵlisto kaj aliaj interesaj etaĵoj kontrolindaj."
     },
     "ai": {
@@ -386,7 +386,7 @@
       "content": "Nepre rigardu la agordojn de via enciklopedio por elekti la uzotajn kategoriojn, agordi la bonvenan mesaĝon kaj difini aliajn detalojn de la enciklopedio."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Preta por krei!",
       "content": "Nun vi konas la bazojn! Revenu al via verkstato por plu konstrui vian universon, aŭ komencu aldoni erojn al via enciklopedio. Agrablan verkadon!"
     }
   },

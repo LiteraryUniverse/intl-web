@@ -130,7 +130,7 @@
   "faq.answer.encyclopedia.visibility": "Puteți seta ca intrările sau părți din intrări să fie publice sau private.",
   "faq.question.encyclopedia.troubleshooting": "Ce se întâmplă dacă nu pot găsi sau edita o intrare?",
   "faq.answer.encyclopedia.troubleshooting": "Încercați să reîmprospătați pagina. Dacă problema persistă, verificați permisiunile sau contactați asistența.",
-  "faq.section.organization": "Organizations",
+  "faq.section.organization": "Organizații",
   "faq.section.comicArtApps": "Publicarea de benzi desenate din aplicația ta de desen",
   "faq.question.comicApps.workflow": "Cum îmi pun paginile de comic pe Literary Universe?",
   "faq.answer.comicApps.workflow": "Exportă paginile din aplicația de desen ca fișiere PNG sau JPEG numerotate, apoi trage întregul dosar (sau fișierele selectate) în zona de plasare a paginilor din editorul de capitol al benzii desenate. Fișierele sunt ordonate după nume cu înțelegerea numerelor — page2 vine înainte de page10 — astfel exporturile numerotate ajung în ordinea corectă a paginilor. Paginile sunt convertite automat în WebP la încărcare pentru a economisi spațiu și lățime de bandă.",

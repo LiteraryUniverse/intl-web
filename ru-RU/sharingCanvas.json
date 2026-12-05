@@ -1,5 +1,5 @@
 {
-	"sharing.canvas.by": "by",
-	"sharing.canvas.chapter": "Chapter {chapterNumber}",
-	"sharing.canvas.publishesOn": "Publishes on {date}"
+	"sharing.canvas.by": "автор:",
+	"sharing.canvas.chapter": "Глава {chapterNumber}",
+	"sharing.canvas.publishesOn": "Публикация {date}"
 }

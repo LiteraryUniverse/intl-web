@@ -125,7 +125,7 @@
   "stats.sales.stripePayments.description": "Zaznamenané platby Stripe pro tento příběh.",
   "stats.sales.stripePaymentsUniverse.description": "Zaznamenané platby Stripe pro příběhy v tomto vesmíru.",
   "stats.sales.history.type": "Typ",
-  "stats.sales.history.status": "Status",
+  "stats.sales.history.status": "Stav",
   "stats.sales.history.status.refunded": "Vráceno",
   "stats.sales.product.story": "Celý příběh",
   "stats.sales.product.translation": "Překlad",

@@ -30,10 +30,10 @@
   "universe.storiesCount": "우주의 총 스토리 수",
   "universe.createdAt": "생성됨: {date}",
   "universe.authors.none": "작성자 정보를 사용할 수 없습니다.",
-  "universe.blog.title": "{universe} - News & Updates",
+  "universe.blog.title": "{universe} - 소식 및 업데이트",
   "universe.fanarts.allowComments": "댓글 허용",
-  "universe.createdby": "Created by",
+  "universe.createdby": "만든 사람",
   "universe.fanArt.picture": "팬아트 이미지",
-  "universe.stories": "Stories",
+  "universe.stories": "이야기",
   "universe.stories.otherLanguages": "다른 언어"
 }

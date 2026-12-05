@@ -1,32 +1,32 @@
 {
   "consentModal": {
-    "title": "Hello traveller, it's cookie time! 🍪",
+    "title": "ഹലോ യാത്രികാ, കുക്കി സമയമായി! 🍪",
     "description": "Literary Universe പ്രവർത്തിക്കുന്നതിനായി ഞങ്ങൾ ആവശ്യമായ കുക്കികൾ ഉപയോഗിക്കുന്നു. വിശകലനത്തിനും പേജിൽ ഉൾച്ചേർത്ത സാമൂഹിക ബട്ടണുകൾക്കും നിങ്ങൾക്ക് അനുമതി നൽകാം. ഉപയോഗിക്കാൻ ആഗ്രഹിക്കുന്ന ഐച്ഛിക സൗകര്യങ്ങൾ തിരഞ്ഞെടുക്കുക.",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "showPreferencesBtn": "Manage preferences 🔧",
-    "footer": "<a href=\"/privacy\">Privacy Policy</a>\n<a href=\"/tos\">Terms and conditions</a>"
+    "acceptAllBtn": "എല്ലാം സ്വീകരിക്കുക 🙏",
+    "acceptNecessaryBtn": "എല്ലാം നിരസിക്കുക 🙅",
+    "showPreferencesBtn": "മുൻഗണനകൾ നിയന്ത്രിക്കുക 🔧",
+    "footer": "<a href=\"/privacy\">സ്വകാര്യതാ നയം</a>\n<a href=\"/tos\">നിബന്ധനകളും വ്യവസ്ഥകളും</a>"
   },
   "preferencesModal": {
-    "title": "Consent Preferences Center",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "savePreferencesBtn": "Save preferences 💾",
-    "closeIconLabel": "Close modal",
-    "serviceCounterLabel": "Service|Services",
+    "title": "സമ്മത മുൻഗണനാ കേന്ദ്രം",
+    "acceptAllBtn": "എല്ലാം സ്വീകരിക്കുക 🙏",
+    "acceptNecessaryBtn": "എല്ലാം നിരസിക്കുക 🙅",
+    "savePreferencesBtn": "മുൻഗണനകൾ സംരക്ഷിക്കുക 💾",
+    "closeIconLabel": "ജാലകം അടയ്ക്കുക",
+    "serviceCounterLabel": "സേവനം|സേവനങ്ങൾ",
     "sections": [
       {
-        "title": "Cookie Usage 🍪",
+        "title": "കുക്കി ഉപയോഗം 🍪",
         "description": "ആവശ്യമായ കുക്കികൾ നിങ്ങളുടെ അക്കൗണ്ടും പേയ്‌മെന്റുകളും പ്രവർത്തിക്കാൻ സഹായിക്കുന്നു. വിശകലനവും പേജിൽ ഉൾച്ചേർത്ത സാമൂഹിക ബട്ടണുകളും ഐച്ഛികമാണ്. ഈ തിരഞ്ഞെടുപ്പുകൾ ഇവിടെ എപ്പോൾ വേണമെങ്കിലും മാറ്റാം."
       },
       {
-        "title": "Strictly Necessary Cookies <span class=\"pm__badge\">Always Enabled</span>",
-        "description": "These cookies are from our hosting and payment provider that ensure that the application works correctly and you can connect.",
+        "title": "അത്യാവശ്യ കുക്കികൾ <span class=\"pm__badge\">എപ്പോഴും പ്രവർത്തനക്ഷമം</span>",
+        "description": "ആപ്ലിക്കേഷൻ ശരിയായി പ്രവർത്തിക്കുന്നുവെന്നും നിങ്ങൾക്ക് കണക്റ്റ് ചെയ്യാനാകുമെന്നും ഉറപ്പാക്കുന്ന ഞങ്ങളുടെ ഹോസ്റ്റിംഗ്, പേയ്‌മെന്റ് ദാതാവിൽ നിന്നുള്ളതാണ് ഈ കുക്കികൾ.",
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
-        "description": "We utilize various analytics services to get information about how you use our website and improve our advertising efforts.\n<ul>\n<li>Analytics (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Measures site usage, performance, and errors to improve Literary Universe. No cookies are set for analytics, but limited technical data and identifiers may be processed. Consent required.</li>\n<li>Retargeting (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Helps us assess campaigns and show relevant promotions about Literary Universe on other websites. No cookies are set on our site for this, but similar technologies or identifiers may be used. Consent required.</li>\n</ul>",
+        "title": "അനലിറ്റിക്സ് 📊",
+        "description": "നിങ്ങൾ ഞങ്ങളുടെ വെബ്സൈറ്റ് എങ്ങനെ ഉപയോഗിക്കുന്നു എന്നതിനെക്കുറിച്ചുള്ള വിവരങ്ങൾ നേടാനും ഞങ്ങളുടെ പരസ്യ ശ്രമങ്ങൾ മെച്ചപ്പെടുത്താനും ഞങ്ങൾ വിവിധ അനലിറ്റിക്സ് സേവനങ്ങൾ ഉപയോഗിക്കുന്നു.\n<ul>\n<li>അനലിറ്റിക്സ് (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Literary Universe മെച്ചപ്പെടുത്താൻ സൈറ്റ് ഉപയോഗം, പ്രകടനം, പിശകുകൾ എന്നിവ അളക്കുന്നു. അനലിറ്റിക്സിനായി കുക്കികളൊന്നും സജ്ജീകരിക്കുന്നില്ല, എന്നാൽ പരിമിതമായ സാങ്കേതിക ഡാറ്റയും ഐഡന്റിഫയറുകളും പ്രോസസ്സ് ചെയ്തേക്കാം. സമ്മതം ആവശ്യമാണ്.</li>\n<li>റീടാർഗെറ്റിംഗ് (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): ക്യാമ്പെയ്‌നുകൾ വിലയിരുത്താനും മറ്റ് വെബ്സൈറ്റുകളിൽ Literary Universe-നെക്കുറിച്ചുള്ള പ്രസക്തമായ പ്രമോഷനുകൾ കാണിക്കാനും ഞങ്ങളെ സഹായിക്കുന്നു. ഇതിനായി ഞങ്ങളുടെ സൈറ്റിൽ കുക്കികളൊന്നും സജ്ജീകരിക്കുന്നില്ല, എന്നാൽ സമാനമായ സാങ്കേതികവിദ്യകളോ ഐഡന്റിഫയറുകളോ ഉപയോഗിച്ചേക്കാം. സമ്മതം ആവശ്യമാണ്.</li>\n</ul>",
         "linkedCategory": "analytics"
       },
       {
@@ -35,8 +35,8 @@
         "linkedCategory": "social"
       },
       {
-        "title": "More information",
-        "description": "For more information on our privacy policy, tracking services (including individual settings) and related information see our <a class=\"cc__link\" href=\"/privacy\">privacy policy page</a>."
+        "title": "കൂടുതൽ വിവരങ്ങൾ",
+        "description": "ഞങ്ങളുടെ സ്വകാര്യതാ നയം, ട്രാക്കിംഗ് സേവനങ്ങൾ (വ്യക്തിഗത ക്രമീകരണങ്ങൾ ഉൾപ്പെടെ), അനുബന്ധ വിവരങ്ങൾ എന്നിവയെക്കുറിച്ച് കൂടുതലറിയാൻ ഞങ്ങളുടെ <a class=\"cc__link\" href=\"/privacy\">സ്വകാര്യതാ നയ പേജ്</a> കാണുക."
       }
     ]
   }

@@ -29,7 +29,7 @@
   "events.visibility.private": "კერძო - ღონისძიებას მხოლოდ თქვენ მიერ მოწვეული ადამიანები იხილავენ",
   "events.inviting": "შეიძლება ადამიანები, რომელნიც ხელახლა ამ ღონისძიებას დაიწყონ, მოწვევისთვის?",
   "events.administration": "ღონისძიების ადმინისტრაცია",
-  "events.admin": "Events Admin",
+  "events.admin": "ღონისძიებების ადმინისტრირება",
   "events.create.title": "ახალი ღონისძიების შექმნა",
   "events.hostedBy": "მიმდინარე მფლობელი: {hostName}",
   "events.openVirtual": "გადადით ვირტუალურ ადგილას",

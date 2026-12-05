@@ -4,7 +4,7 @@
   "readingList.type.comics": "Mangaoj kaj komiksoj",
   "readingList.type.label": "Listo de tipo",
   "readingList.type.stories": "Rakontoj",
-  "readingList.type.universes": "Universes",
+  "readingList.type.universes": "Universoj",
   "readingList.ordered.label": "Rangigita listo",
   "readingList.button.add": "Aldoni al legolisto",
   "readingList.selectList": "Elekti legoliston",
@@ -26,12 +26,12 @@
   "readingList.delete.warning": "Ĉu vi certe volas forigi la liston \"{name}\"? Ĉi tiu ago ne estas malfarebla.",
   "readingList.delete.itemsInfo": "Tio forigos la liston, sed ne la rakontojn aŭ universojn mem.",
   "readingList.delete.confirm.button": "Forigi liston",
-  "readingList.delete.deleting": "Deleting...",
+  "readingList.delete.deleting": "Forigante...",
   "readingList.public.title": "Publikaj legolistoj",
   "readingList.public.noLists": "Ankoraŭ neniuj publikaj legolistoj",
   "readingList.public.seo.title": "Legolistoj de {username}",
   "readingList.public.seo.description": "Foliumu la zorge elektitajn legolistojn de {username} kun rakontoj kaj universoj ĉe Literary Universe.",
   "readingList.public.list.seo.title": "{listName} - Legolisto de {username}",
   "readingList.public.list.seo.description": "Esploru la zorge elektitan legoliston “{listName}” de {username} kun rakontoj kaj universoj ĉe Literary Universe.",
-  "readingList.public.list.description": "Description: {description}"
+  "readingList.public.list.description": "Priskribo: {description}"
 }

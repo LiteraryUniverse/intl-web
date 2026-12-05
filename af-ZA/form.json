@@ -5,7 +5,7 @@
   "form.validator.minNumber": "Moet groter as {min, number} wees",
   "form.validator.maxNumber": "Moet kleiner as {max, number} wees",
   "form.validator.maxLength": "Moet minder as {max, number} {what, select,\n    characters {karakters}\n    tags {etikette}\n    genres {genres}\n    numbers {getalle}\n    other {}\n  } wees",
-  "form.validator.minLength": "Must be at least {min, number} {what, select,\n    characters {characters}\n    tags {tags}\n    genres {genres}\n    genre {genre}\n    numbers {numbers}\n    other {}\n  }",
+  "form.validator.minLength": "Moet minstens {min, number} {what, select,\n    characters {karakters}\n    tags {etikette}\n    genres {genres}\n    genre {genre}\n    numbers {syfers}\n    other {}\n  } wees",
   "form.validator.email": "Moet 'n geldige e-pos wees",
   "form.validator.url": "Moet 'n geldige URL wees",
   "form.validator.slug": "Moet 'n geldige deel van URL wees",

@@ -1,32 +1,32 @@
 {
   "consentModal": {
-    "title": "Hello traveller, it's cookie time! 🍪",
+    "title": "བཀྲ་ཤིས་བདེ་ལེགས་ འགྲུལ་པ་ལགས་ ཀུ་ཀི་གི་དུས་ཚོད་ལྷོད་ཡི! 🍪",
     "description": "Literary Universe ལས་ཀ་བྱེད་ཐུབ་པར་ང་ཚོས་དགོས་ངེས་ཀྱི་ཀུ་ཀི་བཀོལ་གྱི་ཡོད། ཁྱེད་ཀྱིས་དཔྱད་ཞིབ་དང་ནང་འཛུགས་བྱས་པའི་མི་ཚོགས་མཐེབ་གནོན་ལའང་ཆོག་མཆན་གནང་ཆོག རང་མོས་ཀྱི་བྱེད་ནུས་གང་དག་བཀོལ་འདོད་ཡོད་པ་འདེམས་རོགས།",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "showPreferencesBtn": "Manage preferences 🔧",
-    "footer": "<a href=\"/privacy\">Privacy Policy</a>\n<a href=\"/tos\">Terms and conditions</a>"
+    "acceptAllBtn": "ཆ་མཉམ་ངོས་ལེན 🙏",
+    "acceptNecessaryBtn": "ཆ་མཉམ་ངོས་ལེན་མ་འབད 🙅",
+    "showPreferencesBtn": "དགའ་མོས་འཛིན་སྐྱོང་ 🔧",
+    "footer": "<a href=\"/privacy\">གསང་དོན་སྲིད་བྱུས</a>\n<a href=\"/tos\">ཆ་རྐྱེན་དང་གནས་སྟངས</a>"
   },
   "preferencesModal": {
-    "title": "Consent Preferences Center",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "savePreferencesBtn": "Save preferences 💾",
-    "closeIconLabel": "Close modal",
-    "serviceCounterLabel": "Service|Services",
+    "title": "ཆོག་འཐུས་དགའ་མོས་ལྟེ་བ",
+    "acceptAllBtn": "ཆ་མཉམ་ངོས་ལེན 🙏",
+    "acceptNecessaryBtn": "ཆ་མཉམ་ངོས་ལེན་མ་འབད 🙅",
+    "savePreferencesBtn": "དགའ་མོས་སྲུང་བཞག 💾",
+    "closeIconLabel": "སྒོ་སྒྲིག་ཁ་བསྡམ",
+    "serviceCounterLabel": "ཞབས་ཏོག|ཞབས་ཏོག",
     "sections": [
       {
-        "title": "Cookie Usage 🍪",
+        "title": "ཀུ་ཀི་ལག་ལེན 🍪",
         "description": "དགོས་ངེས་ཀྱི་ཀུ་ཀིས་ཁྱེད་ཀྱི་ཐོ་ཁོངས་དང་དངུལ་སྤྲོད་ལས་ཀ་བྱེད་ཐུབ་པ་བཟོ་གི་ཡོད། དཔྱད་ཞིབ་དང་ནང་འཛུགས་བྱས་པའི་མི་ཚོགས་མཐེབ་གནོན་ནི་རང་མོས་ཡིན། ཁྱེད་ཀྱིས་གདམ་ག་འདི་དག་དུས་ནམ་ཡང་འདིར་བསྒྱུར་ཆོག"
       },
       {
-        "title": "Strictly Necessary Cookies <span class=\"pm__badge\">Always Enabled</span>",
-        "description": "These cookies are from our hosting and payment provider that ensure that the application works correctly and you can connect.",
+        "title": "ངེས་པར་དུ་དགོས་པའི་ཀུ་ཀི <span class=\"pm__badge\">ཨ་རྟག་ར་ཤུགས་ལྡན</span>",
+        "description": "ཀུ་ཀི་འདི་ཚུ་ང་བཅས་ཀྱི་བཞུགས་ཁང་དང་དངུལ་སྤྲོད་མཁོ་སྤྲོད་པ་ལས་ཨིན་ཏེ་ གློག་རིམ་འདི་ཚུལ་མཐུན་སྦེ་ལཱ་འབད་ནི་དང་ ཁྱོད་མཐུད་ཚུགས་ནི་ངེས་གཏན་བཟོཝ་ཨིན།",
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
-        "description": "We utilize various analytics services to get information about how you use our website and improve our advertising efforts.\n<ul>\n<li>Analytics (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Measures site usage, performance, and errors to improve Literary Universe. No cookies are set for analytics, but limited technical data and identifiers may be processed. Consent required.</li>\n<li>Retargeting (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Helps us assess campaigns and show relevant promotions about Literary Universe on other websites. No cookies are set on our site for this, but similar technologies or identifiers may be used. Consent required.</li>\n</ul>",
+        "title": "དབྱེ་ཞིབ 📊",
+        "description": "ཁྱོད་ཀྱིས་ང་བཅས་ཀྱི་ཡོངས་འབྲེལ་ས་ཁོངས་ག་དེ་སྦེ་ལག་ལེན་འཐབ་ཨིན་ན་གི་བརྡ་དོན་ལེན་ནི་དང་ ང་བཅས་ཀྱི་ཁྱབ་བསྒྲགས་ལེགས་བཅོས་འབད་ནིའི་དོན་ལུ་ དབྱེ་ཞིབ་ཞབས་ཏོག་སྣ་ཚོགས་ལག་ལེན་འཐབ་ཨིན།\n<ul>\n<li>དབྱེ་ཞིབ (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Literary Universe ལེགས་བཅོས་འབད་ནིའི་དོན་ལུ་ ས་ཁོངས་ལག་ལེན་དང་ ལཱ་ཤུལ་ འཛོལ་བ་ཚུ་ཚད་འཇལཝ་ཨིན། དབྱེ་ཞིབ་ཀྱི་དོན་ལུ་ཀུ་ཀི་གཞི་སྒྲིག་མི་འབད་ དེ་འབདཝ་ད་ ཚད་ཡོད་ཀྱི་འཕྲུལ་རིག་གནད་སྡུད་དང་ ངོས་འཛིན་རྟགས་ཚུ་ལག་ལེན་འཐབ་སྲིད། ཆོག་འཐུས་དགོཔ་ཨིན།</li>\n<li>ལོག་དམིགས་གཏད (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): ང་བཅས་ལུ་ ལས་འགུལ་ཚུ་བརྟག་ཞིབ་འབད་ནི་དང་ ཡོངས་འབྲེལ་ས་ཁོངས་གཞན་ཁར་ Literary Universe གི་སྐོར་ལས་འབྲེལ་ཡོད་ཀྱི་ཁྱབ་བསྒྲགས་སྟོན་ནི་ལུ་རོགས་རམ་འབདཝ་ཨིན། འདི་གི་དོན་ལུ་ང་བཅས་ཀྱི་ས་ཁོངས་ཁར་ཀུ་ཀི་གཞི་སྒྲིག་མི་འབད་ དེ་འབདཝ་ད་ འདྲ་མཚུངས་ཀྱི་འཕྲུལ་རིག་ཡང་ན་ ངོས་འཛིན་རྟགས་ཚུ་ལག་ལེན་འཐབ་སྲིད། ཆོག་འཐུས་དགོཔ་ཨིན།</li>\n</ul>",
         "linkedCategory": "analytics"
       },
       {
@@ -35,8 +35,8 @@
         "linkedCategory": "social"
       },
       {
-        "title": "More information",
-        "description": "For more information on our privacy policy, tracking services (including individual settings) and related information see our <a class=\"cc__link\" href=\"/privacy\">privacy policy page</a>."
+        "title": "བརྡ་དོན་ཁ་སྐོང",
+        "description": "ང་བཅས་ཀྱི་གསང་དོན་སྲིད་བྱུས་དང་ རྗེས་འདེད་ཞབས་ཏོག (སོ་སོའི་སྒྲིག་སྟངས་ཚུ་བཅས་) དེ་ལས་འབྲེལ་ཡོད་བརྡ་དོན་གྱི་སྐོར་ལས་ཧེང་བཀལ་ཤེས་ནིའི་དོན་ལུ་ ང་བཅས་ཀྱི་ <a class=\"cc__link\" href=\"/privacy\">གསང་དོན་སྲིད་བྱུས་ཤོག་ལེབ</a> ལུ་གཟིགས།"
       }
     ]
   }

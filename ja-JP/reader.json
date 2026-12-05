@@ -56,7 +56,7 @@
   "reader.purchaseGate.description": "{storyTitle}{authorName, select, undefined {} other { by {authorName}}}を読み続けるには、購入する必要がある。",
   "reader.purchaseGate.buyArc": "または、このアークを購入する",
   "reader.purchaseGate.arcChapterCount": "{count, plural, one {{count} 章} other {{count} 章}} 含む",
-  "story.chapter.freePreview": "Free",
+  "story.chapter.freePreview": "無料",
   "story.chapter.locked": "ロック中",
   "story.translation.noPricing": "まだ購入できません",
   "story.ownAlready": "この物語はすでに購入済みです。",

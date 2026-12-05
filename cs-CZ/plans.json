@@ -388,7 +388,7 @@
   "plans.subscription.fallback.contactSupport": "Kontaktujte náš tým podpory a požádejte o pomoc",
   "plans.subscription.fallback.refreshPage": "Obnovte stránku a zkuste to znovu",
   "plans.subscription.fallback.tryAgainButton": "Zkuste to znovu",
-  "plans.upgrade": "UPGRADE",
+  "plans.upgrade": "UPGRADOVAT",
   "plans.current": "BĚŽNÉ",
   "plans.currentPlan": "Současný plán",
   "plans.selectPlan": "Zvolte plán",
@@ -616,5 +616,5 @@
   "fanClub.universe.split.exampleTitle": "Příklad rozdělení",
   "fanClub.universe.split.examplePartner": "Z platby {amount} si platforma ponechá {platform} a {organization} získá {organizationAmount}. Zbývajících {pool} se rozdělí takto: {shares}.",
   "fanClub.universe.split.exampleTeam": "Z platby {amount} si platforma ponechá {platform}. Zbývajících {pool} se rozdělí takto: {shares}.",
-  "payment.fanClub.universeDescriptor": "LU universe fan club"
+  "payment.fanClub.universeDescriptor": "Fanklub univerza LU"
 }

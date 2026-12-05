@@ -1,32 +1,32 @@
 {
   "consentModal": {
-    "title": "Hello traveller, it's cookie time! 🍪",
+    "title": "Halo kanca lelungan, wektune cookie! 🍪",
     "description": "Kita nganggo cookie sing dibutuhake supaya Literary Universe bisa mlaku. Sampeyan uga bisa ngidinake analitik lan tombol sosial sing disisipake. Pilih fitur pilihan sing arep sampeyan gunakake.",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "showPreferencesBtn": "Manage preferences 🔧",
-    "footer": "<a href=\"/privacy\">Privacy Policy</a>\n<a href=\"/tos\">Terms and conditions</a>"
+    "acceptAllBtn": "Tampa kabeh 🙏",
+    "acceptNecessaryBtn": "Tolak kabeh 🙅",
+    "showPreferencesBtn": "Atur preferensi 🔧",
+    "footer": "<a href=\"/privacy\">Kabijakan Privasi</a>\n<a href=\"/tos\">Syarat lan katentuan</a>"
   },
   "preferencesModal": {
-    "title": "Consent Preferences Center",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "savePreferencesBtn": "Save preferences 💾",
-    "closeIconLabel": "Close modal",
-    "serviceCounterLabel": "Service|Services",
+    "title": "Pusat Preferensi Idin",
+    "acceptAllBtn": "Tampa kabeh 🙏",
+    "acceptNecessaryBtn": "Tolak kabeh 🙅",
+    "savePreferencesBtn": "Simpen preferensi 💾",
+    "closeIconLabel": "Tutup jendhela",
+    "serviceCounterLabel": "Layanan|Layanan",
     "sections": [
       {
-        "title": "Cookie Usage 🍪",
+        "title": "Panggunaan Cookie 🍪",
         "description": "Cookie sing dibutuhake njaga akun lan pambayaran sampeyan supaya tetep mlaku. Analitik lan tombol sosial sing disisipake ora wajib. Sampeyan bisa ngganti pilihan iki ing kene kapan wae."
       },
       {
-        "title": "Strictly Necessary Cookies <span class=\"pm__badge\">Always Enabled</span>",
-        "description": "These cookies are from our hosting and payment provider that ensure that the application works correctly and you can connect.",
+        "title": "Cookie sing Wajib Perlu <span class=\"pm__badge\">Tansah Aktif</span>",
+        "description": "Cookie iki asale saka panyedhiya hosting lan pambayaran kita, sing mesthekake aplikasi mlaku kanthi bener lan panjenengan bisa nyambung.",
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
-        "description": "We utilize various analytics services to get information about how you use our website and improve our advertising efforts.\n<ul>\n<li>Analytics (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Measures site usage, performance, and errors to improve Literary Universe. No cookies are set for analytics, but limited technical data and identifiers may be processed. Consent required.</li>\n<li>Retargeting (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Helps us assess campaigns and show relevant promotions about Literary Universe on other websites. No cookies are set on our site for this, but similar technologies or identifiers may be used. Consent required.</li>\n</ul>",
+        "title": "Analitik 📊",
+        "description": "Kita nggunakake maneka layanan analitik kanggo entuk informasi babagan carane panjenengan nggunakake situs web kita lan kanggo ndandani upaya pariwara kita.\n<ul>\n<li>Analitik (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Ngukur panggunaan situs, kinerja, lan kasalahan kanggo ndandani Literary Universe. Ora ana cookie sing dipasang kanggo analitik, nanging data teknis winates lan pengenal bisa uga diproses. Mbutuhake idin.</li>\n<li>Retargeting (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Mbiyantu kita netepake kampanye lan nuduhake promosi sing relevan babagan Literary Universe ing situs web liyane. Ora ana cookie sing dipasang ing situs kita kanggo iki, nanging teknologi utawa pengenal sing padha bisa uga digunakake. Mbutuhake idin.</li>\n</ul>",
         "linkedCategory": "analytics"
       },
       {
@@ -35,8 +35,8 @@
         "linkedCategory": "social"
       },
       {
-        "title": "More information",
-        "description": "For more information on our privacy policy, tracking services (including individual settings) and related information see our <a class=\"cc__link\" href=\"/privacy\">privacy policy page</a>."
+        "title": "Informasi luwih akeh",
+        "description": "Kanggo informasi luwih akeh babagan kabijakan privasi, layanan pelacakan (kalebu setelan individu) lan informasi sing gegandhengan, delengen <a class=\"cc__link\" href=\"/privacy\">kaca kabijakan privasi</a> kita."
       }
     ]
   }

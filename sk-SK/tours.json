@@ -1,11 +1,11 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
+    "next": "Ďalej",
+    "previous": "Predchádzajúce",
     "skip": "Preskočiť prehliadku",
     "close": "Zavrieť prehliadku",
     "end": "Ukončiť prehliadku",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Krok {current, number} z {total, number}",
     "keyboardHint": "Na pohyb použite klávesy so šípkami, na zavretie ESC",
     "start": "Spustiť prehliadku"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Prehľad",
         "content": "Vaša osobná domovská stránka s novinkami o aktivite a prístupom k dielni, knižnici a komunitným funkciám."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Objavy",
         "content": "Preskúmajte príbehy a vesmíry, ktoré vytvorili ostatní používatelia. Prečítajte si, ako diela vznikali, a podrobné blogové príspevky autorov. Nájdite si svoje ďalšie obľúbené čítanie!"
       },
       "social": {
-        "title": "Social",
+        "title": "Komunita",
         "content": "Zdieľaná radosť je desaťnásobná radosť! Nájdite skupiny podobne zmýšľajúcich ľudí, pridajte sa na náš Discord a zistite, kto ďalší je na Literary Universe!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Zápisník",
         "content": "Zápisník je váš osobný poznámkový blok, ktorý máte vždy poruke na nápady, poznámky a myšlienky."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Oznámenia",
         "content": "Majte prehľad o komentároch, nových sledovateľoch a ďalšom dianí v komunite."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Správy",
         "content": "Komunikujte s ostatnými autormi a beta čitateľmi a spolupracujte na projektoch."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profil",
         "content": "Spravujte svoje osobné údaje, predvoľby a nastavenia účtu."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Dielňa",
         "content": "Váš tvorivý priestor na písanie, úpravy a správu príbehov a vesmírov."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Tento bočný panel poskytuje rýchly prístup k dôležitým funkciám a nástrojom."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Pripravení tvoriť?",
       "content": "Pre vás ako autora je Dielňa miestom, kde sa deje kúzlo! Začnite nový príbeh, pokračujte v rozpísanom alebo budujte svoj vesmír. Vaši čitatelia čakajú!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Pripravení objavovať?",
       "content": "Pre vás ako čitateľa sú Objavy bránou k úžasným príbehom! Skúmajte nové žánre, sledujte svojich obľúbených autorov a zostavujte si zoznamy čítania. Príjemné čítanie!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Prejsť do Dielne",
+    "readerActionButton": "Prejsť do Objavov",
     "takeTour": "Ste tu noví? Absolvujte rýchlu prehliadku svojho prehľadu!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "Kliknutím na názov ho môžete upraviť."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Poznámky autora",
       "content": "Napíšte osobné poznámky ku kapitole alebo len odkaz pre čitateľov. Čitateľom sa zobrazia pred kapitolou (rovnako ako tu) a je to účinný spôsob, ako niečo oznámiť alebo sa podeliť o myšlienky k doterajšiemu príbehu."
     },
     "storyText": {
@@ -328,7 +328,7 @@
       "content": "Prezerajte si komentáre k tejto kapitole od beta čitateľov, spolupracovníkov aj ostatných čitateľov a odpovedajte na ne. Buďte v kontakte so svojím publikom a získajte cennú spätnú väzbu."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Úlohy a ciele",
       "content": "Pred zverejnením treba skontrolovať niekoľko dôležitých vecí. Tu sa skrýva zoznam úloh pred publikovaním a ďalšie drobnosti, na ktoré sa oplatí pozrieť."
     },
     "ai": {
@@ -386,7 +386,7 @@
       "content": "Nezabudnite sa pozrieť do nastavení encyklopédie, kde si vyberiete, ktoré kategórie chcete používať, nastavíte uvítaciu správu a ďalšie podrobnosti encyklopédie."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Pripravení tvoriť!",
       "content": "Teraz už poznáte základy! Vráťte sa do svojej dielne a pokračujte v budovaní vesmíru alebo začnite pridávať záznamy do encyklopédie. Príjemné písanie!"
     }
   },

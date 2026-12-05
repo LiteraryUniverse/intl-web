@@ -13,7 +13,7 @@
     "acceptNecessaryBtn": "Avvis alle 🙅",
     "savePreferencesBtn": "Lagre preferanser 💾",
     "closeIconLabel": "Lukk vinduet",
-    "serviceCounterLabel": "Service|Services",
+    "serviceCounterLabel": "Tjeneste|Tjenester",
     "sections": [
       {
         "title": "Bruk av informasjonskapsler 🍪",
@@ -25,7 +25,7 @@
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
+        "title": "Analyse 📊",
         "description": "Vi bruker ulike analysetjenester for å få informasjon om hvordan du bruker nettstedet vårt, og for å forbedre annonseringen vår.\n<ul>\n<li>Analyse (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Måler bruk, ytelse og feil på nettstedet for å forbedre Literary Universe. Det settes ingen informasjonskapsler for analyse, men begrensede tekniske data og identifikatorer kan bli behandlet. Samtykke kreves.</li>\n<li>Retargeting (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Hjelper oss med å vurdere kampanjer og vise relevante kampanjer om Literary Universe på andre nettsteder. Det settes ingen informasjonskapsler på nettstedet vårt for dette, men lignende teknologier eller identifikatorer kan bli brukt. Samtykke kreves.</li>\n</ul>",
         "linkedCategory": "analytics"
       },

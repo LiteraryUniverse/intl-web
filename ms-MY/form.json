@@ -5,7 +5,7 @@
   "form.validator.minNumber": "Mesti lebih besar daripada {min, number}",
   "form.validator.maxNumber": "Mesti lebih kecil daripada {max, number}",
   "form.validator.maxLength": "Mesti kurang daripada {max, number} {what, select,\n    characters {aksara}\n    tags {tag}\n    genres {genre}\n    numbers {nombor}\n    other {}\n  }",
-  "form.validator.minLength": "Must be at least {min, number} {what, select,\n    characters {characters}\n    tags {tags}\n    genres {genres}\n    genre {genre}\n    numbers {numbers}\n    other {}\n  }",
+  "form.validator.minLength": "Mestilah sekurang-kurangnya {min, number} {what, select,\n    characters {aksara}\n    tags {tag}\n    genres {genre}\n    genre {genre}\n    numbers {nombor}\n    other {}\n  }",
   "form.validator.email": "Mesti menjadi e-mel yang sah",
   "form.validator.url": "Mesti menjadi URL yang sah",
   "form.validator.slug": "Mesti menjadi bahagian URL yang sah",

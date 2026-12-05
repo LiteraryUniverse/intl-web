@@ -1,11 +1,11 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
+    "next": "Seterusnya",
+    "previous": "Sebelumnya",
     "skip": "Langkau lawatan",
     "close": "Tutup lawatan",
     "end": "Tamatkan lawatan",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Langkah {current, number} daripada {total, number}",
     "keyboardHint": "Gunakan kekunci anak panah untuk menavigasi, ESC untuk menutup",
     "start": "Mulakan lawatan"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Papan Pemuka",
         "content": "Laman utama peribadi anda dengan kemas kini aktiviti serta akses ke bengkel, perpustakaan dan ciri sosial anda."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Penemuan",
         "content": "Terokai cerita dan univers yang dicipta oleh pengguna lain. Baca kisah di sebalik tabir dan catatan blog mendalam daripada para penulis. Temui bacaan kegemaran anda yang seterusnya!"
       },
       "social": {
-        "title": "Social",
+        "title": "Sosial",
         "content": "Kegembiraan yang dikongsi berganda 10 kali! Cari kumpulan yang sehaluan dengan anda, sertai Discord kami dan ketahui siapa lagi yang berada di Literary Universe!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Kad Kertas",
         "content": "Kad Kertas ialah buku nota peribadi anda yang sentiasa tersedia untuk mencatat idea, nota dan fikiran."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Pemberitahuan",
         "content": "Ikuti perkembangan komen, pengikut baharu dan interaksi komuniti yang lain."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Mesej",
         "content": "Berkomunikasi dengan penulis lain dan pembaca beta, serta bekerjasama dalam projek."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profil",
         "content": "Urus maklumat peribadi, pilihan dan tetapan akaun anda."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Bengkel",
         "content": "Ruang kreatif anda untuk menulis, menyunting dan mengurus cerita serta univers anda."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Bar sisi ini memberikan akses pantas kepada ciri dan alat penting."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Bersedia untuk Berkarya?",
       "content": "Sebagai penulis, Bengkel anda ialah tempat keajaiban berlaku! Mulakan cerita baharu, sambung menulis cerita sedia ada, atau kembangkan univers anda. Pembaca anda sedang menunggu!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Bersedia untuk Meneroka?",
       "content": "Sebagai pembaca, Penemuan ialah pintu masuk anda ke cerita-cerita yang menakjubkan! Terokai genre baharu, ikuti penulis kegemaran anda dan bina senarai bacaan anda. Selamat membaca!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Pergi ke Bengkel",
+    "readerActionButton": "Pergi ke Penemuan",
     "takeTour": "Baru di sini? Ikuti lawatan ringkas papan pemuka anda!"
   },
   "workshop": {
@@ -80,7 +80,7 @@
       "content": "Bengkel anda ialah nadi perjalanan kreatif anda di Literary Universe. Di sini anda boleh mencipta, mengurus dan bekerjasama dalam cerita serta univers anda."
     },
     "theWay": {
-      "title": "The Way of the Author",
+      "title": "Jalan Penulis",
       "content": "Jejaki kemajuan anda sebagai penulis dengan The Way of the Author. Sistem berunsur permainan ini membantu anda naik tahap dengan menyiapkan pencapaian penulisan dan terlibat dengan komuniti. Klik di sini untuk mengetahui cara ia berfungsi."
     },
     "startCreating": {
@@ -300,7 +300,7 @@
       "content": "Klik pada tajuk untuk menyunting namanya."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Catatan Penulis",
       "content": "Tulis nota peribadi tentang bab anda atau sekadar pesanan kepada pembaca. Nota ini akan dipaparkan kepada pembaca sebelum bab (seperti di sini) dan merupakan cara yang berkesan untuk membuat pengumuman atau berkongsi fikiran tentang cerita setakat ini."
     },
     "storyText": {
@@ -328,11 +328,11 @@
       "content": "Lihat dan balas komen pada bab ini daripada pembaca beta, rakan kongsi dan pembaca lain. Berinteraksilah dengan khalayak anda dan dapatkan maklum balas yang berharga."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Senarai Tugasan & Tugas",
       "content": "Sebelum anda menerbitkan, ada perkara penting yang perlu disemak. Senarai tugasan praterbit dan perkara kecil menarik yang lain untuk disemak tersimpan di sini."
     },
     "ai": {
-      "title": "AI Assistant",
+      "title": "Pembantu AI",
       "content": "Tanya pembantu tentang cerita, univers dan ensiklopedia anda. Ia boleh menyemak ketekalan, membaca pruf sesuatu petikan atau mencari sesuatu maklumat. Ia menjawab soalan tentang penulisan anda dan tidak menulis bagi pihak anda. Ia berjalan menggunakan kunci API anda sendiri, yang anda tambah dalam tetapan."
     },
     "getStarted": {
@@ -386,7 +386,7 @@
       "content": "Pastikan anda menyemak tetapan ensiklopedia untuk menentukan kategori yang mahu digunakan, menetapkan mesej alu-aluan dan butiran ensiklopedia yang lain."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Bersedia untuk Berkarya!",
       "content": "Kini anda sudah tahu asasnya! Kembali ke bengkel anda untuk terus membina univers anda, atau mula menambah entri ke ensiklopedia. Selamat menulis!"
     }
   },

@@ -8,13 +8,13 @@
   "genre.nonfiction": "Fíorú",
   "genre.fiction": "Finscéal",
   "genre.romance": "Rómáns",
-  "genre.satire": "Satire",
+  "genre.satire": "Aoir",
   "genre.tragedy": "Tragóid",
   "genre.crime": "Coire",
   "genre.historical": "Finscéal Stairiúil",
-  "genre.horror": "Horror",
+  "genre.horror": "Uafás",
   "genre.mystery": "Mistéir",
-  "genre.thriller": "Thriller",
+  "genre.thriller": "Scéinséir",
   "genre.western": "An Iarthar",
   "genre.memoir": "Cuimhní Cinn",
   "genre.biography": "Beathaisnéis",
@@ -55,5 +55,5 @@
   "genre.political.description": "Doiciméid a dhíríonn ar chúrsaí polaitiúla, cúrsaí sochaí nó mar shampla fógraí ealaíneacha.",
   "genre.history.description": "Doiciméid stairiúla agus ábhair litríochta eile a bhfuil tábhacht stairiúil orthu nó a chuireann síos ar eachtraí stairiúla.",
   "genre.isekai.description": "Is faisin speisialta de leabhair solúbtha, manga, agus anime ón tSeapáin é seo a bhíonn bunaithe ar charachtar a chuirtear nó a athbheochan i domhan difriúil nó i ndomhan eile. Caithfidh an príomhcharachtar aistriú agus dul i ngleic le cultúir agus timpeallachtaí uathúla an domhain nua, ag fáil cumais nua agus ag teacht ar chomrádaithe agus namhaidí nua ar feadh an bhealaigh. Is féidir go ndéanfaidh na scéalta seo oscailt agus intleachtúil ar théamaí eachtraíochta clasaiceacha, agus is féidir iad a bheith idir scéalta gáireacha agus dorcha agus intinneach i gcónaí.",
-  "genres.meta.description": "Explore stories across all genres on Literary Universe. Find your next favorite story in fantasy, sci-fi, romance, mystery, and more."
+  "genres.meta.description": "Taiscéal scéalta i ngach seánra ar Literary Universe. Aimsigh do chéad scéal is fearr leat eile i bhfantaisíocht, i bhficsean eolaíochta, i rómánsaíocht, i rúndiamhair agus tuilleadh."
 }

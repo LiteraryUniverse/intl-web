@@ -16,7 +16,7 @@
   "events.details.type": "Jenis acara",
   "events.type.inPerson": "Secara langsung",
   "events.type.virtual": "Virtual",
-  "events.type.hybrid": "Hybrid",
+  "events.type.hybrid": "Hibrida",
   "events.join.startsIn": "Acara dimulai {startsAt}",
   "events.join.virtual": "Gabung acara",
   "events.selection.origin": "Asal acara",

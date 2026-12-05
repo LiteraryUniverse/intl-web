@@ -30,10 +30,10 @@
   "universe.storiesCount": "Bendras istorijų skaičius visatoje",
   "universe.createdAt": "Sukurta: {date}",
   "universe.authors.none": "Informacijos apie autorius nėra.",
-  "universe.blog.title": "{universe} - News & Updates",
+  "universe.blog.title": "{universe} – naujienos ir atnaujinimai",
   "universe.fanarts.allowComments": "Leisti komentarus",
-  "universe.createdby": "Created by",
+  "universe.createdby": "Sukūrė",
   "universe.fanArt.picture": "Gerbėjų kūrinio paveikslėlis",
-  "universe.stories": "Stories",
+  "universe.stories": "Istorijos",
   "universe.stories.otherLanguages": "Kitomis kalbomis"
 }

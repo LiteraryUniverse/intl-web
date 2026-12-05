@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Снять блокировку",
   "feedback.resolution.active": "Активные жалобы",
   "feedback.resolution.resolved": "Рассмотренные жалобы",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Показать",
   "feedback.resolution.staffResolution": "Решение сотрудников",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Модерация",
   "feedback.resolution.restricted": "Ваша учётная запись ограничена",
   "feedback.resolution.restrictedHint": "Здесь вы можете прочитать решения модерации и запросить пересмотр.",
   "feedback.report.reference": "Номер обращения: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Срок хранения проверен",
   "feedback.history.copyrightHandling": "Обработка по авторскому праву зафиксирована",
   "feedback.history.note": "Заметка сотрудника",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Записано"
 }

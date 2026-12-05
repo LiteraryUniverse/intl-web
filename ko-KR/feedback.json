@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "차단 해제",
   "feedback.resolution.active": "진행 중인 신고",
   "feedback.resolution.resolved": "해결된 신고",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "표시",
   "feedback.resolution.staffResolution": "운영진 결정",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "검토",
   "feedback.resolution.restricted": "회원님의 계정이 제한되었습니다",
   "feedback.resolution.restrictedHint": "여기에서 모더레이션 결정을 읽고 재검토를 요청할 수 있습니다.",
   "feedback.report.reference": "사건 참조 번호: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "보존 검토됨",
   "feedback.history.copyrightHandling": "저작권 처리 기록됨",
   "feedback.history.note": "운영진 메모",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "접수됨"
 }

@@ -5,7 +5,7 @@
   "form.validator.minNumber": "ต้องมากกว่า {min, number}",
   "form.validator.maxNumber": "ต้องน้อยกว่า {max, number}",
   "form.validator.maxLength": "ต้องน้อยกว่า {max, number} {what, select,\n    characters {อักขระ}\n    tags {แท็ก}\n    genres {แนวเรื่อง}\n    numbers {ตัวเลข}\n    other {}\n  }",
-  "form.validator.minLength": "Must be at least {min, number} {what, select,\n    characters {characters}\n    tags {tags}\n    genres {genres}\n    genre {genre}\n    numbers {numbers}\n    other {}\n  }",
+  "form.validator.minLength": "ต้องมีอย่างน้อย {min, number} {what, select,\n    characters {ตัวอักษร}\n    tags {แท็ก}\n    genres {ประเภท}\n    genre {ประเภท}\n    numbers {ตัวเลข}\n    other {}\n  }",
   "form.validator.email": "ต้องเป็นอีเมลที่ถูกต้อง",
   "form.validator.url": "ต้องเป็น URL ที่ถูกต้อง",
   "form.validator.slug": "ต้องเป็นส่วนของ URL ที่ถูกต้อง",

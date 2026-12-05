@@ -88,7 +88,7 @@
   "forums.post.edit": "Editar respuesta",
   "forums.post.delete": "Eliminar respuesta",
   "forums.post.deleteConfirm": "¿Eliminar esta respuesta? Dejará de aparecer en esta conversación.",
-  "forums.post.editedAt": "Edited {at, date, medium}",
+  "forums.post.editedAt": "Editado el {at, date, medium}",
   "forums.post.deleted": "Esta respuesta ha sido eliminada.",
   "forums.post.hidden": "Esta respuesta ha sido ocultada por la moderación.",
   "forums.category.threads": "{count, plural, one {# conversación} other {# conversaciones}}",

@@ -88,7 +88,7 @@
   "forums.post.edit": "ערוך תגובה",
   "forums.post.delete": "מחק תגובה",
   "forums.post.deleteConfirm": "למחוק את התגובה הזו? היא לא תופיע עוד בדיון זה.",
-  "forums.post.editedAt": "Edited {at, date, medium}",
+  "forums.post.editedAt": "נערך {at, date, medium}",
   "forums.post.deleted": "תגובה זו נמחקה.",
   "forums.post.hidden": "תגובה זו הוסתרה על ידי הפיקוח.",
   "forums.category.threads": "{count, plural, one {דיון אחד} two {שני דיונים} other {# דיונים}}",

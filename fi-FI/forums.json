@@ -88,7 +88,7 @@
   "forums.post.edit": "Muokkaa vastausta",
   "forums.post.delete": "Poista vastaus",
   "forums.post.deleteConfirm": "Poistetaanko tämä vastaus? Se ei enää näy tässä keskustelussa.",
-  "forums.post.editedAt": "Edited {at, date, medium}",
+  "forums.post.editedAt": "Muokattu {at, date, medium}",
   "forums.post.deleted": "Tämä vastaus poistettiin.",
   "forums.post.hidden": "Moderointi on piilottanut tämän vastauksen.",
   "forums.category.threads": "{count, plural, one {# keskustelu} other {# keskustelua}}",

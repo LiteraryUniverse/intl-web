@@ -19,9 +19,9 @@
   "personalNotes.type.encEntry": "அரசப் பட்டியம்",
   "personalNotes.type.revTextBlock": "மீள்பதிவு எழுத்தடுக்கும் துறை பகுதி",
   "personalNotes.recentSearches": "சமீபத்திய தேடுகள்:",
-  "personalNotes.myNotes": "My Personal Notes",
-  "personalNotes.hasNotes": "Has Personal Notes",
-  "personalNotes.recentSearched": "Recent Searches:",
-  "personalNotes.search.noFound": "No items found",
-  "personalNotes.type": "Type"
+  "personalNotes.myNotes": "என் தனிப்பட்ட குறிப்புகள்",
+  "personalNotes.hasNotes": "தனிப்பட்ட குறிப்புகள் உள்ளன",
+  "personalNotes.recentSearched": "சமீபத்திய தேடல்கள்:",
+  "personalNotes.search.noFound": "உருப்படிகள் எதுவும் இல்லை",
+  "personalNotes.type": "வகை"
 }

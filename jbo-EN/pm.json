@@ -10,9 +10,9 @@
   "pm.to": "lo te du'u",
   "pm.with": "cusku zo'u",
   "pm.send": "benji",
-  "pm.conversations.unreadCount": "You have {count, plural,\n    zero {no unread conversations}\n    one {one unread conversation}\n    other {# unread conversations}\n  }.",
+  "pm.conversations.unreadCount": ".i do ponse {count, plural,\n    zero {no na se tcidu casnu}\n    one {pa na se tcidu casnu}\n    other {# na se tcidu casnu}\n  }",
   "pm.form.minimumParticipants": "do djica lo nu pilno",
-  "pm.form.maxParticipants": "You can have maximum of {maxPeople, plural,\n    one {one person}\n    other {# people}\n  } in a conversation.",
+  "pm.form.maxParticipants": ".i lo casnu ka'e vasru ca'u {maxPeople, plural,\n    one {pa prenu}\n    other {# prenu}\n  }",
   "pm.new.aria": "cmalu cusku",
   "pm.new.buttonTitle": "cfari lo nu cusku"
 }

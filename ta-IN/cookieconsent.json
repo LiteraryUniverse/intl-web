@@ -1,32 +1,32 @@
 {
   "consentModal": {
-    "title": "Hello traveller, it's cookie time! 🍪",
+    "title": "வணக்கம் பயணியே, இது குக்கீ நேரம்! 🍪",
     "description": "Literary Universe இயங்குவதற்குத் தேவையான குக்கீகளைப் பயன்படுத்துகிறோம். பகுப்பாய்வையும் உட்பொதிக்கப்பட்ட சமூகப் பொத்தான்களையும் நீங்கள் அனுமதிக்கலாம். எந்த விருப்ப வசதிகளைப் பயன்படுத்த விரும்புகிறீர்கள் என்பதைத் தேர்ந்தெடுக்கவும்.",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "showPreferencesBtn": "Manage preferences 🔧",
-    "footer": "<a href=\"/privacy\">Privacy Policy</a>\n<a href=\"/tos\">Terms and conditions</a>"
+    "acceptAllBtn": "அனைத்தையும் ஏற்கவும் 🙏",
+    "acceptNecessaryBtn": "அனைத்தையும் நிராகரிக்கவும் 🙅",
+    "showPreferencesBtn": "விருப்பங்களை நிர்வகிக்கவும் 🔧",
+    "footer": "<a href=\"/privacy\">தனியுரிமைக் கொள்கை</a>\n<a href=\"/tos\">விதிமுறைகளும் நிபந்தனைகளும்</a>"
   },
   "preferencesModal": {
-    "title": "Consent Preferences Center",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "savePreferencesBtn": "Save preferences 💾",
-    "closeIconLabel": "Close modal",
-    "serviceCounterLabel": "Service|Services",
+    "title": "ஒப்புதல் விருப்ப மையம்",
+    "acceptAllBtn": "அனைத்தையும் ஏற்கவும் 🙏",
+    "acceptNecessaryBtn": "அனைத்தையும் நிராகரிக்கவும் 🙅",
+    "savePreferencesBtn": "விருப்பங்களைச் சேமிக்கவும் 💾",
+    "closeIconLabel": "சாளரத்தை மூடு",
+    "serviceCounterLabel": "சேவை|சேவைகள்",
     "sections": [
       {
-        "title": "Cookie Usage 🍪",
+        "title": "குக்கீ பயன்பாடு 🍪",
         "description": "தேவையான குக்கீகள் உங்கள் கணக்கும் கட்டணச் செயல்பாடுகளும் இயங்க உதவுகின்றன. பகுப்பாய்வும் உட்பொதிக்கப்பட்ட சமூகப் பொத்தான்களும் கட்டாயமல்ல. இந்தத் தேர்வுகளை இங்கே எப்போது வேண்டுமானாலும் மாற்றலாம்."
       },
       {
-        "title": "Strictly Necessary Cookies <span class=\"pm__badge\">Always Enabled</span>",
-        "description": "These cookies are from our hosting and payment provider that ensure that the application works correctly and you can connect.",
+        "title": "கட்டாயமாகத் தேவையான குக்கீகள் <span class=\"pm__badge\">எப்போதும் இயக்கத்தில்</span>",
+        "description": "இந்தக் குக்கீகள் எங்கள் ஹோஸ்டிங் மற்றும் கட்டண வழங்குநரிடமிருந்து வருகின்றன; பயன்பாடு சரியாக இயங்குவதையும் நீங்கள் இணைய முடிவதையும் இவை உறுதிசெய்கின்றன.",
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
-        "description": "We utilize various analytics services to get information about how you use our website and improve our advertising efforts.\n<ul>\n<li>Analytics (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Measures site usage, performance, and errors to improve Literary Universe. No cookies are set for analytics, but limited technical data and identifiers may be processed. Consent required.</li>\n<li>Retargeting (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Helps us assess campaigns and show relevant promotions about Literary Universe on other websites. No cookies are set on our site for this, but similar technologies or identifiers may be used. Consent required.</li>\n</ul>",
+        "title": "பகுப்பாய்வு 📊",
+        "description": "நீங்கள் எங்கள் இணையதளத்தை எவ்வாறு பயன்படுத்துகிறீர்கள் என்பது பற்றிய தகவலைப் பெறவும் எங்கள் விளம்பர முயற்சிகளை மேம்படுத்தவும் பல்வேறு பகுப்பாய்வுச் சேவைகளைப் பயன்படுத்துகிறோம்.\n<ul>\n<li>பகுப்பாய்வு (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Literary Universe-ஐ மேம்படுத்த தளப் பயன்பாடு, செயல்திறன், பிழைகளை அளவிடுகிறது. பகுப்பாய்வுக்காக எந்தக் குக்கீயும் அமைக்கப்படுவதில்லை, ஆனால் வரையறுக்கப்பட்ட தொழில்நுட்பத் தரவும் அடையாளங்காட்டிகளும் செயலாக்கப்படலாம். ஒப்புதல் தேவை.</li>\n<li>மறு இலக்கிடல் (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): பிரச்சாரங்களை மதிப்பிடவும் பிற இணையதளங்களில் Literary Universe பற்றிய பொருத்தமான விளம்பரங்களைக் காட்டவும் உதவுகிறது. இதற்காக எங்கள் தளத்தில் எந்தக் குக்கீயும் அமைக்கப்படுவதில்லை, ஆனால் இதே போன்ற தொழில்நுட்பங்கள் அல்லது அடையாளங்காட்டிகள் பயன்படுத்தப்படலாம். ஒப்புதல் தேவை.</li>\n</ul>",
         "linkedCategory": "analytics"
       },
       {
@@ -36,7 +36,7 @@
       },
       {
         "title": "மேலும் தகவல்",
-        "description": "For more information on our privacy policy, tracking services (including individual settings) and related information see our <a class=\"cc__link\" href=\"/privacy\">privacy policy page</a>."
+        "description": "எங்கள் தனியுரிமைக் கொள்கை, கண்காணிப்புச் சேவைகள் (தனிப்பட்ட அமைப்புகள் உட்பட) மற்றும் தொடர்புடைய தகவல்களுக்கு எங்கள் <a class=\"cc__link\" href=\"/privacy\">தனியுரிமைக் கொள்கைப் பக்கத்தைப்</a> பார்க்கவும்."
       }
     ]
   }

@@ -1,7 +1,7 @@
 {
   "roadmap.meta.description": "Kế hoạch phát triển Vũ trụ Văn học.",
   "roadmap.ariaTimeOptions": "Các lựa chọn cho các mục tiêu trong lộ trình dựa trên trạng thái của chúng.",
-  "roadmap.state.backlog": "Backlog",
+  "roadmap.state.backlog": "Tồn đọng",
   "roadmap.state.inprogress": "Đang tiến hành",
   "roadmap.state.preview": "Xem trước",
   "roadmap.state.beta": "Beta",
@@ -14,7 +14,7 @@
   "roadmap.eta.q2.long": "Quý 2",
   "roadmap.eta.q3.long": "Quý 3",
   "roadmap.eta.q4.long": "Quý 4",
-  "roadmap.backlog": "Backlog",
+  "roadmap.backlog": "Tồn đọng",
   "roadmap.history": "Lịch sử phát triển",
   "roadmap.item.inBacklog": "Chúng tôi đang kế hoạch phát triển tính năng này trong tương lai.",
   "roadmap.item.inProgress": "Việc phát triển tính năng đã bắt đầu {startedAt, date}.",

@@ -48,7 +48,7 @@
   "feedback.report.copyrightNotice": "Pange tähele, et selle vormi kasutamiseks peate olema teose õigusjärgne omanik. Kui te ei ole omanik, teavitage sellest omanikku või kasutage teisest kategooriast. Me võtame autoriõiguste rikkumisi äärmiselt tõsiselt ning sama kehtib ka selle vormi ebaõige ja kuritarvitusliku kasutamise kohta.",
   "feedback.report.copyrightInternalProperty": "Olen avaldanud selle töö Literary Universe'is",
   "feedback.reportType.spam": "Spämm või kalastamiskatse",
-  "feedback.reportType.soliciting": "Soliciting",
+  "feedback.reportType.soliciting": "Pealetükkiv pakkumine",
   "feedback.reportType.aiUnmarked": "Märgistamata tehisintellekti loodud sisu",
   "feedback.reportType.other": "Muu",
   "feedback.report.copyrightType.propertySelectLabel": "Milline {type, select,\n    universe {universum}\n    story {lugu}\n    comic {Koomiks}\n    other {lugu}\n  } on rikutud?",
@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Tühista blokeering",
   "feedback.resolution.active": "Aktiivsed kaebused",
   "feedback.resolution.resolved": "Lahendatud kaebused",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Näita",
   "feedback.resolution.staffResolution": "Töötajate otsus",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Modereerimine",
   "feedback.resolution.restricted": "Teie konto on piiratud",
   "feedback.resolution.restrictedHint": "Siin saate lugeda modereerimisotsuseid ja taotleda läbivaatamist.",
   "feedback.report.reference": "Juhtumi viitenumber: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Säilitamine üle vaadatud",
   "feedback.history.copyrightHandling": "Autoriõiguse käsitlemine salvestatud",
   "feedback.history.note": "Töötaja märkus",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Registreeritud"
 }

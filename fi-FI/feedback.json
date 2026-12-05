@@ -48,7 +48,7 @@
   "feedback.report.copyrightNotice": "Huomaa, että sinun on oltava teoksen laillinen omistaja voidaksesi käyttää tätä lomaketta. Jos et ole teoksen omistaja, ilmoita siitä omistajalle tai ilmoita siitä meille muussa kategoriassa. Suhtaudumme tekijänoikeusrikkomuksiin erittäin vakavasti, ja sama pätee myös tämän lomakkeen epäasialliseen ja väärinkäytölliseen käyttöön.",
   "feedback.report.copyrightInternalProperty": "Olen julkaissut tämän teoksen Literary Universe -lehdessä.",
   "feedback.reportType.spam": "Roskaposti tai phishing",
-  "feedback.reportType.soliciting": "Soliciting",
+  "feedback.reportType.soliciting": "Houkuttelu",
   "feedback.reportType.aiUnmarked": "Merkitsemätön tekoälyn luoma sisältö",
   "feedback.reportType.other": "Muut",
   "feedback.report.copyrightType.propertySelectLabel": "Minkä {type, select,\n    universe {universumin}\n    story {tarinaa}\n    comic {Sarjakuva}\n    other {tarinaa}\n  } loukataan?",
@@ -63,7 +63,7 @@
   "feedback.resolution.desc": "Ilmoitettujen rikkomusten hallinnointi ja ratkaiseminen",
   "feedback.reportType.aiGenerated": "Tekoälyn luoma sisältö",
   "feedback.resolution.aiGeneration": "Tekoälyn sukupolven tila",
-  "feedback.resolution.aiGenerated": "AI Generated",
+  "feedback.resolution.aiGenerated": "Tekoälyn luoma",
   "feedback.resolution.notAiGenerated": "Ei tekoälyn tuottama",
   "feedback.center.noReports": "Kaikki selvää! Rikkomuksia ei ole raportoitu.",
   "feedback.reportType.unknown": "Tuntematon",
@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Poista esto",
   "feedback.resolution.active": "Avoimet raportit",
   "feedback.resolution.resolved": "Ratkaistut raportit",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Näytä",
   "feedback.resolution.staffResolution": "Henkilökunnan ratkaisu",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Moderointi",
   "feedback.resolution.restricted": "Tiliäsi on rajoitettu",
   "feedback.resolution.restrictedHint": "Voit lukea moderointipäätökset ja pyytää uudelleenkäsittelyä täällä.",
   "feedback.report.reference": "Tapauksen viite: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Säilytys tarkistettu",
   "feedback.history.copyrightHandling": "Tekijänoikeuskäsittely kirjattu",
   "feedback.history.note": "Henkilökunnan muistiinpano",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Kirjattu"
 }

@@ -20,7 +20,7 @@
   "organizationLibrary.tier.creatorPool": "クリエイタープールの割合",
   "organizationLibrary.tier.allocation": "配分基準",
   "organizationLibrary.tier.savePolicy": "ライブラリポリシーを保存",
-  "organizationLibrary.paymentDescriptor": "LU Library",
+  "organizationLibrary.paymentDescriptor": "LUライブラリー",
   "organizationLibrary.payoutReady": "支払い受取先は設定済みです",
   "organizationLibrary.payoutRequired": "支払い設定が必要です",
   "organizationLibrary.activeTiers": "{count, plural, other {# 件のアクティブなティア}}",

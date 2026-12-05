@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Kitiltás feloldása",
   "feedback.resolution.active": "Aktív jelentések",
   "feedback.resolution.resolved": "Lezárt jelentések",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Megjelenítés",
   "feedback.resolution.staffResolution": "A munkatársak döntése",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Moderálás",
   "feedback.resolution.restricted": "A fiókod korlátozva van",
   "feedback.resolution.restrictedHint": "Itt elolvashatod a moderálási döntéseket, és felülvizsgálatot kérhetsz.",
   "feedback.report.reference": "Ügyszám: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Megőrzés felülvizsgálva",
   "feedback.history.copyrightHandling": "Szerzői jogi ügyintézés rögzítve",
   "feedback.history.note": "Munkatársi megjegyzés",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Rögzítve"
 }

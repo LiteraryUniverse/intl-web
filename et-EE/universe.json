@@ -30,10 +30,10 @@
   "universe.storiesCount": "Lugude koguarv universumis",
   "universe.createdAt": "Loodud: {date}",
   "universe.authors.none": "Andmed autorite kohta puuduvad.",
-  "universe.blog.title": "{universe} - News & Updates",
+  "universe.blog.title": "{universe} – uudised ja värskendused",
   "universe.fanarts.allowComments": "Luba kommentaarid",
-  "universe.createdby": "Created by",
+  "universe.createdby": "Looja",
   "universe.fanArt.picture": "Fännikunsti pilt",
-  "universe.stories": "Stories",
+  "universe.stories": "Lood",
   "universe.stories.otherLanguages": "Teistes keeltes"
 }

@@ -1,32 +1,32 @@
 {
   "consentModal": {
-    "title": "Hello traveller, it's cookie time! 🍪",
+    "title": "नमस्ते यात्री, कुकीको समय भयो! 🍪",
     "description": "Literary Universe सञ्चालनमा राख्न हामी आवश्यक कुकीहरू प्रयोग गर्छौँ। तपाईं विश्लेषण र पृष्ठमा समावेश गरिएका सामाजिक बटनहरूको अनुमति पनि दिन सक्नुहुन्छ। कुन वैकल्पिक सुविधाहरू प्रयोग गर्न चाहनुहुन्छ छान्नुहोस्।",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "showPreferencesBtn": "Manage preferences 🔧",
-    "footer": "<a href=\"/privacy\">Privacy Policy</a>\n<a href=\"/tos\">Terms and conditions</a>"
+    "acceptAllBtn": "सबै स्वीकार गर्नुहोस् 🙏",
+    "acceptNecessaryBtn": "सबै अस्वीकार गर्नुहोस् 🙅",
+    "showPreferencesBtn": "प्राथमिकताहरू व्यवस्थापन गर्नुहोस् 🔧",
+    "footer": "<a href=\"/privacy\">गोपनीयता नीति</a>\n<a href=\"/tos\">नियम र सर्तहरू</a>"
   },
   "preferencesModal": {
-    "title": "Consent Preferences Center",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "savePreferencesBtn": "Save preferences 💾",
-    "closeIconLabel": "Close modal",
-    "serviceCounterLabel": "Service|Services",
+    "title": "सहमति प्राथमिकता केन्द्र",
+    "acceptAllBtn": "सबै स्वीकार गर्नुहोस् 🙏",
+    "acceptNecessaryBtn": "सबै अस्वीकार गर्नुहोस् 🙅",
+    "savePreferencesBtn": "प्राथमिकताहरू सुरक्षित गर्नुहोस् 💾",
+    "closeIconLabel": "विन्डो बन्द गर्नुहोस्",
+    "serviceCounterLabel": "सेवा|सेवाहरू",
     "sections": [
       {
-        "title": "Cookie Usage 🍪",
+        "title": "कुकीको प्रयोग 🍪",
         "description": "आवश्यक कुकीहरूले तपाईंको खाता र भुक्तानी सञ्चालनमा राख्छन्। विश्लेषण र पृष्ठमा समावेश गरिएका सामाजिक बटनहरू वैकल्पिक हुन्। तपाईं यहाँ जुनसुकै बेला यी छनोटहरू परिवर्तन गर्न सक्नुहुन्छ।"
       },
       {
-        "title": "Strictly Necessary Cookies <span class=\"pm__badge\">Always Enabled</span>",
-        "description": "These cookies are from our hosting and payment provider that ensure that the application works correctly and you can connect.",
+        "title": "अत्यावश्यक कुकीहरू <span class=\"pm__badge\">सधैं सक्रिय</span>",
+        "description": "यी कुकीहरू हाम्रो होस्टिङ र भुक्तानी प्रदायकका हुन्, जसले एप्लिकेसन ठीकसँग चल्ने र तपाईं जडान हुन सक्ने सुनिश्चित गर्छन्।",
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
-        "description": "We utilize various analytics services to get information about how you use our website and improve our advertising efforts.\n<ul>\n<li>Analytics (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Measures site usage, performance, and errors to improve Literary Universe. No cookies are set for analytics, but limited technical data and identifiers may be processed. Consent required.</li>\n<li>Retargeting (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Helps us assess campaigns and show relevant promotions about Literary Universe on other websites. No cookies are set on our site for this, but similar technologies or identifiers may be used. Consent required.</li>\n</ul>",
+        "title": "विश्लेषण 📊",
+        "description": "तपाईं हाम्रो वेबसाइट कसरी प्रयोग गर्नुहुन्छ भन्ने जानकारी पाउन र हाम्रा विज्ञापन प्रयासहरू सुधार गर्न हामी विभिन्न विश्लेषण सेवाहरू प्रयोग गर्छौं।\n<ul>\n<li>विश्लेषण (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Literary Universe सुधार गर्न साइटको प्रयोग, कार्यसम्पादन र त्रुटिहरू मापन गर्छ। विश्लेषणका लागि कुनै कुकी सेट गरिँदैन, तर सीमित प्राविधिक डेटा र पहिचानकर्ताहरू प्रशोधन हुन सक्छन्। सहमति आवश्यक।</li>\n<li>रिटार्गेटिङ (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): अभियानहरूको मूल्याङ्कन गर्न र अन्य वेबसाइटहरूमा Literary Universe सम्बन्धी सान्दर्भिक प्रचार देखाउन हामीलाई मद्दत गर्छ। यसका लागि हाम्रो साइटमा कुनै कुकी सेट गरिँदैन, तर यस्तै प्रविधि वा पहिचानकर्ताहरू प्रयोग हुन सक्छन्। सहमति आवश्यक।</li>\n</ul>",
         "linkedCategory": "analytics"
       },
       {
@@ -36,7 +36,7 @@
       },
       {
         "title": "थप जानकारी",
-        "description": "For more information on our privacy policy, tracking services (including individual settings) and related information see our <a class=\"cc__link\" href=\"/privacy\">privacy policy page</a>."
+        "description": "हाम्रो गोपनीयता नीति, ट्र्याकिङ सेवाहरू (व्यक्तिगत सेटिङहरू सहित) र सम्बन्धित जानकारीका लागि हाम्रो <a class=\"cc__link\" href=\"/privacy\">गोपनीयता नीति पृष्ठ</a> हेर्नुहोस्।"
       }
     ]
   }

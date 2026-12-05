@@ -1,32 +1,32 @@
 {
   "consentModal": {
-    "title": "Hello traveller, it's cookie time! 🍪",
+    "title": "coi litru .i ca cmalu titnanba temci 🍪",
     "description": "mi'a pilno lo sarcu kibro vreji lo nu la'o gy. Literary Universe .gy. cu za'o ka'e se pilno .i do ka'e ji'a curmi lo nu lanli lo nu lo prenu cu pilno lo kibro stuzi kei kei .e lo nu lo jikca batke cu pagbu lo kibro papri .i ko cuxna lo na sarcu se pilno poi do djica lo nu pilno ke'a",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "showPreferencesBtn": "Manage preferences 🔧",
-    "footer": "<a href=\"/privacy\">Privacy Policy</a>\n<a href=\"/tos\">Terms and conditions</a>"
+    "acceptAllBtn": "te'a'a ro da 🙏",
+    "acceptNecessaryBtn": "toltupli ro da 🙅",
+    "showPreferencesBtn": "jitro lo se nelci 🔧",
+    "footer": "<a href=\"/privacy\">javni be lo ka sivni</a>\n<a href=\"/tos\">javni be lo nu pilno</a>"
   },
   "preferencesModal": {
-    "title": "Consent Preferences Center",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "savePreferencesBtn": "Save preferences 💾",
-    "closeIconLabel": "Close modal",
-    "serviceCounterLabel": "Service|Services",
+    "title": "jatna kumfa be lo nu curmi",
+    "acceptAllBtn": "te'a'a ro da 🙏",
+    "acceptNecessaryBtn": "toltupli ro da 🙅",
+    "savePreferencesBtn": "rejgau lo se nelci 💾",
+    "closeIconLabel": "ganlo le canko",
+    "serviceCounterLabel": "selfu|selfu",
     "sections": [
       {
-        "title": "Cookie Usage 🍪",
+        "title": "lo nu pilno lo cmalu titnanba 🍪",
         "description": "lo sarcu kibro vreji cu rinka lo nu do za'o ka'e pilno lo do jaspu gi'e pleji .i lo nu lanli lo nu lo prenu cu pilno lo kibro stuzi kei kei .e lo nu lo jikca batke cu pagbu lo kibro papri cu na sarcu .i do ka'e ro roi galfi lo te cuxna ne'i ti"
       },
       {
-        "title": "Strictly Necessary Cookies <span class=\"pm__badge\">Always Enabled</span>",
-        "description": "These cookies are from our hosting and payment provider that ensure that the application works correctly and you can connect.",
+        "title": "lo sarcu cmalu titnanba <span class=\"pm__badge\">roroi katci</span>",
+        "description": ".i le ti cmalu titnanba cu se dunda le ve zdani selfu .e le pleji selfu .i ri birti lo du'u le samtci cu drani gunka gi'e lo du'u do ka'e jorne",
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
-        "description": "We utilize various analytics services to get information about how you use our website and improve our advertising efforts.\n<ul>\n<li>Analytics (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Measures site usage, performance, and errors to improve Literary Universe. No cookies are set for analytics, but limited technical data and identifiers may be processed. Consent required.</li>\n<li>Retargeting (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Helps us assess campaigns and show relevant promotions about Literary Universe on other websites. No cookies are set on our site for this, but similar technologies or identifiers may be used. Consent required.</li>\n</ul>",
+        "title": "lo nu lanli 📊",
+        "description": ".i mi'a pilno lo so'i selfu be lo nu lanli lo nu djuno lo du'u do pilno le mi'a judri ma kau gi'e xagmygau le mi'a nu terzba\n<ul>\n<li>lo nu lanli (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): .i ri merli lo nu pilno .e lo ka sutra .e lo srera lo nu xagmygau la Literary Universe .i no cmalu titnanba cu se punji lo nu lanli .i ku'i lo jarco'e skami datni .e lo se judri ka'e se pilno .i lo nu do curmi cu sarcu</li>\n<li>lo nu rapli terzba (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): .i ri sidju mi'a lo nu pajni lo terzba gi'e jarco lo mapti terzba be la Literary Universe bu'u lo drata judri .i no cmalu titnanba cu se punji bu'u le mi'a judri fi'o ti .i ku'i lo simsa tutci .a lo se judri ka'e se pilno .i lo nu do curmi cu sarcu</li>\n</ul>",
         "linkedCategory": "analytics"
       },
       {
@@ -35,8 +35,8 @@
         "linkedCategory": "social"
       },
       {
-        "title": "More information",
-        "description": "For more information on our privacy policy, tracking services (including individual settings) and related information see our <a class=\"cc__link\" href=\"/privacy\">privacy policy page</a>."
+        "title": "lo zmadu datni",
+        "description": ".i lo nu djuno lo zmadu be le mi'a javni be lo ka sivni .e lo selfu be lo nu jundi (ji'a lo sevzi te cuxna) .e lo ckini datni kei ko catlu le mi'a <a class=\"cc__link\" href=\"/privacy\">papri be le javni be lo ka sivni</a>"
       }
     ]
   }

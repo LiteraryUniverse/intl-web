@@ -1,420 +1,420 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
-    "skip": "Skip Tour",
-    "close": "Close Tour",
-    "end": "End Tour",
-    "progress": "Step {current, number} of {total, number}",
-    "keyboardHint": "Use arrow keys to navigate, ESC to close",
-    "start": "Start Tour"
+    "next": "បន្ទាប់",
+    "previous": "មុន",
+    "skip": "រំលងការណែនាំ",
+    "close": "បិទការណែនាំ",
+    "end": "បញ្ចប់ការណែនាំ",
+    "progress": "ជំហានទី {current, number} នៃ {total, number}",
+    "keyboardHint": "ប្រើគ្រាប់ចុចព្រួញដើម្បីរុករក ចុច ESC ដើម្បីបិទ",
+    "start": "ចាប់ផ្តើមការណែនាំ"
   },
   "dashboard": {
-    "title": "Welcome to Your Dashboard",
+    "title": "សូមស្វាគមន៍មកកាន់ផ្ទាំងគ្រប់គ្រងរបស់អ្នក",
     "welcome": {
-      "title": "Welcome to Literary Universe",
-      "content": "Let's take a quick tour of your dashboard to help you get started with your writing journey."
+      "title": "សូមស្វាគមន៍មកកាន់ Literary Universe",
+      "content": "តោះមើលផ្ទាំងគ្រប់គ្រងរបស់អ្នកមួយភ្លែត ដើម្បីជួយអ្នកចាប់ផ្តើមដំណើរសរសេររបស់អ្នក។"
     },
     "topMenu": {
-      "title": "Main Navigation",
-      "content": "This is your main navigation menu. Let's go through each item."
+      "title": "ការរុករកមេ",
+      "content": "នេះគឺជាម៉ឺនុយរុករកមេរបស់អ្នក។ តោះមើលធាតុនីមួយៗ។"
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
-        "content": "Your personal homepage with activity updates, and access to your workshop, library, and social features."
+        "title": "ផ្ទាំងគ្រប់គ្រង",
+        "content": "ទំព័រដើមផ្ទាល់ខ្លួនរបស់អ្នក ដែលមានព័ត៌មានថ្មីៗអំពីសកម្មភាព និងផ្លូវចូលទៅកាន់សិក្ខាសាលា បណ្ណាល័យ និងមុខងារសង្គម។"
       },
       "discovery": {
-        "title": "Discovery",
-        "content": "Explore stories and universes created by other users. Read behind the scenes and in-depth blog posts from the authors. Find your next favorite read!"
+        "title": "រកមើល",
+        "content": "រុករករឿង និងពិភពលោកដែលបង្កើតដោយអ្នកប្រើផ្សេងទៀត។ អានរឿងនៅពីក្រោយឆាក និងអត្ថបទប្លុកស៊ីជម្រៅពីអ្នកនិពន្ធ។ ស្វែងរកសៀវភៅដែលអ្នកនឹងចូលចិត្តបន្ទាប់!"
       },
       "social": {
-        "title": "Social",
-        "content": "Shared joy is 10x the joy! Find groups of like minded people, join our Discord and discover who else is on Literary Universe!"
+        "title": "សង្គម",
+        "content": "សេចក្តីរីករាយដែលចែករំលែក គឺរីករាយ ១០ ដង! ស្វែងរកក្រុមមនុស្សដែលមានគំនិតដូចគ្នា ចូលរួម Discord របស់យើង ហើយស្វែងយល់ថាមាននរណាទៀតនៅលើ Literary Universe!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
-        "content": "Scratchpad is your personal notebook that is always available for you to jot down ideas, notes, and thoughts."
+        "title": "ក្រដាសព្រាង",
+        "content": "ក្រដាសព្រាងគឺជាសៀវភៅកត់ត្រាផ្ទាល់ខ្លួនរបស់អ្នក ដែលតែងតែរួចរាល់សម្រាប់កត់គំនិត កំណត់ចំណាំ និងការគិតរបស់អ្នក។"
       },
       "notifications": {
-        "title": "Notifications",
-        "content": "Stay updated with comments, follows, and other community interactions."
+        "title": "ការជូនដំណឹង",
+        "content": "ទទួលបានព័ត៌មានថ្មីៗអំពីមតិយោបល់ ការតាមដាន និងអន្តរកម្មផ្សេងទៀតក្នុងសហគមន៍។"
       },
       "messages": {
-        "title": "Messages",
-        "content": "Communicate with other writers, beta readers, and collaborate on projects."
+        "title": "សារ",
+        "content": "ទំនាក់ទំនងជាមួយអ្នកនិពន្ធ និងអ្នកអានសាកល្បងផ្សេងទៀត ហើយសហការលើគម្រោង។"
       },
       "profile": {
-        "title": "Profile",
-        "content": "Manage your personal information, preferences, and account settings."
+        "title": "ប្រវត្តិរូប",
+        "content": "គ្រប់គ្រងព័ត៌មានផ្ទាល់ខ្លួន ចំណូលចិត្ត និងការកំណត់គណនីរបស់អ្នក។"
       },
       "workshop": {
-        "title": "Workshop",
-        "content": "Your creative space for writing, editing, and managing your stories and universes."
+        "title": "សិក្ខាសាលា",
+        "content": "កន្លែងច្នៃប្រឌិតរបស់អ្នកសម្រាប់សរសេរ កែសម្រួល និងគ្រប់គ្រងរឿង និងពិភពលោករបស់អ្នក។"
       },
       "library": {
-        "title": "Your Library",
-        "content": "Access all your saved stories, reading lists, and downloaded content in one place."
+        "title": "បណ្ណាល័យរបស់អ្នក",
+        "content": "ចូលប្រើរឿងដែលបានរក្សាទុក បញ្ជីអាន និងមាតិកាដែលបានទាញយកទាំងអស់នៅកន្លែងតែមួយ។"
       }
     },
     "leftMenu": {
-      "title": "Quick Access Menu",
-      "content": "This sidebar provides quick access to important features and tools."
+      "title": "ម៉ឺនុយចូលប្រើរហ័ស",
+      "content": "របារចំហៀងនេះផ្តល់ផ្លូវចូលរហ័សទៅកាន់មុខងារ និងឧបករណ៍សំខាន់ៗ។"
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
-      "content": "As a writer, your Workshop is where the magic happens! Start a new story, continue writing an existing one, or build out your universe. Your readers are waiting!"
+      "title": "រួចរាល់ដើម្បីបង្កើតហើយឬនៅ?",
+      "content": "ក្នុងនាមជាអ្នកនិពន្ធ សិក្ខាសាលារបស់អ្នកគឺជាកន្លែងដែលវេទមន្តកើតឡើង! ចាប់ផ្តើមរឿងថ្មី បន្តសរសេររឿងដែលមានស្រាប់ ឬកសាងពិភពលោករបស់អ្នក។ អ្នកអានរបស់អ្នកកំពុងរង់ចាំ!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
-      "content": "As a reader, Discovery is your gateway to amazing stories! Explore new genres, follow your favorite authors, and build your reading lists. Happy reading!"
+      "title": "រួចរាល់ដើម្បីរុករកហើយឬនៅ?",
+      "content": "ក្នុងនាមជាអ្នកអាន រកមើលគឺជាច្រកចូលទៅកាន់រឿងដ៏អស្ចារ្យ! រុករកប្រភេទថ្មីៗ តាមដានអ្នកនិពន្ធដែលអ្នកចូលចិត្ត និងបង្កើតបញ្ជីអានរបស់អ្នក។ រីករាយនឹងការអាន!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
-    "takeTour": "New here? Take a quick tour of your dashboard!"
+    "writerActionButton": "ទៅកាន់សិក្ខាសាលា",
+    "readerActionButton": "ទៅកាន់រកមើល",
+    "takeTour": "ទើបមកដល់ថ្មីមែនទេ? មើលការណែនាំខ្លីអំពីផ្ទាំងគ្រប់គ្រងរបស់អ្នក!"
   },
   "workshop": {
-    "title": "Welcome to Your Workshop",
+    "title": "សូមស្វាគមន៍មកកាន់សិក្ខាសាលារបស់អ្នក",
     "welcome": {
-      "title": "Welcome to Literary Universe Workshop",
-      "content": "Your Workshop is the heart of your creative journey on Literary Universe. Here you can create, manage, and collaborate on your stories and universes."
+      "title": "សូមស្វាគមន៍មកកាន់សិក្ខាសាលា Literary Universe",
+      "content": "សិក្ខាសាលារបស់អ្នកគឺជាបេះដូងនៃដំណើរច្នៃប្រឌិតរបស់អ្នកនៅលើ Literary Universe។ នៅទីនេះ អ្នកអាចបង្កើត គ្រប់គ្រង និងសហការលើរឿង និងពិភពលោករបស់អ្នក។"
     },
     "theWay": {
-      "title": "The Way of the Author",
-      "content": "Track your progress as a writer with The Way of the Author. This gamified system helps you level up by completing writing milestones and engaging with the community. Click here to learn more about how it works."
+      "title": "មាគ៌ារបស់អ្នកនិពន្ធ",
+      "content": "តាមដានវឌ្ឍនភាពរបស់អ្នកក្នុងនាមជាអ្នកនិពន្ធជាមួយមាគ៌ារបស់អ្នកនិពន្ធ។ ប្រព័ន្ធបែបហ្គេមនេះជួយអ្នកឡើងកម្រិត ដោយសម្រេចគោលដៅសរសេរ និងចូលរួមជាមួយសហគមន៍។ ចុចទីនេះដើម្បីស្វែងយល់បន្ថែមអំពីរបៀបដែលវាដំណើរការ។"
     },
     "startCreating": {
-      "title": "Start Something New",
-      "content": "Start creating asks what you want to make: a universe for stories that share a world, a story that stands on its own, fan fiction, or a comic. It walks you through the first decisions and leaves you with a draft. Nothing is published until you publish it."
+      "title": "ចាប់ផ្តើមអ្វីថ្មី",
+      "content": "ចាប់ផ្តើមបង្កើត សួរថាអ្នកចង់បង្កើតអ្វី៖ ពិភពលោកសម្រាប់រឿងដែលចែករំលែកពិភពតែមួយ រឿងដែលឈរដោយខ្លួនឯង រឿងអ្នកគាំទ្រ (fan fiction) ឬរឿងកំប្លែង។ វានាំអ្នកឆ្លងកាត់ការសម្រេចចិត្តដំបូងៗ ហើយទុកឱ្យអ្នកនូវសេចក្តីព្រាងមួយ។ គ្មានអ្វីត្រូវបានបោះពុម្ពផ្សាយទេ រហូតដល់អ្នកបោះពុម្ពវា។"
     },
     "projects": {
-      "title": "All Your Projects",
-      "content": "Every universe, story, comic and audiobook you own or work on is listed here. The buttons on the right switch between covers and a compact list. Invitations to collaborate, translate or beta read show up above the list as requests you can accept or decline."
+      "title": "គម្រោងទាំងអស់របស់អ្នក",
+      "content": "ពិភពលោក រឿង រឿងកំប្លែង និងសៀវភៅជាសំឡេងទាំងអស់ដែលអ្នកជាម្ចាស់ ឬកំពុងធ្វើការលើ ត្រូវបានរាយនៅទីនេះ។ ប៊ូតុងនៅខាងស្តាំប្តូររវាងក្រប និងបញ្ជីបង្រួម។ ការអញ្ជើញឱ្យសហការ បកប្រែ ឬអានសាកល្បង បង្ហាញនៅខាងលើបញ្ជីជាសំណើដែលអ្នកអាចទទួល ឬបដិសេធ។"
     },
     "filters": {
-      "title": "Find the Project You Need",
-      "content": "Access narrows the list to projects you own, projects you are on the team for, translations, or stories you review as a beta reader. Format and Status narrow it further, and Sort puts the most recently updated project first."
+      "title": "ស្វែងរកគម្រោងដែលអ្នកត្រូវការ",
+      "content": "សិទ្ធិចូលប្រើ បង្រួមបញ្ជីទៅគម្រោងដែលអ្នកជាម្ចាស់ គម្រោងដែលអ្នកនៅក្នុងក្រុម ការបកប្រែ ឬរឿងដែលអ្នកពិនិត្យជាអ្នកអានសាកល្បង។ ទម្រង់ និងស្ថានភាព បង្រួមវាបន្ថែមទៀត ហើយតម្រៀប ដាក់គម្រោងដែលបានធ្វើបច្ចុប្បន្នភាពថ្មីបំផុតនៅខាងមុខ។"
     },
     "theWayFinish": {
-      "title": "Continue Your Journey",
-      "content": "Remember to check back here to see your progress on The Way of the Author. Keep writing, collaborating, and engaging with the community to level up! Now, let's start writing!"
+      "title": "បន្តដំណើររបស់អ្នក",
+      "content": "កុំភ្លេចត្រឡប់មកទីនេះវិញ ដើម្បីមើលវឌ្ឍនភាពរបស់អ្នកលើមាគ៌ារបស់អ្នកនិពន្ធ។ បន្តសរសេរ សហការ និងចូលរួមជាមួយសហគមន៍ដើម្បីឡើងកម្រិត! ឥឡូវនេះ តោះចាប់ផ្តើមសរសេរ!"
     }
   },
   "library": {
-    "title": "Your Personal Library",
+    "title": "បណ្ណាល័យផ្ទាល់ខ្លួនរបស់អ្នក",
     "continueReading": {
-      "title": "Continue Reading",
-      "content": "Welcome to your personal library! Here you can see the stories and universes you've added to track your reading progress. The Continue Reading section shows your most recently accessed content so you can easily pick up where you left off."
+      "title": "បន្តអាន",
+      "content": "សូមស្វាគមន៍មកកាន់បណ្ណាល័យផ្ទាល់ខ្លួនរបស់អ្នក! នៅទីនេះ អ្នកអាចមើលរឿង និងពិភពលោកដែលអ្នកបានបន្ថែម ដើម្បីតាមដានវឌ្ឍនភាពនៃការអាន។ ផ្នែកបន្តអាន បង្ហាញមាតិកាដែលអ្នកបានបើកថ្មីៗបំផុត ដូច្នេះអ្នកអាចបន្តពីកន្លែងដែលអ្នកបានឈប់យ៉ាងងាយស្រួល។"
     },
     "all": {
-      "title": "Your Complete Library",
-      "content": "This tab shows everything in your library. The tabs beside it narrow it down to stories, purchases, audiobooks, manga and comics, or universes. Add a story or universe to your library to get updates and keep your place."
+      "title": "បណ្ណាល័យពេញលេញរបស់អ្នក",
+      "content": "ផ្ទាំងនេះបង្ហាញអ្វីៗទាំងអស់នៅក្នុងបណ្ណាល័យរបស់អ្នក។ ផ្ទាំងនៅក្បែរវាបង្រួមទៅរឿង ការទិញ សៀវភៅជាសំឡេង ម៉ាំងហ្គា និងរឿងកំប្លែង ឬពិភពលោក។ បន្ថែមរឿង ឬពិភពលោកទៅបណ្ណាល័យរបស់អ្នក ដើម្បីទទួលបានព័ត៌មានថ្មីៗ និងចងចាំកន្លែងដែលអ្នកអានដល់។"
     },
     "stories": {
-      "title": "Your Stories",
-      "content": "All the stories you've added to your library are organized here. Keep track of your reading progress, get notified about new chapters, and never lose your place in your favorite tales."
+      "title": "រឿងរបស់អ្នក",
+      "content": "រឿងទាំងអស់ដែលអ្នកបានបន្ថែមទៅបណ្ណាល័យត្រូវបានរៀបចំនៅទីនេះ។ តាមដានវឌ្ឍនភាពនៃការអាន ទទួលការជូនដំណឹងអំពីជំពូកថ្មី ហើយកុំបាត់កន្លែងដែលអ្នកអានដល់ក្នុងរឿងដែលអ្នកចូលចិត្ត។"
     },
     "universes": {
-      "title": "Your Universes",
-      "content": "Universes you've added to your library appear here. Stay updated on new stories within these universes, explore their encyclopedias, and engage with the community features."
+      "title": "ពិភពលោករបស់អ្នក",
+      "content": "ពិភពលោកដែលអ្នកបានបន្ថែមទៅបណ្ណាល័យបង្ហាញនៅទីនេះ។ ទទួលបានព័ត៌មានថ្មីៗអំពីរឿងថ្មីក្នុងពិភពលោកទាំងនេះ រុករកសព្វវចនាធិប្បាយរបស់វា និងចូលរួមមុខងារសហគមន៍។"
     },
     "readingLists": {
-      "title": "Reading Lists",
-      "content": "Create and manage your personal reading lists here. Organize stories by themes, series, or any criteria that makes sense to you. Share your lists with others or keep them private."
+      "title": "បញ្ជីអាន",
+      "content": "បង្កើត និងគ្រប់គ្រងបញ្ជីអានផ្ទាល់ខ្លួនរបស់អ្នកនៅទីនេះ។ រៀបចំរឿងតាមប្រធានបទ ស៊េរី ឬលក្ខណៈវិនិច្ឆ័យណាមួយដែលសមស្របសម្រាប់អ្នក។ ចែករំលែកបញ្ជីរបស់អ្នកជាមួយអ្នកដទៃ ឬរក្សាទុកជាឯកជន។"
     },
     "personalNotes": {
-      "title": "Personal Notes",
-      "content": "With a platform subscription, you can add personal notes to any story, universe, or encyclopedia entry. Keep track of your thoughts, theories, and insights as you read and explore Literary Universe."
+      "title": "កំណត់ចំណាំផ្ទាល់ខ្លួន",
+      "content": "ជាមួយការជាវវេទិកា អ្នកអាចបន្ថែមកំណត់ចំណាំផ្ទាល់ខ្លួនទៅរឿង ពិភពលោក ឬធាតុសព្វវចនាធិប្បាយណាមួយ។ កត់ត្រាគំនិត ទ្រឹស្តី និងការយល់ដឹងរបស់អ្នក ពេលអ្នកអាន និងរុករក Literary Universe។"
     },
     "getStarted": {
-      "title": "Ready to Build Your Library?",
-      "content": "Start adding stories and universes to your library from Discovery. Track your reading progress, create reading lists, and enhance your experience with personal notes. Your literary journey awaits!"
+      "title": "រួចរាល់ដើម្បីកសាងបណ្ណាល័យរបស់អ្នកហើយឬនៅ?",
+      "content": "ចាប់ផ្តើមបន្ថែមរឿង និងពិភពលោកទៅបណ្ណាល័យរបស់អ្នកពីរកមើល។ តាមដានវឌ្ឍនភាពនៃការអាន បង្កើតបញ្ជីអាន និងបង្កើនបទពិសោធន៍របស់អ្នកជាមួយកំណត់ចំណាំផ្ទាល់ខ្លួន។ ដំណើរអក្សរសិល្ប៍របស់អ្នកកំពុងរង់ចាំ!"
     }
   },
   "universe": {
-    "title": "Universe Workshop",
+    "title": "សិក្ខាសាលាពិភពលោក",
     "welcome": {
-      "title": "Welcome to Your Universe Workshop!",
-      "content": "Congratulations on creating your first universe! This is your command center for building and managing your literary world. Let's explore all the powerful tools available to bring your universe to life."
+      "title": "សូមស្វាគមន៍មកកាន់សិក្ខាសាលាពិភពលោករបស់អ្នក!",
+      "content": "សូមអបអរសាទរចំពោះការបង្កើតពិភពលោកដំបូងរបស់អ្នក! នេះគឺជាមជ្ឈមណ្ឌលបញ្ជារបស់អ្នកសម្រាប់កសាង និងគ្រប់គ្រងពិភពអក្សរសិល្ប៍របស់អ្នក។ តោះរុករកឧបករណ៍ដ៏មានឥទ្ធិពលទាំងអស់ដែលអាចប្រើបាន ដើម្បីធ្វើឱ្យពិភពលោករបស់អ្នកមានជីវិត។"
     },
     "stories": {
-      "title": "Manage Your Stories",
-      "content": "This is where you manage all the stories within your universe. Create new stories, edit existing ones, and organize your narrative across multiple interconnected tales. Each story can benefit from the shared universe encyclopedia and community features."
+      "title": "គ្រប់គ្រងរឿងរបស់អ្នក",
+      "content": "នេះជាកន្លែងដែលអ្នកគ្រប់គ្រងរឿងទាំងអស់ក្នុងពិភពលោករបស់អ្នក។ បង្កើតរឿងថ្មី កែសម្រួលរឿងដែលមានស្រាប់ និងរៀបចំការនិទានរបស់អ្នកឆ្លងកាត់រឿងជាច្រើនដែលភ្ជាប់គ្នា។ រឿងនីមួយៗអាចទទួលបានអត្ថប្រយោជន៍ពីសព្វវចនាធិប្បាយរួមរបស់ពិភពលោក និងមុខងារសហគមន៍។"
     },
     "encyclopedia": {
-      "title": "Build Your Encyclopedia",
-      "content": "Create and manage your universe's encyclopedia - the knowledge base that brings your world to life. Add characters, locations, lore, and other details that readers can explore. A rich encyclopedia makes your universe more immersive and helps readers understand the context of your stories."
+      "title": "កសាងសព្វវចនាធិប្បាយរបស់អ្នក",
+      "content": "បង្កើត និងគ្រប់គ្រងសព្វវចនាធិប្បាយនៃពិភពលោករបស់អ្នក - មូលដ្ឋានចំណេះដឹងដែលធ្វើឱ្យពិភពរបស់អ្នកមានជីវិត។ បន្ថែមតួអង្គ ទីកន្លែង រឿងព្រេង និងព័ត៌មានលម្អិតផ្សេងទៀតដែលអ្នកអានអាចរុករកបាន។ សព្វវចនាធិប្បាយដ៏សម្បូរបែបធ្វើឱ្យពិភពលោករបស់អ្នកទាក់ទាញជាងមុន និងជួយអ្នកអានឱ្យយល់ពីបរិបទនៃរឿងរបស់អ្នក។"
     },
     "page": {
-      "title": "Your Universe Page",
-      "content": "This is your universe's public page where visitors can learn about your world, read your stories, explore the encyclopedia, and engage with your community. Customize this page to showcase your universe and attract new readers."
+      "title": "ទំព័រពិភពលោករបស់អ្នក",
+      "content": "នេះគឺជាទំព័រសាធារណៈនៃពិភពលោករបស់អ្នក ដែលភ្ញៀវអាចស្វែងយល់អំពីពិភពរបស់អ្នក អានរឿងរបស់អ្នក រុករកសព្វវចនាធិប្បាយ និងចូលរួមជាមួយសហគមន៍របស់អ្នក។ ប្ដូរទំព័រនេះតាមបំណង ដើម្បីបង្ហាញពិភពលោករបស់អ្នក និងទាក់ទាញអ្នកអានថ្មី។"
     },
     "translations": {
-      "title": "Manage Translations",
-      "content": "Coordinate translations of your universe content into other languages. Manage translators, track progress, and ensure your stories reach a global audience. Translations help you connect with readers worldwide."
+      "title": "គ្រប់គ្រងការបកប្រែ",
+      "content": "សម្របសម្រួលការបកប្រែខ្លឹមសារសកលលោករបស់អ្នកទៅជាភាសាផ្សេងៗ។ គ្រប់គ្រងអ្នកបកប្រែ តាមដានវឌ្ឍនភាព និងធានាថារឿងរបស់អ្នកទៅដល់អ្នកអានទូទាំងពិភពលោក។ ការបកប្រែជួយអ្នកភ្ជាប់ទំនាក់ទំនងជាមួយអ្នកអាននៅជុំវិញពិភពលោក។"
     },
     "fanManager": {
-      "title": "Fan Manager",
-      "content": "Manage fan interactions and creations inspired by your universe. Track fan fiction, art, and other community content. Engage with your fans and build a thriving community around your world."
+      "title": "អ្នកគ្រប់គ្រងអ្នកគាំទ្រ",
+      "content": "គ្រប់គ្រងអន្តរកម្ម និងស្នាដៃរបស់អ្នកគាំទ្រដែលបានបំផុសគំនិតពីសកលលោករបស់អ្នក។ តាមដានរឿងនិពន្ធរបស់អ្នកគាំទ្រ សិល្បៈ និងខ្លឹមសារសហគមន៍ផ្សេងទៀត។ ចូលរួមជាមួយអ្នកគាំទ្ររបស់អ្នក ហើយកសាងសហគមន៍រស់រវើកមួយជុំវិញពិភពរបស់អ្នក។"
     },
     "statistics": {
-      "title": "Track Your Success",
-      "content": "Monitor your universe's performance with detailed analytics. See reader engagement, popular stories, encyclopedia views, and other metrics that help you understand what resonates with your audience."
+      "title": "តាមដានភាពជោគជ័យរបស់អ្នក",
+      "content": "តាមដានដំណើរការនៃសកលលោករបស់អ្នកជាមួយការវិភាគលម្អិត។ មើលការចូលរួមរបស់អ្នកអាន រឿងពេញនិយម ចំនួនមើលសព្វវចនាធិប្បាយ និងរង្វាស់ផ្សេងទៀតដែលជួយអ្នកយល់ពីអ្វីដែលអ្នកអានរបស់អ្នកចូលចិត្ត។"
     },
     "forum": {
-      "title": "Internal Planning Forum",
-      "content": "Your universe's internal forum for planning and coordination with collaborators and translators. Discuss story arcs, world-building details, and coordinate your creative efforts. This private space helps your team work together effectively."
+      "title": "វេទិកាផែនការផ្ទៃក្នុង",
+      "content": "វេទិកាផ្ទៃក្នុងនៃសកលលោករបស់អ្នក សម្រាប់ធ្វើផែនការ និងសម្របសម្រួលជាមួយសហការី និងអ្នកបកប្រែ។ ពិភាក្សាអំពីខ្សែរឿង ព័ត៌មានលម្អិតនៃការកសាងពិភព និងសម្របសម្រួលកិច្ចខិតខំប្រឹងប្រែងច្នៃប្រឌិតរបស់អ្នក។ កន្លែងឯកជននេះជួយក្រុមរបស់អ្នកធ្វើការជាមួយគ្នាប្រកបដោយប្រសិទ្ធភាព។"
     },
     "collaborators": {
-      "title": "Manage Collaborators",
-      "content": "Invite writers, artists, and other creators to collaborate on your universe. Assign roles and permissions, manage access levels, and build a team to help develop your world together."
+      "title": "គ្រប់គ្រងសហការី",
+      "content": "អញ្ជើញអ្នកនិពន្ធ សិល្បករ និងអ្នកបង្កើតផ្សេងទៀតឱ្យសហការលើសកលលោករបស់អ្នក។ កំណត់តួនាទី និងការអនុញ្ញាត គ្រប់គ្រងកម្រិតចូលប្រើ និងបង្កើតក្រុមដើម្បីជួយអភិវឌ្ឍពិភពរបស់អ្នកជាមួយគ្នា។"
     },
     "monetization": {
-      "title": "Revenue Settings",
-      "content": "Configure how you monetize your universe and its content. Set up premium access, manage subscriptions, and establish revenue sharing with collaborators. Turn your creative work into a sustainable income stream."
+      "title": "ការកំណត់ប្រាក់ចំណូល",
+      "content": "កំណត់របៀបដែលអ្នករកប្រាក់ពីសកលលោក និងខ្លឹមសាររបស់វា។ រៀបចំការចូលប្រើពិសេស គ្រប់គ្រងការជាវ និងកំណត់ការចែករំលែកប្រាក់ចំណូលជាមួយសហការី។ ប្រែក្លាយការងារច្នៃប្រឌិតរបស់អ្នកទៅជាប្រភពចំណូលប្រកបដោយនិរន្តរភាព។"
     },
     "resolutionCenter": {
-      "title": "Resolution Center",
-      "content": "Handle disputes, content violations, and other issues that may arise in your universe. This centralized system helps maintain a positive community and resolve conflicts efficiently."
+      "title": "មជ្ឈមណ្ឌលដោះស្រាយ",
+      "content": "ដោះស្រាយវិវាទ ការរំលោភលើខ្លឹមសារ និងបញ្ហាផ្សេងទៀតដែលអាចកើតឡើងក្នុងសកលលោករបស់អ្នក។ ប្រព័ន្ធកណ្តាលនេះជួយរក្សាសហគមន៍វិជ្ជមាន និងដោះស្រាយជម្លោះប្រកបដោយប្រសិទ្ធភាព។"
     },
     "settings": {
-      "title": "Universe Settings",
-      "content": "Configure your universe's core settings including privacy, access controls, categories, and other fundamental options. These settings determine how your universe operates and who can interact with it."
+      "title": "ការកំណត់សកលលោក",
+      "content": "កំណត់ការកំណត់សំខាន់ៗនៃសកលលោករបស់អ្នក រួមទាំងភាពឯកជន ការគ្រប់គ្រងការចូលប្រើ ប្រភេទ និងជម្រើសមូលដ្ឋានផ្សេងទៀត។ ការកំណត់ទាំងនេះកំណត់ពីរបៀបដែលសកលលោករបស់អ្នកដំណើរការ និងអ្នកណាអាចធ្វើអន្តរកម្មជាមួយវា។"
     },
     "forumSettings": {
-      "title": "Forum Configuration",
-      "content": "Fine-tune your universe forum settings. Create categories, set moderation rules, configure permissions, and customize the discussion spaces to best serve your community needs."
+      "title": "ការកំណត់រចនាវេទិកា",
+      "content": "កែសម្រួលការកំណត់វេទិកានៃសកលលោករបស់អ្នក។ បង្កើតប្រភេទ កំណត់ច្បាប់សម្រួល កំណត់ការអនុញ្ញាត និងប្ដូរកន្លែងពិភាក្សាឱ្យសមស្របបំផុតនឹងតម្រូវការសហគមន៍របស់អ្នក។"
     },
     "getStarted": {
-      "title": "Ready to Build Your Universe?",
-      "content": "You now have all the tools you need to create a rich, engaging universe. Start by adding some stories, building out your encyclopedia, and inviting collaborators. Your literary world awaits creation!"
+      "title": "ត្រៀមខ្លួនកសាងសកលលោករបស់អ្នកហើយឬនៅ?",
+      "content": "ឥឡូវនេះអ្នកមានឧបករណ៍ទាំងអស់ដែលត្រូវការដើម្បីបង្កើតសកលលោកដ៏សម្បូរបែប និងទាក់ទាញ។ ចាប់ផ្តើមដោយបន្ថែមរឿងខ្លះ កសាងសព្វវចនាធិប្បាយរបស់អ្នក និងអញ្ជើញសហការី។ ពិភពអក្សរសិល្ប៍របស់អ្នកកំពុងរង់ចាំការបង្កើត!"
     }
   },
   "story": {
-    "title": "Story Dashboard",
+    "title": "ផ្ទាំងគ្រប់គ្រងរឿង",
     "welcome": {
-      "title": "Welcome to Your Story Dashboard!",
-      "content": "This is your story's command center where you manage all aspects of your narrative. Here you can write chapters, organize your story structure, collaborate with others, and track your progress. Let's explore the key features."
+      "title": "សូមស្វាគមន៍មកកាន់ផ្ទាំងគ្រប់គ្រងរឿងរបស់អ្នក!",
+      "content": "នេះគឺជាមជ្ឈមណ្ឌលបញ្ជានៃរឿងរបស់អ្នក ដែលអ្នកគ្រប់គ្រងគ្រប់ទិដ្ឋភាពនៃការនិទានរបស់អ្នក។ នៅទីនេះ អ្នកអាចសរសេរជំពូក រៀបចំរចនាសម្ព័ន្ធរឿង សហការជាមួយអ្នកដទៃ និងតាមដានវឌ្ឍនភាពរបស់អ្នក។ តោះស្វែងយល់ពីមុខងារសំខាន់ៗ។"
     },
     "addChapter": {
-      "title": "Adding New Chapters",
-      "content": "This is where you add new chapters to your story. Click the \"New chapter\" button to create a new chapter. Your story will automatically organize chapters in the correct order. You can also add chapters from the bottom of the chapter list."
+      "title": "បន្ថែមជំពូកថ្មី",
+      "content": "នៅទីនេះអ្នកបន្ថែមជំពូកថ្មីទៅក្នុងរឿងរបស់អ្នក។ ចុចប៊ូតុង \"ជំពូកថ្មី\" ដើម្បីបង្កើតជំពូកថ្មី។ រឿងរបស់អ្នកនឹងរៀបចំជំពូកតាមលំដាប់ត្រឹមត្រូវដោយស្វ័យប្រវត្តិ។ អ្នកក៏អាចបន្ថែមជំពូកពីផ្នែកខាងក្រោមនៃបញ្ជីជំពូកផងដែរ។"
     },
     "statistics": {
-      "title": "Track Your Progress",
-      "content": "Monitor your writing progress and audience engagement with detailed statistics. See how many readers you have, track chapter views, and analyze your story's performance over time."
+      "title": "តាមដានវឌ្ឍនភាពរបស់អ្នក",
+      "content": "តាមដានវឌ្ឍនភាពនៃការសរសេរ និងការចូលរួមរបស់អ្នកអានជាមួយស្ថិតិលម្អិត។ មើលថាអ្នកមានអ្នកអានប៉ុន្មាន តាមដានចំនួនមើលជំពូក និងវិភាគដំណើរការនៃរឿងរបស់អ្នកតាមពេលវេលា។"
     },
     "collaborators": {
-      "title": "Manage Collaborators",
-      "content": "Invite other writers to collaborate on your story. Assign different roles and permissions, coordinate writing efforts, and manage your creative team. Perfect for group writing projects."
+      "title": "គ្រប់គ្រងសហការី",
+      "content": "អញ្ជើញអ្នកនិពន្ធផ្សេងទៀតឱ្យសហការលើរឿងរបស់អ្នក។ កំណត់តួនាទី និងការអនុញ្ញាតផ្សេងៗ សម្របសម្រួលការសរសេរ និងគ្រប់គ្រងក្រុមច្នៃប្រឌិតរបស់អ្នក។ ល្អឥតខ្ចោះសម្រាប់គម្រោងសរសេរជាក្រុម។"
     },
     "translations": {
-      "title": "Translation Management",
-      "content": "Coordinate translations of your story into other languages. Manage translators, track translation progress, and make your story accessible to a global audience."
+      "title": "ការគ្រប់គ្រងការបកប្រែ",
+      "content": "សម្របសម្រួលការបកប្រែរឿងរបស់អ្នកទៅជាភាសាផ្សេងៗ។ គ្រប់គ្រងអ្នកបកប្រែ តាមដានវឌ្ឍនភាពនៃការបកប្រែ និងធ្វើឱ្យរឿងរបស់អ្នកអាចចូលដល់អ្នកអានទូទាំងពិភពលោក។"
     },
     "monetization": {
-      "title": "Revenue Settings",
-      "content": "Configure how you monetize your story. Set up premium chapters, manage subscription options, and establish revenue sharing with collaborators. Turn your writing into income."
+      "title": "ការកំណត់ប្រាក់ចំណូល",
+      "content": "កំណត់របៀបដែលអ្នករកប្រាក់ពីរឿងរបស់អ្នក។ រៀបចំជំពូកពិសេស គ្រប់គ្រងជម្រើសជាវ និងកំណត់ការចែករំលែកប្រាក់ចំណូលជាមួយសហការី។ ប្រែក្លាយការសរសេររបស់អ្នកទៅជាប្រាក់ចំណូល។"
     },
     "settings": {
-      "title": "Story Settings",
-      "content": "Configure your story's core settings including privacy, publication options, categories, and other fundamental preferences. These settings determine how your story appears and functions."
+      "title": "ការកំណត់រឿង",
+      "content": "កំណត់ការកំណត់សំខាន់ៗនៃរឿងរបស់អ្នក រួមទាំងភាពឯកជន ជម្រើសបោះពុម្ពផ្សាយ ប្រភេទ និងចំណូលចិត្តមូលដ្ឋានផ្សេងទៀត។ ការកំណត់ទាំងនេះកំណត់ពីរបៀបដែលរឿងរបស់អ្នកបង្ហាញ និងដំណើរការ។"
     },
     "notes": {
-      "title": "Overview Notes",
-      "content": "Keep track of your story's overall structure, plot points, character arcs, and important notes. This is your personal planning space for organizing your narrative."
+      "title": "កំណត់ចំណាំទិដ្ឋភាពទូទៅ",
+      "content": "តាមដានរចនាសម្ព័ន្ធទូទៅនៃរឿងរបស់អ្នក ចំណុចសំខាន់ៗនៃសាច់រឿង ការវិវត្តនៃតួអង្គ និងកំណត់ចំណាំសំខាន់ៗ។ នេះជាកន្លែងធ្វើផែនការផ្ទាល់ខ្លួនរបស់អ្នកសម្រាប់រៀបចំការនិទានរបស់អ្នក។"
     },
     "challenges": {
-      "title": "Personal Writing Challenges",
-      "content": "Set personal writing goals and track your progress with challenges. Create daily or weekly word count targets, set deadlines for chapters, and motivate yourself to maintain consistent writing habits. This is your private tool for staying on track with your writing schedule."
+      "title": "បញ្ហាប្រឈមនៃការសរសេរផ្ទាល់ខ្លួន",
+      "content": "កំណត់គោលដៅសរសេរផ្ទាល់ខ្លួន ហើយតាមដានវឌ្ឍនភាពរបស់អ្នកជាមួយបញ្ហាប្រឈម។ បង្កើតគោលដៅចំនួនពាក្យប្រចាំថ្ងៃ ឬប្រចាំសប្តាហ៍ កំណត់ថ្ងៃផុតកំណត់សម្រាប់ជំពូក និងលើកទឹកចិត្តខ្លួនឯងឱ្យរក្សាទម្លាប់សរសេរជាប្រចាំ។ នេះជាឧបករណ៍ឯកជនរបស់អ្នកសម្រាប់រក្សាកាលវិភាគសរសេររបស់អ្នក។"
     },
     "storylines": {
-      "title": "Storylines Management",
-      "content": "Organize your story into different plotlines and threads. Track character arcs, subplots, and narrative elements. Perfect for complex stories with multiple interconnected elements."
+      "title": "ការគ្រប់គ្រងខ្សែរឿង",
+      "content": "រៀបចំរឿងរបស់អ្នកជាខ្សែរឿង និងខ្សែស្រឡាយផ្សេងៗ។ តាមដានការវិវត្តនៃតួអង្គ រឿងរងរ និងធាតុនៃការនិទាន។ ល្អឥតខ្ចោះសម្រាប់រឿងស្មុគស្មាញដែលមានធាតុជាច្រើនភ្ជាប់គ្នា។"
     },
     "scenesManager": {
-      "title": "Scenes Manager",
-      "content": "Organize and manage individual scenes within your chapters. Track scene progress, reorder scenes, and maintain the flow of your narrative structure."
+      "title": "អ្នកគ្រប់គ្រងឈុតឆាក",
+      "content": "រៀបចំ និងគ្រប់គ្រងឈុតឆាកនីមួយៗក្នុងជំពូករបស់អ្នក។ តាមដានវឌ្ឍនភាពនៃឈុតឆាក ផ្លាស់ប្ដូរលំដាប់ឈុតឆាក និងរក្សាលំហូរនៃរចនាសម្ព័ន្ធការនិទានរបស់អ្នក។"
     },
     "legal": {
-      "title": "Legal Documents",
-      "content": "Access important legal documents related to your story, including copyright information, publishing agreements, and rights management. Keep your legal affairs in order."
+      "title": "ឯកសារច្បាប់",
+      "content": "ចូលមើលឯកសារច្បាប់សំខាន់ៗទាក់ទងនឹងរឿងរបស់អ្នក រួមទាំងព័ត៌មានរក្សាសិទ្ធិ កិច្ចព្រមព្រៀងបោះពុម្ពផ្សាយ និងការគ្រប់គ្រងសិទ្ធិ។ រក្សាកិច្ចការច្បាប់របស់អ្នកឱ្យមានរបៀបរៀបរយ។"
     },
     "publicVersion": {
-      "title": "Public Version",
-      "content": "View your story as it appears to readers on the public site. Check formatting, test links, and ensure everything looks perfect before sharing with your audience."
+      "title": "កំណែសាធារណៈ",
+      "content": "មើលរឿងរបស់អ្នកដូចដែលវាបង្ហាញដល់អ្នកអាននៅលើគេហទំព័រសាធារណៈ។ ពិនិត្យទម្រង់ សាកល្បងតំណ និងធានាថាអ្វីៗទាំងអស់មើលទៅល្អឥតខ្ចោះ មុនពេលចែករំលែកជាមួយអ្នកអានរបស់អ្នក។"
     },
     "sharing": {
-      "title": "Share Your Story",
-      "content": "Share your story on social media with pre-prepared text and links for popular platforms. Get ready-to-use content that showcases your work and helps you reach new readers across different social networks."
+      "title": "ចែករំលែករឿងរបស់អ្នក",
+      "content": "ចែករំលែករឿងរបស់អ្នកនៅលើបណ្តាញសង្គម ជាមួយអត្ថបទ និងតំណដែលបានរៀបចំរួចសម្រាប់វេទិកាពេញនិយម។ ទទួលបានខ្លឹមសាររួចរាល់សម្រាប់ប្រើ ដែលបង្ហាញស្នាដៃរបស់អ្នក និងជួយអ្នកឱ្យទៅដល់អ្នកអានថ្មីៗនៅលើបណ្តាញសង្គមផ្សេងៗ។"
     },
     "resolutionCenter": {
-      "title": "Resolution Center",
-      "content": "Handle any legal disputes, Terms of Service violations, or other issues related to your story. This centralized center lists all reported problems and provides tools to resolve conflicts and maintain a positive community environment."
+      "title": "មជ្ឈមណ្ឌលដោះស្រាយ",
+      "content": "ដោះស្រាយវិវាទផ្លូវច្បាប់ ការរំលោភលើលក្ខខណ្ឌសេវាកម្ម ឬបញ្ហាផ្សេងទៀតទាក់ទងនឹងរឿងរបស់អ្នក។ មជ្ឈមណ្ឌលកណ្តាលនេះរាយបញ្ជីបញ្ហាដែលបានរាយការណ៍ទាំងអស់ និងផ្តល់ឧបករណ៍ដើម្បីដោះស្រាយជម្លោះ និងរក្សាបរិយាកាសសហគមន៍វិជ្ជមាន។"
     },
     "statuses": {
-      "title": "Story Status Management",
-      "content": "Control your story's publication status with these important options. \"Active\" means your story is being updated regularly. \"On hiatus\" indicates a temporary break. \"Cancelled\" means you've stopped writing. \"Finished\" marks your story complete. Choose the status that best reflects your current writing situation. Note: Stories automatically change to \"On hiatus\" after 6 months of no development, and to \"Cancelled\" after another 6 months of inactivity."
+      "title": "ការគ្រប់គ្រងស្ថានភាពរឿង",
+      "content": "គ្រប់គ្រងស្ថានភាពបោះពុម្ពផ្សាយនៃរឿងរបស់អ្នកជាមួយជម្រើសសំខាន់ៗទាំងនេះ។ \"សកម្ម\" មានន័យថារឿងរបស់អ្នកកំពុងត្រូវបានធ្វើបច្ចុប្បន្នភាពជាប្រចាំ។ \"ផ្អាកបណ្ដោះអាសន្ន\" បង្ហាញពីការសម្រាកបណ្តោះអាសន្ន។ \"បានបោះបង់\" មានន័យថាអ្នកបានឈប់សរសេរ។ \"បានបញ្ចប់\" សម្គាល់ថារឿងរបស់អ្នកបានបញ្ចប់។ ជ្រើសរើសស្ថានភាពដែលឆ្លុះបញ្ចាំងល្អបំផុតពីស្ថានភាពសរសេរបច្ចុប្បន្នរបស់អ្នក។ ចំណាំ៖ រឿងនឹងប្តូរទៅ \"ផ្អាកបណ្ដោះអាសន្ន\" ដោយស្វ័យប្រវត្តិ បន្ទាប់ពី 6 ខែគ្មានការអភិវឌ្ឍ ហើយទៅ \"បានបោះបង់\" បន្ទាប់ពី 6 ខែទៀតនៃការអសកម្ម។"
     },
     "getStarted": {
-      "title": "Ready to Start Writing?",
-      "content": "You now know how to manage every aspect of your story. Start by adding your first chapter, then explore the various tools available. Your story awaits creation!"
+      "title": "ត្រៀមខ្លួនចាប់ផ្តើមសរសេរហើយឬនៅ?",
+      "content": "ឥឡូវនេះអ្នកដឹងពីរបៀបគ្រប់គ្រងគ្រប់ទិដ្ឋភាពនៃរឿងរបស់អ្នកហើយ។ ចាប់ផ្តើមដោយបន្ថែមជំពូកដំបូងរបស់អ្នក បន្ទាប់មកស្វែងយល់ពីឧបករណ៍ផ្សេងៗដែលមាន។ រឿងរបស់អ្នកកំពុងរង់ចាំការបង្កើត!"
     }
   },
   "storyEditor": {
-    "title": "Story Editor Tour",
+    "title": "ដំណើរណែនាំកម្មវិធីកែសម្រួលរឿង",
     "welcome": {
-      "title": "Welcome to the Story Editor!",
-      "content": "This is your writing workspace where you'll craft your stories. The editor provides powerful tools to help you write, organize, and publish your work. Let's explore the key features."
+      "title": "សូមស្វាគមន៍មកកាន់កម្មវិធីកែសម្រួលរឿង!",
+      "content": "នេះជាកន្លែងសរសេររបស់អ្នក ដែលអ្នកនឹងបង្កើតរឿងរបស់អ្នក។ កម្មវិធីកែសម្រួលផ្តល់ឧបករណ៍ដ៏មានឥទ្ធិពលដើម្បីជួយអ្នកសរសេរ រៀបចំ និងបោះពុម្ពស្នាដៃរបស់អ្នក។ តោះស្វែងយល់ពីមុខងារសំខាន់ៗ។"
     },
     "textSize": {
-      "title": "Text Size Control",
-      "content": "Adjust the text size for comfortable reading while you write. Switch between normal and large text sizes to reduce eye strain during long writing sessions."
+      "title": "ការគ្រប់គ្រងទំហំអក្សរ",
+      "content": "កែទំហំអក្សរដើម្បីអានបានស្រួលពេលអ្នកសរសេរ។ ប្តូររវាងទំហំធម្មតា និងទំហំធំ ដើម្បីកាត់បន្ថយការហត់ភ្នែកក្នុងពេលសរសេរយូរ។"
     },
     "darkMode": {
-      "title": "Dark Mode Toggle",
-      "content": "Switch between light and dark themes. Dark mode is easier on the eyes during nighttime writing sessions and helps maintain focus."
+      "title": "បិទ/បើករបៀបងងឹត",
+      "content": "ប្តូររវាងរចនាប័ទ្មភ្លឺ និងងងឹត។ របៀបងងឹតស្រួលភ្នែកជាងពេលសរសេរនៅពេលយប់ ហើយជួយរក្សាការផ្តោតអារម្មណ៍។"
     },
     "accessibility": {
-      "title": "Accessibility Tools",
-      "content": "Access dyslexia-friendly fonts, paragraph highlighting, and other accessibility features for your comfort."
+      "title": "ឧបករណ៍ភាពងាយស្រួល",
+      "content": "ប្រើពុម្ពអក្សរសម្រាប់អ្នកមានជំងឺ dyslexia ការបន្លិចកថាខណ្ឌ និងមុខងារភាពងាយស្រួលផ្សេងទៀតសម្រាប់ផាសុកភាពរបស់អ្នក។"
     },
     "asideToggle": {
-      "title": "Toggle Aside Panel",
-      "content": "Show or hide the aside panel. The aside contains helpful tools like your scratchpad, story notes, encyclopedia, comments, and AI assistant."
+      "title": "បិទ/បើកផ្ទាំងចំហៀង",
+      "content": "បង្ហាញ ឬលាក់ផ្ទាំងចំហៀង។ ផ្ទាំងចំហៀងមានឧបករណ៍មានប្រយោជន៍ដូចជា ក្រដាសព្រាង កំណត់ត្រារឿង សព្វវចនាធិប្បាយ មតិ និងជំនួយការ AI។"
     },
     "fullscreen": {
-      "title": "Fullscreen Mode",
-      "content": "Enter fullscreen mode to maximize your writing space and eliminate distractions. Perfect for focused writing sessions."
+      "title": "របៀបពេញអេក្រង់",
+      "content": "ចូលរបៀបពេញអេក្រង់ ដើម្បីពង្រីកកន្លែងសរសេរឱ្យអស់ និងលុបបំបាត់ការរំខាន។ ល្អឥតខ្ចោះសម្រាប់ការសរសេរដោយផ្តោតអារម្មណ៍។"
     },
     "saveButton": {
-      "title": "Save Your Work",
-      "content": "Save your draft automatically. Your work is saved as you type, but you can also manually save at any time."
+      "title": "រក្សាទុកការងាររបស់អ្នក",
+      "content": "សេចក្តីព្រាងរបស់អ្នកត្រូវបានរក្សាទុកដោយស្វ័យប្រវត្តិ។ ការងាររបស់អ្នកត្រូវបានរក្សាទុកពេលអ្នកវាយ ប៉ុន្តែអ្នកក៏អាចរក្សាទុកដោយដៃបានគ្រប់ពេល។"
     },
     "publishMenu": {
-      "title": "Publishing Options",
-      "content": "Once you are done with your draft it is time to create a revision. You can create a revision for beta readers or for the public. Once you decide to publish you get control of when the chapter goes live."
+      "title": "ជម្រើសបោះពុម្ព",
+      "content": "ពេលអ្នកសរសេរសេចក្តីព្រាងរួច វាដល់ពេលបង្កើតកំណែកែប្រែ។ អ្នកអាចបង្កើតកំណែកែប្រែសម្រាប់អ្នកអានបេតា ឬសម្រាប់សាធារណៈ។ ពេលអ្នកសម្រេចចិត្តបោះពុម្ព អ្នកគ្រប់គ្រងថាតើជំពូកនឹងចេញផ្សាយនៅពេលណា។"
     },
     "chapterTitle": {
-      "title": "Chapter Title",
-      "content": "Click on the title to edit its name."
+      "title": "ចំណងជើងជំពូក",
+      "content": "ចុចលើចំណងជើងដើម្បីកែឈ្មោះរបស់វា។"
     },
     "authorsNotes": {
-      "title": "Author's Notes",
-      "content": "Write personal notes about your chapter or just a message to the audience. This will be shown before the chapter to your readers (just like here) and is an effective way to make announcements or share thoughts about the story so far."
+      "title": "កំណត់ចំណាំរបស់អ្នកនិពន្ធ",
+      "content": "សរសេរកំណត់ចំណាំផ្ទាល់ខ្លួនអំពីជំពូករបស់អ្នក ឬគ្រាន់តែសារទៅកាន់អ្នកអាន។ វានឹងបង្ហាញមុនជំពូកដល់អ្នកអានរបស់អ្នក (ដូចនៅទីនេះ) ហើយជាមធ្យោបាយមានប្រសិទ្ធភាពក្នុងការប្រកាសព័ត៌មាន ឬចែករំលែកគំនិតអំពីរឿងរហូតមកដល់ពេលនេះ។"
     },
     "storyText": {
-      "title": "Main Story Text",
-      "content": "This is your main writing area where your story comes to life. Write your chapter content here with full rich text editing capabilities."
+      "title": "អត្ថបទរឿងចម្បង",
+      "content": "នេះជាកន្លែងសរសេរចម្បងរបស់អ្នក ដែលរឿងរបស់អ្នកមានជីវិត។ សរសេរខ្លឹមសារជំពូករបស់អ្នកនៅទីនេះ ជាមួយសមត្ថភាពកែសម្រួលអត្ថបទសម្បូរបែបពេញលេញ។"
     },
     "asidePanel": {
-      "title": "Sidebar Toolbox",
-      "content": "The aside panel contains helpful tools and information. Use the menu at the top to switch between different views like your scratchpad, encyclopedia references, comments, and AI Assistant."
+      "title": "ប្រអប់ឧបករណ៍របារចំហៀង",
+      "content": "ផ្ទាំងចំហៀងមានឧបករណ៍ និងព័ត៌មានមានប្រយោជន៍។ ប្រើម៉ឺនុយនៅខាងលើដើម្បីប្តូររវាងទិដ្ឋភាពផ្សេងៗ ដូចជាក្រដាសព្រាង ឯកសារយោងសព្វវចនាធិប្បាយ មតិ និងជំនួយការ AI។"
     },
     "scratchpad": {
-      "title": "Personal Scratchpad",
-      "content": "Your personal scratchpad is always available for jotting down ideas, notes, or inspiration. Keep track of thoughts that don't fit in the main story but might be useful later."
+      "title": "ក្រដាសព្រាងផ្ទាល់ខ្លួន",
+      "content": "ក្រដាសព្រាងផ្ទាល់ខ្លួនរបស់អ្នកតែងតែមានសម្រាប់កត់គំនិត កំណត់ចំណាំ ឬការបំផុសគំនិត។ តាមដានគំនិតដែលមិនសមនឹងរឿងចម្បង ប៉ុន្តែអាចមានប្រយោជន៍នៅពេលក្រោយ។"
     },
     "asideNotes": {
-      "title": "Story Notes",
-      "content": "Access your story's overall notes and planning materials. Keep track of plot outlines, character arcs, world-building details, and other organizational information."
+      "title": "កំណត់ត្រារឿង",
+      "content": "ចូលមើលកំណត់ត្រារួម និងសម្ភារៈរៀបចំផែនការនៃរឿងរបស់អ្នក។ តាមដានគ្រោងសាច់រឿង ការវិវត្តតួអង្គ ព័ត៌មានលម្អិតនៃការកសាងពិភព និងព័ត៌មានរៀបចំផ្សេងទៀត។"
     },
     "encyclopedia": {
-      "title": "Encyclopedia Access",
-      "content": "Quick access to your universe's encyclopedia. Reference character details, locations, lore, and other world-building elements while you write. Other buttons here will allow you to search and add new entries."
+      "title": "ការចូលប្រើសព្វវចនាធិប្បាយ",
+      "content": "ចូលប្រើសព្វវចនាធិប្បាយនៃសកលលោករបស់អ្នកបានរហ័ស។ យោងព័ត៌មានលម្អិតតួអង្គ ទីតាំង រឿងព្រេង និងធាតុកសាងពិភពផ្សេងទៀតពេលអ្នកសរសេរ។ ប៊ូតុងផ្សេងទៀតនៅទីនេះអនុញ្ញាតឱ្យអ្នកស្វែងរក និងបន្ថែមធាតុថ្មី។"
     },
     "comments": {
-      "title": "Chapter Comments",
-      "content": "View and respond to comments on this chapter from beta readers, collaborators, and other readers. Engage with your audience and get valuable feedback."
+      "title": "មតិលើជំពូក",
+      "content": "មើល និងឆ្លើយតបមតិលើជំពូកនេះពីអ្នកអានបេតា អ្នកសហការ និងអ្នកអានផ្សេងទៀត។ ទាក់ទងជាមួយអ្នកអានរបស់អ្នក និងទទួលបានមតិកែលម្អដ៏មានតម្លៃ។"
     },
     "todo": {
-      "title": "Todos & Task",
-      "content": "Before you publish there are important things to check on. A pre-publish To Do list and other smaller interesting things to check on hide here."
+      "title": "កិច្ចការត្រូវធ្វើ",
+      "content": "មុនពេលបោះពុម្ព មានរឿងសំខាន់ៗដែលត្រូវពិនិត្យ។ បញ្ជីកិច្ចការត្រូវធ្វើមុនបោះពុម្ព និងរឿងគួរឱ្យចាប់អារម្មណ៍តូចៗផ្សេងទៀតដែលត្រូវពិនិត្យ លាក់នៅទីនេះ។"
     },
     "ai": {
-      "title": "AI Assistant",
-      "content": "Ask the assistant about your story, universe and encyclopedia. It can check consistency, proofread a passage or look something up. It answers questions about your writing and does not write for you. It runs on your own API key, which you add in your settings."
+      "title": "ជំនួយការ AI",
+      "content": "សួរជំនួយការអំពីរឿង សកលលោក និងសព្វវចនាធិប្បាយរបស់អ្នក។ វាអាចពិនិត្យភាពស៊ីសង្វាក់ គ្រួសពិនិត្យអត្ថបទមួយកថាខណ្ឌ ឬស្វែងរកអ្វីមួយ។ វាឆ្លើយសំណួរអំពីការសរសេររបស់អ្នក ហើយមិនសរសេរជំនួសអ្នកទេ។ វាដំណើរការលើកូនសោ API ផ្ទាល់ខ្លួនរបស់អ្នក ដែលអ្នកបន្ថែមក្នុងការកំណត់។"
     },
     "getStarted": {
-      "title": "Ready to Start Writing?",
-      "content": "You now know how to use all the powerful features of the story editor. Start writing your chapter, explore the tools as you need them. If you ever need help check out our help, The Way of the Author or reach out to us. Now let's write some stories!"
+      "title": "ត្រៀមខ្លួនចាប់ផ្តើមសរសេរហើយឬនៅ?",
+      "content": "ឥឡូវនេះអ្នកដឹងពីរបៀបប្រើមុខងារដ៏មានឥទ្ធិពលទាំងអស់នៃកម្មវិធីកែសម្រួលរឿងហើយ។ ចាប់ផ្តើមសរសេរជំពូករបស់អ្នក ហើយស្វែងយល់ពីឧបករណ៍នានាពេលអ្នកត្រូវការ។ បើអ្នកត្រូវការជំនួយ សូមមើលជំនួយរបស់យើង មាគ៌ារបស់អ្នកនិពន្ធ ឬទាក់ទងមកយើង។ ឥឡូវតោះសរសេររឿងខ្លះ!"
     }
   },
   "storyTranslator": {
-    "title": "Story Translator Tour",
+    "title": "ដំណើរណែនាំកម្មវិធីបកប្រែរឿង",
     "welcome": {
-      "title": "Welcome to the Story Translator!",
-      "content": "Let’s take a quick look around. Use this workspace to translate the original text while keeping reference material at your fingertips."
+      "title": "សូមស្វាគមន៍មកកាន់កម្មវិធីបកប្រែរឿង!",
+      "content": "តោះមើលជុំវិញបន្តិច។ ប្រើកន្លែងធ្វើការនេះដើម្បីបកប្រែអត្ថបទដើម ខណៈពេលដែលសម្ភារៈយោងនៅក្បែរដៃអ្នក។"
     },
     "originalColumn": {
-      "title": "Original Text on the Left",
-      "content": "The left side shows the original chapter and author notes. Keep it open as your reference while you work."
+      "title": "អត្ថបទដើមនៅខាងឆ្វេង",
+      "content": "ខាងឆ្វេងបង្ហាញជំពូកដើម និងកំណត់ចំណាំរបស់អ្នកនិពន្ធ។ ទុកវាឱ្យបើកជាឯកសារយោងពេលអ្នកធ្វើការ។"
     },
     "translationColumn": {
-      "title": "Translate on the Right",
-      "content": "Write your translation on the right. Everything you save here becomes the version that readers of this language will see."
+      "title": "បកប្រែនៅខាងស្តាំ",
+      "content": "សរសេរការបកប្រែរបស់អ្នកនៅខាងស្តាំ។ អ្វីៗដែលអ្នករក្សាទុកនៅទីនេះ ក្លាយជាកំណែដែលអ្នកអានភាសានេះនឹងឃើញ។"
     },
     "encyclopedia": {
-      "title": "Universe Encyclopedia Access",
-      "content": "Need lore or terminology? In our sidebar you can find access to the universe encyclopedia to get a better understanding of the universe."
+      "title": "ការចូលប្រើសព្វវចនាធិប្បាយសកលលោក",
+      "content": "ត្រូវការរឿងព្រេង ឬវាក្យសព្ទមែនទេ? នៅក្នុងរបារចំហៀងរបស់យើង អ្នកអាចចូលប្រើសព្វវចនាធិប្បាយសកលលោក ដើម្បីយល់ពីសកលលោកកាន់តែច្បាស់។"
     }
   },
   "encyclopedia": {
-    "title": "Welcome to the Encyclopedia",
+    "title": "សូមស្វាគមន៍មកកាន់សព្វវចនាធិប្បាយ",
     "welcome": {
-      "title": "Your Universe Encyclopedia",
-      "content": "Welcome to your encyclopedia! This is where you organize all the knowledge about your universe and share them with your fans."
+      "title": "សព្វវចនាធិប្បាយសកលលោករបស់អ្នក",
+      "content": "សូមស្វាគមន៍មកកាន់សព្វវចនាធិប្បាយរបស់អ្នក! នេះជាកន្លែងដែលអ្នករៀបចំចំណេះដឹងទាំងអស់អំពីសកលលោករបស់អ្នក ហើយចែករំលែកវាជាមួយអ្នកគាំទ្ររបស់អ្នក។"
     },
     "tabs": {
-      "title": "Organize Your Content",
-      "content": "Switch between \"Categories\" and \"Groups\" views. Categories show entries organized by type (Characters, Locations, etc.), while Groups let you view entries by their custom field groupings that is set by parent entries and so on."
+      "title": "រៀបចំខ្លឹមសាររបស់អ្នក",
+      "content": "ប្តូររវាងទិដ្ឋភាព \"ប្រភេទ\" និង \"ក្រុម\"។ ប្រភេទបង្ហាញធាតុដែលរៀបចំតាមប្រភេទ (តួអង្គ ទីតាំង ។ល។) ចំណែកក្រុមអនុញ្ញាតឱ្យអ្នកមើលធាតុតាមក្រុមវាលផ្ទាល់ខ្លួន ដែលកំណត់ដោយធាតុមេ ជាដើម។"
     },
     "categories": {
-      "title": "Your Categories",
-      "content": "Here are your encyclopedia categories. Each category has its own template for organizing information. Click on any category to expand it and see the entries within."
+      "title": "ប្រភេទរបស់អ្នក",
+      "content": "នេះជាប្រភេទនៃសព្វវចនាធិប្បាយរបស់អ្នក។ ប្រភេទនីមួយៗមានគំរូផ្ទាល់ខ្លួនសម្រាប់រៀបចំព័ត៌មាន។ ចុចលើប្រភេទណាមួយដើម្បីពង្រីកវា និងមើលធាតុនៅខាងក្នុង។"
     },
     "search": {
-      "title": "Find What You Need",
-      "content": "Use the search to quickly find any entry in your encyclopedia. Search by name, content, or tags to locate information instantly."
+      "title": "ស្វែងរកអ្វីដែលអ្នកត្រូវការ",
+      "content": "ប្រើការស្វែងរកដើម្បីរកធាតុណាមួយក្នុងសព្វវចនាធិប្បាយរបស់អ្នកបានរហ័ស។ ស្វែងរកតាមឈ្មោះ ខ្លឹមសារ ឬស្លាក ដើម្បីរកព័ត៌មានភ្លាមៗ។"
     },
     "add": {
-      "title": "Create New Entries",
-      "content": "Add new entries to your encyclopedia. Each category has its own form template to get you started, but you can adjust them as you wish."
+      "title": "បង្កើតធាតុថ្មី",
+      "content": "បន្ថែមធាតុថ្មីទៅសព្វវចនាធិប្បាយរបស់អ្នក។ ប្រភេទនីមួយៗមានគំរូទម្រង់ផ្ទាល់ខ្លួនដើម្បីជួយអ្នកចាប់ផ្តើម ប៉ុន្តែអ្នកអាចកែតម្រូវវាតាមចិត្ត។"
     },
     "settings": {
-      "title": "Customize Your Encyclopedia",
-      "content": "Make sure to check your encyclopedia settings to select which categories you want to use, set welcome message and set other encyclopedia details."
+      "title": "ប្ដូរសព្វវចនាធិប្បាយរបស់អ្នកតាមបំណង",
+      "content": "កុំភ្លេចពិនិត្យការកំណត់សព្វវចនាធិប្បាយរបស់អ្នក ដើម្បីជ្រើសប្រភេទដែលអ្នកចង់ប្រើ កំណត់សារស្វាគមន៍ និងកំណត់ព័ត៌មានលម្អិតផ្សេងទៀតនៃសព្វវចនាធិប្បាយ។"
     },
     "finish": {
-      "title": "Ready to Create!",
-      "content": "Now you know the basics! Return to your workshop to continue building your universe, or start adding entries to your encyclopedia. Happy writing!"
+      "title": "ត្រៀមខ្លួនបង្កើតហើយ!",
+      "content": "ឥឡូវអ្នកដឹងពីមូលដ្ឋានគ្រឹះហើយ! ត្រឡប់ទៅសិក្ខាសាលារបស់អ្នកដើម្បីបន្តកសាងសកលលោករបស់អ្នក ឬចាប់ផ្តើមបន្ថែមធាតុទៅសព្វវចនាធិប្បាយរបស់អ្នក។ សូមរីករាយនឹងការសរសេរ!"
     }
   },
   "betaReader": {
-    "title": "Beta Reader Guide",
+    "title": "មគ្គុទ្ទេសក៍អ្នកអានបេតា",
     "welcome": {
-      "title": "Welcome to Beta Reading!",
-      "content": "As a beta reader, you play a crucial role in helping authors improve their stories. Your feedback helps catch issues, improve clarity, and make stories more enjoyable for readers. This guide will show you how to navigate the beta reading interface and provide effective feedback."
+      "title": "សូមស្វាគមន៍មកកាន់ការអានបេតា!",
+      "content": "ក្នុងនាមជាអ្នកអានបេតា អ្នកដើរតួនាទីសំខាន់ក្នុងការជួយអ្នកនិពន្ធកែលម្អរឿងរបស់ពួកគេ។ មតិកែលម្អរបស់អ្នកជួយរកឃើញបញ្ហា បង្កើនភាពច្បាស់លាស់ និងធ្វើឱ្យរឿងកាន់តែរីករាយសម្រាប់អ្នកអាន។ មគ្គុទ្ទេសក៍នេះនឹងបង្ហាញអ្នកពីរបៀបប្រើចំណុចប្រទាក់អានបេតា និងផ្តល់មតិកែលម្អប្រកបដោយប្រសិទ្ធភាព។"
     },
     "comments": {
-      "title": "Your Primary Communication Tool",
-      "content": "This is where you leave comments for the author! Click here to open the comments panel. You can add general chapter feedback, highlight specific passages, ask questions, or suggest improvements. Your comments are the main way you communicate with the author."
+      "title": "ឧបករណ៍ទំនាក់ទំនងចម្បងរបស់អ្នក",
+      "content": "នេះជាកន្លែងដែលអ្នកទុកមតិសម្រាប់អ្នកនិពន្ធ! ចុចទីនេះដើម្បីបើកផ្ទាំងមតិ។ អ្នកអាចបន្ថែមមតិទូទៅលើជំពូក បន្លិចអត្ថបទជាក់លាក់ សួរសំណួរ ឬស្នើការកែលម្អ។ មតិរបស់អ្នកជាមធ្យោបាយចម្បងក្នុងការទំនាក់ទំនងជាមួយអ្នកនិពន្ធ។"
     },
     "commentsInterface": {
-      "title": "Commenting Interface",
-      "content": "In the comments panel, you can see existing feedback from other beta readers and add your own. Use the comment box at the bottom to share your thoughts. Be specific about what works well and what could be improved - constructive feedback is most helpful!"
+      "title": "ចំណុចប្រទាក់ផ្តល់មតិ",
+      "content": "នៅក្នុងផ្ទាំងមតិយោបល់ អ្នកអាចមើលមតិកែលម្អដែលមានស្រាប់ពីអ្នកអានបេតាផ្សេងទៀត និងបន្ថែមមតិរបស់អ្នកផ្ទាល់។ ប្រើប្រអប់មតិយោបល់នៅខាងក្រោមដើម្បីចែករំលែកគំនិតរបស់អ្នក។ សូមនិយាយឱ្យជាក់លាក់អំពីអ្វីដែលល្អ និងអ្វីដែលអាចកែលម្អបាន - មតិកែលម្អស្ថាបនាមានប្រយោជន៍បំផុត!"
     },
     "passage": {
       "title": "បញ្ចេញមតិលើកថាខណ្ឌ",
       "content": "ជ្រើសរើសកថាខណ្ឌក្នុងអត្ថបទ រួចចុចលើពពុះសំដីដែលលេចឡើង ដើម្បីដកស្រង់វាក្នុងមតិរបស់អ្នក។ ក្នុងមតិ ចុចលើកថាខណ្ឌដែលបានដកស្រង់ ដើម្បីទៅកាន់កន្លែងនោះក្នុងអត្ថបទ។"
     },
     "readingTools": {
-      "title": "Reading Tools",
-      "content": "Use these tools to customize your reading experience. You can adjust text size, toggle dark mode, and enable accessibility features like Open Dyslexic font or paragraph highlighting to make reading more comfortable."
+      "title": "ឧបករណ៍អាន",
+      "content": "ប្រើឧបករណ៍ទាំងនេះដើម្បីប្ដូរបទពិសោធន៍អានរបស់អ្នកតាមចិត្ត។ អ្នកអាចកែទំហំអក្សរ បិទបើករបៀបងងឹត និងបើកមុខងារភាពងាយស្រួលដូចជាពុម្ពអក្សរ Open Dyslexic ឬការបន្លិចកថាខណ្ឌ ដើម្បីឱ្យការអានកាន់តែស្រួល។"
     },
     "getStarted": {
-      "title": "Ready to Provide Feedback?",
-      "content": "Now you know how to navigate the beta reading interface and use the comments feature to communicate with authors. Start by reading the chapter, then open the sidebar and share your thoughtful feedback. Your input helps authors create better stories!"
+      "title": "ត្រៀមខ្លួនផ្តល់មតិកែលម្អហើយឬនៅ?",
+      "content": "ឥឡូវនេះអ្នកដឹងពីរបៀបប្រើចំណុចប្រទាក់អានបេតា និងប្រើមុខងារមតិយោបល់ដើម្បីទំនាក់ទំនងជាមួយអ្នកនិពន្ធហើយ។ ចាប់ផ្តើមដោយអានជំពូក បន្ទាប់មកបើករបារចំហៀង ហើយចែករំលែកមតិកែលម្អដ៏ល្អិតល្អន់របស់អ្នក។ មតិរបស់អ្នកជួយអ្នកនិពន្ធបង្កើតរឿងកាន់តែល្អ!"
     }
   }
 }

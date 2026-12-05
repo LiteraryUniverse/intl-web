@@ -1,11 +1,11 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
+    "next": "下一步",
+    "previous": "上一步",
     "skip": "略過導覽",
     "close": "關閉導覽",
     "end": "結束導覽",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "第 {current, number} 步，共 {total, number} 步",
     "keyboardHint": "使用方向鍵瀏覽，按 ESC 關閉",
     "start": "開始導覽"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "儀表板",
         "content": "您的個人首頁，顯示動態更新，並可前往您的工作坊、書庫與社交功能。"
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "探索",
         "content": "探索其他使用者創作的故事與宇宙。閱讀作者的幕後花絮與深度部落格文章。找到您的下一部愛書！"
       },
       "social": {
-        "title": "Social",
+        "title": "社群",
         "content": "分享的喜悅是十倍的喜悅！尋找志同道合的群組、加入我們的 Discord，看看還有誰在 Literary Universe！"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "草稿紙",
         "content": "草稿紙是您的個人筆記本，隨時可用來記下靈感、筆記與想法。"
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "通知",
         "content": "隨時掌握評論、追蹤與其他社群互動的最新消息。"
       },
       "messages": {
-        "title": "Messages",
+        "title": "訊息",
         "content": "與其他作家、測試讀者交流，並在專案上合作。"
       },
       "profile": {
-        "title": "Profile",
+        "title": "個人檔案",
         "content": "管理您的個人資訊、偏好設定與帳戶設定。"
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "工作坊",
         "content": "您撰寫、編輯及管理故事與宇宙的創作空間。"
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "這個側邊欄可讓您快速存取重要的功能與工具。"
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "準備好開始創作了嗎？",
       "content": "身為作家，工作坊就是魔法發生的地方！開始新故事、繼續寫現有的故事，或擴建您的宇宙。讀者正在等您！"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "準備好開始探索了嗎？",
       "content": "身為讀者，「探索」是您通往精彩故事的大門！探索新類型、追蹤喜愛的作者，並建立您的閱讀列表。祝您閱讀愉快！"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "前往工作坊",
+    "readerActionButton": "前往探索",
     "takeTour": "第一次來嗎？快速導覽一下您的儀表板吧！"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "點擊標題即可編輯名稱。"
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "作者的註解",
       "content": "寫下關於這個章節的個人註解，或是給讀者的一段話。它會顯示在章節之前（就像這裡一樣），是發佈公告或分享您對目前故事想法的好方法。"
     },
     "storyText": {
@@ -328,11 +328,11 @@
       "content": "查看並回覆測試讀者、合作者與其他讀者對此章節的評論。與您的讀者互動，獲得寶貴的回饋。"
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "待辦事項與任務",
       "content": "發佈之前有些重要事項需要檢查。發佈前的待辦清單，以及其他值得留意的小細節都藏在這裡。"
     },
     "ai": {
-      "title": "AI Assistant",
+      "title": "AI 助理",
       "content": "向助理詢問關於您的故事、宇宙與百科全書的問題。它可以檢查一致性、校對段落或查找資料。它只回答與您寫作相關的問題，不會替您寫作。它使用您自己的 API 金鑰運作，您可以在設定中新增金鑰。"
     },
     "getStarted": {
@@ -386,7 +386,7 @@
       "content": "請務必查看百科全書設定，選擇要使用的分類、設定歡迎訊息，以及其他百科全書細節。"
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "準備好開始創作了！",
       "content": "現在您已掌握基本功能！回到工作坊繼續打造您的宇宙，或開始為百科全書新增條目。祝您寫作愉快！"
     }
   },

@@ -48,7 +48,7 @@
   "feedback.report.copyrightNotice": "Bu formu kullanmak için eserin gerçek sahibi olmanız gerektiğini lütfen unutmayın. Eğer eser sahibi değilseniz, lütfen eser sahibini bilgilendirin veya bizi bilgilendirmek için diğer kategoriyi kullanın. Telif hakkı ihlallerini son derece ciddiye alıyoruz ve aynı durum bu formun uygunsuz ve kötüye kullanımı için de geçerlidir.",
   "feedback.report.copyrightInternalProperty": "Bu eseri Literary Universe üzerinde yayımladım",
   "feedback.reportType.spam": "Spam veya phishing",
-  "feedback.reportType.soliciting": "Soliciting",
+  "feedback.reportType.soliciting": "İstenmeyen talep",
   "feedback.reportType.aiUnmarked": "İşaretlenmemiş yapay zeka tarafından oluşturulmuş içerik",
   "feedback.reportType.other": "Diğer",
   "feedback.report.copyrightType.propertySelectLabel": "Hangi {type, select,\n    universe {evrenin}\n    story {hikayesi}\n    comic {Çizgi roman}\n    other {hikayesi}\n  } ihlal ediliyor?",
@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Yasağı kaldır",
   "feedback.resolution.active": "Etkin raporlar",
   "feedback.resolution.resolved": "Çözülen raporlar",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Göster",
   "feedback.resolution.staffResolution": "Personel kararı",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Moderasyon",
   "feedback.resolution.restricted": "Hesabınız kısıtlandı",
   "feedback.resolution.restrictedHint": "Moderasyon kararlarını burada okuyabilir ve inceleme talep edebilirsiniz.",
   "feedback.report.reference": "Vaka referansı: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Saklama süresi incelendi",
   "feedback.history.copyrightHandling": "Telif hakkı işlemi kaydedildi",
   "feedback.history.note": "Personel notu",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Kaydedildi"
 }

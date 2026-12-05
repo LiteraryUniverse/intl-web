@@ -5,7 +5,7 @@
     "skip": "Tour überspringen",
     "close": "Tour schließen",
     "end": "Tour beenden",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Schritt {current, number} von {total, number}",
     "keyboardHint": "Mit den Pfeiltasten navigieren, mit ESC schließen",
     "start": "Tour starten"
   },
@@ -25,31 +25,31 @@
         "content": "Deine persönliche Startseite mit aktuellen Aktivitäten und Zugang zu deiner Werkstatt, deiner Bibliothek und den Community-Funktionen."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Entdeckung",
         "content": "Erkunde Geschichten und Universen anderer Nutzer. Lies Blicke hinter die Kulissen und ausführliche Blogbeiträge der Autoren. Finde deine nächste Lieblingslektüre!"
       },
       "social": {
-        "title": "Social",
+        "title": "Gemeinschaft",
         "content": "Geteilte Freude ist zehnfache Freude! Finde Gruppen von Gleichgesinnten, komm auf unseren Discord und entdecke, wer sonst noch bei Literary Universe ist!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Notizblock",
         "content": "Das Scratchpad ist dein persönliches Notizbuch. Es ist immer griffbereit, damit du Ideen, Notizen und Gedanken festhalten kannst."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Benachrichtigungen",
         "content": "Bleib auf dem Laufenden über Kommentare, neue Follower und alles andere, was in der Community passiert."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Meldungen",
         "content": "Tausche dich mit anderen Autoren und Beta-Lesern aus und arbeite gemeinsam an Projekten."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profil",
         "content": "Verwalte deine persönlichen Daten, Vorlieben und Kontoeinstellungen."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Werkstatt",
         "content": "Dein kreativer Raum zum Schreiben, Überarbeiten und Verwalten deiner Geschichten und Universen."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Über diese Seitenleiste erreichst du wichtige Funktionen und Werkzeuge schnell."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Bereit zum Erschaffen?",
       "content": "Für Autoren passiert die Magie in der Werkstatt! Beginne eine neue Geschichte, schreibe an einer bestehenden weiter oder baue dein Universum aus. Deine Leser warten!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Bereit zum Entdecken?",
       "content": "Für Leser ist die Entdeckung das Tor zu großartigen Geschichten! Erkunde neue Genres, folge deinen Lieblingsautoren und stelle Leselisten zusammen. Viel Spaß beim Lesen!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Zur Werkstatt",
+    "readerActionButton": "Zur Entdeckung",
     "takeTour": "Neu hier? Machen Sie eine kurze Tour durch Ihr Dashboard!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "Klicke auf den Titel, um ihn zu bearbeiten."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Anmerkungen des Autors",
       "content": "Schreibe persönliche Anmerkungen zu deinem Kapitel oder einfach eine Nachricht an dein Publikum. Sie wird deinen Lesern vor dem Kapitel angezeigt (genau wie hier) und eignet sich gut für Ankündigungen oder Gedanken zur bisherigen Geschichte."
     },
     "storyText": {
@@ -328,7 +328,7 @@
       "content": "Lies und beantworte Kommentare zu diesem Kapitel von Beta-Lesern, Mitarbeitern und anderen Lesern. Tausche dich mit deinem Publikum aus und erhalte wertvolles Feedback."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "To-dos & Aufgaben",
       "content": "Vor der Veröffentlichung gibt es wichtige Dinge zu prüfen. Hier verbergen sich eine To-do-Liste für die Zeit vor der Veröffentlichung und weitere kleine, interessante Punkte, auf die du achten kannst."
     },
     "ai": {
@@ -386,7 +386,7 @@
       "content": "Wirf einen Blick in die Einstellungen deiner Enzyklopädie: Dort wählst du die Kategorien aus, die du nutzen möchtest, legst eine Willkommensnachricht fest und bestimmst weitere Details."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Bereit zum Erschaffen!",
       "content": "Jetzt kennst du die Grundlagen! Kehre in deine Werkstatt zurück, um weiter an deinem Universum zu bauen, oder füge deiner Enzyklopädie Einträge hinzu. Viel Spaß beim Schreiben!"
     }
   },

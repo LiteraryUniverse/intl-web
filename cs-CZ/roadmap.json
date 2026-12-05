@@ -1,7 +1,7 @@
 {
   "roadmap.meta.description": "Plány na rozvoj literárního vesmíru.",
   "roadmap.ariaTimeOptions": "Výběr položek plánu na základě jejich statusu.",
-  "roadmap.state.backlog": "Backlog",
+  "roadmap.state.backlog": "Zásobník",
   "roadmap.state.inprogress": "Ve vývoji",
   "roadmap.state.preview": "Náhled",
   "roadmap.state.beta": "Beta",
@@ -14,7 +14,7 @@
   "roadmap.eta.q2.long": "Druhé čtvrtletí",
   "roadmap.eta.q3.long": "Třetí čtvrtletí",
   "roadmap.eta.q4.long": "Čtvrté čtvrtletí",
-  "roadmap.backlog": "Backlog",
+  "roadmap.backlog": "Zásobník",
   "roadmap.history": "Historie vývoje",
   "roadmap.item.inBacklog": "Plánujeme vytvoření této funkce v budoucnu.",
   "roadmap.item.inProgress": "Vývoj začal {startedAt, date}.",

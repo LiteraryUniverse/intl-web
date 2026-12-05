@@ -30,10 +30,10 @@
   "universe.storiesCount": "מספר הסיפורים הכולל ביקום",
   "universe.createdAt": "נוצר: {date}",
   "universe.authors.none": "אין מידע זמין על המחברים.",
-  "universe.blog.title": "{universe} - News & Updates",
+  "universe.blog.title": "{universe} - חדשות ועדכונים",
   "universe.fanarts.allowComments": "אפשרו תגובות",
-  "universe.createdby": "Created by",
+  "universe.createdby": "נוצר על ידי",
   "universe.fanArt.picture": "תמונת אמנות מעריצים",
-  "universe.stories": "Stories",
+  "universe.stories": "סיפורים",
   "universe.stories.otherLanguages": "בשפות אחרות"
 }

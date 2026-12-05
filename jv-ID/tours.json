@@ -1,420 +1,420 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
-    "skip": "Skip Tour",
-    "close": "Close Tour",
-    "end": "End Tour",
-    "progress": "Step {current, number} of {total, number}",
-    "keyboardHint": "Use arrow keys to navigate, ESC to close",
-    "start": "Start Tour"
+    "next": "Sabanjure",
+    "previous": "Sadurunge",
+    "skip": "Lewati Tur",
+    "close": "Tutup Tur",
+    "end": "Rampungake Tur",
+    "progress": "Langkah {current, number} saka {total, number}",
+    "keyboardHint": "Gunakake tombol panah kanggo navigasi, ESC kanggo nutup",
+    "start": "Miwiti Tur"
   },
   "dashboard": {
-    "title": "Welcome to Your Dashboard",
+    "title": "Sugeng Rawuh ing Dasbor Panjenengan",
     "welcome": {
-      "title": "Welcome to Literary Universe",
-      "content": "Let's take a quick tour of your dashboard to help you get started with your writing journey."
+      "title": "Sugeng Rawuh ing Literary Universe",
+      "content": "Ayo tur cendhak ing dasbor panjenengan supaya gampang miwiti lelampahan nulis."
     },
     "topMenu": {
-      "title": "Main Navigation",
-      "content": "This is your main navigation menu. Let's go through each item."
+      "title": "Navigasi Utama",
+      "content": "Iki menu navigasi utama panjenengan. Ayo dideleng siji-siji."
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
-        "content": "Your personal homepage with activity updates, and access to your workshop, library, and social features."
+        "title": "Dasbor",
+        "content": "Kaca utama pribadi panjenengan kanthi kabar aktivitas, lan akses menyang workshop, perpustakaan, lan fitur sosial."
       },
       "discovery": {
-        "title": "Discovery",
-        "content": "Explore stories and universes created by other users. Read behind the scenes and in-depth blog posts from the authors. Find your next favorite read!"
+        "title": "Panemuan",
+        "content": "Jelajahi crita lan jagad gaweyan pangguna liyane. Waca kiriman blog saka mburi layar lan sing jero saka para panulis. Temokake wacan favorit sabanjure!"
       },
       "social": {
-        "title": "Social",
-        "content": "Shared joy is 10x the joy! Find groups of like minded people, join our Discord and discover who else is on Literary Universe!"
+        "title": "Sosial",
+        "content": "Bungah sing dibagi iku bungah ping sepuluh! Temokake grup wong sing sapemikiran, gabung karo Discord kita lan temokake sapa wae sing ana ing Literary Universe!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
-        "content": "Scratchpad is your personal notebook that is always available for you to jot down ideas, notes, and thoughts."
+        "title": "Coret-coretan",
+        "content": "Coret-coretan iku buku cathetan pribadi panjenengan sing tansah cumepak kanggo nyathet ide, cathetan, lan pikiran."
       },
       "notifications": {
-        "title": "Notifications",
-        "content": "Stay updated with comments, follows, and other community interactions."
+        "title": "Notifikasi",
+        "content": "Tetep nganyari kabar babagan komentar, pandherek, lan interaksi komunitas liyane."
       },
       "messages": {
-        "title": "Messages",
-        "content": "Communicate with other writers, beta readers, and collaborate on projects."
+        "title": "Pesen",
+        "content": "Sesambungan karo panulis liya lan pamaca beta, lan kolaborasi ing proyek."
       },
       "profile": {
-        "title": "Profile",
-        "content": "Manage your personal information, preferences, and account settings."
+        "title": "Profil",
+        "content": "Atur informasi pribadi, preferensi, lan setelan akun panjenengan."
       },
       "workshop": {
         "title": "Workshop",
-        "content": "Your creative space for writing, editing, and managing your stories and universes."
+        "content": "Papan kreatif panjenengan kanggo nulis, nyunting, lan ngatur crita lan jagad panjenengan."
       },
       "library": {
-        "title": "Your Library",
-        "content": "Access all your saved stories, reading lists, and downloaded content in one place."
+        "title": "Perpustakaan Panjenengan",
+        "content": "Akses kabeh crita sing disimpen, dhaptar wacan, lan konten sing diundhuh ing sak panggonan."
       }
     },
     "leftMenu": {
-      "title": "Quick Access Menu",
-      "content": "This sidebar provides quick access to important features and tools."
+      "title": "Menu Akses Cepet",
+      "content": "Bilah sisih iki menehi akses cepet menyang fitur lan piranti penting."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
-      "content": "As a writer, your Workshop is where the magic happens! Start a new story, continue writing an existing one, or build out your universe. Your readers are waiting!"
+      "title": "Siap Nggawe?",
+      "content": "Minangka panulis, Workshop iku papan kedadeyane keajaiban! Miwiti crita anyar, nerusake crita sing wis ana, utawa mbangun jagad panjenengan. Para pamaca wis ngenteni!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
-      "content": "As a reader, Discovery is your gateway to amazing stories! Explore new genres, follow your favorite authors, and build your reading lists. Happy reading!"
+      "title": "Siap Njelajah?",
+      "content": "Minangka pamaca, Panemuan iku gapura menyang crita-crita apik tenan! Jelajahi genre anyar, ndherek panulis favorit, lan gawe dhaptar wacan panjenengan. Sugeng maos!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
-    "takeTour": "New here? Take a quick tour of your dashboard!"
+    "writerActionButton": "Menyang Workshop",
+    "readerActionButton": "Menyang Panemuan",
+    "takeTour": "Anyar ing kene? Ayo tur cendhak ing dasbor panjenengan!"
   },
   "workshop": {
-    "title": "Welcome to Your Workshop",
+    "title": "Sugeng Rawuh ing Workshop Panjenengan",
     "welcome": {
-      "title": "Welcome to Literary Universe Workshop",
-      "content": "Your Workshop is the heart of your creative journey on Literary Universe. Here you can create, manage, and collaborate on your stories and universes."
+      "title": "Sugeng Rawuh ing Workshop Literary Universe",
+      "content": "Workshop iku jantunge lelampahan kreatif panjenengan ing Literary Universe. Ing kene panjenengan bisa nggawe, ngatur, lan kolaborasi ing crita lan jagad panjenengan."
     },
     "theWay": {
-      "title": "The Way of the Author",
-      "content": "Track your progress as a writer with The Way of the Author. This gamified system helps you level up by completing writing milestones and engaging with the community. Click here to learn more about how it works."
+      "title": "Dalane Panulis",
+      "content": "Pantau kemajuan panjenengan minangka panulis nganggo Dalane Panulis. Sistem kaya dolanan iki mbantu munggah level kanthi ngrampungake tonggak nulis lan melu aktif ing komunitas. Klik ing kene kanggo sinau luwih akeh babagan carane kerjane."
     },
     "startCreating": {
-      "title": "Start Something New",
-      "content": "Start creating asks what you want to make: a universe for stories that share a world, a story that stands on its own, fan fiction, or a comic. It walks you through the first decisions and leaves you with a draft. Nothing is published until you publish it."
+      "title": "Miwiti Sing Anyar",
+      "content": "Miwiti nggawe takon apa sing arep panjenengan gawe: jagad kanggo crita-crita sing nuduhake donya sing padha, crita sing mandhiri, fan fiction, utawa komik. Iki nuntun panjenengan liwat keputusan-keputusan pisanan lan ninggalake draf. Ora ana sing diterbitake nganti panjenengan nerbitake."
     },
     "projects": {
-      "title": "All Your Projects",
-      "content": "Every universe, story, comic and audiobook you own or work on is listed here. The buttons on the right switch between covers and a compact list. Invitations to collaborate, translate or beta read show up above the list as requests you can accept or decline."
+      "title": "Kabeh Proyek Panjenengan",
+      "content": "Saben jagad, crita, komik lan buku audio sing panjenengan duweni utawa garap kadhaftar ing kene. Tombol ing sisih tengen ngalih antarane sampul lan dhaptar ringkes. Undhangan kanggo kolaborasi, nerjemahake utawa maca beta katon ing ndhuwur dhaptar minangka panjaluk sing bisa panjenengan tampa utawa tolak."
     },
     "filters": {
-      "title": "Find the Project You Need",
-      "content": "Access narrows the list to projects you own, projects you are on the team for, translations, or stories you review as a beta reader. Format and Status narrow it further, and Sort puts the most recently updated project first."
+      "title": "Temokake Proyek sing Dibutuhake",
+      "content": "Akses mbatesi dhaptar dadi proyek sing panjenengan duweni, proyek sing panjenengan dadi anggota tim, terjemahan, utawa crita sing panjenengan priksa minangka pamaca beta. Format lan Status mbatesi luwih adoh, lan Urut nyelehake proyek sing paling anyar dianyari ing ngarep."
     },
     "theWayFinish": {
-      "title": "Continue Your Journey",
-      "content": "Remember to check back here to see your progress on The Way of the Author. Keep writing, collaborating, and engaging with the community to level up! Now, let's start writing!"
+      "title": "Terusake Lelampahan Panjenengan",
+      "content": "Aja lali bali mrene kanggo ndeleng kemajuan panjenengan ing Dalane Panulis. Terus nulis, kolaborasi, lan aktif ing komunitas supaya munggah level! Saiki, ayo miwiti nulis!"
     }
   },
   "library": {
-    "title": "Your Personal Library",
+    "title": "Perpustakaan Pribadi Panjenengan",
     "continueReading": {
-      "title": "Continue Reading",
-      "content": "Welcome to your personal library! Here you can see the stories and universes you've added to track your reading progress. The Continue Reading section shows your most recently accessed content so you can easily pick up where you left off."
+      "title": "Terusake maca",
+      "content": "Sugeng rawuh ing perpustakaan pribadi panjenengan! Ing kene panjenengan bisa ndeleng crita lan jagad sing wis ditambahake kanggo mantau kemajuan maca. Bagean Terusake maca nuduhake konten sing paling anyar dibukak supaya panjenengan gampang nerusake saka panggonan sing ditinggal."
     },
     "all": {
-      "title": "Your Complete Library",
-      "content": "This tab shows everything in your library. The tabs beside it narrow it down to stories, purchases, audiobooks, manga and comics, or universes. Add a story or universe to your library to get updates and keep your place."
+      "title": "Perpustakaan Lengkap Panjenengan",
+      "content": "Tab iki nuduhake kabeh sing ana ing perpustakaan panjenengan. Tab ing jejere mbatesi dadi crita, tumbasan, buku audio, manga lan komik, utawa jagad. Tambahake crita utawa jagad menyang perpustakaan kanggo entuk kabar anyar lan njaga panggonan maca panjenengan."
     },
     "stories": {
-      "title": "Your Stories",
-      "content": "All the stories you've added to your library are organized here. Keep track of your reading progress, get notified about new chapters, and never lose your place in your favorite tales."
+      "title": "Crita Panjenengan",
+      "content": "Kabeh crita sing wis ditambahake menyang perpustakaan ditata ing kene. Pantau kemajuan maca, entuk kabar babagan bab anyar, lan ora bakal kelangan panggonan ing crita favorit panjenengan."
     },
     "universes": {
-      "title": "Your Universes",
-      "content": "Universes you've added to your library appear here. Stay updated on new stories within these universes, explore their encyclopedias, and engage with the community features."
+      "title": "Jagad Panjenengan",
+      "content": "Jagad sing wis ditambahake menyang perpustakaan katon ing kene. Tetep nganyari kabar babagan crita anyar ing jagad kasebut, jelajahi ensiklopedia-ne, lan melu fitur komunitas."
     },
     "readingLists": {
-      "title": "Reading Lists",
-      "content": "Create and manage your personal reading lists here. Organize stories by themes, series, or any criteria that makes sense to you. Share your lists with others or keep them private."
+      "title": "Dhaptar Wacan",
+      "content": "Gawe lan atur dhaptar wacan pribadi panjenengan ing kene. Tata crita miturut tema, seri, utawa kritéria apa wae sing cocog kanggo panjenengan. Bagekake dhaptar karo wong liya utawa simpen kanthi pribadi."
     },
     "personalNotes": {
-      "title": "Personal Notes",
-      "content": "With a platform subscription, you can add personal notes to any story, universe, or encyclopedia entry. Keep track of your thoughts, theories, and insights as you read and explore Literary Universe."
+      "title": "Cathetan Pribadi",
+      "content": "Kanthi langganan platform, panjenengan bisa nambahake cathetan pribadi ing crita, jagad, utawa entri ensiklopedia apa wae. Cathet pikiran, teori, lan wawasan panjenengan nalika maca lan njelajah Literary Universe."
     },
     "getStarted": {
-      "title": "Ready to Build Your Library?",
-      "content": "Start adding stories and universes to your library from Discovery. Track your reading progress, create reading lists, and enhance your experience with personal notes. Your literary journey awaits!"
+      "title": "Siap Mbangun Perpustakaan Panjenengan?",
+      "content": "Miwiti nambahake crita lan jagad menyang perpustakaan saka Panemuan. Pantau kemajuan maca, gawe dhaptar wacan, lan tambah apik pengalaman nganggo cathetan pribadi. Lelampahan sastra panjenengan wis ngenteni!"
     }
   },
   "universe": {
-    "title": "Universe Workshop",
+    "title": "Workshop Jagad",
     "welcome": {
-      "title": "Welcome to Your Universe Workshop!",
-      "content": "Congratulations on creating your first universe! This is your command center for building and managing your literary world. Let's explore all the powerful tools available to bring your universe to life."
+      "title": "Sugeng Rawuh ing Workshop Jagad Panjenengan!",
+      "content": "Sugeng, panjenengan wis nggawe jagad pisanan! Iki pusat kendhali kanggo mbangun lan ngatur donya sastra panjenengan. Ayo jelajahi kabeh piranti sing kasedhiya kanggo nguripake jagad panjenengan."
     },
     "stories": {
-      "title": "Manage Your Stories",
-      "content": "This is where you manage all the stories within your universe. Create new stories, edit existing ones, and organize your narrative across multiple interconnected tales. Each story can benefit from the shared universe encyclopedia and community features."
+      "title": "Atur Crita Panjenengan",
+      "content": "Ing kene panjenengan ngatur kabeh crita ing jagad panjenengan. Gawe crita anyar, sunting sing wis ana, lan tata narasi panjenengan ing pirang-pirang crita sing gegandhengan. Saben crita bisa entuk manfaat saka ensiklopedia jagad bebarengan lan fitur komunitas."
     },
     "encyclopedia": {
-      "title": "Build Your Encyclopedia",
-      "content": "Create and manage your universe's encyclopedia - the knowledge base that brings your world to life. Add characters, locations, lore, and other details that readers can explore. A rich encyclopedia makes your universe more immersive and helps readers understand the context of your stories."
+      "title": "Bangun Ensiklopedia Panjenengan",
+      "content": "Gawe lan atur ensiklopedia jagad panjenengan - basis kawruh sing nguripake donya panjenengan. Tambahake paraga, panggonan, legenda, lan rincian liyane sing bisa dijelajah para pamaca. Ensiklopedia sing sugih ndadekake jagad panjenengan luwih nyenengake lan mbantu pamaca mangerteni konteks crita panjenengan."
     },
     "page": {
-      "title": "Your Universe Page",
-      "content": "This is your universe's public page where visitors can learn about your world, read your stories, explore the encyclopedia, and engage with your community. Customize this page to showcase your universe and attract new readers."
+      "title": "Kaca Jagad Panjenengan",
+      "content": "Iki kaca umum jagad panjenengan, papan pangunjung bisa sinau babagan donya panjenengan, maca crita, njelajah ensiklopedia, lan melu komunitas. Atur kaca iki kanggo mameraké jagad panjenengan lan narik pamaca anyar."
     },
     "translations": {
-      "title": "Manage Translations",
-      "content": "Coordinate translations of your universe content into other languages. Manage translators, track progress, and ensure your stories reach a global audience. Translations help you connect with readers worldwide."
+      "title": "Atur Terjemahan",
+      "content": "Koordinasekna terjemahan isi jagad panjenengan menyang basa liya. Kelola penerjemah, pantau kemajuan, lan pesthekna crita panjenengan tekan pamaca ing saindenging donya. Terjemahan mbiyantu panjenengan nyambung karo pamaca ing sakehing panggonan."
     },
     "fanManager": {
-      "title": "Fan Manager",
-      "content": "Manage fan interactions and creations inspired by your universe. Track fan fiction, art, and other community content. Engage with your fans and build a thriving community around your world."
+      "title": "Pangelola penggemar",
+      "content": "Kelola interaksi lan karya penggemar sing kainspirasi saka jagad panjenengan. Pantau fan fiction, seni, lan isi komunitas liyane. Srawung karo penggemar lan bangun komunitas sing ngrembaka ing sakubenging donya panjenengan."
     },
     "statistics": {
-      "title": "Track Your Success",
-      "content": "Monitor your universe's performance with detailed analytics. See reader engagement, popular stories, encyclopedia views, and other metrics that help you understand what resonates with your audience."
+      "title": "Pantau Suksese Panjenengan",
+      "content": "Pantau kinerja jagad panjenengan nganggo analitik sing rinci. Delengen keterlibatan pamaca, crita populer, tampilan ensiklopedia, lan metrik liyane sing mbiyantu panjenengan ngerti apa sing disenengi pamaca."
     },
     "forum": {
-      "title": "Internal Planning Forum",
-      "content": "Your universe's internal forum for planning and coordination with collaborators and translators. Discuss story arcs, world-building details, and coordinate your creative efforts. This private space helps your team work together effectively."
+      "title": "Forum Perencanaan Internal",
+      "content": "Forum internal jagad panjenengan kanggo perencanaan lan koordinasi karo kolaborator lan penerjemah. Rembugen alur crita, rincian mbangun donya, lan koordinasekna upaya kreatif panjenengan. Papan pribadi iki mbiyantu tim panjenengan nyambut gawe bebarengan kanthi efektif."
     },
     "collaborators": {
-      "title": "Manage Collaborators",
-      "content": "Invite writers, artists, and other creators to collaborate on your universe. Assign roles and permissions, manage access levels, and build a team to help develop your world together."
+      "title": "Kelola Kolaborator",
+      "content": "Undang panulis, seniman, lan kreator liyane kanggo kolaborasi ing jagad panjenengan. Wenehana peran lan idin, kelola tingkat akses, lan bangun tim kanggo ngembangake donya panjenengan bebarengan."
     },
     "monetization": {
-      "title": "Revenue Settings",
-      "content": "Configure how you monetize your universe and its content. Set up premium access, manage subscriptions, and establish revenue sharing with collaborators. Turn your creative work into a sustainable income stream."
+      "title": "Setelan Pangasilan",
+      "content": "Atur carane panjenengan entuk pangasilan saka jagad lan isine. Atur akses premium, kelola langganan, lan tetepake bagi asil karo kolaborator. Dadekna karya kreatif panjenengan sumber pangasilan sing lestari."
     },
     "resolutionCenter": {
-      "title": "Resolution Center",
-      "content": "Handle disputes, content violations, and other issues that may arise in your universe. This centralized system helps maintain a positive community and resolve conflicts efficiently."
+      "title": "Pusat Penyelesaian",
+      "content": "Tangani regejegan, pelanggaran isi, lan masalah liyane sing bisa muncul ing jagad panjenengan. Sistem terpusat iki mbiyantu njaga komunitas sing positif lan ngrampungake konflik kanthi efisien."
     },
     "settings": {
-      "title": "Universe Settings",
-      "content": "Configure your universe's core settings including privacy, access controls, categories, and other fundamental options. These settings determine how your universe operates and who can interact with it."
+      "title": "Setelan Jagad",
+      "content": "Atur setelan utama jagad panjenengan kalebu privasi, kontrol akses, kategori, lan pilihan dhasar liyane. Setelan iki nemtokake carane jagad panjenengan mlaku lan sapa sing bisa srawung karo jagad kasebut."
     },
     "forumSettings": {
-      "title": "Forum Configuration",
-      "content": "Fine-tune your universe forum settings. Create categories, set moderation rules, configure permissions, and customize the discussion spaces to best serve your community needs."
+      "title": "Konfigurasi Forum",
+      "content": "Setel forum jagad panjenengan kanthi rinci. Gawe kategori, tetepake aturan moderasi, atur idin, lan sesuekna papan diskusi supaya cocog karo kabutuhan komunitas panjenengan."
     },
     "getStarted": {
-      "title": "Ready to Build Your Universe?",
-      "content": "You now have all the tools you need to create a rich, engaging universe. Start by adding some stories, building out your encyclopedia, and inviting collaborators. Your literary world awaits creation!"
+      "title": "Siap Mbangun Jagad Panjenengan?",
+      "content": "Saiki panjenengan wis duwe kabeh piranti kanggo nggawe jagad sing sugih lan narik kawigaten. Wiwitana kanthi nambahake sawetara crita, ngembangake ensiklopedia, lan ngundang kolaborator. Donya sastra panjenengan ngenteni digawe!"
     }
   },
   "story": {
-    "title": "Story Dashboard",
+    "title": "Dasbor Crita",
     "welcome": {
-      "title": "Welcome to Your Story Dashboard!",
-      "content": "This is your story's command center where you manage all aspects of your narrative. Here you can write chapters, organize your story structure, collaborate with others, and track your progress. Let's explore the key features."
+      "title": "Sugeng Rawuh ing Dasbor Crita Panjenengan!",
+      "content": "Iki pusat kendali crita panjenengan, papan kanggo ngelola kabeh aspek narasi panjenengan. Ing kene panjenengan bisa nulis bab, ngatur struktur crita, kolaborasi karo wong liya, lan mantau kemajuan. Ayo dideleng fitur-fitur utamane."
     },
     "addChapter": {
-      "title": "Adding New Chapters",
-      "content": "This is where you add new chapters to your story. Click the \"New chapter\" button to create a new chapter. Your story will automatically organize chapters in the correct order. You can also add chapters from the bottom of the chapter list."
+      "title": "Nambah Bab Anyar",
+      "content": "Ing kene panjenengan nambah bab anyar ing crita panjenengan. Klik tombol \"Bab anyar\" kanggo nggawe bab anyar. Crita panjenengan bakal ngurutake bab kanthi otomatis. Panjenengan uga bisa nambah bab saka ngisor dhaptar bab."
     },
     "statistics": {
-      "title": "Track Your Progress",
-      "content": "Monitor your writing progress and audience engagement with detailed statistics. See how many readers you have, track chapter views, and analyze your story's performance over time."
+      "title": "Pantau Kemajuan Panjenengan",
+      "content": "Pantau kemajuan nulis lan keterlibatan pamaca nganggo statistik sing rinci. Delengen pira pamaca panjenengan, pantau tampilan bab, lan analisis kinerja crita panjenengan saka wektu menyang wektu."
     },
     "collaborators": {
-      "title": "Manage Collaborators",
-      "content": "Invite other writers to collaborate on your story. Assign different roles and permissions, coordinate writing efforts, and manage your creative team. Perfect for group writing projects."
+      "title": "Kelola Kolaborator",
+      "content": "Undang panulis liya kanggo kolaborasi ing crita panjenengan. Wenehana peran lan idin sing beda, koordinasekna upaya nulis, lan kelola tim kreatif panjenengan. Cocog kanggo proyek nulis bebarengan."
     },
     "translations": {
-      "title": "Translation Management",
-      "content": "Coordinate translations of your story into other languages. Manage translators, track translation progress, and make your story accessible to a global audience."
+      "title": "Pangelolaan Terjemahan",
+      "content": "Koordinasekna terjemahan crita panjenengan menyang basa liya. Kelola penerjemah, pantau kemajuan terjemahan, lan dadekna crita panjenengan bisa diakses pamaca ing saindenging donya."
     },
     "monetization": {
-      "title": "Revenue Settings",
-      "content": "Configure how you monetize your story. Set up premium chapters, manage subscription options, and establish revenue sharing with collaborators. Turn your writing into income."
+      "title": "Setelan Pangasilan",
+      "content": "Atur carane panjenengan entuk pangasilan saka crita panjenengan. Atur bab premium, kelola pilihan langganan, lan tetepake bagi asil karo kolaborator. Dadekna tulisan panjenengan pangasilan."
     },
     "settings": {
-      "title": "Story Settings",
-      "content": "Configure your story's core settings including privacy, publication options, categories, and other fundamental preferences. These settings determine how your story appears and functions."
+      "title": "Setelan Crita",
+      "content": "Atur setelan utama crita panjenengan kalebu privasi, pilihan publikasi, kategori, lan preferensi dhasar liyane. Setelan iki nemtokake carane crita panjenengan katon lan mlaku."
     },
     "notes": {
-      "title": "Overview Notes",
-      "content": "Keep track of your story's overall structure, plot points, character arcs, and important notes. This is your personal planning space for organizing your narrative."
+      "title": "Cathetan Ringkesan",
+      "content": "Cathet struktur crita sacara sakabehe, titik plot, perkembangan paraga, lan cathetan penting. Iki papan perencanaan pribadi panjenengan kanggo ngatur narasi."
     },
     "challenges": {
-      "title": "Personal Writing Challenges",
-      "content": "Set personal writing goals and track your progress with challenges. Create daily or weekly word count targets, set deadlines for chapters, and motivate yourself to maintain consistent writing habits. This is your private tool for staying on track with your writing schedule."
+      "title": "Tantangan Nulis Pribadi",
+      "content": "Tetepake target nulis pribadi lan pantau kemajuan panjenengan nganggo tantangan. Gawe target jumlah tembung saben dina utawa saben minggu, tetepake tenggat kanggo bab, lan semangati dhiri supaya ajeg nulis. Iki piranti pribadi panjenengan supaya tetep miturut jadwal nulis."
     },
     "storylines": {
-      "title": "Storylines Management",
-      "content": "Organize your story into different plotlines and threads. Track character arcs, subplots, and narrative elements. Perfect for complex stories with multiple interconnected elements."
+      "title": "Pangelolaan Alur Crita",
+      "content": "Atur crita panjenengan dadi alur lan benang crita sing beda-beda. Pantau perkembangan paraga, subplot, lan unsur narasi. Cocog kanggo crita kompleks sing duwe akeh unsur sing gegandhengan."
     },
     "scenesManager": {
-      "title": "Scenes Manager",
-      "content": "Organize and manage individual scenes within your chapters. Track scene progress, reorder scenes, and maintain the flow of your narrative structure."
+      "title": "Pangelola Adegan",
+      "content": "Atur lan kelola saben adegan ing bab-bab panjenengan. Pantau kemajuan adegan, urutna maneh adegan, lan jaga ilining struktur narasi panjenengan."
     },
     "legal": {
-      "title": "Legal Documents",
-      "content": "Access important legal documents related to your story, including copyright information, publishing agreements, and rights management. Keep your legal affairs in order."
+      "title": "Dokumen Hukum",
+      "content": "Akses dokumen hukum penting sing gegayutan karo crita panjenengan, kalebu informasi hak cipta, perjanjian penerbitan, lan pangelolaan hak. Jaga urusan hukum panjenengan tetep tertib."
     },
     "publicVersion": {
-      "title": "Public Version",
-      "content": "View your story as it appears to readers on the public site. Check formatting, test links, and ensure everything looks perfect before sharing with your audience."
+      "title": "Versi Umum",
+      "content": "Delengen crita panjenengan kaya sing katon dening pamaca ing situs umum. Priksa format, tes pranala, lan pesthekna kabeh katon apik sadurunge dibagekake marang pamaca."
     },
     "sharing": {
-      "title": "Share Your Story",
-      "content": "Share your story on social media with pre-prepared text and links for popular platforms. Get ready-to-use content that showcases your work and helps you reach new readers across different social networks."
+      "title": "Bagekna Crita Panjenengan",
+      "content": "Bagekna crita panjenengan ing media sosial nganggo teks lan pranala sing wis disiapake kanggo platform populer. Entuk isi siap pakai sing nampilake karya panjenengan lan mbiyantu tekan pamaca anyar ing maneka jaringan sosial."
     },
     "resolutionCenter": {
-      "title": "Resolution Center",
-      "content": "Handle any legal disputes, Terms of Service violations, or other issues related to your story. This centralized center lists all reported problems and provides tools to resolve conflicts and maintain a positive community environment."
+      "title": "Pusat Penyelesaian",
+      "content": "Tangani regejegan hukum, pelanggaran Katentuan Layanan, utawa masalah liyane sing gegayutan karo crita panjenengan. Pusat iki nampilake kabeh masalah sing dilaporake lan nyedhiyakake piranti kanggo ngrampungake konflik lan njaga swasana komunitas sing positif."
     },
     "statuses": {
-      "title": "Story Status Management",
-      "content": "Control your story's publication status with these important options. \"Active\" means your story is being updated regularly. \"On hiatus\" indicates a temporary break. \"Cancelled\" means you've stopped writing. \"Finished\" marks your story complete. Choose the status that best reflects your current writing situation. Note: Stories automatically change to \"On hiatus\" after 6 months of no development, and to \"Cancelled\" after another 6 months of inactivity."
+      "title": "Pangelolaan Status Crita",
+      "content": "Kendalekna status publikasi crita panjenengan nganggo pilihan penting iki. \"Aktif\" tegese crita panjenengan dianyari kanthi ajeg. \"Hiatus\" nuduhake leren sauntara. \"Dibatalake\" tegese panjenengan wis mandheg nulis. \"Rampung\" nandhani crita panjenengan wis rampung. Pilih status sing paling cocog karo kahanan nulis panjenengan saiki. Cathetan: Crita kanthi otomatis dadi \"Hiatus\" sawise 6 sasi ora ana perkembangan, lan dadi \"Dibatalake\" sawise 6 sasi maneh ora aktif."
     },
     "getStarted": {
-      "title": "Ready to Start Writing?",
-      "content": "You now know how to manage every aspect of your story. Start by adding your first chapter, then explore the various tools available. Your story awaits creation!"
+      "title": "Siap Miwiti Nulis?",
+      "content": "Saiki panjenengan wis ngerti carane ngelola saben aspek crita panjenengan. Wiwitana kanthi nambah bab kapisan, banjur jelajahi maneka piranti sing kasedhiya. Crita panjenengan ngenteni digawe!"
     }
   },
   "storyEditor": {
-    "title": "Story Editor Tour",
+    "title": "Tur Editor Crita",
     "welcome": {
-      "title": "Welcome to the Story Editor!",
-      "content": "This is your writing workspace where you'll craft your stories. The editor provides powerful tools to help you write, organize, and publish your work. Let's explore the key features."
+      "title": "Sugeng rawuh ing Editor Crita!",
+      "content": "Iki papan nulismu kanggo nggawe crita-critamu. Editor iki nyedhiyakake piranti sing kuwat kanggo mbantu sampeyan nulis, ngatur, lan nerbitake karya. Ayo ditliti fitur-fitur utamane."
     },
     "textSize": {
-      "title": "Text Size Control",
-      "content": "Adjust the text size for comfortable reading while you write. Switch between normal and large text sizes to reduce eye strain during long writing sessions."
+      "title": "Kontrol Ukuran Teks",
+      "content": "Atur ukuran teks supaya kepenak diwaca nalika nulis. Ganti antarane ukuran teks normal lan gedhe kanggo ngurangi mripat kesel nalika nulis suwe."
     },
     "darkMode": {
-      "title": "Dark Mode Toggle",
-      "content": "Switch between light and dark themes. Dark mode is easier on the eyes during nighttime writing sessions and helps maintain focus."
+      "title": "Ganti Mode Peteng",
+      "content": "Ganti antarane tema padhang lan peteng. Mode peteng luwih kepenak kanggo mripat nalika nulis bengi lan mbantu tetep fokus."
     },
     "accessibility": {
-      "title": "Accessibility Tools",
-      "content": "Access dyslexia-friendly fonts, paragraph highlighting, and other accessibility features for your comfort."
+      "title": "Piranti Aksesibilitas",
+      "content": "Gunakake font sing ramah disleksia, sorotan paragraf, lan fitur aksesibilitas liyane supaya luwih kepenak."
     },
     "asideToggle": {
-      "title": "Toggle Aside Panel",
-      "content": "Show or hide the aside panel. The aside contains helpful tools like your scratchpad, story notes, encyclopedia, comments, and AI assistant."
+      "title": "Tampilake/Delikake Panel Sisih",
+      "content": "Tampilake utawa delikake panel sisih. Panel sisih ngemot piranti sing migunani kaya coret-coretan, cathetan crita, ensiklopedia, komentar, lan asisten AI."
     },
     "fullscreen": {
-      "title": "Fullscreen Mode",
-      "content": "Enter fullscreen mode to maximize your writing space and eliminate distractions. Perfect for focused writing sessions."
+      "title": "Mode Layar Kebak",
+      "content": "Mlebu mode layar kebak kanggo nggedhekake papan nulis lan ngilangi gangguan. Cocog kanggo nulis kanthi fokus."
     },
     "saveButton": {
-      "title": "Save Your Work",
-      "content": "Save your draft automatically. Your work is saved as you type, but you can also manually save at any time."
+      "title": "Simpen Karyamu",
+      "content": "Draf sampeyan disimpen kanthi otomatis. Karyamu disimpen sajrone ngetik, nanging sampeyan uga bisa nyimpen kanthi manual kapan wae."
     },
     "publishMenu": {
-      "title": "Publishing Options",
-      "content": "Once you are done with your draft it is time to create a revision. You can create a revision for beta readers or for the public. Once you decide to publish you get control of when the chapter goes live."
+      "title": "Pilihan Nerbitake",
+      "content": "Yen drafmu wis rampung, wektune nggawe revisi. Sampeyan bisa nggawe revisi kanggo pamaca beta utawa kanggo umum. Yen wis mutusake nerbitake, sampeyan sing ngatur kapan bab kasebut tayang."
     },
     "chapterTitle": {
-      "title": "Chapter Title",
-      "content": "Click on the title to edit its name."
+      "title": "Judhul Bab",
+      "content": "Klik judhul kanggo nyunting jenenge."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
-      "content": "Write personal notes about your chapter or just a message to the audience. This will be shown before the chapter to your readers (just like here) and is an effective way to make announcements or share thoughts about the story so far."
+      "title": "Cathetan Panulis",
+      "content": "Tulis cathetan pribadi babagan bab sampeyan utawa mung pesen kanggo pamaca. Iki bakal ditampilake sadurunge bab marang pamaca (kaya ing kene) lan dadi cara sing efektif kanggo nggawe pengumuman utawa nuduhake pikiran babagan crita nganti saiki."
     },
     "storyText": {
-      "title": "Main Story Text",
-      "content": "This is your main writing area where your story comes to life. Write your chapter content here with full rich text editing capabilities."
+      "title": "Teks Crita Utama",
+      "content": "Iki area nulis utamamu ing ngendi critamu urip. Tulis isi bab ing kene kanthi kemampuan nyunting teks sugih sing lengkap."
     },
     "asidePanel": {
-      "title": "Sidebar Toolbox",
-      "content": "The aside panel contains helpful tools and information. Use the menu at the top to switch between different views like your scratchpad, encyclopedia references, comments, and AI Assistant."
+      "title": "Kothak Piranti Sidebar",
+      "content": "Panel sisih ngemot piranti lan informasi sing migunani. Gunakake menu ing ndhuwur kanggo ganti tampilan kaya coret-coretan, referensi ensiklopedia, komentar, lan Asisten AI."
     },
     "scratchpad": {
-      "title": "Personal Scratchpad",
-      "content": "Your personal scratchpad is always available for jotting down ideas, notes, or inspiration. Keep track of thoughts that don't fit in the main story but might be useful later."
+      "title": "Coret-coretan Pribadi",
+      "content": "Coret-coretan pribadimu tansah cumawis kanggo nyathet gagasan, cathetan, utawa inspirasi. Cathet pikiran sing ora cocog ing crita utama nanging bisa migunani mengko."
     },
     "asideNotes": {
-      "title": "Story Notes",
-      "content": "Access your story's overall notes and planning materials. Keep track of plot outlines, character arcs, world-building details, and other organizational information."
+      "title": "Cathetan Crita",
+      "content": "Bukak cathetan umum lan bahan perencanaan critamu. Cathet rerangka plot, perkembangan paraga, rincian mbangun jagad, lan informasi organisasi liyane."
     },
     "encyclopedia": {
-      "title": "Encyclopedia Access",
-      "content": "Quick access to your universe's encyclopedia. Reference character details, locations, lore, and other world-building elements while you write. Other buttons here will allow you to search and add new entries."
+      "title": "Akses Ensiklopedia",
+      "content": "Akses cepet menyang ensiklopedia jagadmu. Delengen rincian paraga, lokasi, legenda, lan unsur mbangun jagad liyane nalika nulis. Tombol liyane ing kene bisa kanggo nggoleki lan nambah entri anyar."
     },
     "comments": {
-      "title": "Chapter Comments",
-      "content": "View and respond to comments on this chapter from beta readers, collaborators, and other readers. Engage with your audience and get valuable feedback."
+      "title": "Komentar Bab",
+      "content": "Deleng lan wangsuli komentar ing bab iki saka pamaca beta, kolaborator, lan pamaca liyane. Sesambungan karo pamacamu lan entuk masukan sing aji."
     },
     "todo": {
-      "title": "Todos & Task",
-      "content": "Before you publish there are important things to check on. A pre-publish To Do list and other smaller interesting things to check on hide here."
+      "title": "Tugas & Gaweyan",
+      "content": "Sadurunge nerbitake, ana prekara penting sing kudu dipriksa. Dhaptar tugas sadurunge nerbitake lan prekara cilik menarik liyane sing kudu dipriksa ndhelik ing kene."
     },
     "ai": {
-      "title": "AI Assistant",
-      "content": "Ask the assistant about your story, universe and encyclopedia. It can check consistency, proofread a passage or look something up. It answers questions about your writing and does not write for you. It runs on your own API key, which you add in your settings."
+      "title": "Asisten AI",
+      "content": "Takon marang asisten babagan crita, jagad, lan ensiklopediamu. Asisten bisa mriksa konsistensi, mriksa ejaan sawijining perangan, utawa nggoleki samubarang. Asisten mangsuli pitakonan babagan tulisanmu lan ora nulis kanggo sampeyan. Asisten mlaku nganggo kunci API sampeyan dhewe, sing ditambahake ing setelan."
     },
     "getStarted": {
-      "title": "Ready to Start Writing?",
-      "content": "You now know how to use all the powerful features of the story editor. Start writing your chapter, explore the tools as you need them. If you ever need help check out our help, The Way of the Author or reach out to us. Now let's write some stories!"
+      "title": "Siap Miwiti Nulis?",
+      "content": "Saiki sampeyan wis ngerti carane nggunakake kabeh fitur editor crita. Miwiti nulis bab sampeyan, tliti piranti-pirantine yen dibutuhake. Yen butuh pitulung, deleng pitulung kita, Dalane Panulis, utawa hubungi kita. Saiki ayo nulis crita!"
     }
   },
   "storyTranslator": {
-    "title": "Story Translator Tour",
+    "title": "Tur Penerjemah Crita",
     "welcome": {
-      "title": "Welcome to the Story Translator!",
-      "content": "Let’s take a quick look around. Use this workspace to translate the original text while keeping reference material at your fingertips."
+      "title": "Sugeng rawuh ing Penerjemah Crita!",
+      "content": "Ayo ndeleng sakubenge sedhela. Gunakake papan kerja iki kanggo nerjemahake teks asli nalika bahan referensi tetep cedhak."
     },
     "originalColumn": {
-      "title": "Original Text on the Left",
-      "content": "The left side shows the original chapter and author notes. Keep it open as your reference while you work."
+      "title": "Teks Asli ing Sisih Kiwa",
+      "content": "Sisih kiwa nuduhake bab asli lan cathetan panulis. Bukaken minangka referensi nalika sampeyan nyambut gawe."
     },
     "translationColumn": {
-      "title": "Translate on the Right",
-      "content": "Write your translation on the right. Everything you save here becomes the version that readers of this language will see."
+      "title": "Terjemahake ing Sisih Tengen",
+      "content": "Tulis terjemahanmu ing sisih tengen. Kabeh sing sampeyan simpen ing kene dadi versi sing bakal dideleng pamaca basa iki."
     },
     "encyclopedia": {
-      "title": "Universe Encyclopedia Access",
-      "content": "Need lore or terminology? In our sidebar you can find access to the universe encyclopedia to get a better understanding of the universe."
+      "title": "Akses Ensiklopedia Jagad",
+      "content": "Butuh legenda utawa istilah? Ing sidebar kita sampeyan bisa mbukak ensiklopedia jagad supaya luwih mangerteni jagad kasebut."
     }
   },
   "encyclopedia": {
-    "title": "Welcome to the Encyclopedia",
+    "title": "Sugeng rawuh ing Ensiklopedia",
     "welcome": {
-      "title": "Your Universe Encyclopedia",
-      "content": "Welcome to your encyclopedia! This is where you organize all the knowledge about your universe and share them with your fans."
+      "title": "Ensiklopedia Jagadmu",
+      "content": "Sugeng rawuh ing ensiklopediamu! Ing kene sampeyan ngatur kabeh kawruh babagan jagadmu lan nuduhake marang para penggemarmu."
     },
     "tabs": {
-      "title": "Organize Your Content",
-      "content": "Switch between \"Categories\" and \"Groups\" views. Categories show entries organized by type (Characters, Locations, etc.), while Groups let you view entries by their custom field groupings that is set by parent entries and so on."
+      "title": "Atur Isimu",
+      "content": "Ganti antarane tampilan \"Kategori\" lan \"Grup\". Kategori nuduhake entri sing diatur miturut jinis (Paraga, Lokasi, lsp.), dene Grup ngidini sampeyan ndeleng entri miturut klompok kolom kustom sing disetel dening entri induk lan sapiturute."
     },
     "categories": {
-      "title": "Your Categories",
-      "content": "Here are your encyclopedia categories. Each category has its own template for organizing information. Click on any category to expand it and see the entries within."
+      "title": "Kategorimu",
+      "content": "Iki kategori ensiklopediamu. Saben kategori duwe cithakan dhewe kanggo ngatur informasi. Klik kategori apa wae kanggo mbukak lan ndeleng entri ing njerone."
     },
     "search": {
-      "title": "Find What You Need",
-      "content": "Use the search to quickly find any entry in your encyclopedia. Search by name, content, or tags to locate information instantly."
+      "title": "Golek Apa sing Dibutuhake",
+      "content": "Gunakake panelusuran kanggo nemokake entri apa wae ing ensiklopediamu kanthi cepet. Golek miturut jeneng, isi, utawa tag kanggo nemokake informasi sanalika."
     },
     "add": {
-      "title": "Create New Entries",
-      "content": "Add new entries to your encyclopedia. Each category has its own form template to get you started, but you can adjust them as you wish."
+      "title": "Gawe Entri Anyar",
+      "content": "Tambahake entri anyar menyang ensiklopediamu. Saben kategori duwe cithakan formulir dhewe kanggo miwiti, nanging sampeyan bisa ngowahi sakarepe."
     },
     "settings": {
-      "title": "Customize Your Encyclopedia",
-      "content": "Make sure to check your encyclopedia settings to select which categories you want to use, set welcome message and set other encyclopedia details."
+      "title": "Atur Ensiklopediamu",
+      "content": "Aja lali mriksa setelan ensiklopediamu kanggo milih kategori sing arep digunakake, nyetel pesen sambutan, lan nyetel rincian ensiklopedia liyane."
     },
     "finish": {
-      "title": "Ready to Create!",
-      "content": "Now you know the basics! Return to your workshop to continue building your universe, or start adding entries to your encyclopedia. Happy writing!"
+      "title": "Siap Nggawe!",
+      "content": "Saiki sampeyan wis ngerti dhasare! Bali menyang workshop kanggo nerusake mbangun jagadmu, utawa miwiti nambah entri ing ensiklopediamu. Sugeng nulis!"
     }
   },
   "betaReader": {
-    "title": "Beta Reader Guide",
+    "title": "Pandhuan Pamaca Beta",
     "welcome": {
-      "title": "Welcome to Beta Reading!",
-      "content": "As a beta reader, you play a crucial role in helping authors improve their stories. Your feedback helps catch issues, improve clarity, and make stories more enjoyable for readers. This guide will show you how to navigate the beta reading interface and provide effective feedback."
+      "title": "Sugeng rawuh ing Maca Beta!",
+      "content": "Minangka pamaca beta, sampeyan duwe peran penting kanggo mbantu panulis nambahi apike critane. Masukanmu mbantu nemokake masalah, nambah kajelasan, lan nggawe crita luwih nyenengake kanggo pamaca. Pandhuan iki bakal nuduhake carane nggunakake antarmuka maca beta lan menehi masukan sing efektif."
     },
     "comments": {
-      "title": "Your Primary Communication Tool",
-      "content": "This is where you leave comments for the author! Click here to open the comments panel. You can add general chapter feedback, highlight specific passages, ask questions, or suggest improvements. Your comments are the main way you communicate with the author."
+      "title": "Piranti Komunikasi Utamamu",
+      "content": "Ing kene sampeyan ninggalake komentar kanggo panulis! Klik ing kene kanggo mbukak panel komentar. Sampeyan bisa nambah masukan umum babagan bab, nyorot perangan tartamtu, takon, utawa ngusulake perbaikan. Komentarmu minangka cara utama sesambungan karo panulis."
     },
     "commentsInterface": {
-      "title": "Commenting Interface",
-      "content": "In the comments panel, you can see existing feedback from other beta readers and add your own. Use the comment box at the bottom to share your thoughts. Be specific about what works well and what could be improved - constructive feedback is most helpful!"
+      "title": "Antarmuka Komentar",
+      "content": "Ing panel komentar, panjenengan bisa ndeleng tanggapan saka pamaca beta liyane lan nambah tanggapan panjenengan dhewe. Gunakna kothak komentar ing ngisor kanggo mbagekake pamikiran panjenengan. Sebutna kanthi cetha apa sing wis apik lan apa sing isih bisa didandani - tanggapan sing mbangun iku sing paling mbiyantu!"
     },
     "passage": {
       "title": "Komentari sawijining bagean",
       "content": "Pilih bagean ing teks lan klik gelembung omongan sing metu kanggo ngutip ing komentar sampeyan. Ing komentar, klik bagean sing dikutip kanggo mlumpat menyang panggonane ing teks."
     },
     "readingTools": {
-      "title": "Reading Tools",
-      "content": "Use these tools to customize your reading experience. You can adjust text size, toggle dark mode, and enable accessibility features like Open Dyslexic font or paragraph highlighting to make reading more comfortable."
+      "title": "Piranti Maca",
+      "content": "Gunakna piranti iki kanggo nyesuekake pengalaman maca panjenengan. Panjenengan bisa ngatur ukuran teks, nguripake utawa mateni mode peteng, lan ngaktifake fitur aksesibilitas kayata font Open Dyslexic utawa sorotan paragraf supaya maca luwih kepenak."
     },
     "getStarted": {
-      "title": "Ready to Provide Feedback?",
-      "content": "Now you know how to navigate the beta reading interface and use the comments feature to communicate with authors. Start by reading the chapter, then open the sidebar and share your thoughtful feedback. Your input helps authors create better stories!"
+      "title": "Siap Menehi Tanggapan?",
+      "content": "Saiki panjenengan wis ngerti carane nggunakake antarmuka maca beta lan fitur komentar kanggo sesrawungan karo panulis. Wiwitana kanthi maca bab, banjur bukak sidebar lan bagekna tanggapan panjenengan sing wis dipikir kanthi permati. Masukan panjenengan mbiyantu panulis nggawe crita sing luwih apik!"
     }
   }
 }

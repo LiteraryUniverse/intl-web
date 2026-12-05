@@ -21,7 +21,7 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Přehled",
         "content": "Vaše osobní domovská stránka s aktualizacemi aktivit a přístupem k dílně, knihovně a sociálním funkcím."
       },
       "discovery": {
@@ -29,7 +29,7 @@
         "content": "Prozkoumejte příběhy a vesmíry, které vytvořili ostatní uživatelé. Přečtěte si, jak díla vznikala, a podrobné blogové příspěvky autorů. Najděte si své příští oblíbené čtení!"
       },
       "social": {
-        "title": "Social",
+        "title": "Sociální",
         "content": "Sdílená radost je 10x větší radost! Najděte skupiny stejně smýšlejících lidí, připojte se k našemu Discordu a zjistěte, kdo další je na Literary Universe!"
       },
       "scratchpad": {
@@ -62,11 +62,11 @@
       "content": "Tento postranní panel poskytuje rychlý přístup k důležitým funkcím a nástrojům."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Připraveni tvořit?",
       "content": "Vaše dílna je pro spisovatele místem, kde se odehrává kouzlo! Začněte psát nový příběh, pokračujte v psaní stávajícího nebo budujte svůj vesmír. Vaši čtenáři čekají!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Připraveni objevovat?",
       "content": "Pro Vás jako čtenáře je Objevování branou k úžasným příběhům! Prozkoumávejte nové žánry, sledujte své oblíbené autory a sestavujte si seznamy četby. Příjemné čtení!"
     },
     "writerActionButton": "Jít do dílny",
@@ -328,7 +328,7 @@
       "content": "Prohlížejte si komentáře k této kapitole od beta čtenářů, spolupracovníků i ostatních čtenářů a odpovídejte na ně. Buďte v kontaktu se svým publikem a získejte cennou zpětnou vazbu."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Úkoly",
       "content": "Před zveřejněním je potřeba zkontrolovat několik důležitých věcí. Tady se skrývá seznam úkolů před publikováním a další drobnosti, na které stojí za to se podívat."
     },
     "ai": {
@@ -386,7 +386,7 @@
       "content": "Nezapomeňte se podívat do nastavení encyklopedie, kde si vyberete, které kategorie chcete používat, nastavíte uvítací zprávu a další podrobnosti encyklopedie."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Připraveno k tvorbě!",
       "content": "Nyní znáte základy! Vraťte se do dílny a pokračujte v budování Vašeho literárního světa nebo začněte přidávat záznamy do encyklopedie. Šťastné psaní!"
     }
   },

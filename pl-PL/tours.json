@@ -1,11 +1,11 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
+    "next": "Dalej",
+    "previous": "Wstecz",
     "skip": "Pomiń przewodnik",
     "close": "Zamknij przewodnik",
     "end": "Zakończ przewodnik",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Krok {current, number} z {total, number}",
     "keyboardHint": "Nawiguj klawiszami strzałek, ESC zamyka",
     "start": "Rozpocznij przewodnik"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Pulpit nawigacyjny",
         "content": "Twoja osobista strona główna z nowościami o aktywności oraz dostępem do warsztatu, biblioteczki i funkcji społecznościowych."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Odkrywaj",
         "content": "Poznawaj opowieści i uniwersa stworzone przez innych użytkowników. Zajrzyj za kulisy i czytaj pogłębione wpisy na blogach autorów. Znajdź swoją następną ulubioną lekturę!"
       },
       "social": {
-        "title": "Social",
+        "title": "Społeczność",
         "content": "Radość dzielona to radość dziesięciokrotna! Znajdź grupy podobnie myślących osób, dołącz do naszego Discorda i sprawdź, kto jeszcze jest na Literary Universe!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Notatnik",
         "content": "Notatnik to Twój osobisty brudnopis, zawsze pod ręką, gdy chcesz zapisać pomysły, notatki i myśli."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Powiadomienia",
         "content": "Bądź na bieżąco z komentarzami, nowymi obserwującymi i innymi wydarzeniami w społeczności."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Wiadomości",
         "content": "Rozmawiaj z innymi autorami i beta-czytelnikami oraz współpracuj przy projektach."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profil",
         "content": "Zarządzaj swoimi danymi osobowymi, preferencjami i ustawieniami konta."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Warsztat",
         "content": "Twoja twórcza przestrzeń do pisania, redagowania oraz zarządzania opowieściami i uniwersami."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Ten panel boczny daje szybki dostęp do ważnych funkcji i narzędzi."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Gotowy, by tworzyć?",
       "content": "Dla Ciebie jako autora Warsztat to miejsce, w którym dzieje się magia! Zacznij nową opowieść, pisz dalej już rozpoczętą albo rozbudowuj swoje uniwersum. Czytelnicy czekają!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Gotowy, by odkrywać?",
       "content": "Dla Ciebie jako czytelnika sekcja Odkrywaj to brama do niesamowitych opowieści! Poznawaj nowe gatunki, obserwuj ulubionych autorów i twórz listy czytelnicze. Miłej lektury!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Przejdź do Warsztatu",
+    "readerActionButton": "Przejdź do Odkrywaj",
     "takeTour": "Jesteś tu nowy? Skorzystaj z krótkiego przewodnika po swoim panelu!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "Kliknij tytuł, aby go zmienić."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Notatki autora",
       "content": "Napisz osobiste uwagi o rozdziale albo po prostu wiadomość do czytelników. Czytelnicy zobaczą je przed rozdziałem (tak jak tutaj). To skuteczny sposób, by coś ogłosić lub podzielić się przemyśleniami o dotychczasowej opowieści."
     },
     "storyText": {
@@ -328,7 +328,7 @@
       "content": "Przeglądaj komentarze do tego rozdziału od beta-czytelników, współtwórców i pozostałych czytelników oraz odpowiadaj na nie. Bądź w kontakcie z odbiorcami i zbieraj cenne opinie."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Zadania",
       "content": "Przed publikacją warto sprawdzić kilka ważnych rzeczy. Tutaj kryje się lista zadań do wykonania przed publikacją i inne drobiazgi, na które warto zerknąć."
     },
     "ai": {
@@ -386,7 +386,7 @@
       "content": "Zajrzyj koniecznie do ustawień encyklopedii, aby wybrać kategorie, których chcesz używać, ustawić wiadomość powitalną i pozostałe szczegóły encyklopedii."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Gotowe do tworzenia!",
       "content": "Znasz już podstawy! Wróć do warsztatu, by dalej budować swoje uniwersum, albo zacznij dodawać wpisy do encyklopedii. Miłego pisania!"
     }
   },

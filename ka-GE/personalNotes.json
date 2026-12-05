@@ -19,9 +19,9 @@
   "personalNotes.type.encEntry": "ენციკლოპედიის ტექსტური ბლოკი",
   "personalNotes.type.revTextBlock": "რევიზიის ტექსტური ბლოკი",
   "personalNotes.recentSearches": "ბოლო ძიებები:",
-  "personalNotes.myNotes": "My Personal Notes",
-  "personalNotes.hasNotes": "Has Personal Notes",
-  "personalNotes.recentSearched": "Recent Searches:",
-  "personalNotes.search.noFound": "No items found",
-  "personalNotes.type": "Type"
+  "personalNotes.myNotes": "ჩემი პირადი ჩანაწერები",
+  "personalNotes.hasNotes": "აქვს პირადი ჩანაწერები",
+  "personalNotes.recentSearched": "ბოლო ძიებები:",
+  "personalNotes.search.noFound": "ელემენტები ვერ მოიძებნა",
+  "personalNotes.type": "ტიპი"
 }

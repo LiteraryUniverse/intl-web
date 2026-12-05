@@ -183,6 +183,6 @@
   "invite.author.memberWelcome": "पुनः स्वागत अछि। हमरा सभ केँ अपन प्रकाशित किताब सभक बारेमे बताउ आ हम सभ ओकरा आनबामे अहाँक मदति करब।",
   "invite.offer.sample": "समीक्षा बिल्डक लेल नमूना प्रस्ताव। वास्तविक प्रस्ताव पाठ आ चेकआउट कोड एतय जाएत।",
   "invite.offer.sampleCta": "योजना सभ देखू",
-  "invite.from.memberAccount": "You already have an account.",
-  "invite.from.faqMemberSignIn": "Then sign in. Everything on this page is already part of your account."
+  "invite.from.memberAccount": "अहाँक खाता पहिनेसँ अछि।",
+  "invite.from.faqMemberSignIn": "तखन साइन इन करू। एहि पृष्ठक सभ किछु पहिनेसँ अहाँक खाताक अंग अछि।"
 }

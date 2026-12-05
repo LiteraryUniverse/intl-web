@@ -1,11 +1,11 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
+    "next": "Nästa",
+    "previous": "Föregående",
     "skip": "Hoppa över rundturen",
     "close": "Stäng rundturen",
     "end": "Avsluta rundturen",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Steg {current, number} av {total, number}",
     "keyboardHint": "Använd piltangenterna för att navigera, ESC för att stänga",
     "start": "Starta rundturen"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Kontrollpanel",
         "content": "Din personliga startsida med aktivitetsuppdateringar och åtkomst till din verkstad, ditt bibliotek och de sociala funktionerna."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Upptäck",
         "content": "Utforska berättelser och universum som andra användare har skapat. Läs författarnas blogginlägg, både bakom kulisserna och de djupgående. Hitta din nästa favoritläsning!"
       },
       "social": {
-        "title": "Social",
+        "title": "Socialt",
         "content": "Delad glädje är tiodubbel glädje! Hitta grupper med likasinnade, gå med i vår Discord och upptäck vilka fler som finns på Literary Universe!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Skraplatta",
         "content": "Skraplatta är din personliga anteckningsbok som alltid finns till hands när du vill skriva ner idéer, anteckningar och tankar."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Notifikationer",
         "content": "Håll dig uppdaterad om kommentarer, nya följare och annat som händer i gemenskapen."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Meddelanden",
         "content": "Skriv med andra författare och betaläsare och samarbeta kring projekt."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profil",
         "content": "Hantera dina personuppgifter, preferenser och kontoinställningar."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Verkstad",
         "content": "Ditt kreativa rum där du skriver, redigerar och hanterar dina berättelser och universum."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Sidofältet ger snabb åtkomst till viktiga funktioner och verktyg."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Redo att skapa?",
       "content": "Som författare är det i Verkstad som magin uppstår! Börja på en ny berättelse, skriv vidare på en pågående eller bygg ut ditt universum. Dina läsare väntar!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Redo att utforska?",
       "content": "Som läsare är Upptäck din port till fantastiska berättelser! Utforska nya genrer, följ dina favoritförfattare och bygg dina läsningslistor. Trevlig läsning!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Gå till Verkstad",
+    "readerActionButton": "Gå till Upptäck",
     "takeTour": "Ny här? Ta en snabb rundtur i din kontrollpanel!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "Klicka på titeln för att ändra den."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Författarens anteckningar",
       "content": "Skriv personliga anteckningar om ditt kapitel eller bara ett meddelande till publiken. Texten visas för läsarna före kapitlet (precis som här) och är ett bra sätt att komma med besked eller dela tankar om berättelsen så här långt."
     },
     "storyText": {
@@ -328,7 +328,7 @@
       "content": "Se och svara på kommentarer till det här kapitlet från betaläsare, medarbetare och andra läsare. Prata med din publik och få värdefull återkoppling."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Att göra och uppgifter",
       "content": "Innan du publicerar finns det viktiga saker att kontrollera. Här gömmer sig en att göra-lista inför publiceringen och andra små, intressanta saker att titta på."
     },
     "ai": {
@@ -386,7 +386,7 @@
       "content": "Glöm inte att titta på inställningarna för din encyklopedi, där du väljer vilka kategorier du vill använda, skriver ett välkomstmeddelande och anger andra detaljer om encyklopedin."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Redo att skapa!",
       "content": "Nu kan du grunderna! Gå tillbaka till din verkstad för att bygga vidare på ditt universum, eller börja lägga till poster i din encyklopedi. Lycka till med skrivandet!"
     }
   },

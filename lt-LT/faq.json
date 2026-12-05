@@ -130,7 +130,7 @@
   "faq.answer.encyclopedia.visibility": "Galite nustatyti, kad įrašai ar jų dalis būtų vieši arba privatūs.",
   "faq.question.encyclopedia.troubleshooting": "Ką daryti, jei negaliu rasti ar redaguoti įrašo?",
   "faq.answer.encyclopedia.troubleshooting": "Pabandykite atnaujinti puslapį. Jei problema išlieka, patikrinkite leidimus arba kreipkitės į palaikymo komandą.",
-  "faq.section.organization": "Organizations",
+  "faq.section.organization": "Organizacijos",
   "faq.section.comicArtApps": "Komiksų publikavimas iš piešimo programos",
   "faq.question.comicApps.workflow": "Kaip įkelti komikso puslapius į Literary Universe?",
   "faq.answer.comicApps.workflow": "Eksportuokite puslapius iš piešimo programos kaip sunumeruotus PNG arba JPEG failus, tada vilkite visą aplanką (arba pasirinktus failus) į puslapių numetimo zoną komikso skyriaus redaktoriuje. Failai rikiuojami pagal pavadinimą suprantant skaičius — page2 eina prieš page10 — todėl sunumeruoti eksportai atvyksta teisinga puslapių tvarka. Įkeliant puslapiai automatiškai konvertuojami į WebP, kad taupytų vietą ir pralaidumą.",

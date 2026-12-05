@@ -88,7 +88,7 @@
   "forums.post.edit": "Redaguoti atsakymą",
   "forums.post.delete": "Ištrinti atsakymą",
   "forums.post.deleteConfirm": "Ištrinti šį atsakymą? Jis nebebus rodomas šioje diskusijoje.",
-  "forums.post.editedAt": "Edited {at, date, medium}",
+  "forums.post.editedAt": "Redaguota {at, date, medium}",
   "forums.post.deleted": "Šis atsakymas buvo ištrintas.",
   "forums.post.hidden": "Šį atsakymą paslėpė moderatoriai.",
   "forums.category.threads": "{count, plural, one {# diskusija} few {# diskusijos} many {# diskusijos} other {# diskusijų}}",

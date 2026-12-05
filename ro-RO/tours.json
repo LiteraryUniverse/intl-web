@@ -5,7 +5,7 @@
     "skip": "Salt tur",
     "close": "Tur aproape",
     "end": "Încheie turul",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Pasul {current, number} din {total, number}",
     "keyboardHint": "Folosește tastele săgeți pentru a naviga și ESC pentru a închide",
     "start": "Începe turul"
   },
@@ -21,11 +21,11 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Panou de control",
         "content": "Pagina ta personală de pornire, cu noutăți despre activitate și acces la atelier, la bibliotecă și la funcțiile sociale."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Descoperire",
         "content": "Explorează povești și universuri create de alți utilizatori. Citește articole de blog din culise și analize detaliate scrise de autori. Găsește-ți următoarea lectură preferată!"
       },
       "social": {
@@ -33,23 +33,23 @@
         "content": "Bucuria împărtășită e de zece ori mai mare! Găsește grupuri de oameni cu aceleași pasiuni, intră pe serverul nostru de Discord și descoperă cine mai este pe Literary Universe!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Caiet de notițe",
         "content": "Caietul de notițe este carnetul tău personal, mereu la îndemână pentru idei, notițe și gânduri."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Notificări",
         "content": "Rămâi la curent cu comentariile, urmăritorii noi și celelalte interacțiuni din comunitate."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Mesaje",
         "content": "Comunică cu alți scriitori și cu cititorii beta și colaborează la proiecte."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profil",
         "content": "Gestionează-ți informațiile personale, preferințele și setările contului."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Atelier",
         "content": "Spațiul tău creativ pentru scrierea, editarea și gestionarea poveștilor și universurilor tale."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Această bară laterală oferă acces rapid la funcții și instrumente importante."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Gata să creezi?",
       "content": "Ca scriitor, în Atelier se întâmplă magia! Începe o poveste nouă, continuă una existentă sau dezvoltă-ți universul. Cititorii tăi te așteaptă!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Gata să explorezi?",
       "content": "Ca cititor, Descoperire este poarta ta către povești uimitoare! Explorează genuri noi, urmărește-ți autorii preferați și alcătuiește-ți liste de lectură. Lectură plăcută!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Mergi la Atelier",
+    "readerActionButton": "Mergi la Descoperire",
     "takeTour": "Ești nou aici? Fă un tur scurt al panoului de control!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "Dă clic pe titlu pentru a-l modifica."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Notele autorului",
       "content": "Scrie note personale despre capitol sau doar un mesaj pentru public. Acesta le va fi afișat cititorilor înaintea capitolului (exact ca aici) și este un mod eficient de a face anunțuri sau de a împărtăși gânduri despre povestea de până acum."
     },
     "storyText": {
@@ -328,11 +328,11 @@
       "content": "Vezi comentariile la acest capitol de la cititorii beta, colaboratori și alți cititori și răspunde la ele. Interacționează cu publicul tău și primește feedback valoros."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "De făcut și sarcini",
       "content": "Înainte de a publica, sunt câteva lucruri importante de verificat. Aici se ascund o listă de sarcini dinaintea publicării și alte lucruri mărunte, dar interesante, de verificat."
     },
     "ai": {
-      "title": "AI Assistant",
+      "title": "Asistent AI",
       "content": "Întreabă asistentul despre povestea, universul și enciclopedia ta. Poate verifica coerența, poate corecta un pasaj sau poate căuta ceva. Răspunde la întrebări despre ceea ce scrii, dar nu scrie în locul tău. Funcționează cu propria ta cheie API, pe care o adaugi în setări."
     },
     "getStarted": {
@@ -386,7 +386,7 @@
       "content": "Nu uita să verifici setările enciclopediei, ca să alegi categoriile pe care vrei să le folosești, să stabilești mesajul de întâmpinare și celelalte detalii ale enciclopediei."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Gata de creat!",
       "content": "Acum știi elementele de bază! Întoarce-te în atelier ca să-ți construiești mai departe universul sau începe să adaugi articole în enciclopedie. Spor la scris!"
     }
   },

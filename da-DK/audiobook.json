@@ -72,7 +72,7 @@
   "audiobook.settings.multiEditionHelp": "Brug disse, når en historie har flere lydbøger (f.eks. en menneskeindlæst og en AI-indlæst udgave, eller udgaver fra forskellige teams), så lytterne kan skelne dem fra hinanden.",
   "audiobook.settings.voiceProvider": "Stemmeudbyder (valgfrit)",
   "audiobook.sleepActive": "Afspilningen stopper om ca. {minutes} min",
-  "audiobook.sleepMinutes": "{minutes} min",
+  "audiobook.sleepMinutes": "{minutes} min.",
   "audiobook.sleepTimer": "Sleep-timer",
   "audiobook.split": "Indtægtsfordeling",
   "audiobook.split.author": "Forfatter",

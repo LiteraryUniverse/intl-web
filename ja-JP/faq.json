@@ -130,7 +130,7 @@
   "faq.answer.encyclopedia.visibility": "エントリーまたはエントリーの一部を公開または非公開に設定することができます。",
   "faq.question.encyclopedia.troubleshooting": "エントリーが見つからない、編集できない場合は？",
   "faq.answer.encyclopedia.troubleshooting": "ページを更新してみてください。問題が解決しない場合は、権限を確認するか、サポートにお問い合わせください。",
-  "faq.section.organization": "Organizations",
+  "faq.section.organization": "組織",
   "faq.section.comicArtApps": "お絵かきアプリから漫画を公開する",
   "faq.question.comicApps.workflow": "漫画のページをLiterary Universeに載せるには？",
   "faq.answer.comicApps.workflow": "お絵かきアプリからページを番号付きのPNGまたはJPEGとして書き出し、漫画チャプター編集画面のページドロップゾーンにフォルダ全体（または選択したファイル）をドラッグします。ファイル名は数字を理解して並び替えられるため、page2はpage10より前になり、番号付き書き出しは正しいページ順になります。アップロード時にページは自動でWebPに変換され、容量と通信量を節約します。",

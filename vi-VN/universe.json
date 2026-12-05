@@ -30,10 +30,10 @@
   "universe.storiesCount": "Tổng số câu chuyện trong vũ trụ",
   "universe.createdAt": "Tạo bởi: {date}",
   "universe.authors.none": "Không có thông tin về tác giả.",
-  "universe.blog.title": "{universe} - News & Updates",
+  "universe.blog.title": "{universe} - Tin tức và cập nhật",
   "universe.fanarts.allowComments": "Cho phép bình luận",
-  "universe.createdby": "Created by",
+  "universe.createdby": "Tạo bởi",
   "universe.fanArt.picture": "Hình ảnh fan art",
-  "universe.stories": "Stories",
+  "universe.stories": "Câu chuyện",
   "universe.stories.otherLanguages": "Bằng các ngôn ngữ khác"
 }

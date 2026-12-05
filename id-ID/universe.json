@@ -30,10 +30,10 @@
   "universe.storiesCount": "Jumlah total cerita di alam semesta",
   "universe.createdAt": "Dibuat: {date}",
   "universe.authors.none": "Tidak ada informasi penulis yang tersedia.",
-  "universe.blog.title": "{universe} - News & Updates",
+  "universe.blog.title": "{universe} - Berita & Pembaruan",
   "universe.fanarts.allowComments": "Izinkan komentar",
-  "universe.createdby": "Created by",
+  "universe.createdby": "Dibuat oleh",
   "universe.fanArt.picture": "Gambar seni penggemar",
-  "universe.stories": "Stories",
+  "universe.stories": "Cerita",
   "universe.stories.otherLanguages": "Dalam bahasa lain"
 }

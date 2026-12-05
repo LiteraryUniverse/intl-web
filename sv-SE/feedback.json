@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Häv avstängning",
   "feedback.resolution.active": "Aktiva rapporter",
   "feedback.resolution.resolved": "Åtgärdade rapporter",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Visa",
   "feedback.resolution.staffResolution": "Personalens beslut",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Moderering",
   "feedback.resolution.restricted": "Ditt konto är begränsat",
   "feedback.resolution.restrictedHint": "Här kan du läsa modereringsbeslut och begära omprövning.",
   "feedback.report.reference": "Ärendereferens: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Lagring granskad",
   "feedback.history.copyrightHandling": "Upphovsrättshantering registrerad",
   "feedback.history.note": "Personalens anteckning",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Registrerad"
 }

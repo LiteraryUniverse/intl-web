@@ -20,7 +20,7 @@
   "organizationLibrary.tier.creatorPool": "படைப்பாளர் தொகுப்பு சதவீதம்",
   "organizationLibrary.tier.allocation": "பங்கீட்டு அளவீடு",
   "organizationLibrary.tier.savePolicy": "நூலகக் கொள்கையைச் சேமிக்கவும்",
-  "organizationLibrary.paymentDescriptor": "LU Library",
+  "organizationLibrary.paymentDescriptor": "LU நூலகம்",
   "organizationLibrary.payoutReady": "பணம் பெறுநர் தயார்",
   "organizationLibrary.payoutRequired": "பணம் பெறும் அமைப்பு தேவை",
   "organizationLibrary.activeTiers": "{count, plural, one {# செயலில் உள்ள நிலை} other {# செயலில் உள்ள நிலைகள்}}",

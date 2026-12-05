@@ -1,11 +1,11 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
+    "next": "Sonraki",
+    "previous": "Önceki",
     "skip": "Turu atla",
     "close": "Turu kapat",
     "end": "Turu bitir",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Adım {current, number} / {total, number}",
     "keyboardHint": "Gezinmek için ok tuşlarını, kapatmak için ESC tuşunu kullanın",
     "start": "Turu başlat"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Kontrol Paneli",
         "content": "Etkinlik güncellemelerini gördüğünüz, atölyenize, kütüphanenize ve sosyal özelliklere ulaştığınız kişisel ana sayfanız."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Keşfet",
         "content": "Diğer kullanıcıların oluşturduğu hikayeleri ve evrenleri keşfedin. Yazarların perde arkası yazılarını ve ayrıntılı blog yazılarını okuyun. Bir sonraki favori okumanızı bulun!"
       },
       "social": {
-        "title": "Social",
+        "title": "Sosyal",
         "content": "Paylaşılan sevinç on kat büyür! Sizinle aynı ilgileri paylaşan gruplar bulun, Discord sunucumuza katılın ve Literary Universe'te başka kimlerin olduğunu keşfedin!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Not Defteri",
         "content": "Not Defteri; fikirlerinizi, notlarınızı ve düşüncelerinizi yazmanız için her zaman elinizin altında olan kişisel defterinizdir."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Bildirimler",
         "content": "Yorumlardan, takiplerden ve diğer topluluk etkileşimlerinden haberdar olun."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Mesajlar",
         "content": "Diğer yazarlarla ve beta okuyucularla iletişim kurun, projelerde iş birliği yapın."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profil",
         "content": "Kişisel bilgilerinizi, tercihlerinizi ve hesap ayarlarınızı yönetin."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Atölye",
         "content": "Hikayelerinizi ve evrenlerinizi yazdığınız, düzenlediğiniz ve yönettiğiniz yaratıcı alanınız."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Bu kenar çubuğu, önemli özelliklere ve araçlara hızlı erişim sağlar."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Yaratmaya hazır mısınız?",
       "content": "Bir yazar olarak sihir Atölyenizde gerçekleşir! Yeni bir hikayeye başlayın, mevcut bir hikayeyi yazmayı sürdürün ya da evreninizi geliştirin. Okuyucularınız sizi bekliyor!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Keşfetmeye hazır mısınız?",
       "content": "Bir okuyucu olarak Keşfet, harika hikayelere açılan kapınızdır! Yeni türleri keşfedin, favori yazarlarınızı takip edin ve okuma listelerinizi oluşturun. İyi okumalar!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Atölyeye Git",
+    "readerActionButton": "Keşfet’e Git",
     "takeTour": "Burada yeni misiniz? Kontrol panelinizde kısa bir tura çıkın!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "Adını düzenlemek için başlığa tıklayın."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Yazarın notları",
       "content": "Bölümünüz hakkında kişisel notlar ya da yalnızca okuyuculara bir mesaj yazın. Bu, okuyucularınıza bölümden önce gösterilir (tıpkı buradaki gibi) ve duyuru yapmanın ya da hikayenin şimdiye kadarki kısmıyla ilgili düşüncelerinizi paylaşmanın etkili bir yoludur."
     },
     "storyText": {
@@ -328,11 +328,11 @@
       "content": "Beta okuyucuların, ortakların ve diğer okuyucuların bu bölüme yaptığı yorumları görün ve yanıtlayın. Okuyucularınızla etkileşim kurun ve değerli geri bildirimler alın."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Yapılacaklar ve görevler",
       "content": "Yayınlamadan önce kontrol edilmesi gereken önemli şeyler var. Yayın öncesi yapılacaklar listesi ve göz atmaya değer başka küçük ayrıntılar burada saklanıyor."
     },
     "ai": {
-      "title": "AI Assistant",
+      "title": "Yapay zekâ asistanı",
       "content": "Asistana hikayeniz, evreniniz ve ansiklopediniz hakkında sorular sorun. Tutarlılığı denetleyebilir, bir pasajın yazım denetimini yapabilir veya bir şeye bakabilir. Yazdıklarınızla ilgili soruları yanıtlar, sizin yerinize yazmaz. Ayarlarınıza eklediğiniz kendi API anahtarınızla çalışır."
     },
     "getStarted": {
@@ -386,7 +386,7 @@
       "content": "Hangi kategorileri kullanmak istediğinizi belirlemek, karşılama mesajını ve diğer ansiklopedi ayrıntılarını ayarlamak için ansiklopedi ayarlarınıza mutlaka göz atın."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Yaratmaya hazırsınız!",
       "content": "Artık temel bilgileri biliyorsunuz! Evreninizi kurmayı sürdürmek için atölyenize dönün ya da ansiklopedinize madde eklemeye başlayın. İyi yazmalar!"
     }
   },

@@ -54,7 +54,7 @@
   "appearances.reader.ahead": "+{count, number} antaŭ vi",
   "appearances.reader.help": "Kie aperas {entry}, laŭ via legado ĝis nun. Ĉio antaŭ vi restas kaŝita ĝis vi elektas malkaŝi ĝin.",
   "appearances.reader.notStarted": "Vi ankoraŭ ne komencis ĉi tiun rakonton.",
-  "appearances.reader.spoiler": "Spoiler",
+  "appearances.reader.spoiler": "Spoilaĵo",
   "appearances.reader.storyLine": "{count, plural, one {# ĉapitro} other {# ĉapitroj}}{reached, select, 0 {} other { · vi estas ĉe Ĉap. {reached}}}",
   "appearances.reader.title": "Aperis en rakontoj",
   "appearances.review": "Bezonas vian kontrolon",

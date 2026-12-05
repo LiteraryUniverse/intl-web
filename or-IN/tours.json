@@ -1,420 +1,420 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
-    "skip": "Skip Tour",
-    "close": "Close Tour",
-    "end": "End Tour",
-    "progress": "Step {current, number} of {total, number}",
-    "keyboardHint": "Use arrow keys to navigate, ESC to close",
-    "start": "Start Tour"
+    "next": "ପରବର୍ତ୍ତୀ",
+    "previous": "ପୂର୍ବବର୍ତ୍ତୀ",
+    "skip": "ଟୁର୍ ଛାଡ଼ନ୍ତୁ",
+    "close": "ଟୁର୍ ବନ୍ଦ କରନ୍ତୁ",
+    "end": "ଟୁର୍ ଶେଷ କରନ୍ତୁ",
+    "progress": "{total, number} ମଧ୍ୟରୁ ପଦକ୍ଷେପ {current, number}",
+    "keyboardHint": "ଆଗପଛ ହେବାକୁ ତୀର କି ବ୍ୟବହାର କରନ୍ତୁ, ବନ୍ଦ କରିବାକୁ ESC ଦବାନ୍ତୁ",
+    "start": "ଟୁର୍ ଆରମ୍ଭ କରନ୍ତୁ"
   },
   "dashboard": {
-    "title": "Welcome to Your Dashboard",
+    "title": "ଆପଣଙ୍କ ଡ୍ୟାସବୋର୍ଡକୁ ସ୍ୱାଗତ",
     "welcome": {
-      "title": "Welcome to Literary Universe",
-      "content": "Let's take a quick tour of your dashboard to help you get started with your writing journey."
+      "title": "Literary Universeକୁ ସ୍ୱାଗତ",
+      "content": "ଆପଣଙ୍କ ଲେଖା ଯାତ୍ରା ଆରମ୍ଭ କରିବାରେ ସାହାଯ୍ୟ ପାଇଁ ଆସନ୍ତୁ ଆପଣଙ୍କ ଡ୍ୟାସବୋର୍ଡର ଏକ ଛୋଟ ଟୁର୍ କରିବା।"
     },
     "topMenu": {
-      "title": "Main Navigation",
-      "content": "This is your main navigation menu. Let's go through each item."
+      "title": "ମୁଖ୍ୟ ନେଭିଗେସନ୍",
+      "content": "ଏହା ଆପଣଙ୍କ ମୁଖ୍ୟ ନେଭିଗେସନ୍ ମେନୁ। ଆସନ୍ତୁ ପ୍ରତ୍ୟେକ ଆଇଟମ୍ ଦେଖିବା।"
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
-        "content": "Your personal homepage with activity updates, and access to your workshop, library, and social features."
+        "title": "ଡ୍ୟାସବୋର୍ଡ",
+        "content": "କାର୍ଯ୍ୟକଳାପ ଅପଡେଟ୍ ସହିତ ଆପଣଙ୍କ ବ୍ୟକ୍ତିଗତ ମୂଳପୃଷ୍ଠା, ଯେଉଁଠାରୁ ଆପଣ କର୍ମଶାଳା, ଲାଇବ୍ରେରୀ ଓ ସୋସିଆଲ୍ ସୁବିଧାକୁ ଯାଇପାରିବେ।"
       },
       "discovery": {
-        "title": "Discovery",
-        "content": "Explore stories and universes created by other users. Read behind the scenes and in-depth blog posts from the authors. Find your next favorite read!"
+        "title": "ଆବିଷ୍କାର",
+        "content": "ଅନ୍ୟ ଉପଯୋଗକର୍ତ୍ତାଙ୍କ ସୃଷ୍ଟି କରିଥିବା କାହାଣୀ ଓ ବିଶ୍ୱ ଅନ୍ୱେଷଣ କରନ୍ତୁ। ଲେଖକମାନଙ୍କ ପରଦା ପଛର କଥା ଓ ଗଭୀର ବ୍ଲଗ୍ ପୋଷ୍ଟ ପଢ଼ନ୍ତୁ। ଆପଣଙ୍କ ପରବର୍ତ୍ତୀ ପ୍ରିୟ ପୁସ୍ତକ ଖୋଜନ୍ତୁ!"
       },
       "social": {
-        "title": "Social",
-        "content": "Shared joy is 10x the joy! Find groups of like minded people, join our Discord and discover who else is on Literary Universe!"
+        "title": "ସୋସିଆଲ୍",
+        "content": "ବାଣ୍ଟିଲେ ଆନନ୍ଦ ଦଶଗୁଣ ହୁଏ! ସମାନ ମନୋଭାବର ଲୋକଙ୍କ ଗୋଷ୍ଠୀ ଖୋଜନ୍ତୁ, ଆମ Discordରେ ଯୋଗ ଦିଅନ୍ତୁ ଏବଂ Literary Universeରେ ଆଉ କିଏ ଅଛନ୍ତି ଜାଣନ୍ତୁ!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
-        "content": "Scratchpad is your personal notebook that is always available for you to jot down ideas, notes, and thoughts."
+        "title": "ସ୍କ୍ରାଚପାଡ଼",
+        "content": "ସ୍କ୍ରାଚପାଡ଼ ଆପଣଙ୍କ ବ୍ୟକ୍ତିଗତ ନୋଟବୁକ୍, ଯାହା ଧାରଣା, ଟିପ୍ପଣୀ ଓ ଚିନ୍ତା ଲେଖି ରଖିବା ପାଇଁ ସର୍ବଦା ଉପଲବ୍ଧ।"
       },
       "notifications": {
-        "title": "Notifications",
-        "content": "Stay updated with comments, follows, and other community interactions."
+        "title": "ଵିଜ୍ଞପ୍ତି",
+        "content": "ମନ୍ତବ୍ୟ, ଫଲୋ ଓ ଅନ୍ୟ ସମୁଦାୟ କାର୍ଯ୍ୟକଳାପ ବିଷୟରେ ଅପଡେଟ୍ ରୁହନ୍ତୁ।"
       },
       "messages": {
-        "title": "Messages",
-        "content": "Communicate with other writers, beta readers, and collaborate on projects."
+        "title": "ବାର୍ତ୍ତା",
+        "content": "ଅନ୍ୟ ଲେଖକ ଓ ବେଟା ପଠକଙ୍କ ସହ କଥା ହୁଅନ୍ତୁ ଏବଂ ପ୍ରକଳ୍ପରେ ମିଳିମିଶି କାମ କରନ୍ତୁ।"
       },
       "profile": {
-        "title": "Profile",
-        "content": "Manage your personal information, preferences, and account settings."
+        "title": "ପ୍ରୋଫାଇଲ୍",
+        "content": "ଆପଣଙ୍କ ବ୍ୟକ୍ତିଗତ ସୂଚନା, ପସନ୍ଦ ଓ ଆକାଉଣ୍ଟ ସେଟିଂସ୍ ପରିଚାଳନା କରନ୍ତୁ।"
       },
       "workshop": {
-        "title": "Workshop",
-        "content": "Your creative space for writing, editing, and managing your stories and universes."
+        "title": "କର୍ମଶାଳା",
+        "content": "ଆପଣଙ୍କ କାହାଣୀ ଓ ବିଶ୍ୱ ଲେଖିବା, ସମ୍ପାଦନା କରିବା ଓ ପରିଚାଳନା କରିବା ପାଇଁ ଆପଣଙ୍କ ସୃଜନଶୀଳ ସ୍ଥାନ।"
       },
       "library": {
-        "title": "Your Library",
-        "content": "Access all your saved stories, reading lists, and downloaded content in one place."
+        "title": "ଆପଣଙ୍କ ଲାଇବ୍ରେରୀ",
+        "content": "ଆପଣଙ୍କ ସମସ୍ତ ସଞ୍ଚିତ କାହାଣୀ, ପଠନ ତାଲିକା ଓ ଡାଉନଲୋଡ୍ କରାଯାଇଥିବା ବିଷୟବସ୍ତୁ ଗୋଟିଏ ସ୍ଥାନରେ ପାଆନ୍ତୁ।"
       }
     },
     "leftMenu": {
-      "title": "Quick Access Menu",
-      "content": "This sidebar provides quick access to important features and tools."
+      "title": "ଶୀଘ୍ର ପ୍ରବେଶ ମେନୁ",
+      "content": "ଏହି ସାଇଡବାର୍ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ସୁବିଧା ଓ ଉପକରଣକୁ ଶୀଘ୍ର ପହଞ୍ଚାଏ।"
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
-      "content": "As a writer, your Workshop is where the magic happens! Start a new story, continue writing an existing one, or build out your universe. Your readers are waiting!"
+      "title": "ସୃଷ୍ଟି କରିବାକୁ ପ୍ରସ୍ତୁତ?",
+      "content": "ଜଣେ ଲେଖକ ଭାବେ, ଆପଣଙ୍କ କର୍ମଶାଳାରେ ହିଁ ଯାଦୁ ଘଟେ! ଏକ ନୂଆ କାହାଣୀ ଆରମ୍ଭ କରନ୍ତୁ, ପୁରୁଣା କାହାଣୀ ଲେଖିବା ଜାରି ରଖନ୍ତୁ, ବା ଆପଣଙ୍କ ବିଶ୍ୱ ଗଢ଼ନ୍ତୁ। ଆପଣଙ୍କ ପାଠକ ଅପେକ୍ଷା କରୁଛନ୍ତି!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
-      "content": "As a reader, Discovery is your gateway to amazing stories! Explore new genres, follow your favorite authors, and build your reading lists. Happy reading!"
+      "title": "ଅନ୍ୱେଷଣ କରିବାକୁ ପ୍ରସ୍ତୁତ?",
+      "content": "ଜଣେ ପାଠକ ଭାବେ, ଆବିଷ୍କାର ଚମତ୍କାର କାହାଣୀର ଦ୍ୱାର! ନୂଆ ଶୈଳୀ ଅନ୍ୱେଷଣ କରନ୍ତୁ, ପ୍ରିୟ ଲେଖକଙ୍କୁ ଫଲୋ କରନ୍ତୁ ଏବଂ ଆପଣଙ୍କ ପଠନ ତାଲିକା ଗଢ଼ନ୍ତୁ। ଶୁଭ ପଠନ!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
-    "takeTour": "New here? Take a quick tour of your dashboard!"
+    "writerActionButton": "କର୍ମଶାଳାକୁ ଯାଆନ୍ତୁ",
+    "readerActionButton": "ଆବିଷ୍କାରକୁ ଯାଆନ୍ତୁ",
+    "takeTour": "ଏଠାରେ ନୂଆ କି? ଆପଣଙ୍କ ଡ୍ୟାସବୋର୍ଡର ଏକ ଛୋଟ ଟୁର୍ କରନ୍ତୁ!"
   },
   "workshop": {
-    "title": "Welcome to Your Workshop",
+    "title": "ଆପଣଙ୍କ କର୍ମଶାଳାକୁ ସ୍ୱାଗତ",
     "welcome": {
-      "title": "Welcome to Literary Universe Workshop",
-      "content": "Your Workshop is the heart of your creative journey on Literary Universe. Here you can create, manage, and collaborate on your stories and universes."
+      "title": "Literary Universe କର୍ମଶାଳାକୁ ସ୍ୱାଗତ",
+      "content": "Literary Universeରେ ଆପଣଙ୍କ ସୃଜନଶୀଳ ଯାତ୍ରାର ହୃଦୟ ହେଉଛି ଆପଣଙ୍କ କର୍ମଶାଳା। ଏଠାରେ ଆପଣ କାହାଣୀ ଓ ବିଶ୍ୱ ସୃଷ୍ଟି, ପରିଚାଳନା ଓ ମିଳିମିଶି ଗଢ଼ିପାରିବେ।"
     },
     "theWay": {
-      "title": "The Way of the Author",
-      "content": "Track your progress as a writer with The Way of the Author. This gamified system helps you level up by completing writing milestones and engaging with the community. Click here to learn more about how it works."
+      "title": "ଲେଖକର ପଥ",
+      "content": "ଲେଖକର ପଥ ସହିତ ଜଣେ ଲେଖକ ଭାବେ ଆପଣଙ୍କ ପ୍ରଗତି ଟ୍ରାକ୍ କରନ୍ତୁ। ଏହି ଖେଳ-ଭିତ୍ତିକ ବ୍ୟବସ୍ଥା ଲେଖା ମାଇଲଖୁଣ୍ଟ ପୂରଣ କରି ଓ ସମୁଦାୟ ସହ ଯୋଗଦେଇ ଆପଣଙ୍କୁ ଲେଭେଲ୍ ବଢ଼ାଇବାରେ ସାହାଯ୍ୟ କରେ। ଏହା କିପରି କାମ କରେ ଜାଣିବାକୁ ଏଠାରେ କ୍ଲିକ୍ କରନ୍ତୁ।"
     },
     "startCreating": {
-      "title": "Start Something New",
-      "content": "Start creating asks what you want to make: a universe for stories that share a world, a story that stands on its own, fan fiction, or a comic. It walks you through the first decisions and leaves you with a draft. Nothing is published until you publish it."
+      "title": "କିଛି ନୂଆ ଆରମ୍ଭ କରନ୍ତୁ",
+      "content": "ସୃଷ୍ଟି ଆରମ୍ଭ କରନ୍ତୁ ପଚାରେ ଆପଣ କ’ଣ ତିଆରି କରିବାକୁ ଚାହାନ୍ତି: ଗୋଟିଏ ଜଗତ ବାଣ୍ଟୁଥିବା କାହାଣୀଗୁଡ଼ିକ ପାଇଁ ଏକ ବିଶ୍ୱ, ନିଜେ ଠିଆ ହେଉଥିବା ଏକ କାହାଣୀ, ଫ୍ୟାନ୍ ଫିକସନ୍, ବା ଏକ କମିକ୍। ଏହା ଆପଣଙ୍କୁ ପ୍ରଥମ ନିଷ୍ପତ୍ତିଗୁଡ଼ିକ ଦେଇ ନେଇଯାଏ ଏବଂ ଆପଣଙ୍କୁ ଏକ ଡ୍ରାଫ୍ଟ ଦିଏ। ଆପଣ ପ୍ରକାଶ ନକରିବା ପର୍ଯ୍ୟନ୍ତ କିଛି ପ୍ରକାଶିତ ହୁଏ ନାହିଁ।"
     },
     "projects": {
-      "title": "All Your Projects",
-      "content": "Every universe, story, comic and audiobook you own or work on is listed here. The buttons on the right switch between covers and a compact list. Invitations to collaborate, translate or beta read show up above the list as requests you can accept or decline."
+      "title": "ଆପଣଙ୍କ ସମସ୍ତ ପ୍ରକଳ୍ପ",
+      "content": "ଆପଣଙ୍କ ମାଲିକାନାରେ ଥିବା ବା ଆପଣ କାମ କରୁଥିବା ପ୍ରତ୍ୟେକ ବିଶ୍ୱ, କାହାଣୀ, କମିକ୍ ଓ ଅଡିଓବୁକ୍ ଏଠାରେ ତାଲିକାଭୁକ୍ତ। ଡାହାଣପଟର ବଟନ୍ କଭର ଓ ସଂକ୍ଷିପ୍ତ ତାଲିକା ମଧ୍ୟରେ ବଦଳାଏ। ମିଳିମିଶି କାମ, ଅନୁବାଦ ବା ବେଟା ପଠନ ପାଇଁ ନିମନ୍ତ୍ରଣ ତାଲିକା ଉପରେ ଅନୁରୋଧ ଭାବେ ଦେଖାଯାଏ, ଯାହାକୁ ଆପଣ ଗ୍ରହଣ ବା ପ୍ରତ୍ୟାଖ୍ୟାନ କରିପାରିବେ।"
     },
     "filters": {
-      "title": "Find the Project You Need",
-      "content": "Access narrows the list to projects you own, projects you are on the team for, translations, or stories you review as a beta reader. Format and Status narrow it further, and Sort puts the most recently updated project first."
+      "title": "ଆବଶ୍ୟକ ପ୍ରକଳ୍ପ ଖୋଜନ୍ତୁ",
+      "content": "ପ୍ରବେଶ ତାଲିକାକୁ ଆପଣଙ୍କ ନିଜ ପ୍ରକଳ୍ପ, ଆପଣ ଦଳରେ ଥିବା ପ୍ରକଳ୍ପ, ଅନୁବାଦ, ବା ଆପଣ ବେଟା ପଠକ ଭାବେ ସମୀକ୍ଷା କରୁଥିବା କାହାଣୀରେ ସୀମିତ କରେ। ଫର୍ମାଟ୍ ଓ ସ୍ଥିତି ଏହାକୁ ଆହୁରି ସୀମିତ କରେ, ଏବଂ କ୍ରମ ସବୁଠୁ ନିକଟରେ ଅପଡେଟ୍ ହୋଇଥିବା ପ୍ରକଳ୍ପକୁ ପ୍ରଥମେ ରଖେ।"
     },
     "theWayFinish": {
-      "title": "Continue Your Journey",
-      "content": "Remember to check back here to see your progress on The Way of the Author. Keep writing, collaborating, and engaging with the community to level up! Now, let's start writing!"
+      "title": "ଆପଣଙ୍କ ଯାତ୍ରା ଜାରି ରଖନ୍ତୁ",
+      "content": "ଲେଖକର ପଥରେ ଆପଣଙ୍କ ପ୍ରଗତି ଦେଖିବାକୁ ଏଠାକୁ ଫେରି ଆସିବାକୁ ମନେ ରଖନ୍ତୁ। ଲେଭେଲ୍ ବଢ଼ାଇବାକୁ ଲେଖିବା, ମିଳିମିଶି କାମ କରିବା ଓ ସମୁଦାୟ ସହ ଯୋଗଦେବା ଜାରି ରଖନ୍ତୁ! ଏବେ, ଆସନ୍ତୁ ଲେଖିବା ଆରମ୍ଭ କରିବା!"
     }
   },
   "library": {
-    "title": "Your Personal Library",
+    "title": "ଆପଣଙ୍କ ବ୍ୟକ୍ତିଗତ ଲାଇବ୍ରେରୀ",
     "continueReading": {
-      "title": "Continue Reading",
-      "content": "Welcome to your personal library! Here you can see the stories and universes you've added to track your reading progress. The Continue Reading section shows your most recently accessed content so you can easily pick up where you left off."
+      "title": "ପଢ଼ିବା ଜାରି ରଖନ୍ତୁ",
+      "content": "ଆପଣଙ୍କ ବ୍ୟକ୍ତିଗତ ଲାଇବ୍ରେରୀକୁ ସ୍ୱାଗତ! ଏଠାରେ ଆପଣ ପଠନ ପ୍ରଗତି ଟ୍ରାକ୍ କରିବାକୁ ଯୋଡ଼ିଥିବା କାହାଣୀ ଓ ବିଶ୍ୱ ଦେଖିପାରିବେ। ପଢ଼ିବା ଜାରି ରଖନ୍ତୁ ବିଭାଗ ଆପଣ ସବୁଠୁ ନିକଟରେ ଖୋଲିଥିବା ବିଷୟବସ୍ତୁ ଦେଖାଏ, ଯାହା ଦ୍ୱାରା ଆପଣ ଯେଉଁଠି ଛାଡ଼ିଥିଲେ ସେଠାରୁ ସହଜରେ ଆରମ୍ଭ କରିପାରିବେ।"
     },
     "all": {
-      "title": "Your Complete Library",
-      "content": "This tab shows everything in your library. The tabs beside it narrow it down to stories, purchases, audiobooks, manga and comics, or universes. Add a story or universe to your library to get updates and keep your place."
+      "title": "ଆପଣଙ୍କ ସମ୍ପୂର୍ଣ୍ଣ ଲାଇବ୍ରେରୀ",
+      "content": "ଏହି ଟ୍ୟାବ୍ ଆପଣଙ୍କ ଲାଇବ୍ରେରୀର ସବୁକିଛି ଦେଖାଏ। ପାଖରେ ଥିବା ଟ୍ୟାବ୍ ଏହାକୁ କାହାଣୀ, କ୍ରୟ, ଅଡିଓବୁକ୍, ମାଙ୍ଗା ଓ କମିକ୍, ବା ବିଶ୍ୱରେ ସୀମିତ କରେ। ଅପଡେଟ୍ ପାଇବା ଓ ଆପଣଙ୍କ ସ୍ଥାନ ମନେ ରଖିବାକୁ ଏକ କାହାଣୀ ବା ବିଶ୍ୱ ଆପଣଙ୍କ ଲାଇବ୍ରେରୀରେ ଯୋଡ଼ନ୍ତୁ।"
     },
     "stories": {
-      "title": "Your Stories",
-      "content": "All the stories you've added to your library are organized here. Keep track of your reading progress, get notified about new chapters, and never lose your place in your favorite tales."
+      "title": "ଆପଣଙ୍କ କାହାଣୀଗୁଡ଼ିକ",
+      "content": "ଆପଣ ଲାଇବ୍ରେରୀରେ ଯୋଡ଼ିଥିବା ସମସ୍ତ କାହାଣୀ ଏଠାରେ ସଜା ହୋଇଛି। ପଠନ ପ୍ରଗତି ଟ୍ରାକ୍ କରନ୍ତୁ, ନୂଆ ଅଧ୍ୟାୟ ବିଷୟରେ ବିଜ୍ଞପ୍ତି ପାଆନ୍ତୁ ଏବଂ ଆପଣଙ୍କ ପ୍ରିୟ କାହାଣୀରେ କେବେ ବି ସ୍ଥାନ ହରାନ୍ତୁ ନାହିଁ।"
     },
     "universes": {
-      "title": "Your Universes",
-      "content": "Universes you've added to your library appear here. Stay updated on new stories within these universes, explore their encyclopedias, and engage with the community features."
+      "title": "ଆପଣଙ୍କ ବିଶ୍ୱଗୁଡ଼ିକ",
+      "content": "ଆପଣ ଲାଇବ୍ରେରୀରେ ଯୋଡ଼ିଥିବା ବିଶ୍ୱ ଏଠାରେ ଦେଖାଯାଏ। ଏହି ବିଶ୍ୱଗୁଡ଼ିକର ନୂଆ କାହାଣୀ ବିଷୟରେ ଅପଡେଟ୍ ରୁହନ୍ତୁ, ସେଗୁଡ଼ିକର ଜ୍ଞାନସର୍ବଜ୍ଞାନ ଅନ୍ୱେଷଣ କରନ୍ତୁ ଏବଂ ସମୁଦାୟ ସୁବିଧାରେ ଯୋଗ ଦିଅନ୍ତୁ।"
     },
     "readingLists": {
-      "title": "Reading Lists",
-      "content": "Create and manage your personal reading lists here. Organize stories by themes, series, or any criteria that makes sense to you. Share your lists with others or keep them private."
+      "title": "ପଠନ ତାଲିକା",
+      "content": "ଏଠାରେ ଆପଣଙ୍କ ବ୍ୟକ୍ତିଗତ ପଠନ ତାଲିକା ସୃଷ୍ଟି ଓ ପରିଚାଳନା କରନ୍ତୁ। ବିଷୟ, ସିରିଜ୍ ବା ଆପଣଙ୍କ ପସନ୍ଦର ଯେକୌଣସି ମାପଦଣ୍ଡ ଅନୁସାରେ କାହାଣୀ ସଜାନ୍ତୁ। ଆପଣଙ୍କ ତାଲିକା ଅନ୍ୟମାନଙ୍କ ସହ ବାଣ୍ଟନ୍ତୁ ବା ଗୋପନ ରଖନ୍ତୁ।"
     },
     "personalNotes": {
-      "title": "Personal Notes",
-      "content": "With a platform subscription, you can add personal notes to any story, universe, or encyclopedia entry. Keep track of your thoughts, theories, and insights as you read and explore Literary Universe."
+      "title": "ବ୍ୟକ୍ତିଗତ ଟିପ୍ପଣୀ",
+      "content": "ପ୍ଲାଟଫର୍ମ ସଦସ୍ୟତା ସହିତ, ଆପଣ ଯେକୌଣସି କାହାଣୀ, ବିଶ୍ୱ ବା ଜ୍ଞାନସର୍ବଜ୍ଞାନ ପ୍ରବିଷ୍ଟିରେ ବ୍ୟକ୍ତିଗତ ଟିପ୍ପଣୀ ଯୋଡ଼ିପାରିବେ। Literary Universe ପଢ଼ିବା ଓ ଅନ୍ୱେଷଣ କରିବା ସମୟରେ ଆପଣଙ୍କ ଚିନ୍ତା, ସିଦ୍ଧାନ୍ତ ଓ ଅନ୍ତର୍ଦୃଷ୍ଟି ଲେଖି ରଖନ୍ତୁ।"
     },
     "getStarted": {
-      "title": "Ready to Build Your Library?",
-      "content": "Start adding stories and universes to your library from Discovery. Track your reading progress, create reading lists, and enhance your experience with personal notes. Your literary journey awaits!"
+      "title": "ଆପଣଙ୍କ ଲାଇବ୍ରେରୀ ଗଢ଼ିବାକୁ ପ୍ରସ୍ତୁତ?",
+      "content": "ଆବିଷ୍କାରରୁ ଆପଣଙ୍କ ଲାଇବ୍ରେରୀରେ କାହାଣୀ ଓ ବିଶ୍ୱ ଯୋଡ଼ିବା ଆରମ୍ଭ କରନ୍ତୁ। ପଠନ ପ୍ରଗତି ଟ୍ରାକ୍ କରନ୍ତୁ, ପଠନ ତାଲିକା ସୃଷ୍ଟି କରନ୍ତୁ ଏବଂ ବ୍ୟକ୍ତିଗତ ଟିପ୍ପଣୀ ସହ ଆପଣଙ୍କ ଅନୁଭବ ସମୃଦ୍ଧ କରନ୍ତୁ। ଆପଣଙ୍କ ସାହିତ୍ୟିକ ଯାତ୍ରା ଅପେକ୍ଷା କରୁଛି!"
     }
   },
   "universe": {
-    "title": "Universe Workshop",
+    "title": "ବିଶ୍ୱ କର୍ମଶାଳା",
     "welcome": {
-      "title": "Welcome to Your Universe Workshop!",
-      "content": "Congratulations on creating your first universe! This is your command center for building and managing your literary world. Let's explore all the powerful tools available to bring your universe to life."
+      "title": "ଆପଣଙ୍କ ବିଶ୍ୱ କର୍ମଶାଳାକୁ ସ୍ୱାଗତ!",
+      "content": "ଆପଣଙ୍କ ପ୍ରଥମ ବିଶ୍ୱ ସୃଷ୍ଟି କରିଥିବାରୁ ଅଭିନନ୍ଦନ! ଏହା ଆପଣଙ୍କ ସାହିତ୍ୟିକ ଜଗତ ଗଢ଼ିବା ଓ ପରିଚାଳନା କରିବାର କମାଣ୍ଡ ସେଣ୍ଟର୍। ଆପଣଙ୍କ ବିଶ୍ୱକୁ ଜୀବନ୍ତ କରିବା ପାଇଁ ଉପଲବ୍ଧ ସମସ୍ତ ଶକ୍ତିଶାଳୀ ଉପକରଣ ଆସନ୍ତୁ ଦେଖିବା।"
     },
     "stories": {
-      "title": "Manage Your Stories",
-      "content": "This is where you manage all the stories within your universe. Create new stories, edit existing ones, and organize your narrative across multiple interconnected tales. Each story can benefit from the shared universe encyclopedia and community features."
+      "title": "ଆପଣଙ୍କ କାହାଣୀ ପରିଚାଳନା କରନ୍ତୁ",
+      "content": "ଏଠାରେ ଆପଣ ଆପଣଙ୍କ ବିଶ୍ୱର ସମସ୍ତ କାହାଣୀ ପରିଚାଳନା କରନ୍ତି। ନୂଆ କାହାଣୀ ସୃଷ୍ଟି କରନ୍ତୁ, ବିଦ୍ୟମାନ କାହାଣୀ ସମ୍ପାଦନା କରନ୍ତୁ ଏବଂ ପରସ୍ପର ସହ ଯୋଡ଼ା ଅନେକ କାହାଣୀରେ ଆପଣଙ୍କ ବର୍ଣ୍ଣନା ସଜାନ୍ତୁ। ପ୍ରତ୍ୟେକ କାହାଣୀ ବିଶ୍ୱର ସାଝା ଜ୍ଞାନସର୍ବଜ୍ଞାନ ଓ ସମୁଦାୟ ସୁବିଧାର ଲାଭ ପାଇପାରେ।"
     },
     "encyclopedia": {
-      "title": "Build Your Encyclopedia",
-      "content": "Create and manage your universe's encyclopedia - the knowledge base that brings your world to life. Add characters, locations, lore, and other details that readers can explore. A rich encyclopedia makes your universe more immersive and helps readers understand the context of your stories."
+      "title": "ଆପଣଙ୍କ ଜ୍ଞାନସର୍ବଜ୍ଞାନ ଗଢ଼ନ୍ତୁ",
+      "content": "ଆପଣଙ୍କ ବିଶ୍ୱର ଜ୍ଞାନସର୍ବଜ୍ଞାନ ସୃଷ୍ଟି ଓ ପରିଚାଳନା କରନ୍ତୁ - ଏହା ସେହି ଜ୍ଞାନଭଣ୍ଡାର ଯାହା ଆପଣଙ୍କ ଜଗତକୁ ଜୀବନ୍ତ କରେ। ଚରିତ୍ର, ସ୍ଥାନ, ପୌରାଣିକ କଥା ଓ ଅନ୍ୟ ବିବରଣୀ ଯୋଡ଼ନ୍ତୁ ଯାହା ପାଠକ ଅନ୍ୱେଷଣ କରିପାରିବେ। ଏକ ସମୃଦ୍ଧ ଜ୍ଞାନସର୍ବଜ୍ଞାନ ଆପଣଙ୍କ ବିଶ୍ୱକୁ ଅଧିକ ଆକର୍ଷଣୀୟ କରେ ଏବଂ ପାଠକଙ୍କୁ ଆପଣଙ୍କ କାହାଣୀର ପୃଷ୍ଠଭୂମି ବୁଝିବାରେ ସାହାଯ୍ୟ କରେ।"
     },
     "page": {
-      "title": "Your Universe Page",
-      "content": "This is your universe's public page where visitors can learn about your world, read your stories, explore the encyclopedia, and engage with your community. Customize this page to showcase your universe and attract new readers."
+      "title": "ଆପଣଙ୍କ ବିଶ୍ୱ ପୃଷ୍ଠା",
+      "content": "ଏହା ଆପଣଙ୍କ ବିଶ୍ୱର ସାର୍ବଜନୀନ ପୃଷ୍ଠା, ଯେଉଁଠାରେ ଦର୍ଶକ ଆପଣଙ୍କ ଜଗତ ବିଷୟରେ ଜାଣିପାରିବେ, ଆପଣଙ୍କ କାହାଣୀ ପଢ଼ିପାରିବେ, ଜ୍ଞାନସର୍ବଜ୍ଞାନ ଅନ୍ୱେଷଣ କରିପାରିବେ ଏବଂ ଆପଣଙ୍କ ସମୁଦାୟ ସହ ଯୋଗ ଦେଇପାରିବେ। ଆପଣଙ୍କ ବିଶ୍ୱକୁ ପ୍ରଦର୍ଶନ କରିବା ଓ ନୂଆ ପାଠକ ଆକର୍ଷିତ କରିବାକୁ ଏହି ପୃଷ୍ଠା କଷ୍ଟମାଇଜ୍ କରନ୍ତୁ।"
     },
     "translations": {
-      "title": "Manage Translations",
-      "content": "Coordinate translations of your universe content into other languages. Manage translators, track progress, and ensure your stories reach a global audience. Translations help you connect with readers worldwide."
+      "title": "ଅନୁବାଦ ପରିଚାଳନା କରନ୍ତୁ",
+      "content": "ଆପଣଙ୍କ ବିଶ୍ୱର ବିଷୟବସ୍ତୁକୁ ଅନ୍ୟ ଭାଷାରେ ଅନୁବାଦ ସମନ୍ୱୟ କରନ୍ତୁ। ଅନୁବାଦକଙ୍କୁ ପରିଚାଳନା କରନ୍ତୁ, ପ୍ରଗତି ଟ୍ରାକ୍ କରନ୍ତୁ ଏବଂ ଆପଣଙ୍କ କାହାଣୀ ବିଶ୍ୱବ୍ୟାପୀ ପାଠକଙ୍କ ପାଖରେ ପହଞ୍ଚାନ୍ତୁ। ଅନୁବାଦ ଆପଣଙ୍କୁ ସାରା ବିଶ୍ୱର ପାଠକଙ୍କ ସହ ଯୋଡ଼ିବାରେ ସାହାଯ୍ୟ କରେ।"
     },
     "fanManager": {
-      "title": "Fan Manager",
-      "content": "Manage fan interactions and creations inspired by your universe. Track fan fiction, art, and other community content. Engage with your fans and build a thriving community around your world."
+      "title": "ଫ୍ୟାନ୍ ମ୍ୟାନେଜର୍",
+      "content": "ଆପଣଙ୍କ ବିଶ୍ୱରୁ ପ୍ରେରିତ ପ୍ରଶଂସକଙ୍କ କାର୍ଯ୍ୟକଳାପ ଓ ସୃଷ୍ଟି ପରିଚାଳନା କରନ୍ତୁ। ଫ୍ୟାନ୍ ଫିକସନ୍, ଚିତ୍ରକଳା ଓ ଅନ୍ୟ ସମୁଦାୟ ବିଷୟବସ୍ତୁ ଟ୍ରାକ୍ କରନ୍ତୁ। ଆପଣଙ୍କ ପ୍ରଶଂସକଙ୍କ ସହ ଯୋଗାଯୋଗ ରଖନ୍ତୁ ଏବଂ ଆପଣଙ୍କ ଜଗତ ଚାରିପଟେ ଏକ ସମୃଦ୍ଧ ସମୁଦାୟ ଗଢ଼ନ୍ତୁ।"
     },
     "statistics": {
-      "title": "Track Your Success",
-      "content": "Monitor your universe's performance with detailed analytics. See reader engagement, popular stories, encyclopedia views, and other metrics that help you understand what resonates with your audience."
+      "title": "ଆପଣଙ୍କ ସଫଳତା ଟ୍ରାକ୍ କରନ୍ତୁ",
+      "content": "ବିସ୍ତୃତ ବିଶ୍ଳେଷଣ ସହ ଆପଣଙ୍କ ବିଶ୍ୱର ପ୍ରଦର୍ଶନ ଉପରେ ନଜର ରଖନ୍ତୁ। ପାଠକଙ୍କ ଆଗ୍ରହ, ଲୋକପ୍ରିୟ କାହାଣୀ, ଜ୍ଞାନସର୍ବଜ୍ଞାନ ଦର୍ଶନ ଓ ଅନ୍ୟ ମାପକ ଦେଖନ୍ତୁ, ଯାହା ଆପଣଙ୍କ ପାଠକଙ୍କୁ କ’ଣ ଭଲ ଲାଗେ ବୁଝିବାରେ ସାହାଯ୍ୟ କରେ।"
     },
     "forum": {
-      "title": "Internal Planning Forum",
-      "content": "Your universe's internal forum for planning and coordination with collaborators and translators. Discuss story arcs, world-building details, and coordinate your creative efforts. This private space helps your team work together effectively."
+      "title": "ଆଭ୍ୟନ୍ତରୀଣ ଯୋଜନା ଫୋରମ୍",
+      "content": "ସହଯୋଗୀ ଓ ଅନୁବାଦକଙ୍କ ସହ ଯୋଜନା ଓ ସମନ୍ୱୟ ପାଇଁ ଆପଣଙ୍କ ବିଶ୍ୱର ଆଭ୍ୟନ୍ତରୀଣ ଫୋରମ୍। କାହାଣୀ ଆର୍କ୍ ଓ ଜଗତ-ନିର୍ମାଣର ବିବରଣୀ ଆଲୋଚନା କରନ୍ତୁ ଏବଂ ଆପଣଙ୍କ ସୃଜନଶୀଳ ପ୍ରୟାସ ସମନ୍ୱୟ କରନ୍ତୁ। ଏହି ଗୋପନ ସ୍ଥାନ ଆପଣଙ୍କ ଦଳକୁ ଭଲ ଭାବେ ମିଳିମିଶି କାମ କରିବାରେ ସାହାଯ୍ୟ କରେ।"
     },
     "collaborators": {
-      "title": "Manage Collaborators",
-      "content": "Invite writers, artists, and other creators to collaborate on your universe. Assign roles and permissions, manage access levels, and build a team to help develop your world together."
+      "title": "ସହଯୋଗୀ ପରିଚାଳନା କରନ୍ତୁ",
+      "content": "ଆପଣଙ୍କ ବିଶ୍ୱରେ ମିଳିମିଶି କାମ କରିବାକୁ ଲେଖକ, କଳାକାର ଓ ଅନ୍ୟ ସ୍ରଷ୍ଟାଙ୍କୁ ନିମନ୍ତ୍ରଣ କରନ୍ତୁ। ଭୂମିକା ଓ ଅନୁମତି ଦିଅନ୍ତୁ, ପ୍ରବେଶ ସ୍ତର ପରିଚାଳନା କରନ୍ତୁ ଏବଂ ଆପଣଙ୍କ ଜଗତକୁ ଏକାଠି ବିକଶିତ କରିବାକୁ ଏକ ଦଳ ଗଢ଼ନ୍ତୁ।"
     },
     "monetization": {
-      "title": "Revenue Settings",
-      "content": "Configure how you monetize your universe and its content. Set up premium access, manage subscriptions, and establish revenue sharing with collaborators. Turn your creative work into a sustainable income stream."
+      "title": "ଆୟ ସେଟିଂସ୍",
+      "content": "ଆପଣଙ୍କ ବିଶ୍ୱ ଓ ଏହାର ବିଷୟବସ୍ତୁରୁ କିପରି ଆୟ କରିବେ ସେଟ୍ କରନ୍ତୁ। ପ୍ରିମିୟମ୍ ପ୍ରବେଶ ସେଟ୍ କରନ୍ତୁ, ସଦସ୍ୟତା ପରିଚାଳନା କରନ୍ତୁ ଏବଂ ସହଯୋଗୀଙ୍କ ସହ ଆୟ ବଣ୍ଟନ ସ୍ଥିର କରନ୍ତୁ। ଆପଣଙ୍କ ସୃଜନଶୀଳ କାମକୁ ଏକ ସ୍ଥାୟୀ ଆୟର ଉତ୍ସରେ ପରିଣତ କରନ୍ତୁ।"
     },
     "resolutionCenter": {
-      "title": "Resolution Center",
-      "content": "Handle disputes, content violations, and other issues that may arise in your universe. This centralized system helps maintain a positive community and resolve conflicts efficiently."
+      "title": "ସମାଧାନ କେନ୍ଦ୍ର",
+      "content": "ଆପଣଙ୍କ ବିଶ୍ୱରେ ଉପୁଜିପାରୁଥିବା ବିବାଦ, ବିଷୟବସ୍ତୁ ଉଲ୍ଲଂଘନ ଓ ଅନ୍ୟ ସମସ୍ୟା ସମାଧାନ କରନ୍ତୁ। ଏହି କେନ୍ଦ୍ରୀୟ ବ୍ୟବସ୍ଥା ଏକ ସକାରାତ୍ମକ ସମୁଦାୟ ବଜାୟ ରଖିବା ଓ ବିବାଦ ଶୀଘ୍ର ସମାଧାନ କରିବାରେ ସାହାଯ୍ୟ କରେ।"
     },
     "settings": {
-      "title": "Universe Settings",
-      "content": "Configure your universe's core settings including privacy, access controls, categories, and other fundamental options. These settings determine how your universe operates and who can interact with it."
+      "title": "ବିଶ୍ୱ ସେଟିଂସ୍",
+      "content": "ଗୋପନୀୟତା, ପ୍ରବେଶ ନିୟନ୍ତ୍ରଣ, ବର୍ଗ ଓ ଅନ୍ୟ ମୌଳିକ ବିକଳ୍ପ ସହିତ ଆପଣଙ୍କ ବିଶ୍ୱର ମୁଖ୍ୟ ସେଟିଂସ୍ ସେଟ୍ କରନ୍ତୁ। ଏହି ସେଟିଂସ୍ ସ୍ଥିର କରେ ଆପଣଙ୍କ ବିଶ୍ୱ କିପରି କାମ କରେ ଓ କିଏ ଏହା ସହ ଯୋଗାଯୋଗ କରିପାରିବେ।"
     },
     "forumSettings": {
-      "title": "Forum Configuration",
-      "content": "Fine-tune your universe forum settings. Create categories, set moderation rules, configure permissions, and customize the discussion spaces to best serve your community needs."
+      "title": "ଫୋରମ୍ ବିନ୍ୟାସ",
+      "content": "ଆପଣଙ୍କ ବିଶ୍ୱ ଫୋରମ୍ ସେଟିଂସ୍ ସୂକ୍ଷ୍ମ ଭାବେ ସଜାନ୍ତୁ। ବର୍ଗ ସୃଷ୍ଟି କରନ୍ତୁ, ମଡେରେସନ୍ ନିୟମ ସ୍ଥିର କରନ୍ତୁ, ଅନୁମତି ସେଟ୍ କରନ୍ତୁ ଏବଂ ଆପଣଙ୍କ ସମୁଦାୟର ଆବଶ୍ୟକତା ଅନୁସାରେ ଆଲୋଚନା ସ୍ଥାନ କଷ୍ଟମାଇଜ୍ କରନ୍ତୁ।"
     },
     "getStarted": {
-      "title": "Ready to Build Your Universe?",
-      "content": "You now have all the tools you need to create a rich, engaging universe. Start by adding some stories, building out your encyclopedia, and inviting collaborators. Your literary world awaits creation!"
+      "title": "ଆପଣଙ୍କ ବିଶ୍ୱ ଗଢ଼ିବାକୁ ପ୍ରସ୍ତୁତ?",
+      "content": "ଏକ ସମୃଦ୍ଧ, ଆକର୍ଷଣୀୟ ବିଶ୍ୱ ସୃଷ୍ଟି କରିବାକୁ ଆପଣଙ୍କ ପାଖରେ ଏବେ ସମସ୍ତ ଉପକରଣ ଅଛି। କିଛି କାହାଣୀ ଯୋଡ଼ି, ଆପଣଙ୍କ ଜ୍ଞାନସର୍ବଜ୍ଞାନ ଗଢ଼ି ଓ ସହଯୋଗୀଙ୍କୁ ନିମନ୍ତ୍ରଣ କରି ଆରମ୍ଭ କରନ୍ତୁ। ଆପଣଙ୍କ ସାହିତ୍ୟିକ ଜଗତ ସୃଷ୍ଟି ହେବାକୁ ଅପେକ୍ଷା କରୁଛି!"
     }
   },
   "story": {
-    "title": "Story Dashboard",
+    "title": "କାହାଣୀ ଡ୍ୟାସବୋର୍ଡ",
     "welcome": {
-      "title": "Welcome to Your Story Dashboard!",
-      "content": "This is your story's command center where you manage all aspects of your narrative. Here you can write chapters, organize your story structure, collaborate with others, and track your progress. Let's explore the key features."
+      "title": "ଆପଣଙ୍କ କାହାଣୀ ଡ୍ୟାସବୋର୍ଡକୁ ସ୍ୱାଗତ!",
+      "content": "ଏହା ଆପଣଙ୍କ କାହାଣୀର କମାଣ୍ଡ ସେଣ୍ଟର୍, ଯେଉଁଠାରେ ଆପଣ ଆପଣଙ୍କ ବର୍ଣ୍ଣନାର ସମସ୍ତ ଦିଗ ପରିଚାଳନା କରନ୍ତି। ଏଠାରେ ଆପଣ ଅଧ୍ୟାୟ ଲେଖିପାରିବେ, କାହାଣୀର ଗଠନ ସଜାଇପାରିବେ, ଅନ୍ୟମାନଙ୍କ ସହ ମିଳିମିଶି କାମ କରିପାରିବେ ଏବଂ ପ୍ରଗତି ଟ୍ରାକ୍ କରିପାରିବେ। ଆସନ୍ତୁ ମୁଖ୍ୟ ସୁବିଧାଗୁଡ଼ିକ ଦେଖିବା।"
     },
     "addChapter": {
-      "title": "Adding New Chapters",
-      "content": "This is where you add new chapters to your story. Click the \"New chapter\" button to create a new chapter. Your story will automatically organize chapters in the correct order. You can also add chapters from the bottom of the chapter list."
+      "title": "ନୂଆ ଅଧ୍ୟାୟ ଯୋଡ଼ିବା",
+      "content": "ଏଠାରେ ଆପଣ ଆପଣଙ୍କ କାହାଣୀରେ ନୂଆ ଅଧ୍ୟାୟ ଯୋଡ଼ନ୍ତି। ଏକ ନୂଆ ଅଧ୍ୟାୟ ସୃଷ୍ଟି କରିବାକୁ \"ନୂଆ ଅଧ୍ୟାୟ\" ବଟନ୍ କ୍ଲିକ୍ କରନ୍ତୁ। ଆପଣଙ୍କ କାହାଣୀ ଅଧ୍ୟାୟଗୁଡ଼ିକୁ ସ୍ୱୟଂଚାଳିତ ଭାବେ ଠିକ୍ କ୍ରମରେ ସଜାଇବ। ଆପଣ ଅଧ୍ୟାୟ ତାଲିକାର ତଳୁ ମଧ୍ୟ ଅଧ୍ୟାୟ ଯୋଡ଼ିପାରିବେ।"
     },
     "statistics": {
-      "title": "Track Your Progress",
-      "content": "Monitor your writing progress and audience engagement with detailed statistics. See how many readers you have, track chapter views, and analyze your story's performance over time."
+      "title": "ଆପଣଙ୍କ ପ୍ରଗତି ଟ୍ରାକ୍ କରନ୍ତୁ",
+      "content": "ବିସ୍ତୃତ ପରିସଂଖ୍ୟାନ ସହ ଆପଣଙ୍କ ଲେଖା ପ୍ରଗତି ଓ ପାଠକଙ୍କ ଆଗ୍ରହ ଉପରେ ନଜର ରଖନ୍ତୁ। ଆପଣଙ୍କର କେତେ ପାଠକ ଅଛନ୍ତି ଦେଖନ୍ତୁ, ଅଧ୍ୟାୟ ଦର୍ଶନ ଟ୍ରାକ୍ କରନ୍ତୁ ଏବଂ ସମୟ ସହ ଆପଣଙ୍କ କାହାଣୀର ପ୍ରଦର୍ଶନ ବିଶ୍ଳେଷଣ କରନ୍ତୁ।"
     },
     "collaborators": {
-      "title": "Manage Collaborators",
-      "content": "Invite other writers to collaborate on your story. Assign different roles and permissions, coordinate writing efforts, and manage your creative team. Perfect for group writing projects."
+      "title": "ସହଯୋଗୀ ପରିଚାଳନା କରନ୍ତୁ",
+      "content": "ଆପଣଙ୍କ କାହାଣୀରେ ମିଳିମିଶି କାମ କରିବାକୁ ଅନ୍ୟ ଲେଖକଙ୍କୁ ନିମନ୍ତ୍ରଣ କରନ୍ତୁ। ଭିନ୍ନ ଭୂମିକା ଓ ଅନୁମତି ଦିଅନ୍ତୁ, ଲେଖା ପ୍ରୟାସ ସମନ୍ୱୟ କରନ୍ତୁ ଏବଂ ଆପଣଙ୍କ ସୃଜନଶୀଳ ଦଳ ପରିଚାଳନା କରନ୍ତୁ। ଗୋଷ୍ଠୀ ଲେଖା ପ୍ରକଳ୍ପ ପାଇଁ ଉପଯୁକ୍ତ।"
     },
     "translations": {
-      "title": "Translation Management",
-      "content": "Coordinate translations of your story into other languages. Manage translators, track translation progress, and make your story accessible to a global audience."
+      "title": "ଅନୁବାଦ ପରିଚାଳନା",
+      "content": "ଆପଣଙ୍କ କାହାଣୀକୁ ଅନ୍ୟ ଭାଷାରେ ଅନୁବାଦ ସମନ୍ୱୟ କରନ୍ତୁ। ଅନୁବାଦକଙ୍କୁ ପରିଚାଳନା କରନ୍ତୁ, ଅନୁବାଦ ପ୍ରଗତି ଟ୍ରାକ୍ କରନ୍ତୁ ଏବଂ ଆପଣଙ୍କ କାହାଣୀକୁ ବିଶ୍ୱବ୍ୟାପୀ ପାଠକଙ୍କ ପାଇଁ ଉପଲବ୍ଧ କରନ୍ତୁ।"
     },
     "monetization": {
-      "title": "Revenue Settings",
-      "content": "Configure how you monetize your story. Set up premium chapters, manage subscription options, and establish revenue sharing with collaborators. Turn your writing into income."
+      "title": "ଆୟ ସେଟିଂସ୍",
+      "content": "ଆପଣଙ୍କ କାହାଣୀରୁ କିପରି ଆୟ କରିବେ ସେଟ୍ କରନ୍ତୁ। ପ୍ରିମିୟମ୍ ଅଧ୍ୟାୟ ସେଟ୍ କରନ୍ତୁ, ସଦସ୍ୟତା ବିକଳ୍ପ ପରିଚାଳନା କରନ୍ତୁ ଏବଂ ସହଯୋଗୀଙ୍କ ସହ ଆୟ ବଣ୍ଟନ ସ୍ଥିର କରନ୍ତୁ। ଆପଣଙ୍କ ଲେଖାକୁ ଆୟରେ ପରିଣତ କରନ୍ତୁ।"
     },
     "settings": {
-      "title": "Story Settings",
-      "content": "Configure your story's core settings including privacy, publication options, categories, and other fundamental preferences. These settings determine how your story appears and functions."
+      "title": "କାହାଣୀ ସେଟିଂସ୍",
+      "content": "ଗୋପନୀୟତା, ପ୍ରକାଶନ ବିକଳ୍ପ, ବର୍ଗ ଓ ଅନ୍ୟ ମୌଳିକ ପସନ୍ଦ ସହିତ ଆପଣଙ୍କ କାହାଣୀର ମୁଖ୍ୟ ସେଟିଂସ୍ ସେଟ୍ କରନ୍ତୁ। ଏହି ସେଟିଂସ୍ ସ୍ଥିର କରେ ଆପଣଙ୍କ କାହାଣୀ କିପରି ଦେଖାଯାଏ ଓ କାମ କରେ।"
     },
     "notes": {
-      "title": "Overview Notes",
-      "content": "Keep track of your story's overall structure, plot points, character arcs, and important notes. This is your personal planning space for organizing your narrative."
+      "title": "ସାରାଂଶ ଟିପ୍ପଣୀ",
+      "content": "ଆପଣଙ୍କ କାହାଣୀର ସାମଗ୍ରିକ ଗଠନ, ପ୍ଲଟ୍ ବିନ୍ଦୁ, ଚରିତ୍ର ଆର୍କ୍ ଓ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଟିପ୍ପଣୀ ଲେଖି ରଖନ୍ତୁ। ଆପଣଙ୍କ ବର୍ଣ୍ଣନା ସଜାଇବା ପାଇଁ ଏହା ଆପଣଙ୍କ ବ୍ୟକ୍ତିଗତ ଯୋଜନା ସ୍ଥାନ।"
     },
     "challenges": {
-      "title": "Personal Writing Challenges",
-      "content": "Set personal writing goals and track your progress with challenges. Create daily or weekly word count targets, set deadlines for chapters, and motivate yourself to maintain consistent writing habits. This is your private tool for staying on track with your writing schedule."
+      "title": "ବ୍ୟକ୍ତିଗତ ଲେଖା ଚ୍ୟାଲେଞ୍ଜ",
+      "content": "ବ୍ୟକ୍ତିଗତ ଲେଖା ଲକ୍ଷ୍ୟ ସ୍ଥିର କରନ୍ତୁ ଏବଂ ଚ୍ୟାଲେଞ୍ଜ ସହ ଆପଣଙ୍କ ପ୍ରଗତି ଟ୍ରାକ୍ କରନ୍ତୁ। ଦୈନିକ ବା ସାପ୍ତାହିକ ଶବ୍ଦ ସଂଖ୍ୟା ଲକ୍ଷ୍ୟ ସୃଷ୍ଟି କରନ୍ତୁ, ଅଧ୍ୟାୟ ପାଇଁ ସମୟସୀମା ସ୍ଥିର କରନ୍ତୁ ଏବଂ ନିୟମିତ ଲେଖା ଅଭ୍ୟାସ ବଜାୟ ରଖିବାକୁ ନିଜକୁ ପ୍ରେରିତ କରନ୍ତୁ। ଆପଣଙ୍କ ଲେଖା କାର୍ଯ୍ୟସୂଚୀରେ ରହିବା ପାଇଁ ଏହା ଆପଣଙ୍କ ଗୋପନ ଉପକରଣ।"
     },
     "storylines": {
-      "title": "Storylines Management",
-      "content": "Organize your story into different plotlines and threads. Track character arcs, subplots, and narrative elements. Perfect for complex stories with multiple interconnected elements."
+      "title": "କାହାଣୀଧାରା ପରିଚାଳନା",
+      "content": "ଆପଣଙ୍କ କାହାଣୀକୁ ଭିନ୍ନ ପ୍ଲଟ୍ ଲାଇନ୍ ଓ ସୂତ୍ରରେ ସଜାନ୍ତୁ। ଚରିତ୍ର ଆର୍କ୍, ଉପ-ପ୍ଲଟ୍ ଓ ବର୍ଣ୍ଣନା ଉପାଦାନ ଟ୍ରାକ୍ କରନ୍ତୁ। ପରସ୍ପର ସହ ଯୋଡ଼ା ଅନେକ ଉପାଦାନ ଥିବା ଜଟିଳ କାହାଣୀ ପାଇଁ ଉପଯୁକ୍ତ।"
     },
     "scenesManager": {
-      "title": "Scenes Manager",
-      "content": "Organize and manage individual scenes within your chapters. Track scene progress, reorder scenes, and maintain the flow of your narrative structure."
+      "title": "ଦୃଶ୍ୟ ପରିଚାଳକ",
+      "content": "ଆପଣଙ୍କ ଅଧ୍ୟାୟ ମଧ୍ୟରେ ପ୍ରତ୍ୟେକ ଦୃଶ୍ୟ ସଜାନ୍ତୁ ଓ ପରିଚାଳନା କରନ୍ତୁ। ଦୃଶ୍ୟର ପ୍ରଗତି ଟ୍ରାକ୍ କରନ୍ତୁ, ଦୃଶ୍ୟଗୁଡ଼ିକର କ୍ରମ ବଦଳାନ୍ତୁ ଏବଂ ଆପଣଙ୍କ ବର୍ଣ୍ଣନା ଗଠନର ପ୍ରବାହ ବଜାୟ ରଖନ୍ତୁ।"
     },
     "legal": {
-      "title": "Legal Documents",
-      "content": "Access important legal documents related to your story, including copyright information, publishing agreements, and rights management. Keep your legal affairs in order."
+      "title": "ଆଇନଗତ ଦସ୍ତାବିଜ",
+      "content": "କପିରାଇଟ୍ ସୂଚନା, ପ୍ରକାଶନ ଚୁକ୍ତି ଓ ଅଧିକାର ପରିଚାଳନା ସହିତ ଆପଣଙ୍କ କାହାଣୀ ସମ୍ବନ୍ଧୀୟ ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଆଇନଗତ ଦସ୍ତାବିଜ ଦେଖନ୍ତୁ। ଆପଣଙ୍କ ଆଇନଗତ ବିଷୟ ସଜାଡ଼ି ରଖନ୍ତୁ।"
     },
     "publicVersion": {
-      "title": "Public Version",
-      "content": "View your story as it appears to readers on the public site. Check formatting, test links, and ensure everything looks perfect before sharing with your audience."
+      "title": "ସାର୍ବଜନୀନ ସଂସ୍କରଣ",
+      "content": "ସାର୍ବଜନୀନ ସାଇଟରେ ପାଠକଙ୍କୁ ଯେପରି ଦେଖାଯାଏ ସେହିପରି ଆପଣଙ୍କ କାହାଣୀ ଦେଖନ୍ତୁ। ଫର୍ମାଟିଂ ଯାଞ୍ଚ କରନ୍ତୁ, ଲିଙ୍କ୍ ପରୀକ୍ଷା କରନ୍ତୁ ଏବଂ ପାଠକଙ୍କ ସହ ବାଣ୍ଟିବା ପୂର୍ବରୁ ସବୁକିଛି ଠିକ୍ ଦେଖାଯାଉଛି କି ନିଶ୍ଚିତ କରନ୍ତୁ।"
     },
     "sharing": {
-      "title": "Share Your Story",
-      "content": "Share your story on social media with pre-prepared text and links for popular platforms. Get ready-to-use content that showcases your work and helps you reach new readers across different social networks."
+      "title": "ଆପଣଙ୍କ କାହାଣୀ ବାଣ୍ଟନ୍ତୁ",
+      "content": "ଲୋକପ୍ରିୟ ପ୍ଲାଟଫର୍ମ ପାଇଁ ପୂର୍ବରୁ ପ୍ରସ୍ତୁତ ଲେଖା ଓ ଲିଙ୍କ୍ ସହ ସୋସିଆଲ୍ ମିଡିଆରେ ଆପଣଙ୍କ କାହାଣୀ ବାଣ୍ଟନ୍ତୁ। ଆପଣଙ୍କ କାମ ପ୍ରଦର୍ଶନ କରୁଥିବା ଓ ବିଭିନ୍ନ ସୋସିଆଲ୍ ନେଟୱର୍କରେ ନୂଆ ପାଠକଙ୍କ ପାଖରେ ପହଞ୍ଚିବାରେ ସାହାଯ୍ୟ କରୁଥିବା ବ୍ୟବହାର ପାଇଁ ପ୍ରସ୍ତୁତ ବିଷୟବସ୍ତୁ ପାଆନ୍ତୁ।"
     },
     "resolutionCenter": {
-      "title": "Resolution Center",
-      "content": "Handle any legal disputes, Terms of Service violations, or other issues related to your story. This centralized center lists all reported problems and provides tools to resolve conflicts and maintain a positive community environment."
+      "title": "ସମାଧାନ କେନ୍ଦ୍ର",
+      "content": "ଆପଣଙ୍କ କାହାଣୀ ସମ୍ବନ୍ଧୀୟ ଯେକୌଣସି ଆଇନଗତ ବିବାଦ, ସେବା ସର୍ତ୍ତାବଳୀ ଉଲ୍ଲଂଘନ ବା ଅନ୍ୟ ସମସ୍ୟା ସମାଧାନ କରନ୍ତୁ। ଏହି କେନ୍ଦ୍ରୀୟ କେନ୍ଦ୍ର ସମସ୍ତ ରିପୋର୍ଟ ହୋଇଥିବା ସମସ୍ୟା ତାଲିକାଭୁକ୍ତ କରେ ଏବଂ ବିବାଦ ସମାଧାନ ଓ ସକାରାତ୍ମକ ସମୁଦାୟ ପରିବେଶ ବଜାୟ ରଖିବାକୁ ଉପକରଣ ଦିଏ।"
     },
     "statuses": {
-      "title": "Story Status Management",
-      "content": "Control your story's publication status with these important options. \"Active\" means your story is being updated regularly. \"On hiatus\" indicates a temporary break. \"Cancelled\" means you've stopped writing. \"Finished\" marks your story complete. Choose the status that best reflects your current writing situation. Note: Stories automatically change to \"On hiatus\" after 6 months of no development, and to \"Cancelled\" after another 6 months of inactivity."
+      "title": "କାହାଣୀ ସ୍ଥିତି ପରିଚାଳନା",
+      "content": "ଏହି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ବିକଳ୍ପ ସହ ଆପଣଙ୍କ କାହାଣୀର ପ୍ରକାଶନ ସ୍ଥିତି ନିୟନ୍ତ୍ରଣ କରନ୍ତୁ। \"ସକ୍ରିୟ\" ଅର୍ଥ ଆପଣଙ୍କ କାହାଣୀ ନିୟମିତ ଅପଡେଟ୍ ହେଉଛି। \"ବିରତି\" ଏକ ଅସ୍ଥାୟୀ ବିରତି ସୂଚାଏ। \"ବାତିଲ୍\" ଅର୍ଥ ଆପଣ ଲେଖିବା ବନ୍ଦ କରିଦେଇଛନ୍ତି। \"ସମ୍ପୂର୍ଣ୍ଣ\" ଆପଣଙ୍କ କାହାଣୀକୁ ସମାପ୍ତ ଭାବେ ଚିହ୍ନିତ କରେ। ଆପଣଙ୍କ ବର୍ତ୍ତମାନର ଲେଖା ପରିସ୍ଥିତିକୁ ସବୁଠୁ ଭଲ ଦର୍ଶାଉଥିବା ସ୍ଥିତି ବାଛନ୍ତୁ। ଟିପ୍ପଣୀ: 6 ମାସ କୌଣସି ବିକାଶ ନହେଲେ କାହାଣୀ ସ୍ୱୟଂଚାଳିତ ଭାବେ \"ବିରତି\"କୁ ବଦଳିଯାଏ, ଏବଂ ଆଉ 6 ମାସ ନିଷ୍କ୍ରିୟ ରହିଲେ \"ବାତିଲ୍\"କୁ ବଦଳିଯାଏ।"
     },
     "getStarted": {
-      "title": "Ready to Start Writing?",
-      "content": "You now know how to manage every aspect of your story. Start by adding your first chapter, then explore the various tools available. Your story awaits creation!"
+      "title": "ଲେଖିବା ଆରମ୍ଭ କରିବାକୁ ପ୍ରସ୍ତୁତ?",
+      "content": "ଆପଣ ଏବେ ଆପଣଙ୍କ କାହାଣୀର ପ୍ରତ୍ୟେକ ଦିଗ କିପରି ପରିଚାଳନା କରିବେ ଜାଣନ୍ତି। ଆପଣଙ୍କ ପ୍ରଥମ ଅଧ୍ୟାୟ ଯୋଡ଼ି ଆରମ୍ଭ କରନ୍ତୁ, ତା’ପରେ ଉପଲବ୍ଧ ବିଭିନ୍ନ ଉପକରଣ ଅନ୍ୱେଷଣ କରନ୍ତୁ। ଆପଣଙ୍କ କାହାଣୀ ସୃଷ୍ଟି ହେବାକୁ ଅପେକ୍ଷା କରୁଛି!"
     }
   },
   "storyEditor": {
-    "title": "Story Editor Tour",
+    "title": "କାହାଣୀ ସମ୍ପାଦକ ଭ୍ରମଣ",
     "welcome": {
-      "title": "Welcome to the Story Editor!",
-      "content": "This is your writing workspace where you'll craft your stories. The editor provides powerful tools to help you write, organize, and publish your work. Let's explore the key features."
+      "title": "କାହାଣୀ ସମ୍ପାଦକକୁ ସ୍ୱାଗତ!",
+      "content": "ଏହା ଆପଣଙ୍କ ଲେଖା କାର୍ଯ୍ୟସ୍ଥାନ, ଯେଉଁଠି ଆପଣ ନିଜ କାହାଣୀ ଗଢ଼ିବେ। ସମ୍ପାଦକ ଆପଣଙ୍କୁ ଲେଖିବା, ସଜାଇବା ଓ ପ୍ରକାଶ କରିବାରେ ସାହାଯ୍ୟ କରିବା ପାଇଁ ଶକ୍ତିଶାଳୀ ଉପକରଣ ଦିଏ। ଆସନ୍ତୁ ମୁଖ୍ୟ ବୈଶିଷ୍ଟ୍ୟଗୁଡ଼ିକ ଦେଖିବା।"
     },
     "textSize": {
-      "title": "Text Size Control",
-      "content": "Adjust the text size for comfortable reading while you write. Switch between normal and large text sizes to reduce eye strain during long writing sessions."
+      "title": "ଲେଖା ଆକାର ନିୟନ୍ତ୍ରଣ",
+      "content": "ଲେଖିବା ସମୟରେ ଆରାମରେ ପଢ଼ିବା ପାଇଁ ଲେଖାର ଆକାର ବଦଳାନ୍ତୁ। ଲମ୍ବା ଲେଖା ସମୟରେ ଆଖିର ଚାପ କମାଇବା ପାଇଁ ସାଧାରଣ ଓ ବଡ଼ ଆକାର ମଧ୍ୟରେ ବଦଳାନ୍ତୁ।"
     },
     "darkMode": {
-      "title": "Dark Mode Toggle",
-      "content": "Switch between light and dark themes. Dark mode is easier on the eyes during nighttime writing sessions and helps maintain focus."
+      "title": "ଡାର୍କ ମୋଡ୍ ସୁଇଚ୍",
+      "content": "ହାଲୁକା ଓ ଗାଢ଼ ଥିମ୍ ମଧ୍ୟରେ ବଦଳାନ୍ତୁ। ରାତିରେ ଲେଖିବା ସମୟରେ ଡାର୍କ ମୋଡ୍ ଆଖି ପାଇଁ ଆରାମଦାୟକ ଏବଂ ଧ୍ୟାନ ରଖିବାରେ ସାହାଯ୍ୟ କରେ।"
     },
     "accessibility": {
-      "title": "Accessibility Tools",
-      "content": "Access dyslexia-friendly fonts, paragraph highlighting, and other accessibility features for your comfort."
+      "title": "ସୁଗମତା ଉପକରଣ",
+      "content": "ଆପଣଙ୍କ ସୁବିଧା ପାଇଁ ଡିସଲେକ୍ସିଆ-ଅନୁକୂଳ ଫଣ୍ଟ, ଅନୁଚ୍ଛେଦ ହାଇଲାଇଟ୍ ଓ ଅନ୍ୟ ସୁଗମତା ବୈଶିଷ୍ଟ୍ୟ ବ୍ୟବହାର କରନ୍ତୁ।"
     },
     "asideToggle": {
-      "title": "Toggle Aside Panel",
-      "content": "Show or hide the aside panel. The aside contains helpful tools like your scratchpad, story notes, encyclopedia, comments, and AI assistant."
+      "title": "ପାର୍ଶ୍ୱ ପ୍ୟାନେଲ୍ ଦେଖାନ୍ତୁ/ଲୁଚାନ୍ତୁ",
+      "content": "ପାର୍ଶ୍ୱ ପ୍ୟାନେଲ୍ ଦେଖାନ୍ତୁ କିମ୍ବା ଲୁଚାନ୍ତୁ। ଏଥିରେ ଆପଣଙ୍କ ସ୍କ୍ରାଚପାଡ଼, କାହାଣୀ ନୋଟ, ଜ୍ଞାନସର୍ବଜ୍ଞାନ, ମତାମତ ଓ AI ସହାୟକ ଭଳି ଉପଯୋଗୀ ଉପକରଣ ଅଛି।"
     },
     "fullscreen": {
-      "title": "Fullscreen Mode",
-      "content": "Enter fullscreen mode to maximize your writing space and eliminate distractions. Perfect for focused writing sessions."
+      "title": "ପୂର୍ଣ୍ଣ ସ୍କ୍ରିନ୍ ମୋଡ୍",
+      "content": "ଲେଖା ସ୍ଥାନକୁ ସର୍ବାଧିକ କରିବା ଓ ବିକ୍ଷେପ ଦୂର କରିବା ପାଇଁ ପୂର୍ଣ୍ଣ ସ୍କ୍ରିନ୍ ମୋଡ୍ ଖୋଲନ୍ତୁ। ଏକାଗ୍ର ହୋଇ ଲେଖିବା ପାଇଁ ଉପଯୁକ୍ତ।"
     },
     "saveButton": {
-      "title": "Save Your Work",
-      "content": "Save your draft automatically. Your work is saved as you type, but you can also manually save at any time."
+      "title": "ଆପଣଙ୍କ କାମ ସେଭ୍ କରନ୍ତୁ",
+      "content": "ଆପଣଙ୍କ ଡ୍ରାଫ୍ଟ ସ୍ୱୟଂଚାଳିତ ଭାବେ ସେଭ୍ ହୁଏ। ଟାଇପ୍ କରିବା ସହିତ କାମ ସେଭ୍ ହୁଏ, କିନ୍ତୁ ଆପଣ ଯେକୌଣସି ସମୟରେ ନିଜେ ମଧ୍ୟ ସେଭ୍ କରିପାରିବେ।"
     },
     "publishMenu": {
-      "title": "Publishing Options",
-      "content": "Once you are done with your draft it is time to create a revision. You can create a revision for beta readers or for the public. Once you decide to publish you get control of when the chapter goes live."
+      "title": "ପ୍ରକାଶନ ବିକଳ୍ପ",
+      "content": "ଡ୍ରାଫ୍ଟ ସରିଗଲେ ଏକ ସଂଶୋଧନ ତିଆରି କରିବାର ସମୟ। ଆପଣ ବିଟା ପାଠକଙ୍କ ପାଇଁ କିମ୍ବା ସର୍ବସାଧାରଣ ପାଇଁ ସଂଶୋଧନ ତିଆରି କରିପାରିବେ। ପ୍ରକାଶ କରିବାକୁ ସ୍ଥିର କଲେ, ଅଧ୍ୟାୟ କେବେ ଲାଇଭ୍ ହେବ ତାହା ଆପଣ ନିୟନ୍ତ୍ରଣ କରିବେ।"
     },
     "chapterTitle": {
-      "title": "Chapter Title",
-      "content": "Click on the title to edit its name."
+      "title": "ଅଧ୍ୟାୟ ଶିରୋନାମା",
+      "content": "ନାମ ବଦଳାଇବା ପାଇଁ ଶିରୋନାମା ଉପରେ କ୍ଲିକ୍ କରନ୍ତୁ।"
     },
     "authorsNotes": {
-      "title": "Author's Notes",
-      "content": "Write personal notes about your chapter or just a message to the audience. This will be shown before the chapter to your readers (just like here) and is an effective way to make announcements or share thoughts about the story so far."
+      "title": "ଲେଖକଙ୍କ ନୋଟ",
+      "content": "ଆପଣଙ୍କ ଅଧ୍ୟାୟ ବିଷୟରେ ବ୍ୟକ୍ତିଗତ ନୋଟ କିମ୍ବା ପାଠକଙ୍କ ପାଇଁ ଏକ ବାର୍ତ୍ତା ଲେଖନ୍ତୁ। ଏହା ଅଧ୍ୟାୟ ପୂର୍ବରୁ ପାଠକଙ୍କୁ ଦେଖାଯିବ (ଏଠାରେ ଯେପରି) ଏବଂ ଘୋଷଣା କରିବା କିମ୍ବା ଏପର୍ଯ୍ୟନ୍ତ କାହାଣୀ ବିଷୟରେ ଭାବନା ବାଣ୍ଟିବାର ଏକ ପ୍ରଭାବଶାଳୀ ଉପାୟ।"
     },
     "storyText": {
-      "title": "Main Story Text",
-      "content": "This is your main writing area where your story comes to life. Write your chapter content here with full rich text editing capabilities."
+      "title": "ମୁଖ୍ୟ କାହାଣୀ ପାଠ୍ୟ",
+      "content": "ଏହା ଆପଣଙ୍କ ମୁଖ୍ୟ ଲେଖା ସ୍ଥାନ, ଯେଉଁଠି ଆପଣଙ୍କ କାହାଣୀ ଜୀବନ୍ତ ହୁଏ। ସମ୍ପୂର୍ଣ୍ଣ ରିଚ୍ ଟେକ୍ସଟ୍ ସମ୍ପାଦନା ସହିତ ଏଠାରେ ଅଧ୍ୟାୟର ବିଷୟବସ୍ତୁ ଲେଖନ୍ତୁ।"
     },
     "asidePanel": {
-      "title": "Sidebar Toolbox",
-      "content": "The aside panel contains helpful tools and information. Use the menu at the top to switch between different views like your scratchpad, encyclopedia references, comments, and AI Assistant."
+      "title": "ପାର୍ଶ୍ୱପଟି ଉପକରଣ ବାକ୍ସ",
+      "content": "ପାର୍ଶ୍ୱ ପ୍ୟାନେଲରେ ଉପଯୋଗୀ ଉପକରଣ ଓ ସୂଚନା ଅଛି। ଆପଣଙ୍କ ସ୍କ୍ରାଚପାଡ଼, ଜ୍ଞାନସର୍ବଜ୍ଞାନ ସନ୍ଦର୍ଭ, ମତାମତ ଓ AI ସହାୟକ ଭଳି ଭିନ୍ନ ଦୃଶ୍ୟ ମଧ୍ୟରେ ବଦଳାଇବା ପାଇଁ ଉପରେ ଥିବା ମେନୁ ବ୍ୟବହାର କରନ୍ତୁ।"
     },
     "scratchpad": {
-      "title": "Personal Scratchpad",
-      "content": "Your personal scratchpad is always available for jotting down ideas, notes, or inspiration. Keep track of thoughts that don't fit in the main story but might be useful later."
+      "title": "ବ୍ୟକ୍ତିଗତ ସ୍କ୍ରାଚପାଡ଼",
+      "content": "ଧାରଣା, ନୋଟ କିମ୍ବା ପ୍ରେରଣା ଟିପି ରଖିବା ପାଇଁ ଆପଣଙ୍କ ବ୍ୟକ୍ତିଗତ ସ୍କ୍ରାଚପାଡ଼ ସବୁବେଳେ ଉପଲବ୍ଧ। ମୁଖ୍ୟ କାହାଣୀରେ ଖାପ ଖାଉ ନଥିବା କିନ୍ତୁ ପରେ କାମରେ ଆସିପାରୁଥିବା ଭାବନାଗୁଡ଼ିକ ରଖନ୍ତୁ।"
     },
     "asideNotes": {
-      "title": "Story Notes",
-      "content": "Access your story's overall notes and planning materials. Keep track of plot outlines, character arcs, world-building details, and other organizational information."
+      "title": "କାହାଣୀ ନୋଟ",
+      "content": "ଆପଣଙ୍କ କାହାଣୀର ସାମଗ୍ରିକ ନୋଟ ଓ ଯୋଜନା ସାମଗ୍ରୀ ଦେଖନ୍ତୁ। କଥାବସ୍ତୁ ରୂପରେଖ, ଚରିତ୍ର ବିକାଶ, ଜଗତ ନିର୍ମାଣ ବିବରଣୀ ଓ ଅନ୍ୟ ସଂଗଠନ ସୂଚନାର ହିସାବ ରଖନ୍ତୁ।"
     },
     "encyclopedia": {
-      "title": "Encyclopedia Access",
-      "content": "Quick access to your universe's encyclopedia. Reference character details, locations, lore, and other world-building elements while you write. Other buttons here will allow you to search and add new entries."
+      "title": "ଜ୍ଞାନସର୍ବଜ୍ଞାନ ପ୍ରବେଶ",
+      "content": "ଆପଣଙ୍କ ବିଶ୍ୱର ଜ୍ଞାନସର୍ବଜ୍ଞାନକୁ ଶୀଘ୍ର ପ୍ରବେଶ। ଲେଖିବା ସମୟରେ ଚରିତ୍ର ବିବରଣୀ, ସ୍ଥାନ, କିମ୍ବଦନ୍ତୀ ଓ ଅନ୍ୟ ଜଗତ ନିର୍ମାଣ ଉପାଦାନ ଦେଖନ୍ତୁ। ଏଠାରେ ଥିବା ଅନ୍ୟ ବଟନ୍ ଦ୍ୱାରା ଆପଣ ଖୋଜିପାରିବେ ଓ ନୂଆ ପ୍ରବିଷ୍ଟି ଯୋଡ଼ିପାରିବେ।"
     },
     "comments": {
-      "title": "Chapter Comments",
-      "content": "View and respond to comments on this chapter from beta readers, collaborators, and other readers. Engage with your audience and get valuable feedback."
+      "title": "ଅଧ୍ୟାୟ ମତାମତ",
+      "content": "ବିଟା ପାଠକ, ସହଯୋଗୀ ଓ ଅନ୍ୟ ପାଠକଙ୍କ ଠାରୁ ଏହି ଅଧ୍ୟାୟ ଉପରେ ଆସିଥିବା ମତାମତ ଦେଖନ୍ତୁ ଓ ଉତ୍ତର ଦିଅନ୍ତୁ। ପାଠକଙ୍କ ସହ ଯୋଡ଼ି ହୁଅନ୍ତୁ ଓ ମୂଲ୍ୟବାନ ମତାମତ ପାଆନ୍ତୁ।"
     },
     "todo": {
-      "title": "Todos & Task",
-      "content": "Before you publish there are important things to check on. A pre-publish To Do list and other smaller interesting things to check on hide here."
+      "title": "କରଣୀୟ ଓ କାର୍ଯ୍ୟ",
+      "content": "ପ୍ରକାଶ କରିବା ପୂର୍ବରୁ କିଛି ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଜିନିଷ ଯାଞ୍ଚ କରିବାକୁ ପଡ଼େ। ପ୍ରକାଶ ପୂର୍ବ କରଣୀୟ ତାଲିକା ଓ ଯାଞ୍ଚ କରିବା ପାଇଁ ଅନ୍ୟ ଛୋଟ ମଜାଦାର ଜିନିଷ ଏଠାରେ ଅଛି।"
     },
     "ai": {
-      "title": "AI Assistant",
-      "content": "Ask the assistant about your story, universe and encyclopedia. It can check consistency, proofread a passage or look something up. It answers questions about your writing and does not write for you. It runs on your own API key, which you add in your settings."
+      "title": "AI ସହାୟକ",
+      "content": "ସହାୟକଙ୍କୁ ଆପଣଙ୍କ କାହାଣୀ, ବିଶ୍ୱ ଓ ଜ୍ଞାନସର୍ବଜ୍ଞାନ ବିଷୟରେ ପଚାରନ୍ତୁ। ଏହା ସଙ୍ଗତି ଯାଞ୍ଚ କରିପାରେ, ଏକ ଅଂଶର ପ୍ରୁଫ୍ ପଢ଼ିପାରେ କିମ୍ବା କିଛି ଖୋଜିପାରେ। ଏହା ଆପଣଙ୍କ ଲେଖା ବିଷୟରେ ପ୍ରଶ୍ନର ଉତ୍ତର ଦିଏ, ଆପଣଙ୍କ ପାଇଁ ଲେଖେ ନାହିଁ। ଏହା ଆପଣଙ୍କ ନିଜ API କି ଉପରେ ଚାଲେ, ଯାହା ଆପଣ ସେଟିଂସରେ ଯୋଡ଼ନ୍ତି।"
     },
     "getStarted": {
-      "title": "Ready to Start Writing?",
-      "content": "You now know how to use all the powerful features of the story editor. Start writing your chapter, explore the tools as you need them. If you ever need help check out our help, The Way of the Author or reach out to us. Now let's write some stories!"
+      "title": "ଲେଖିବା ଆରମ୍ଭ କରିବାକୁ ପ୍ରସ୍ତୁତ କି?",
+      "content": "ଏବେ ଆପଣ କାହାଣୀ ସମ୍ପାଦକର ସମସ୍ତ ଶକ୍ତିଶାଳୀ ବୈଶିଷ୍ଟ୍ୟ ବ୍ୟବହାର କରିବା ଜାଣିଗଲେ। ଆପଣଙ୍କ ଅଧ୍ୟାୟ ଲେଖିବା ଆରମ୍ଭ କରନ୍ତୁ ଓ ଆବଶ୍ୟକ ଅନୁସାରେ ଉପକରଣଗୁଡ଼ିକ ବ୍ୟବହାର କରନ୍ତୁ। କେବେ ସାହାଯ୍ୟ ଦରକାର ହେଲେ ଆମର ସହାୟତା, ଲେଖକର ପଥ ଦେଖନ୍ତୁ କିମ୍ବା ଆମ ସହ ଯୋଗାଯୋଗ କରନ୍ତୁ। ଏବେ ଆସନ୍ତୁ କିଛି କାହାଣୀ ଲେଖିବା!"
     }
   },
   "storyTranslator": {
-    "title": "Story Translator Tour",
+    "title": "କାହାଣୀ ଅନୁବାଦକ ଭ୍ରମଣ",
     "welcome": {
-      "title": "Welcome to the Story Translator!",
-      "content": "Let’s take a quick look around. Use this workspace to translate the original text while keeping reference material at your fingertips."
+      "title": "କାହାଣୀ ଅନୁବାଦକକୁ ସ୍ୱାଗତ!",
+      "content": "ଆସନ୍ତୁ ଶୀଘ୍ର ଚାରିପାଖ ଦେଖିବା। ସନ୍ଦର୍ଭ ସାମଗ୍ରୀ ହାତପାଖରେ ରଖି ମୂଳ ପାଠ୍ୟ ଅନୁବାଦ କରିବା ପାଇଁ ଏହି କାର୍ଯ୍ୟସ୍ଥାନ ବ୍ୟବହାର କରନ୍ତୁ।"
     },
     "originalColumn": {
-      "title": "Original Text on the Left",
-      "content": "The left side shows the original chapter and author notes. Keep it open as your reference while you work."
+      "title": "ବାମ ପଟେ ମୂଳ ପାଠ୍ୟ",
+      "content": "ବାମ ପଟେ ମୂଳ ଅଧ୍ୟାୟ ଓ ଲେଖକଙ୍କ ନୋଟ ଦେଖାଯାଏ। କାମ କରିବା ସମୟରେ ଏହାକୁ ସନ୍ଦର୍ଭ ଭାବେ ଖୋଲା ରଖନ୍ତୁ।"
     },
     "translationColumn": {
-      "title": "Translate on the Right",
-      "content": "Write your translation on the right. Everything you save here becomes the version that readers of this language will see."
+      "title": "ଡାହାଣ ପଟେ ଅନୁବାଦ କରନ୍ତୁ",
+      "content": "ଡାହାଣ ପଟେ ଆପଣଙ୍କ ଅନୁବାଦ ଲେଖନ୍ତୁ। ଏଠାରେ ଆପଣ ଯାହା ସେଭ୍ କରନ୍ତି, ତାହା ଏହି ଭାଷାର ପାଠକମାନେ ଦେଖୁଥିବା ସଂସ୍କରଣ ହୁଏ।"
     },
     "encyclopedia": {
-      "title": "Universe Encyclopedia Access",
-      "content": "Need lore or terminology? In our sidebar you can find access to the universe encyclopedia to get a better understanding of the universe."
+      "title": "ବିଶ୍ୱ ଜ୍ଞାନସର୍ବଜ୍ଞାନ ପ୍ରବେଶ",
+      "content": "କିମ୍ବଦନ୍ତୀ କିମ୍ବା ପରିଭାଷା ଦରକାର କି? ଆମ ପାର୍ଶ୍ୱପଟିରେ ବିଶ୍ୱ ଜ୍ଞାନସର୍ବଜ୍ଞାନ ପାଇପାରିବେ, ଯାହା ବିଶ୍ୱକୁ ଭଲ ଭାବେ ବୁଝିବାରେ ସାହାଯ୍ୟ କରେ।"
     }
   },
   "encyclopedia": {
-    "title": "Welcome to the Encyclopedia",
+    "title": "ଜ୍ଞାନସର୍ବଜ୍ଞାନକୁ ସ୍ୱାଗତ",
     "welcome": {
-      "title": "Your Universe Encyclopedia",
-      "content": "Welcome to your encyclopedia! This is where you organize all the knowledge about your universe and share them with your fans."
+      "title": "ଆପଣଙ୍କ ବିଶ୍ୱର ଜ୍ଞାନସର୍ବଜ୍ଞାନ",
+      "content": "ଆପଣଙ୍କ ଜ୍ଞାନସର୍ବଜ୍ଞାନକୁ ସ୍ୱାଗତ! ଏଠାରେ ଆପଣ ନିଜ ବିଶ୍ୱ ବିଷୟରେ ସମସ୍ତ ଜ୍ଞାନ ସଜାନ୍ତି ଓ ପ୍ରଶଂସକଙ୍କ ସହ ବାଣ୍ଟନ୍ତି।"
     },
     "tabs": {
-      "title": "Organize Your Content",
-      "content": "Switch between \"Categories\" and \"Groups\" views. Categories show entries organized by type (Characters, Locations, etc.), while Groups let you view entries by their custom field groupings that is set by parent entries and so on."
+      "title": "ଆପଣଙ୍କ ବିଷୟବସ୍ତୁ ସଜାନ୍ତୁ",
+      "content": "\"ବର୍ଗଗୁଡ଼ିକ\" ଓ \"ଗୋଷ୍ଠୀଗୁଡ଼ିକ\" ଦୃଶ୍ୟ ମଧ୍ୟରେ ବଦଳାନ୍ତୁ। ବର୍ଗଗୁଡ଼ିକ ପ୍ରକାର ଅନୁସାରେ ପ୍ରବିଷ୍ଟି ଦେଖାଏ (ଚରିତ୍ର, ସ୍ଥାନ ଇତ୍ୟାଦି), ଆଉ ଗୋଷ୍ଠୀଗୁଡ଼ିକ ମୂଳ ପ୍ରବିଷ୍ଟି ଦ୍ୱାରା ସ୍ଥିର ହୋଇଥିବା କଷ୍ଟମ୍ ଫିଲ୍ଡ ଗୋଷ୍ଠୀ ଅନୁସାରେ ପ୍ରବିଷ୍ଟି ଦେଖାଏ।"
     },
     "categories": {
-      "title": "Your Categories",
-      "content": "Here are your encyclopedia categories. Each category has its own template for organizing information. Click on any category to expand it and see the entries within."
+      "title": "ଆପଣଙ୍କ ବର୍ଗଗୁଡ଼ିକ",
+      "content": "ଏଗୁଡ଼ିକ ଆପଣଙ୍କ ଜ୍ଞାନସର୍ବଜ୍ଞାନର ବର୍ଗ। ପ୍ରତ୍ୟେକ ବର୍ଗର ସୂଚନା ସଜାଇବା ପାଇଁ ନିଜସ୍ୱ ଟେମ୍ପଲେଟ୍ ଅଛି। ଯେକୌଣସି ବର୍ଗ ଉପରେ କ୍ଲିକ୍ କରି ଏହାକୁ ଖୋଲନ୍ତୁ ଓ ଭିତରେ ଥିବା ପ୍ରବିଷ୍ଟି ଦେଖନ୍ତୁ।"
     },
     "search": {
-      "title": "Find What You Need",
-      "content": "Use the search to quickly find any entry in your encyclopedia. Search by name, content, or tags to locate information instantly."
+      "title": "ଯାହା ଦରକାର ଖୋଜନ୍ତୁ",
+      "content": "ଆପଣଙ୍କ ଜ୍ଞାନସର୍ବଜ୍ଞାନରେ ଯେକୌଣସି ପ୍ରବିଷ୍ଟି ଶୀଘ୍ର ଖୋଜିବା ପାଇଁ ସନ୍ଧାନ ବ୍ୟବହାର କରନ୍ତୁ। ସୂଚନା ତୁରନ୍ତ ପାଇବା ପାଇଁ ନାମ, ବିଷୟବସ୍ତୁ କିମ୍ବା ଟ୍ୟାଗ୍ ଦ୍ୱାରା ଖୋଜନ୍ତୁ।"
     },
     "add": {
-      "title": "Create New Entries",
-      "content": "Add new entries to your encyclopedia. Each category has its own form template to get you started, but you can adjust them as you wish."
+      "title": "ନୂଆ ପ୍ରବିଷ୍ଟି ତିଆରି କରନ୍ତୁ",
+      "content": "ଆପଣଙ୍କ ଜ୍ଞାନସର୍ବଜ୍ଞାନରେ ନୂଆ ପ୍ରବିଷ୍ଟି ଯୋଡ଼ନ୍ତୁ। ଆରମ୍ଭ କରିବା ପାଇଁ ପ୍ରତ୍ୟେକ ବର୍ଗର ନିଜସ୍ୱ ଫର୍ମ ଟେମ୍ପଲେଟ୍ ଅଛି, କିନ୍ତୁ ଆପଣ ଇଚ୍ଛା ଅନୁସାରେ ସେଗୁଡ଼ିକ ବଦଳାଇପାରିବେ।"
     },
     "settings": {
-      "title": "Customize Your Encyclopedia",
-      "content": "Make sure to check your encyclopedia settings to select which categories you want to use, set welcome message and set other encyclopedia details."
+      "title": "ଆପଣଙ୍କ ଜ୍ଞାନସର୍ବଜ୍ଞାନ କଷ୍ଟମାଇଜ୍ କରନ୍ତୁ",
+      "content": "କେଉଁ ବର୍ଗ ବ୍ୟବହାର କରିବେ ବାଛିବା, ସ୍ୱାଗତ ବାର୍ତ୍ତା ସ୍ଥିର କରିବା ଓ ଅନ୍ୟ ଜ୍ଞାନସର୍ବଜ୍ଞାନ ବିବରଣୀ ସ୍ଥିର କରିବା ପାଇଁ ଜ୍ଞାନସର୍ବଜ୍ଞାନ ସେଟିଂସ୍ ନିଶ୍ଚୟ ଦେଖନ୍ତୁ।"
     },
     "finish": {
-      "title": "Ready to Create!",
-      "content": "Now you know the basics! Return to your workshop to continue building your universe, or start adding entries to your encyclopedia. Happy writing!"
+      "title": "ସୃଷ୍ଟି କରିବାକୁ ପ୍ରସ୍ତୁତ!",
+      "content": "ଏବେ ଆପଣ ମୂଳ କଥା ଜାଣିଗଲେ! ଆପଣଙ୍କ ବିଶ୍ୱ ଗଢ଼ିବା ଜାରି ରଖିବା ପାଇଁ କର୍ମଶାଳାକୁ ଫେରନ୍ତୁ, କିମ୍ବା ଜ୍ଞାନସର୍ବଜ୍ଞାନରେ ପ୍ରବିଷ୍ଟି ଯୋଡ଼ିବା ଆରମ୍ଭ କରନ୍ତୁ। ଶୁଭ ଲେଖନ!"
     }
   },
   "betaReader": {
-    "title": "Beta Reader Guide",
+    "title": "ବିଟା ପାଠକ ଗାଇଡ୍",
     "welcome": {
-      "title": "Welcome to Beta Reading!",
-      "content": "As a beta reader, you play a crucial role in helping authors improve their stories. Your feedback helps catch issues, improve clarity, and make stories more enjoyable for readers. This guide will show you how to navigate the beta reading interface and provide effective feedback."
+      "title": "ବିଟା ପଠନକୁ ସ୍ୱାଗତ!",
+      "content": "ଜଣେ ବିଟା ପାଠକ ଭାବେ, ଲେଖକଙ୍କୁ ତାଙ୍କ କାହାଣୀ ଉନ୍ନତ କରିବାରେ ସାହାଯ୍ୟ କରିବାରେ ଆପଣଙ୍କର ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ଭୂମିକା ଅଛି। ଆପଣଙ୍କ ମତାମତ ସମସ୍ୟା ଧରିବାରେ, ସ୍ପଷ୍ଟତା ବଢ଼ାଇବାରେ ଓ କାହାଣୀକୁ ପାଠକଙ୍କ ପାଇଁ ଅଧିକ ଉପଭୋଗ୍ୟ କରିବାରେ ସାହାଯ୍ୟ କରେ। ଏହି ଗାଇଡ୍ ଆପଣଙ୍କୁ ବିଟା ପଠନ ଇଣ୍ଟରଫେସ୍ ବ୍ୟବହାର କରିବା ଓ ପ୍ରଭାବଶାଳୀ ମତାମତ ଦେବା ଦେଖାଇବ।"
     },
     "comments": {
-      "title": "Your Primary Communication Tool",
-      "content": "This is where you leave comments for the author! Click here to open the comments panel. You can add general chapter feedback, highlight specific passages, ask questions, or suggest improvements. Your comments are the main way you communicate with the author."
+      "title": "ଆପଣଙ୍କ ମୁଖ୍ୟ ଯୋଗାଯୋଗ ଉପକରଣ",
+      "content": "ଏଠାରେ ଆପଣ ଲେଖକଙ୍କ ପାଇଁ ମତାମତ ଦିଅନ୍ତି! ମତାମତ ପ୍ୟାନେଲ୍ ଖୋଲିବା ପାଇଁ ଏଠାରେ କ୍ଲିକ୍ କରନ୍ତୁ। ଆପଣ ଅଧ୍ୟାୟ ବିଷୟରେ ସାଧାରଣ ମତାମତ ଦେଇପାରିବେ, ନିର୍ଦ୍ଦିଷ୍ଟ ଅଂଶ ହାଇଲାଇଟ୍ କରିପାରିବେ, ପ୍ରଶ୍ନ ପଚାରିପାରିବେ କିମ୍ବା ଉନ୍ନତି ପରାମର୍ଶ ଦେଇପାରିବେ। ଲେଖକଙ୍କ ସହ ଯୋଗାଯୋଗର ମୁଖ୍ୟ ଉପାୟ ହେଉଛି ଆପଣଙ୍କ ମତାମତ।"
     },
     "commentsInterface": {
-      "title": "Commenting Interface",
-      "content": "In the comments panel, you can see existing feedback from other beta readers and add your own. Use the comment box at the bottom to share your thoughts. Be specific about what works well and what could be improved - constructive feedback is most helpful!"
+      "title": "ମତାମତ ଇଣ୍ଟରଫେସ୍",
+      "content": "ମନ୍ତବ୍ୟ ପ୍ୟାନେଲରେ ଆପଣ ଅନ୍ୟ ବେଟା ପଠକଙ୍କ ବିଦ୍ୟମାନ ମତାମତ ଦେଖିପାରିବେ ଏବଂ ନିଜର ମତାମତ ଯୋଡ଼ିପାରିବେ। ଆପଣଙ୍କ ଚିନ୍ତା ବାଣ୍ଟିବାକୁ ତଳେ ଥିବା ମନ୍ତବ୍ୟ ବାକ୍ସ ବ୍ୟବହାର କରନ୍ତୁ। କ’ଣ ଭଲ କାମ କରୁଛି ଓ କ’ଣ ଉନ୍ନତ ହୋଇପାରେ ସେ ବିଷୟରେ ନିର୍ଦ୍ଦିଷ୍ଟ ଭାବେ କୁହନ୍ତୁ - ଗଠନମୂଳକ ମତାମତ ସବୁଠୁ ଅଧିକ ସାହାଯ୍ୟ କରେ!"
     },
     "passage": {
       "title": "ଏକ ଅଂଶ ଉପରେ ମତ ଦିଅନ୍ତୁ",
       "content": "ଲେଖାରେ ଏକ ଅଂଶ ଚୟନ କରନ୍ତୁ ଏବଂ ଆପଣଙ୍କ ମତରେ ଏହାକୁ ଉଦ୍ଧୃତ କରିବାକୁ ଦେଖାଯାଉଥିବା ସ୍ପିଚ୍ ବବଲ୍ ଉପରେ କ୍ଲିକ୍ କରନ୍ତୁ। ମତରେ ଉଦ୍ଧୃତ ଅଂଶ ଉପରେ କ୍ଲିକ୍ କଲେ ଲେଖାରେ ସେହି ସ୍ଥାନକୁ ଯିବେ।"
     },
     "readingTools": {
-      "title": "Reading Tools",
-      "content": "Use these tools to customize your reading experience. You can adjust text size, toggle dark mode, and enable accessibility features like Open Dyslexic font or paragraph highlighting to make reading more comfortable."
+      "title": "ପଠନ ଉପକରଣ",
+      "content": "ଆପଣଙ୍କ ପଠନ ଅନୁଭବ କଷ୍ଟମାଇଜ୍ କରିବାକୁ ଏହି ଉପକରଣ ବ୍ୟବହାର କରନ୍ତୁ। ପଢ଼ିବାକୁ ଅଧିକ ଆରାମଦାୟକ କରିବାକୁ ଆପଣ ଲେଖାର ଆକାର ବଦଳାଇପାରିବେ, ଡାର୍କ ମୋଡ୍ ଚାଲୁ ବା ବନ୍ଦ କରିପାରିବେ ଏବଂ Open Dyslexic ଫଣ୍ଟ ବା ଅନୁଚ୍ଛେଦ ହାଇଲାଇଟ୍ ଭଳି ସୁଗମତା ସୁବିଧା ଚାଲୁ କରିପାରିବେ।"
     },
     "getStarted": {
-      "title": "Ready to Provide Feedback?",
-      "content": "Now you know how to navigate the beta reading interface and use the comments feature to communicate with authors. Start by reading the chapter, then open the sidebar and share your thoughtful feedback. Your input helps authors create better stories!"
+      "title": "ମତାମତ ଦେବାକୁ ପ୍ରସ୍ତୁତ?",
+      "content": "ଏବେ ଆପଣ ଜାଣନ୍ତି ବେଟା ପଠନ ଇଣ୍ଟରଫେସ୍ କିପରି ବ୍ୟବହାର କରିବେ ଓ ଲେଖକଙ୍କ ସହ ଯୋଗାଯୋଗ ପାଇଁ ମନ୍ତବ୍ୟ ସୁବିଧା କିପରି ବ୍ୟବହାର କରିବେ। ପ୍ରଥମେ ଅଧ୍ୟାୟ ପଢ଼ନ୍ତୁ, ତା’ପରେ ସାଇଡବାର୍ ଖୋଲି ଆପଣଙ୍କ ଚିନ୍ତାଶୀଳ ମତାମତ ବାଣ୍ଟନ୍ତୁ। ଆପଣଙ୍କ ମତାମତ ଲେଖକଙ୍କୁ ଆହୁରି ଭଲ କାହାଣୀ ଗଢ଼ିବାରେ ସାହାଯ୍ୟ କରେ!"
     }
   }
 }

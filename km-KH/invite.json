@@ -183,6 +183,6 @@
   "invite.author.memberWelcome": "សូមស្វាគមន៍ត្រឡប់មកវិញ។ ប្រាប់យើងអំពីសៀវភៅដែលបានបោះពុម្ពរបស់អ្នក ហើយយើងនឹងជួយអ្នកនាំវាមក។",
   "invite.offer.sample": "ការផ្តល់ជូនគំរូសម្រាប់កំណែពិនិត្យ។ អត្ថបទផ្តល់ជូនពិតប្រាកដ និងកូដទូទាត់ប្រាក់នឹងដាក់នៅទីនេះ។",
   "invite.offer.sampleCta": "មើលគម្រោង",
-  "invite.from.memberAccount": "You already have an account.",
-  "invite.from.faqMemberSignIn": "Then sign in. Everything on this page is already part of your account."
+  "invite.from.memberAccount": "អ្នកមានគណនីរួចហើយ។",
+  "invite.from.faqMemberSignIn": "ដូច្នេះសូមចូលគណនី។ អ្វីៗទាំងអស់នៅលើទំព័រនេះគឺជាផ្នែកនៃគណនីរបស់អ្នករួចហើយ។"
 }

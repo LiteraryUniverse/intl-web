@@ -1,11 +1,11 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
+    "next": "Següent",
+    "previous": "Anterior",
     "skip": "Omet la visita",
     "close": "Tanca la visita",
     "end": "Acaba la visita",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Pas {current, number} de {total, number}",
     "keyboardHint": "Fes servir les fletxes per navegar i ESC per tancar",
     "start": "Comença la visita"
   },
@@ -21,11 +21,11 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Tauler de control",
         "content": "La teva pàgina d'inici personal, amb les novetats d'activitat i l'accés al taller, a la biblioteca i a les funcions socials."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Descoberta",
         "content": "Explora històries i universos creats per altres usuaris. Llegeix-ne els secrets de creació i els articles de blog en profunditat dels autors. Troba la teva pròxima lectura preferida!"
       },
       "social": {
@@ -33,23 +33,23 @@
         "content": "Una alegria compartida val per deu! Troba grups de gent amb els mateixos interessos, uneix-te al nostre Discord i descobreix qui més hi ha a Literary Universe!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Bloc de notes",
         "content": "El Bloc de notes és la teva llibreta personal, sempre a mà per apuntar-hi idees, notes i pensaments."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Notificacions",
         "content": "Estigues al dia dels comentaris, dels nous seguidors i d'altres interaccions de la comunitat."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Missatges",
         "content": "Comunica't amb altres escriptors i lectors beta, i col·labora en projectes."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Perfil",
         "content": "Gestiona les teves dades personals, les preferències i la configuració del compte."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Taller",
         "content": "El teu espai creatiu per escriure, editar i gestionar les teves històries i universos."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Aquesta barra lateral et dona accés ràpid a les funcions i eines més importants."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "A punt per crear?",
       "content": "Com a escriptor, el Taller és on passa la màgia! Comença una història nova, continua'n una que ja tens o fes créixer el teu univers. Els teus lectors t'esperen!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "A punt per explorar?",
       "content": "Com a lector, Descoberta és la teva porta d'entrada a històries extraordinàries! Explora gèneres nous, segueix els teus autors preferits i crea les teves llistes de lectura. Bona lectura!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Ves al Taller",
+    "readerActionButton": "Ves a Descoberta",
     "takeTour": "Acabes d'arribar? Fes una visita ràpida al teu tauler de control!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "Fes clic al títol per canviar-lo."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Notes de l’autor",
       "content": "Escriu notes personals sobre el capítol o simplement un missatge per al públic. Es mostrarà als lectors abans del capítol (igual que aquí) i és una bona manera de fer anuncis o compartir reflexions sobre la història fins ara."
     },
     "storyText": {
@@ -328,11 +328,11 @@
       "content": "Consulta i respon els comentaris d'aquest capítol dels lectors beta, els col·laboradors i altres lectors. Relaciona't amb el teu públic i rep opinions valuoses."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Pendents i tasques",
       "content": "Abans de publicar hi ha coses importants per revisar. Aquí s'amaguen una llista de tasques prèvies a la publicació i altres petits detalls interessants."
     },
     "ai": {
-      "title": "AI Assistant",
+      "title": "Assistent d’IA",
       "content": "Pregunta a l'assistent sobre la teva història, el teu univers i la teva enciclopèdia. Pot comprovar la coherència, corregir un passatge o buscar alguna cosa. Respon preguntes sobre la teva escriptura i no escriu per tu. Funciona amb la teva pròpia clau d'API, que afegeixes a la configuració."
     },
     "getStarted": {
@@ -386,7 +386,7 @@
       "content": "No t'oblidis de revisar la configuració de l'enciclopèdia per triar quines categories vols fer servir, definir el missatge de benvinguda i ajustar la resta de detalls."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "A punt per crear!",
       "content": "Ara ja en coneixes les bases! Torna al teu taller per continuar construint el teu univers, o comença a afegir entrades a l'enciclopèdia. Bona escriptura!"
     }
   },

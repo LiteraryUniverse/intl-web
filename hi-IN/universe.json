@@ -28,12 +28,12 @@
   "universe.fanFiction.create": "नयी फैन फिक्शन बनाएं",
   "universe.fanFiction.notAllowed": "यह ब्रह्मांड फैन फिक्शन दिखाने की अनुमति नहीं देता है।",
   "universe.storiesCount": "ब्रह्मांड में कहानियों की कुल संख्या",
-  "universe.createdAt": "Created: {date}",
+  "universe.createdAt": "बनाया गया: {date}",
   "universe.authors.none": "लेखकों की कोई जानकारी उपलब्ध नहीं है।",
-  "universe.blog.title": "{universe} - News & Updates",
+  "universe.blog.title": "{universe} - समाचार और अपडेट",
   "universe.fanarts.allowComments": "टिप्पणियों की अनुमति दें",
-  "universe.createdby": "Created by",
+  "universe.createdby": "निर्माता",
   "universe.fanArt.picture": "फ़ैन आर्ट चित्र",
-  "universe.stories": "Stories",
+  "universe.stories": "कहानियाँ",
   "universe.stories.otherLanguages": "अन्य भाषाओं में"
 }

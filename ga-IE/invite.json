@@ -183,6 +183,6 @@
   "invite.author.memberWelcome": "Fáilte ar ais. Inis dúinn faoi do leabhair fhoilsithe agus cabhróimid leat iad a thabhairt anall.",
   "invite.offer.sample": "Tairiscint samplach don tógáil athbhreithnithe. Rachaidh fíor-théacs na tairisceana agus an cód seiceála amach anseo anseo.",
   "invite.offer.sampleCta": "Féach na pleananna",
-  "invite.from.memberAccount": "You already have an account.",
-  "invite.from.faqMemberSignIn": "Then sign in. Everything on this page is already part of your account."
+  "invite.from.memberAccount": "Tá cuntas agat cheana féin.",
+  "invite.from.faqMemberSignIn": "Sínigh isteach mar sin. Is cuid de do chuntas cheana féin gach rud ar an leathanach seo."
 }

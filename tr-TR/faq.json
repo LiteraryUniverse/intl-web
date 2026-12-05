@@ -130,7 +130,7 @@
   "faq.answer.encyclopedia.visibility": "Girişleri veya girişlerin bir kısmını herkese açık veya özel olarak ayarlayabilirsiniz.",
   "faq.question.encyclopedia.troubleshooting": "Bir girişi bulamaz veya düzenleyemezsem ne olur?",
   "faq.answer.encyclopedia.troubleshooting": "Sayfayı yenilemeyi deneyin. Sorun devam ederse izinlerinizi kontrol edin veya destek ekibiyle iletişime geçin.",
-  "faq.section.organization": "Organizations",
+  "faq.section.organization": "Kuruluşlar",
   "faq.section.comicArtApps": "Çizim uygulamanızdan çizgi roman yayımlama",
   "faq.question.comicApps.workflow": "Çizgi roman sayfalarımı Literary Universe’e nasıl yüklerim?",
   "faq.answer.comicApps.workflow": "Sayfalarınızı çizim uygulamanızdan numaralandırılmış PNG veya JPEG dosyaları olarak dışa aktarın, ardından tüm klasörü (veya seçili dosyaları) çizgi roman bölümü düzenleyicisindeki sayfa bırakma alanına sürükleyin. Dosyalar, sayıları anlayarak dosya adına göre sıralanır — page2, page10’dan önce gelir — böylece numaralı dışa aktarımlar doğru sayfa sırasında gelir. Sayfalar yükleme sırasında yer ve bant genişliğinden tasarruf için otomatik olarak WebP’ye dönüştürülür.",

@@ -88,7 +88,7 @@
   "forums.post.edit": "Válasz szerkesztése",
   "forums.post.delete": "Válasz törlése",
   "forums.post.deleteConfirm": "Törlöd ezt a választ? Többé nem jelenik meg ebben a beszélgetésben.",
-  "forums.post.editedAt": "Edited {at, date, medium}",
+  "forums.post.editedAt": "Szerkesztve: {at, date, medium}",
   "forums.post.deleted": "Ezt a választ törölték.",
   "forums.post.hidden": "Ezt a választ a moderátorok elrejtették.",
   "forums.category.threads": "{count, plural, one {# beszélgetés} other {# beszélgetés}}",

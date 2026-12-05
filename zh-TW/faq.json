@@ -130,7 +130,7 @@
   "faq.answer.encyclopedia.visibility": "您可以設定詞條或部分詞條為公開或隱私。",
   "faq.question.encyclopedia.troubleshooting": "如果我找不到或無法編輯條目，該怎麼辦？",
   "faq.answer.encyclopedia.troubleshooting": "嘗試刷新頁面。如果問題仍然存在，請檢查您的權限或聯絡支援。",
-  "faq.section.organization": "Organizations",
+  "faq.section.organization": "組織",
   "faq.section.comicArtApps": "從繪圖 App 發布漫畫",
   "faq.question.comicApps.workflow": "如何把漫畫頁面放到 Literary Universe？",
   "faq.answer.comicApps.workflow": "從繪圖 App 將頁面匯出為有編號的 PNG 或 JPEG 檔，然後把整個資料夾（或所選檔案）拖到漫畫章節編輯器的頁面放置區。檔案會依檔名排序並理解數字——page2 會排在 page10 之前——因此有編號的匯出會以正確頁序上傳。上傳時頁面會自動轉成 WebP，以節省空間與頻寬。",

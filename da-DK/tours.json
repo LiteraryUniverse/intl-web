@@ -5,7 +5,7 @@
     "skip": "Spring turen over",
     "close": "Tæt tur",
     "end": "Afslut turen",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Trin {current, number} af {total, number}",
     "keyboardHint": "Brug piletasterne til at navigere, ESC for at lukke",
     "start": "Start turen"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Kontrolpanel",
         "content": "Din personlige startside med aktivitetsopdateringer og adgang til dit værksted, dit bibliotek og de sociale funktioner."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Opdagelse",
         "content": "Udforsk historier og universer skabt af andre brugere. Læs forfatternes blogindlæg, både kig bag kulisserne og de dybdegående. Find din næste yndlingshistorie!"
       },
       "social": {
-        "title": "Social",
+        "title": "Socialt",
         "content": "Delt glæde er tidobbelt glæde! Find grupper af ligesindede, kom med på vores Discord, og opdag, hvem der ellers er på Literary Universe!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Kladdeblok",
         "content": "Kladdeblok er din personlige notesbog, som altid er lige ved hånden, når du vil skrive idéer, noter og tanker ned."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Notifikationer",
         "content": "Hold dig opdateret om kommentarer, nye følgere og anden aktivitet i fællesskabet."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Beskeder",
         "content": "Skriv med andre forfattere og betalæsere, og samarbejd om projekter."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profil",
         "content": "Administrer dine personlige oplysninger, præferencer og kontoindstillinger."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Værksted",
         "content": "Dit kreative rum, hvor du skriver, redigerer og administrerer dine historier og universer."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Denne sidemenu giver hurtig adgang til vigtige funktioner og værktøjer."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Klar til at skabe?",
       "content": "Som forfatter er det i Værksted, magien opstår! Start en ny historie, skriv videre på en, du er i gang med, eller byg dit univers ud. Dine læsere venter!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Klar til at udforske?",
       "content": "Som læser er Opdagelse din indgang til fantastiske historier! Udforsk nye genrer, følg dine yndlingsforfattere, og opbyg dine læselister. God læselyst!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Gå til Værksted",
+    "readerActionButton": "Gå til Opdagelse",
     "takeTour": "Ny her? Tag en hurtig tur rundt i dit kontrolpanel!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "Klik på titlen for at ændre den."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Forfatterens noter",
       "content": "Skriv personlige noter om dit kapitel eller bare en besked til dit publikum. Teksten vises for læserne før kapitlet (ligesom her) og er en god måde at komme med meddelelser eller dele tanker om historien indtil nu."
     },
     "storyText": {
@@ -328,7 +328,7 @@
       "content": "Se og besvar kommentarer til dette kapitel fra betalæsere, samarbejdspartnere og andre læsere. Gå i dialog med dit publikum, og få værdifuld feedback."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Huskeliste og opgaver",
       "content": "Før du udgiver, er der vigtige ting, du bør tjekke. Her gemmer sig en huskeliste til før udgivelsen og andre små, interessante ting at se efter."
     },
     "ai": {
@@ -386,7 +386,7 @@
       "content": "Husk at se på indstillingerne for din encyklopædi, hvor du vælger, hvilke kategorier du vil bruge, skriver en velkomsttekst og angiver andre detaljer om encyklopædien."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Klar til at skabe!",
       "content": "Nu kender du det grundlæggende! Gå tilbage til dit værksted for at bygge videre på dit univers, eller begynd at tilføje poster til din encyklopædi. God skrivelyst!"
     }
   },

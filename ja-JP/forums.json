@@ -88,7 +88,7 @@
   "forums.post.edit": "返信を編集",
   "forums.post.delete": "返信を削除",
   "forums.post.deleteConfirm": "この返信を削除しますか？このディスカッションには表示されなくなります。",
-  "forums.post.editedAt": "Edited {at, date, medium}",
+  "forums.post.editedAt": "{at, date, medium}に編集",
   "forums.post.deleted": "この返信は削除されました。",
   "forums.post.hidden": "この返信はモデレーションにより非表示になっています。",
   "forums.category.threads": "{count, plural, other {#件のディスカッション}}",

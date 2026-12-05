@@ -113,7 +113,7 @@
   "audiobook.team.voiceActors": "voksa tigni",
   "audiobook.team.you": "do",
   "audiobook.whereToListen": "lo tirna stuzi",
-  "audiobook.team.members": "Team members",
-  "audiobook.team.noMembers": "No team members yet.",
-  "audiobook.orgFeatureDisabled": "Audio books are not enabled for this organization."
+  "audiobook.team.members": "lo cmima be lo kansa girzu",
+  "audiobook.team.noMembers": ".i no cmima be lo kansa girzu ca zvati",
+  "audiobook.orgFeatureDisabled": ".i lo tirna cukta na se curmi lo vi girzu"
 }

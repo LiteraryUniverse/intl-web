@@ -54,7 +54,7 @@
   "appearances.reader.ahead": "+{count, number} તમારી આગળ",
   "appearances.reader.help": "તમે જ્યાં સુધી વાંચ્યું છે ત્યાં સુધી {entry} ક્યાં દેખાય છે. આગળનું બધું તમે બતાવવાનું પસંદ કરો ત્યાં સુધી છુપાયેલું રહે છે.",
   "appearances.reader.notStarted": "તમે આ કથા હજુ શરૂ કરી નથી.",
-  "appearances.reader.spoiler": "Spoiler",
+  "appearances.reader.spoiler": "સ્પોઇલર",
   "appearances.reader.storyLine": "{count, plural, one {# અધ્યાય} other {# અધ્યાયો}}{reached, select, 0 {} other { · તમે અ. {reached} પર છો}}",
   "appearances.reader.title": "આ કથાઓમાં દેખાય છે",
   "appearances.review": "તમારી સમીક્ષા જરૂરી",

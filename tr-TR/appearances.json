@@ -54,7 +54,7 @@
   "appearances.reader.ahead": "+{count, number} önünüzde",
   "appearances.reader.help": "{entry}, okuduğunuz yere kadar nerelerde geçiyor. Daha ilerisi, göstermeyi seçene kadar gizli kalır.",
   "appearances.reader.notStarted": "Bu hikayeye henüz başlamadınız.",
-  "appearances.reader.spoiler": "Spoiler",
+  "appearances.reader.spoiler": "Sürprizbozan",
   "appearances.reader.storyLine": "{count, plural, one {# bölüm} other {# bölüm}}{reached, select, 0 {} other { · Böl. {reached} bölümündesiniz}}",
   "appearances.reader.title": "Göründüğü hikayeler",
   "appearances.review": "İncelemenizi bekliyor",

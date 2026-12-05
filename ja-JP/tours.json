@@ -5,7 +5,7 @@
     "skip": "スキップ・ツアー",
     "close": "クローズツアー",
     "end": "ツアーを終了",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "ステップ {current, number} / {total, number}",
     "keyboardHint": "矢印キーで移動、ESCで閉じる",
     "start": "ツアーを開始"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "ダッシュボード",
         "content": "アクティビティの更新が表示され、ワークショップ、ライブラリー、ソーシャル機能に移動できる、あなた専用のホームページです。"
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "発見",
         "content": "他のユーザーが作った物語や宇宙を探索しましょう。著者による舞台裏の話や読み応えのあるブログ記事も読めます。次のお気に入りを見つけてください！"
       },
       "social": {
-        "title": "Social",
+        "title": "ソーシャルメディア",
         "content": "喜びは分かち合えば10倍に！気の合う仲間のグループを見つけ、Discordに参加して、Literary Universeにどんな人がいるのか見てみましょう！"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "メモ欄",
         "content": "メモ欄は、アイデアやメモ、思いつきをいつでも書き留められる、あなた専用のノートです。"
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "通知",
         "content": "コメント、フォロー、その他のコミュニティでのやり取りを確認できます。"
       },
       "messages": {
-        "title": "Messages",
+        "title": "メッセージ",
         "content": "他の書き手やベータリーダーと連絡を取り、プロジェクトで協力できます。"
       },
       "profile": {
-        "title": "Profile",
+        "title": "プロフィール",
         "content": "個人情報、環境設定、アカウント設定を管理します。"
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "ワークショップ",
         "content": "物語や宇宙を書き、編集し、管理するための創作スペースです。"
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "このサイドバーから、重要な機能やツールにすばやくアクセスできます。"
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "創作を始めましょうか？",
       "content": "書き手にとって、ワークショップは魔法が生まれる場所です！新しい物語を始める、書きかけの物語を続ける、宇宙を広げる。読者が待っています！"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "探索を始めましょうか？",
       "content": "読者にとって、「発見」は素晴らしい物語への入り口です！新しいジャンルを探し、お気に入りの著者をフォローし、リーディングリストを作りましょう。楽しい読書を！"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "ワークショップへ",
+    "readerActionButton": "発見へ",
     "takeTour": "初めてですか？ダッシュボードのクイックツアーをどうぞ！"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "タイトルをクリックすると名前を編集できます。"
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "作者のメモ",
       "content": "章についての個人的なメモや、読者へのメッセージを書けます。（ここと同じように）章の前に読者へ表示され、お知らせをしたり、これまでの物語についての思いを伝えたりするのに効果的です。"
     },
     "storyText": {
@@ -328,11 +328,11 @@
       "content": "ベータリーダー、共同執筆者、その他の読者からこの章に寄せられたコメントを確認し、返信できます。読者と交流し、貴重なフィードバックを得ましょう。"
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "ToDoとタスク",
       "content": "公開する前に確認しておきたい大切なことがあります。公開前のTo Doリストや、その他の細かな確認項目がここに隠れています。"
     },
     "ai": {
-      "title": "AI Assistant",
+      "title": "AIアシスタント",
       "content": "物語、宇宙、エンサイクロペディアについてアシスタントに質問できます。一貫性の確認、文章の校正、調べものができます。あなたの文章に関する質問に答えるもので、代わりに書くことはありません。設定で追加するあなた自身のAPIキーで動作します。"
     },
     "getStarted": {
@@ -386,7 +386,7 @@
       "content": "エンサイクロペディアの設定を必ず確認して、使用するカテゴリーを選び、ウェルカムメッセージやその他の詳細を設定しましょう。"
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "創作の準備ができました！",
       "content": "これで基本はばっちりです！ワークショップに戻って宇宙づくりを続けるか、エンサイクロペディアに項目を追加してみましょう。楽しい執筆を！"
     }
   },

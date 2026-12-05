@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Panaikinti blokavimą",
   "feedback.resolution.active": "Aktyvūs pranešimai",
   "feedback.resolution.resolved": "Išspręsti pranešimai",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Rodyti",
   "feedback.resolution.staffResolution": "Darbuotojų sprendimas",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Moderavimas",
   "feedback.resolution.restricted": "Jūsų paskyra apribota",
   "feedback.resolution.restrictedHint": "Čia galite skaityti moderavimo sprendimus ir prašyti peržiūros.",
   "feedback.report.reference": "Bylos numeris: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Saugojimas peržiūrėtas",
   "feedback.history.copyrightHandling": "Autorių teisių nagrinėjimas užregistruotas",
   "feedback.history.note": "Darbuotojų pastaba",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Užregistruota"
 }

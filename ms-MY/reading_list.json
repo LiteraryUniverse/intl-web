@@ -26,12 +26,12 @@
   "readingList.delete.warning": "Adakah anda pasti mahu memadam senarai \"{name}\"? Tindakan ini tidak boleh dibuat asal.",
   "readingList.delete.itemsInfo": "Ini akan membuang senarai tetapi bukan cerita atau univers itu sendiri.",
   "readingList.delete.confirm.button": "Padam senarai",
-  "readingList.delete.deleting": "Deleting...",
+  "readingList.delete.deleting": "Sedang memadam...",
   "readingList.public.title": "Senarai bacaan awam",
   "readingList.public.noLists": "Belum ada senarai bacaan awam",
   "readingList.public.seo.title": "Senarai bacaan {username}",
   "readingList.public.seo.description": "Layari senarai bacaan pilihan {username} yang mengandungi cerita dan univers di Literary Universe.",
   "readingList.public.list.seo.title": "{listName} - Senarai bacaan oleh {username}",
   "readingList.public.list.seo.description": "Terokai senarai bacaan pilihan {username}, “{listName}”, yang menampilkan cerita dan univers di Literary Universe.",
-  "readingList.public.list.description": "Description: {description}"
+  "readingList.public.list.description": "Penerangan: {description}"
 }

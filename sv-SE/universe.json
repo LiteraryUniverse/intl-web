@@ -30,10 +30,10 @@
   "universe.storiesCount": "Totalt antal berättelser i universum",
   "universe.createdAt": "Skapad: {date}",
   "universe.authors.none": "Ingen information om författare tillgänglig.",
-  "universe.blog.title": "{universe} - News & Updates",
+  "universe.blog.title": "{universe} - Nyheter och uppdateringar",
   "universe.fanarts.allowComments": "Tillåt kommentarer",
-  "universe.createdby": "Created by",
+  "universe.createdby": "Skapad av",
   "universe.fanArt.picture": "Fan art-bild",
-  "universe.stories": "Stories",
+  "universe.stories": "Berättelser",
   "universe.stories.otherLanguages": "På andra språk"
 }

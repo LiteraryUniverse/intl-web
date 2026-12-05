@@ -1,420 +1,420 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
-    "skip": "Skip Tour",
-    "close": "Close Tour",
-    "end": "End Tour",
-    "progress": "Step {current, number} of {total, number}",
-    "keyboardHint": "Use arrow keys to navigate, ESC to close",
-    "start": "Start Tour"
+    "next": "ಮುಂದೆ",
+    "previous": "ಹಿಂದಿನ",
+    "skip": "ಪ್ರವಾಸ ಬಿಟ್ಟುಬಿಡಿ",
+    "close": "ಪ್ರವಾಸ ಮುಚ್ಚಿ",
+    "end": "ಪ್ರವಾಸ ಮುಗಿಸಿ",
+    "progress": "{total, number} ರಲ್ಲಿ ಹಂತ {current, number}",
+    "keyboardHint": "ಸಂಚರಿಸಲು ಬಾಣದ ಕೀಲಿಗಳನ್ನು, ಮುಚ್ಚಲು ESC ಬಳಸಿ",
+    "start": "ಪ್ರವಾಸ ಪ್ರಾರಂಭಿಸಿ"
   },
   "dashboard": {
-    "title": "Welcome to Your Dashboard",
+    "title": "ನಿಮ್ಮ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ಗೆ ಸ್ವಾಗತ",
     "welcome": {
-      "title": "Welcome to Literary Universe",
-      "content": "Let's take a quick tour of your dashboard to help you get started with your writing journey."
+      "title": "Literary Universe ಗೆ ಸ್ವಾಗತ",
+      "content": "ನಿಮ್ಮ ಬರವಣಿಗೆಯ ಪಯಣ ಆರಂಭಿಸಲು ಸಹಾಯವಾಗುವಂತೆ ನಿಮ್ಮ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ನ ಸಣ್ಣ ಪ್ರವಾಸ ಮಾಡೋಣ."
     },
     "topMenu": {
-      "title": "Main Navigation",
-      "content": "This is your main navigation menu. Let's go through each item."
+      "title": "ಮುಖ್ಯ ಸಂಚರಣೆ",
+      "content": "ಇದು ನಿಮ್ಮ ಮುಖ್ಯ ಸಂಚರಣೆ ಮೆನು. ಪ್ರತಿಯೊಂದು ಅಂಶವನ್ನು ನೋಡೋಣ."
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
-        "content": "Your personal homepage with activity updates, and access to your workshop, library, and social features."
+        "title": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+        "content": "ಚಟುವಟಿಕೆ ನವೀಕರಣಗಳು ಮತ್ತು ನಿಮ್ಮ ಕಾರ್ಯಶಾಲೆ, ಗ್ರಂಥಾಲಯ ಹಾಗೂ ಸಾಮಾಜಿಕ ವೈಶಿಷ್ಟ್ಯಗಳಿಗೆ ಪ್ರವೇಶವಿರುವ ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಮುಖಪುಟ."
       },
       "discovery": {
-        "title": "Discovery",
-        "content": "Explore stories and universes created by other users. Read behind the scenes and in-depth blog posts from the authors. Find your next favorite read!"
+        "title": "ಆವಿಷ್ಕಾರ",
+        "content": "ಇತರ ಬಳಕೆದಾರರು ರಚಿಸಿದ ಕಥೆಗಳು ಮತ್ತು ಬ್ರಹ್ಮಾಂಡಗಳನ್ನು ಅನ್ವೇಷಿಸಿ. ಲೇಖಕರ ತೆರೆಮರೆಯ ಮತ್ತು ಆಳವಾದ ಬ್ಲಾಗ್ ಪೋಸ್ಟ್‌ಗಳನ್ನು ಓದಿ. ನಿಮ್ಮ ಮುಂದಿನ ನೆಚ್ಚಿನ ಓದನ್ನು ಹುಡುಕಿ!"
       },
       "social": {
-        "title": "Social",
-        "content": "Shared joy is 10x the joy! Find groups of like minded people, join our Discord and discover who else is on Literary Universe!"
+        "title": "ಸಾಮಾಜಿಕ",
+        "content": "ಹಂಚಿಕೊಂಡ ಸಂತೋಷ ಹತ್ತು ಪಟ್ಟು ಸಂತೋಷ! ಸಮಾನ ಮನಸ್ಕರ ಗುಂಪುಗಳನ್ನು ಹುಡುಕಿ, ನಮ್ಮ Discord ಗೆ ಸೇರಿ ಮತ್ತು Literary Universe ನಲ್ಲಿ ಇನ್ನೂ ಯಾರಿದ್ದಾರೆ ಎಂದು ತಿಳಿಯಿರಿ!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
-        "content": "Scratchpad is your personal notebook that is always available for you to jot down ideas, notes, and thoughts."
+        "title": "ಸ್ಕ್ರ್ಯಾಚ್‌ಪ್ಯಾಡ್",
+        "content": "ಸ್ಕ್ರ್ಯಾಚ್‌ಪ್ಯಾಡ್ ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ನೋಟ್‌ಬುಕ್, ಆಲೋಚನೆಗಳು, ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ವಿಚಾರಗಳನ್ನು ಬರೆದಿಡಲು ಯಾವಾಗಲೂ ಲಭ್ಯವಿರುತ್ತದೆ."
       },
       "notifications": {
-        "title": "Notifications",
-        "content": "Stay updated with comments, follows, and other community interactions."
+        "title": "ಅಧಿಸೂಚನೆಗಳು",
+        "content": "ಕಾಮೆಂಟ್‌ಗಳು, ಫಾಲೋಗಳು ಮತ್ತು ಇತರ ಸಮುದಾಯ ಸಂವಾದಗಳ ಬಗ್ಗೆ ಮಾಹಿತಿ ಪಡೆಯುತ್ತಿರಿ."
       },
       "messages": {
-        "title": "Messages",
-        "content": "Communicate with other writers, beta readers, and collaborate on projects."
+        "title": "ಸಂದೇಶಗಳು",
+        "content": "ಇತರ ಲೇಖಕರು ಮತ್ತು ಬೀಟಾ ಓದುಗರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಿ ಹಾಗೂ ಯೋಜನೆಗಳಲ್ಲಿ ಸಹಯೋಗ ಮಾಡಿ."
       },
       "profile": {
-        "title": "Profile",
-        "content": "Manage your personal information, preferences, and account settings."
+        "title": "ಪ್ರೊಫೈಲ್",
+        "content": "ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ, ಆದ್ಯತೆಗಳು ಮತ್ತು ಖಾತೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಿ."
       },
       "workshop": {
-        "title": "Workshop",
-        "content": "Your creative space for writing, editing, and managing your stories and universes."
+        "title": "ಕಾರ್ಯಶಾಲೆ",
+        "content": "ನಿಮ್ಮ ಕಥೆಗಳು ಮತ್ತು ಬ್ರಹ್ಮಾಂಡಗಳನ್ನು ಬರೆಯಲು, ಸಂಪಾದಿಸಲು ಮತ್ತು ನಿರ್ವಹಿಸಲು ನಿಮ್ಮ ಸೃಜನಶೀಲ ಸ್ಥಳ."
       },
       "library": {
-        "title": "Your Library",
-        "content": "Access all your saved stories, reading lists, and downloaded content in one place."
+        "title": "ನಿಮ್ಮ ಗ್ರಂಥಾಲಯ",
+        "content": "ನೀವು ಉಳಿಸಿದ ಎಲ್ಲಾ ಕಥೆಗಳು, ಓದುವ ಪಟ್ಟಿಗಳು ಮತ್ತು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿದ ವಿಷಯವನ್ನು ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ ಪಡೆಯಿರಿ."
       }
     },
     "leftMenu": {
-      "title": "Quick Access Menu",
-      "content": "This sidebar provides quick access to important features and tools."
+      "title": "ತ್ವರಿತ ಪ್ರವೇಶ ಮೆನು",
+      "content": "ಈ ಪಕ್ಕಪಟ್ಟಿ ಪ್ರಮುಖ ವೈಶಿಷ್ಟ್ಯಗಳು ಮತ್ತು ಪರಿಕರಗಳಿಗೆ ತ್ವರಿತ ಪ್ರವೇಶ ನೀಡುತ್ತದೆ."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
-      "content": "As a writer, your Workshop is where the magic happens! Start a new story, continue writing an existing one, or build out your universe. Your readers are waiting!"
+      "title": "ರಚಿಸಲು ಸಿದ್ಧರಿದ್ದೀರಾ?",
+      "content": "ಲೇಖಕರಾಗಿ, ನಿಮ್ಮ ಕಾರ್ಯಶಾಲೆಯಲ್ಲೇ ಮಾಯೆ ನಡೆಯುವುದು! ಹೊಸ ಕಥೆಯನ್ನು ಆರಂಭಿಸಿ, ಈಗಿರುವ ಕಥೆಯನ್ನು ಮುಂದುವರಿಸಿ ಅಥವಾ ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡವನ್ನು ವಿಸ್ತರಿಸಿ. ನಿಮ್ಮ ಓದುಗರು ಕಾಯುತ್ತಿದ್ದಾರೆ!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
-      "content": "As a reader, Discovery is your gateway to amazing stories! Explore new genres, follow your favorite authors, and build your reading lists. Happy reading!"
+      "title": "ಅನ್ವೇಷಿಸಲು ಸಿದ್ಧರಿದ್ದೀರಾ?",
+      "content": "ಓದುಗರಾಗಿ, ಆವಿಷ್ಕಾರ ಅದ್ಭುತ ಕಥೆಗಳಿಗೆ ನಿಮ್ಮ ಹೆಬ್ಬಾಗಿಲು! ಹೊಸ ಪ್ರಕಾರಗಳನ್ನು ಅನ್ವೇಷಿಸಿ, ನೆಚ್ಚಿನ ಲೇಖಕರನ್ನು ಫಾಲೋ ಮಾಡಿ ಮತ್ತು ನಿಮ್ಮ ಓದುವ ಪಟ್ಟಿಗಳನ್ನು ರೂಪಿಸಿ. ಸಂತೋಷದ ಓದು!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
-    "takeTour": "New here? Take a quick tour of your dashboard!"
+    "writerActionButton": "ಕಾರ್ಯಶಾಲೆಗೆ ಹೋಗಿ",
+    "readerActionButton": "ಆವಿಷ್ಕಾರಕ್ಕೆ ಹೋಗಿ",
+    "takeTour": "ಇಲ್ಲಿ ಹೊಸಬರೇ? ನಿಮ್ಮ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ನ ಸಣ್ಣ ಪ್ರವಾಸ ಮಾಡಿ!"
   },
   "workshop": {
-    "title": "Welcome to Your Workshop",
+    "title": "ನಿಮ್ಮ ಕಾರ್ಯಶಾಲೆಗೆ ಸ್ವಾಗತ",
     "welcome": {
-      "title": "Welcome to Literary Universe Workshop",
-      "content": "Your Workshop is the heart of your creative journey on Literary Universe. Here you can create, manage, and collaborate on your stories and universes."
+      "title": "Literary Universe ಕಾರ್ಯಶಾಲೆಗೆ ಸ್ವಾಗತ",
+      "content": "Literary Universe ನಲ್ಲಿ ನಿಮ್ಮ ಸೃಜನಶೀಲ ಪಯಣದ ಹೃದಯ ನಿಮ್ಮ ಕಾರ್ಯಶಾಲೆ. ಇಲ್ಲಿ ನೀವು ನಿಮ್ಮ ಕಥೆಗಳು ಮತ್ತು ಬ್ರಹ್ಮಾಂಡಗಳನ್ನು ರಚಿಸಬಹುದು, ನಿರ್ವಹಿಸಬಹುದು ಮತ್ತು ಅವುಗಳಲ್ಲಿ ಸಹಯೋಗ ಮಾಡಬಹುದು."
     },
     "theWay": {
-      "title": "The Way of the Author",
-      "content": "Track your progress as a writer with The Way of the Author. This gamified system helps you level up by completing writing milestones and engaging with the community. Click here to learn more about how it works."
+      "title": "ಲೇಖಕನ ಮಾರ್ಗ",
+      "content": "ಲೇಖಕನ ಮಾರ್ಗದೊಂದಿಗೆ ಲೇಖಕರಾಗಿ ನಿಮ್ಮ ಪ್ರಗತಿಯನ್ನು ಗಮನಿಸಿ. ಈ ಆಟದಂತಹ ವ್ಯವಸ್ಥೆ ಬರವಣಿಗೆಯ ಮೈಲಿಗಲ್ಲುಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸುವ ಮೂಲಕ ಮತ್ತು ಸಮುದಾಯದೊಂದಿಗೆ ತೊಡಗಿಸಿಕೊಳ್ಳುವ ಮೂಲಕ ಮುಂದಿನ ಹಂತಕ್ಕೆ ಏರಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ. ಇದು ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ ಎಂದು ತಿಳಿಯಲು ಇಲ್ಲಿ ಕ್ಲಿಕ್ ಮಾಡಿ."
     },
     "startCreating": {
-      "title": "Start Something New",
-      "content": "Start creating asks what you want to make: a universe for stories that share a world, a story that stands on its own, fan fiction, or a comic. It walks you through the first decisions and leaves you with a draft. Nothing is published until you publish it."
+      "title": "ಹೊಸದನ್ನು ಆರಂಭಿಸಿ",
+      "content": "ರಚಿಸಲು ಪ್ರಾರಂಭಿಸಿ ನೀವು ಏನು ಮಾಡಲು ಬಯಸುತ್ತೀರಿ ಎಂದು ಕೇಳುತ್ತದೆ: ಒಂದೇ ಜಗತ್ತನ್ನು ಹಂಚಿಕೊಳ್ಳುವ ಕಥೆಗಳಿಗಾಗಿ ಬ್ರಹ್ಮಾಂಡ, ಸ್ವತಂತ್ರ ಕಥೆ, ಫ್ಯಾನ್ ಫಿಕ್ಷನ್ ಅಥವಾ ಕಾಮಿಕ್. ಇದು ಮೊದಲ ನಿರ್ಧಾರಗಳ ಮೂಲಕ ನಿಮ್ಮನ್ನು ಕರೆದೊಯ್ದು ಒಂದು ಕರಡನ್ನು ನೀಡುತ್ತದೆ. ನೀವು ಪ್ರಕಟಿಸುವವರೆಗೆ ಏನೂ ಪ್ರಕಟವಾಗುವುದಿಲ್ಲ."
     },
     "projects": {
-      "title": "All Your Projects",
-      "content": "Every universe, story, comic and audiobook you own or work on is listed here. The buttons on the right switch between covers and a compact list. Invitations to collaborate, translate or beta read show up above the list as requests you can accept or decline."
+      "title": "ನಿಮ್ಮ ಎಲ್ಲಾ ಯೋಜನೆಗಳು",
+      "content": "ನೀವು ಹೊಂದಿರುವ ಅಥವಾ ಕೆಲಸ ಮಾಡುತ್ತಿರುವ ಪ್ರತಿಯೊಂದು ಬ್ರಹ್ಮಾಂಡ, ಕಥೆ, ಕಾಮಿಕ್ ಮತ್ತು ಆಡಿಯೊಬುಕ್ ಇಲ್ಲಿ ಪಟ್ಟಿಯಾಗಿದೆ. ಬಲಭಾಗದ ಬಟನ್‌ಗಳು ಮುಖಪುಟಗಳು ಮತ್ತು ಸಂಕ್ಷಿಪ್ತ ಪಟ್ಟಿಯ ನಡುವೆ ಬದಲಾಯಿಸುತ್ತವೆ. ಸಹಯೋಗ, ಅನುವಾದ ಅಥವಾ ಬೀಟಾ ಓದುವಿಕೆಗೆ ಆಹ್ವಾನಗಳು ಪಟ್ಟಿಯ ಮೇಲೆ ನೀವು ಸ್ವೀಕರಿಸಬಹುದಾದ ಅಥವಾ ನಿರಾಕರಿಸಬಹುದಾದ ವಿನಂತಿಗಳಾಗಿ ಕಾಣಿಸುತ್ತವೆ."
     },
     "filters": {
-      "title": "Find the Project You Need",
-      "content": "Access narrows the list to projects you own, projects you are on the team for, translations, or stories you review as a beta reader. Format and Status narrow it further, and Sort puts the most recently updated project first."
+      "title": "ನಿಮಗೆ ಬೇಕಾದ ಯೋಜನೆಯನ್ನು ಹುಡುಕಿ",
+      "content": "ಪ್ರವೇಶ ಪಟ್ಟಿಯನ್ನು ನೀವು ಹೊಂದಿರುವ ಯೋಜನೆಗಳು, ನೀವು ತಂಡದಲ್ಲಿರುವ ಯೋಜನೆಗಳು, ಅನುವಾದಗಳು ಅಥವಾ ನೀವು ಬೀಟಾ ಓದುಗರಾಗಿ ಪರಿಶೀಲಿಸುವ ಕಥೆಗಳಿಗೆ ಸೀಮಿತಗೊಳಿಸುತ್ತದೆ. ಸ್ವರೂಪ ಮತ್ತು ಸ್ಥಿತಿ ಅದನ್ನು ಇನ್ನಷ್ಟು ಸೀಮಿತಗೊಳಿಸುತ್ತವೆ, ಮತ್ತು ವಿಂಗಡಿಸು ಇತ್ತೀಚೆಗೆ ನವೀಕರಿಸಿದ ಯೋಜನೆಯನ್ನು ಮೊದಲು ತೋರಿಸುತ್ತದೆ."
     },
     "theWayFinish": {
-      "title": "Continue Your Journey",
-      "content": "Remember to check back here to see your progress on The Way of the Author. Keep writing, collaborating, and engaging with the community to level up! Now, let's start writing!"
+      "title": "ನಿಮ್ಮ ಪಯಣ ಮುಂದುವರಿಸಿ",
+      "content": "ಲೇಖಕನ ಮಾರ್ಗದಲ್ಲಿ ನಿಮ್ಮ ಪ್ರಗತಿಯನ್ನು ನೋಡಲು ಇಲ್ಲಿಗೆ ಮತ್ತೆ ಬರುವುದನ್ನು ಮರೆಯಬೇಡಿ. ಮುಂದಿನ ಹಂತಕ್ಕೆ ಏರಲು ಬರೆಯುತ್ತಿರಿ, ಸಹಯೋಗ ಮಾಡುತ್ತಿರಿ ಮತ್ತು ಸಮುದಾಯದೊಂದಿಗೆ ತೊಡಗಿಸಿಕೊಳ್ಳಿ! ಈಗ, ಬರೆಯಲು ಆರಂಭಿಸೋಣ!"
     }
   },
   "library": {
-    "title": "Your Personal Library",
+    "title": "ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಗ್ರಂಥಾಲಯ",
     "continueReading": {
-      "title": "Continue Reading",
-      "content": "Welcome to your personal library! Here you can see the stories and universes you've added to track your reading progress. The Continue Reading section shows your most recently accessed content so you can easily pick up where you left off."
+      "title": "ಓದುವುದನ್ನು ಮುಂದುವರಿಸಿ",
+      "content": "ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಗ್ರಂಥಾಲಯಕ್ಕೆ ಸ್ವಾಗತ! ಓದುವ ಪ್ರಗತಿಯನ್ನು ಗಮನಿಸಲು ನೀವು ಸೇರಿಸಿದ ಕಥೆಗಳು ಮತ್ತು ಬ್ರಹ್ಮಾಂಡಗಳನ್ನು ಇಲ್ಲಿ ನೋಡಬಹುದು. ಓದುವುದನ್ನು ಮುಂದುವರಿಸಿ ವಿಭಾಗ ನೀವು ಇತ್ತೀಚೆಗೆ ತೆರೆದ ವಿಷಯವನ್ನು ತೋರಿಸುತ್ತದೆ, ಆದ್ದರಿಂದ ನೀವು ಬಿಟ್ಟ ಸ್ಥಳದಿಂದ ಸುಲಭವಾಗಿ ಮುಂದುವರಿಯಬಹುದು."
     },
     "all": {
-      "title": "Your Complete Library",
-      "content": "This tab shows everything in your library. The tabs beside it narrow it down to stories, purchases, audiobooks, manga and comics, or universes. Add a story or universe to your library to get updates and keep your place."
+      "title": "ನಿಮ್ಮ ಸಂಪೂರ್ಣ ಗ್ರಂಥಾಲಯ",
+      "content": "ಈ ಟ್ಯಾಬ್ ನಿಮ್ಮ ಗ್ರಂಥಾಲಯದಲ್ಲಿರುವ ಎಲ್ಲವನ್ನೂ ತೋರಿಸುತ್ತದೆ. ಪಕ್ಕದ ಟ್ಯಾಬ್‌ಗಳು ಅದನ್ನು ಕಥೆಗಳು, ಖರೀದಿಗಳು, ಆಡಿಯೊಬುಕ್‌ಗಳು, ಮಂಗಾ ಮತ್ತು ಕಾಮಿಕ್ಸ್ ಅಥವಾ ಬ್ರಹ್ಮಾಂಡಗಳಿಗೆ ಸೀಮಿತಗೊಳಿಸುತ್ತವೆ. ನವೀಕರಣಗಳನ್ನು ಪಡೆಯಲು ಮತ್ತು ನಿಮ್ಮ ಸ್ಥಾನವನ್ನು ಉಳಿಸಿಕೊಳ್ಳಲು ಕಥೆ ಅಥವಾ ಬ್ರಹ್ಮಾಂಡವನ್ನು ನಿಮ್ಮ ಗ್ರಂಥಾಲಯಕ್ಕೆ ಸೇರಿಸಿ."
     },
     "stories": {
-      "title": "Your Stories",
-      "content": "All the stories you've added to your library are organized here. Keep track of your reading progress, get notified about new chapters, and never lose your place in your favorite tales."
+      "title": "ನಿಮ್ಮ ಕಥೆಗಳು",
+      "content": "ನಿಮ್ಮ ಗ್ರಂಥಾಲಯಕ್ಕೆ ಸೇರಿಸಿದ ಎಲ್ಲಾ ಕಥೆಗಳು ಇಲ್ಲಿ ವ್ಯವಸ್ಥಿತವಾಗಿವೆ. ನಿಮ್ಮ ಓದುವ ಪ್ರಗತಿಯನ್ನು ಗಮನಿಸಿ, ಹೊಸ ಅಧ್ಯಾಯಗಳ ಬಗ್ಗೆ ಸೂಚನೆ ಪಡೆಯಿರಿ ಮತ್ತು ನಿಮ್ಮ ನೆಚ್ಚಿನ ಕಥೆಗಳಲ್ಲಿ ನಿಮ್ಮ ಸ್ಥಾನವನ್ನು ಎಂದಿಗೂ ಕಳೆದುಕೊಳ್ಳಬೇಡಿ."
     },
     "universes": {
-      "title": "Your Universes",
-      "content": "Universes you've added to your library appear here. Stay updated on new stories within these universes, explore their encyclopedias, and engage with the community features."
+      "title": "ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡಗಳು",
+      "content": "ನಿಮ್ಮ ಗ್ರಂಥಾಲಯಕ್ಕೆ ಸೇರಿಸಿದ ಬ್ರಹ್ಮಾಂಡಗಳು ಇಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ. ಈ ಬ್ರಹ್ಮಾಂಡಗಳಲ್ಲಿನ ಹೊಸ ಕಥೆಗಳ ಬಗ್ಗೆ ಮಾಹಿತಿ ಪಡೆಯಿರಿ, ಅವುಗಳ ಜ್ಞಾನಕೋಶಗಳನ್ನು ಅನ್ವೇಷಿಸಿ ಮತ್ತು ಸಮುದಾಯ ವೈಶಿಷ್ಟ್ಯಗಳಲ್ಲಿ ತೊಡಗಿಸಿಕೊಳ್ಳಿ."
     },
     "readingLists": {
-      "title": "Reading Lists",
-      "content": "Create and manage your personal reading lists here. Organize stories by themes, series, or any criteria that makes sense to you. Share your lists with others or keep them private."
+      "title": "ಓದುವ ಪಟ್ಟಿಗಳು",
+      "content": "ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಓದುವ ಪಟ್ಟಿಗಳನ್ನು ಇಲ್ಲಿ ರಚಿಸಿ ಮತ್ತು ನಿರ್ವಹಿಸಿ. ಕಥೆಗಳನ್ನು ವಿಷಯ, ಸರಣಿ ಅಥವಾ ನಿಮಗೆ ಅರ್ಥಪೂರ್ಣವಾದ ಯಾವುದೇ ಮಾನದಂಡದ ಪ್ರಕಾರ ವ್ಯವಸ್ಥಿತಗೊಳಿಸಿ. ನಿಮ್ಮ ಪಟ್ಟಿಗಳನ್ನು ಇತರರೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳಿ ಅಥವಾ ಖಾಸಗಿಯಾಗಿಡಿ."
     },
     "personalNotes": {
-      "title": "Personal Notes",
-      "content": "With a platform subscription, you can add personal notes to any story, universe, or encyclopedia entry. Keep track of your thoughts, theories, and insights as you read and explore Literary Universe."
+      "title": "ವೈಯಕ್ತಿಕ ಟಿಪ್ಪಣಿಗಳು",
+      "content": "ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಚಂದಾದಾರಿಕೆಯೊಂದಿಗೆ ನೀವು ಯಾವುದೇ ಕಥೆ, ಬ್ರಹ್ಮಾಂಡ ಅಥವಾ ಜ್ಞಾನಕೋಶ ನಮೂದಿಗೆ ವೈಯಕ್ತಿಕ ಟಿಪ್ಪಣಿಗಳನ್ನು ಸೇರಿಸಬಹುದು. Literary Universe ಅನ್ನು ಓದುತ್ತಾ ಮತ್ತು ಅನ್ವೇಷಿಸುತ್ತಾ ನಿಮ್ಮ ಆಲೋಚನೆಗಳು, ಸಿದ್ಧಾಂತಗಳು ಮತ್ತು ಒಳನೋಟಗಳನ್ನು ದಾಖಲಿಸಿ."
     },
     "getStarted": {
-      "title": "Ready to Build Your Library?",
-      "content": "Start adding stories and universes to your library from Discovery. Track your reading progress, create reading lists, and enhance your experience with personal notes. Your literary journey awaits!"
+      "title": "ನಿಮ್ಮ ಗ್ರಂಥಾಲಯ ರೂಪಿಸಲು ಸಿದ್ಧರಿದ್ದೀರಾ?",
+      "content": "ಆವಿಷ್ಕಾರದಿಂದ ಕಥೆಗಳು ಮತ್ತು ಬ್ರಹ್ಮಾಂಡಗಳನ್ನು ನಿಮ್ಮ ಗ್ರಂಥಾಲಯಕ್ಕೆ ಸೇರಿಸಲು ಆರಂಭಿಸಿ. ನಿಮ್ಮ ಓದುವ ಪ್ರಗತಿಯನ್ನು ಗಮನಿಸಿ, ಓದುವ ಪಟ್ಟಿಗಳನ್ನು ರಚಿಸಿ ಮತ್ತು ವೈಯಕ್ತಿಕ ಟಿಪ್ಪಣಿಗಳೊಂದಿಗೆ ನಿಮ್ಮ ಅನುಭವವನ್ನು ಉತ್ತಮಗೊಳಿಸಿ. ನಿಮ್ಮ ಸಾಹಿತ್ಯ ಪಯಣ ಕಾಯುತ್ತಿದೆ!"
     }
   },
   "universe": {
-    "title": "Universe Workshop",
+    "title": "ಬ್ರಹ್ಮಾಂಡ ಕಾರ್ಯಶಾಲೆ",
     "welcome": {
-      "title": "Welcome to Your Universe Workshop!",
-      "content": "Congratulations on creating your first universe! This is your command center for building and managing your literary world. Let's explore all the powerful tools available to bring your universe to life."
+      "title": "ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡ ಕಾರ್ಯಶಾಲೆಗೆ ಸ್ವಾಗತ!",
+      "content": "ನಿಮ್ಮ ಮೊದಲ ಬ್ರಹ್ಮಾಂಡವನ್ನು ರಚಿಸಿದ್ದಕ್ಕೆ ಅಭಿನಂದನೆಗಳು! ನಿಮ್ಮ ಸಾಹಿತ್ಯ ಜಗತ್ತನ್ನು ನಿರ್ಮಿಸಲು ಮತ್ತು ನಿರ್ವಹಿಸಲು ಇದು ನಿಮ್ಮ ನಿಯಂತ್ರಣ ಕೇಂದ್ರ. ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡಕ್ಕೆ ಜೀವ ತುಂಬಲು ಲಭ್ಯವಿರುವ ಎಲ್ಲಾ ಶಕ್ತಿಶಾಲಿ ಪರಿಕರಗಳನ್ನು ಅನ್ವೇಷಿಸೋಣ."
     },
     "stories": {
-      "title": "Manage Your Stories",
-      "content": "This is where you manage all the stories within your universe. Create new stories, edit existing ones, and organize your narrative across multiple interconnected tales. Each story can benefit from the shared universe encyclopedia and community features."
+      "title": "ನಿಮ್ಮ ಕಥೆಗಳನ್ನು ನಿರ್ವಹಿಸಿ",
+      "content": "ಇಲ್ಲಿ ನೀವು ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡದೊಳಗಿನ ಎಲ್ಲಾ ಕಥೆಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತೀರಿ. ಹೊಸ ಕಥೆಗಳನ್ನು ರಚಿಸಿ, ಈಗಿರುವವುಗಳನ್ನು ಸಂಪಾದಿಸಿ ಮತ್ತು ಪರಸ್ಪರ ಸಂಬಂಧಿತ ಹಲವು ಕಥೆಗಳಾದ್ಯಂತ ನಿಮ್ಮ ನಿರೂಪಣೆಯನ್ನು ವ್ಯವಸ್ಥಿತಗೊಳಿಸಿ. ಪ್ರತಿ ಕಥೆಯೂ ಹಂಚಿಕೊಂಡ ಬ್ರಹ್ಮಾಂಡ ಜ್ಞಾನಕೋಶ ಮತ್ತು ಸಮುದಾಯ ವೈಶಿಷ್ಟ್ಯಗಳ ಪ್ರಯೋಜನ ಪಡೆಯಬಹುದು."
     },
     "encyclopedia": {
-      "title": "Build Your Encyclopedia",
-      "content": "Create and manage your universe's encyclopedia - the knowledge base that brings your world to life. Add characters, locations, lore, and other details that readers can explore. A rich encyclopedia makes your universe more immersive and helps readers understand the context of your stories."
+      "title": "ನಿಮ್ಮ ಜ್ಞಾನಕೋಶ ನಿರ್ಮಿಸಿ",
+      "content": "ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡದ ಜ್ಞಾನಕೋಶವನ್ನು ರಚಿಸಿ ಮತ್ತು ನಿರ್ವಹಿಸಿ - ನಿಮ್ಮ ಜಗತ್ತಿಗೆ ಜೀವ ತುಂಬುವ ಜ್ಞಾನ ಭಂಡಾರ. ಓದುಗರು ಅನ್ವೇಷಿಸಬಹುದಾದ ಪಾತ್ರಗಳು, ಸ್ಥಳಗಳು, ಐತಿಹ್ಯ ಮತ್ತು ಇತರ ವಿವರಗಳನ್ನು ಸೇರಿಸಿ. ಸಮೃದ್ಧ ಜ್ಞಾನಕೋಶ ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡವನ್ನು ಹೆಚ್ಚು ತಲ್ಲೀನಗೊಳಿಸುತ್ತದೆ ಮತ್ತು ಓದುಗರಿಗೆ ನಿಮ್ಮ ಕಥೆಗಳ ಸಂದರ್ಭವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
     },
     "page": {
-      "title": "Your Universe Page",
-      "content": "This is your universe's public page where visitors can learn about your world, read your stories, explore the encyclopedia, and engage with your community. Customize this page to showcase your universe and attract new readers."
+      "title": "ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡ ಪುಟ",
+      "content": "ಇದು ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡದ ಸಾರ್ವಜನಿಕ ಪುಟ, ಇಲ್ಲಿ ಸಂದರ್ಶಕರು ನಿಮ್ಮ ಜಗತ್ತಿನ ಬಗ್ಗೆ ತಿಳಿಯಬಹುದು, ನಿಮ್ಮ ಕಥೆಗಳನ್ನು ಓದಬಹುದು, ಜ್ಞಾನಕೋಶವನ್ನು ಅನ್ವೇಷಿಸಬಹುದು ಮತ್ತು ನಿಮ್ಮ ಸಮುದಾಯದೊಂದಿಗೆ ತೊಡಗಿಸಿಕೊಳ್ಳಬಹುದು. ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡವನ್ನು ಪ್ರದರ್ಶಿಸಲು ಮತ್ತು ಹೊಸ ಓದುಗರನ್ನು ಆಕರ್ಷಿಸಲು ಈ ಪುಟವನ್ನು ಕಸ್ಟಮೈಸ್ ಮಾಡಿ."
     },
     "translations": {
-      "title": "Manage Translations",
-      "content": "Coordinate translations of your universe content into other languages. Manage translators, track progress, and ensure your stories reach a global audience. Translations help you connect with readers worldwide."
+      "title": "ಅನುವಾದಗಳನ್ನು ನಿರ್ವಹಿಸಿ",
+      "content": "ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡದ ವಿಷಯವನ್ನು ಇತರ ಭಾಷೆಗಳಿಗೆ ಅನುವಾದಿಸುವುದನ್ನು ಸಂಯೋಜಿಸಿ. ಅನುವಾದಕರನ್ನು ನಿರ್ವಹಿಸಿ, ಪ್ರಗತಿಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ ಮತ್ತು ನಿಮ್ಮ ಕಥೆಗಳು ಜಾಗತಿಕ ಓದುಗರನ್ನು ತಲುಪುವಂತೆ ಮಾಡಿ. ಅನುವಾದಗಳು ವಿಶ್ವದಾದ್ಯಂತದ ಓದುಗರೊಂದಿಗೆ ಸಂಪರ್ಕಿಸಲು ನೆರವಾಗುತ್ತವೆ."
     },
     "fanManager": {
-      "title": "Fan Manager",
-      "content": "Manage fan interactions and creations inspired by your universe. Track fan fiction, art, and other community content. Engage with your fans and build a thriving community around your world."
+      "title": "ಅಭಿಮಾನಿ ವ್ಯವಸ್ಥಾಪಕ",
+      "content": "ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡದಿಂದ ಪ್ರೇರಿತ ಅಭಿಮಾನಿಗಳ ಸಂವಹನ ಮತ್ತು ಸೃಷ್ಟಿಗಳನ್ನು ನಿರ್ವಹಿಸಿ. ಫ್ಯಾನ್ ಫಿಕ್ಷನ್, ಕಲೆ ಮತ್ತು ಇತರ ಸಮುದಾಯ ವಿಷಯವನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ. ನಿಮ್ಮ ಅಭಿಮಾನಿಗಳೊಂದಿಗೆ ಬೆರೆಯಿರಿ ಮತ್ತು ನಿಮ್ಮ ಲೋಕದ ಸುತ್ತ ಸಮೃದ್ಧ ಸಮುದಾಯವನ್ನು ಕಟ್ಟಿರಿ."
     },
     "statistics": {
-      "title": "Track Your Success",
-      "content": "Monitor your universe's performance with detailed analytics. See reader engagement, popular stories, encyclopedia views, and other metrics that help you understand what resonates with your audience."
+      "title": "ನಿಮ್ಮ ಯಶಸ್ಸನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ",
+      "content": "ವಿವರವಾದ ವಿಶ್ಲೇಷಣೆಯೊಂದಿಗೆ ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡದ ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನು ಗಮನಿಸಿ. ಓದುಗರ ತೊಡಗಿಸಿಕೊಳ್ಳುವಿಕೆ, ಜನಪ್ರಿಯ ಕಥೆಗಳು, ವಿಶ್ವಕೋಶ ವೀಕ್ಷಣೆಗಳು ಮತ್ತು ನಿಮ್ಮ ಓದುಗರಿಗೆ ಏನು ಇಷ್ಟವಾಗುತ್ತದೆ ಎಂದು ಅರಿಯಲು ನೆರವಾಗುವ ಇತರ ಮಾಪನಗಳನ್ನು ನೋಡಿ."
     },
     "forum": {
-      "title": "Internal Planning Forum",
-      "content": "Your universe's internal forum for planning and coordination with collaborators and translators. Discuss story arcs, world-building details, and coordinate your creative efforts. This private space helps your team work together effectively."
+      "title": "ಆಂತರಿಕ ಯೋಜನಾ ವೇದಿಕೆ",
+      "content": "ಸಹಯೋಗಿಗಳು ಮತ್ತು ಅನುವಾದಕರೊಂದಿಗೆ ಯೋಜನೆ ಮತ್ತು ಸಂಯೋಜನೆಗಾಗಿ ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡದ ಆಂತರಿಕ ವೇದಿಕೆ. ಕಥಾ ಆರ್ಕ್‌ಗಳು, ಲೋಕ-ನಿರ್ಮಾಣದ ವಿವರಗಳನ್ನು ಚರ್ಚಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಸೃಜನಶೀಲ ಪ್ರಯತ್ನಗಳನ್ನು ಸಂಯೋಜಿಸಿ. ಈ ಖಾಸಗಿ ಸ್ಥಳ ನಿಮ್ಮ ತಂಡ ಪರಿಣಾಮಕಾರಿಯಾಗಿ ಒಟ್ಟಾಗಿ ಕೆಲಸ ಮಾಡಲು ನೆರವಾಗುತ್ತದೆ."
     },
     "collaborators": {
-      "title": "Manage Collaborators",
-      "content": "Invite writers, artists, and other creators to collaborate on your universe. Assign roles and permissions, manage access levels, and build a team to help develop your world together."
+      "title": "ಸಹಯೋಗಿಗಳನ್ನು ನಿರ್ವಹಿಸಿ",
+      "content": "ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡದಲ್ಲಿ ಸಹಯೋಗಿಸಲು ಬರಹಗಾರರು, ಕಲಾವಿದರು ಮತ್ತು ಇತರ ಸೃಷ್ಟಿಕರ್ತರನ್ನು ಆಹ್ವಾನಿಸಿ. ಪಾತ್ರಗಳು ಮತ್ತು ಅನುಮತಿಗಳನ್ನು ನೀಡಿ, ಪ್ರವೇಶ ಮಟ್ಟಗಳನ್ನು ನಿರ್ವಹಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಲೋಕವನ್ನು ಒಟ್ಟಾಗಿ ಬೆಳೆಸಲು ತಂಡವನ್ನು ಕಟ್ಟಿರಿ."
     },
     "monetization": {
-      "title": "Revenue Settings",
-      "content": "Configure how you monetize your universe and its content. Set up premium access, manage subscriptions, and establish revenue sharing with collaborators. Turn your creative work into a sustainable income stream."
+      "title": "ಆದಾಯ ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+      "content": "ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡ ಮತ್ತು ಅದರ ವಿಷಯದಿಂದ ಹೇಗೆ ಆದಾಯ ಗಳಿಸುವುದು ಎಂದು ಹೊಂದಿಸಿ. ಪ್ರೀಮಿಯಂ ಪ್ರವೇಶವನ್ನು ಹೊಂದಿಸಿ, ಚಂದಾದಾರಿಕೆಗಳನ್ನು ನಿರ್ವಹಿಸಿ ಮತ್ತು ಸಹಯೋಗಿಗಳೊಂದಿಗೆ ಆದಾಯ ಹಂಚಿಕೆಯನ್ನು ನಿಗದಿಪಡಿಸಿ. ನಿಮ್ಮ ಸೃಜನಶೀಲ ಕೆಲಸವನ್ನು ಸ್ಥಿರ ಆದಾಯದ ಮೂಲವಾಗಿಸಿ."
     },
     "resolutionCenter": {
-      "title": "Resolution Center",
-      "content": "Handle disputes, content violations, and other issues that may arise in your universe. This centralized system helps maintain a positive community and resolve conflicts efficiently."
+      "title": "ಪರಿಹಾರ ಕೇಂದ್ರ",
+      "content": "ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡದಲ್ಲಿ ಉದ್ಭವಿಸಬಹುದಾದ ವಿವಾದಗಳು, ವಿಷಯ ಉಲ್ಲಂಘನೆಗಳು ಮತ್ತು ಇತರ ಸಮಸ್ಯೆಗಳನ್ನು ನಿಭಾಯಿಸಿ. ಈ ಕೇಂದ್ರೀಕೃತ ವ್ಯವಸ್ಥೆ ಸಕಾರಾತ್ಮಕ ಸಮುದಾಯವನ್ನು ಉಳಿಸಿಕೊಳ್ಳಲು ಮತ್ತು ಸಂಘರ್ಷಗಳನ್ನು ಶೀಘ್ರವಾಗಿ ಪರಿಹರಿಸಲು ನೆರವಾಗುತ್ತದೆ."
     },
     "settings": {
-      "title": "Universe Settings",
-      "content": "Configure your universe's core settings including privacy, access controls, categories, and other fundamental options. These settings determine how your universe operates and who can interact with it."
+      "title": "ಬ್ರಹ್ಮಾಂಡ ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+      "content": "ಗೌಪ್ಯತೆ, ಪ್ರವೇಶ ನಿಯಂತ್ರಣಗಳು, ವರ್ಗಗಳು ಮತ್ತು ಇತರ ಮೂಲಭೂತ ಆಯ್ಕೆಗಳನ್ನು ಒಳಗೊಂಡಂತೆ ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡದ ಮುಖ್ಯ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಹೊಂದಿಸಿ. ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡ ಹೇಗೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ ಮತ್ತು ಯಾರು ಅದರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಬಹುದು ಎಂಬುದನ್ನು ಈ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ನಿರ್ಧರಿಸುತ್ತವೆ."
     },
     "forumSettings": {
-      "title": "Forum Configuration",
-      "content": "Fine-tune your universe forum settings. Create categories, set moderation rules, configure permissions, and customize the discussion spaces to best serve your community needs."
+      "title": "ವೇದಿಕೆ ಸಂರಚನೆ",
+      "content": "ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡ ವೇದಿಕೆಯ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಸೂಕ್ಷ್ಮವಾಗಿ ಹೊಂದಿಸಿ. ವರ್ಗಗಳನ್ನು ರಚಿಸಿ, ಮಾಡರೇಶನ್ ನಿಯಮಗಳನ್ನು ನಿಗದಿಪಡಿಸಿ, ಅನುಮತಿಗಳನ್ನು ಸಂರಚಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಸಮುದಾಯದ ಅಗತ್ಯಗಳಿಗೆ ತಕ್ಕಂತೆ ಚರ್ಚಾ ಸ್ಥಳಗಳನ್ನು ಕಸ್ಟಮೈಸ್ ಮಾಡಿ."
     },
     "getStarted": {
-      "title": "Ready to Build Your Universe?",
-      "content": "You now have all the tools you need to create a rich, engaging universe. Start by adding some stories, building out your encyclopedia, and inviting collaborators. Your literary world awaits creation!"
+      "title": "ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡವನ್ನು ಕಟ್ಟಲು ಸಿದ್ಧರಿದ್ದೀರಾ?",
+      "content": "ಸಮೃದ್ಧ, ಆಕರ್ಷಕ ಬ್ರಹ್ಮಾಂಡವನ್ನು ರಚಿಸಲು ಬೇಕಾದ ಎಲ್ಲ ಉಪಕರಣಗಳು ಈಗ ನಿಮ್ಮ ಬಳಿ ಇವೆ. ಕೆಲವು ಕಥೆಗಳನ್ನು ಸೇರಿಸಿ, ನಿಮ್ಮ ವಿಶ್ವಕೋಶವನ್ನು ಬೆಳೆಸಿ ಮತ್ತು ಸಹಯೋಗಿಗಳನ್ನು ಆಹ್ವಾನಿಸುವ ಮೂಲಕ ಆರಂಭಿಸಿ. ನಿಮ್ಮ ಸಾಹಿತ್ಯ ಲೋಕ ಸೃಷ್ಟಿಗಾಗಿ ಕಾಯುತ್ತಿದೆ!"
     }
   },
   "story": {
-    "title": "Story Dashboard",
+    "title": "ಕಥೆ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
     "welcome": {
-      "title": "Welcome to Your Story Dashboard!",
-      "content": "This is your story's command center where you manage all aspects of your narrative. Here you can write chapters, organize your story structure, collaborate with others, and track your progress. Let's explore the key features."
+      "title": "ನಿಮ್ಮ ಕಥೆ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್‌ಗೆ ಸ್ವಾಗತ!",
+      "content": "ಇದು ನಿಮ್ಮ ಕಥೆಯ ನಿಯಂತ್ರಣ ಕೇಂದ್ರ, ಇಲ್ಲಿ ನಿಮ್ಮ ನಿರೂಪಣೆಯ ಎಲ್ಲ ಅಂಶಗಳನ್ನು ನಿರ್ವಹಿಸುತ್ತೀರಿ. ಇಲ್ಲಿ ನೀವು ಅಧ್ಯಾಯಗಳನ್ನು ಬರೆಯಬಹುದು, ಕಥೆಯ ರಚನೆಯನ್ನು ವ್ಯವಸ್ಥೆಗೊಳಿಸಬಹುದು, ಇತರರೊಂದಿಗೆ ಸಹಯೋಗಿಸಬಹುದು ಮತ್ತು ಪ್ರಗತಿಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಬಹುದು. ಮುಖ್ಯ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ನೋಡೋಣ."
     },
     "addChapter": {
-      "title": "Adding New Chapters",
-      "content": "This is where you add new chapters to your story. Click the \"New chapter\" button to create a new chapter. Your story will automatically organize chapters in the correct order. You can also add chapters from the bottom of the chapter list."
+      "title": "ಹೊಸ ಅಧ್ಯಾಯಗಳನ್ನು ಸೇರಿಸುವುದು",
+      "content": "ಇಲ್ಲಿ ನಿಮ್ಮ ಕಥೆಗೆ ಹೊಸ ಅಧ್ಯಾಯಗಳನ್ನು ಸೇರಿಸುತ್ತೀರಿ. ಹೊಸ ಅಧ್ಯಾಯ ರಚಿಸಲು \"ಹೊಸ ಅಧ್ಯಾಯ\" ಬಟನ್ ಕ್ಲಿಕ್ ಮಾಡಿ. ನಿಮ್ಮ ಕಥೆ ಅಧ್ಯಾಯಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಸರಿಯಾದ ಕ್ರಮದಲ್ಲಿ ಜೋಡಿಸುತ್ತದೆ. ಅಧ್ಯಾಯ ಪಟ್ಟಿಯ ಕೆಳಗಿನಿಂದಲೂ ಅಧ್ಯಾಯಗಳನ್ನು ಸೇರಿಸಬಹುದು."
     },
     "statistics": {
-      "title": "Track Your Progress",
-      "content": "Monitor your writing progress and audience engagement with detailed statistics. See how many readers you have, track chapter views, and analyze your story's performance over time."
+      "title": "ನಿಮ್ಮ ಪ್ರಗತಿಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ",
+      "content": "ವಿವರವಾದ ಅಂಕಿಅಂಶಗಳೊಂದಿಗೆ ನಿಮ್ಮ ಬರವಣಿಗೆಯ ಪ್ರಗತಿ ಮತ್ತು ಓದುಗರ ತೊಡಗಿಸಿಕೊಳ್ಳುವಿಕೆಯನ್ನು ಗಮನಿಸಿ. ನಿಮಗೆ ಎಷ್ಟು ಓದುಗರಿದ್ದಾರೆ ಎಂದು ನೋಡಿ, ಅಧ್ಯಾಯ ವೀಕ್ಷಣೆಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ ಮತ್ತು ಕಾಲಕ್ರಮೇಣ ನಿಮ್ಮ ಕಥೆಯ ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನು ವಿಶ್ಲೇಷಿಸಿ."
     },
     "collaborators": {
-      "title": "Manage Collaborators",
-      "content": "Invite other writers to collaborate on your story. Assign different roles and permissions, coordinate writing efforts, and manage your creative team. Perfect for group writing projects."
+      "title": "ಸಹಯೋಗಿಗಳನ್ನು ನಿರ್ವಹಿಸಿ",
+      "content": "ನಿಮ್ಮ ಕಥೆಯಲ್ಲಿ ಸಹಯೋಗಿಸಲು ಇತರ ಬರಹಗಾರರನ್ನು ಆಹ್ವಾನಿಸಿ. ವಿಭಿನ್ನ ಪಾತ್ರಗಳು ಮತ್ತು ಅನುಮತಿಗಳನ್ನು ನೀಡಿ, ಬರವಣಿಗೆಯ ಪ್ರಯತ್ನಗಳನ್ನು ಸಂಯೋಜಿಸಿ ಮತ್ತು ನಿಮ್ಮ ಸೃಜನಶೀಲ ತಂಡವನ್ನು ನಿರ್ವಹಿಸಿ. ಗುಂಪು ಬರವಣಿಗೆ ಯೋಜನೆಗಳಿಗೆ ಸೂಕ್ತ."
     },
     "translations": {
-      "title": "Translation Management",
-      "content": "Coordinate translations of your story into other languages. Manage translators, track translation progress, and make your story accessible to a global audience."
+      "title": "ಅನುವಾದ ನಿರ್ವಹಣೆ",
+      "content": "ನಿಮ್ಮ ಕಥೆಯನ್ನು ಇತರ ಭಾಷೆಗಳಿಗೆ ಅನುವಾದಿಸುವುದನ್ನು ಸಂಯೋಜಿಸಿ. ಅನುವಾದಕರನ್ನು ನಿರ್ವಹಿಸಿ, ಅನುವಾದದ ಪ್ರಗತಿಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ ಮತ್ತು ನಿಮ್ಮ ಕಥೆಯನ್ನು ಜಾಗತಿಕ ಓದುಗರಿಗೆ ಲಭ್ಯವಾಗಿಸಿ."
     },
     "monetization": {
-      "title": "Revenue Settings",
-      "content": "Configure how you monetize your story. Set up premium chapters, manage subscription options, and establish revenue sharing with collaborators. Turn your writing into income."
+      "title": "ಆದಾಯ ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+      "content": "ನಿಮ್ಮ ಕಥೆಯಿಂದ ಹೇಗೆ ಆದಾಯ ಗಳಿಸುವುದು ಎಂದು ಹೊಂದಿಸಿ. ಪ್ರೀಮಿಯಂ ಅಧ್ಯಾಯಗಳನ್ನು ಹೊಂದಿಸಿ, ಚಂದಾದಾರಿಕೆ ಆಯ್ಕೆಗಳನ್ನು ನಿರ್ವಹಿಸಿ ಮತ್ತು ಸಹಯೋಗಿಗಳೊಂದಿಗೆ ಆದಾಯ ಹಂಚಿಕೆಯನ್ನು ನಿಗದಿಪಡಿಸಿ. ನಿಮ್ಮ ಬರವಣಿಗೆಯನ್ನು ಆದಾಯವಾಗಿಸಿ."
     },
     "settings": {
-      "title": "Story Settings",
-      "content": "Configure your story's core settings including privacy, publication options, categories, and other fundamental preferences. These settings determine how your story appears and functions."
+      "title": "ಕಥೆ ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+      "content": "ಗೌಪ್ಯತೆ, ಪ್ರಕಟಣೆ ಆಯ್ಕೆಗಳು, ವರ್ಗಗಳು ಮತ್ತು ಇತರ ಮೂಲಭೂತ ಆದ್ಯತೆಗಳನ್ನು ಒಳಗೊಂಡಂತೆ ನಿಮ್ಮ ಕಥೆಯ ಮುಖ್ಯ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಹೊಂದಿಸಿ. ನಿಮ್ಮ ಕಥೆ ಹೇಗೆ ಕಾಣುತ್ತದೆ ಮತ್ತು ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ ಎಂಬುದನ್ನು ಈ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ನಿರ್ಧರಿಸುತ್ತವೆ."
     },
     "notes": {
-      "title": "Overview Notes",
-      "content": "Keep track of your story's overall structure, plot points, character arcs, and important notes. This is your personal planning space for organizing your narrative."
+      "title": "ಅವಲೋಕನ ಟಿಪ್ಪಣಿಗಳು",
+      "content": "ನಿಮ್ಮ ಕಥೆಯ ಒಟ್ಟಾರೆ ರಚನೆ, ಕಥಾವಸ್ತುವಿನ ಅಂಶಗಳು, ಪಾತ್ರಗಳ ಬೆಳವಣಿಗೆ ಮತ್ತು ಮುಖ್ಯ ಟಿಪ್ಪಣಿಗಳನ್ನು ದಾಖಲಿಸಿಕೊಳ್ಳಿ. ನಿಮ್ಮ ನಿರೂಪಣೆಯನ್ನು ವ್ಯವಸ್ಥೆಗೊಳಿಸಲು ಇದು ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಯೋಜನಾ ಸ್ಥಳ."
     },
     "challenges": {
-      "title": "Personal Writing Challenges",
-      "content": "Set personal writing goals and track your progress with challenges. Create daily or weekly word count targets, set deadlines for chapters, and motivate yourself to maintain consistent writing habits. This is your private tool for staying on track with your writing schedule."
+      "title": "ವೈಯಕ್ತಿಕ ಬರವಣಿಗೆ ಸವಾಲುಗಳು",
+      "content": "ವೈಯಕ್ತಿಕ ಬರವಣಿಗೆ ಗುರಿಗಳನ್ನು ನಿಗದಿಪಡಿಸಿ ಮತ್ತು ಸವಾಲುಗಳೊಂದಿಗೆ ನಿಮ್ಮ ಪ್ರಗತಿಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ. ದೈನಂದಿನ ಅಥವಾ ಸಾಪ್ತಾಹಿಕ ಪದಗಳ ಸಂಖ್ಯೆಯ ಗುರಿಗಳನ್ನು ರಚಿಸಿ, ಅಧ್ಯಾಯಗಳಿಗೆ ಗಡುವುಗಳನ್ನು ನಿಗದಿಪಡಿಸಿ ಮತ್ತು ನಿಯಮಿತ ಬರವಣಿಗೆಯ ಅಭ್ಯಾಸ ಉಳಿಸಿಕೊಳ್ಳಲು ನಿಮ್ಮನ್ನು ಪ್ರೇರೇಪಿಸಿಕೊಳ್ಳಿ. ಬರವಣಿಗೆಯ ವೇಳಾಪಟ್ಟಿಯಲ್ಲಿ ಉಳಿಯಲು ಇದು ನಿಮ್ಮ ಖಾಸಗಿ ಉಪಕರಣ."
     },
     "storylines": {
-      "title": "Storylines Management",
-      "content": "Organize your story into different plotlines and threads. Track character arcs, subplots, and narrative elements. Perfect for complex stories with multiple interconnected elements."
+      "title": "ಕಥಾಸರಣಿ ನಿರ್ವಹಣೆ",
+      "content": "ನಿಮ್ಮ ಕಥೆಯನ್ನು ವಿಭಿನ್ನ ಕಥಾಹಂದರಗಳು ಮತ್ತು ಎಳೆಗಳಾಗಿ ವ್ಯವಸ್ಥೆಗೊಳಿಸಿ. ಪಾತ್ರಗಳ ಬೆಳವಣಿಗೆ, ಉಪಕಥೆಗಳು ಮತ್ತು ನಿರೂಪಣಾ ಅಂಶಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ. ಪರಸ್ಪರ ಸಂಪರ್ಕಿತ ಅನೇಕ ಅಂಶಗಳಿರುವ ಸಂಕೀರ್ಣ ಕಥೆಗಳಿಗೆ ಸೂಕ್ತ."
     },
     "scenesManager": {
-      "title": "Scenes Manager",
-      "content": "Organize and manage individual scenes within your chapters. Track scene progress, reorder scenes, and maintain the flow of your narrative structure."
+      "title": "ದೃಶ್ಯ ವ್ಯವಸ್ಥಾಪಕ",
+      "content": "ನಿಮ್ಮ ಅಧ್ಯಾಯಗಳೊಳಗಿನ ಪ್ರತ್ಯೇಕ ದೃಶ್ಯಗಳನ್ನು ವ್ಯವಸ್ಥೆಗೊಳಿಸಿ ಮತ್ತು ನಿರ್ವಹಿಸಿ. ದೃಶ್ಯಗಳ ಪ್ರಗತಿಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ, ದೃಶ್ಯಗಳನ್ನು ಮರುಜೋಡಿಸಿ ಮತ್ತು ನಿಮ್ಮ ನಿರೂಪಣಾ ರಚನೆಯ ಹರಿವನ್ನು ಕಾಪಾಡಿ."
     },
     "legal": {
-      "title": "Legal Documents",
-      "content": "Access important legal documents related to your story, including copyright information, publishing agreements, and rights management. Keep your legal affairs in order."
+      "title": "ಕಾನೂನು ದಾಖಲೆಗಳು",
+      "content": "ಕೃತಿಸ್ವಾಮ್ಯ ಮಾಹಿತಿ, ಪ್ರಕಾಶನ ಒಪ್ಪಂದಗಳು ಮತ್ತು ಹಕ್ಕುಗಳ ನಿರ್ವಹಣೆ ಸೇರಿದಂತೆ ನಿಮ್ಮ ಕಥೆಗೆ ಸಂಬಂಧಿಸಿದ ಮುಖ್ಯ ಕಾನೂನು ದಾಖಲೆಗಳನ್ನು ನೋಡಿ. ನಿಮ್ಮ ಕಾನೂನು ವ್ಯವಹಾರಗಳನ್ನು ಕ್ರಮಬದ್ಧವಾಗಿಡಿ."
     },
     "publicVersion": {
-      "title": "Public Version",
-      "content": "View your story as it appears to readers on the public site. Check formatting, test links, and ensure everything looks perfect before sharing with your audience."
+      "title": "ಸಾರ್ವಜನಿಕ ಆವೃತ್ತಿ",
+      "content": "ಸಾರ್ವಜನಿಕ ಸೈಟ್‌ನಲ್ಲಿ ಓದುಗರಿಗೆ ಕಾಣುವಂತೆಯೇ ನಿಮ್ಮ ಕಥೆಯನ್ನು ನೋಡಿ. ಫಾರ್ಮ್ಯಾಟಿಂಗ್ ಪರಿಶೀಲಿಸಿ, ಲಿಂಕ್‌ಗಳನ್ನು ಪರೀಕ್ಷಿಸಿ ಮತ್ತು ಓದುಗರೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳುವ ಮೊದಲು ಎಲ್ಲವೂ ಸರಿಯಾಗಿ ಕಾಣುತ್ತಿದೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."
     },
     "sharing": {
-      "title": "Share Your Story",
-      "content": "Share your story on social media with pre-prepared text and links for popular platforms. Get ready-to-use content that showcases your work and helps you reach new readers across different social networks."
+      "title": "ನಿಮ್ಮ ಕಥೆಯನ್ನು ಹಂಚಿಕೊಳ್ಳಿ",
+      "content": "ಜನಪ್ರಿಯ ವೇದಿಕೆಗಳಿಗಾಗಿ ಮೊದಲೇ ಸಿದ್ಧಪಡಿಸಿದ ಪಠ್ಯ ಮತ್ತು ಲಿಂಕ್‌ಗಳೊಂದಿಗೆ ನಿಮ್ಮ ಕಥೆಯನ್ನು ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮದಲ್ಲಿ ಹಂಚಿಕೊಳ್ಳಿ. ನಿಮ್ಮ ಕೆಲಸವನ್ನು ಪ್ರದರ್ಶಿಸುವ ಮತ್ತು ವಿವಿಧ ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳಲ್ಲಿ ಹೊಸ ಓದುಗರನ್ನು ತಲುಪಲು ನೆರವಾಗುವ ಬಳಕೆಗೆ ಸಿದ್ಧ ವಿಷಯವನ್ನು ಪಡೆಯಿರಿ."
     },
     "resolutionCenter": {
-      "title": "Resolution Center",
-      "content": "Handle any legal disputes, Terms of Service violations, or other issues related to your story. This centralized center lists all reported problems and provides tools to resolve conflicts and maintain a positive community environment."
+      "title": "ಪರಿಹಾರ ಕೇಂದ್ರ",
+      "content": "ನಿಮ್ಮ ಕಥೆಗೆ ಸಂಬಂಧಿಸಿದ ಯಾವುದೇ ಕಾನೂನು ವಿವಾದಗಳು, ಸೇವಾ ನಿಯಮಗಳ ಉಲ್ಲಂಘನೆಗಳು ಅಥವಾ ಇತರ ಸಮಸ್ಯೆಗಳನ್ನು ನಿಭಾಯಿಸಿ. ಈ ಕೇಂದ್ರ ವರದಿಯಾದ ಎಲ್ಲ ಸಮಸ್ಯೆಗಳನ್ನು ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ ಮತ್ತು ಸಂಘರ್ಷಗಳನ್ನು ಪರಿಹರಿಸಲು ಹಾಗೂ ಸಕಾರಾತ್ಮಕ ಸಮುದಾಯ ವಾತಾವರಣ ಉಳಿಸಿಕೊಳ್ಳಲು ಉಪಕರಣಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ."
     },
     "statuses": {
-      "title": "Story Status Management",
-      "content": "Control your story's publication status with these important options. \"Active\" means your story is being updated regularly. \"On hiatus\" indicates a temporary break. \"Cancelled\" means you've stopped writing. \"Finished\" marks your story complete. Choose the status that best reflects your current writing situation. Note: Stories automatically change to \"On hiatus\" after 6 months of no development, and to \"Cancelled\" after another 6 months of inactivity."
+      "title": "ಕಥೆಯ ಸ್ಥಿತಿ ನಿರ್ವಹಣೆ",
+      "content": "ಈ ಮುಖ್ಯ ಆಯ್ಕೆಗಳೊಂದಿಗೆ ನಿಮ್ಮ ಕಥೆಯ ಪ್ರಕಟಣೆ ಸ್ಥಿತಿಯನ್ನು ನಿಯಂತ್ರಿಸಿ. \"ಸಕ್ರಿಯ\" ಎಂದರೆ ನಿಮ್ಮ ಕಥೆ ನಿಯಮಿತವಾಗಿ ನವೀಕರಿಸಲಾಗುತ್ತಿದೆ. \"ವಿರಾಮದಲ್ಲಿ\" ತಾತ್ಕಾಲಿಕ ವಿರಾಮವನ್ನು ಸೂಚಿಸುತ್ತದೆ. \"ರದ್ದಾಗಿದೆ\" ಎಂದರೆ ನೀವು ಬರೆಯುವುದನ್ನು ನಿಲ್ಲಿಸಿದ್ದೀರಿ. \"ಮುಗಿದಿದೆ\" ನಿಮ್ಮ ಕಥೆ ಪೂರ್ಣಗೊಂಡಿದೆ ಎಂದು ಗುರುತಿಸುತ್ತದೆ. ನಿಮ್ಮ ಈಗಿನ ಬರವಣಿಗೆಯ ಸ್ಥಿತಿಯನ್ನು ಉತ್ತಮವಾಗಿ ಬಿಂಬಿಸುವ ಸ್ಥಿತಿಯನ್ನು ಆರಿಸಿ. ಗಮನಿಸಿ: 6 ತಿಂಗಳು ಯಾವುದೇ ಬೆಳವಣಿಗೆ ಇಲ್ಲದಿದ್ದರೆ ಕಥೆಗಳು ಸ್ವಯಂಚಾಲಿತವಾಗಿ \"ವಿರಾಮದಲ್ಲಿ\" ಸ್ಥಿತಿಗೆ, ಮತ್ತು ಇನ್ನೂ 6 ತಿಂಗಳು ನಿಷ್ಕ್ರಿಯವಾಗಿದ್ದರೆ \"ರದ್ದಾಗಿದೆ\" ಸ್ಥಿತಿಗೆ ಬದಲಾಗುತ್ತವೆ."
     },
     "getStarted": {
-      "title": "Ready to Start Writing?",
-      "content": "You now know how to manage every aspect of your story. Start by adding your first chapter, then explore the various tools available. Your story awaits creation!"
+      "title": "ಬರೆಯಲು ಸಿದ್ಧರಿದ್ದೀರಾ?",
+      "content": "ನಿಮ್ಮ ಕಥೆಯ ಪ್ರತಿಯೊಂದು ಅಂಶವನ್ನು ಹೇಗೆ ನಿರ್ವಹಿಸುವುದು ಎಂದು ಈಗ ನಿಮಗೆ ತಿಳಿದಿದೆ. ನಿಮ್ಮ ಮೊದಲ ಅಧ್ಯಾಯವನ್ನು ಸೇರಿಸಿ ಆರಂಭಿಸಿ, ನಂತರ ಲಭ್ಯವಿರುವ ವಿವಿಧ ಉಪಕರಣಗಳನ್ನು ಅನ್ವೇಷಿಸಿ. ನಿಮ್ಮ ಕಥೆ ಸೃಷ್ಟಿಗಾಗಿ ಕಾಯುತ್ತಿದೆ!"
     }
   },
   "storyEditor": {
-    "title": "Story Editor Tour",
+    "title": "ಕಥಾ ಸಂಪಾದಕ ಪ್ರವಾಸ",
     "welcome": {
-      "title": "Welcome to the Story Editor!",
-      "content": "This is your writing workspace where you'll craft your stories. The editor provides powerful tools to help you write, organize, and publish your work. Let's explore the key features."
+      "title": "ಕಥಾ ಸಂಪಾದಕಕ್ಕೆ ಸ್ವಾಗತ!",
+      "content": "ಇದು ನಿಮ್ಮ ಬರವಣಿಗೆಯ ಕಾರ್ಯಸ್ಥಳ, ಇಲ್ಲಿ ನೀವು ನಿಮ್ಮ ಕಥೆಗಳನ್ನು ರೂಪಿಸುತ್ತೀರಿ. ಬರೆಯಲು, ಸಂಘಟಿಸಲು ಮತ್ತು ಪ್ರಕಟಿಸಲು ಸಹಾಯ ಮಾಡುವ ಶಕ್ತಿಶಾಲಿ ಉಪಕರಣಗಳನ್ನು ಸಂಪಾದಕ ಒದಗಿಸುತ್ತದೆ. ಮುಖ್ಯ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ನೋಡೋಣ."
     },
     "textSize": {
-      "title": "Text Size Control",
-      "content": "Adjust the text size for comfortable reading while you write. Switch between normal and large text sizes to reduce eye strain during long writing sessions."
+      "title": "ಪಠ್ಯ ಗಾತ್ರ ನಿಯಂತ್ರಣ",
+      "content": "ಬರೆಯುವಾಗ ಆರಾಮವಾಗಿ ಓದಲು ಪಠ್ಯದ ಗಾತ್ರವನ್ನು ಹೊಂದಿಸಿ. ದೀರ್ಘ ಬರವಣಿಗೆಯ ಅವಧಿಗಳಲ್ಲಿ ಕಣ್ಣಿನ ಆಯಾಸ ಕಡಿಮೆ ಮಾಡಲು ಸಾಮಾನ್ಯ ಮತ್ತು ದೊಡ್ಡ ಪಠ್ಯ ಗಾತ್ರಗಳ ನಡುವೆ ಬದಲಿಸಿ."
     },
     "darkMode": {
-      "title": "Dark Mode Toggle",
-      "content": "Switch between light and dark themes. Dark mode is easier on the eyes during nighttime writing sessions and helps maintain focus."
+      "title": "ಡಾರ್ಕ್ ಮೋಡ್ ಬದಲಿಸಿ",
+      "content": "ತಿಳಿ ಮತ್ತು ಗಾಢ ಥೀಮ್‌ಗಳ ನಡುವೆ ಬದಲಿಸಿ. ರಾತ್ರಿ ಬರೆಯುವಾಗ ಡಾರ್ಕ್ ಮೋಡ್ ಕಣ್ಣುಗಳಿಗೆ ಹಿತಕರ ಮತ್ತು ಏಕಾಗ್ರತೆ ಉಳಿಸಿಕೊಳ್ಳಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
     },
     "accessibility": {
-      "title": "Accessibility Tools",
-      "content": "Access dyslexia-friendly fonts, paragraph highlighting, and other accessibility features for your comfort."
+      "title": "ಪ್ರವೇಶಸಾಧ್ಯತೆ ಉಪಕರಣಗಳು",
+      "content": "ನಿಮ್ಮ ಅನುಕೂಲಕ್ಕಾಗಿ ಡಿಸ್ಲೆಕ್ಸಿಯಾ ಸ್ನೇಹಿ ಫಾಂಟ್‌ಗಳು, ಪ್ಯಾರಾಗ್ರಾಫ್ ಹೈಲೈಟ್ ಮತ್ತು ಇತರ ಪ್ರವೇಶಸಾಧ್ಯತೆ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಬಳಸಿ."
     },
     "asideToggle": {
-      "title": "Toggle Aside Panel",
-      "content": "Show or hide the aside panel. The aside contains helpful tools like your scratchpad, story notes, encyclopedia, comments, and AI assistant."
+      "title": "ಬದಿ ಫಲಕವನ್ನು ತೋರಿಸಿ/ಮರೆಮಾಡಿ",
+      "content": "ಬದಿ ಫಲಕವನ್ನು ತೋರಿಸಿ ಅಥವಾ ಮರೆಮಾಡಿ. ಬದಿ ಫಲಕದಲ್ಲಿ ನಿಮ್ಮ ಸ್ಕ್ರ್ಯಾಚ್‌ಪ್ಯಾಡ್, ಕಥೆಯ ಟಿಪ್ಪಣಿಗಳು, ವಿಶ್ವಕೋಶ, ಕಾಮೆಂಟ್‌ಗಳು ಮತ್ತು AI ಸಹಾಯಕದಂತಹ ಉಪಯುಕ್ತ ಉಪಕರಣಗಳಿವೆ."
     },
     "fullscreen": {
-      "title": "Fullscreen Mode",
-      "content": "Enter fullscreen mode to maximize your writing space and eliminate distractions. Perfect for focused writing sessions."
+      "title": "ಪೂರ್ಣಪರದೆ ಮೋಡ್",
+      "content": "ಬರವಣಿಗೆಯ ಸ್ಥಳವನ್ನು ಗರಿಷ್ಠಗೊಳಿಸಲು ಮತ್ತು ಗೊಂದಲಗಳನ್ನು ತೆಗೆದುಹಾಕಲು ಪೂರ್ಣಪರದೆ ಮೋಡ್‌ಗೆ ಹೋಗಿ. ಏಕಾಗ್ರತೆಯ ಬರವಣಿಗೆಗೆ ಸೂಕ್ತ."
     },
     "saveButton": {
-      "title": "Save Your Work",
-      "content": "Save your draft automatically. Your work is saved as you type, but you can also manually save at any time."
+      "title": "ನಿಮ್ಮ ಕೆಲಸವನ್ನು ಉಳಿಸಿ",
+      "content": "ನಿಮ್ಮ ಡ್ರಾಫ್ಟ್ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಉಳಿಸಲ್ಪಡುತ್ತದೆ. ನೀವು ಟೈಪ್ ಮಾಡುತ್ತಿದ್ದಂತೆ ಕೆಲಸ ಉಳಿಯುತ್ತದೆ, ಆದರೆ ನೀವು ಯಾವಾಗ ಬೇಕಾದರೂ ಕೈಯಾರೆ ಉಳಿಸಬಹುದು."
     },
     "publishMenu": {
-      "title": "Publishing Options",
-      "content": "Once you are done with your draft it is time to create a revision. You can create a revision for beta readers or for the public. Once you decide to publish you get control of when the chapter goes live."
+      "title": "ಪ್ರಕಟಣೆ ಆಯ್ಕೆಗಳು",
+      "content": "ಡ್ರಾಫ್ಟ್ ಮುಗಿದ ನಂತರ ಪರಿಷ್ಕರಣೆ ರಚಿಸುವ ಸಮಯ. ನೀವು ಬೀಟಾ ಓದುಗರಿಗಾಗಿ ಅಥವಾ ಸಾರ್ವಜನಿಕರಿಗಾಗಿ ಪರಿಷ್ಕರಣೆ ರಚಿಸಬಹುದು. ಪ್ರಕಟಿಸಲು ನಿರ್ಧರಿಸಿದಾಗ ಅಧ್ಯಾಯ ಯಾವಾಗ ಲೈವ್ ಆಗಬೇಕು ಎಂಬುದನ್ನು ನೀವೇ ನಿಯಂತ್ರಿಸುತ್ತೀರಿ."
     },
     "chapterTitle": {
-      "title": "Chapter Title",
-      "content": "Click on the title to edit its name."
+      "title": "ಅಧ್ಯಾಯದ ಶೀರ್ಷಿಕೆ",
+      "content": "ಹೆಸರನ್ನು ಸಂಪಾದಿಸಲು ಶೀರ್ಷಿಕೆಯ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
-      "content": "Write personal notes about your chapter or just a message to the audience. This will be shown before the chapter to your readers (just like here) and is an effective way to make announcements or share thoughts about the story so far."
+      "title": "ಲೇಖಕರ ಟಿಪ್ಪಣಿಗಳು",
+      "content": "ನಿಮ್ಮ ಅಧ್ಯಾಯದ ಬಗ್ಗೆ ವೈಯಕ್ತಿಕ ಟಿಪ್ಪಣಿಗಳನ್ನು ಅಥವಾ ಓದುಗರಿಗೆ ಒಂದು ಸಂದೇಶವನ್ನು ಬರೆಯಿರಿ. ಇದು ಅಧ್ಯಾಯಕ್ಕೆ ಮೊದಲು ನಿಮ್ಮ ಓದುಗರಿಗೆ ತೋರಿಸಲ್ಪಡುತ್ತದೆ (ಇಲ್ಲಿರುವಂತೆಯೇ) ಮತ್ತು ಪ್ರಕಟಣೆಗಳನ್ನು ಮಾಡಲು ಅಥವಾ ಇಲ್ಲಿಯವರೆಗಿನ ಕಥೆಯ ಬಗ್ಗೆ ಆಲೋಚನೆಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಲು ಪರಿಣಾಮಕಾರಿ ಮಾರ್ಗವಾಗಿದೆ."
     },
     "storyText": {
-      "title": "Main Story Text",
-      "content": "This is your main writing area where your story comes to life. Write your chapter content here with full rich text editing capabilities."
+      "title": "ಕಥೆಯ ಮುಖ್ಯ ಪಠ್ಯ",
+      "content": "ಇದು ನಿಮ್ಮ ಮುಖ್ಯ ಬರವಣಿಗೆಯ ಪ್ರದೇಶ, ಇಲ್ಲಿ ನಿಮ್ಮ ಕಥೆ ಜೀವ ಪಡೆಯುತ್ತದೆ. ಸಂಪೂರ್ಣ ರಿಚ್ ಟೆಕ್ಸ್ಟ್ ಸಂಪಾದನೆ ಸಾಮರ್ಥ್ಯಗಳೊಂದಿಗೆ ನಿಮ್ಮ ಅಧ್ಯಾಯದ ವಿಷಯವನ್ನು ಇಲ್ಲಿ ಬರೆಯಿರಿ."
     },
     "asidePanel": {
-      "title": "Sidebar Toolbox",
-      "content": "The aside panel contains helpful tools and information. Use the menu at the top to switch between different views like your scratchpad, encyclopedia references, comments, and AI Assistant."
+      "title": "ಸೈಡ್‌ಬಾರ್ ಉಪಕರಣಪೆಟ್ಟಿಗೆ",
+      "content": "ಬದಿ ಫಲಕದಲ್ಲಿ ಉಪಯುಕ್ತ ಉಪಕರಣಗಳು ಮತ್ತು ಮಾಹಿತಿ ಇವೆ. ನಿಮ್ಮ ಸ್ಕ್ರ್ಯಾಚ್‌ಪ್ಯಾಡ್, ವಿಶ್ವಕೋಶ ಉಲ್ಲೇಖಗಳು, ಕಾಮೆಂಟ್‌ಗಳು ಮತ್ತು AI ಸಹಾಯಕದಂತಹ ವಿವಿಧ ವೀಕ್ಷಣೆಗಳ ನಡುವೆ ಬದಲಿಸಲು ಮೇಲಿನ ಮೆನುವನ್ನು ಬಳಸಿ."
     },
     "scratchpad": {
-      "title": "Personal Scratchpad",
-      "content": "Your personal scratchpad is always available for jotting down ideas, notes, or inspiration. Keep track of thoughts that don't fit in the main story but might be useful later."
+      "title": "ವೈಯಕ್ತಿಕ ಸ್ಕ್ರ್ಯಾಚ್‌ಪ್ಯಾಡ್",
+      "content": "ಆಲೋಚನೆಗಳು, ಟಿಪ್ಪಣಿಗಳು ಅಥವಾ ಸ್ಫೂರ್ತಿಯನ್ನು ಬರೆದಿಡಲು ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಸ್ಕ್ರ್ಯಾಚ್‌ಪ್ಯಾಡ್ ಯಾವಾಗಲೂ ಲಭ್ಯವಿದೆ. ಮುಖ್ಯ ಕಥೆಗೆ ಹೊಂದದ ಆದರೆ ನಂತರ ಉಪಯೋಗಕ್ಕೆ ಬರಬಹುದಾದ ಆಲೋಚನೆಗಳನ್ನು ನೆನಪಿಡಿ."
     },
     "asideNotes": {
-      "title": "Story Notes",
-      "content": "Access your story's overall notes and planning materials. Keep track of plot outlines, character arcs, world-building details, and other organizational information."
+      "title": "ಕಥೆಯ ಟಿಪ್ಪಣಿಗಳು",
+      "content": "ನಿಮ್ಮ ಕಥೆಯ ಒಟ್ಟಾರೆ ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಯೋಜನಾ ಸಾಮಗ್ರಿಗಳನ್ನು ತೆರೆಯಿರಿ. ಕಥಾವಸ್ತುವಿನ ರೂಪರೇಖೆ, ಪಾತ್ರಗಳ ಬೆಳವಣಿಗೆ, ಜಗತ್ತು ನಿರ್ಮಾಣದ ವಿವರಗಳು ಮತ್ತು ಇತರ ಸಂಘಟನಾ ಮಾಹಿತಿಯನ್ನು ನೆನಪಿಡಿ."
     },
     "encyclopedia": {
-      "title": "Encyclopedia Access",
-      "content": "Quick access to your universe's encyclopedia. Reference character details, locations, lore, and other world-building elements while you write. Other buttons here will allow you to search and add new entries."
+      "title": "ವಿಶ್ವಕೋಶ ಪ್ರವೇಶ",
+      "content": "ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡದ ವಿಶ್ವಕೋಶಕ್ಕೆ ತ್ವರಿತ ಪ್ರವೇಶ. ಬರೆಯುವಾಗ ಪಾತ್ರಗಳ ವಿವರಗಳು, ಸ್ಥಳಗಳು, ಪುರಾಣ ಮತ್ತು ಇತರ ಜಗತ್ತು ನಿರ್ಮಾಣದ ಅಂಶಗಳನ್ನು ನೋಡಿ. ಇಲ್ಲಿನ ಇತರ ಬಟನ್‌ಗಳು ಹುಡುಕಲು ಮತ್ತು ಹೊಸ ನಮೂದುಗಳನ್ನು ಸೇರಿಸಲು ಅನುವು ಮಾಡಿಕೊಡುತ್ತವೆ."
     },
     "comments": {
-      "title": "Chapter Comments",
-      "content": "View and respond to comments on this chapter from beta readers, collaborators, and other readers. Engage with your audience and get valuable feedback."
+      "title": "ಅಧ್ಯಾಯದ ಕಾಮೆಂಟ್‌ಗಳು",
+      "content": "ಬೀಟಾ ಓದುಗರು, ಸಹಯೋಗಿಗಳು ಮತ್ತು ಇತರ ಓದುಗರಿಂದ ಈ ಅಧ್ಯಾಯದ ಮೇಲಿನ ಕಾಮೆಂಟ್‌ಗಳನ್ನು ನೋಡಿ ಮತ್ತು ಪ್ರತಿಕ್ರಿಯಿಸಿ. ನಿಮ್ಮ ಓದುಗರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸಿ ಮತ್ತು ಅಮೂಲ್ಯ ಪ್ರತಿಕ್ರಿಯೆ ಪಡೆಯಿರಿ."
     },
     "todo": {
-      "title": "Todos & Task",
-      "content": "Before you publish there are important things to check on. A pre-publish To Do list and other smaller interesting things to check on hide here."
+      "title": "ಮಾಡಬೇಕಾದವು ಮತ್ತು ಕಾರ್ಯಗಳು",
+      "content": "ಪ್ರಕಟಿಸುವ ಮೊದಲು ಪರಿಶೀಲಿಸಬೇಕಾದ ಮುಖ್ಯ ವಿಷಯಗಳಿವೆ. ಪ್ರಕಟಣೆ ಪೂರ್ವದ ಮಾಡಬೇಕಾದ ಪಟ್ಟಿ ಮತ್ತು ಪರಿಶೀಲಿಸಬೇಕಾದ ಇತರ ಸಣ್ಣ ಕುತೂಹಲಕಾರಿ ವಿಷಯಗಳು ಇಲ್ಲಿ ಅಡಗಿವೆ."
     },
     "ai": {
-      "title": "AI Assistant",
-      "content": "Ask the assistant about your story, universe and encyclopedia. It can check consistency, proofread a passage or look something up. It answers questions about your writing and does not write for you. It runs on your own API key, which you add in your settings."
+      "title": "AI ಸಹಾಯಕ",
+      "content": "ನಿಮ್ಮ ಕಥೆ, ಬ್ರಹ್ಮಾಂಡ ಮತ್ತು ವಿಶ್ವಕೋಶದ ಬಗ್ಗೆ ಸಹಾಯಕನನ್ನು ಕೇಳಿ. ಅದು ಸುಸಂಗತತೆಯನ್ನು ಪರಿಶೀಲಿಸಬಹುದು, ಒಂದು ಭಾಗವನ್ನು ಕರಡು ತಿದ್ದಬಹುದು ಅಥವಾ ಏನನ್ನಾದರೂ ಹುಡುಕಬಹುದು. ಅದು ನಿಮ್ಮ ಬರವಣಿಗೆಯ ಬಗ್ಗೆ ಪ್ರಶ್ನೆಗಳಿಗೆ ಉತ್ತರಿಸುತ್ತದೆ, ನಿಮ್ಮ ಪರವಾಗಿ ಬರೆಯುವುದಿಲ್ಲ. ಅದು ನಿಮ್ಮದೇ API ಕೀಲಿಯಿಂದ ಚಲಿಸುತ್ತದೆ, ಅದನ್ನು ನೀವು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಸೇರಿಸುತ್ತೀರಿ."
     },
     "getStarted": {
-      "title": "Ready to Start Writing?",
-      "content": "You now know how to use all the powerful features of the story editor. Start writing your chapter, explore the tools as you need them. If you ever need help check out our help, The Way of the Author or reach out to us. Now let's write some stories!"
+      "title": "ಬರೆಯಲು ಪ್ರಾರಂಭಿಸಲು ಸಿದ್ಧರೇ?",
+      "content": "ಕಥಾ ಸಂಪಾದಕದ ಎಲ್ಲಾ ಶಕ್ತಿಶಾಲಿ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಹೇಗೆ ಬಳಸುವುದು ಎಂದು ಈಗ ನಿಮಗೆ ತಿಳಿದಿದೆ. ನಿಮ್ಮ ಅಧ್ಯಾಯ ಬರೆಯಲು ಪ್ರಾರಂಭಿಸಿ, ಅಗತ್ಯವಿದ್ದಂತೆ ಉಪಕರಣಗಳನ್ನು ಅನ್ವೇಷಿಸಿ. ಎಂದಾದರೂ ಸಹಾಯ ಬೇಕಾದರೆ ನಮ್ಮ ಸಹಾಯ, ಲೇಖಕರ ಮಾರ್ಗವನ್ನು ನೋಡಿ ಅಥವಾ ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ. ಈಗ ಕೆಲವು ಕಥೆಗಳನ್ನು ಬರೆಯೋಣ!"
     }
   },
   "storyTranslator": {
-    "title": "Story Translator Tour",
+    "title": "ಕಥಾ ಅನುವಾದಕ ಪ್ರವಾಸ",
     "welcome": {
-      "title": "Welcome to the Story Translator!",
-      "content": "Let’s take a quick look around. Use this workspace to translate the original text while keeping reference material at your fingertips."
+      "title": "ಕಥಾ ಅನುವಾದಕಕ್ಕೆ ಸ್ವಾಗತ!",
+      "content": "ಒಮ್ಮೆ ಸುತ್ತಲೂ ನೋಡೋಣ. ಉಲ್ಲೇಖ ಸಾಮಗ್ರಿಯನ್ನು ಕೈಗೆಟುಕುವಂತೆ ಇಟ್ಟುಕೊಂಡು ಮೂಲ ಪಠ್ಯವನ್ನು ಅನುವಾದಿಸಲು ಈ ಕಾರ್ಯಸ್ಥಳವನ್ನು ಬಳಸಿ."
     },
     "originalColumn": {
-      "title": "Original Text on the Left",
-      "content": "The left side shows the original chapter and author notes. Keep it open as your reference while you work."
+      "title": "ಎಡಭಾಗದಲ್ಲಿ ಮೂಲ ಪಠ್ಯ",
+      "content": "ಎಡಭಾಗ ಮೂಲ ಅಧ್ಯಾಯ ಮತ್ತು ಲೇಖಕರ ಟಿಪ್ಪಣಿಗಳನ್ನು ತೋರಿಸುತ್ತದೆ. ಕೆಲಸ ಮಾಡುವಾಗ ಅದನ್ನು ಉಲ್ಲೇಖವಾಗಿ ತೆರೆದಿಡಿ."
     },
     "translationColumn": {
-      "title": "Translate on the Right",
-      "content": "Write your translation on the right. Everything you save here becomes the version that readers of this language will see."
+      "title": "ಬಲಭಾಗದಲ್ಲಿ ಅನುವಾದಿಸಿ",
+      "content": "ನಿಮ್ಮ ಅನುವಾದವನ್ನು ಬಲಭಾಗದಲ್ಲಿ ಬರೆಯಿರಿ. ಇಲ್ಲಿ ನೀವು ಉಳಿಸುವ ಎಲ್ಲವೂ ಈ ಭಾಷೆಯ ಓದುಗರು ನೋಡುವ ಆವೃತ್ತಿಯಾಗುತ್ತದೆ."
     },
     "encyclopedia": {
-      "title": "Universe Encyclopedia Access",
-      "content": "Need lore or terminology? In our sidebar you can find access to the universe encyclopedia to get a better understanding of the universe."
+      "title": "ಬ್ರಹ್ಮಾಂಡ ವಿಶ್ವಕೋಶ ಪ್ರವೇಶ",
+      "content": "ಪುರಾಣ ಅಥವಾ ಪರಿಭಾಷೆ ಬೇಕೇ? ಬ್ರಹ್ಮಾಂಡವನ್ನು ಉತ್ತಮವಾಗಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ನಮ್ಮ ಸೈಡ್‌ಬಾರ್‌ನಲ್ಲಿ ಬ್ರಹ್ಮಾಂಡ ವಿಶ್ವಕೋಶಕ್ಕೆ ಪ್ರವೇಶ ಸಿಗುತ್ತದೆ."
     }
   },
   "encyclopedia": {
-    "title": "Welcome to the Encyclopedia",
+    "title": "ವಿಶ್ವಕೋಶಕ್ಕೆ ಸ್ವಾಗತ",
     "welcome": {
-      "title": "Your Universe Encyclopedia",
-      "content": "Welcome to your encyclopedia! This is where you organize all the knowledge about your universe and share them with your fans."
+      "title": "ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡದ ವಿಶ್ವಕೋಶ",
+      "content": "ನಿಮ್ಮ ವಿಶ್ವಕೋಶಕ್ಕೆ ಸ್ವಾಗತ! ಇಲ್ಲಿ ನೀವು ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡದ ಎಲ್ಲಾ ಜ್ಞಾನವನ್ನು ಸಂಘಟಿಸಿ ನಿಮ್ಮ ಅಭಿಮಾನಿಗಳೊಂದಿಗೆ ಹಂಚಿಕೊಳ್ಳುತ್ತೀರಿ."
     },
     "tabs": {
-      "title": "Organize Your Content",
-      "content": "Switch between \"Categories\" and \"Groups\" views. Categories show entries organized by type (Characters, Locations, etc.), while Groups let you view entries by their custom field groupings that is set by parent entries and so on."
+      "title": "ನಿಮ್ಮ ವಿಷಯವನ್ನು ಸಂಘಟಿಸಿ",
+      "content": "\"ವರ್ಗಗಳು\" ಮತ್ತು \"ಗುಂಪುಗಳು\" ವೀಕ್ಷಣೆಗಳ ನಡುವೆ ಬದಲಿಸಿ. ವರ್ಗಗಳು ನಮೂದುಗಳನ್ನು ಪ್ರಕಾರದ ಪ್ರಕಾರ (ಪಾತ್ರಗಳು, ಸ್ಥಳಗಳು ಇತ್ಯಾದಿ) ತೋರಿಸುತ್ತವೆ, ಗುಂಪುಗಳು ಮೂಲ ನಮೂದುಗಳು ಮುಂತಾದವು ಹೊಂದಿಸಿದ ಕಸ್ಟಮ್ ಕ್ಷೇತ್ರ ಗುಂಪುಗಳ ಪ್ರಕಾರ ನಮೂದುಗಳನ್ನು ತೋರಿಸುತ್ತವೆ."
     },
     "categories": {
-      "title": "Your Categories",
-      "content": "Here are your encyclopedia categories. Each category has its own template for organizing information. Click on any category to expand it and see the entries within."
+      "title": "ನಿಮ್ಮ ವರ್ಗಗಳು",
+      "content": "ಇವು ನಿಮ್ಮ ವಿಶ್ವಕೋಶದ ವರ್ಗಗಳು. ಪ್ರತಿ ವರ್ಗಕ್ಕೂ ಮಾಹಿತಿಯನ್ನು ಸಂಘಟಿಸಲು ತನ್ನದೇ ಟೆಂಪ್ಲೇಟ್ ಇದೆ. ಯಾವುದೇ ವರ್ಗವನ್ನು ವಿಸ್ತರಿಸಿ ಅದರೊಳಗಿನ ನಮೂದುಗಳನ್ನು ನೋಡಲು ಅದರ ಮೇಲೆ ಕ್ಲಿಕ್ ಮಾಡಿ."
     },
     "search": {
-      "title": "Find What You Need",
-      "content": "Use the search to quickly find any entry in your encyclopedia. Search by name, content, or tags to locate information instantly."
+      "title": "ನಿಮಗೆ ಬೇಕಾದುದನ್ನು ಹುಡುಕಿ",
+      "content": "ನಿಮ್ಮ ವಿಶ್ವಕೋಶದಲ್ಲಿ ಯಾವುದೇ ನಮೂದನ್ನು ತ್ವರಿತವಾಗಿ ಹುಡುಕಲು ಹುಡುಕಾಟವನ್ನು ಬಳಸಿ. ಮಾಹಿತಿಯನ್ನು ತಕ್ಷಣ ಪತ್ತೆಹಚ್ಚಲು ಹೆಸರು, ವಿಷಯ ಅಥವಾ ಟ್ಯಾಗ್‌ಗಳ ಮೂಲಕ ಹುಡುಕಿ."
     },
     "add": {
-      "title": "Create New Entries",
-      "content": "Add new entries to your encyclopedia. Each category has its own form template to get you started, but you can adjust them as you wish."
+      "title": "ಹೊಸ ನಮೂದುಗಳನ್ನು ರಚಿಸಿ",
+      "content": "ನಿಮ್ಮ ವಿಶ್ವಕೋಶಕ್ಕೆ ಹೊಸ ನಮೂದುಗಳನ್ನು ಸೇರಿಸಿ. ಪ್ರಾರಂಭಿಸಲು ಪ್ರತಿ ವರ್ಗಕ್ಕೂ ತನ್ನದೇ ಫಾರ್ಮ್ ಟೆಂಪ್ಲೇಟ್ ಇದೆ, ಆದರೆ ನೀವು ಅವುಗಳನ್ನು ನಿಮ್ಮ ಇಚ್ಛೆಯಂತೆ ಬದಲಿಸಬಹುದು."
     },
     "settings": {
-      "title": "Customize Your Encyclopedia",
-      "content": "Make sure to check your encyclopedia settings to select which categories you want to use, set welcome message and set other encyclopedia details."
+      "title": "ನಿಮ್ಮ ವಿಶ್ವಕೋಶವನ್ನು ಕಸ್ಟಮೈಸ್ ಮಾಡಿ",
+      "content": "ಯಾವ ವರ್ಗಗಳನ್ನು ಬಳಸಬೇಕೆಂದು ಆಯ್ಕೆ ಮಾಡಲು, ಸ್ವಾಗತ ಸಂದೇಶ ಹೊಂದಿಸಲು ಮತ್ತು ಇತರ ವಿಶ್ವಕೋಶ ವಿವರಗಳನ್ನು ಹೊಂದಿಸಲು ನಿಮ್ಮ ವಿಶ್ವಕೋಶ ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಲು ಮರೆಯಬೇಡಿ."
     },
     "finish": {
-      "title": "Ready to Create!",
-      "content": "Now you know the basics! Return to your workshop to continue building your universe, or start adding entries to your encyclopedia. Happy writing!"
+      "title": "ರಚಿಸಲು ಸಿದ್ಧ!",
+      "content": "ಈಗ ನಿಮಗೆ ಮೂಲಭೂತ ವಿಷಯಗಳು ತಿಳಿದಿವೆ! ನಿಮ್ಮ ಬ್ರಹ್ಮಾಂಡವನ್ನು ನಿರ್ಮಿಸುವುದನ್ನು ಮುಂದುವರಿಸಲು ನಿಮ್ಮ ಕಾರ್ಯಶಾಲೆಗೆ ಹಿಂತಿರುಗಿ, ಅಥವಾ ನಿಮ್ಮ ವಿಶ್ವಕೋಶಕ್ಕೆ ನಮೂದುಗಳನ್ನು ಸೇರಿಸಲು ಪ್ರಾರಂಭಿಸಿ. ಸಂತೋಷದಿಂದ ಬರೆಯಿರಿ!"
     }
   },
   "betaReader": {
-    "title": "Beta Reader Guide",
+    "title": "ಬೀಟಾ ಓದುಗರ ಮಾರ್ಗದರ್ಶಿ",
     "welcome": {
-      "title": "Welcome to Beta Reading!",
-      "content": "As a beta reader, you play a crucial role in helping authors improve their stories. Your feedback helps catch issues, improve clarity, and make stories more enjoyable for readers. This guide will show you how to navigate the beta reading interface and provide effective feedback."
+      "title": "ಬೀಟಾ ಓದುವಿಕೆಗೆ ಸ್ವಾಗತ!",
+      "content": "ಬೀಟಾ ಓದುಗರಾಗಿ, ಲೇಖಕರು ತಮ್ಮ ಕಥೆಗಳನ್ನು ಸುಧಾರಿಸಲು ಸಹಾಯ ಮಾಡುವಲ್ಲಿ ನೀವು ಪ್ರಮುಖ ಪಾತ್ರ ವಹಿಸುತ್ತೀರಿ. ನಿಮ್ಮ ಪ್ರತಿಕ್ರಿಯೆ ಸಮಸ್ಯೆಗಳನ್ನು ಗುರುತಿಸಲು, ಸ್ಪಷ್ಟತೆ ಹೆಚ್ಚಿಸಲು ಮತ್ತು ಕಥೆಗಳನ್ನು ಓದುಗರಿಗೆ ಹೆಚ್ಚು ಆನಂದದಾಯಕವಾಗಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ. ಬೀಟಾ ಓದುವಿಕೆಯ ಇಂಟರ್ಫೇಸ್ ಅನ್ನು ಹೇಗೆ ಬಳಸುವುದು ಮತ್ತು ಪರಿಣಾಮಕಾರಿ ಪ್ರತಿಕ್ರಿಯೆ ನೀಡುವುದು ಹೇಗೆ ಎಂಬುದನ್ನು ಈ ಮಾರ್ಗದರ್ಶಿ ತೋರಿಸುತ್ತದೆ."
     },
     "comments": {
-      "title": "Your Primary Communication Tool",
-      "content": "This is where you leave comments for the author! Click here to open the comments panel. You can add general chapter feedback, highlight specific passages, ask questions, or suggest improvements. Your comments are the main way you communicate with the author."
+      "title": "ನಿಮ್ಮ ಮುಖ್ಯ ಸಂವಹನ ಸಾಧನ",
+      "content": "ಇಲ್ಲಿ ನೀವು ಲೇಖಕರಿಗಾಗಿ ಕಾಮೆಂಟ್‌ಗಳನ್ನು ಬಿಡುತ್ತೀರಿ! ಕಾಮೆಂಟ್‌ಗಳ ಫಲಕವನ್ನು ತೆರೆಯಲು ಇಲ್ಲಿ ಕ್ಲಿಕ್ ಮಾಡಿ. ನೀವು ಅಧ್ಯಾಯದ ಸಾಮಾನ್ಯ ಪ್ರತಿಕ್ರಿಯೆ ಸೇರಿಸಬಹುದು, ನಿರ್ದಿಷ್ಟ ಭಾಗಗಳನ್ನು ಹೈಲೈಟ್ ಮಾಡಬಹುದು, ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳಬಹುದು ಅಥವಾ ಸುಧಾರಣೆಗಳನ್ನು ಸೂಚಿಸಬಹುದು. ನಿಮ್ಮ ಕಾಮೆಂಟ್‌ಗಳೇ ಲೇಖಕರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸುವ ಮುಖ್ಯ ಮಾರ್ಗ."
     },
     "commentsInterface": {
-      "title": "Commenting Interface",
-      "content": "In the comments panel, you can see existing feedback from other beta readers and add your own. Use the comment box at the bottom to share your thoughts. Be specific about what works well and what could be improved - constructive feedback is most helpful!"
+      "title": "ಕಾಮೆಂಟ್ ಇಂಟರ್ಫೇಸ್",
+      "content": "ಕಾಮೆಂಟ್‌ಗಳ ಫಲಕದಲ್ಲಿ ಇತರ ಬೀಟಾ ಓದುಗರ ಈಗಿರುವ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ನೋಡಬಹುದು ಮತ್ತು ನಿಮ್ಮದನ್ನೂ ಸೇರಿಸಬಹುದು. ನಿಮ್ಮ ಆಲೋಚನೆಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಲು ಕೆಳಗಿನ ಕಾಮೆಂಟ್ ಪೆಟ್ಟಿಗೆಯನ್ನು ಬಳಸಿ. ಯಾವುದು ಚೆನ್ನಾಗಿದೆ ಮತ್ತು ಯಾವುದನ್ನು ಸುಧಾರಿಸಬಹುದು ಎಂಬುದರ ಬಗ್ಗೆ ನಿರ್ದಿಷ್ಟವಾಗಿರಿ - ರಚನಾತ್ಮಕ ಪ್ರತಿಕ್ರಿಯೆ ಅತ್ಯಂತ ಉಪಯುಕ್ತ!"
     },
     "passage": {
       "title": "ಒಂದು ಭಾಗದ ಮೇಲೆ ಟಿಪ್ಪಣಿ ಬರೆಯಿರಿ",
       "content": "ಪಠ್ಯದಲ್ಲಿ ಒಂದು ಭಾಗವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ, ನಿಮ್ಮ ಟಿಪ್ಪಣಿಯಲ್ಲಿ ಉಲ್ಲೇಖಿಸಲು ಕಾಣಿಸುವ ಮಾತಿನ ಗುಳ್ಳೆಯನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿ. ಟಿಪ್ಪಣಿಗಳಲ್ಲಿ ಉಲ್ಲೇಖಿತ ಭಾಗವನ್ನು ಕ್ಲಿಕ್ ಮಾಡಿದರೆ ಪಠ್ಯದಲ್ಲಿ ಆ ಸ್ಥಳಕ್ಕೆ ಹೋಗುತ್ತೀರಿ."
     },
     "readingTools": {
-      "title": "Reading Tools",
-      "content": "Use these tools to customize your reading experience. You can adjust text size, toggle dark mode, and enable accessibility features like Open Dyslexic font or paragraph highlighting to make reading more comfortable."
+      "title": "ಓದುವ ಪರಿಕರಗಳು",
+      "content": "ನಿಮ್ಮ ಓದುವ ಅನುಭವವನ್ನು ಕಸ್ಟಮೈಸ್ ಮಾಡಲು ಈ ಪರಿಕರಗಳನ್ನು ಬಳಸಿ. ಪಠ್ಯದ ಗಾತ್ರ ಬದಲಿಸಬಹುದು, ಡಾರ್ಕ್ ಮೋಡ್ ಆನ್/ಆಫ್ ಮಾಡಬಹುದು ಮತ್ತು ಓದುವಿಕೆಯನ್ನು ಹೆಚ್ಚು ಆರಾಮದಾಯಕವಾಗಿಸಲು Open Dyslexic ಫಾಂಟ್ ಅಥವಾ ಪ್ಯಾರಾಗ್ರಾಫ್ ಹೈಲೈಟ್‌ನಂತಹ ಪ್ರವೇಶಸಾಧ್ಯತಾ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಬಹುದು."
     },
     "getStarted": {
-      "title": "Ready to Provide Feedback?",
-      "content": "Now you know how to navigate the beta reading interface and use the comments feature to communicate with authors. Start by reading the chapter, then open the sidebar and share your thoughtful feedback. Your input helps authors create better stories!"
+      "title": "ಪ್ರತಿಕ್ರಿಯೆ ನೀಡಲು ಸಿದ್ಧರಿದ್ದೀರಾ?",
+      "content": "ಈಗ ನಿಮಗೆ ಬೀಟಾ ಓದುವ ಇಂಟರ್‌ಫೇಸ್‌ನಲ್ಲಿ ಸಂಚರಿಸುವುದು ಮತ್ತು ಲೇಖಕರೊಂದಿಗೆ ಸಂವಹನಕ್ಕಾಗಿ ಕಾಮೆಂಟ್ ವೈಶಿಷ್ಟ್ಯವನ್ನು ಬಳಸುವುದು ಗೊತ್ತಿದೆ. ಮೊದಲು ಅಧ್ಯಾಯವನ್ನು ಓದಿ, ನಂತರ ಪಕ್ಕಪಟ್ಟಿಯನ್ನು ತೆರೆದು ನಿಮ್ಮ ಚಿಂತನಶೀಲ ಪ್ರತಿಕ್ರಿಯೆಯನ್ನು ಹಂಚಿಕೊಳ್ಳಿ. ನಿಮ್ಮ ಅಭಿಪ್ರಾಯ ಲೇಖಕರಿಗೆ ಉತ್ತಮ ಕಥೆಗಳನ್ನು ರಚಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ!"
     }
   }
 }

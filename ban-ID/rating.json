@@ -1,16 +1,16 @@
 {
   "rating.name": "Rating",
-  "rating.explained": "Age rating and restriction.",
+  "rating.explained": "Rating miwah watesan yusa.",
   "rating.all": "All",
-  "rating.desc.all": "Accessible to all ages and groups.",
-  "rating.teens": "Teens",
-  "rating.desc.teens": "Suitable for an audience between ages 12 and 18.",
-  "rating.mature": "Mature",
-  "rating.desc.mature": "Contains advance themes, crude language and implicit scenes.",
-  "rating.explicit": "Explicit",
-  "rating.desc.explicit": "Contains explicit scenes.",
-  "rating.selection.all": "All - Accessible to all ages and groups.",
-  "rating.selection.teens": "Teens (12-18) - Suitable for audience between ages 12 and 18.",
-  "rating.selection.mature": "Mature (18+) - Contains advance themes, crude language and implicit scenes.",
-  "rating.selection.explicit": "Explicit (21+) - Contains explicit scenes."
+  "rating.desc.all": "Prasida kaungkab olih sami yusa miwah kelompok.",
+  "rating.teens": "Remaja",
+  "rating.desc.teens": "Cocok anggén pamiarsa yusa 12 kantos 18.",
+  "rating.mature": "Dewasa",
+  "rating.desc.mature": "Madaging téma lanjutan, basa kasar miwah adegan implisit.",
+  "rating.explicit": "Eksplisit",
+  "rating.desc.explicit": "Madaging adegan eksplisit.",
+  "rating.selection.all": "Sami - Prasida kaungkab olih sami yusa miwah kelompok.",
+  "rating.selection.teens": "Remaja (12-18) - Cocok anggén pamiarsa yusa 12 kantos 18.",
+  "rating.selection.mature": "Dewasa (18+) - Madaging téma lanjutan, basa kasar miwah adegan implisit.",
+  "rating.selection.explicit": "Eksplisit (21+) - Madaging adegan eksplisit."
 }

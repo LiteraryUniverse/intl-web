@@ -1,5 +1,5 @@
 {
-	"sharing.canvas.by": "by",
-	"sharing.canvas.chapter": "Chapter {chapterNumber}",
-	"sharing.canvas.publishesOn": "Publishes on {date}"
+	"sharing.canvas.by": "autorius",
+	"sharing.canvas.chapter": "{chapterNumber} skyrius",
+	"sharing.canvas.publishesOn": "Bus publikuota {date}"
 }

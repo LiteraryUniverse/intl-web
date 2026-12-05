@@ -1,5 +1,5 @@
 {
-	"sharing.canvas.by": "by",
-	"sharing.canvas.chapter": "Chapter {chapterNumber}",
-	"sharing.canvas.publishesOn": "Publishes on {date}"
+	"sharing.canvas.by": "작가",
+	"sharing.canvas.chapter": "{chapterNumber}장",
+	"sharing.canvas.publishesOn": "{date} 공개 예정"
 }

@@ -1,420 +1,420 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
-    "skip": "Skip Tour",
-    "close": "Close Tour",
-    "end": "End Tour",
-    "progress": "Step {current, number} of {total, number}",
-    "keyboardHint": "Use arrow keys to navigate, ESC to close",
-    "start": "Start Tour"
+    "next": "Salanturnyané",
+    "previous": "Sadurungnyané",
+    "skip": "Liwatin Tur",
+    "close": "Tutup Tur",
+    "end": "Puputang Tur",
+    "progress": "Undagan {current, number} saking {total, number}",
+    "keyboardHint": "Anggén tombol panah anggén ngalih, ESC anggén nutup",
+    "start": "Kawitin Tur"
   },
   "dashboard": {
-    "title": "Welcome to Your Dashboard",
+    "title": "Rahajeng Rauh ring Dasbor Ragané",
     "welcome": {
-      "title": "Welcome to Literary Universe",
-      "content": "Let's take a quick tour of your dashboard to help you get started with your writing journey."
+      "title": "Rahajeng Rauh ring Literary Universe",
+      "content": "Ngiring iraga ngelanglang dasbor ragané akejep, mangda ragané éasa ngawitin pamargi nyurat."
     },
     "topMenu": {
-      "title": "Main Navigation",
-      "content": "This is your main navigation menu. Let's go through each item."
+      "title": "Navigasi Utama",
+      "content": "Puniki menu navigasi utama ragané. Ngiring iraga cingakin asiki-asiki."
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
-        "content": "Your personal homepage with activity updates, and access to your workshop, library, and social features."
+        "title": "Dasbor",
+        "content": "Kaca jumah pribadi ragané sané madaging pawarta aktivitas, miwah akses ka Workshop, perpustakaan, lan fitur sosial."
       },
       "discovery": {
-        "title": "Discovery",
-        "content": "Explore stories and universes created by other users. Read behind the scenes and in-depth blog posts from the authors. Find your next favorite read!"
+        "title": "Penemuan",
+        "content": "Telusurin satua lan jagat sané kakaryanin olih pangangge lianan. Wacén kisah ring ungkur layar lan pos blog sané jangkep saking para panyurat. Rereh wacén sané jagi kademenin salanturnyané!"
       },
       "social": {
-        "title": "Social",
-        "content": "Shared joy is 10x the joy! Find groups of like minded people, join our Discord and discover who else is on Literary Universe!"
+        "title": "Sosial",
+        "content": "Liang sané kabagi dados ping dasa! Rereh kelompok anak sané asah pikayunipun, ngiring ka Discord iraga, lan uningin sira malih sané wénten ring Literary Universe!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
-        "content": "Scratchpad is your personal notebook that is always available for you to jot down ideas, notes, and thoughts."
+        "title": "Coretan",
+        "content": "Coretan inggih punika buku catetan pribadi ragané sané setata sayaga anggén nyurat ide, catetan, lan pikayun."
       },
       "notifications": {
-        "title": "Notifications",
-        "content": "Stay updated with comments, follows, and other community interactions."
+        "title": "Notifikasi",
+        "content": "Uningin pawarta anyar indik koméntar, pangiring, lan interaksi komunitas lianan."
       },
       "messages": {
-        "title": "Messages",
-        "content": "Communicate with other writers, beta readers, and collaborate on projects."
+        "title": "Pabesen",
+        "content": "Mabebaosan sareng panyurat lianan lan pamaca beta, tur makarya sareng ring proyék."
       },
       "profile": {
-        "title": "Profile",
-        "content": "Manage your personal information, preferences, and account settings."
+        "title": "Profil",
+        "content": "Kelola informasi pribadi, pilihan, lan setélan akun ragané."
       },
       "workshop": {
         "title": "Workshop",
-        "content": "Your creative space for writing, editing, and managing your stories and universes."
+        "content": "Genah kréatif ragané anggén nyurat, nyunting, lan ngelola satua lan jagat ragané."
       },
       "library": {
-        "title": "Your Library",
-        "content": "Access all your saved stories, reading lists, and downloaded content in one place."
+        "title": "Perpustakaan Ragané",
+        "content": "Akses sami satua sané kasimpen, daftar wacén, lan konten sané kaunduh ring asiki genah."
       }
     },
     "leftMenu": {
-      "title": "Quick Access Menu",
-      "content": "This sidebar provides quick access to important features and tools."
+      "title": "Menu Akses Gelis",
+      "content": "Sidebar puniki ngicénin akses gelis ka fitur lan piranti sané mabuat."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
-      "content": "As a writer, your Workshop is where the magic happens! Start a new story, continue writing an existing one, or build out your universe. Your readers are waiting!"
+      "title": "Sayaga Ngripta?",
+      "content": "Pinaka panyurat, Workshop ragané inggih punika genah keajaiban mamargi! Kawitin satua anyar, lanturang nyurat satua sané sampun wénten, utawi wangun jagat ragané. Pamaca ragané sampun ngantosang!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
-      "content": "As a reader, Discovery is your gateway to amazing stories! Explore new genres, follow your favorite authors, and build your reading lists. Happy reading!"
+      "title": "Sayaga Ngelanglang?",
+      "content": "Pinaka pamaca, Penemuan inggih punika jalan ka satua-satua sané luih! Telusurin genre anyar, iringin panyurat sané kademenin, lan karyanin daftar wacén ragané. Rahajeng ngwacén!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
-    "takeTour": "New here? Take a quick tour of your dashboard!"
+    "writerActionButton": "Lunga ka Workshop",
+    "readerActionButton": "Lunga ka Penemuan",
+    "takeTour": "Anyar iriki? Cingakin tur cutet indik dasbor ragané!"
   },
   "workshop": {
-    "title": "Welcome to Your Workshop",
+    "title": "Rahajeng Rauh ring Workshop Ragané",
     "welcome": {
-      "title": "Welcome to Literary Universe Workshop",
-      "content": "Your Workshop is the heart of your creative journey on Literary Universe. Here you can create, manage, and collaborate on your stories and universes."
+      "title": "Rahajeng Rauh ring Workshop Literary Universe",
+      "content": "Workshop ragané inggih punika jantung pamargi kréatif ragané ring Literary Universe. Iriki ragané prasida ngaryanin, ngelola, lan makarya sareng ring satua lan jagat ragané."
     },
     "theWay": {
-      "title": "The Way of the Author",
-      "content": "Track your progress as a writer with The Way of the Author. This gamified system helps you level up by completing writing milestones and engaging with the community. Click here to learn more about how it works."
+      "title": "Margi Sang Panyurat",
+      "content": "Pantau kamajuan ragané pinaka panyurat sareng Margi Sang Panyurat. Sistem sakadi pagamelan puniki nulungin ragané nincapang tingkat antuk muputang target nyurat lan masuaka sareng komunitas. Klik iriki anggén uning malih indik cara makaryanipun."
     },
     "startCreating": {
-      "title": "Start Something New",
-      "content": "Start creating asks what you want to make: a universe for stories that share a world, a story that stands on its own, fan fiction, or a comic. It walks you through the first decisions and leaves you with a draft. Nothing is published until you publish it."
+      "title": "Kawitin Sané Anyar",
+      "content": "Kawitin ngripta nakénang napi sané jagi karyanin ragané: jagat anggén satua-satua sané ngangge jagat sané pateh, satua sané ngadeg padidi, fan fiction, utawi komik. Ipun nuntun ragané ring pamutus sané kapertama lan ngicénin ragané asiki draf. Nénten wénten sané katerbitang yén ragané durung nerbitang."
     },
     "projects": {
-      "title": "All Your Projects",
-      "content": "Every universe, story, comic and audiobook you own or work on is listed here. The buttons on the right switch between covers and a compact list. Invitations to collaborate, translate or beta read show up above the list as requests you can accept or decline."
+      "title": "Sami Proyék Ragané",
+      "content": "Sami jagat, satua, komik, lan buku suara sané druénang ragané utawi sané karyanin ragané kadaftarang iriki. Tombol ring tengen ngentosin tampilan sampul lan daftar ringkes. Undangan makarya sareng, nerjemahang, utawi ngwacén beta medal ring duur daftar pinaka pangidih sané prasida katampi utawi katulak."
     },
     "filters": {
-      "title": "Find the Project You Need",
-      "content": "Access narrows the list to projects you own, projects you are on the team for, translations, or stories you review as a beta reader. Format and Status narrow it further, and Sort puts the most recently updated project first."
+      "title": "Rereh Proyék sané Kabuatang",
+      "content": "Akses nyupekang daftar dados proyék druén ragané, proyék sané ragané dados anggota tim, terjemahan, utawi satua sané kawacén ragané pinaka pamaca beta. Format lan Status nyupekang malih, lan Urutang ngajangin proyék sané pinih anyar kaanyarang ring ajeng."
     },
     "theWayFinish": {
-      "title": "Continue Your Journey",
-      "content": "Remember to check back here to see your progress on The Way of the Author. Keep writing, collaborating, and engaging with the community to level up! Now, let's start writing!"
+      "title": "Lanturang Pamargi Ragané",
+      "content": "Éling mawali iriki anggén nyingakin kamajuan ragané ring Margi Sang Panyurat. Lanturang nyurat, makarya sareng, lan masuaka sareng komunitas anggén nincapang tingkat! Mangkin, ngiring kawitin nyurat!"
     }
   },
   "library": {
-    "title": "Your Personal Library",
+    "title": "Perpustakaan Pribadi Ragané",
     "continueReading": {
-      "title": "Continue Reading",
-      "content": "Welcome to your personal library! Here you can see the stories and universes you've added to track your reading progress. The Continue Reading section shows your most recently accessed content so you can easily pick up where you left off."
+      "title": "Lanturang ngwacén",
+      "content": "Rahajeng rauh ring perpustakaan pribadi ragané! Iriki ragané prasida nyingakin satua lan jagat sané sampun katambahang anggén mantau kamajuan ngwacén. Bagian Lanturang ngwacén nyihnayang konten sané pinih anyar kabuka, mangda ragané éasa nglanturang saking genah sané kalaksanayang."
     },
     "all": {
-      "title": "Your Complete Library",
-      "content": "This tab shows everything in your library. The tabs beside it narrow it down to stories, purchases, audiobooks, manga and comics, or universes. Add a story or universe to your library to get updates and keep your place."
+      "title": "Perpustakaan Ragané sané Jangkep",
+      "content": "Tab puniki nyihnayang sami sané wénten ring perpustakaan ragané. Tab ring sampingipun nyupekang dados satua, pameli, buku suara, manga lan komik, utawi jagat. Tambahang satua utawi jagat ka perpustakaan ragané anggén ngamolihang pawarta anyar lan ngéling genah ragané."
     },
     "stories": {
-      "title": "Your Stories",
-      "content": "All the stories you've added to your library are organized here. Keep track of your reading progress, get notified about new chapters, and never lose your place in your favorite tales."
+      "title": "Satua Ragané",
+      "content": "Sami satua sané katambahang ragané ka perpustakaan karatayang iriki. Pantau kamajuan ngwacén, polih notifikasi indik bab anyar, lan nénten naenin ical genah ring satua sané kademenin."
     },
     "universes": {
-      "title": "Your Universes",
-      "content": "Universes you've added to your library appear here. Stay updated on new stories within these universes, explore their encyclopedias, and engage with the community features."
+      "title": "Jagat Ragané",
+      "content": "Jagat sané katambahang ragané ka perpustakaan medal iriki. Uningin pawarta indik satua anyar ring jagat-jagat puniki, telusurin ensiklopedinipun, lan masuaka sareng fitur komunitas."
     },
     "readingLists": {
-      "title": "Reading Lists",
-      "content": "Create and manage your personal reading lists here. Organize stories by themes, series, or any criteria that makes sense to you. Share your lists with others or keep them private."
+      "title": "Daftar Wacén",
+      "content": "Karyanin lan kelola daftar wacén pribadi ragané iriki. Ratayang satua manut téma, séri, utawi kriteria napi ja sané patut manut ragané. Bagiang daftar ragané ring anak lianan utawi simpen pinaka pribadi."
     },
     "personalNotes": {
-      "title": "Personal Notes",
-      "content": "With a platform subscription, you can add personal notes to any story, universe, or encyclopedia entry. Keep track of your thoughts, theories, and insights as you read and explore Literary Universe."
+      "title": "Catetan Pribadi",
+      "content": "Sareng langganan platform, ragané prasida nambahang catetan pribadi ring satua, jagat, utawi éntri ensiklopedi napi ja. Catet pikayun, téori, lan pangweruh ragané rikala ngwacén lan ngelanglang Literary Universe."
     },
     "getStarted": {
-      "title": "Ready to Build Your Library?",
-      "content": "Start adding stories and universes to your library from Discovery. Track your reading progress, create reading lists, and enhance your experience with personal notes. Your literary journey awaits!"
+      "title": "Sayaga Ngwangun Perpustakaan Ragané?",
+      "content": "Kawitin nambahang satua lan jagat ka perpustakaan ragané saking Penemuan. Pantau kamajuan ngwacén, karyanin daftar wacén, lan tincapang pangalaman ragané sareng catetan pribadi. Pamargi sastra ragané sampun ngantosang!"
     }
   },
   "universe": {
-    "title": "Universe Workshop",
+    "title": "Workshop Jagat",
     "welcome": {
-      "title": "Welcome to Your Universe Workshop!",
-      "content": "Congratulations on creating your first universe! This is your command center for building and managing your literary world. Let's explore all the powerful tools available to bring your universe to life."
+      "title": "Rahajeng Rauh ring Workshop Jagat Ragané!",
+      "content": "Rahajeng antuk ngaryanin jagat ragané sané kapertama! Puniki pusat kendali ragané anggén ngwangun lan ngelola jagat sastra ragané. Ngiring telusurin sami piranti sané wénten anggén ngidupang jagat ragané."
     },
     "stories": {
-      "title": "Manage Your Stories",
-      "content": "This is where you manage all the stories within your universe. Create new stories, edit existing ones, and organize your narrative across multiple interconnected tales. Each story can benefit from the shared universe encyclopedia and community features."
+      "title": "Kelola Satua Ragané",
+      "content": "Iriki ragané ngelola sami satua ring jagat ragané. Karyanin satua anyar, sunting sané sampun wénten, lan ratayang kisah ragané ring makudang-kudang satua sané masambung. Suang-suang satua prasida ngamolihang pikenoh saking ensiklopedi jagat sané kabagi lan fitur komunitas."
     },
     "encyclopedia": {
-      "title": "Build Your Encyclopedia",
-      "content": "Create and manage your universe's encyclopedia - the knowledge base that brings your world to life. Add characters, locations, lore, and other details that readers can explore. A rich encyclopedia makes your universe more immersive and helps readers understand the context of your stories."
+      "title": "Wangun Ensiklopedi Ragané",
+      "content": "Karyanin lan kelola ensiklopedi jagat ragané - dasar pangweruh sané ngidupang jagat ragané. Tambahang tokoh, genah, lelintihan, lan rincian lianan sané prasida katelusurin olih pamaca. Ensiklopedi sané sugih ngaryanin jagat ragané sayan narik kayun lan nulungin pamaca ngresepang konteks satua ragané."
     },
     "page": {
-      "title": "Your Universe Page",
-      "content": "This is your universe's public page where visitors can learn about your world, read your stories, explore the encyclopedia, and engage with your community. Customize this page to showcase your universe and attract new readers."
+      "title": "Kaca Jagat Ragané",
+      "content": "Puniki kaca umum jagat ragané, genah para tamiu prasida uning indik jagat ragané, ngwacén satua ragané, ngelanglang ensiklopedi, lan masuaka sareng komunitas ragané. Atur kaca puniki anggén nyihnayang jagat ragané lan narik pamaca anyar."
     },
     "translations": {
-      "title": "Manage Translations",
-      "content": "Coordinate translations of your universe content into other languages. Manage translators, track progress, and ensure your stories reach a global audience. Translations help you connect with readers worldwide."
+      "title": "Kelola Terjemahan",
+      "content": "Koordinasiang terjemahan isin jagat ragane ka basa lianan. Kelola penerjemah, pantau kemajuan, tur pastiang satua-satua ragane neked ring pamiarsa ring sajebag jagat. Terjemahan nulungin ragane masesambungan sareng pangwacen ring sajebag gumi."
     },
     "fanManager": {
-      "title": "Fan Manager",
-      "content": "Manage fan interactions and creations inspired by your universe. Track fan fiction, art, and other community content. Engage with your fans and build a thriving community around your world."
+      "title": "Manajer fan",
+      "content": "Kelola interaksi miwah karya fan sane kailhamin olih jagat ragane. Pantau fan fiction, seni, miwah isin komunitas lianan. Masesambungan sareng fan ragane tur wangun komunitas sane ramé ring sajeroning jagat ragane."
     },
     "statistics": {
-      "title": "Track Your Success",
-      "content": "Monitor your universe's performance with detailed analytics. See reader engagement, popular stories, encyclopedia views, and other metrics that help you understand what resonates with your audience."
+      "title": "Pantau Kasuksesan Ragane",
+      "content": "Pantau kinerja jagat ragane antuk analitik sane detail. Cingak keterlibatan pangwacen, satua sane kasub, cingakan ensiklopedi, miwah metrik lianan sane nulungin ragane ngresepang napi sane kaseneng olih pamiarsa ragane."
     },
     "forum": {
-      "title": "Internal Planning Forum",
-      "content": "Your universe's internal forum for planning and coordination with collaborators and translators. Discuss story arcs, world-building details, and coordinate your creative efforts. This private space helps your team work together effectively."
+      "title": "Forum Perencanaan Internal",
+      "content": "Forum internal jagat ragane anggen perencanaan miwah koordinasi sareng kolaborator lan penerjemah. Baosang alur satua, detail pangwangun jagat, tur koordinasiang usaha kreatif ragane. Genah pribadi puniki nulungin tim ragane makarya sareng-sareng secara efektif."
     },
     "collaborators": {
-      "title": "Manage Collaborators",
-      "content": "Invite writers, artists, and other creators to collaborate on your universe. Assign roles and permissions, manage access levels, and build a team to help develop your world together."
+      "title": "Kelola Para Kolaborator",
+      "content": "Undang panulis, seniman, miwah pangripta lianan mangda kolaborasi ring jagat ragane. Tentuang peran miwah izin, kelola tingkat akses, tur wangun tim mangda sareng-sareng ngembangang jagat ragane."
     },
     "monetization": {
-      "title": "Revenue Settings",
-      "content": "Configure how you monetize your universe and its content. Set up premium access, manage subscriptions, and establish revenue sharing with collaborators. Turn your creative work into a sustainable income stream."
+      "title": "Setelan Pikolih",
+      "content": "Atur sapunapi ragane ngamolihang pikolih saking jagat miwah isinnyane. Siapang akses premium, kelola langganan, tur tentuang pahan pikolih sareng kolaborator. Dadosang karya kreatif ragane sumber pikolih sane langgeng."
     },
     "resolutionCenter": {
-      "title": "Resolution Center",
-      "content": "Handle disputes, content violations, and other issues that may arise in your universe. This centralized system helps maintain a positive community and resolve conflicts efficiently."
+      "title": "Pusat Panyelesaian",
+      "content": "Tangani sengketa, palanggaran isi, miwah pikobet lianan sane prasida wenten ring jagat ragane. Sistem terpusat puniki nulungin ngrajegang komunitas sane positif tur nyelesaiang konflik secara efisien."
     },
     "settings": {
-      "title": "Universe Settings",
-      "content": "Configure your universe's core settings including privacy, access controls, categories, and other fundamental options. These settings determine how your universe operates and who can interact with it."
+      "title": "Setelan Jagat",
+      "content": "Atur setelan utama jagat ragane, minakadi privasi, kontrol akses, kategori, miwah pilihan dasar lianan. Setelan puniki nentuang sapunapi jagat ragane mamargi tur sira sane prasida masesambungan sareng jagat punika."
     },
     "forumSettings": {
-      "title": "Forum Configuration",
-      "content": "Fine-tune your universe forum settings. Create categories, set moderation rules, configure permissions, and customize the discussion spaces to best serve your community needs."
+      "title": "Konfigurasi Forum",
+      "content": "Becikang setelan forum jagat ragane. Kardi kategori, tentuang aturan moderasi, atur izin, tur sesuaiang genah diskusi mangda cocok ring kabuatan komunitas ragane."
     },
     "getStarted": {
-      "title": "Ready to Build Your Universe?",
-      "content": "You now have all the tools you need to create a rich, engaging universe. Start by adding some stories, building out your encyclopedia, and inviting collaborators. Your literary world awaits creation!"
+      "title": "Sampun Siaga Ngwangun Jagat Ragane?",
+      "content": "Mangkin ragane sampun madue sami piranti sane kabuatang anggen ngardi jagat sane sugih tur narik. Kawitin antuk nambahang makudang satua, ngwangun ensiklopedi, tur ngundang kolaborator. Jagat sastra ragane sampun nyantosang kakardi!"
     }
   },
   "story": {
-    "title": "Story Dashboard",
+    "title": "Dasbor Satua",
     "welcome": {
-      "title": "Welcome to Your Story Dashboard!",
-      "content": "This is your story's command center where you manage all aspects of your narrative. Here you can write chapters, organize your story structure, collaborate with others, and track your progress. Let's explore the key features."
+      "title": "Rahajeng Rauh ring Dasbor Satua Ragane!",
+      "content": "Puniki pusat kendali satua ragane, genah ragane ngelola sami aspek narasi ragane. Iriki ragane prasida nyurat bab, nata struktur satua, kolaborasi sareng anak lianan, tur mantau kemajuan ragane. Ngiring cingak fitur-fitur utama."
     },
     "addChapter": {
-      "title": "Adding New Chapters",
-      "content": "This is where you add new chapters to your story. Click the \"New chapter\" button to create a new chapter. Your story will automatically organize chapters in the correct order. You can also add chapters from the bottom of the chapter list."
+      "title": "Nambahang Bab Anyar",
+      "content": "Iriki genah ragane nambahang bab anyar ring satua ragane. Klik tombol \"Bab anyar\" anggen ngardi bab anyar. Satua ragane jagi otomatis nata bab manut urutan sane patut. Ragane taler prasida nambahang bab saking sor daftar bab."
     },
     "statistics": {
-      "title": "Track Your Progress",
-      "content": "Monitor your writing progress and audience engagement with detailed statistics. See how many readers you have, track chapter views, and analyze your story's performance over time."
+      "title": "Pantau Kemajuan Ragane",
+      "content": "Pantau kemajuan nyurat miwah keterlibatan pamiarsa antuk statistik sane detail. Cingak akeh pangwacen ragane, pantau cingakan bab, tur analisa kinerja satua ragane manut galah."
     },
     "collaborators": {
-      "title": "Manage Collaborators",
-      "content": "Invite other writers to collaborate on your story. Assign different roles and permissions, coordinate writing efforts, and manage your creative team. Perfect for group writing projects."
+      "title": "Kelola Para Kolaborator",
+      "content": "Undang panulis lianan mangda kolaborasi ring satua ragane. Paicayang peran miwah izin sane mabinayan, koordinasiang usaha nyurat, tur kelola tim kreatif ragane. Becik pisan anggen proyek nyurat makelompok."
     },
     "translations": {
-      "title": "Translation Management",
-      "content": "Coordinate translations of your story into other languages. Manage translators, track translation progress, and make your story accessible to a global audience."
+      "title": "Pangelolaan Terjemahan",
+      "content": "Koordinasiang terjemahan satua ragane ka basa lianan. Kelola penerjemah, pantau kemajuan terjemahan, tur dadosang satua ragane prasida kaaksesin olih pamiarsa ring sajebag jagat."
     },
     "monetization": {
-      "title": "Revenue Settings",
-      "content": "Configure how you monetize your story. Set up premium chapters, manage subscription options, and establish revenue sharing with collaborators. Turn your writing into income."
+      "title": "Setelan Pikolih",
+      "content": "Atur sapunapi ragane ngamolihang pikolih saking satua ragane. Siapang bab premium, kelola pilihan langganan, tur tentuang pahan pikolih sareng kolaborator. Dadosang suratan ragane pikolih."
     },
     "settings": {
-      "title": "Story Settings",
-      "content": "Configure your story's core settings including privacy, publication options, categories, and other fundamental preferences. These settings determine how your story appears and functions."
+      "title": "Setelan Satua",
+      "content": "Atur setelan utama satua ragane, minakadi privasi, pilihan publikasi, kategori, miwah preferensi dasar lianan. Setelan puniki nentuang sapunapi satua ragane katon tur mamargi."
     },
     "notes": {
-      "title": "Overview Notes",
-      "content": "Keep track of your story's overall structure, plot points, character arcs, and important notes. This is your personal planning space for organizing your narrative."
+      "title": "Cacatan Ringkesan",
+      "content": "Pantau struktur umum satua ragane, titik alur, perkembangan tokoh, miwah cacatan penting. Puniki genah perencanaan pribadi ragane anggen nata narasi ragane."
     },
     "challenges": {
-      "title": "Personal Writing Challenges",
-      "content": "Set personal writing goals and track your progress with challenges. Create daily or weekly word count targets, set deadlines for chapters, and motivate yourself to maintain consistent writing habits. This is your private tool for staying on track with your writing schedule."
+      "title": "Tantangan Nyurat Pribadi",
+      "content": "Tentuang tetujon nyurat pribadi tur pantau kemajuan ragane antuk tantangan. Kardi target akeh kruna rahina-rahina utawi saminggu, tentuang wates galah anggen bab, tur dorong raga mangda ajeg nyurat. Puniki piranti pribadi ragane mangda tetep manut jadwal nyurat."
     },
     "storylines": {
-      "title": "Storylines Management",
-      "content": "Organize your story into different plotlines and threads. Track character arcs, subplots, and narrative elements. Perfect for complex stories with multiple interconnected elements."
+      "title": "Pangelolaan Alur Satua",
+      "content": "Tata satua ragane dados makudang alur miwah benang satua. Pantau perkembangan tokoh, subalur, miwah unsur narasi. Becik pisan anggen satua sane rumit sareng makudang unsur sane masesambungan."
     },
     "scenesManager": {
-      "title": "Scenes Manager",
-      "content": "Organize and manage individual scenes within your chapters. Track scene progress, reorder scenes, and maintain the flow of your narrative structure."
+      "title": "Pangelola adegan",
+      "content": "Tata tur kelola adegan-adegan ring sajeroning bab ragane. Pantau kemajuan adegan, gentosin urutan adegan, tur rajegang alur struktur narasi ragane."
     },
     "legal": {
-      "title": "Legal Documents",
-      "content": "Access important legal documents related to your story, including copyright information, publishing agreements, and rights management. Keep your legal affairs in order."
+      "title": "Dokumen Hukum",
+      "content": "Aksés dokumen hukum sane penting sane masesambungan sareng satua ragane, minakadi informasi hak cipta, perjanjian penerbitan, miwah pangelolaan hak. Rajegang urusan hukum ragane mangda rapi."
     },
     "publicVersion": {
-      "title": "Public Version",
-      "content": "View your story as it appears to readers on the public site. Check formatting, test links, and ensure everything looks perfect before sharing with your audience."
+      "title": "Vérsi publik",
+      "content": "Cingak satua ragane sakadi sane katon ring pangwacen ring situs publik. Pariksa format, uji link, tur pastiang sami katon becik sadurung kaedum sareng pamiarsa ragane."
     },
     "sharing": {
-      "title": "Share Your Story",
-      "content": "Share your story on social media with pre-prepared text and links for popular platforms. Get ready-to-use content that showcases your work and helps you reach new readers across different social networks."
+      "title": "Edum Satua Ragane",
+      "content": "Edum satua ragane ring media sosial antuk teks miwah link sane sampun kasiapang anggen platform sane kasub. Ambil isi sane siaga kaanggen sane nyihnayang karya ragane tur nulungin ragane neked ring pangwacen anyar ring makudang jaringan sosial."
     },
     "resolutionCenter": {
-      "title": "Resolution Center",
-      "content": "Handle any legal disputes, Terms of Service violations, or other issues related to your story. This centralized center lists all reported problems and provides tools to resolve conflicts and maintain a positive community environment."
+      "title": "Pusat Panyelesaian",
+      "content": "Tangani sengketa hukum, palanggaran Ketentuan Layanan, utawi pikobet lianan sane masesambungan sareng satua ragane. Pusat terpusat puniki nyobyahang sami pikobet sane kalaporang tur nyiapang piranti anggen nyelesaiang konflik miwah ngrajegang suasana komunitas sane positif."
     },
     "statuses": {
-      "title": "Story Status Management",
-      "content": "Control your story's publication status with these important options. \"Active\" means your story is being updated regularly. \"On hiatus\" indicates a temporary break. \"Cancelled\" means you've stopped writing. \"Finished\" marks your story complete. Choose the status that best reflects your current writing situation. Note: Stories automatically change to \"On hiatus\" after 6 months of no development, and to \"Cancelled\" after another 6 months of inactivity."
+      "title": "Pangelolaan Status Satua",
+      "content": "Kontrol status publikasi satua ragane antuk pilihan-pilihan penting puniki. \"Aktif\" mearti satua ragane kaanyarin ajeg. \"Mararian\" nyihnayang marérén sakéwanten. \"Kabatalang\" mearti ragane sampun ngandegang nyurat. \"Puput\" nyihnayang satua ragane sampun puput. Pilih status sane pinih becik nyihnayang kawentenan nyurat ragane mangkin. Cacatan: Satua otomatis magentos dados \"Mararian\" sasampun 6 sasih nenten wenten perkembangan, tur dados \"Kabatalang\" sasampun 6 sasih malih nenten aktif."
     },
     "getStarted": {
-      "title": "Ready to Start Writing?",
-      "content": "You now know how to manage every aspect of your story. Start by adding your first chapter, then explore the various tools available. Your story awaits creation!"
+      "title": "Sampun Siaga Ngawitin Nyurat?",
+      "content": "Mangkin ragane sampun uning sapunapi ngelola sami aspek satua ragane. Kawitin antuk nambahang bab kapertama, raris cingak makudang piranti sane wenten. Satua ragane nyantosang kakardi!"
     }
   },
   "storyEditor": {
-    "title": "Story Editor Tour",
+    "title": "Tur Editor Satua",
     "welcome": {
-      "title": "Welcome to the Story Editor!",
-      "content": "This is your writing workspace where you'll craft your stories. The editor provides powerful tools to help you write, organize, and publish your work. Let's explore the key features."
+      "title": "Rahajeng rauh ring Editor Satua!",
+      "content": "Puniki genah nyurat ragane jagi ngaryanin satua-satua. Editor puniki nyediayang piranti sane becik anggen nulungin ragane nyurat, ngatur, miwah nerbitang karya. Ngiring telitiang fitur-fitur utamanipun."
     },
     "textSize": {
-      "title": "Text Size Control",
-      "content": "Adjust the text size for comfortable reading while you write. Switch between normal and large text sizes to reduce eye strain during long writing sessions."
+      "title": "Kontrol Ageng Teks",
+      "content": "Atur ageng teks mangda becik kawacen rikala nyurat. Gentosang ageng teks normal miwah ageng mangda panon nenten lesu rikala nyurat sue."
     },
     "darkMode": {
-      "title": "Dark Mode Toggle",
-      "content": "Switch between light and dark themes. Dark mode is easier on the eyes during nighttime writing sessions and helps maintain focus."
+      "title": "Gentosang Mode Peteng",
+      "content": "Gentosang tema galang miwah peteng. Mode peteng luwih becik anggen panon rikala nyurat ring wengi tur nulungin mangda tetep fokus."
     },
     "accessibility": {
-      "title": "Accessibility Tools",
-      "content": "Access dyslexia-friendly fonts, paragraph highlighting, and other accessibility features for your comfort."
+      "title": "Piranti Aksesibilitas",
+      "content": "Anggen font sane becik anggen disleksia, sorotan paragraf, miwah fitur aksesibilitas lianan mangda ragane nyaman."
     },
     "asideToggle": {
-      "title": "Toggle Aside Panel",
-      "content": "Show or hide the aside panel. The aside contains helpful tools like your scratchpad, story notes, encyclopedia, comments, and AI assistant."
+      "title": "Edengang/Engkebang Panel Samping",
+      "content": "Edengang utawi engkebang panel samping. Panel samping madaging piranti sane mawiguna sakadi coretan, cacatan satua, ensiklopedi, koméntar, miwah asisten AI."
     },
     "fullscreen": {
-      "title": "Fullscreen Mode",
-      "content": "Enter fullscreen mode to maximize your writing space and eliminate distractions. Perfect for focused writing sessions."
+      "title": "Mode Layar Pebek",
+      "content": "Ranjing ka mode layar pebek mangda genah nyurat ageng tur nenten wenten gangguan. Becik pisan anggen nyurat sane fokus."
     },
     "saveButton": {
-      "title": "Save Your Work",
-      "content": "Save your draft automatically. Your work is saved as you type, but you can also manually save at any time."
+      "title": "Simpen Karyan Ragane",
+      "content": "Draf ragane kasimpen otomatis. Karyan ragane kasimpen rikala ngetik, nanging ragane taler prasida nyimpen manual sabilang wanti."
     },
     "publishMenu": {
-      "title": "Publishing Options",
-      "content": "Once you are done with your draft it is time to create a revision. You can create a revision for beta readers or for the public. Once you decide to publish you get control of when the chapter goes live."
+      "title": "Pilihan Nerbitang",
+      "content": "Yening draf ragane sampun puput, sampun galah ngaryanin revisi. Ragane prasida ngaryanin revisi anggen para ngwacen beta utawi anggen umum. Yening sampun mutusang nerbitang, ragane sane ngatur pidan bab punika kaedengang."
     },
     "chapterTitle": {
-      "title": "Chapter Title",
-      "content": "Click on the title to edit its name."
+      "title": "Murda Bab",
+      "content": "Klik murda anggen nyunting adannyane."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
-      "content": "Write personal notes about your chapter or just a message to the audience. This will be shown before the chapter to your readers (just like here) and is an effective way to make announcements or share thoughts about the story so far."
+      "title": "Cacatan Pangawi",
+      "content": "Surat cacatan pribadi indik bab ragane utawi wantah pesan ring para ngwacen. Puniki pacang kaedengang sadurung bab ring para ngwacen (sakadi iriki) tur dados cara sane becik anggen ngaryanin pangumuman utawi ngedum pikayun indik satua kantos mangkin."
     },
     "storyText": {
-      "title": "Main Story Text",
-      "content": "This is your main writing area where your story comes to life. Write your chapter content here with full rich text editing capabilities."
+      "title": "Teks Satua Utama",
+      "content": "Puniki genah nyurat utama ragane, genah satuan ragane urip. Surat daging bab ragane iriki antuk kemampuan nyunting teks sane jangkep."
     },
     "asidePanel": {
-      "title": "Sidebar Toolbox",
-      "content": "The aside panel contains helpful tools and information. Use the menu at the top to switch between different views like your scratchpad, encyclopedia references, comments, and AI Assistant."
+      "title": "Kotak Piranti Sidebar",
+      "content": "Panel samping madaging piranti miwah informasi sane mawiguna. Anggen menu ring duur anggen ngentosang tampilan sakadi coretan, referensi ensiklopedi, koméntar, miwah Asisten AI."
     },
     "scratchpad": {
-      "title": "Personal Scratchpad",
-      "content": "Your personal scratchpad is always available for jotting down ideas, notes, or inspiration. Keep track of thoughts that don't fit in the main story but might be useful later."
+      "title": "Coretan Pribadi",
+      "content": "Coretan pribadi ragane setata wenten anggen nyatet ide, cacatan, utawi inspirasi. Catet pikayun sane nenten cocok ring satua utama nanging prasida mawiguna benjangan."
     },
     "asideNotes": {
-      "title": "Story Notes",
-      "content": "Access your story's overall notes and planning materials. Keep track of plot outlines, character arcs, world-building details, and other organizational information."
+      "title": "Cacatan Satua",
+      "content": "Bukak cacatan umum miwah bahan rencana satuan ragane. Catet rerangka plot, pakembangan tokoh, rincian ngwangun jagat, miwah informasi organisasi lianan."
     },
     "encyclopedia": {
-      "title": "Encyclopedia Access",
-      "content": "Quick access to your universe's encyclopedia. Reference character details, locations, lore, and other world-building elements while you write. Other buttons here will allow you to search and add new entries."
+      "title": "Akses Ensiklopedi",
+      "content": "Akses gelis ka ensiklopedi jagat ragane. Cingakin rincian tokoh, genah, legenda, miwah unsur ngwangun jagat lianan rikala nyurat. Tombol lianan iriki prasida anggen ngrereh tur nambahang entri anyar."
     },
     "comments": {
-      "title": "Chapter Comments",
-      "content": "View and respond to comments on this chapter from beta readers, collaborators, and other readers. Engage with your audience and get valuable feedback."
+      "title": "Koméntar Bab",
+      "content": "Cingakin tur sautin koméntar ring bab puniki saking para ngwacen beta, kolaborator, miwah para ngwacen lianan. Masawitra sareng para ngwacen ragane tur polih masukan sane mautama."
     },
     "todo": {
-      "title": "Todos & Task",
-      "content": "Before you publish there are important things to check on. A pre-publish To Do list and other smaller interesting things to check on hide here."
+      "title": "Pakaryan & Tugas",
+      "content": "Sadurung nerbitang wenten pikobet penting sane patut kacingakin. Daftar pakaryan sadurung nerbitang miwah pikobet alit lianan sane patut kacingakin wenten iriki."
     },
     "ai": {
-      "title": "AI Assistant",
-      "content": "Ask the assistant about your story, universe and encyclopedia. It can check consistency, proofread a passage or look something up. It answers questions about your writing and does not write for you. It runs on your own API key, which you add in your settings."
+      "title": "Asisten AI",
+      "content": "Takenang ring asisten indik satua, jagat, miwah ensiklopedi ragane. Asisten prasida mriksa konsistensi, mriksa ejaan pahan teks, utawi ngrereh napi-napi. Asisten nyawis pitaken indik suratan ragane tur nenten nyurat ngentosin ragane. Asisten mamargi nganggen kunci API ragane pedidi, sane katambahang ring setelan."
     },
     "getStarted": {
-      "title": "Ready to Start Writing?",
-      "content": "You now know how to use all the powerful features of the story editor. Start writing your chapter, explore the tools as you need them. If you ever need help check out our help, The Way of the Author or reach out to us. Now let's write some stories!"
+      "title": "Sampun Sayaga Ngawitin Nyurat?",
+      "content": "Mangkin ragane sampun uning nganggen sami fitur editor satua. Kawitin nyurat bab ragane, telitiang piranti-pirantine yening kabuatang. Yening nyantenang pitulung, cingakin pitulung iraga, Margi Sang Panyurat, utawi hubungin iraga. Mangkin ngiring nyurat satua!"
     }
   },
   "storyTranslator": {
-    "title": "Story Translator Tour",
+    "title": "Tur Penerjemah Satua",
     "welcome": {
-      "title": "Welcome to the Story Translator!",
-      "content": "Let’s take a quick look around. Use this workspace to translate the original text while keeping reference material at your fingertips."
+      "title": "Rahajeng rauh ring Penerjemah Satua!",
+      "content": "Ngiring cingakin sakadi gelis. Anggen genah makarya puniki anggen nerjemahang teks asli sinambi bahan referensi tetep tampek."
     },
     "originalColumn": {
-      "title": "Original Text on the Left",
-      "content": "The left side shows the original chapter and author notes. Keep it open as your reference while you work."
+      "title": "Teks Asli ring Kiwa",
+      "content": "Sisi kiwa ngedengang bab asli miwah cacatan pangawi. Bukak dados referensi rikala ragane makarya."
     },
     "translationColumn": {
-      "title": "Translate on the Right",
-      "content": "Write your translation on the right. Everything you save here becomes the version that readers of this language will see."
+      "title": "Terjemahang ring Tengen",
+      "content": "Surat terjemahan ragane ring sisi tengen. Sami sane kasimpen iriki dados versi sane pacang kacingakin olih para ngwacen basa puniki."
     },
     "encyclopedia": {
-      "title": "Universe Encyclopedia Access",
-      "content": "Need lore or terminology? In our sidebar you can find access to the universe encyclopedia to get a better understanding of the universe."
+      "title": "Akses Ensiklopedi Jagat",
+      "content": "Nyantenang legenda utawi istilah? Ring sidebar iraga ragane prasida mukak ensiklopedi jagat mangda luwih ngresepang jagat punika."
     }
   },
   "encyclopedia": {
-    "title": "Welcome to the Encyclopedia",
+    "title": "Rahajeng rauh ring Ensiklopedi",
     "welcome": {
-      "title": "Your Universe Encyclopedia",
-      "content": "Welcome to your encyclopedia! This is where you organize all the knowledge about your universe and share them with your fans."
+      "title": "Ensiklopedi Jagat Ragane",
+      "content": "Rahajeng rauh ring ensiklopedi ragane! Iriki ragane ngatur sami pangweruh indik jagat ragane tur ngedumang ring para penggemar ragane."
     },
     "tabs": {
-      "title": "Organize Your Content",
-      "content": "Switch between \"Categories\" and \"Groups\" views. Categories show entries organized by type (Characters, Locations, etc.), while Groups let you view entries by their custom field groupings that is set by parent entries and so on."
+      "title": "Atur Daging Ragane",
+      "content": "Gentosang tampilan \"Kategori\" miwah \"Grup\". Kategori ngedengang entri sane kaatur manut soroh (Tokoh, Genah, msl.), sakewanten Grup ngicen ragane nyingakin entri manut klompok kolom kustom sane kasetel olih entri induk miwah sane lianan."
     },
     "categories": {
-      "title": "Your Categories",
-      "content": "Here are your encyclopedia categories. Each category has its own template for organizing information. Click on any category to expand it and see the entries within."
+      "title": "Kategori Ragane",
+      "content": "Puniki kategori ensiklopedi ragane. Sabilang kategori madue cetakan pedidi anggen ngatur informasi. Klik kategori napi ja anggen mukak tur nyingakin entri ring sajeronipun."
     },
     "search": {
-      "title": "Find What You Need",
-      "content": "Use the search to quickly find any entry in your encyclopedia. Search by name, content, or tags to locate information instantly."
+      "title": "Rereh Sane Kabuatang",
+      "content": "Anggen pangrerehan anggen gelis nemuang entri napi ja ring ensiklopedi ragane. Rereh manut adan, daging, utawi tag anggen nemuang informasi sagelis-gelisne."
     },
     "add": {
-      "title": "Create New Entries",
-      "content": "Add new entries to your encyclopedia. Each category has its own form template to get you started, but you can adjust them as you wish."
+      "title": "Karyanin Entri Anyar",
+      "content": "Tambahang entri anyar ka ensiklopedi ragane. Sabilang kategori madue cetakan formulir pedidi anggen ngawitin, nanging ragane prasida ngobah manut kayun."
     },
     "settings": {
-      "title": "Customize Your Encyclopedia",
-      "content": "Make sure to check your encyclopedia settings to select which categories you want to use, set welcome message and set other encyclopedia details."
+      "title": "Atur Ensiklopedi Ragane",
+      "content": "Sampunang engsap mriksa setelan ensiklopedi ragane anggen milih kategori sane jagi kaanggen, nyetel pesan pangrauh, miwah nyetel rincian ensiklopedi lianan."
     },
     "finish": {
-      "title": "Ready to Create!",
-      "content": "Now you know the basics! Return to your workshop to continue building your universe, or start adding entries to your encyclopedia. Happy writing!"
+      "title": "Sayaga Ngaryanin!",
+      "content": "Mangkin ragane sampun uning dasarnyane! Mawali ka workshop ragane anggen nglanturang ngwangun jagat ragane, utawi kawitin nambahang entri ka ensiklopedi ragane. Rahajeng nyurat!"
     }
   },
   "betaReader": {
-    "title": "Beta Reader Guide",
+    "title": "Pituduh Pangwacen Beta",
     "welcome": {
-      "title": "Welcome to Beta Reading!",
-      "content": "As a beta reader, you play a crucial role in helping authors improve their stories. Your feedback helps catch issues, improve clarity, and make stories more enjoyable for readers. This guide will show you how to navigate the beta reading interface and provide effective feedback."
+      "title": "Rahajeng rauh ring Ngwacen Beta!",
+      "content": "Pinaka pangwacen beta, ragane madue peran penting nulungin para pangawi ngabecikang satuan ipun. Masukan ragane nulungin nemuang pikobet, ngawi luwih jelas, tur ngawi satua luwih ngulangunin anggen para ngwacen. Pituduh puniki pacang ngedengang sapunapi nganggen antarmuka ngwacen beta tur ngicen masukan sane efektif."
     },
     "comments": {
-      "title": "Your Primary Communication Tool",
-      "content": "This is where you leave comments for the author! Click here to open the comments panel. You can add general chapter feedback, highlight specific passages, ask questions, or suggest improvements. Your comments are the main way you communicate with the author."
+      "title": "Piranti Komunikasi Utama Ragane",
+      "content": "Iriki ragane ngicen koméntar anggen pangawi! Klik iriki anggen mukak panel koméntar. Ragane prasida nambahang masukan umum indik bab, nyorot pahan tartamtu, nakenang, utawi ngusulang pabecikan. Koméntar ragane wantah cara utama masawitra sareng pangawi."
     },
     "commentsInterface": {
-      "title": "Commenting Interface",
-      "content": "In the comments panel, you can see existing feedback from other beta readers and add your own. Use the comment box at the bottom to share your thoughts. Be specific about what works well and what could be improved - constructive feedback is most helpful!"
+      "title": "Antarmuka Koméntar",
+      "content": "Ring panel komentar, ragané prasida nyingakin masukan saking pamaca beta lianan miwah nambahang masukan ragané. Anggén kotak komentar ring beten anggén ngedum pikayun ragané. Jelasang napi sané becik miwah napi sané prasida kaluwihang - masukan sané ngwangun pinih mawiguna!"
     },
     "passage": {
       "title": "Komentarin paragraf",
       "content": "Pilih paragraf ring teks tur klik gelembung omongan sané medal mangda ngutip ring komentar ragané. Ring komentar, klik paragraf sané kakutip mangda ka tongosnyané ring teks."
     },
     "readingTools": {
-      "title": "Reading Tools",
-      "content": "Use these tools to customize your reading experience. You can adjust text size, toggle dark mode, and enable accessibility features like Open Dyslexic font or paragraph highlighting to make reading more comfortable."
+      "title": "Piranti Ngwacén",
+      "content": "Anggén piranti puniki anggén nyocokang pangalaman ngwacén ragané. Ragané prasida ngobah ageng aksara, nguripang mode peteng, miwah nguripang fitur aksesibilitas minakadi font Open Dyslexic utawi nyorot paragraf mangda ngwacén sayan becik."
     },
     "getStarted": {
-      "title": "Ready to Provide Feedback?",
-      "content": "Now you know how to navigate the beta reading interface and use the comments feature to communicate with authors. Start by reading the chapter, then open the sidebar and share your thoughtful feedback. Your input helps authors create better stories!"
+      "title": "Sampun Sayaga Ngicénin Masukan?",
+      "content": "Mangkin ragané sampun uning sapunapi nganggén antarmuka ngwacén beta miwah fitur komentar anggén mabebaosan sareng pangawi. Mulai antuk ngwacén bab, raris buka bilah sisi miwah dum masukan ragané sané kapikayunin. Masukan ragané nulungin pangawi ngardi satua sané becikan!"
     }
   }
 }

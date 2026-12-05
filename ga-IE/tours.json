@@ -1,420 +1,420 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
-    "skip": "Skip Tour",
-    "close": "Close Tour",
-    "end": "End Tour",
-    "progress": "Step {current, number} of {total, number}",
-    "keyboardHint": "Use arrow keys to navigate, ESC to close",
-    "start": "Start Tour"
+    "next": "Ar aghaidh",
+    "previous": "Roimhe seo",
+    "skip": "Scipeáil an turas",
+    "close": "Dún an turas",
+    "end": "Críochnaigh an turas",
+    "progress": "Céim {current, number} as {total, number}",
+    "keyboardHint": "Úsáid na saigheadeochracha le bogadh, ESC le dúnadh",
+    "start": "Tosaigh an turas"
   },
   "dashboard": {
-    "title": "Welcome to Your Dashboard",
+    "title": "Fáilte chuig do Phainéal na nIonstraimí",
     "welcome": {
-      "title": "Welcome to Literary Universe",
-      "content": "Let's take a quick tour of your dashboard to help you get started with your writing journey."
+      "title": "Fáilte go Literary Universe",
+      "content": "Déanaimis turas gearr ar do phainéal le cabhrú leat tús a chur le d’aistear scríbhneoireachta."
     },
     "topMenu": {
-      "title": "Main Navigation",
-      "content": "This is your main navigation menu. Let's go through each item."
+      "title": "Príomh-nascleanúint",
+      "content": "Seo é do phríomh-roghchlár nascleanúna. Féachaimis ar gach mír."
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
-        "content": "Your personal homepage with activity updates, and access to your workshop, library, and social features."
+        "title": "Painéal na nIonstraimí",
+        "content": "Do leathanach baile pearsanta le nuashonruithe gníomhaíochta, agus rochtain ar do cheardlann, do leabharlann agus na gnéithe sóisialta."
       },
       "discovery": {
         "title": "Fionnachtain",
-        "content": "Explore stories and universes created by other users. Read behind the scenes and in-depth blog posts from the authors. Find your next favorite read!"
+        "content": "Taiscéal scéalta agus cruinní a chruthaigh úsáideoirí eile. Léigh postálacha blag ó na húdair faoin méid a tharla taobh thiar den stáitse. Aimsigh an chéad scéal eile is fearr leat!"
       },
       "social": {
-        "title": "Social",
-        "content": "Shared joy is 10x the joy! Find groups of like minded people, join our Discord and discover who else is on Literary Universe!"
+        "title": "Sóisialta",
+        "content": "Is deich n-uaire níos mó an t-áthas nuair a roinntear é! Aimsigh grúpaí daoine ar aon intinn leat, téigh isteach inár Discord agus faigh amach cé eile atá ar Literary Universe!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
-        "content": "Scratchpad is your personal notebook that is always available for you to jot down ideas, notes, and thoughts."
+        "title": "Clár scriosta",
+        "content": "Is é an Clár scriosta do leabhar nótaí pearsanta, ar fáil i gcónaí chun smaointe agus nótaí a bhreacadh síos."
       },
       "notifications": {
-        "title": "Notifications",
-        "content": "Stay updated with comments, follows, and other community interactions."
+        "title": "Fógraí",
+        "content": "Fan ar an eolas faoi nótaí tráchta, leantóirí nua agus idirghníomhaíochtaí eile sa phobal."
       },
       "messages": {
-        "title": "Messages",
-        "content": "Communicate with other writers, beta readers, and collaborate on projects."
+        "title": "Teachtaireachtaí",
+        "content": "Déan cumarsáid le scríbhneoirí eile agus le béite-léitheoirí, agus comhoibrigh ar thionscadail."
       },
       "profile": {
-        "title": "Profile",
-        "content": "Manage your personal information, preferences, and account settings."
+        "title": "Próifíl",
+        "content": "Bainistigh d’fhaisnéis phearsanta, do roghanna agus socruithe do chuntais."
       },
       "workshop": {
         "title": "Ceardlann",
-        "content": "Your creative space for writing, editing, and managing your stories and universes."
+        "content": "Do spás cruthaitheach chun do scéalta agus do chruinní a scríobh, a chur in eagar agus a bhainistiú."
       },
       "library": {
-        "title": "Your Library",
-        "content": "Access all your saved stories, reading lists, and downloaded content in one place."
+        "title": "Do Leabharlann",
+        "content": "Faigh rochtain ar do scéalta sábháilte, do liostaí léitheoireachta agus d’ábhar íoslódáilte in aon áit amháin."
       }
     },
     "leftMenu": {
-      "title": "Quick Access Menu",
-      "content": "This sidebar provides quick access to important features and tools."
+      "title": "Roghchlár mear-rochtana",
+      "content": "Tugann an barra taoibh seo rochtain thapa ar ghnéithe agus ar uirlisí tábhachtacha."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
-      "content": "As a writer, your Workshop is where the magic happens! Start a new story, continue writing an existing one, or build out your universe. Your readers are waiting!"
+      "title": "Réidh le cruthú?",
+      "content": "Mar scríbhneoir, is sa Cheardlann a tharlaíonn an draíocht! Tosaigh scéal nua, lean ar aghaidh le scéal atá ann cheana, nó forbair do chruinne. Tá do léitheoirí ag fanacht!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
-      "content": "As a reader, Discovery is your gateway to amazing stories! Explore new genres, follow your favorite authors, and build your reading lists. Happy reading!"
+      "title": "Réidh le taiscéaladh?",
+      "content": "Mar léitheoir, is é Fionnachtain do gheata chuig scéalta iontacha! Taiscéal seánraí nua, lean na húdair is fearr leat agus cruthaigh do liostaí léitheoireachta. Léitheoireacht shona!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
-    "takeTour": "New here? Take a quick tour of your dashboard!"
+    "writerActionButton": "Téigh chuig an gCeardlann",
+    "readerActionButton": "Téigh chuig Fionnachtain",
+    "takeTour": "Nua anseo? Déan turas gearr ar do phainéal!"
   },
   "workshop": {
-    "title": "Welcome to Your Workshop",
+    "title": "Fáilte chuig do Cheardlann",
     "welcome": {
-      "title": "Welcome to Literary Universe Workshop",
-      "content": "Your Workshop is the heart of your creative journey on Literary Universe. Here you can create, manage, and collaborate on your stories and universes."
+      "title": "Fáilte chuig Ceardlann Literary Universe",
+      "content": "Is í do Cheardlann croí d’aistear cruthaitheach ar Literary Universe. Anseo is féidir leat do scéalta agus do chruinní a chruthú, a bhainistiú agus comhoibriú orthu."
     },
     "theWay": {
       "title": "Bealach an Údair",
-      "content": "Track your progress as a writer with The Way of the Author. This gamified system helps you level up by completing writing milestones and engaging with the community. Click here to learn more about how it works."
+      "content": "Lean do dhul chun cinn mar scríbhneoir le Bealach an Údair. Cabhraíonn an córas cluichithe seo leat ardú leibhéil trí chlocha míle scríbhneoireachta a bhaint amach agus páirt a ghlacadh sa phobal. Cliceáil anseo chun tuilleadh a fhoghlaim faoin gcaoi a n-oibríonn sé."
     },
     "startCreating": {
-      "title": "Start Something New",
-      "content": "Start creating asks what you want to make: a universe for stories that share a world, a story that stands on its own, fan fiction, or a comic. It walks you through the first decisions and leaves you with a draft. Nothing is published until you publish it."
+      "title": "Tosaigh rud éigin nua",
+      "content": "Fiafraíonn “Tosaigh ag cruthú” cad ba mhaith leat a dhéanamh: cruinne do scéalta a roinneann an domhan céanna, scéal atá ina sheasamh leis féin, fanfic nó greannán. Treoraíonn sé thú trí na chéad chinntí agus fágann sé dréacht agat. Ní fhoilsítear faic go bhfoilsíonn tusa é."
     },
     "projects": {
-      "title": "All Your Projects",
-      "content": "Every universe, story, comic and audiobook you own or work on is listed here. The buttons on the right switch between covers and a compact list. Invitations to collaborate, translate or beta read show up above the list as requests you can accept or decline."
+      "title": "Do thionscadail go léir",
+      "content": "Tá liosta anseo de gach cruinne, scéal, greannán agus closleabhar atá agat nó a bhfuil tú ag obair air. Athraíonn na cnaipí ar dheis idir clúdaigh agus liosta dlúth. Taispeántar cuirí chun comhoibriú, aistriú nó béite-léamh os cionn an liosta mar iarratais is féidir leat glacadh leo nó a dhiúltú."
     },
     "filters": {
-      "title": "Find the Project You Need",
-      "content": "Access narrows the list to projects you own, projects you are on the team for, translations, or stories you review as a beta reader. Format and Status narrow it further, and Sort puts the most recently updated project first."
+      "title": "Aimsigh an tionscadal atá uait",
+      "content": "Laghdaíonn Rochtain an liosta go tionscadail atá agat, tionscadail a bhfuil tú ar an bhfoireann acu, aistriúcháin, nó scéalta a dhéanann tú athbhreithniú orthu mar bhéite-léitheoir. Laghdaíonn Formáid agus Stádas tuilleadh é, agus cuireann Sórtáil an tionscadal is déanaí a nuashonraíodh ar dtús."
     },
     "theWayFinish": {
-      "title": "Continue Your Journey",
-      "content": "Remember to check back here to see your progress on The Way of the Author. Keep writing, collaborating, and engaging with the community to level up! Now, let's start writing!"
+      "title": "Lean ar aghaidh le d’aistear",
+      "content": "Ná déan dearmad filleadh anseo le do dhul chun cinn ar Bhealach an Údair a fheiceáil. Lean ort ag scríobh, ag comhoibriú agus ag glacadh páirte sa phobal chun ardú leibhéil! Anois, tosaímis ag scríobh!"
     }
   },
   "library": {
-    "title": "Your Personal Library",
+    "title": "Do Leabharlann Phearsanta",
     "continueReading": {
-      "title": "Continue Reading",
-      "content": "Welcome to your personal library! Here you can see the stories and universes you've added to track your reading progress. The Continue Reading section shows your most recently accessed content so you can easily pick up where you left off."
+      "title": "Lean ar aghaidh ag léamh",
+      "content": "Fáilte chuig do leabharlann phearsanta! Anseo feicfidh tú na scéalta agus na cruinní a chuir tú leis chun do dhul chun cinn léitheoireachta a rianú. Taispeánann an chuid “Lean ar aghaidh ag léamh” an t-ábhar is déanaí a d’oscail tú, ionas gur féidir leat leanúint ar aghaidh go héasca ón áit ar stop tú."
     },
     "all": {
-      "title": "Your Complete Library",
-      "content": "This tab shows everything in your library. The tabs beside it narrow it down to stories, purchases, audiobooks, manga and comics, or universes. Add a story or universe to your library to get updates and keep your place."
+      "title": "Do Leabharlann Iomlán",
+      "content": "Taispeánann an cluaisín seo gach rud i do leabharlann. Cúngaíonn na cluaisíní in aice leis é go scéalta, ceannacháin, closleabhair, manga agus greannáin, nó cruinní. Cuir scéal nó cruinne le do leabharlann chun nuashonruithe a fháil agus d’áit a choinneáil."
     },
     "stories": {
-      "title": "Your Stories",
-      "content": "All the stories you've added to your library are organized here. Keep track of your reading progress, get notified about new chapters, and never lose your place in your favorite tales."
+      "title": "Do Scéalta",
+      "content": "Eagraítear anseo na scéalta go léir a chuir tú le do leabharlann. Rianaigh do dhul chun cinn léitheoireachta, faigh fógraí faoi chaibidlí nua agus ná caill d’áit riamh sna scéalta is fearr leat."
     },
     "universes": {
-      "title": "Your Universes",
-      "content": "Universes you've added to your library appear here. Stay updated on new stories within these universes, explore their encyclopedias, and engage with the community features."
+      "title": "Do Chruinní",
+      "content": "Taispeántar anseo na cruinní a chuir tú le do leabharlann. Fan ar an eolas faoi scéalta nua sna cruinní seo, taiscéal a gciclipéidí agus glac páirt i ngnéithe an phobail."
     },
     "readingLists": {
-      "title": "Reading Lists",
-      "content": "Create and manage your personal reading lists here. Organize stories by themes, series, or any criteria that makes sense to you. Share your lists with others or keep them private."
+      "title": "Liostaí léitheoireachta",
+      "content": "Cruthaigh agus bainistigh do liostaí léitheoireachta pearsanta anseo. Eagraigh scéalta de réir téamaí, sraitheanna nó aon chritéar a oireann duit. Roinn do liostaí le daoine eile nó coinnigh príobháideach iad."
     },
     "personalNotes": {
-      "title": "Personal Notes",
-      "content": "With a platform subscription, you can add personal notes to any story, universe, or encyclopedia entry. Keep track of your thoughts, theories, and insights as you read and explore Literary Universe."
+      "title": "Nótaí pearsanta",
+      "content": "Le síntiús ardáin, is féidir leat nótaí pearsanta a chur le haon scéal, cruinne nó iontráil chiclipéide. Coinnigh súil ar do smaointe, do theoiricí agus do léargais agus tú ag léamh agus ag taiscéaladh Literary Universe."
     },
     "getStarted": {
-      "title": "Ready to Build Your Library?",
-      "content": "Start adding stories and universes to your library from Discovery. Track your reading progress, create reading lists, and enhance your experience with personal notes. Your literary journey awaits!"
+      "title": "Réidh le do leabharlann a thógáil?",
+      "content": "Tosaigh ag cur scéalta agus cruinní le do leabharlann ó Fionnachtain. Rianaigh do dhul chun cinn léitheoireachta, cruthaigh liostaí léitheoireachta agus feabhsaigh d’eispéireas le nótaí pearsanta. Tá d’aistear liteartha ag fanacht leat!"
     }
   },
   "universe": {
-    "title": "Universe Workshop",
+    "title": "Ceardlann na Cruinne",
     "welcome": {
-      "title": "Welcome to Your Universe Workshop!",
-      "content": "Congratulations on creating your first universe! This is your command center for building and managing your literary world. Let's explore all the powerful tools available to bring your universe to life."
+      "title": "Fáilte chuig Ceardlann do Chruinne!",
+      "content": "Comhghairdeas as do chéad chruinne a chruthú! Seo é d’ionad ceannais chun do dhomhan liteartha a thógáil agus a bhainistiú. Déanaimis iniúchadh ar na huirlisí cumhachtacha go léir a thabharfaidh beatha do do chruinne."
     },
     "stories": {
-      "title": "Manage Your Stories",
-      "content": "This is where you manage all the stories within your universe. Create new stories, edit existing ones, and organize your narrative across multiple interconnected tales. Each story can benefit from the shared universe encyclopedia and community features."
+      "title": "Bainistigh do scéalta",
+      "content": "Is anseo a bhainistíonn tú na scéalta go léir i do chruinne. Cruthaigh scéalta nua, cuir na scéalta atá ann in eagar, agus eagraigh do insint thar roinnt scéalta atá nasctha le chéile. Is féidir le gach scéal leas a bhaint as ciclipéid chomhroinnte na cruinne agus as gnéithe an phobail."
     },
     "encyclopedia": {
-      "title": "Build Your Encyclopedia",
-      "content": "Create and manage your universe's encyclopedia - the knowledge base that brings your world to life. Add characters, locations, lore, and other details that readers can explore. A rich encyclopedia makes your universe more immersive and helps readers understand the context of your stories."
+      "title": "Tóg do chiclipéid",
+      "content": "Cruthaigh agus bainistigh ciclipéid do chruinne – an bunachar eolais a thugann beatha do do dhomhan. Cuir carachtair, áiteanna, seanchas agus sonraí eile leis ar féidir le léitheoirí iad a thaiscéaladh. Le ciclipéid shaibhir, bíonn do chruinne níos tumthaí agus tuigeann léitheoirí comhthéacs do scéalta níos fearr."
     },
     "page": {
-      "title": "Your Universe Page",
-      "content": "This is your universe's public page where visitors can learn about your world, read your stories, explore the encyclopedia, and engage with your community. Customize this page to showcase your universe and attract new readers."
+      "title": "Leathanach do Chruinne",
+      "content": "Seo é leathanach poiblí do chruinne, áit ar féidir le cuairteoirí foghlaim faoi do dhomhan, do scéalta a léamh, an chiclipéid a thaiscéaladh agus páirt a ghlacadh i do phobal. Saincheap an leathanach seo chun do chruinne a thaispeáint agus léitheoirí nua a mhealladh."
     },
     "translations": {
-      "title": "Manage Translations",
-      "content": "Coordinate translations of your universe content into other languages. Manage translators, track progress, and ensure your stories reach a global audience. Translations help you connect with readers worldwide."
+      "title": "Bainistigh aistriúcháin",
+      "content": "Comhordaigh aistriúcháin ar ábhar do chruinne go teangacha eile. Bainistigh aistritheoirí, rianaigh an dul chun cinn agus cinntigh go sroicheann do scéalta lucht féachana domhanda. Cabhraíonn aistriúcháin leat ceangal le léitheoirí ar fud an domhain."
     },
     "fanManager": {
-      "title": "Fan Manager",
-      "content": "Manage fan interactions and creations inspired by your universe. Track fan fiction, art, and other community content. Engage with your fans and build a thriving community around your world."
+      "title": "Bainisteoir lucht leanúna",
+      "content": "Bainistigh idirghníomhaíochtaí agus saothair an lucht leanúna atá spreagtha ag do chruinne. Rianaigh fanfic, ealaín agus ábhar eile ón bpobal. Bí i dteagmháil le do lucht leanúna agus tóg pobal bríomhar timpeall ar do dhomhan."
     },
     "statistics": {
-      "title": "Track Your Success",
-      "content": "Monitor your universe's performance with detailed analytics. See reader engagement, popular stories, encyclopedia views, and other metrics that help you understand what resonates with your audience."
+      "title": "Rianaigh do rath",
+      "content": "Coinnigh súil ar fheidhmíocht do chruinne le hanailísíocht mhionsonraithe. Féach rannpháirtíocht léitheoirí, scéalta móréilimh, amhairc ar an gciclipéid agus méadrachtaí eile a chabhraíonn leat a thuiscint cad a thaitníonn le do lucht léitheoireachta."
     },
     "forum": {
-      "title": "Internal Planning Forum",
-      "content": "Your universe's internal forum for planning and coordination with collaborators and translators. Discuss story arcs, world-building details, and coordinate your creative efforts. This private space helps your team work together effectively."
+      "title": "Fóram pleanála inmheánach",
+      "content": "Fóram inmheánach do chruinne le haghaidh pleanála agus comhordaithe le comhoibrithe agus aistritheoirí. Pléigh stuanna scéil agus sonraí tógála domhain, agus comhordaigh bhur n-iarrachtaí cruthaitheacha. Cabhraíonn an spás príobháideach seo le d’fhoireann oibriú le chéile go héifeachtach."
     },
     "collaborators": {
-      "title": "Manage Collaborators",
-      "content": "Invite writers, artists, and other creators to collaborate on your universe. Assign roles and permissions, manage access levels, and build a team to help develop your world together."
+      "title": "Bainistigh comhoibrithe",
+      "content": "Tabhair cuireadh do scríbhneoirí, d’ealaíontóirí agus do chruthaitheoirí eile comhoibriú ar do chruinne. Sann róil agus ceadanna, bainistigh leibhéil rochtana agus tóg foireann a chabhróidh leat do dhomhan a fhorbairt le chéile."
     },
     "monetization": {
-      "title": "Revenue Settings",
-      "content": "Configure how you monetize your universe and its content. Set up premium access, manage subscriptions, and establish revenue sharing with collaborators. Turn your creative work into a sustainable income stream."
+      "title": "Socruithe ioncaim",
+      "content": "Socraigh conas a thuilleann tú airgead as do chruinne agus a hábhar. Socraigh rochtain phréimhe, bainistigh síntiúis agus socraigh roinnt ioncaim le comhoibrithe. Déan foinse ioncaim inbhuanaithe de do shaothar cruthaitheach."
     },
     "resolutionCenter": {
-      "title": "Resolution Center",
-      "content": "Handle disputes, content violations, and other issues that may arise in your universe. This centralized system helps maintain a positive community and resolve conflicts efficiently."
+      "title": "Ionad réitigh",
+      "content": "Láimhseáil díospóidí, sáruithe ar ábhar agus fadhbanna eile a d’fhéadfadh teacht chun cinn i do chruinne. Cabhraíonn an córas lárnach seo le pobal dearfach a choinneáil agus coinbhleachtaí a réiteach go héifeachtach."
     },
     "settings": {
-      "title": "Universe Settings",
-      "content": "Configure your universe's core settings including privacy, access controls, categories, and other fundamental options. These settings determine how your universe operates and who can interact with it."
+      "title": "Socruithe na cruinne",
+      "content": "Socraigh bunsocruithe do chruinne, lena n-áirítear príobháideacht, rialuithe rochtana, catagóirí agus roghanna bunúsacha eile. Socraíonn na socruithe seo conas a oibríonn do chruinne agus cé atá in ann idirghníomhú léi."
     },
     "forumSettings": {
-      "title": "Forum Configuration",
-      "content": "Fine-tune your universe forum settings. Create categories, set moderation rules, configure permissions, and customize the discussion spaces to best serve your community needs."
+      "title": "Cumraíocht an fhóraim",
+      "content": "Mionchoigeartaigh socruithe fhóram do chruinne. Cruthaigh catagóirí, socraigh rialacha modhnóireachta, cumraigh ceadanna agus saincheap na spásanna plé chun freastal ar riachtanais do phobail."
     },
     "getStarted": {
-      "title": "Ready to Build Your Universe?",
-      "content": "You now have all the tools you need to create a rich, engaging universe. Start by adding some stories, building out your encyclopedia, and inviting collaborators. Your literary world awaits creation!"
+      "title": "Réidh le do chruinne a thógáil?",
+      "content": "Tá na huirlisí go léir agat anois chun cruinne shaibhir, tharraingteach a chruthú. Tosaigh trí roinnt scéalta a chur leis, do chiclipéid a fhorbairt agus cuireadh a thabhairt do chomhoibrithe. Tá do dhomhan liteartha ag fanacht le bheith cruthaithe!"
     }
   },
   "story": {
-    "title": "Story Dashboard",
+    "title": "Painéal an scéil",
     "welcome": {
-      "title": "Welcome to Your Story Dashboard!",
-      "content": "This is your story's command center where you manage all aspects of your narrative. Here you can write chapters, organize your story structure, collaborate with others, and track your progress. Let's explore the key features."
+      "title": "Fáilte chuig painéal do scéil!",
+      "content": "Seo é ionad ceannais do scéil, áit a mbainistíonn tú gach gné de do insint. Anseo is féidir leat caibidlí a scríobh, struchtúr do scéil a eagrú, comhoibriú le daoine eile agus do dhul chun cinn a rianú. Déanaimis iniúchadh ar na príomhghnéithe."
     },
     "addChapter": {
-      "title": "Adding New Chapters",
-      "content": "This is where you add new chapters to your story. Click the \"New chapter\" button to create a new chapter. Your story will automatically organize chapters in the correct order. You can also add chapters from the bottom of the chapter list."
+      "title": "Caibidlí nua a chur leis",
+      "content": "Is anseo a chuireann tú caibidlí nua le do scéal. Cliceáil an cnaipe \"Caibidil nua\" chun caibidil nua a chruthú. Eagróidh do scéal na caibidlí san ord ceart go huathoibríoch. Is féidir leat caibidlí a chur leis ó bhun liosta na gcaibidlí freisin."
     },
     "statistics": {
-      "title": "Track Your Progress",
-      "content": "Monitor your writing progress and audience engagement with detailed statistics. See how many readers you have, track chapter views, and analyze your story's performance over time."
+      "title": "Rianaigh do dhul chun cinn",
+      "content": "Coinnigh súil ar do dhul chun cinn scríbhneoireachta agus ar rannpháirtíocht an lucht léitheoireachta le staitisticí mionsonraithe. Féach cé mhéad léitheoir atá agat, rianaigh amhairc ar chaibidlí agus déan anailís ar fheidhmíocht do scéil le himeacht ama."
     },
     "collaborators": {
-      "title": "Manage Collaborators",
-      "content": "Invite other writers to collaborate on your story. Assign different roles and permissions, coordinate writing efforts, and manage your creative team. Perfect for group writing projects."
+      "title": "Bainistigh comhoibrithe",
+      "content": "Tabhair cuireadh do scríbhneoirí eile comhoibriú ar do scéal. Sann róil agus ceadanna éagsúla, comhordaigh an obair scríbhneoireachta agus bainistigh d’fhoireann chruthaitheach. Foirfe do thionscadail scríbhneoireachta ghrúpa."
     },
     "translations": {
-      "title": "Translation Management",
-      "content": "Coordinate translations of your story into other languages. Manage translators, track translation progress, and make your story accessible to a global audience."
+      "title": "Bainistíocht aistriúcháin",
+      "content": "Comhordaigh aistriúcháin ar do scéal go teangacha eile. Bainistigh aistritheoirí, rianaigh dul chun cinn an aistriúcháin agus cuir do scéal ar fáil do lucht léitheoireachta domhanda."
     },
     "monetization": {
-      "title": "Revenue Settings",
-      "content": "Configure how you monetize your story. Set up premium chapters, manage subscription options, and establish revenue sharing with collaborators. Turn your writing into income."
+      "title": "Socruithe ioncaim",
+      "content": "Socraigh conas a thuilleann tú airgead as do scéal. Socraigh caibidlí préimhe, bainistigh roghanna síntiúis agus socraigh roinnt ioncaim le comhoibrithe. Déan ioncam de do scríbhneoireacht."
     },
     "settings": {
-      "title": "Story Settings",
-      "content": "Configure your story's core settings including privacy, publication options, categories, and other fundamental preferences. These settings determine how your story appears and functions."
+      "title": "Socruithe an scéil",
+      "content": "Socraigh bunsocruithe do scéil, lena n-áirítear príobháideacht, roghanna foilsithe, catagóirí agus roghanna bunúsacha eile. Socraíonn na socruithe seo conas a fheictear do scéal agus conas a oibríonn sé."
     },
     "notes": {
-      "title": "Overview Notes",
-      "content": "Keep track of your story's overall structure, plot points, character arcs, and important notes. This is your personal planning space for organizing your narrative."
+      "title": "Nótaí forbhreathnaithe",
+      "content": "Coinnigh súil ar struchtúr iomlán do scéil, ar phointí plota, ar stuanna carachtar agus ar nótaí tábhachtacha. Seo é do spás pleanála pearsanta chun do insint a eagrú."
     },
     "challenges": {
-      "title": "Personal Writing Challenges",
-      "content": "Set personal writing goals and track your progress with challenges. Create daily or weekly word count targets, set deadlines for chapters, and motivate yourself to maintain consistent writing habits. This is your private tool for staying on track with your writing schedule."
+      "title": "Dúshláin scríbhneoireachta phearsanta",
+      "content": "Socraigh spriocanna scríbhneoireachta pearsanta agus rianaigh do dhul chun cinn le dúshláin. Cruthaigh spriocanna laethúla nó seachtainiúla líon focal, socraigh spriocdhátaí do chaibidlí agus spreag thú féin chun nósanna scríbhneoireachta seasta a choinneáil. Is é seo d’uirlis phríobháideach chun cloí le do sceideal scríbhneoireachta."
     },
     "storylines": {
-      "title": "Storylines Management",
-      "content": "Organize your story into different plotlines and threads. Track character arcs, subplots, and narrative elements. Perfect for complex stories with multiple interconnected elements."
+      "title": "Bainistíocht na scéalta líne",
+      "content": "Eagraigh do scéal i bplotaí agus i snáitheanna éagsúla. Rianaigh stuanna carachtar, fophlotaí agus eilimintí insinte. Foirfe do scéalta casta le go leor eilimintí atá nasctha le chéile."
     },
     "scenesManager": {
-      "title": "Scenes Manager",
-      "content": "Organize and manage individual scenes within your chapters. Track scene progress, reorder scenes, and maintain the flow of your narrative structure."
+      "title": "Bainisteoir radharc",
+      "content": "Eagraigh agus bainistigh radhairc aonair laistigh de do chaibidlí. Rianaigh dul chun cinn na radharc, athordaigh radhairc agus coinnigh sreabhadh struchtúr do insinte."
     },
     "legal": {
-      "title": "Legal Documents",
-      "content": "Access important legal documents related to your story, including copyright information, publishing agreements, and rights management. Keep your legal affairs in order."
+      "title": "Doiciméid dhlíthiúla",
+      "content": "Faigh rochtain ar dhoiciméid dhlíthiúla thábhachtacha a bhaineann le do scéal, lena n-áirítear faisnéis chóipchirt, comhaontuithe foilsitheoireachta agus bainistíocht ceart. Coinnigh do chúrsaí dlí in ord."
     },
     "publicVersion": {
-      "title": "Public Version",
-      "content": "View your story as it appears to readers on the public site. Check formatting, test links, and ensure everything looks perfect before sharing with your audience."
+      "title": "Leagan poiblí",
+      "content": "Féach ar do scéal mar a fheiceann léitheoirí é ar an suíomh poiblí. Seiceáil an formáidiú, tástáil na naisc agus cinntigh go bhfuil cuma foirfe ar gach rud sula roinneann tú é le do lucht léitheoireachta."
     },
     "sharing": {
-      "title": "Share Your Story",
-      "content": "Share your story on social media with pre-prepared text and links for popular platforms. Get ready-to-use content that showcases your work and helps you reach new readers across different social networks."
+      "title": "Roinn do scéal",
+      "content": "Roinn do scéal ar na meáin shóisialta le téacs agus naisc réamhullmhaithe d’ardáin choitianta. Faigh ábhar réidh le húsáid a thaispeánann do shaothar agus a chabhraíonn leat léitheoirí nua a shroicheadh ar líonraí sóisialta éagsúla."
     },
     "resolutionCenter": {
-      "title": "Resolution Center",
-      "content": "Handle any legal disputes, Terms of Service violations, or other issues related to your story. This centralized center lists all reported problems and provides tools to resolve conflicts and maintain a positive community environment."
+      "title": "Ionad réitigh",
+      "content": "Láimhseáil aon díospóidí dlí, sáruithe ar na Téarmaí Seirbhíse nó fadhbanna eile a bhaineann le do scéal. Liostaíonn an t-ionad lárnach seo gach fadhb a tuairiscíodh agus cuireann sé uirlisí ar fáil chun coinbhleachtaí a réiteach agus timpeallacht dhearfach phobail a choinneáil."
     },
     "statuses": {
-      "title": "Story Status Management",
-      "content": "Control your story's publication status with these important options. \"Active\" means your story is being updated regularly. \"On hiatus\" indicates a temporary break. \"Cancelled\" means you've stopped writing. \"Finished\" marks your story complete. Choose the status that best reflects your current writing situation. Note: Stories automatically change to \"On hiatus\" after 6 months of no development, and to \"Cancelled\" after another 6 months of inactivity."
+      "title": "Bainistíocht stádas an scéil",
+      "content": "Rialaigh stádas foilsithe do scéil leis na roghanna tábhachtacha seo. Ciallaíonn \"Gníomhach\" go bhfuil do scéal á nuashonrú go rialta. Léiríonn \"Ar sos\" sos sealadach. Ciallaíonn \"Cealaigh\" gur stop tú ag scríobh. Marcálann \"Críochnaithe\" do scéal mar iomlán. Roghnaigh an stádas is fearr a léiríonn do staid scríbhneoireachta faoi láthair. Tabhair faoi deara: athraíonn scéalta go \"Ar sos\" go huathoibríoch tar éis 6 mhí gan forbairt, agus go \"Cealaigh\" tar éis 6 mhí eile gan ghníomhaíocht."
     },
     "getStarted": {
-      "title": "Ready to Start Writing?",
-      "content": "You now know how to manage every aspect of your story. Start by adding your first chapter, then explore the various tools available. Your story awaits creation!"
+      "title": "Réidh le tosú ag scríobh?",
+      "content": "Tá a fhios agat anois conas gach gné de do scéal a bhainistiú. Tosaigh trí do chéad chaibidil a chur leis, ansin taiscéal na huirlisí éagsúla atá ar fáil. Tá do scéal ag fanacht le bheith cruthaithe!"
     }
   },
   "storyEditor": {
-    "title": "Story Editor Tour",
+    "title": "Turas an eagarthóra scéil",
     "welcome": {
-      "title": "Welcome to the Story Editor!",
-      "content": "This is your writing workspace where you'll craft your stories. The editor provides powerful tools to help you write, organize, and publish your work. Let's explore the key features."
+      "title": "Fáilte chuig an eagarthóir scéil!",
+      "content": "Seo é do spás oibre scríbhneoireachta, áit a gcumfaidh tú do scéalta. Cuireann an t-eagarthóir uirlisí cumhachtacha ar fáil chun cabhrú leat do shaothar a scríobh, a eagrú agus a fhoilsiú. Déanaimis iniúchadh ar na príomhghnéithe."
     },
     "textSize": {
-      "title": "Text Size Control",
-      "content": "Adjust the text size for comfortable reading while you write. Switch between normal and large text sizes to reduce eye strain during long writing sessions."
+      "title": "Méid an téacs",
+      "content": "Coigeartaigh méid an téacs le go mbeidh sé compordach le léamh agus tú ag scríobh. Athraigh idir méid gnáth agus méid mór chun brú ar na súile a laghdú le linn seisiún fada scríbhneoireachta."
     },
     "darkMode": {
-      "title": "Dark Mode Toggle",
-      "content": "Switch between light and dark themes. Dark mode is easier on the eyes during nighttime writing sessions and helps maintain focus."
+      "title": "Mód dorcha",
+      "content": "Athraigh idir téama geal agus téama dorcha. Is fusa don tsúil an mód dorcha le linn scríbhneoireachta istoíche agus cabhraíonn sé leat díriú ar an obair."
     },
     "accessibility": {
-      "title": "Accessibility Tools",
-      "content": "Access dyslexia-friendly fonts, paragraph highlighting, and other accessibility features for your comfort."
+      "title": "Uirlisí inrochtaineachta",
+      "content": "Faigh rochtain ar chlónna atá oiriúnach do dhaoine le disléicse, aibhsiú alt agus gnéithe inrochtaineachta eile ar mhaithe le do chompord."
     },
     "asideToggle": {
-      "title": "Toggle Aside Panel",
-      "content": "Show or hide the aside panel. The aside contains helpful tools like your scratchpad, story notes, encyclopedia, comments, and AI assistant."
+      "title": "Taispeáin nó folaigh an painéal taoibh",
+      "content": "Taispeáin nó folaigh an painéal taoibh. Tá uirlisí úsáideacha ann ar nós do Chlár scriosta, nótaí an scéil, an chiclipéid, nótaí tráchta agus an Cúntóir AI."
     },
     "fullscreen": {
-      "title": "Fullscreen Mode",
-      "content": "Enter fullscreen mode to maximize your writing space and eliminate distractions. Perfect for focused writing sessions."
+      "title": "Mód lánscáileáin",
+      "content": "Téigh isteach sa mhód lánscáileáin chun do spás scríbhneoireachta a uasmhéadú agus seachráin a sheachaint. Foirfe do sheisiúin scríbhneoireachta dírithe."
     },
     "saveButton": {
-      "title": "Save Your Work",
-      "content": "Save your draft automatically. Your work is saved as you type, but you can also manually save at any time."
+      "title": "Sábháil do shaothar",
+      "content": "Sábháiltear do dhréacht go huathoibríoch. Sábháiltear do shaothar de réir mar a chlóscríobhann tú, ach is féidir leat é a shábháil de láimh am ar bith freisin."
     },
     "publishMenu": {
-      "title": "Publishing Options",
-      "content": "Once you are done with your draft it is time to create a revision. You can create a revision for beta readers or for the public. Once you decide to publish you get control of when the chapter goes live."
+      "title": "Roghanna foilsithe",
+      "content": "Nuair a bheidh do dhréacht críochnaithe, tá sé in am leasú a chruthú. Is féidir leat leasú a chruthú do bhéite-léitheoirí nó don phobal. Nuair a shocraíonn tú foilsiú, is tusa a roghnaíonn cathain a théann an chaibidil beo."
     },
     "chapterTitle": {
-      "title": "Chapter Title",
-      "content": "Click on the title to edit its name."
+      "title": "Teideal na caibidle",
+      "content": "Cliceáil ar an teideal chun é a chur in eagar."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
-      "content": "Write personal notes about your chapter or just a message to the audience. This will be shown before the chapter to your readers (just like here) and is an effective way to make announcements or share thoughts about the story so far."
+      "title": "Nótaí an Údair",
+      "content": "Scríobh nótaí pearsanta faoi do chaibidil nó teachtaireacht don lucht léitheoireachta. Taispeánfar é seo do do léitheoirí roimh an gcaibidil (díreach mar seo) agus is bealach éifeachtach é chun fógraí a dhéanamh nó smaointe faoin scéal go dtí seo a roinnt."
     },
     "storyText": {
-      "title": "Main Story Text",
-      "content": "This is your main writing area where your story comes to life. Write your chapter content here with full rich text editing capabilities."
+      "title": "Príomhthéacs an scéil",
+      "content": "Seo é do phríomhláthair scríbhneoireachta, áit a dtagann do scéal chun beatha. Scríobh ábhar do chaibidle anseo le hiomlán na n-uirlisí eagarthóireachta téacs saibhir."
     },
     "asidePanel": {
-      "title": "Sidebar Toolbox",
-      "content": "The aside panel contains helpful tools and information. Use the menu at the top to switch between different views like your scratchpad, encyclopedia references, comments, and AI Assistant."
+      "title": "Bosca uirlisí an bharra taoibh",
+      "content": "Tá uirlisí agus faisnéis úsáideach sa phainéal taoibh. Úsáid an roghchlár ag an mbarr chun athrú idir amhairc éagsúla ar nós do Chlár scriosta, tagairtí ciclipéide, nótaí tráchta agus an Cúntóir AI."
     },
     "scratchpad": {
-      "title": "Personal Scratchpad",
-      "content": "Your personal scratchpad is always available for jotting down ideas, notes, or inspiration. Keep track of thoughts that don't fit in the main story but might be useful later."
+      "title": "Do Chlár scriosta pearsanta",
+      "content": "Bíonn do Chlár scriosta pearsanta ar fáil i gcónaí chun smaointe, nótaí nó inspioráid a bhreacadh síos. Coinnigh súil ar smaointe nach n-oireann don phríomhscéal ach a d’fhéadfadh a bheith úsáideach níos déanaí."
     },
     "asideNotes": {
-      "title": "Story Notes",
-      "content": "Access your story's overall notes and planning materials. Keep track of plot outlines, character arcs, world-building details, and other organizational information."
+      "title": "Nótaí an scéil",
+      "content": "Faigh rochtain ar nótaí ginearálta agus ar ábhar pleanála do scéil. Coinnigh súil ar imlínte plota, ar stuanna carachtar, ar shonraí tógála domhain agus ar fhaisnéis eagrúcháin eile."
     },
     "encyclopedia": {
-      "title": "Encyclopedia Access",
-      "content": "Quick access to your universe's encyclopedia. Reference character details, locations, lore, and other world-building elements while you write. Other buttons here will allow you to search and add new entries."
+      "title": "Rochtain ar an gciclipéid",
+      "content": "Rochtain thapa ar chiclipéid do chruinne. Féach ar shonraí carachtar, áiteanna, seanchas agus gnéithe eile den domhan agus tú ag scríobh. Ligfidh cnaipí eile anseo duit cuardach a dhéanamh agus iontrálacha nua a chur leis."
     },
     "comments": {
-      "title": "Chapter Comments",
-      "content": "View and respond to comments on this chapter from beta readers, collaborators, and other readers. Engage with your audience and get valuable feedback."
+      "title": "Nótaí tráchta na caibidle",
+      "content": "Féach ar nótaí tráchta ar an gcaibidil seo ó bhéite-léitheoirí, ó chomhoibrithe agus ó léitheoirí eile agus freagair iad. Bí i dteagmháil le do lucht léitheoireachta agus faigh aiseolas luachmhar."
     },
     "todo": {
-      "title": "Todos & Task",
-      "content": "Before you publish there are important things to check on. A pre-publish To Do list and other smaller interesting things to check on hide here."
+      "title": "Le Déanamh agus Tascanna",
+      "content": "Sula bhfoilsíonn tú, tá rudaí tábhachtacha le seiceáil. Tá liosta Le Déanamh roimh fhoilsiú agus rudaí suimiúla eile le seiceáil i bhfolach anseo."
     },
     "ai": {
-      "title": "AI Assistant",
-      "content": "Ask the assistant about your story, universe and encyclopedia. It can check consistency, proofread a passage or look something up. It answers questions about your writing and does not write for you. It runs on your own API key, which you add in your settings."
+      "title": "Cúntóir AI",
+      "content": "Cuir ceist ar an gcúntóir faoi do scéal, do chruinne agus do chiclipéid. Is féidir leis comhsheasmhacht a sheiceáil, sliocht a phrofléamh nó rud éigin a chuardach. Freagraíonn sé ceisteanna faoi do scríbhneoireacht agus ní scríobhann sé ar do shon. Úsáideann sé d’eochair API féin, a chuireann tú leis i do shocruithe."
     },
     "getStarted": {
-      "title": "Ready to Start Writing?",
-      "content": "You now know how to use all the powerful features of the story editor. Start writing your chapter, explore the tools as you need them. If you ever need help check out our help, The Way of the Author or reach out to us. Now let's write some stories!"
+      "title": "Réidh le tosú ag scríobh?",
+      "content": "Tá a fhios agat anois conas gnéithe cumhachtacha uile an eagarthóra scéil a úsáid. Tosaigh ag scríobh do chaibidle agus taiscéal na huirlisí de réir mar a bhíonn siad uait. Má bhíonn cabhair uait riamh, féach ar ár gcabhair, ar Bhealach an Údair nó déan teagmháil linn. Anois, scríobhaimis scéalta!"
     }
   },
   "storyTranslator": {
-    "title": "Story Translator Tour",
+    "title": "Turas an aistritheora scéil",
     "welcome": {
-      "title": "Welcome to the Story Translator!",
-      "content": "Let’s take a quick look around. Use this workspace to translate the original text while keeping reference material at your fingertips."
+      "title": "Fáilte chuig an aistritheoir scéil!",
+      "content": "Déanaimis sracfhéachaint thart. Úsáid an spás oibre seo chun an buntéacs a aistriú agus ábhar tagartha i gcónaí faoi láimh agat."
     },
     "originalColumn": {
-      "title": "Original Text on the Left",
-      "content": "The left side shows the original chapter and author notes. Keep it open as your reference while you work."
+      "title": "An buntéacs ar chlé",
+      "content": "Taispeánann an taobh clé an bhunchaibidil agus nótaí an údair. Coinnigh oscailte é mar thagairt agus tú ag obair."
     },
     "translationColumn": {
-      "title": "Translate on the Right",
-      "content": "Write your translation on the right. Everything you save here becomes the version that readers of this language will see."
+      "title": "Aistrigh ar dheis",
+      "content": "Scríobh d’aistriúchán ar dheis. Is é gach rud a shábhálann tú anseo an leagan a fheicfidh léitheoirí na teanga seo."
     },
     "encyclopedia": {
-      "title": "Universe Encyclopedia Access",
-      "content": "Need lore or terminology? In our sidebar you can find access to the universe encyclopedia to get a better understanding of the universe."
+      "title": "Rochtain ar chiclipéid na cruinne",
+      "content": "An bhfuil seanchas nó téarmaíocht uait? Sa bharra taoibh gheobhaidh tú rochtain ar chiclipéid na cruinne chun an chruinne a thuiscint níos fearr."
     }
   },
   "encyclopedia": {
-    "title": "Welcome to the Encyclopedia",
+    "title": "Fáilte chuig an gciclipéid",
     "welcome": {
-      "title": "Your Universe Encyclopedia",
-      "content": "Welcome to your encyclopedia! This is where you organize all the knowledge about your universe and share them with your fans."
+      "title": "Ciclipéid do chruinne",
+      "content": "Fáilte chuig do chiclipéid! Is anseo a eagraíonn tú an t-eolas go léir faoi do chruinne agus a roinneann tú é le do lucht leanúna."
     },
     "tabs": {
-      "title": "Organize Your Content",
-      "content": "Switch between \"Categories\" and \"Groups\" views. Categories show entries organized by type (Characters, Locations, etc.), while Groups let you view entries by their custom field groupings that is set by parent entries and so on."
+      "title": "Eagraigh d’ábhar",
+      "content": "Athraigh idir na hamhairc \"Catagóirí\" agus \"Grúpaí\". Taispeánann Catagóirí iontrálacha eagraithe de réir cineáil (Carachtair, Áiteanna, srl.), agus ligeann Grúpaí duit iontrálacha a fheiceáil de réir a ngrúpálacha réimsí saincheaptha, a shocraíonn iontrálacha tuismitheora agus mar sin de."
     },
     "categories": {
-      "title": "Your Categories",
-      "content": "Here are your encyclopedia categories. Each category has its own template for organizing information. Click on any category to expand it and see the entries within."
+      "title": "Do chatagóirí",
+      "content": "Seo iad catagóirí do chiclipéide. Tá a theimpléad féin ag gach catagóir chun faisnéis a eagrú. Cliceáil ar aon chatagóir chun í a leathnú agus na hiontrálacha inti a fheiceáil."
     },
     "search": {
-      "title": "Find What You Need",
-      "content": "Use the search to quickly find any entry in your encyclopedia. Search by name, content, or tags to locate information instantly."
+      "title": "Aimsigh a bhfuil uait",
+      "content": "Úsáid an cuardach chun aon iontráil i do chiclipéid a aimsiú go tapa. Cuardaigh de réir ainm, ábhair nó clibeanna chun faisnéis a aimsiú láithreach."
     },
     "add": {
-      "title": "Create New Entries",
-      "content": "Add new entries to your encyclopedia. Each category has its own form template to get you started, but you can adjust them as you wish."
+      "title": "Cruthaigh iontrálacha nua",
+      "content": "Cuir iontrálacha nua le do chiclipéid. Tá a theimpléad foirme féin ag gach catagóir chun tú a chur ar bun, ach is féidir leat iad a choigeartú mar is mian leat."
     },
     "settings": {
-      "title": "Customize Your Encyclopedia",
-      "content": "Make sure to check your encyclopedia settings to select which categories you want to use, set welcome message and set other encyclopedia details."
+      "title": "Saincheap do chiclipéid",
+      "content": "Bí cinnte socruithe do chiclipéide a sheiceáil chun na catagóirí is mian leat a úsáid a roghnú, teachtaireacht fáilte a shocrú agus sonraí eile na ciclipéide a shocrú."
     },
     "finish": {
-      "title": "Ready to Create!",
-      "content": "Now you know the basics! Return to your workshop to continue building your universe, or start adding entries to your encyclopedia. Happy writing!"
+      "title": "Réidh le cruthú!",
+      "content": "Tá na bunrudaí ar eolas agat anois! Fill ar do Cheardlann chun leanúint ar aghaidh ag tógáil do chruinne, nó tosaigh ag cur iontrálacha le do chiclipéid. Scríbhneoireacht shona!"
     }
   },
   "betaReader": {
-    "title": "Beta Reader Guide",
+    "title": "Treoir don bhéite-léitheoir",
     "welcome": {
-      "title": "Welcome to Beta Reading!",
-      "content": "As a beta reader, you play a crucial role in helping authors improve their stories. Your feedback helps catch issues, improve clarity, and make stories more enjoyable for readers. This guide will show you how to navigate the beta reading interface and provide effective feedback."
+      "title": "Fáilte chuig béite-léamh!",
+      "content": "Mar bhéite-léitheoir, tá ról ríthábhachtach agat ag cabhrú le húdair a scéalta a fheabhsú. Cabhraíonn d’aiseolas le fadhbanna a aimsiú, soiléireacht a fheabhsú agus scéalta a dhéanamh níos taitneamhaí do léitheoirí. Taispeánfaidh an treoir seo duit conas comhéadan an bhéite-léite a úsáid agus aiseolas éifeachtach a thabhairt."
     },
     "comments": {
-      "title": "Your Primary Communication Tool",
-      "content": "This is where you leave comments for the author! Click here to open the comments panel. You can add general chapter feedback, highlight specific passages, ask questions, or suggest improvements. Your comments are the main way you communicate with the author."
+      "title": "Do phríomhuirlis chumarsáide",
+      "content": "Is anseo a fhágann tú nótaí tráchta don údar! Cliceáil anseo chun painéal na nótaí tráchta a oscailt. Is féidir leat aiseolas ginearálta ar an gcaibidil a thabhairt, sleachta ar leith a aibhsiú, ceisteanna a chur nó feabhsuithe a mholadh. Is iad do nótaí tráchta an príomhbhealach a ndéanann tú cumarsáid leis an údar."
     },
     "commentsInterface": {
-      "title": "Commenting Interface",
-      "content": "In the comments panel, you can see existing feedback from other beta readers and add your own. Use the comment box at the bottom to share your thoughts. Be specific about what works well and what could be improved - constructive feedback is most helpful!"
+      "title": "Comhéadan na nótaí tráchta",
+      "content": "I bpainéal na nótaí tráchta, feicfidh tú aiseolas ó bhéite-léitheoirí eile agus is féidir leat do chuid féin a chur leis. Úsáid an bosca tráchta ag an mbun chun do smaointe a roinnt. Bí sonrach faoi cad a oibríonn go maith agus cad a d’fhéadfaí a fheabhsú – is é aiseolas cuiditheach is úsáidí!"
     },
     "passage": {
       "title": "Nóta ar shliocht",
       "content": "Roghnaigh sliocht sa téacs agus cliceáil ar an mbolgán cainte a thagann chun cinn chun é a lua i do nóta. Sna nótaí, cliceáil ar shliocht luaite chun léim chuige sa téacs."
     },
     "readingTools": {
-      "title": "Reading Tools",
-      "content": "Use these tools to customize your reading experience. You can adjust text size, toggle dark mode, and enable accessibility features like Open Dyslexic font or paragraph highlighting to make reading more comfortable."
+      "title": "Uirlisí léitheoireachta",
+      "content": "Úsáid na huirlisí seo chun d’eispéireas léitheoireachta a shaincheapadh. Is féidir leat méid an téacs a choigeartú, an mód dorcha a chasadh air nó as, agus gnéithe inrochtaineachta a chumasú, ar nós an chló Open Dyslexic nó aibhsiú alt, chun léamh a dhéanamh níos compordaí."
     },
     "getStarted": {
-      "title": "Ready to Provide Feedback?",
-      "content": "Now you know how to navigate the beta reading interface and use the comments feature to communicate with authors. Start by reading the chapter, then open the sidebar and share your thoughtful feedback. Your input helps authors create better stories!"
+      "title": "Réidh le haiseolas a thabhairt?",
+      "content": "Tá a fhios agat anois conas comhéadan an bhéite-léite a úsáid agus conas cumarsáid a dhéanamh le húdair trí na nótaí tráchta. Tosaigh tríd an gcaibidil a léamh, ansin oscail an barra taoibh agus roinn d’aiseolas machnamhach. Cabhraíonn do chuid ionchuir le húdair scéalta níos fearr a chruthú!"
     }
   }
 }

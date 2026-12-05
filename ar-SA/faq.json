@@ -130,7 +130,7 @@
   "faq.answer.encyclopedia.visibility": "يمكنك تعيين الإدخالات أو جزء من الإدخالات لتكون عامة أو خاصة.",
   "faq.question.encyclopedia.troubleshooting": "ماذا لو لم أتمكن من العثور على إدخال أو تعديله؟",
   "faq.answer.encyclopedia.troubleshooting": "حاول تحديث الصفحة. إذا استمرت المشكلة، تحقق من أذوناتك أو اتصل بالدعم.",
-  "faq.section.organization": "Organizations",
+  "faq.section.organization": "المنظمات",
   "faq.section.comicArtApps": "نشر القصص المصورة من تطبيق الرسم",
   "faq.question.comicApps.workflow": "كيف أنقل صفحات قصتي المصورة إلى Literary Universe؟",
   "faq.answer.comicApps.workflow": "صدّر صفحاتك من تطبيق الرسم كملفات PNG أو JPEG مرقّمة، ثم اسحب المجلد بالكامل (أو الملفات المحددة) إلى منطقة إسقاط الصفحات في محرر فصل القصة المصورة. تُرتَّب الملفات حسب اسم الملف مع فهم الأرقام — page2 يأتي قبل page10 — فتصل التصديرات المرقّمة بترتيب الصفحات الصحيح. تُحوَّل الصفحات تلقائيًا إلى WebP أثناء الرفع لتوفير المساحة وعرض النطاق.",

@@ -14,7 +14,7 @@
   "courses.type.workshop": "Workshop",
   "courses.type.seminar": "Seminář",
   "courses.type.course.lowercase": "Kurz",
-  "courses.type.workshop.lowercase": "Workshop",
+  "courses.type.workshop.lowercase": "workshop",
   "courses.type.seminar.lowercase": "Seminář",
   "course.create": "Vytvořit nový kurz",
   "course.reading.title": "Název čtenářského úkolu",

@@ -20,7 +20,7 @@
   "organizationLibrary.tier.creatorPool": "सर्जक पुल प्रतिशत",
   "organizationLibrary.tier.allocation": "बाँडफाँट मापन",
   "organizationLibrary.tier.savePolicy": "लाइब्रेरी नीति सुरक्षित गर्नुहोस्",
-  "organizationLibrary.paymentDescriptor": "LU Library",
+  "organizationLibrary.paymentDescriptor": "LU पुस्तकालय",
   "organizationLibrary.payoutReady": "भुक्तानी प्राप्तकर्ता तयार",
   "organizationLibrary.payoutRequired": "भुक्तानी सेटअप आवश्यक",
   "organizationLibrary.activeTiers": "{count, plural, one {# सक्रिय तह} other {# सक्रिय तहहरू}}",

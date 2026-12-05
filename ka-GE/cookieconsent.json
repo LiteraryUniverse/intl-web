@@ -1,32 +1,32 @@
 {
   "consentModal": {
-    "title": "Hello traveller, it's cookie time! 🍪",
+    "title": "გამარჯობა, მოგზაურო, ქუქი-ფაილების დროა! 🍪",
     "description": "Literary Universe-ის მუშაობისთვის აუცილებელ ქუქი-ფაილებს ვიყენებთ. ასევე შეგიძლიათ დაუშვათ ანალიტიკა და ჩაშენებული სოციალური ღილაკები. აირჩიეთ, რომელი დამატებითი ფუნქციების გამოყენება გსურთ.",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "showPreferencesBtn": "Manage preferences 🔧",
-    "footer": "<a href=\"/privacy\">Privacy Policy</a>\n<a href=\"/tos\">Terms and conditions</a>"
+    "acceptAllBtn": "ყველას მიღება 🙏",
+    "acceptNecessaryBtn": "ყველას უარყოფა 🙅",
+    "showPreferencesBtn": "პარამეტრების მართვა 🔧",
+    "footer": "<a href=\"/privacy\">კონფიდენციალურობის პოლიტიკა</a>\n<a href=\"/tos\">წესები და პირობები</a>"
   },
   "preferencesModal": {
-    "title": "Consent Preferences Center",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "savePreferencesBtn": "Save preferences 💾",
-    "closeIconLabel": "Close modal",
-    "serviceCounterLabel": "Service|Services",
+    "title": "თანხმობის პარამეტრების ცენტრი",
+    "acceptAllBtn": "ყველას მიღება 🙏",
+    "acceptNecessaryBtn": "ყველას უარყოფა 🙅",
+    "savePreferencesBtn": "პარამეტრების შენახვა 💾",
+    "closeIconLabel": "ფანჯრის დახურვა",
+    "serviceCounterLabel": "სერვისი|სერვისი",
     "sections": [
       {
-        "title": "Cookie Usage 🍪",
+        "title": "ქუქი-ფაილების გამოყენება 🍪",
         "description": "აუცილებელი ქუქი-ფაილები თქვენი ანგარიშისა და გადახდების მუშაობას უზრუნველყოფს. ანალიტიკა და ჩაშენებული სოციალური ღილაკები არჩევითია. ამ არჩევანის შეცვლა აქ ნებისმიერ დროს შეგიძლიათ."
       },
       {
-        "title": "Strictly Necessary Cookies <span class=\"pm__badge\">Always Enabled</span>",
-        "description": "These cookies are from our hosting and payment provider that ensure that the application works correctly and you can connect.",
+        "title": "მკაცრად აუცილებელი ქუქი-ფაილები <span class=\"pm__badge\">ყოველთვის ჩართულია</span>",
+        "description": "ეს ქუქი-ფაილები ჩვენი ჰოსტინგისა და გადახდის პროვაიდერისაა და უზრუნველყოფს, რომ აპლიკაცია სწორად მუშაობდეს და შეძლოთ დაკავშირება.",
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
-        "description": "We utilize various analytics services to get information about how you use our website and improve our advertising efforts.\n<ul>\n<li>Analytics (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Measures site usage, performance, and errors to improve Literary Universe. No cookies are set for analytics, but limited technical data and identifiers may be processed. Consent required.</li>\n<li>Retargeting (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Helps us assess campaigns and show relevant promotions about Literary Universe on other websites. No cookies are set on our site for this, but similar technologies or identifiers may be used. Consent required.</li>\n</ul>",
+        "title": "ანალიტიკა 📊",
+        "description": "ჩვენ ვიყენებთ სხვადასხვა ანალიტიკურ სერვისს, რათა მივიღოთ ინფორმაცია იმის შესახებ, როგორ იყენებთ ჩვენს ვებსაიტს, და გავაუმჯობესოთ ჩვენი სარეკლამო საქმიანობა.\n<ul>\n<li>ანალიტიკა (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): ზომავს საიტის გამოყენებას, მუშაობასა და შეცდომებს Literary Universe-ის გასაუმჯობესებლად. ანალიტიკისთვის ქუქი-ფაილები არ ინიშნება, თუმცა შეიძლება დამუშავდეს შეზღუდული ტექნიკური მონაცემები და იდენტიფიკატორები. საჭიროა თანხმობა.</li>\n<li>რეტარგეტინგი (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): გვეხმარება კამპანიების შეფასებაში და სხვა ვებსაიტებზე Literary Universe-ის შესახებ შესაბამისი რეკლამის ჩვენებაში. ამისთვის ჩვენს საიტზე ქუქი-ფაილები არ ინიშნება, თუმცა შეიძლება გამოყენებულ იქნას მსგავსი ტექნოლოგიები ან იდენტიფიკატორები. საჭიროა თანხმობა.</li>\n</ul>",
         "linkedCategory": "analytics"
       },
       {
@@ -36,7 +36,7 @@
       },
       {
         "title": "მეტი ინფორმაცია",
-        "description": "For more information on our privacy policy, tracking services (including individual settings) and related information see our <a class=\"cc__link\" href=\"/privacy\">privacy policy page</a>."
+        "description": "ჩვენი კონფიდენციალურობის პოლიტიკის, თვალთვალის სერვისების (მათ შორის ინდივიდუალური პარამეტრების) და დაკავშირებული ინფორმაციის შესახებ მეტის გასაგებად იხილეთ ჩვენი <a class=\"cc__link\" href=\"/privacy\">კონფიდენციალურობის პოლიტიკის გვერდი</a>."
       }
     ]
   }

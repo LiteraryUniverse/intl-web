@@ -1,11 +1,11 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
+    "next": "Järgmine",
+    "previous": "Eelmine",
     "skip": "Jäta ringkäik vahele",
     "close": "Sulge ringkäik",
     "end": "Lõpeta ringkäik",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Samm {current, number}/{total, number}",
     "keyboardHint": "Liikumiseks kasuta nooleklahve, sulgemiseks ESC",
     "start": "Alusta ringkäiku"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Töölaud",
         "content": "Sinu isiklik avaleht, kus näed viimaseid tegevusi ning pääsed oma töötuppa, raamatukokku ja kogukonna võimaluste juurde."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Avastus",
         "content": "Avasta teiste kasutajate loodud lugusid ja universumeid. Loe autorite telgitaguseid ja põhjalikke blogipostitusi. Leia oma järgmine lemmik!"
       },
       "social": {
-        "title": "Social",
+        "title": "Sotsiaalne",
         "content": "Jagatud rõõm on kümnekordne rõõm! Leia mõttekaaslaste gruppe, liitu meie Discordiga ja vaata, kes veel Literary Universe'is on!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Märkmik",
         "content": "Märkmik on sinu isiklik märkmeraamat, mis on alati käepärast ideede, märkmete ja mõtete kirjapanekuks."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Teavitused",
         "content": "Ole kursis kommentaaride, jälgijate ja muu kogukonnas toimuvaga."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Sõnumid",
         "content": "Suhtle teiste kirjutajate ja beetalugejatega ning tee projektides koostööd."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profiil",
         "content": "Halda oma isikuandmeid, eelistusi ja konto seadeid."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Töötuba",
         "content": "Sinu loominguline ruum lugude ja universumite kirjutamiseks, toimetamiseks ja haldamiseks."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Sellelt külgribalt pääsed kiiresti oluliste funktsioonide ja tööriistade juurde."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Valmis looma?",
       "content": "Kirjutajana on Töötuba koht, kus sünnib maagia! Alusta uut lugu, jätka pooleliolevat või ehita oma universumit edasi. Sinu lugejad ootavad!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Valmis avastama?",
       "content": "Lugejana on Avastus sinu värav vaimustavate lugude juurde! Tutvu uute žanritega, jälgi oma lemmikautoreid ja koosta lugemisnimekirju. Head lugemist!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Mine Töötuppa",
+    "readerActionButton": "Mine Avastusse",
     "takeTour": "Uus siin? Tee oma töölaual lühike ringkäik!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "Pealkirja muutmiseks klõpsa sellel."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Autori märkused",
       "content": "Kirjuta peatüki kohta isiklikke märkusi või lihtsalt sõnum oma publikule. Lugejad näevad seda enne peatükki (täpselt nagu siin) ning see on hea viis teadaannete tegemiseks või mõtete jagamiseks senise loo kohta."
     },
     "storyText": {
@@ -328,11 +328,11 @@
       "content": "Vaata selle peatüki kommentaare beetalugejatelt, kaasautoritelt ja teistelt lugejatelt ning vasta neile. Suhtle oma publikuga ja saa väärtuslikku tagasisidet."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Tegemised ja ülesanded",
       "content": "Enne avaldamist on olulisi asju, mis tasub üle kontrollida. Siin peituvad avaldamiseelne ülesannete nimekiri ja muud väiksemad huvitavad kontrollpunktid."
     },
     "ai": {
-      "title": "AI Assistant",
+      "title": "Tehisintellekti assistent",
       "content": "Küsi assistendilt oma loo, universumi ja entsüklopeedia kohta. Ta saab kontrollida järjepidevust, lugeda lõigu korrektuuri või midagi järele vaadata. Ta vastab küsimustele sinu kirjutatu kohta ega kirjuta sinu eest. Ta töötab sinu enda API-võtmega, mille lisad oma seadetes."
     },
     "getStarted": {
@@ -386,7 +386,7 @@
       "content": "Vaata kindlasti üle oma entsüklopeedia seaded: vali kategooriad, mida soovid kasutada, määra tervitussõnum ja muud entsüklopeedia üksikasjad."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Valmis looma!",
       "content": "Nüüd tead põhitõdesid! Mine tagasi oma töötuppa, et universumi ehitamist jätkata, või hakka oma entsüklopeediasse kirjeid lisama. Head kirjutamist!"
     }
   },

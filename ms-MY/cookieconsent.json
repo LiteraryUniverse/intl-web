@@ -13,7 +13,7 @@
     "acceptNecessaryBtn": "Tolak semua 🙅",
     "savePreferencesBtn": "Simpan pilihan 💾",
     "closeIconLabel": "Tutup tetingkap",
-    "serviceCounterLabel": "Service|Services",
+    "serviceCounterLabel": "Perkhidmatan|Perkhidmatan",
     "sections": [
       {
         "title": "Penggunaan Kuki 🍪",
@@ -25,7 +25,7 @@
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
+        "title": "Analitik 📊",
         "description": "Kami menggunakan pelbagai perkhidmatan analitik untuk mendapatkan maklumat tentang cara anda menggunakan laman web kami dan menambah baik usaha pengiklanan kami.\n<ul>\n<li>Analitik (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Mengukur penggunaan laman, prestasi dan ralat untuk menambah baik Literary Universe. Tiada kuki ditetapkan untuk analitik, tetapi data teknikal dan pengecam yang terhad mungkin diproses. Persetujuan diperlukan.</li>\n<li>Penyasaran semula (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Membantu kami menilai kempen dan memaparkan promosi yang berkaitan tentang Literary Universe di laman web lain. Tiada kuki ditetapkan di laman kami untuk tujuan ini, tetapi teknologi atau pengecam serupa mungkin digunakan. Persetujuan diperlukan.</li>\n</ul>",
         "linkedCategory": "analytics"
       },

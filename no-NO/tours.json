@@ -1,11 +1,11 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
+    "next": "Neste",
+    "previous": "Forrige",
     "skip": "Hopp over omvisningen",
     "close": "Lukk omvisningen",
     "end": "Avslutt omvisningen",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Steg {current, number} av {total, number}",
     "keyboardHint": "Bruk piltastene for å navigere, ESC for å lukke",
     "start": "Start omvisningen"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Dashbord",
         "content": "Din personlige startside med aktivitetsoppdateringer og tilgang til verkstedet, biblioteket og de sosiale funksjonene."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Oppdagelse",
         "content": "Utforsk historier og universer skapt av andre brukere. Les forfatternes blogginnlegg, både bak kulissene og de mer dyptgående. Finn din neste favoritthistorie!"
       },
       "social": {
-        "title": "Social",
+        "title": "Sosialt",
         "content": "Delt glede er tidobbel glede! Finn grupper med likesinnede, bli med på Discord-en vår og oppdag hvem andre som er på Literary Universe!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Skrivebok",
         "content": "Skrivebok er din personlige notatbok som alltid er tilgjengelig når du vil skrive ned ideer, notater og tanker."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Varsler",
         "content": "Hold deg oppdatert om kommentarer, nye følgere og annet som skjer i fellesskapet."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Meldinger",
         "content": "Skriv med andre forfattere og betalesere, og samarbeid om prosjekter."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profil",
         "content": "Administrer personopplysningene, preferansene og kontoinnstillingene dine."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Verksted",
         "content": "Ditt kreative rom der du skriver, redigerer og administrerer historiene og universene dine."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Dette sidefeltet gir rask tilgang til viktige funksjoner og verktøy."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Klar til å skape?",
       "content": "Som forfatter er det i Verksted magien skjer! Start en ny historie, skriv videre på en du holder på med, eller bygg ut universet ditt. Leserne dine venter!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Klar til å utforske?",
       "content": "Som leser er Oppdagelse inngangsporten din til fantastiske historier! Utforsk nye sjangre, følg favorittforfatterne dine og bygg leselistene dine. God lesing!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Gå til Verksted",
+    "readerActionButton": "Gå til Oppdagelse",
     "takeTour": "Ny her? Ta en rask omvisning i dashbordet ditt!"
   },
   "workshop": {
@@ -80,7 +80,7 @@
       "content": "Verkstedet er hjertet i den kreative reisen din på Literary Universe. Her kan du opprette, administrere og samarbeide om historiene og universene dine."
     },
     "theWay": {
-      "title": "The Way of the Author",
+      "title": "Forfatterens vei",
       "content": "Følg utviklingen din som forfatter med The Way of the Author. Systemet fungerer som et spill der du går opp i nivå ved å nå skrivemilepæler og delta i fellesskapet. Klikk her for å lese mer om hvordan det virker."
     },
     "startCreating": {
@@ -300,7 +300,7 @@
       "content": "Klikk på tittelen for å endre den."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Forfatterens notater",
       "content": "Skriv personlige notater om kapitlet ditt eller bare en beskjed til publikum. Teksten vises for leserne før kapitlet (akkurat som her) og er en god måte å komme med kunngjøringer eller dele tanker om historien så langt på."
     },
     "storyText": {
@@ -328,7 +328,7 @@
       "content": "Se og svar på kommentarer til dette kapitlet fra betalesere, samarbeidspartnere og andre lesere. Snakk med publikummet ditt og få verdifulle tilbakemeldinger."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Gjøremål og oppgaver",
       "content": "Før du publiserer, er det viktige ting du bør sjekke. Her skjuler det seg en gjøremålsliste for tiden før publisering og andre små, interessante ting å se over."
     },
     "ai": {
@@ -386,7 +386,7 @@
       "content": "Husk å se på innstillingene for leksikonet, der du velger hvilke kategorier du vil bruke, skriver en velkomstmelding og angir andre detaljer om leksikonet."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Klar til å skape!",
       "content": "Nå kan du det grunnleggende! Gå tilbake til verkstedet for å bygge videre på universet ditt, eller begynn å legge til oppføringer i leksikonet. Lykke til med skrivingen!"
     }
   },

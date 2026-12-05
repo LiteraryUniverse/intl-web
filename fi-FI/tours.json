@@ -5,7 +5,7 @@
     "skip": "Ohita kierros",
     "close": "Sulje kierros",
     "end": "Lopeta kierros",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Vaihe {current, number}/{total, number}",
     "keyboardHint": "Siirry nuolinäppäimillä, sulje ESC-näppäimellä",
     "start": "Aloita kierros"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Hallintapaneeli",
         "content": "Oma etusivusi, jossa näet tuoreimmat tapahtumat ja pääset työpajaasi, kirjastoosi ja yhteisöominaisuuksiin."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Löytöretki",
         "content": "Tutustu muiden käyttäjien luomiin tarinoihin ja universumeihin. Lue kirjoittajien kulissien takaisia juttuja ja syventäviä blogikirjoituksia. Löydä seuraava suosikkisi!"
       },
       "social": {
-        "title": "Social",
+        "title": "Sosiaalinen",
         "content": "Jaettu ilo on kymmenkertainen ilo! Löydä samanhenkisten ihmisten ryhmiä, liity Discordiimme ja katso, keitä muita Literary Universessa on!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Muistilappu",
         "content": "Muistilappu on oma muistikirjasi, joka on aina käsillä ideoita, muistiinpanoja ja ajatuksia varten."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Ilmoitukset",
         "content": "Pysy ajan tasalla kommenteista, seuraajista ja muusta yhteisön toiminnasta."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Viestit",
         "content": "Pidä yhteyttä muihin kirjoittajiin ja betalukijoihin ja tee yhteistyötä projekteissa."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profiili",
         "content": "Hallitse henkilötietojasi, mieltymyksiäsi ja tilisi asetuksia."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Työpaja",
         "content": "Luova tilasi, jossa kirjoitat, muokkaat ja hallitset tarinoitasi ja universumeitasi."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Tästä sivupalkista pääset nopeasti tärkeisiin ominaisuuksiin ja työkaluihin."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Valmis luomaan?",
       "content": "Kirjoittajana Työpaja on paikka, jossa taika tapahtuu! Aloita uusi tarina, jatka keskeneräistä tai laajenna universumiasi. Lukijasi odottavat!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Valmis tutkimaan?",
       "content": "Lukijana Löytöretki on porttisi upeisiin tarinoihin! Tutustu uusiin lajityyppeihin, seuraa suosikkikirjoittajiasi ja kokoa lukulistoja. Mukavia lukuhetkiä!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Siirry Työpajaan",
+    "readerActionButton": "Siirry Löytöretkelle",
     "takeTour": "Uusi täällä? Tee lyhyt kierros hallintapaneelissasi!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "Muokkaa otsikkoa napsauttamalla sitä."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Tekijän huomautukset",
       "content": "Kirjoita omia huomioitasi luvusta tai vaikka viesti yleisöllesi. Lukijasi näkevät tämän ennen lukua (aivan kuten tässä), ja se on tehokas tapa tiedottaa asioista tai jakaa ajatuksia tarinasta tähän mennessä."
     },
     "storyText": {
@@ -328,11 +328,11 @@
       "content": "Lue betalukijoiden, yhteistyökumppaneiden ja muiden lukijoiden kommentteja tästä luvusta ja vastaa niihin. Ole yhteydessä yleisöösi ja saa arvokasta palautetta."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Muistilista ja tehtävät",
       "content": "Ennen julkaisua on tärkeitä asioita tarkistettavana. Täältä löytyvät julkaisua edeltävä tehtävälista ja muita pienempiä kiinnostavia tarkistuskohteita."
     },
     "ai": {
-      "title": "AI Assistant",
+      "title": "Tekoälyavustaja",
       "content": "Kysy avustajalta tarinastasi, universumistasi ja tietosanakirjastasi. Se voi tarkistaa johdonmukaisuuden, oikolukea katkelman tai etsiä jonkin tiedon. Se vastaa kirjoittamistasi koskeviin kysymyksiin eikä kirjoita puolestasi. Se toimii omalla API-avaimellasi, jonka lisäät asetuksissasi."
     },
     "getStarted": {
@@ -386,7 +386,7 @@
       "content": "Käy tietosanakirjasi asetuksissa valitsemassa käytettävät kategoriat, asettamassa tervetuloviesti ja määrittämässä tietosanakirjan muut tiedot."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Valmis luomaan!",
       "content": "Nyt osaat perusteet! Palaa työpajaasi jatkamaan universumisi rakentamista tai ala lisätä merkintöjä tietosanakirjaasi. Mukavia kirjoitushetkiä!"
     }
   },

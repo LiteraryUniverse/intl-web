@@ -1,11 +1,11 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
+    "next": "Volgende",
+    "previous": "Vorige",
     "skip": "Slaan toer oor",
     "close": "Maak toer toe",
     "end": "Beëindig toer",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Stap {current, number} van {total, number}",
     "keyboardHint": "Gebruik die pyltjiesleutels om te navigeer, ESC om toe te maak",
     "start": "Begin toer"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Paneel",
         "content": "Jou persoonlike tuisblad met die jongste aktiwiteit en toegang tot jou werkswinkel, biblioteek en sosiale funksies."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Ontdek",
         "content": "Verken stories en heelalle wat ander gebruikers geskep het. Lees agter-die-skerms-stukke en diepgaande blogplasings van die skrywers. Vind jou volgende gunstelingleesstof!"
       },
       "social": {
-        "title": "Social",
+        "title": "Sosiaal",
         "content": "Gedeelde vreugde is tien keer die vreugde! Vind groepe eendersdenkende mense, sluit by ons Discord aan en ontdek wie nog op Literary Universe is!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Krapblad",
         "content": "Krapblad is jou persoonlike notaboek wat altyd byderhand is om idees, notas en gedagtes neer te skryf."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Kennisgewings",
         "content": "Bly op hoogte van kommentaar, nuwe volgelinge en ander gemeenskapsaktiwiteit."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Boodskappe",
         "content": "Gesels met ander skrywers en beta-lesers en werk saam aan projekte."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profiel",
         "content": "Bestuur jou persoonlike inligting, voorkeure en rekeninginstellings."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Werkswinkel",
         "content": "Jou kreatiewe ruimte om jou stories en heelalle te skryf, te redigeer en te bestuur."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Hierdie sybalk gee vinnige toegang tot belangrike funksies en gereedskap."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Gereed om te skep?",
       "content": "As skrywer is jou Werkswinkel waar die towerkrag gebeur! Begin 'n nuwe storie, skryf verder aan 'n bestaande een of bou jou heelal uit. Jou lesers wag!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Gereed om te verken?",
       "content": "As leser is Ontdek jou poort na wonderlike stories! Verken nuwe genres, volg jou gunstelingskrywers en bou jou leeslyste. Lekker lees!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Gaan na Werkswinkel",
+    "readerActionButton": "Gaan na Ontdek",
     "takeTour": "Nuut hier? Neem 'n vinnige toer deur jou paneel!"
   },
   "workshop": {
@@ -80,7 +80,7 @@
       "content": "Jou Werkswinkel is die hart van jou kreatiewe reis op Literary Universe. Hier kan jy jou stories en heelalle skep, bestuur en saam met ander daaraan werk."
     },
     "theWay": {
-      "title": "The Way of the Author",
+      "title": "Die Pad van die Outeur",
       "content": "Volg jou vordering as skrywer met The Way of the Author. Hierdie spelstelsel help jou om vlakke te klim deur skryfmylpale te bereik en aan die gemeenskap deel te neem. Klik hier om meer te leer oor hoe dit werk."
     },
     "startCreating": {
@@ -300,7 +300,7 @@
       "content": "Klik op die titel om dit te wysig."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Skrywer se notas",
       "content": "Skryf persoonlike notas oor jou hoofstuk of sommer net 'n boodskap aan jou gehoor. Dit word voor die hoofstuk aan jou lesers gewys (net soos hier) en is 'n goeie manier om aankondigings te maak of gedagtes oor die storie tot dusver te deel."
     },
     "storyText": {
@@ -328,11 +328,11 @@
       "content": "Bekyk en beantwoord kommentaar op hierdie hoofstuk van beta-lesers, medewerkers en ander lesers. Gesels met jou gehoor en kry waardevolle terugvoer."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Doen-lys en take",
       "content": "Voordat jy publiseer, is daar belangrike dinge om na te gaan. 'n Taaklys vir voor publikasie en ander kleiner, interessante dinge om na te kyk, skuil hier."
     },
     "ai": {
-      "title": "AI Assistant",
+      "title": "KI-assistent",
       "content": "Vra die assistent oor jou storie, heelal en ensiklopedie. Dit kan konsekwentheid nagaan, 'n passasie proeflees of iets naslaan. Dit beantwoord vrae oor jou skryfwerk en skryf nie vir jou nie. Dit werk met jou eie API-sleutel, wat jy in jou instellings byvoeg."
     },
     "getStarted": {
@@ -386,7 +386,7 @@
       "content": "Gaan gerus deur jou ensiklopedie se instellings: daar kies jy watter kategorieë jy wil gebruik, stel jy 'n welkomsboodskap en reël jy die ander besonderhede."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Gereed om te skep!",
       "content": "Nou ken jy die grondbeginsels! Gaan terug na jou werkswinkel om verder aan jou heelal te bou, of begin inskrywings by jou ensiklopedie voeg. Lekker skryf!"
     }
   },

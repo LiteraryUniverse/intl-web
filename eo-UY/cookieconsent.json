@@ -13,7 +13,7 @@
     "acceptNecessaryBtn": "Rifuzi ĉiujn 🙅",
     "savePreferencesBtn": "Konservi preferojn 💾",
     "closeIconLabel": "Fermi la modalon",
-    "serviceCounterLabel": "Service|Services",
+    "serviceCounterLabel": "Servo|Servoj",
     "sections": [
       {
         "title": "Uzo de kuketoj 🍪",
@@ -25,7 +25,7 @@
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
+        "title": "Analitiko 📊",
         "description": "Ni uzas diversajn analizajn servojn por ricevi informojn pri tio, kiel vi uzas nian retejon, kaj por plibonigi niajn reklamajn klopodojn.\n<ul>\n<li>Analizo (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Mezuras la uzadon, rendimenton kaj erarojn de la retejo por plibonigi Literary Universe. Neniuj kuketoj estas metataj por analizo, sed limigitaj teknikaj datumoj kaj identigiloj povas esti traktataj. Konsento necesas.</li>\n<li>Recelado (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Helpas nin taksi kampanjojn kaj montri koncernajn reklamojn pri Literary Universe en aliaj retejoj. Neniuj kuketoj estas metataj en nia retejo por tio, sed similaj teknologioj aŭ identigiloj povas esti uzataj. Konsento necesas.</li>\n</ul>",
         "linkedCategory": "analytics"
       },

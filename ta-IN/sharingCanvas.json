@@ -1,5 +1,5 @@
 {
-	"sharing.canvas.by": "by",
-	"sharing.canvas.chapter": "Chapter {chapterNumber}",
-	"sharing.canvas.publishesOn": "Publishes on {date}"
+	"sharing.canvas.by": "எழுதியவர்",
+	"sharing.canvas.chapter": "அத்தியாயம் {chapterNumber}",
+	"sharing.canvas.publishesOn": "{date} அன்று வெளியாகும்"
 }

@@ -1,420 +1,420 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
-    "skip": "Skip Tour",
-    "close": "Close Tour",
-    "end": "End Tour",
-    "progress": "Step {current, number} of {total, number}",
-    "keyboardHint": "Use arrow keys to navigate, ESC to close",
-    "start": "Start Tour"
+    "next": "རྗེས་མ",
+    "previous": "སྔོན་མ",
+    "skip": "ལམ་སྟོན་བཞག",
+    "close": "ལམ་སྟོན་ཁ་བསྡམ",
+    "end": "ལམ་སྟོན་མཇུག་བསྡུ",
+    "progress": "གོ་རིམ་ {current, number} / {total, number}",
+    "keyboardHint": "སྐྱོད་པར་མདའ་རྟགས་ལྡེ་མིག་བེད་སྤྱོད་གནང་། ཁ་བསྡམ་པར་ ESC མནན།",
+    "start": "ལམ་སྟོན་འགོ་འཛུགས"
   },
   "dashboard": {
-    "title": "Welcome to Your Dashboard",
+    "title": "ཁྱེད་ཀྱི་གཙོ་ངོས་ལ་ཕེབས་པར་དགའ་བསུ་ཞུ།",
     "welcome": {
-      "title": "Welcome to Literary Universe",
-      "content": "Let's take a quick tour of your dashboard to help you get started with your writing journey."
+      "title": "Literary Universe ལ་ཕེབས་པར་དགའ་བསུ་ཞུ།",
+      "content": "ཁྱེད་ཀྱི་རྩོམ་འབྲིའི་ལམ་བུ་འགོ་འཛུགས་ཐུབ་པར་གཙོ་ངོས་ཀྱི་ལམ་སྟོན་མགྱོགས་པོ་ཞིག་བྱེད།"
     },
     "topMenu": {
-      "title": "Main Navigation",
-      "content": "This is your main navigation menu. Let's go through each item."
+      "title": "གཙོ་བོའི་སྐྱོད་ཐོ།",
+      "content": "འདི་ཁྱེད་ཀྱི་གཙོ་བོའི་སྐྱོད་ཐོ་ཡིན། རྣམ་གྲངས་རེ་རེ་བཞིན་ལྟ་ཞིབ་བྱེད།"
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
-        "content": "Your personal homepage with activity updates, and access to your workshop, library, and social features."
+        "title": "གཙོ་ངོས",
+        "content": "ལས་འགུལ་གསར་པ་དང་། ཁྱེད་ཀྱི་རྩོམ་ཁང་། དཔེ་མཛོད། སྤྱི་ཚོགས་ཀྱི་ནུས་པ་རྣམས་ལ་འཛུལ་ཆོག་པའི་ཁྱེད་རང་གི་གཙོ་ངོས།"
       },
       "discovery": {
-        "title": "Discovery",
-        "content": "Explore stories and universes created by other users. Read behind the scenes and in-depth blog posts from the authors. Find your next favorite read!"
+        "title": "འཚོལ་སྙེག",
+        "content": "སྤྱོད་མཁན་གཞན་གྱིས་བཟོས་པའི་སྒྲུང་དང་འཇིག་རྟེན་ལ་འཚོལ་ཞིབ་གནང་། རྩོམ་པ་པོ་ཚོའི་རྒྱབ་ལྗོངས་དང་ཞིབ་ཕྲའི་བློག་རྩོམ་ཀློག ཁྱེད་ཀྱིས་དགའ་ཤོས་ཀྱི་ཀློག་དེབ་གསར་པ་རྙེད།"
       },
       "social": {
-        "title": "Social",
-        "content": "Shared joy is 10x the joy! Find groups of like minded people, join our Discord and discover who else is on Literary Universe!"
+        "title": "སྤྱི་ཚོགས",
+        "content": "མཉམ་སྤྱོད་ཀྱི་དགའ་བ་ནི་ལྡབ་བཅུ་ཡིན། བསམ་བློ་མཐུན་པའི་མི་ཚོགས་རྙེད། ང་ཚོའི་ Discord ལ་ཞུགས། Literary Universe ནང་མི་གཞན་སུ་ཡོད་པ་ཤེས།"
       },
       "scratchpad": {
-        "title": "Scratchpad",
-        "content": "Scratchpad is your personal notebook that is always available for you to jot down ideas, notes, and thoughts."
+        "title": "སྒྲིག་འཛུགས།",
+        "content": "འདི་ནི་ཁྱེད་ཀྱི་སྒེར་གྱི་ཟིན་དེབ་ཡིན། བསམ་ཚུལ་དང་ཟིན་བྲིས། བསམ་བློ་འབྲི་བར་དུས་རྟག་ཏུ་སྤྱོད་ཆོག"
       },
       "notifications": {
-        "title": "Notifications",
-        "content": "Stay updated with comments, follows, and other community interactions."
+        "title": "བརྡ་ཐོ",
+        "content": "བསམ་ཚུལ་དང་། རྗེས་འབྲང་། སྤྱི་ཚོགས་ཀྱི་འབྲེལ་བ་གཞན་གྱི་གནས་ཚུལ་གསར་པ་ཤེས་པར་བྱེད།"
       },
       "messages": {
-        "title": "Messages",
-        "content": "Communicate with other writers, beta readers, and collaborate on projects."
+        "title": "འཕྲིན་ཡིག",
+        "content": "རྩོམ་པ་པོ་གཞན་དང་ཀློག་པ་པོ་སྔོན་ཚོད་རྣམས་དང་འབྲེལ་བ་བྱས་ཏེ་ལས་གཞི་ལ་མཉམ་ལས་བྱེད།"
       },
       "profile": {
-        "title": "Profile",
-        "content": "Manage your personal information, preferences, and account settings."
+        "title": "ངོ་སྤྲོད",
+        "content": "ཁྱེད་ཀྱི་སྒེར་གྱི་གནས་ཚུལ་དང་། དགའ་འདེམས། རྩིས་ཐོའི་སྒྲིག་འགོད་བདག་སྐྱོང་གནང་།"
       },
       "workshop": {
-        "title": "Workshop",
-        "content": "Your creative space for writing, editing, and managing your stories and universes."
+        "title": "རྩོམ་ཁང",
+        "content": "ཁྱེད་ཀྱི་སྒྲུང་དང་འཇིག་རྟེན་འབྲི་བ། ཞུ་དག་བྱེད་པ། བདག་སྐྱོང་བྱེད་སའི་གསར་གཏོད་ཀྱི་ས་ཁོངས།"
       },
       "library": {
-        "title": "Your Library",
-        "content": "Access all your saved stories, reading lists, and downloaded content in one place."
+        "title": "ཁྱེད་ཀྱི་དཔེ་མཛོད",
+        "content": "ཉར་ཚགས་བྱས་པའི་སྒྲུང་དང་། ཀློག་ཐོ། ཕབ་ལེན་བྱས་པའི་ནང་དོན་ཚང་མ་གནས་གཅིག་ཏུ་སྤྱོད།"
       }
     },
     "leftMenu": {
-      "title": "Quick Access Menu",
-      "content": "This sidebar provides quick access to important features and tools."
+      "title": "མྱུར་འཛུལ་ཐོ།",
+      "content": "ཟུར་ཐོ་འདིས་ནུས་པ་དང་ལག་ཆ་གལ་ཆེན་རྣམས་ལ་མྱུར་དུ་འཛུལ་ཆོག"
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
-      "content": "As a writer, your Workshop is where the magic happens! Start a new story, continue writing an existing one, or build out your universe. Your readers are waiting!"
+      "title": "གསར་གཏོད་བྱེད་པར་གྲ་སྒྲིག་ཡོད་དམ།",
+      "content": "རྩོམ་པ་པོ་ཞིག་གི་ཆ་ནས། རྩོམ་ཁང་ནི་སྒྱུ་འཕྲུལ་འབྱུང་སའི་གནས་ཡིན། སྒྲུང་གསར་པ་འགོ་འཛུགས་སམ། ཡོད་བཞིན་པའི་སྒྲུང་མུ་མཐུད་འབྲི་བའམ། ཁྱེད་ཀྱི་འཇིག་རྟེན་བཟོ། ཀློག་པ་པོ་ཚོས་སྒུག་བཞིན་ཡོད།"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
-      "content": "As a reader, Discovery is your gateway to amazing stories! Explore new genres, follow your favorite authors, and build your reading lists. Happy reading!"
+      "title": "འཚོལ་ཞིབ་བྱེད་པར་གྲ་སྒྲིག་ཡོད་དམ།",
+      "content": "ཀློག་པ་པོ་ཞིག་གི་ཆ་ནས། འཚོལ་སྙེག་ནི་སྒྲུང་ཡ་མཚན་ཅན་ལ་འཛུལ་བའི་སྒོ་ཡིན། རིགས་གསར་པ་ལ་འཚོལ་ཞིབ་བྱེད། དགའ་ཤོས་ཀྱི་རྩོམ་པ་པོ་རྗེས་འབྲང་བྱེད། ཀློག་ཐོ་བཟོ། ཀློག་པ་བདེ་བར་ཤོག"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
-    "takeTour": "New here? Take a quick tour of your dashboard!"
+    "writerActionButton": "རྩོམ་ཁང་ལ་འགྲོ",
+    "readerActionButton": "འཚོལ་སྙེག་ལ་འགྲོ",
+    "takeTour": "འདིར་གསར་པ་ཡིན་ནམ། ཁྱེད་ཀྱི་གཙོ་ངོས་ཀྱི་ལམ་སྟོན་མགྱོགས་པོ་ཞིག་ལྟོས།"
   },
   "workshop": {
-    "title": "Welcome to Your Workshop",
+    "title": "ཁྱེད་ཀྱི་རྩོམ་ཁང་ལ་ཕེབས་པར་དགའ་བསུ་ཞུ།",
     "welcome": {
-      "title": "Welcome to Literary Universe Workshop",
-      "content": "Your Workshop is the heart of your creative journey on Literary Universe. Here you can create, manage, and collaborate on your stories and universes."
+      "title": "Literary Universe རྩོམ་ཁང་ལ་ཕེབས་པར་དགའ་བསུ་ཞུ།",
+      "content": "རྩོམ་ཁང་ནི་ Literary Universe ནང་ཁྱེད་ཀྱི་གསར་གཏོད་ལམ་བུའི་སྙིང་པོ་ཡིན། འདིར་ཁྱེད་ཀྱི་སྒྲུང་དང་འཇིག་རྟེན་བཟོ་བ། བདག་སྐྱོང་། མཉམ་ལས་བྱེད་ཆོག"
     },
     "theWay": {
-      "title": "The Way of the Author",
-      "content": "Track your progress as a writer with The Way of the Author. This gamified system helps you level up by completing writing milestones and engaging with the community. Click here to learn more about how it works."
+      "title": "རྩོམ་པ་པོའི་ལམ།",
+      "content": "རྩོམ་པ་པོའི་ལམ་གྱིས་རྩོམ་པ་པོ་ཞིག་གི་ཆ་ནས་ཁྱེད་ཀྱི་ཡར་རྒྱས་རྗེས་འདེད་བྱེད། རྩེད་མོའི་རྣམ་པའི་ལམ་ལུགས་འདིས་རྩོམ་འབྲིའི་མཚམས་རྟགས་གྲུབ་པ་དང་སྤྱི་ཚོགས་ལ་ཞུགས་པའི་སྒོ་ནས་རིམ་པ་ཡར་འཕར་བར་རོགས་བྱེད། དེ་ཇི་ལྟར་ལས་ཀ་བྱེད་ཚུལ་ཤེས་པར་འདིར་མནན།"
     },
     "startCreating": {
-      "title": "Start Something New",
-      "content": "Start creating asks what you want to make: a universe for stories that share a world, a story that stands on its own, fan fiction, or a comic. It walks you through the first decisions and leaves you with a draft. Nothing is published until you publish it."
+      "title": "གསར་པ་ཞིག་འགོ་འཛུགས",
+      "content": "གསར་གཏོད་འགོ་འཛུགས་ཀྱིས་ཁྱེད་ཀྱིས་ཅི་ཞིག་བཟོ་འདོད་དྲི་གི་ཡོད། འཇིག་རྟེན་གཅིག་མཉམ་སྤྱོད་བྱེད་པའི་སྒྲུང་ཚོའི་འཇིག་རྟེན་ཞིག སྒྲུང་རང་རྐྱ་ཞིག དགའ་མོས་སྒྲུང་ཞིག་གམ། རི་མོའི་སྒྲུང་ཞིག དེས་ཐོག་མའི་ཐག་གཅོད་རྣམས་ལ་ལམ་སྟོན་བྱས་ནས་ཟིན་བྲིས་ཀྱི་མ་ཡིག་ཅིག་སྤྲོད། ཁྱེད་ཀྱིས་མ་སྤེལ་བར་དུ་ཅི་ཡང་མི་སྤེལ།"
     },
     "projects": {
-      "title": "All Your Projects",
-      "content": "Every universe, story, comic and audiobook you own or work on is listed here. The buttons on the right switch between covers and a compact list. Invitations to collaborate, translate or beta read show up above the list as requests you can accept or decline."
+      "title": "ཁྱེད་ཀྱི་ལས་གཞི་ཚང་མ།",
+      "content": "ཁྱེད་ཀྱི་བདག་དབང་ཡོད་པའམ་ལས་ཀ་བྱེད་བཞིན་པའི་འཇིག་རྟེན་དང་། སྒྲུང་། རི་མོའི་སྒྲུང་། སྒྲ་དེབ་ཚང་མ་འདིར་ཐོ་འགོད་ཡོད། གཡས་ཕྱོགས་ཀྱི་མཐེབ་གནོན་གྱིས་ཁེབས་ཤོག་དང་ཐོ་ཆུང་བར་བརྗེ། མཉམ་ལས་དང་། ཡིག་སྒྱུར། སྔོན་ཚོད་ཀློག་པའི་མགྲོན་འབོད་རྣམས་ཐོའི་སྟེང་དུ་ཁྱེད་ཀྱིས་དང་ལེན་ནམ་ཁས་མི་ལེན་བྱེད་ཆོག་པའི་རེ་ཞུ་ལྟར་མངོན།"
     },
     "filters": {
-      "title": "Find the Project You Need",
-      "content": "Access narrows the list to projects you own, projects you are on the team for, translations, or stories you review as a beta reader. Format and Status narrow it further, and Sort puts the most recently updated project first."
+      "title": "ཁྱེད་ལ་དགོས་པའི་ལས་གཞི་འཚོལ",
+      "content": "འཛུལ་དབང་གིས་ཐོ་དེ་ཁྱེད་ཀྱི་བདག་དབང་ཡོད་པའི་ལས་གཞི་དང་། ཁྱེད་ཚོགས་མི་ཡིན་པའི་ལས་གཞི། ཡིག་སྒྱུར། ཡང་ན་ཀློག་པ་པོ་སྔོན་ཚོད་ཀྱི་ཆ་ནས་བསྐྱར་ཞིབ་བྱེད་པའི་སྒྲུང་ལ་ཚོད་འཛིན་བྱེད། རྣམ་གཞག་དང་གནས་སྟངས་ཀྱིས་དེ་བས་ཚོད་འཛིན་བྱེད། གོ་རིམ་གྱིས་ཉེ་ཆར་གསར་བསྒྱུར་བྱས་པའི་ལས་གཞི་ཐོག་མར་འཇོག"
     },
     "theWayFinish": {
-      "title": "Continue Your Journey",
-      "content": "Remember to check back here to see your progress on The Way of the Author. Keep writing, collaborating, and engaging with the community to level up! Now, let's start writing!"
+      "title": "ཁྱེད་ཀྱི་ལམ་བུ་མུ་མཐུད",
+      "content": "རྩོམ་པ་པོའི་ལམ་ནང་ཁྱེད་ཀྱི་ཡར་རྒྱས་ལྟ་བར་འདིར་ཡང་ཡང་ལོག་ཤོག རིམ་པ་ཡར་འཕར་བར་རྩོམ་འབྲི་དང་། མཉམ་ལས། སྤྱི་ཚོགས་ལ་ཞུགས་པ་མུ་མཐུད་གནང་། ད་འབྲི་འགོ་འཛུགས།"
     }
   },
   "library": {
-    "title": "Your Personal Library",
+    "title": "ཁྱེད་ཀྱི་སྒེར་གྱི་དཔེ་མཛོད",
     "continueReading": {
-      "title": "Continue Reading",
-      "content": "Welcome to your personal library! Here you can see the stories and universes you've added to track your reading progress. The Continue Reading section shows your most recently accessed content so you can easily pick up where you left off."
+      "title": "མུ་མཐུད་ཀློག",
+      "content": "ཁྱེད་ཀྱི་སྒེར་གྱི་དཔེ་མཛོད་ལ་ཕེབས་པར་དགའ་བསུ་ཞུ། འདིར་ཁྱེད་ཀྱིས་ཀློག་པའི་ཡར་རྒྱས་རྗེས་འདེད་བྱེད་ཆེད་བསྣན་པའི་སྒྲུང་དང་འཇིག་རྟེན་མཐོང་ཐུབ། མུ་མཐུད་ཀློག་གི་སྡེ་ཚན་ནང་ཉེ་ཆར་ཁ་ཕྱེ་བའི་ནང་དོན་སྟོན་པས་མཚམས་བཞག་སར་སླ་བོར་མུ་མཐུད་ཐུབ།"
     },
     "all": {
-      "title": "Your Complete Library",
-      "content": "This tab shows everything in your library. The tabs beside it narrow it down to stories, purchases, audiobooks, manga and comics, or universes. Add a story or universe to your library to get updates and keep your place."
+      "title": "ཁྱེད་ཀྱི་དཔེ་མཛོད་ཆ་ཚང",
+      "content": "ཤོག་བྱང་འདིས་ཁྱེད་ཀྱི་དཔེ་མཛོད་ནང་གི་དངོས་པོ་ཚང་མ་སྟོན། དེའི་འགྲམ་གྱི་ཤོག་བྱང་རྣམས་ཀྱིས་སྒྲུང་དང་། ཉོས་ཟིན་པ། སྒྲ་དེབ། མང་ག་དང་རི་མོའི་སྒྲུང་། འཇིག་རྟེན་དུ་ཚོད་འཛིན་བྱེད། གསར་འགྱུར་ཐོབ་པ་དང་མཚམས་ཉར་བར་སྒྲུང་ངམ་འཇིག་རྟེན་ཞིག་ཁྱེད་ཀྱི་དཔེ་མཛོད་ལ་སྣོན།"
     },
     "stories": {
-      "title": "Your Stories",
-      "content": "All the stories you've added to your library are organized here. Keep track of your reading progress, get notified about new chapters, and never lose your place in your favorite tales."
+      "title": "ཁྱེད་ཀྱི་སྒྲུང",
+      "content": "ཁྱེད་ཀྱི་དཔེ་མཛོད་ལ་བསྣན་པའི་སྒྲུང་ཚང་མ་འདིར་སྒྲིག་ཡོད། ཀློག་པའི་ཡར་རྒྱས་རྗེས་འདེད་དང་། ལེའུ་གསར་པའི་བརྡ་ཐོ་ཐོབ། དགའ་ཤོས་ཀྱི་སྒྲུང་ནང་ཁྱེད་ཀྱི་མཚམས་ནམ་ཡང་མི་བརླག"
     },
     "universes": {
-      "title": "Your Universes",
-      "content": "Universes you've added to your library appear here. Stay updated on new stories within these universes, explore their encyclopedias, and engage with the community features."
+      "title": "ཁྱེད་ཀྱི་འཇིག་རྟེན",
+      "content": "ཁྱེད་ཀྱི་དཔེ་མཛོད་ལ་བསྣན་པའི་འཇིག་རྟེན་རྣམས་འདིར་མངོན། འཇིག་རྟེན་དེ་དག་ནང་གི་སྒྲུང་གསར་པ་ཤེས་པ་དང་། དེ་དག་གི་ཚིག་མཛོད་ལ་འཚོལ་ཞིབ། སྤྱི་ཚོགས་ཀྱི་ནུས་པ་ལ་ཞུགས།"
     },
     "readingLists": {
-      "title": "Reading Lists",
-      "content": "Create and manage your personal reading lists here. Organize stories by themes, series, or any criteria that makes sense to you. Share your lists with others or keep them private."
+      "title": "ཀློག་ཐོ།",
+      "content": "འདིར་ཁྱེད་ཀྱི་སྒེར་གྱི་ཀློག་ཐོ་བཟོ་བ་དང་བདག་སྐྱོང་བྱེད། སྒྲུང་རྣམས་བརྗོད་གཞི་དང་། རིམ་པ། ཡང་ན་ཁྱེད་ལ་འཐད་པའི་ཚད་གཞི་གང་རུང་ལྟར་སྒྲིག ཐོ་དེ་གཞན་ལ་མཉམ་སྤྱོད་བྱེད་པའམ་སྒེར་དུ་ཉར།"
     },
     "personalNotes": {
-      "title": "Personal Notes",
-      "content": "With a platform subscription, you can add personal notes to any story, universe, or encyclopedia entry. Keep track of your thoughts, theories, and insights as you read and explore Literary Universe."
+      "title": "སྒེར་གྱི་ཟིན་བྲིས",
+      "content": "སྟེགས་བུའི་མཁོ་མངགས་ཡོད་ན། སྒྲུང་དང་། འཇིག་རྟེན། ཚིག་མཛོད་ཀྱི་འཇུག་ཐོ་གང་རུང་ལ་སྒེར་གྱི་ཟིན་བྲིས་སྣོན་ཆོག Literary Universe ཀློག་པ་དང་འཚོལ་ཞིབ་བྱེད་སྐབས་ཁྱེད་ཀྱི་བསམ་བློ་དང་། ལྟ་བ། རྟོགས་པ་རྣམས་ཉར།"
     },
     "getStarted": {
-      "title": "Ready to Build Your Library?",
-      "content": "Start adding stories and universes to your library from Discovery. Track your reading progress, create reading lists, and enhance your experience with personal notes. Your literary journey awaits!"
+      "title": "ཁྱེད་ཀྱི་དཔེ་མཛོད་བཟོ་བར་གྲ་སྒྲིག་ཡོད་དམ།",
+      "content": "འཚོལ་སྙེག་ནས་སྒྲུང་དང་འཇིག་རྟེན་ཁྱེད་ཀྱི་དཔེ་མཛོད་ལ་སྣོན་འགོ་འཛུགས། ཀློག་པའི་ཡར་རྒྱས་རྗེས་འདེད། ཀློག་ཐོ་བཟོ། སྒེར་གྱི་ཟིན་བྲིས་ཀྱིས་ཉམས་མྱོང་ལེགས་སུ་གཏོང་། ཁྱེད་ཀྱི་རྩོམ་རིག་གི་ལམ་བུས་སྒུག་བཞིན་ཡོད།"
     }
   },
   "universe": {
-    "title": "Universe Workshop",
+    "title": "འཇིག་རྟེན་གྱི་རྩོམ་ཁང",
     "welcome": {
-      "title": "Welcome to Your Universe Workshop!",
-      "content": "Congratulations on creating your first universe! This is your command center for building and managing your literary world. Let's explore all the powerful tools available to bring your universe to life."
+      "title": "ཁྱེད་ཀྱི་འཇིག་རྟེན་གྱི་རྩོམ་ཁང་ལ་ཕེབས་པར་དགའ་བསུ་ཞུ།",
+      "content": "ཁྱེད་ཀྱིས་འཇིག་རྟེན་དང་པོ་བཟོས་པར་བཀྲ་ཤིས་བདེ་ལེགས། འདི་ནི་ཁྱེད་ཀྱི་རྩོམ་རིག་འཇིག་རྟེན་བཟོ་བ་དང་བདག་སྐྱོང་བྱེད་སའི་བཀོད་འདོམས་ལྟེ་བ་ཡིན། ཁྱེད་ཀྱི་འཇིག་རྟེན་ལ་སྲོག་སྤྲོད་ཐུབ་པའི་ལག་ཆ་ནུས་ལྡན་ཚང་མར་ལྟ་ཞིབ་བྱེད།"
     },
     "stories": {
-      "title": "Manage Your Stories",
-      "content": "This is where you manage all the stories within your universe. Create new stories, edit existing ones, and organize your narrative across multiple interconnected tales. Each story can benefit from the shared universe encyclopedia and community features."
+      "title": "ཁྱེད་ཀྱི་སྒྲུང་བདག་སྐྱོང",
+      "content": "འདིར་ཁྱེད་ཀྱི་འཇིག་རྟེན་ནང་གི་སྒྲུང་ཚང་མ་བདག་སྐྱོང་བྱེད། སྒྲུང་གསར་པ་བཟོ། ཡོད་བཞིན་པ་ཞུ་དག་བྱེད། ཕན་ཚུན་འབྲེལ་བའི་སྒྲུང་མང་པོའི་ནང་ཁྱེད་ཀྱི་གཏམ་རྒྱུད་སྒྲིག སྒྲུང་རེ་རེས་འཇིག་རྟེན་གྱི་མཉམ་སྤྱོད་ཚིག་མཛོད་དང་སྤྱི་ཚོགས་ཀྱི་ནུས་པ་ལས་ཕན་ཐོབ།"
     },
     "encyclopedia": {
-      "title": "Build Your Encyclopedia",
-      "content": "Create and manage your universe's encyclopedia - the knowledge base that brings your world to life. Add characters, locations, lore, and other details that readers can explore. A rich encyclopedia makes your universe more immersive and helps readers understand the context of your stories."
+      "title": "ཁྱེད་ཀྱི་ཚིག་མཛོད་བཟོ",
+      "content": "ཁྱེད་ཀྱི་འཇིག་རྟེན་གྱི་ཚིག་མཛོད་བཟོ་བ་དང་བདག་སྐྱོང་བྱེད། དེ་ནི་ཁྱེད་ཀྱི་འཇིག་རྟེན་ལ་སྲོག་སྤྲོད་པའི་ཤེས་བྱའི་མཛོད་ཡིན། མི་སྣ་དང་། ས་གནས། ལོ་རྒྱུས། ཀློག་པ་པོས་འཚོལ་ཞིབ་བྱེད་ཐུབ་པའི་ཞིབ་ཕྲ་གཞན་སྣོན། ཚིག་མཛོད་ཕྱུག་པོ་ཞིག་གིས་ཁྱེད་ཀྱི་འཇིག་རྟེན་ཉམས་མྱོང་དུ་སྐྱེ་བ་དང་ཀློག་པ་པོས་ཁྱེད་ཀྱི་སྒྲུང་གི་རྒྱབ་ལྗོངས་གོ་བར་རོགས་བྱེད།"
     },
     "page": {
-      "title": "Your Universe Page",
-      "content": "This is your universe's public page where visitors can learn about your world, read your stories, explore the encyclopedia, and engage with your community. Customize this page to showcase your universe and attract new readers."
+      "title": "ཁྱེད་ཀྱི་འཇིག་རྟེན་གྱི་ཤོག་ངོས",
+      "content": "འདི་ནི་ཁྱེད་ཀྱི་འཇིག་རྟེན་གྱི་སྤྱི་སྤྱོད་ཤོག་ངོས་ཡིན། འཚམས་འདྲི་བས་འདིར་ཁྱེད་ཀྱི་འཇིག་རྟེན་སྐོར་ཤེས་པ་དང་། སྒྲུང་ཀློག་པ། ཚིག་མཛོད་ལ་འཚོལ་ཞིབ། ཁྱེད་ཀྱི་སྤྱི་ཚོགས་ལ་ཞུགས་ཐུབ། ཁྱེད་ཀྱི་འཇིག་རྟེན་སྟོན་པ་དང་ཀློག་པ་པོ་གསར་པ་འདྲེན་པར་ཤོག་ངོས་འདི་རང་མོས་སུ་བཟོ།"
     },
     "translations": {
-      "title": "Manage Translations",
-      "content": "Coordinate translations of your universe content into other languages. Manage translators, track progress, and ensure your stories reach a global audience. Translations help you connect with readers worldwide."
+      "title": "ཡིག་སྒྱུར་བདག་སྐྱོང",
+      "content": "ཁྱེད་ཀྱི་འཇིག་རྟེན་གྱི་ནང་དོན་སྐད་ཡིག་གཞན་དུ་ཡིག་སྒྱུར་བྱེད་པ་མཉམ་སྒྲིག་བྱེད། ཡིག་སྒྱུར་བ་བདག་སྐྱོང་དང་ཡར་རྒྱས་རྗེས་འདེད་བྱས་ཏེ་ཁྱེད་ཀྱི་སྒྲུང་འཛམ་གླིང་གི་ཀློག་པ་པོར་སླེབས་པར་བྱེད། ཡིག་སྒྱུར་གྱིས་འཛམ་གླིང་ཡོངས་ཀྱི་ཀློག་པ་པོ་དང་འབྲེལ་བར་རོགས་བྱེད།"
     },
     "fanManager": {
-      "title": "Fan Manager",
-      "content": "Manage fan interactions and creations inspired by your universe. Track fan fiction, art, and other community content. Engage with your fans and build a thriving community around your world."
+      "title": "དགའ་མོས་པ་བདག་སྐྱོང",
+      "content": "ཁྱེད་ཀྱི་འཇིག་རྟེན་ལས་སྐུལ་སློང་ཐོབ་པའི་དགའ་མོས་པའི་འབྲེལ་བ་དང་གསར་གཏོད་བདག་སྐྱོང་བྱེད། དགའ་མོས་སྒྲུང་དང་། རི་མོ། སྤྱི་ཚོགས་ཀྱི་ནང་དོན་གཞན་རྗེས་འདེད་བྱེད། ཁྱེད་ཀྱི་དགའ་མོས་པ་དང་འབྲེལ་བ་བྱས་ཏེ་ཁྱེད་ཀྱི་འཇིག་རྟེན་གྱི་མཐའ་སྐོར་དུ་སྤྱི་ཚོགས་འཕེལ་རྒྱས་ཅན་ཞིག་བཟོ།"
     },
     "statistics": {
-      "title": "Track Your Success",
-      "content": "Monitor your universe's performance with detailed analytics. See reader engagement, popular stories, encyclopedia views, and other metrics that help you understand what resonates with your audience."
+      "title": "ཁྱེད་ཀྱི་གྲུབ་འབྲས་རྗེས་འདེད",
+      "content": "ཞིབ་ཕྲའི་དབྱེ་ཞིབ་ཀྱིས་ཁྱེད་ཀྱི་འཇིག་རྟེན་གྱི་གྲུབ་འབྲས་ལ་ལྟ་རྟོག་བྱེད། ཀློག་པ་པོའི་ཞུགས་ཚད་དང་། དར་ཁྱབ་ཆེ་བའི་སྒྲུང་། ཚིག་མཛོད་ཀྱི་ལྟ་ཐེངས། ཁྱེད་ཀྱི་ཀློག་པ་པོར་ཅི་ཞིག་དགའ་བ་གོ་བར་རོགས་པའི་ཚད་གཞི་གཞན་ལྟོས།"
     },
     "forum": {
-      "title": "Internal Planning Forum",
-      "content": "Your universe's internal forum for planning and coordination with collaborators and translators. Discuss story arcs, world-building details, and coordinate your creative efforts. This private space helps your team work together effectively."
+      "title": "ནང་ཁུལ་འཆར་འགོད་གྲོས་ཚོགས",
+      "content": "མཉམ་ལས་པ་དང་ཡིག་སྒྱུར་བ་དང་མཉམ་དུ་འཆར་འགོད་དང་མཉམ་སྒྲིག་བྱེད་ཆེད་ཁྱེད་ཀྱི་འཇིག་རྟེན་གྱི་ནང་ཁུལ་གྲོས་ཚོགས། སྒྲུང་གི་བརྒྱུད་རིམ་དང་འཇིག་རྟེན་བཟོ་བའི་ཞིབ་ཕྲ་གྲོས་བསྡུར་བྱས་ཏེ་གསར་གཏོད་ཀྱི་འབད་བརྩོན་མཉམ་སྒྲིག་བྱེད། སྒེར་གྱི་ས་ཁོངས་འདིས་ཁྱེད་ཀྱི་རུ་ཁག་ལ་ལེགས་པར་མཉམ་ལས་བྱེད་པར་རོགས་བྱེད།"
     },
     "collaborators": {
-      "title": "Manage Collaborators",
-      "content": "Invite writers, artists, and other creators to collaborate on your universe. Assign roles and permissions, manage access levels, and build a team to help develop your world together."
+      "title": "མཉམ་ལས་པ་བདག་སྐྱོང",
+      "content": "རྩོམ་པ་པོ་དང་། རི་མོ་བ། གསར་གཏོད་པ་གཞན་རྣམས་ཁྱེད་ཀྱི་འཇིག་རྟེན་ལ་མཉམ་ལས་བྱེད་པར་མགྲོན་འབོད་གནང་། འགན་དང་ཆོག་མཆན་སྤྲོད། འཛུལ་དབང་གི་རིམ་པ་བདག་སྐྱོང་བྱེད། ཁྱེད་ཀྱི་འཇིག་རྟེན་མཉམ་དུ་འཕེལ་རྒྱས་གཏོང་བའི་རུ་ཁག་ཅིག་བཟོ།"
     },
     "monetization": {
-      "title": "Revenue Settings",
-      "content": "Configure how you monetize your universe and its content. Set up premium access, manage subscriptions, and establish revenue sharing with collaborators. Turn your creative work into a sustainable income stream."
+      "title": "ཡོང་འབབ་ཀྱི་སྒྲིག་འགོད",
+      "content": "ཁྱེད་ཀྱི་འཇིག་རྟེན་དང་དེའི་ནང་དོན་ལས་ཡོང་འབབ་ཇི་ལྟར་ལེན་དགོས་སྒྲིག་འགོད་བྱེད། ཆེད་དམིགས་འཛུལ་དབང་བཟོ། མཁོ་མངགས་བདག་སྐྱོང་བྱེད། མཉམ་ལས་པ་དང་ཡོང་འབབ་བགོ་བཤའ་གཏན་འཁེལ་བྱེད། ཁྱེད་ཀྱི་གསར་གཏོད་ལས་ཀ་ཡུན་བརྟན་གྱི་ཡོང་འབབ་ཏུ་བསྒྱུར།"
     },
     "resolutionCenter": {
-      "title": "Resolution Center",
-      "content": "Handle disputes, content violations, and other issues that may arise in your universe. This centralized system helps maintain a positive community and resolve conflicts efficiently."
+      "title": "ཐག་གཅོད་ལྟེ་བ",
+      "content": "ཁྱེད་ཀྱི་འཇིག་རྟེན་ནང་འབྱུང་སྲིད་པའི་རྩོད་གླེང་དང་། ནང་དོན་གྱི་སྒྲིག་གཞི་ལས་འགལ་བ། དཀའ་ངལ་གཞན་ཐག་གཅོད་བྱེད། ལྟེ་བའི་ལམ་ལུགས་འདིས་སྤྱི་ཚོགས་ཡག་པོ་ཉར་བ་དང་འགལ་བ་མྱུར་དུ་སེལ་བར་རོགས་བྱེད།"
     },
     "settings": {
-      "title": "Universe Settings",
-      "content": "Configure your universe's core settings including privacy, access controls, categories, and other fundamental options. These settings determine how your universe operates and who can interact with it."
+      "title": "འཇིག་རྟེན་གྱི་སྒྲིག་འགོད",
+      "content": "སྒེར་དབང་དང་། འཛུལ་དབང་ཚོད་འཛིན། དབྱེ་ཚན། གདམ་ག་གཞི་རྩ་གཞན་བཅས་ཁྱེད་ཀྱི་འཇིག་རྟེན་གྱི་གཞི་རྩའི་སྒྲིག་འགོད་བྱེད། སྒྲིག་འགོད་འདི་དག་གིས་ཁྱེད་ཀྱི་འཇིག་རྟེན་ཇི་ལྟར་ལས་ཀ་བྱེད་པ་དང་སུས་དེ་དང་འབྲེལ་བ་བྱེད་ཆོག་པ་གཏན་འཁེལ་བྱེད།"
     },
     "forumSettings": {
-      "title": "Forum Configuration",
-      "content": "Fine-tune your universe forum settings. Create categories, set moderation rules, configure permissions, and customize the discussion spaces to best serve your community needs."
+      "title": "གྲོས་ཚོགས་ཀྱི་སྒྲིག་འགོད",
+      "content": "ཁྱེད་ཀྱི་འཇིག་རྟེན་གྱི་གྲོས་ཚོགས་ཀྱི་སྒྲིག་འགོད་ཞིབ་ཕྲར་བཅོས། དབྱེ་ཚན་བཟོ། བདག་སྐྱོང་གི་སྒྲིག་གཞི་གཏན་འཁེལ། ཆོག་མཆན་སྒྲིག ཁྱེད་ཀྱི་སྤྱི་ཚོགས་ཀྱི་དགོས་མཁོ་ལྟར་གྲོས་བསྡུར་གྱི་ས་ཁོངས་རང་མོས་སུ་བཟོ།"
     },
     "getStarted": {
-      "title": "Ready to Build Your Universe?",
-      "content": "You now have all the tools you need to create a rich, engaging universe. Start by adding some stories, building out your encyclopedia, and inviting collaborators. Your literary world awaits creation!"
+      "title": "ཁྱེད་ཀྱི་འཇིག་རྟེན་བཟོ་བར་གྲ་སྒྲིག་ཡོད་དམ།",
+      "content": "ད་ཁྱེད་ལ་འཇིག་རྟེན་ཕྱུག་པོ་དང་དྲང་འཐེན་ཅན་ཞིག་བཟོ་བར་དགོས་པའི་ལག་ཆ་ཚང་མ་ཡོད། སྒྲུང་ཁ་ཤས་སྣོན་པ་དང་། ཁྱེད་ཀྱི་ཚིག་མཛོད་བཟོ་བ། མཉམ་ལས་པ་མགྲོན་འབོད་བྱེད་པ་ནས་འགོ་འཛུགས། ཁྱེད་ཀྱི་རྩོམ་རིག་འཇིག་རྟེན་བཟོ་བར་སྒུག་བཞིན་ཡོད།"
     }
   },
   "story": {
-    "title": "Story Dashboard",
+    "title": "སྒྲུང་གི་གཙོ་ངོས",
     "welcome": {
-      "title": "Welcome to Your Story Dashboard!",
-      "content": "This is your story's command center where you manage all aspects of your narrative. Here you can write chapters, organize your story structure, collaborate with others, and track your progress. Let's explore the key features."
+      "title": "ཁྱེད་ཀྱི་སྒྲུང་གི་གཙོ་ངོས་ལ་ཕེབས་པར་དགའ་བསུ་ཞུ།",
+      "content": "འདི་ནི་ཁྱེད་ཀྱི་སྒྲུང་གི་བཀོད་འདོམས་ལྟེ་བ་ཡིན། འདིར་ཁྱེད་ཀྱི་གཏམ་རྒྱུད་ཀྱི་ཕྱོགས་ཚང་མ་བདག་སྐྱོང་བྱེད། ལེའུ་འབྲི་བ་དང་། སྒྲུང་གི་སྒྲོམ་གཞི་སྒྲིག་པ། གཞན་དང་མཉམ་ལས། ཡར་རྒྱས་རྗེས་འདེད་བྱེད་ཆོག ནུས་པ་གལ་ཆེན་རྣམས་ལ་ལྟ་ཞིབ་བྱེད།"
     },
     "addChapter": {
-      "title": "Adding New Chapters",
-      "content": "This is where you add new chapters to your story. Click the \"New chapter\" button to create a new chapter. Your story will automatically organize chapters in the correct order. You can also add chapters from the bottom of the chapter list."
+      "title": "ལེའུ་གསར་པ་སྣོན་པ",
+      "content": "འདིར་ཁྱེད་ཀྱི་སྒྲུང་ལ་ལེའུ་གསར་པ་སྣོན། ལེའུ་གསར་པ་བཟོ་བར་\"ལེའུ་གསར་པ\"ཞེས་པའི་མཐེབ་གནོན་ལ་མནན། ཁྱེད་ཀྱི་སྒྲུང་གིས་ལེའུ་རྣམས་རང་འགུལ་གྱིས་གོ་རིམ་ལྟར་སྒྲིག ལེའུའི་ཐོ་གཞུང་གི་མཐིལ་ནས་ཀྱང་ལེའུ་སྣོན་ཆོག"
     },
     "statistics": {
-      "title": "Track Your Progress",
-      "content": "Monitor your writing progress and audience engagement with detailed statistics. See how many readers you have, track chapter views, and analyze your story's performance over time."
+      "title": "ཁྱེད་ཀྱི་ཡར་རྒྱས་རྗེས་འདེད",
+      "content": "ཞིབ་ཕྲའི་གྲངས་ཐོས་ཁྱེད་ཀྱི་རྩོམ་འབྲིའི་ཡར་རྒྱས་དང་ཀློག་པ་པོའི་ཞུགས་ཚད་ལ་ལྟ་རྟོག་བྱེད། ཀློག་པ་པོ་ག་ཚོད་ཡོད་པ་ལྟོས། ལེའུའི་ལྟ་ཐེངས་རྗེས་འདེད། དུས་ཡུན་རིང་ཁྱེད་ཀྱི་སྒྲུང་གི་གྲུབ་འབྲས་དབྱེ་ཞིབ་བྱེད།"
     },
     "collaborators": {
-      "title": "Manage Collaborators",
-      "content": "Invite other writers to collaborate on your story. Assign different roles and permissions, coordinate writing efforts, and manage your creative team. Perfect for group writing projects."
+      "title": "མཉམ་ལས་པ་བདག་སྐྱོང",
+      "content": "རྩོམ་པ་པོ་གཞན་ཁྱེད་ཀྱི་སྒྲུང་ལ་མཉམ་ལས་བྱེད་པར་མགྲོན་འབོད་གནང་། འགན་དང་ཆོག་མཆན་མི་འདྲ་བ་སྤྲོད། རྩོམ་འབྲིའི་འབད་བརྩོན་མཉམ་སྒྲིག་བྱེད། ཁྱེད་ཀྱི་གསར་གཏོད་རུ་ཁག་བདག་སྐྱོང་བྱེད། ཚོགས་པའི་རྩོམ་འབྲིའི་ལས་གཞིར་འཚམ་པོ་ཡིན།"
     },
     "translations": {
-      "title": "Translation Management",
-      "content": "Coordinate translations of your story into other languages. Manage translators, track translation progress, and make your story accessible to a global audience."
+      "title": "ཡིག་སྒྱུར་བདག་སྐྱོང",
+      "content": "ཁྱེད་ཀྱི་སྒྲུང་སྐད་ཡིག་གཞན་དུ་ཡིག་སྒྱུར་བྱེད་པ་མཉམ་སྒྲིག་བྱེད། ཡིག་སྒྱུར་བ་བདག་སྐྱོང་། ཡིག་སྒྱུར་གྱི་ཡར་རྒྱས་རྗེས་འདེད། ཁྱེད་ཀྱི་སྒྲུང་འཛམ་གླིང་གི་ཀློག་པ་པོས་ཀློག་ཐུབ་པར་བཟོ།"
     },
     "monetization": {
-      "title": "Revenue Settings",
-      "content": "Configure how you monetize your story. Set up premium chapters, manage subscription options, and establish revenue sharing with collaborators. Turn your writing into income."
+      "title": "ཡོང་འབབ་ཀྱི་སྒྲིག་འགོད",
+      "content": "ཁྱེད་ཀྱི་སྒྲུང་ལས་ཡོང་འབབ་ཇི་ལྟར་ལེན་དགོས་སྒྲིག་འགོད་བྱེད། ཆེད་དམིགས་ལེའུ་བཟོ། མཁོ་མངགས་ཀྱི་གདམ་ག་བདག་སྐྱོང་བྱེད། མཉམ་ལས་པ་དང་ཡོང་འབབ་བགོ་བཤའ་གཏན་འཁེལ་བྱེད། ཁྱེད་ཀྱི་རྩོམ་འབྲི་ཡོང་འབབ་ཏུ་བསྒྱུར།"
     },
     "settings": {
-      "title": "Story Settings",
-      "content": "Configure your story's core settings including privacy, publication options, categories, and other fundamental preferences. These settings determine how your story appears and functions."
+      "title": "སྒྲུང་གི་སྒྲིག་འགོད",
+      "content": "སྒེར་དབང་དང་། དཔར་སྤེལ་གྱི་གདམ་ག དབྱེ་ཚན། དགའ་འདེམས་གཞི་རྩ་གཞན་བཅས་ཁྱེད་ཀྱི་སྒྲུང་གི་གཞི་རྩའི་སྒྲིག་འགོད་བྱེད། སྒྲིག་འགོད་འདི་དག་གིས་ཁྱེད་ཀྱི་སྒྲུང་ཇི་ལྟར་མངོན་པ་དང་ལས་ཀ་བྱེད་པ་གཏན་འཁེལ་བྱེད།"
     },
     "notes": {
-      "title": "Overview Notes",
-      "content": "Keep track of your story's overall structure, plot points, character arcs, and important notes. This is your personal planning space for organizing your narrative."
+      "title": "སྤྱི་བཤད་ཟིན་བྲིས",
+      "content": "ཁྱེད་ཀྱི་སྒྲུང་གི་སྒྲོམ་གཞི་སྤྱི་དང་། གཏམ་རྒྱུད་ཀྱི་གནད་དོན། མི་སྣའི་འཕེལ་རིམ། ཟིན་བྲིས་གལ་ཆེན་རྣམས་རྗེས་འདེད་བྱེད། འདི་ནི་ཁྱེད་ཀྱི་གཏམ་རྒྱུད་སྒྲིག་པའི་སྒེར་གྱི་འཆར་འགོད་ས་ཁོངས་ཡིན།"
     },
     "challenges": {
-      "title": "Personal Writing Challenges",
-      "content": "Set personal writing goals and track your progress with challenges. Create daily or weekly word count targets, set deadlines for chapters, and motivate yourself to maintain consistent writing habits. This is your private tool for staying on track with your writing schedule."
+      "title": "སྒེར་གྱི་རྩོམ་འབྲིའི་འགྲན་བསྡུར",
+      "content": "སྒེར་གྱི་རྩོམ་འབྲིའི་དམིགས་ཡུལ་གཏན་འཁེལ་བྱས་ཏེ་འགྲན་བསྡུར་གྱིས་ཁྱེད་ཀྱི་ཡར་རྒྱས་རྗེས་འདེད་བྱེད། ཉིན་རེའམ་བདུན་ཕྲག་རེའི་ཚིག་གྲངས་ཀྱི་དམིགས་ཚད་བཟོ། ལེའུའི་དུས་བཀག་གཏན་འཁེལ། རྩོམ་འབྲིའི་གོམས་གཤིས་བརྟན་པོ་ཉར་བར་རང་ཉིད་ལ་སྐུལ་མ་གཏོང་། འདི་ནི་ཁྱེད་ཀྱི་རྩོམ་འབྲིའི་དུས་ཚོད་རེའུ་མིག་ལྟར་འགྲོ་བའི་སྒེར་གྱི་ལག་ཆ་ཡིན།"
     },
     "storylines": {
-      "title": "Storylines Management",
-      "content": "Organize your story into different plotlines and threads. Track character arcs, subplots, and narrative elements. Perfect for complex stories with multiple interconnected elements."
+      "title": "གཏམ་རྒྱུད་ཐིག་བདག་སྐྱོང",
+      "content": "ཁྱེད་ཀྱི་སྒྲུང་གཏམ་རྒྱུད་ཐིག་དང་སྐུད་པ་མི་འདྲ་བར་སྒྲིག མི་སྣའི་འཕེལ་རིམ་དང་། ཡན་ལག་གཏམ་རྒྱུད། གཏམ་རྒྱུད་ཀྱི་ཆ་ཤས་རྗེས་འདེད་བྱེད། ཕན་ཚུན་འབྲེལ་བའི་ཆ་ཤས་མང་པོ་ཡོད་པའི་སྒྲུང་རྙོག་འཛིང་ཅན་ལ་འཚམ་པོ་ཡིན།"
     },
     "scenesManager": {
-      "title": "Scenes Manager",
-      "content": "Organize and manage individual scenes within your chapters. Track scene progress, reorder scenes, and maintain the flow of your narrative structure."
+      "title": "གནས་སྟངས་བདག་སྐྱོང",
+      "content": "ཁྱེད་ཀྱི་ལེའུའི་ནང་གི་གནས་སྟངས་རེ་རེ་སྒྲིག་པ་དང་བདག་སྐྱོང་བྱེད། གནས་སྟངས་ཀྱི་ཡར་རྒྱས་རྗེས་འདེད། གོ་རིམ་བསྐྱར་སྒྲིག ཁྱེད་ཀྱི་གཏམ་རྒྱུད་ཀྱི་རྒྱུན་ཉར།"
     },
     "legal": {
-      "title": "Legal Documents",
-      "content": "Access important legal documents related to your story, including copyright information, publishing agreements, and rights management. Keep your legal affairs in order."
+      "title": "ཁྲིམས་ཀྱི་ཡིག་ཆ",
+      "content": "པར་དབང་གི་གནས་ཚུལ་དང་། དཔར་སྤེལ་གྱི་ཆིངས་ཡིག ཐོབ་ཐང་བདག་སྐྱོང་བཅས་ཁྱེད་ཀྱི་སྒྲུང་དང་འབྲེལ་བའི་ཁྲིམས་ཀྱི་ཡིག་ཆ་གལ་ཆེན་ལ་འཛུལ། ཁྱེད་ཀྱི་ཁྲིམས་དོན་གོ་རིམ་ལྡན་པར་ཉར།"
     },
     "publicVersion": {
-      "title": "Public Version",
-      "content": "View your story as it appears to readers on the public site. Check formatting, test links, and ensure everything looks perfect before sharing with your audience."
+      "title": "སྤྱི་སྤྱོད་པར་གཞི",
+      "content": "སྤྱི་སྤྱོད་དྲ་ཚིགས་སྟེང་ཀློག་པ་པོར་མངོན་པ་ལྟར་ཁྱེད་ཀྱི་སྒྲུང་ལ་ལྟོས། ཀློག་པ་པོ་དང་མཉམ་སྤྱོད་མ་བྱས་གོང་རྣམ་གཞག་ཞིབ་བཤེར། འབྲེལ་མཐུད་ཚོད་ལྟ། ཅི་ཡང་ལེགས་པོ་མངོན་པ་ཁག་ཐེག་བྱེད།"
     },
     "sharing": {
-      "title": "Share Your Story",
-      "content": "Share your story on social media with pre-prepared text and links for popular platforms. Get ready-to-use content that showcases your work and helps you reach new readers across different social networks."
+      "title": "ཁྱེད་ཀྱི་སྒྲུང་མཉམ་སྤྱོད",
+      "content": "དར་ཁྱབ་ཆེ་བའི་སྟེགས་བུའི་ཆེད་སྔོན་སྒྲིག་བྱས་པའི་ཡི་གེ་དང་འབྲེལ་མཐུད་ཀྱིས་ཁྱེད་ཀྱི་སྒྲུང་སྤྱི་ཚོགས་བརྒྱུད་ལམ་དུ་མཉམ་སྤྱོད་བྱེད། ཁྱེད་ཀྱི་ལས་ཀ་སྟོན་པ་དང་སྤྱི་ཚོགས་དྲ་བ་མི་འདྲ་བར་ཀློག་པ་པོ་གསར་པར་སླེབས་པར་རོགས་པའི་སྤྱོད་ཆོག་པའི་ནང་དོན་ཐོབ།"
     },
     "resolutionCenter": {
-      "title": "Resolution Center",
-      "content": "Handle any legal disputes, Terms of Service violations, or other issues related to your story. This centralized center lists all reported problems and provides tools to resolve conflicts and maintain a positive community environment."
+      "title": "ཐག་གཅོད་ལྟེ་བ",
+      "content": "ཁྱེད་ཀྱི་སྒྲུང་དང་འབྲེལ་བའི་ཁྲིམས་ཀྱི་རྩོད་གླེང་དང་། ཞབས་ཞུའི་ཆ་རྐྱེན་ལས་འགལ་བ། དཀའ་ངལ་གཞན་ཐག་གཅོད་བྱེད། ལྟེ་བ་འདིས་སྙན་ཞུ་བྱས་པའི་དཀའ་ངལ་ཚང་མ་ཐོ་འགོད་བྱས་ཏེ་འགལ་བ་སེལ་བ་དང་སྤྱི་ཚོགས་ཀྱི་ཁོར་ཡུག་ཡག་པོ་ཉར་བའི་ལག་ཆ་སྤྲོད།"
     },
     "statuses": {
-      "title": "Story Status Management",
-      "content": "Control your story's publication status with these important options. \"Active\" means your story is being updated regularly. \"On hiatus\" indicates a temporary break. \"Cancelled\" means you've stopped writing. \"Finished\" marks your story complete. Choose the status that best reflects your current writing situation. Note: Stories automatically change to \"On hiatus\" after 6 months of no development, and to \"Cancelled\" after another 6 months of inactivity."
+      "title": "སྒྲུང་གི་གནས་སྟངས་བདག་སྐྱོང",
+      "content": "གདམ་ག་གལ་ཆེན་འདི་དག་གིས་ཁྱེད་ཀྱི་སྒྲུང་གི་དཔར་སྤེལ་གནས་སྟངས་ཚོད་འཛིན་བྱེད། \"འཕེལ་བཞིན་པ\"ཞེས་པ་ནི་ཁྱེད་ཀྱི་སྒྲུང་རྒྱུན་དུ་གསར་བསྒྱུར་བྱེད་བཞིན་པ་ཡིན། \"ཚེ་སྲོག་དོན\"ཞེས་པ་ནི་གནས་སྐབས་མཚམས་འཇོག་ཡིན། \"རེ་སི\"ཞེས་པ་ནི་ཁྱེད་ཀྱིས་འབྲི་བ་མཚམས་བཅད་པ་ཡིན། \"མཇུག་གི་གློག་འཕྲིན\"ཞེས་པས་ཁྱེད་ཀྱི་སྒྲུང་མཇུག་རྫོགས་པར་རྟགས་འགོད། ད་ལྟའི་རྩོམ་འབྲིའི་གནས་བབ་ལ་འཚམ་ཤོས་ཀྱི་གནས་སྟངས་འདེམས། དོ་སྣང་: ཟླ་བ་ ༦ རིང་འཕེལ་རྒྱས་མེད་ན་སྒྲུང་རྣམས་རང་འགུལ་གྱིས་\"ཚེ་སྲོག་དོན\"ལ་འགྱུར་ཞིང་། ཟླ་བ་ ༦ གཞན་ལས་ཀ་མེད་ན་\"རེ་སི\"ལ་འགྱུར།"
     },
     "getStarted": {
-      "title": "Ready to Start Writing?",
-      "content": "You now know how to manage every aspect of your story. Start by adding your first chapter, then explore the various tools available. Your story awaits creation!"
+      "title": "འབྲི་འགོ་འཛུགས་པར་གྲ་སྒྲིག་ཡོད་དམ།",
+      "content": "ད་ཁྱེད་ཀྱིས་ཁྱེད་ཀྱི་སྒྲུང་གི་ཕྱོགས་ཚང་མ་ཇི་ལྟར་བདག་སྐྱོང་བྱེད་དགོས་ཤེས་སོང་། ལེའུ་དང་པོ་སྣོན་པ་ནས་འགོ་འཛུགས་ཏེ་དེ་རྗེས་ལག་ཆ་སྣ་ཚོགས་ལ་ལྟ་ཞིབ་བྱེད། ཁྱེད་ཀྱི་སྒྲུང་བཟོ་བར་སྒུག་བཞིན་ཡོད།"
     }
   },
   "storyEditor": {
-    "title": "Story Editor Tour",
+    "title": "སྒྲུང་ཞུ་དག་ཆས་ཀྱི་ལམ་སྟོན",
     "welcome": {
-      "title": "Welcome to the Story Editor!",
-      "content": "This is your writing workspace where you'll craft your stories. The editor provides powerful tools to help you write, organize, and publish your work. Let's explore the key features."
+      "title": "སྒྲུང་ཞུ་དག་ཆས་ལ་ཕེབས་པར་དགའ་བསུ་ཞུ།",
+      "content": "འདི་ནི་ཁྱེད་ཀྱིས་སྒྲུང་རྩོམ་སའི་རྩོམ་འབྲིའི་ལས་ཁང་ཡིན། ཞུ་དག་ཆས་ཀྱིས་ཁྱེད་ཀྱི་ལས་ཀ་འབྲི་བ་དང་། སྒྲིག་པ། དཔར་སྤེལ་བྱེད་པར་རོགས་པའི་ལག་ཆ་ནུས་ལྡན་སྤྲོད། ནུས་པ་གལ་ཆེན་རྣམས་ལ་ལྟ་ཞིབ་བྱེད།"
     },
     "textSize": {
-      "title": "Text Size Control",
-      "content": "Adjust the text size for comfortable reading while you write. Switch between normal and large text sizes to reduce eye strain during long writing sessions."
+      "title": "ཡི་གེའི་ཆེ་ཆུང་ཚོད་འཛིན",
+      "content": "འབྲི་བའི་སྐབས་བདེ་བླག་ངང་ཀློག་ཐུབ་པར་ཡི་གེའི་ཆེ་ཆུང་བཅོས། ཡུན་རིང་འབྲི་སྐབས་མིག་གི་ངལ་བ་ཉུང་དུ་གཏོང་བར་རྒྱུན་ལྡན་དང་ཆེ་བའི་ཡི་གེའི་བར་བརྗེ།"
     },
     "darkMode": {
-      "title": "Dark Mode Toggle",
-      "content": "Switch between light and dark themes. Dark mode is easier on the eyes during nighttime writing sessions and helps maintain focus."
+      "title": "ནག་པོའི་རྣམ་པ་བརྗེ་བ",
+      "content": "དཀར་པོ་དང་ནག་པོའི་བརྗོད་གཞིའི་བར་བརྗེ། ནག་པོའི་རྣམ་པས་མཚན་མོར་འབྲི་སྐབས་མིག་ལ་བདེ་བ་དང་སེམས་གཏད་ཉར་བར་རོགས་བྱེད།"
     },
     "accessibility": {
-      "title": "Accessibility Tools",
-      "content": "Access dyslexia-friendly fonts, paragraph highlighting, and other accessibility features for your comfort."
+      "title": "ཀུན་སྤྱོད་ཀྱི་ལག་ཆ",
+      "content": "ཀློག་དཀའ་ནད་ཅན་ལ་འཚམ་པའི་ཡིག་གཟུགས་དང་། ཚིག་དུམ་གསལ་འདོན། ཁྱེད་ཀྱི་བདེ་བའི་ཆེད་ཀུན་སྤྱོད་ཀྱི་ནུས་པ་གཞན་ལ་འཛུལ།"
     },
     "asideToggle": {
-      "title": "Toggle Aside Panel",
-      "content": "Show or hide the aside panel. The aside contains helpful tools like your scratchpad, story notes, encyclopedia, comments, and AI assistant."
+      "title": "ཟུར་ངོས་སྟོན་སྦེད",
+      "content": "ཟུར་ངོས་སྟོན་པའམ་སྦེད། ཟུར་ངོས་ནང་ཁྱེད་ཀྱི་སྒྲིག་འཛུགས། སྒྲུང་གི་ཟིན་བྲིས། ཚིག་མཛོད། བསམ་ཚུལ། AI རོགས་པ་ལྟ་བུའི་ལག་ཆ་ཕན་ཐོགས་ཅན་ཡོད།"
     },
     "fullscreen": {
-      "title": "Fullscreen Mode",
-      "content": "Enter fullscreen mode to maximize your writing space and eliminate distractions. Perfect for focused writing sessions."
+      "title": "བརྙན་ཡོལ་ཆ་ཚང་གི་རྣམ་པ",
+      "content": "རྩོམ་འབྲིའི་ས་ཁོངས་ཆེ་ཤོས་བཟོ་བ་དང་གཡེང་བ་སེལ་བར་བརྙན་ཡོལ་ཆ་ཚང་གི་རྣམ་པར་འཛུལ། སེམས་གཏད་དེ་འབྲི་བར་འཚམ་པོ་ཡིན།"
     },
     "saveButton": {
-      "title": "Save Your Work",
-      "content": "Save your draft automatically. Your work is saved as you type, but you can also manually save at any time."
+      "title": "ཁྱེད་ཀྱི་ལས་ཀ་ཉར་ཚགས",
+      "content": "ཁྱེད་ཀྱི་ཟིན་བྲིས་མ་ཡིག་རང་འགུལ་གྱིས་ཉར་ཚགས་བྱེད། ཡིག་འབྲུ་རྒྱག་བཞིན་པའི་སྐབས་ཉར་ཚགས་བྱེད་ཀྱང་དུས་ནམ་ཡིན་རུང་ལག་པས་ཉར་ཚགས་བྱེད་ཆོག"
     },
     "publishMenu": {
-      "title": "Publishing Options",
-      "content": "Once you are done with your draft it is time to create a revision. You can create a revision for beta readers or for the public. Once you decide to publish you get control of when the chapter goes live."
+      "title": "དཔར་སྤེལ་གྱི་གདམ་ག",
+      "content": "ཟིན་བྲིས་མ་ཡིག་ཚར་རྗེས་བསྐྱར་བཅོས་ཤིག་བཟོ་བའི་དུས་ཚོད་ཡིན། ཀློག་པ་པོ་སྔོན་ཚོད་དམ་སྤྱི་ཚོགས་ཆེད་བསྐྱར་བཅོས་བཟོ་ཆོག དཔར་སྤེལ་ཐག་གཅོད་བྱས་རྗེས་ལེའུ་ནམ་སྤེལ་བ་ཁྱེད་ཀྱིས་ཚོད་འཛིན་བྱེད།"
     },
     "chapterTitle": {
-      "title": "Chapter Title",
-      "content": "Click on the title to edit its name."
+      "title": "ལེའུའི་མཚན་བྱང",
+      "content": "མཚན་བྱང་ཞུ་དག་བྱེད་པར་དེའི་སྟེང་མནན།"
     },
     "authorsNotes": {
-      "title": "Author's Notes",
-      "content": "Write personal notes about your chapter or just a message to the audience. This will be shown before the chapter to your readers (just like here) and is an effective way to make announcements or share thoughts about the story so far."
+      "title": "རྩོམ་པ་རྣམས།",
+      "content": "ཁྱེད་ཀྱི་ལེའུའི་སྐོར་སྒེར་གྱི་ཟིན་བྲིས་སམ་ཀློག་པ་པོར་འཕྲིན་ཞིག་འབྲི། འདི་ལེའུའི་སྔོན་དུ་ཁྱེད་ཀྱི་ཀློག་པ་པོར་མངོན་ (འདི་ག་ལྟར་) ཞིང་། གསལ་བསྒྲགས་བྱེད་པའམ་ད་བར་གྱི་སྒྲུང་སྐོར་བསམ་ཚུལ་མཉམ་སྤྱོད་བྱེད་པའི་ཐབས་ལམ་ཕན་ཐོགས་ཅན་ཞིག་ཡིན།"
     },
     "storyText": {
-      "title": "Main Story Text",
-      "content": "This is your main writing area where your story comes to life. Write your chapter content here with full rich text editing capabilities."
+      "title": "སྒྲུང་གི་གཙོ་བོའི་ཡི་གེ",
+      "content": "འདི་ནི་ཁྱེད་ཀྱི་སྒྲུང་ལ་སྲོག་ཐོབ་སའི་རྩོམ་འབྲིའི་ས་ཁོངས་གཙོ་བོ་ཡིན། ཡི་གེ་ཕྱུག་པོའི་ཞུ་དག་ནུས་པ་ཆ་ཚང་གིས་ལེའུའི་ནང་དོན་འདིར་འབྲི།"
     },
     "asidePanel": {
-      "title": "Sidebar Toolbox",
-      "content": "The aside panel contains helpful tools and information. Use the menu at the top to switch between different views like your scratchpad, encyclopedia references, comments, and AI Assistant."
+      "title": "ཟུར་ངོས་ཀྱི་ལག་ཆའི་སྒམ",
+      "content": "ཟུར་ངོས་ནང་ལག་ཆ་དང་གནས་ཚུལ་ཕན་ཐོགས་ཅན་ཡོད། སྟེང་གི་ཐོ་གཞུང་བེད་སྤྱོད་ནས་ཁྱེད་ཀྱི་སྒྲིག་འཛུགས། ཚིག་མཛོད་ཀྱི་དཔྱད་གཞི། བསམ་ཚུལ། AI རོགས་པ་ལྟ་བུའི་མཐོང་སྣང་མི་འདྲ་བའི་བར་བརྗེ།"
     },
     "scratchpad": {
-      "title": "Personal Scratchpad",
-      "content": "Your personal scratchpad is always available for jotting down ideas, notes, or inspiration. Keep track of thoughts that don't fit in the main story but might be useful later."
+      "title": "སྒེར་གྱི་སྒྲིག་འཛུགས།",
+      "content": "ཁྱེད་ཀྱི་སྒེར་གྱི་སྒྲིག་འཛུགས་ནི་བསམ་ཚུལ་དང་། ཟིན་བྲིས། སྐུལ་སློང་འབྲི་བར་དུས་རྟག་ཏུ་སྤྱོད་ཆོག སྒྲུང་གཙོ་བོར་མི་འཚམ་ཡང་རྗེས་སུ་ཕན་ཐོགས་སྲིད་པའི་བསམ་བློ་ཉར།"
     },
     "asideNotes": {
-      "title": "Story Notes",
-      "content": "Access your story's overall notes and planning materials. Keep track of plot outlines, character arcs, world-building details, and other organizational information."
+      "title": "སྒྲུང་གི་ཟིན་བྲིས",
+      "content": "ཁྱེད་ཀྱི་སྒྲུང་གི་ཟིན་བྲིས་སྤྱི་དང་འཆར་འགོད་ཀྱི་ཡིག་ཆ་ལ་འཛུལ། གཏམ་རྒྱུད་ཀྱི་སྒྲོམ་གཞི་དང་། མི་སྣའི་འཕེལ་རིམ། འཇིག་རྟེན་བཟོ་བའི་ཞིབ་ཕྲ། སྒྲིག་འཛུགས་ཀྱི་གནས་ཚུལ་གཞན་རྗེས་འདེད་བྱེད།"
     },
     "encyclopedia": {
-      "title": "Encyclopedia Access",
-      "content": "Quick access to your universe's encyclopedia. Reference character details, locations, lore, and other world-building elements while you write. Other buttons here will allow you to search and add new entries."
+      "title": "ཚིག་མཛོད་ལ་འཛུལ་བ",
+      "content": "ཁྱེད་ཀྱི་འཇིག་རྟེན་གྱི་ཚིག་མཛོད་ལ་མྱུར་དུ་འཛུལ། འབྲི་བཞིན་པའི་སྐབས་མི་སྣའི་ཞིབ་ཕྲ་དང་། ས་གནས། ལོ་རྒྱུས། འཇིག་རྟེན་བཟོ་བའི་ཆ་ཤས་གཞན་ལ་དཔྱད་གཞི་བྱེད། འདིའི་མཐེབ་གནོན་གཞན་གྱིས་འཚོལ་ཞིབ་དང་འཇུག་ཐོ་གསར་པ་སྣོན་ཆོག"
     },
     "comments": {
-      "title": "Chapter Comments",
-      "content": "View and respond to comments on this chapter from beta readers, collaborators, and other readers. Engage with your audience and get valuable feedback."
+      "title": "ལེའུའི་བསམ་ཚུལ",
+      "content": "ཀློག་པ་པོ་སྔོན་ཚོད་དང་། མཉམ་ལས་པ། ཀློག་པ་པོ་གཞན་གྱིས་ལེའུ་འདིར་བཀོད་པའི་བསམ་ཚུལ་ལ་ལྟ་བ་དང་ལན་འདེབས་བྱེད། ཁྱེད་ཀྱི་ཀློག་པ་པོ་དང་འབྲེལ་བ་བྱས་ཏེ་བསམ་འཆར་རིན་ཐང་ཅན་ཐོབ།"
     },
     "todo": {
-      "title": "Todos & Task",
-      "content": "Before you publish there are important things to check on. A pre-publish To Do list and other smaller interesting things to check on hide here."
+      "title": "བྱ་ཐོ་དང་ལས་འགན།",
+      "content": "དཔར་སྤེལ་མ་བྱས་གོང་ཞིབ་བཤེར་བྱེད་དགོས་པའི་དོན་གལ་ཆེན་ཡོད། དཔར་སྤེལ་སྔོན་གྱི་བྱ་ཐོ་དང་ཞིབ་བཤེར་བྱེད་རིན་པའི་དོན་ཆུང་གཞན་འདིར་སྦས་ཡོད།"
     },
     "ai": {
-      "title": "AI Assistant",
-      "content": "Ask the assistant about your story, universe and encyclopedia. It can check consistency, proofread a passage or look something up. It answers questions about your writing and does not write for you. It runs on your own API key, which you add in your settings."
+      "title": "AI རོགས་པ།",
+      "content": "ཁྱེད་ཀྱི་སྒྲུང་དང་། འཇིག་རྟེན། ཚིག་མཛོད་སྐོར་རོགས་པར་དྲི་བ་གཏོང་། དེས་མཐུན་སྒྲིག་ཞིབ་བཤེར་དང་། ཚིག་དུམ་ཞུ་དག ཅི་ཞིག་འཚོལ་ཞིབ་བྱེད་ཐུབ། དེས་ཁྱེད་ཀྱི་རྩོམ་སྐོར་གྱི་དྲི་བར་ལན་འདེབས་ཀྱང་ཁྱེད་ཀྱི་ཚབ་ཏུ་མི་འབྲི། དེ་ཁྱེད་རང་གི་ API ལྡེ་མིག་ཐོག་ལས་ཀ་བྱེད་ཅིང་། དེ་ཁྱེད་ཀྱི་སྒྲིག་འགོད་ནང་སྣོན་དགོས།"
     },
     "getStarted": {
-      "title": "Ready to Start Writing?",
-      "content": "You now know how to use all the powerful features of the story editor. Start writing your chapter, explore the tools as you need them. If you ever need help check out our help, The Way of the Author or reach out to us. Now let's write some stories!"
+      "title": "འབྲི་འགོ་འཛུགས་པར་གྲ་སྒྲིག་ཡོད་དམ།",
+      "content": "ད་ཁྱེད་ཀྱིས་སྒྲུང་ཞུ་དག་ཆས་ཀྱི་ནུས་པ་ཚང་མ་ཇི་ལྟར་སྤྱོད་དགོས་ཤེས་སོང་། ཁྱེད་ཀྱི་ལེའུ་འབྲི་འགོ་འཛུགས་ཏེ་དགོས་སྐབས་ལག་ཆ་ལ་ལྟ་ཞིབ་བྱེད། རོགས་རམ་དགོས་ན་ང་ཚོའི་རོགས་རམ་དང་། རྩོམ་པ་པོའི་ལམ། ཡང་ན་ང་ཚོ་དང་འབྲེལ་བ་གནང་། ད་སྒྲུང་འབྲི་བར་ཤོག"
     }
   },
   "storyTranslator": {
-    "title": "Story Translator Tour",
+    "title": "སྒྲུང་ཡིག་སྒྱུར་ཆས་ཀྱི་ལམ་སྟོན",
     "welcome": {
-      "title": "Welcome to the Story Translator!",
-      "content": "Let’s take a quick look around. Use this workspace to translate the original text while keeping reference material at your fingertips."
+      "title": "སྒྲུང་ཡིག་སྒྱུར་ཆས་ལ་ཕེབས་པར་དགའ་བསུ་ཞུ།",
+      "content": "མགྱོགས་པོར་ལྟ་ཞིབ་ཅིག་བྱེད། ལས་ཁང་འདི་བེད་སྤྱོད་ནས་མ་ཡིག་ཡིག་སྒྱུར་བྱེད་སྐབས་དཔྱད་གཞིའི་ཡིག་ཆ་ལག་ཏུ་ཉར།"
     },
     "originalColumn": {
-      "title": "Original Text on the Left",
-      "content": "The left side shows the original chapter and author notes. Keep it open as your reference while you work."
+      "title": "གཡོན་ཕྱོགས་སུ་མ་ཡིག",
+      "content": "གཡོན་ཕྱོགས་སུ་མ་ཡིག་གི་ལེའུ་དང་རྩོམ་པ་པོའི་ཟིན་བྲིས་སྟོན། ལས་ཀ་བྱེད་སྐབས་དཔྱད་གཞིའི་ཆེད་ཁ་ཕྱེ་ནས་ཉར།"
     },
     "translationColumn": {
-      "title": "Translate on the Right",
-      "content": "Write your translation on the right. Everything you save here becomes the version that readers of this language will see."
+      "title": "གཡས་ཕྱོགས་སུ་ཡིག་སྒྱུར",
+      "content": "ཁྱེད་ཀྱི་ཡིག་སྒྱུར་གཡས་ཕྱོགས་སུ་འབྲི། འདིར་ཉར་ཚགས་བྱས་པ་ཚང་མ་སྐད་ཡིག་འདིའི་ཀློག་པ་པོས་མཐོང་བའི་པར་གཞི་ལ་འགྱུར།"
     },
     "encyclopedia": {
-      "title": "Universe Encyclopedia Access",
-      "content": "Need lore or terminology? In our sidebar you can find access to the universe encyclopedia to get a better understanding of the universe."
+      "title": "འཇིག་རྟེན་གྱི་ཚིག་མཛོད་ལ་འཛུལ་བ",
+      "content": "ལོ་རྒྱུས་སམ་མིང་ཚིག་དགོས་སམ། ཟུར་ངོས་ནང་འཇིག་རྟེན་དེ་ལེགས་པར་གོ་བར་འཇིག་རྟེན་གྱི་ཚིག་མཛོད་ལ་འཛུལ་ཆོག"
     }
   },
   "encyclopedia": {
-    "title": "Welcome to the Encyclopedia",
+    "title": "ཚིག་མཛོད་ལ་ཕེབས་པར་དགའ་བསུ་ཞུ།",
     "welcome": {
-      "title": "Your Universe Encyclopedia",
-      "content": "Welcome to your encyclopedia! This is where you organize all the knowledge about your universe and share them with your fans."
+      "title": "ཁྱེད་ཀྱི་འཇིག་རྟེན་གྱི་ཚིག་མཛོད",
+      "content": "ཁྱེད་ཀྱི་ཚིག་མཛོད་ལ་ཕེབས་པར་དགའ་བསུ་ཞུ། འདིར་ཁྱེད་ཀྱི་འཇིག་རྟེན་སྐོར་གྱི་ཤེས་བྱ་ཚང་མ་སྒྲིག་སྟེ་ཁྱེད་ཀྱི་དགའ་མོས་པ་དང་མཉམ་སྤྱོད་བྱེད།"
     },
     "tabs": {
-      "title": "Organize Your Content",
-      "content": "Switch between \"Categories\" and \"Groups\" views. Categories show entries organized by type (Characters, Locations, etc.), while Groups let you view entries by their custom field groupings that is set by parent entries and so on."
+      "title": "ཁྱེད་ཀྱི་ནང་དོན་སྒྲིག",
+      "content": "\"དབྱེ་ཚན་ཚུ།\"དང་\"སྡེ་ཚན།\"གྱི་མཐོང་སྣང་བར་བརྗེ། དབྱེ་ཚན་གྱིས་འཇུག་ཐོ་རྣམས་རིགས་ལྟར་ (མི་སྣ། ས་གནས་སོགས་) སྒྲིག་སྟེ་སྟོན། སྡེ་ཚན་གྱིས་འཇུག་ཐོ་རྣམས་ཕ་མའི་འཇུག་ཐོས་གཏན་འཁེལ་བྱས་པའི་རང་མོས་ཁོངས་ཀྱི་སྡེ་ཚན་ལྟར་ལྟ་ཆོག"
     },
     "categories": {
-      "title": "Your Categories",
-      "content": "Here are your encyclopedia categories. Each category has its own template for organizing information. Click on any category to expand it and see the entries within."
+      "title": "ཁྱེད་ཀྱི་དབྱེ་ཚན",
+      "content": "འདི་དག་ནི་ཁྱེད་ཀྱི་ཚིག་མཛོད་ཀྱི་དབྱེ་ཚན་ཡིན། དབྱེ་ཚན་རེ་རེར་གནས་ཚུལ་སྒྲིག་པའི་དཔེ་གཞི་རང་རྐྱ་ཡོད། དབྱེ་ཚན་གང་རུང་ལ་མནན་ནས་རྒྱ་བསྐྱེད་དེ་ནང་གི་འཇུག་ཐོ་ལྟོས།"
     },
     "search": {
-      "title": "Find What You Need",
-      "content": "Use the search to quickly find any entry in your encyclopedia. Search by name, content, or tags to locate information instantly."
+      "title": "དགོས་པ་དེ་འཚོལ",
+      "content": "འཚོལ་ཞིབ་བེད་སྤྱོད་ནས་ཁྱེད་ཀྱི་ཚིག་མཛོད་ནང་གི་འཇུག་ཐོ་གང་རུང་མྱུར་དུ་འཚོལ། མིང་དང་། ནང་དོན། མཚོན་རྟགས་ཀྱིས་འཚོལ་ཏེ་གནས་ཚུལ་འཕྲལ་དུ་རྙེད།"
     },
     "add": {
-      "title": "Create New Entries",
-      "content": "Add new entries to your encyclopedia. Each category has its own form template to get you started, but you can adjust them as you wish."
+      "title": "འཇུག་ཐོ་གསར་པ་བཟོ",
+      "content": "ཁྱེད་ཀྱི་ཚིག་མཛོད་ལ་འཇུག་ཐོ་གསར་པ་སྣོན། དབྱེ་ཚན་རེ་རེར་འགོ་འཛུགས་པའི་རེའུ་མིག་དཔེ་གཞི་རང་རྐྱ་ཡོད་ཀྱང་ཁྱེད་ཀྱི་འདོད་པ་ལྟར་བཅོས་ཆོག"
     },
     "settings": {
-      "title": "Customize Your Encyclopedia",
-      "content": "Make sure to check your encyclopedia settings to select which categories you want to use, set welcome message and set other encyclopedia details."
+      "title": "ཁྱེད་ཀྱི་ཚིག་མཛོད་རང་མོས་སུ་བཟོ",
+      "content": "ཁྱེད་ཀྱིས་སྤྱོད་འདོད་པའི་དབྱེ་ཚན་འདེམས་པ་དང་། དགའ་བསུའི་འཕྲིན་གཏན་འཁེལ། ཚིག་མཛོད་ཀྱི་ཞིབ་ཕྲ་གཞན་སྒྲིག་པར་ཁྱེད་ཀྱི་ཚིག་མཛོད་ཀྱི་སྒྲིག་འགོད་ངེས་པར་དུ་ཞིབ་བཤེར་གནང་།"
     },
     "finish": {
-      "title": "Ready to Create!",
-      "content": "Now you know the basics! Return to your workshop to continue building your universe, or start adding entries to your encyclopedia. Happy writing!"
+      "title": "གསར་གཏོད་བྱེད་པར་གྲ་སྒྲིག་ཡོད།",
+      "content": "ད་ཁྱེད་ཀྱིས་གཞི་རྩ་ཤེས་སོང་། ཁྱེད་ཀྱི་འཇིག་རྟེན་མུ་མཐུད་བཟོ་བར་རྩོམ་ཁང་ལ་ལོག་པའམ། ཁྱེད་ཀྱི་ཚིག་མཛོད་ལ་འཇུག་ཐོ་སྣོན་འགོ་འཛུགས། རྩོམ་འབྲི་བདེ་བར་ཤོག"
     }
   },
   "betaReader": {
-    "title": "Beta Reader Guide",
+    "title": "ཀློག་པ་པོ་སྔོན་ཚོད་ཀྱི་ལམ་སྟོན",
     "welcome": {
-      "title": "Welcome to Beta Reading!",
-      "content": "As a beta reader, you play a crucial role in helping authors improve their stories. Your feedback helps catch issues, improve clarity, and make stories more enjoyable for readers. This guide will show you how to navigate the beta reading interface and provide effective feedback."
+      "title": "སྔོན་ཚོད་ཀློག་པ་ལ་ཕེབས་པར་དགའ་བསུ་ཞུ།",
+      "content": "ཀློག་པ་པོ་སྔོན་ཚོད་ཀྱི་ཆ་ནས། ཁྱེད་ཀྱིས་རྩོམ་པ་པོར་ཁོང་ཚོའི་སྒྲུང་ལེགས་བཅོས་གཏོང་བར་རོགས་པའི་འགན་གལ་ཆེན་འཁུར། ཁྱེད་ཀྱི་བསམ་འཆར་གྱིས་དཀའ་ངལ་རྙེད་པ་དང་། གསལ་ཚད་ལེགས་སུ་གཏོང་བ། སྒྲུང་རྣམས་ཀློག་པ་པོར་དགའ་སྤྲོ་ཆེ་རུ་གཏོང་བར་རོགས་བྱེད། ལམ་སྟོན་འདིས་སྔོན་ཚོད་ཀློག་པའི་ངོས་ལ་ཇི་ལྟར་སྤྱོད་པ་དང་བསམ་འཆར་ཕན་ཐོགས་ཅན་ཇི་ལྟར་སྤྲོད་དགོས་སྟོན།"
     },
     "comments": {
-      "title": "Your Primary Communication Tool",
-      "content": "This is where you leave comments for the author! Click here to open the comments panel. You can add general chapter feedback, highlight specific passages, ask questions, or suggest improvements. Your comments are the main way you communicate with the author."
+      "title": "ཁྱེད་ཀྱི་འབྲེལ་གཏུག་གི་ལག་ཆ་གཙོ་བོ",
+      "content": "འདིར་རྩོམ་པ་པོར་བསམ་ཚུལ་འཇོག ཁ་ཕྱེ་བར་འདིར་མནན། ལེའུ་ཡོངས་ཀྱི་བསམ་འཆར་སྣོན་པ་དང་། ཚིག་དུམ་ངེས་ཅན་གསལ་འདོན། དྲི་བ་གཏོང་བ། ལེགས་བཅོས་གྲོས་འདེབས་བྱེད་ཆོག ཁྱེད་ཀྱི་བསམ་ཚུལ་ནི་རྩོམ་པ་པོ་དང་འབྲེལ་བ་བྱེད་པའི་ཐབས་ལམ་གཙོ་བོ་ཡིན།"
     },
     "commentsInterface": {
-      "title": "Commenting Interface",
-      "content": "In the comments panel, you can see existing feedback from other beta readers and add your own. Use the comment box at the bottom to share your thoughts. Be specific about what works well and what could be improved - constructive feedback is most helpful!"
+      "title": "བསམ་ཚུལ་འགོད་པའི་ངོས",
+      "content": "བསམ་ཚུལ་ངོས་ལེབ་ནང་ཀློག་པ་པོ་བེ་ཊ་གཞན་གྱི་བསམ་འཆར་ཡོད་པ་ཚུ་བལྟ་ཚུགས་ནི་དང་ རང་གི་བསམ་འཆར་ཡང་བསྣན་ཚུགས། ཁྱོད་ཀྱི་བསམ་འཆར་བགོ་བཤའ་རྐྱབ་ནིའི་དོན་ལུ་འོག་གི་བསམ་ཚུལ་སྒྲོམ་ལག་ལེན་འཐབ། ག་ཅི་ལེགས་ཤོམ་ཡོད་ག་དང་ ག་ཅི་ལེགས་བཅོས་འབད་ཚུགས་ག་གསལ་ཏོག་ཏོ་སྦེ་བཤད་གནང་ - ལེགས་བཅོས་ཀྱི་བསམ་འཆར་འདི་ཕན་ཐོགས་ཤོས་ཨིན!"
     },
     "passage": {
       "title": "དུམ་བུ་ཞིག་ལ་མཆན་འགོད་པ།",
       "content": "ཡིག་ཆའི་ནང་དུམ་བུ་ཞིག་བདམས་ནས་ཐོན་པའི་གཏམ་གྱི་ལྦུ་བ་ལ་མནན་ཏེ་ཁྱེད་ཀྱི་མཆན་ནང་དྲངས་རྒྱུ། མཆན་ནང་དྲངས་པའི་དུམ་བུ་ལ་མནན་ན་ཡིག་ཆའི་ནང་དེར་འགྲོ་ཐུབ།"
     },
     "readingTools": {
-      "title": "Reading Tools",
-      "content": "Use these tools to customize your reading experience. You can adjust text size, toggle dark mode, and enable accessibility features like Open Dyslexic font or paragraph highlighting to make reading more comfortable."
+      "title": "ཀློག་ནིའི་ལག་ཆས",
+      "content": "ཁྱོད་ཀྱི་ཀློག་ནིའི་མྱོང་བ་རང་གི་དགའ་མོས་ལྟར་བཟོ་ནིའི་དོན་ལུ་ལག་ཆས་འདི་ཚུ་ལག་ལེན་འཐབ། ཀློག་ནི་བདེ་སྐྱིད་ཅན་བཟོ་ནིའི་དོན་ལུ་ཡིག་གཟུགས་ཀྱི་ཚད་བསྒྱུར་ནི་དང་ ནག་པོའི་རྣམ་པ་བསྒྱུར་ནི་ Open Dyslexic ཡིག་གཟུགས་ཡང་ན་ཚིག་དུམ་གསལ་སྟོན་བཟུམ་གྱི་འཛུལ་སྤྱོད་ཁྱད་ཆོས་ཚུ་ཤུགས་ལྡན་བཟོ་ཚུགས།"
     },
     "getStarted": {
-      "title": "Ready to Provide Feedback?",
-      "content": "Now you know how to navigate the beta reading interface and use the comments feature to communicate with authors. Start by reading the chapter, then open the sidebar and share your thoughtful feedback. Your input helps authors create better stories!"
+      "title": "བསམ་འཆར་བྱིན་ནི་ལུ་གྲ་སྒྲིག་ཡོད་ག?",
+      "content": "ད་ཁྱོད་ཀྱིས་བེ་ཊ་ཀློག་ནིའི་ངོས་འདི་ག་དེ་སྦེ་ལག་ལེན་འཐབ་ནི་དང་ རྩོམ་པ་པོ་ཚུ་དང་འབྲེལ་བ་འཐབ་ནིའི་དོན་ལུ་བསམ་ཚུལ་ཁྱད་ཆོས་ག་དེ་སྦེ་ལག་ལེན་འཐབ་ནི་ཨིན་ན་ཤེས་ཡི། ལེའུ་འདི་ཀློག་སྟེ་འགོ་བཙུགས་ཞིནམ་ལས་ ཟུར་ཐིག་ཁ་ཕྱེ་སྟེ་ཁྱོད་ཀྱི་བསམ་འཆར་བགོ་བཤའ་རྐྱབ། ཁྱོད་ཀྱི་བསམ་འཆར་གྱིས་རྩོམ་པ་པོ་ཚུ་ལུ་སྒྲུང་ལེགས་ཤོམ་བཟོ་ནི་ལུ་རོགས་རམ་འབདཝ་ཨིན!"
     }
   }
 }

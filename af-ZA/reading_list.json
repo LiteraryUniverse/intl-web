@@ -26,12 +26,12 @@
   "readingList.delete.warning": "Is jy seker jy wil die lys \"{name}\" uitvee? Hierdie aksie kan nie ontdoen word nie.",
   "readingList.delete.itemsInfo": "Dit verwyder die lys, maar nie die stories of heelalle self nie.",
   "readingList.delete.confirm.button": "Vee lys uit",
-  "readingList.delete.deleting": "Deleting...",
+  "readingList.delete.deleting": "Vee tans uit...",
   "readingList.public.title": "Openbare leeslyste",
   "readingList.public.noLists": "Nog geen openbare leeslyste nie",
   "readingList.public.seo.title": "{username} se leeslyste",
   "readingList.public.seo.description": "Blaai deur {username} se saamgestelde leeslyste van stories en heelalle op Literary Universe.",
   "readingList.public.list.seo.title": "{listName} - Leeslys deur {username}",
   "readingList.public.list.seo.description": "Verken {username} se saamgestelde leeslys “{listName}” met stories en heelalle op Literary Universe.",
-  "readingList.public.list.description": "Description: {description}"
+  "readingList.public.list.description": "Beskrywing: {description}"
 }

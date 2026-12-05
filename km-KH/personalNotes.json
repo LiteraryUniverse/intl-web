@@ -19,9 +19,9 @@
   "personalNotes.type.encEntry": "ធាតុអេនកប្រព័ន្ធ",
   "personalNotes.type.revTextBlock": "ប្រការ២កែប្រែអត្ថបទ",
   "personalNotes.recentSearches": "លទ្ធផលស្វែងរកថ្មីៗ៖",
-  "personalNotes.myNotes": "My Personal Notes",
-  "personalNotes.hasNotes": "Has Personal Notes",
-  "personalNotes.recentSearched": "Recent Searches:",
-  "personalNotes.search.noFound": "No items found",
-  "personalNotes.type": "Type"
+  "personalNotes.myNotes": "កំណត់ចំណាំផ្ទាល់ខ្លួនរបស់ខ្ញុំ",
+  "personalNotes.hasNotes": "មានកំណត់ចំណាំផ្ទាល់ខ្លួន",
+  "personalNotes.recentSearched": "ការស្វែងរកថ្មីៗ៖",
+  "personalNotes.search.noFound": "រកមិនឃើញធាតុទេ",
+  "personalNotes.type": "ប្រភេទ"
 }

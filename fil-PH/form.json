@@ -5,7 +5,7 @@
   "form.validator.minNumber": "Dapat mas mataas sa {min, number}",
   "form.validator.maxNumber": "Dapat mas mababa sa {max, number}",
   "form.validator.maxLength": "Dapat mas mababa sa {max, number} {what, select,\n    characters {na karakter}\n    tags {na tag}\n    genres {na genre}\n    numbers {na numero}\n    other {}\n  }",
-  "form.validator.minLength": "Must be at least {min, number} {what, select,\n    characters {characters}\n    tags {tags}\n    genres {genres}\n    genre {genre}\n    numbers {numbers}\n    other {}\n  }",
+  "form.validator.minLength": "Dapat ay hindi bababa sa {min, number} {what, select,\n    characters {character}\n    tags {tag}\n    genres {genre}\n    genre {genre}\n    numbers {numero}\n    other {}\n  }",
   "form.validator.email": "Dapat ito ay isang wastong e-mail",
   "form.validator.url": "Dapat ito ay isang wastong URL",
   "form.validator.slug": "Dapat ito ay isang wastong bahagi ng URL",

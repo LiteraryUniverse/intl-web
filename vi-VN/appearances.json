@@ -54,7 +54,7 @@
   "appearances.reader.ahead": "+{count, number} phía trước bạn",
   "appearances.reader.help": "{entry} xuất hiện ở đâu, tính đến chỗ bạn đã đọc. Mọi thứ phía sau vẫn bị ẩn cho đến khi bạn chọn tiết lộ.",
   "appearances.reader.notStarted": "Bạn chưa bắt đầu câu chuyện này.",
-  "appearances.reader.spoiler": "Spoiler",
+  "appearances.reader.spoiler": "Tiết lộ nội dung",
   "appearances.reader.storyLine": "{count, plural, other {# chương}}{reached, select, 0 {} other { · bạn đang ở Ch. {reached}}}",
   "appearances.reader.title": "Xuất hiện trong các câu chuyện",
   "appearances.review": "Cần bạn xem xét",

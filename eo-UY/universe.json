@@ -28,12 +28,12 @@
   "universe.fanFiction.create": "Krei novan fanfikcion",
   "universe.fanFiction.notAllowed": "Ĉi tiu Universo ne permesas montri fanfikcion.",
   "universe.storiesCount": "Tuta nombro de rakontoj en la universo",
-  "universe.createdAt": "Created: {date}",
+  "universe.createdAt": "Kreita: {date}",
   "universe.authors.none": "Neniuj informoj pri aŭtoroj disponeblas.",
-  "universe.blog.title": "{universe} - News & Updates",
+  "universe.blog.title": "{universe} - Novaĵoj kaj ĝisdatigoj",
   "universe.fanarts.allowComments": "Permesi komentojn",
-  "universe.createdby": "Created by",
+  "universe.createdby": "Kreita de",
   "universe.fanArt.picture": "Bildo de fana arto",
-  "universe.stories": "Stories",
+  "universe.stories": "Rakontoj",
   "universe.stories.otherLanguages": "En aliaj lingvoj"
 }

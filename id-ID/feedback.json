@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Cabut blokir",
   "feedback.resolution.active": "Laporan aktif",
   "feedback.resolution.resolved": "Laporan yang diselesaikan",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Tampilkan",
   "feedback.resolution.staffResolution": "Penyelesaian oleh staf",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Moderasi",
   "feedback.resolution.restricted": "Akun Anda dibatasi",
   "feedback.resolution.restrictedHint": "Anda dapat membaca keputusan moderasi dan meminta peninjauan di sini.",
   "feedback.report.reference": "Referensi kasus: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Retensi ditinjau",
   "feedback.history.copyrightHandling": "Penanganan hak cipta dicatat",
   "feedback.history.note": "Catatan staf",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Tercatat"
 }

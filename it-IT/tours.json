@@ -5,7 +5,7 @@
     "skip": "Salta il tour",
     "close": "Tour di chiusura",
     "end": "Termina il tour",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Passo {current, number} di {total, number}",
     "keyboardHint": "Usa i tasti freccia per spostarti, ESC per chiudere",
     "start": "Avvia il tour"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Bacheca",
         "content": "La tua pagina iniziale personale, con gli aggiornamenti sulle attività e l'accesso al laboratorio, alla raccolta e alle funzioni social."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Scopri",
         "content": "Esplora le storie e gli universi creati da altri utenti. Leggi i dietro le quinte e gli articoli di approfondimento degli autori. Trova la tua prossima lettura preferita!"
       },
       "social": {
-        "title": "Social",
+        "title": "Sociale",
         "content": "Una gioia condivisa vale dieci volte tanto! Trova gruppi di persone affini a te, unisciti al nostro Discord e scopri chi altro c'è su Literary Universe!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Blocco appunti",
         "content": "Il Blocco appunti è il tuo taccuino personale, sempre a portata di mano per annotare idee, note e pensieri."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Notifiche",
         "content": "Resta aggiornato su commenti, nuovi follower e altre interazioni della community."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Messaggi",
         "content": "Comunica con altri scrittori e lettori beta e collabora ai progetti."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profilo",
         "content": "Gestisci i tuoi dati personali, le preferenze e le impostazioni dell'account."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Laboratorio",
         "content": "Il tuo spazio creativo per scrivere, rivedere e gestire le tue storie e i tuoi universi."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Questa barra laterale offre un accesso rapido alle funzioni e agli strumenti più importanti."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Pronto a creare?",
       "content": "Per chi scrive, è nel Laboratorio che avviene la magia! Inizia una nuova storia, riprendine una già avviata o fai crescere il tuo universo. I tuoi lettori ti aspettano!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Pronto a esplorare?",
       "content": "Per chi legge, Scopri è la porta d'accesso a storie straordinarie! Esplora nuovi generi, segui i tuoi autori preferiti e crea le tue liste di lettura. Buona lettura!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Vai al Laboratorio",
+    "readerActionButton": "Vai a Scopri",
     "takeTour": "Nuovo qui? Fai un rapido tour della tua dashboard!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "Clicca sul titolo per modificarlo."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Note dell’autore",
       "content": "Scrivi delle note personali sul capitolo o semplicemente un messaggio per il pubblico. Verrà mostrato ai lettori prima del capitolo (proprio come qui) ed è un modo efficace per fare annunci o condividere riflessioni sulla storia fin qui."
     },
     "storyText": {
@@ -328,7 +328,7 @@
       "content": "Leggi i commenti a questo capitolo di lettori beta, collaboratori e altri lettori, e rispondi. Dialoga con il tuo pubblico e raccogli riscontri preziosi."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Cose da fare e attività",
       "content": "Prima di pubblicare ci sono alcune cose importanti da controllare. Qui si nascondono una lista di cose da fare prima della pubblicazione e altri piccoli dettagli interessanti."
     },
     "ai": {
@@ -386,7 +386,7 @@
       "content": "Ricordati di controllare le impostazioni dell'enciclopedia per scegliere le categorie da usare, impostare il messaggio di benvenuto e definire gli altri dettagli."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Pronto a creare!",
       "content": "Ora conosci le basi! Torna al tuo laboratorio per continuare a costruire il tuo universo, oppure inizia ad aggiungere voci all'enciclopedia. Buona scrittura!"
     }
   },

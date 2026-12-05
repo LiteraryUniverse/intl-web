@@ -124,7 +124,7 @@
   "feedback.resolution.action.unban": "Ophæv udelukkelse",
   "feedback.resolution.active": "Aktive rapporter",
   "feedback.resolution.resolved": "Afgjorte rapporter",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Vis",
   "feedback.resolution.staffResolution": "Personalets afgørelse",
   "feedback.resolution.moderation": "Moderation",
   "feedback.resolution.restricted": "Din konto er begrænset",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Opbevaring gennemgået",
   "feedback.history.copyrightHandling": "Ophavsretsbehandling registreret",
   "feedback.history.note": "Personalenote",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Registreret"
 }

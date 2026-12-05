@@ -88,7 +88,7 @@
   "forums.post.edit": "Chỉnh sửa câu trả lời",
   "forums.post.delete": "Xóa câu trả lời",
   "forums.post.deleteConfirm": "Xóa câu trả lời này? Nó sẽ không còn xuất hiện trong cuộc thảo luận này.",
-  "forums.post.editedAt": "Edited {at, date, medium}",
+  "forums.post.editedAt": "Đã chỉnh sửa {at, date, medium}",
   "forums.post.deleted": "Câu trả lời này đã bị xóa.",
   "forums.post.hidden": "Câu trả lời này đã bị bộ phận kiểm duyệt ẩn.",
   "forums.category.threads": "{count, plural, other {# cuộc thảo luận}}",

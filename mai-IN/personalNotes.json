@@ -19,9 +19,9 @@
   "personalNotes.type.encEntry": "ज्ञानकोष प्रविष्टि",
   "personalNotes.type.revTextBlock": "संशोधन पाठ ब्लक",
   "personalNotes.recentSearches": "हालका खोजीहरू:",
-  "personalNotes.myNotes": "My Personal Notes",
-  "personalNotes.hasNotes": "Has Personal Notes",
-  "personalNotes.recentSearched": "Recent Searches:",
-  "personalNotes.search.noFound": "No items found",
-  "personalNotes.type": "Type"
+  "personalNotes.myNotes": "हमर व्यक्तिगत टिप्पणी",
+  "personalNotes.hasNotes": "व्यक्तिगत टिप्पणी अछि",
+  "personalNotes.recentSearched": "हालक खोज:",
+  "personalNotes.search.noFound": "कोनो वस्तु नहि भेटल",
+  "personalNotes.type": "प्रकार"
 }

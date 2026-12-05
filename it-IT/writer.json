@@ -104,7 +104,7 @@
   "writer.play.sceneNumber": "Numero di scena",
   "writer.play.exportFountain": "Scarica come copione Fountain",
   "writer.play.castToggle": "Mostra il cast",
-  "writer.play.cast": "Cast",
+  "writer.play.cast": "Personaggi",
   "writer.play.cast.linked": "Enciclopedia",
   "writer.play.cast.cues": "{count, plural, one {# battuta} other {# battute}}",
   "writer.play.cast.descriptionPlaceholder": "Chi sono, come stampato nell'elenco del cast",

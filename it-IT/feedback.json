@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Revoca il ban",
   "feedback.resolution.active": "Segnalazioni attive",
   "feedback.resolution.resolved": "Segnalazioni risolte",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Mostra",
   "feedback.resolution.staffResolution": "Risoluzione dello staff",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Moderazione",
   "feedback.resolution.restricted": "Il tuo account è soggetto a restrizioni",
   "feedback.resolution.restrictedHint": "Qui puoi leggere le decisioni di moderazione e richiedere un riesame.",
   "feedback.report.reference": "Riferimento del caso: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Conservazione riesaminata",
   "feedback.history.copyrightHandling": "Gestione del diritto d'autore registrata",
   "feedback.history.note": "Nota dello staff",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Registrato"
 }

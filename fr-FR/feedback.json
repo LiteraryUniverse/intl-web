@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Lever le bannissement",
   "feedback.resolution.active": "Signalements en cours",
   "feedback.resolution.resolved": "Signalements résolus",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Afficher",
   "feedback.resolution.staffResolution": "Décision de l'équipe",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Modération",
   "feedback.resolution.restricted": "Votre compte est restreint",
   "feedback.resolution.restrictedHint": "Vous pouvez consulter ici les décisions de modération et demander un réexamen.",
   "feedback.report.reference": "Référence du dossier : {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Conservation examinée",
   "feedback.history.copyrightHandling": "Traitement du droit d'auteur enregistré",
   "feedback.history.note": "Note de l'équipe",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Enregistré"
 }

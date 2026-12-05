@@ -54,7 +54,7 @@
   "appearances.reader.ahead": "+{count, number} plus loin",
   "appearances.reader.help": "Où {entry} apparaît, d’après ce que vous avez lu. Tout ce qui se trouve plus loin reste masqué tant que vous ne choisissez pas de le révéler.",
   "appearances.reader.notStarted": "Vous n’avez pas encore commencé cette histoire.",
-  "appearances.reader.spoiler": "Spoiler",
+  "appearances.reader.spoiler": "Divulgâcheur",
   "appearances.reader.storyLine": "{count, plural, one {# chapitre} other {# chapitres}}{reached, select, 0 {} other { · vous en êtes au chap. {reached}}}",
   "appearances.reader.title": "Apparaît dans les histoires",
   "appearances.review": "À vérifier",

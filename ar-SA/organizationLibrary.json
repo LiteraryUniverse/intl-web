@@ -20,7 +20,7 @@
   "organizationLibrary.tier.creatorPool": "نسبة مجمع المبدعين",
   "organizationLibrary.tier.allocation": "مقياس التوزيع",
   "organizationLibrary.tier.savePolicy": "حفظ سياسة المكتبة",
-  "organizationLibrary.paymentDescriptor": "LU Library",
+  "organizationLibrary.paymentDescriptor": "مكتبة LU",
   "organizationLibrary.payoutReady": "مستلم المدفوعات جاهز",
   "organizationLibrary.payoutRequired": "يلزم إعداد المدفوعات",
   "organizationLibrary.activeTiers": "{count, plural, zero {لا مستويات نشطة} one {مستوى نشط واحد} two {مستويان نشطان} few {# مستويات نشطة} many {# مستوى نشطًا} other {# مستوى نشط}}",

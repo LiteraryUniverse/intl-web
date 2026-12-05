@@ -88,7 +88,7 @@
   "forums.post.edit": "Editează răspunsul",
   "forums.post.delete": "Șterge răspunsul",
   "forums.post.deleteConfirm": "Ștergi acest răspuns? Nu va mai apărea în această discuție.",
-  "forums.post.editedAt": "Edited {at, date, medium}",
+  "forums.post.editedAt": "Editat {at, date, medium}",
   "forums.post.deleted": "Acest răspuns a fost șters.",
   "forums.post.hidden": "Acest răspuns este ascuns de moderare.",
   "forums.category.threads": "{count, plural, one {# discuție} few {# discuții} other {# de discuții}}",

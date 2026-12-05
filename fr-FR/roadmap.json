@@ -1,7 +1,7 @@
 {
   "roadmap.meta.description": "Plans de développement de l'Univers littéraire.",
   "roadmap.ariaTimeOptions": "Sélection des éléments de la feuille de route en fonction de leur statut.",
-  "roadmap.state.backlog": "Backlog",
+  "roadmap.state.backlog": "En attente",
   "roadmap.state.inprogress": "En cours",
   "roadmap.state.preview": "Aperçu",
   "roadmap.state.beta": "Bêta",
@@ -14,7 +14,7 @@
   "roadmap.eta.q2.long": "Deuxième trimestre",
   "roadmap.eta.q3.long": "Troisième trimestre",
   "roadmap.eta.q4.long": "Quatrième trimestre",
-  "roadmap.backlog": "Backlog",
+  "roadmap.backlog": "En attente",
   "roadmap.history": "Histoire du développement",
   "roadmap.item.inBacklog": "Nous prévoyons de développer cette fonctionnalité à l'avenir.",
   "roadmap.item.inProgress": "Le développement de la fonctionnalité a commencé le {startedAt, date}.",

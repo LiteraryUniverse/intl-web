@@ -30,10 +30,10 @@
   "universe.storiesCount": "宇宙中的故事總數",
   "universe.createdAt": "已建立： {date}",
   "universe.authors.none": "無作者資訊。",
-  "universe.blog.title": "{universe} - News & Updates",
+  "universe.blog.title": "{universe} - 最新消息與更新",
   "universe.fanarts.allowComments": "允許留言",
-  "universe.createdby": "Created by",
+  "universe.createdby": "建立者",
   "universe.fanArt.picture": "粉絲藝術圖片",
-  "universe.stories": "Stories",
+  "universe.stories": "故事",
   "universe.stories.otherLanguages": "其他語言"
 }

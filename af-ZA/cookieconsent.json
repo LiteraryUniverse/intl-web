@@ -13,7 +13,7 @@
     "acceptNecessaryBtn": "Verwerp alles 🙅",
     "savePreferencesBtn": "Stoor voorkeure 💾",
     "closeIconLabel": "Maak venster toe",
-    "serviceCounterLabel": "Service|Services",
+    "serviceCounterLabel": "Diens|Dienste",
     "sections": [
       {
         "title": "Koekiegebruik 🍪",
@@ -25,7 +25,7 @@
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
+        "title": "Analise 📊",
         "description": "Ons gebruik verskeie analisedienste om inligting te kry oor hoe jy ons webwerf gebruik en om ons advertensiepogings te verbeter.\n<ul>\n<li>Analise (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Meet werfgebruik, werkverrigting en foute om Literary Universe te verbeter. Geen koekies word vir analise gestel nie, maar beperkte tegniese data en identifiseerders kan verwerk word. Toestemming vereis.</li>\n<li>Herteikening (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Help ons om veldtogte te beoordeel en relevante promosies oor Literary Universe op ander webwerwe te wys. Geen koekies word hiervoor op ons werf gestel nie, maar soortgelyke tegnologieë of identifiseerders kan gebruik word. Toestemming vereis.</li>\n</ul>",
         "linkedCategory": "analytics"
       },

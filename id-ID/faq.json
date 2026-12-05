@@ -130,7 +130,7 @@
   "faq.answer.encyclopedia.visibility": "Anda dapat mengatur entri atau bagian dari entri menjadi publik atau pribadi.",
   "faq.question.encyclopedia.troubleshooting": "Bagaimana jika saya tidak dapat menemukan atau mengedit entri?",
   "faq.answer.encyclopedia.troubleshooting": "Coba refresh halaman. Jika masalah masih berlanjut, periksa izin Anda atau hubungi dukungan.",
-  "faq.section.organization": "Organizations",
+  "faq.section.organization": "Organisasi",
   "faq.section.comicArtApps": "Menerbitkan komik dari aplikasi gambar Anda",
   "faq.question.comicApps.workflow": "Bagaimana cara mengunggah halaman komik saya ke Literary Universe?",
   "faq.answer.comicApps.workflow": "Ekspor halaman dari aplikasi gambar Anda sebagai file PNG atau JPEG bernomor, lalu seret seluruh folder (atau file yang dipilih) ke zona unggah halaman di editor bab komik. File diurutkan berdasarkan nama file dengan pemahaman angka — page2 datang sebelum page10 — sehingga ekspor bernomor tiba dalam urutan halaman yang benar. Halaman otomatis dikonversi ke WebP saat unggah untuk menghemat ruang dan bandwidth.",

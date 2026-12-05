@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Remover banimento",
   "feedback.resolution.active": "Denúncias ativas",
   "feedback.resolution.resolved": "Denúncias resolvidas",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Mostrar",
   "feedback.resolution.staffResolution": "Resolução da equipe",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Moderação",
   "feedback.resolution.restricted": "Sua conta está restrita",
   "feedback.resolution.restrictedHint": "Aqui você pode ler as decisões de moderação e solicitar uma revisão.",
   "feedback.report.reference": "Referência do caso: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Retenção revisada",
   "feedback.history.copyrightHandling": "Tratamento de direitos autorais registrado",
   "feedback.history.note": "Nota da equipe",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Registrado"
 }

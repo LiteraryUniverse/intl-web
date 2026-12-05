@@ -1,11 +1,11 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
+    "next": "Seguinte",
+    "previous": "Anterior",
     "skip": "Ignorar visita guiada",
     "close": "Fechar visita guiada",
     "end": "Terminar visita guiada",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Passo {current, number} de {total, number}",
     "keyboardHint": "Use as teclas de seta para navegar e ESC para fechar",
     "start": "Iniciar visita guiada"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Painel de controlo",
         "content": "A sua página inicial pessoal, com as novidades de atividade e acesso à sua oficina, à sua biblioteca e às funcionalidades sociais."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Descobrir",
         "content": "Explore histórias e universos criados por outros utilizadores. Leia os bastidores e as publicações de blogue aprofundadas dos autores. Encontre a sua próxima leitura favorita!"
       },
       "social": {
-        "title": "Social",
+        "title": "Rede social",
         "content": "Alegria partilhada vale por dez! Encontre grupos de pessoas com os mesmos interesses, junte-se ao nosso Discord e descubra quem mais está no Literary Universe!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Bloco de notas",
         "content": "O Bloco de notas é o seu caderno pessoal, sempre à mão para apontar ideias, notas e pensamentos."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Notificações",
         "content": "Mantenha-se a par dos comentários, dos novos seguidores e de outras interações da comunidade."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Mensagens",
         "content": "Fale com outros escritores e leitores beta e colabore em projetos."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Perfil",
         "content": "Faça a gestão das suas informações pessoais, das suas preferências e das configurações da conta."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Oficina",
         "content": "O seu espaço criativo para escrever, editar e gerir as suas histórias e universos."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Esta barra lateral dá acesso rápido a funcionalidades e ferramentas importantes."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Pronto para criar?",
       "content": "Para quem escreve, a Oficina é onde a magia acontece! Comece uma nova história, continue uma que já existe ou desenvolva o seu universo. Os seus leitores estão à espera!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Pronto para explorar?",
       "content": "Para quem lê, Descobrir é a porta de entrada para histórias incríveis! Explore novos géneros, siga os seus autores favoritos e crie as suas listas de leitura. Boas leituras!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Ir para a Oficina",
+    "readerActionButton": "Ir para Descobrir",
     "takeTour": "É novo por aqui? Faça uma visita rápida ao seu painel!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "Clique no título para o alterar."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Notas do autor",
       "content": "Escreva notas pessoais sobre o capítulo ou apenas uma mensagem para o público. Serão mostradas aos leitores antes do capítulo (tal como aqui) e são uma boa forma de fazer anúncios ou partilhar reflexões sobre a história até ao momento."
     },
     "storyText": {
@@ -328,7 +328,7 @@
       "content": "Veja e responda aos comentários deixados neste capítulo por leitores beta, colaboradores e outros leitores. Interaja com o seu público e receba opiniões valiosas."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Tarefas e objetivos",
       "content": "Antes de publicar, há coisas importantes a verificar. Aqui escondem-se uma lista de tarefas de pré-publicação e outros pequenos pormenores interessantes a confirmar."
     },
     "ai": {
@@ -386,7 +386,7 @@
       "content": "Não se esqueça de consultar as configurações da enciclopédia para escolher as categorias que quer utilizar, definir a mensagem de boas-vindas e ajustar outros pormenores."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Pronto para criar!",
       "content": "Já conhece o essencial! Regresse à sua oficina para continuar a construir o seu universo ou comece a adicionar entradas à enciclopédia. Boa escrita!"
     }
   },

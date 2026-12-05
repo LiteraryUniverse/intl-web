@@ -88,7 +88,7 @@
   "forums.post.edit": "編輯回覆",
   "forums.post.delete": "刪除回覆",
   "forums.post.deleteConfirm": "要刪除這則回覆嗎？它將不再顯示於此討論中。",
-  "forums.post.editedAt": "Edited {at, date, medium}",
+  "forums.post.editedAt": "編輯於 {at, date, medium}",
   "forums.post.deleted": "這則回覆已刪除。",
   "forums.post.hidden": "這則回覆已被管理團隊隱藏。",
   "forums.category.threads": "{count, plural, other {# 則討論}}",

@@ -5,7 +5,7 @@
     "skip": "Tour overslaan",
     "close": "Rondleiding sluiten",
     "end": "Rondleiding beëindigen",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Stap {current, number} van {total, number}",
     "keyboardHint": "Navigeer met de pijltjestoetsen, sluit met ESC",
     "start": "Rondleiding starten"
   },
@@ -25,31 +25,31 @@
         "content": "Je persoonlijke startpagina met recente activiteit en toegang tot je workshop, je bibliotheek en de sociale functies."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Ontdekken",
         "content": "Verken verhalen en universums van andere gebruikers. Lees een kijkje achter de schermen en uitgebreide blogberichten van de auteurs. Vind je volgende favoriete verhaal!"
       },
       "social": {
-        "title": "Social",
+        "title": "Sociaal",
         "content": "Gedeelde vreugde is tien keer zo veel vreugde! Vind groepen gelijkgestemden, kom naar onze Discord en ontdek wie er nog meer op Literary Universe zit!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Kladblok",
         "content": "Kladblok is je persoonlijke notitieboek. Het is altijd bij de hand om ideeën, notities en gedachten op te schrijven."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Meldingen",
         "content": "Blijf op de hoogte van reacties, nieuwe volgers en alles wat er verder in de community gebeurt."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Berichten",
         "content": "Praat met andere schrijvers en bètalezers en werk samen aan projecten."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profiel",
         "content": "Beheer je persoonlijke gegevens, voorkeuren en accountinstellingen."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Werkplaats",
         "content": "Je creatieve ruimte om je verhalen en universums te schrijven, te bewerken en te beheren."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Via deze zijbalk kom je snel bij belangrijke functies en hulpmiddelen."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Klaar om te creëren?",
       "content": "Als schrijver gebeurt de magie in je Workshop! Begin een nieuw verhaal, schrijf verder aan een bestaand verhaal of bouw je universum uit. Je lezers wachten!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Klaar om te ontdekken?",
       "content": "Als lezer is Ontdekken je toegangspoort tot prachtige verhalen! Verken nieuwe genres, volg je favoriete auteurs en stel leeslijsten samen. Veel leesplezier!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Ga naar Werkplaats",
+    "readerActionButton": "Ga naar Ontdekken",
     "takeTour": "Nieuw hier? Volg een korte rondleiding door je dashboard!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "Klik op de titel om die te bewerken."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Aantekeningen van de auteur",
       "content": "Schrijf persoonlijke aantekeningen over je hoofdstuk of gewoon een bericht aan je publiek. Je lezers zien dit vóór het hoofdstuk (net als hier), en het is een goede manier om iets aan te kondigen of je gedachten over het verhaal tot nu toe te delen."
     },
     "storyText": {
@@ -328,11 +328,11 @@
       "content": "Bekijk en beantwoord reacties op dit hoofdstuk van bètalezers, medewerkers en andere lezers. Ga in gesprek met je publiek en krijg waardevolle feedback."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Taken en to-do’s",
       "content": "Voordat je publiceert, zijn er belangrijke dingen om na te lopen. Hier zitten een takenlijst voor vóór de publicatie en andere kleine, interessante controlepunten."
     },
     "ai": {
-      "title": "AI Assistant",
+      "title": "AI-assistent",
       "content": "Stel de assistent vragen over je verhaal, je universum en je encyclopedie. Hij kan de consistentie controleren, een passage nalezen of iets opzoeken. Hij beantwoordt vragen over je tekst en schrijft niet voor jou. Hij werkt met je eigen API-sleutel, die je in je instellingen toevoegt."
     },
     "getStarted": {
@@ -386,7 +386,7 @@
       "content": "Loop de instellingen van je encyclopedie na: daar kies je welke categorieën je wilt gebruiken, stel je een welkomstbericht in en regel je de overige details."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Klaar om te creëren!",
       "content": "Nu ken je de basis! Ga terug naar je workshop om verder te bouwen aan je universum, of begin met het toevoegen van items aan je encyclopedie. Veel schrijfplezier!"
     }
   },

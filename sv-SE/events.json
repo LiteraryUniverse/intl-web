@@ -82,7 +82,7 @@
   "events.helpers.notFound": "Ingen har det användarnamnet.",
   "events.helpers.limit": "Ett evenemang kan ha upp till 20 hjälpare.",
   "events.badges.title": "Evenemangsbadgar",
-  "events.badge.title": "Badge",
+  "events.badge.title": "Märke",
   "events.badge.intro": "Välj en ikon eller ladda upp en kvadratisk bild som visas bredvid evenemangets namn på deltagarnas profiler.",
   "events.badge.icon": "Ikon",
   "events.badge.none": "Bara namnet",

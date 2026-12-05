@@ -1,6 +1,6 @@
 {
   "enrollment.title": "നിങ്ങളുടെ അക്കൗണ്ട് ക്ലെയിമുചെയ്യുക!",
-  "enrollment.description": "Welcome {username}! To gain access to your special account you only need to create password.",
+  "enrollment.description": "സ്വാഗതം {username}! നിങ്ങളുടെ പ്രത്യേക അക്കൗണ്ടിലേക്ക് ആക്‌സസ് ലഭിക്കാൻ നിങ്ങൾ ഒരു പാസ്‌വേഡ് സൃഷ്ടിച്ചാൽ മതി.",
   "enrollment.submitting": "നിങ്ങളുടെ അക്കൗണ്ട് ക്ലെയിം ചെയ്യുന്നു...",
   "enrollment.submit": "നിങ്ങളുടെ അക്കൗണ്ട് ക്ലെയിമുചെയ്യുക!"
 }

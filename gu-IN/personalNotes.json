@@ -19,9 +19,9 @@
   "personalNotes.type.encEntry": "મહાનકોશ એન્ટ્રી",
   "personalNotes.type.revTextBlock": "સંશોધન લખાણ ખંડ",
   "personalNotes.recentSearches": "તાજેતરની શોધો:",
-  "personalNotes.myNotes": "My Personal Notes",
-  "personalNotes.hasNotes": "Has Personal Notes",
-  "personalNotes.recentSearched": "Recent Searches:",
-  "personalNotes.search.noFound": "No items found",
-  "personalNotes.type": "Type"
+  "personalNotes.myNotes": "મારી વ્યક્તિગત નોંધો",
+  "personalNotes.hasNotes": "વ્યક્તિગત નોંધો છે",
+  "personalNotes.recentSearched": "તાજેતરની શોધો:",
+  "personalNotes.search.noFound": "કોઈ આઇટમ મળી નથી",
+  "personalNotes.type": "પ્રકાર"
 }

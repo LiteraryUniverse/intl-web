@@ -1,5 +1,5 @@
 {
-	"sharing.canvas.by": "by",
-	"sharing.canvas.chapter": "Chapter {chapterNumber}",
-	"sharing.canvas.publishesOn": "Publishes on {date}"
+	"sharing.canvas.by": "olih",
+	"sharing.canvas.chapter": "Bab {chapterNumber}",
+	"sharing.canvas.publishesOn": "Kawedarang ring {date}"
 }

@@ -5,7 +5,7 @@
   "form.validator.minNumber": "Phải lớn hơn {min, number}",
   "form.validator.maxNumber": "Phải nhỏ hơn {max, number}",
   "form.validator.maxLength": "Phải ít hơn {max, number} {what, select,\n    characters {ký tự}\n    tags {thẻ}\n    genres {thể loại}\n    numbers {số}\n    other {}\n  }",
-  "form.validator.minLength": "Must be at least {min, number} {what, select,\n    characters {characters}\n    tags {tags}\n    genres {genres}\n    genre {genre}\n    numbers {numbers}\n    other {}\n  }",
+  "form.validator.minLength": "Phải có ít nhất {min, number} {what, select,\n    characters {ký tự}\n    tags {thẻ}\n    genres {thể loại}\n    genre {thể loại}\n    numbers {chữ số}\n    other {}\n  }",
   "form.validator.email": "Phải là địa chỉ email hợp lệ",
   "form.validator.url": "Phải là URL hợp lệ",
   "form.validator.slug": "Phải là phần của URL hợp lệ",

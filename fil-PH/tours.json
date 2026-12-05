@@ -1,11 +1,11 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
+    "next": "Susunod",
+    "previous": "Nakaraan",
     "skip": "Laktawan ang tour",
     "close": "Isara ang tour",
     "end": "Tapusin ang tour",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Hakbang {current, number} sa {total, number}",
     "keyboardHint": "Gamitin ang mga arrow key para mag-navigate, ESC para isara",
     "start": "Simulan ang tour"
   },
@@ -25,11 +25,11 @@
         "content": "Ang iyong personal na homepage na may mga update sa aktibidad at access sa iyong gawain, aklatan, at mga social feature."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Pagtuklas",
         "content": "Tuklasin ang mga kwento at unibersong nilikha ng ibang user. Basahin ang mga kuwento sa likod ng eksena at malalalim na blog post mula sa mga may-akda. Hanapin ang susunod mong paboritong babasahin!"
       },
       "social": {
-        "title": "Social",
+        "title": "Panlipunan",
         "content": "Ang sayang ibinabahagi ay 10 beses na saya! Maghanap ng mga grupo ng taong kapareho mo ng hilig, sumali sa aming Discord, at alamin kung sino pa ang nasa Literary Universe!"
       },
       "scratchpad": {
@@ -37,11 +37,11 @@
         "content": "Ang Scratchpad ay ang personal mong kuwaderno na laging handa para pagtalaan ng mga ideya, tala, at iniisip."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Mga abiso",
         "content": "Manatiling updated sa mga komento, bagong tagasunod, at iba pang interaksyon sa komunidad."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Mga mensahe",
         "content": "Makipag-usap sa ibang manunulat at mga beta reader, at makipagtulungan sa mga proyekto."
       },
       "profile": {
@@ -49,7 +49,7 @@
         "content": "Pamahalaan ang iyong personal na impormasyon, mga kagustuhan, at mga setting ng account."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Gawain",
         "content": "Ang iyong malikhaing espasyo para sa pagsusulat, pag-eedit, at pamamahala ng iyong mga kwento at uniberso."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Nagbibigay ang sidebar na ito ng mabilis na access sa mahahalagang feature at tool."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Handa ka na bang lumikha?",
       "content": "Bilang manunulat, sa iyong Gawain nangyayari ang mahika! Magsimula ng bagong kwento, ituloy ang isinusulat mo, o palawakin ang iyong uniberso. Naghihintay ang iyong mga mambabasa!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Handa ka na bang mag-explore?",
       "content": "Bilang mambabasa, ang Pagtuklas ang iyong daan patungo sa mga kamangha-manghang kwento! Tumuklas ng mga bagong genre, sundan ang mga paborito mong may-akda, at buuin ang iyong mga listahan ng pagbasa. Maligayang pagbabasa!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Pumunta sa Gawain",
+    "readerActionButton": "Pumunta sa Pagtuklas",
     "takeTour": "Bago ka rito? Mag-tour nang mabilis sa iyong dashboard!"
   },
   "workshop": {
@@ -80,7 +80,7 @@
       "content": "Ang iyong Gawain ang puso ng iyong malikhaing paglalakbay sa Literary Universe. Dito ka makakalikha, makakapamahala, at makikipagtulungan sa iyong mga kwento at uniberso."
     },
     "theWay": {
-      "title": "The Way of the Author",
+      "title": "Ang Landas ng May-akda",
       "content": "Subaybayan ang iyong pag-unlad bilang manunulat sa The Way of the Author. Tinutulungan ka ng sistemang ito na parang laro na mag-level up sa pagkumpleto ng mga milestone sa pagsusulat at pakikilahok sa komunidad. Mag-click dito para malaman kung paano ito gumagana."
     },
     "startCreating": {
@@ -300,7 +300,7 @@
       "content": "I-click ang pamagat para i-edit ito."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Mga Tala ng May-akda",
       "content": "Sumulat ng mga personal na tala tungkol sa iyong kabanata o mensahe lang para sa mga mambabasa. Ipapakita ito sa iyong mga mambabasa bago ang kabanata (gaya rito) at mabisa itong paraan para mag-anunsyo o magbahagi ng saloobin tungkol sa kwento sa ngayon."
     },
     "storyText": {
@@ -328,7 +328,7 @@
       "content": "Tingnan at sagutin ang mga komento sa kabanatang ito mula sa mga beta reader, kasamahan, at iba pang mambabasa. Makipag-ugnayan sa iyong mga mambabasa at makakuha ng mahalagang puna."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Mga Dapat Gawin at Gawain",
       "content": "Bago ka maglathala, may mahahalagang bagay na dapat suriin. Nakatago rito ang listahan ng mga dapat gawin bago maglathala at iba pang maliliit ngunit kawili-wiling bagay na dapat tingnan."
     },
     "ai": {
@@ -386,7 +386,7 @@
       "content": "Tiyaking tingnan ang mga setting ng iyong ensiklopedya para piliin kung aling mga kategorya ang gusto mong gamitin, magtakda ng mensahe ng pagbati, at ayusin ang iba pang detalye ng ensiklopedya."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Handa nang lumikha!",
       "content": "Alam mo na ang mga pangunahing kaalaman! Bumalik sa iyong gawain para ituloy ang pagbuo ng iyong uniberso, o magsimulang magdagdag ng mga entry sa iyong ensiklopedya. Maligayang pagsusulat!"
     }
   },

@@ -54,7 +54,7 @@
   "appearances.reader.ahead": "+{count, number} voor jou",
   "appearances.reader.help": "Waar {entry} opduik, sover jy gelees het. Alles wat nog voorlê, bly versteek totdat jy kies om dit te onthul.",
   "appearances.reader.notStarted": "Jy het nog nie met hierdie storie begin nie.",
-  "appearances.reader.spoiler": "Spoiler",
+  "appearances.reader.spoiler": "Bederwer",
   "appearances.reader.storyLine": "{count, plural, one {# hoofstuk} other {# hoofstukke}}{reached, select, 0 {} other { · jy is by Hfst. {reached}}}",
   "appearances.reader.title": "Het in stories verskyn",
   "appearances.review": "Benodig jou nasien",

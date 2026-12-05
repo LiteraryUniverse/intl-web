@@ -28,12 +28,12 @@
   "universe.fanFiction.create": "Crear nova ficció de fans",
   "universe.fanFiction.notAllowed": "Aquest Univers no permet mostrar ficció de fans.",
   "universe.storiesCount": "Nombre total d'històries de l'univers",
-  "universe.createdAt": "Created: {date}",
+  "universe.createdAt": "Creat: {date}",
   "universe.authors.none": "No hi ha informació d'autors disponible.",
-  "universe.blog.title": "{universe} - News & Updates",
+  "universe.blog.title": "{universe} - Notícies i novetats",
   "universe.fanarts.allowComments": "Permet comentaris",
-  "universe.createdby": "Created by",
+  "universe.createdby": "Creat per",
   "universe.fanArt.picture": "Imatge de fan art",
-  "universe.stories": "Stories",
+  "universe.stories": "Històries",
   "universe.stories.otherLanguages": "En altres idiomes"
 }

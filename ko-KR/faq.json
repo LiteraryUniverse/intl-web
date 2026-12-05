@@ -130,7 +130,7 @@
   "faq.answer.encyclopedia.visibility": "항목 또는 항목의 일부를 공개 또는 비공개로 설정할 수 있습니다.",
   "faq.question.encyclopedia.troubleshooting": "항목을 찾거나 편집할 수 없는 경우 어떻게 하나요?",
   "faq.answer.encyclopedia.troubleshooting": "페이지를 새로고침해 보세요. 문제가 지속되면 권한을 확인하거나 지원팀에 문의하세요.",
-  "faq.section.organization": "Organizations",
+  "faq.section.organization": "조직",
   "faq.section.comicArtApps": "그림 앱에서 만화 게시하기",
   "faq.question.comicApps.workflow": "만화 페이지를 Literary Universe에 올리려면?",
   "faq.answer.comicApps.workflow": "그림 앱에서 페이지를 번호가 매겨진 PNG 또는 JPEG 파일로 내보낸 다음, 만화 챕터 편집기의 페이지 드롭 영역에 전체 폴더(또는 선택한 파일)를 끌어다 놓으세요. 파일은 숫자를 이해한 파일명 순으로 정렬됩니다 — page2가 page10보다 앞에 오므로 번호 내보내기가 올바른 페이지 순서로 올라갑니다. 업로드 중 페이지는 공간과 대역폭을 아끼기 위해 자동으로 WebP로 변환됩니다.",

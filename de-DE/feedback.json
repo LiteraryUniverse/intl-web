@@ -124,7 +124,7 @@
   "feedback.resolution.action.unban": "Sperre aufheben",
   "feedback.resolution.active": "Aktive Meldungen",
   "feedback.resolution.resolved": "Erledigte Meldungen",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Anzeigen",
   "feedback.resolution.staffResolution": "Entscheidung des Teams",
   "feedback.resolution.moderation": "Moderation",
   "feedback.resolution.restricted": "Ihr Konto ist eingeschränkt",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Aufbewahrung geprüft",
   "feedback.history.copyrightHandling": "Urheberrechtsbearbeitung erfasst",
   "feedback.history.note": "Notiz des Teams",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Erfasst"
 }

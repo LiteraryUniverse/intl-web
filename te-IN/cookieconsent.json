@@ -1,32 +1,32 @@
 {
   "consentModal": {
-    "title": "Hello traveller, it's cookie time! 🍪",
+    "title": "హలో ప్రయాణికుడా, కుకీల సమయం! 🍪",
     "description": "Literary Universe పనిచేయడానికి మేము అవసరమైన కుకీలను ఉపయోగిస్తాము. మీరు విశ్లేషణకు, పేజీలో పొందుపరిచిన సామాజిక బటన్‌లకు కూడా అనుమతి ఇవ్వవచ్చు. మీరు ఉపయోగించాలనుకునే ఐచ్ఛిక సదుపాయాలను ఎంచుకోండి.",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "showPreferencesBtn": "Manage preferences 🔧",
-    "footer": "<a href=\"/privacy\">Privacy Policy</a>\n<a href=\"/tos\">Terms and conditions</a>"
+    "acceptAllBtn": "అన్నీ అంగీకరించండి 🙏",
+    "acceptNecessaryBtn": "అన్నీ తిరస్కరించండి 🙅",
+    "showPreferencesBtn": "ప్రాధాన్యతలను నిర్వహించండి 🔧",
+    "footer": "<a href=\"/privacy\">గోప్యతా విధానం</a>\n<a href=\"/tos\">నిబంధనలు మరియు షరతులు</a>"
   },
   "preferencesModal": {
-    "title": "Consent Preferences Center",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "savePreferencesBtn": "Save preferences 💾",
-    "closeIconLabel": "Close modal",
-    "serviceCounterLabel": "Service|Services",
+    "title": "సమ్మతి ప్రాధాన్యతల కేంద్రం",
+    "acceptAllBtn": "అన్నీ అంగీకరించండి 🙏",
+    "acceptNecessaryBtn": "అన్నీ తిరస్కరించండి 🙅",
+    "savePreferencesBtn": "ప్రాధాన్యతలను సేవ్ చేయండి 💾",
+    "closeIconLabel": "విండోను మూసివేయండి",
+    "serviceCounterLabel": "సేవ|సేవలు",
     "sections": [
       {
-        "title": "Cookie Usage 🍪",
+        "title": "కుకీల వినియోగం 🍪",
         "description": "అవసరమైన కుకీలు మీ ఖాతా మరియు చెల్లింపులు పనిచేసేలా చేస్తాయి. విశ్లేషణ మరియు పేజీలో పొందుపరిచిన సామాజిక బటన్‌లు ఐచ్ఛికం. ఈ ఎంపికలను ఇక్కడ ఎప్పుడైనా మార్చవచ్చు."
       },
       {
-        "title": "Strictly Necessary Cookies <span class=\"pm__badge\">Always Enabled</span>",
-        "description": "These cookies are from our hosting and payment provider that ensure that the application works correctly and you can connect.",
+        "title": "ఖచ్చితంగా అవసరమైన కుకీలు <span class=\"pm__badge\">ఎల్లప్పుడూ ప్రారంభించబడి ఉంటాయి</span>",
+        "description": "ఈ కుకీలు మా హోస్టింగ్ మరియు చెల్లింపు ప్రొవైడర్ నుండి వచ్చినవి, ఇవి అప్లికేషన్ సరిగ్గా పనిచేస్తుందని మరియు మీరు కనెక్ట్ కాగలరని నిర్ధారిస్తాయి.",
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
-        "description": "We utilize various analytics services to get information about how you use our website and improve our advertising efforts.\n<ul>\n<li>Analytics (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Measures site usage, performance, and errors to improve Literary Universe. No cookies are set for analytics, but limited technical data and identifiers may be processed. Consent required.</li>\n<li>Retargeting (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Helps us assess campaigns and show relevant promotions about Literary Universe on other websites. No cookies are set on our site for this, but similar technologies or identifiers may be used. Consent required.</li>\n</ul>",
+        "title": "అనలిటిక్స్ 📊",
+        "description": "మీరు మా వెబ్‌సైట్‌ను ఎలా ఉపయోగిస్తున్నారనే సమాచారాన్ని పొందడానికి మరియు మా ప్రకటనల ప్రయత్నాలను మెరుగుపరచడానికి మేము వివిధ అనలిటిక్స్ సేవలను ఉపయోగిస్తాము.\n<ul>\n<li>అనలిటిక్స్ (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Literary Universeను మెరుగుపరచడానికి సైట్ వినియోగం, పనితీరు మరియు లోపాలను కొలుస్తుంది. అనలిటిక్స్ కోసం కుకీలు ఏవీ సెట్ చేయబడవు, కానీ పరిమిత సాంకేతిక డేటా మరియు గుర్తింపుదారులు ప్రాసెస్ చేయబడవచ్చు. సమ్మతి అవసరం.</li>\n<li>రీటార్గెటింగ్ (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): ప్రచారాలను అంచనా వేయడానికి మరియు ఇతర వెబ్‌సైట్‌లలో Literary Universe గురించి సంబంధిత ప్రమోషన్‌లను చూపడానికి మాకు సహాయపడుతుంది. దీని కోసం మా సైట్‌లో కుకీలు ఏవీ సెట్ చేయబడవు, కానీ సారూప్య సాంకేతికతలు లేదా గుర్తింపుదారులు ఉపయోగించబడవచ్చు. సమ్మతి అవసరం.</li>\n</ul>",
         "linkedCategory": "analytics"
       },
       {
@@ -35,8 +35,8 @@
         "linkedCategory": "social"
       },
       {
-        "title": "More information",
-        "description": "For more information on our privacy policy, tracking services (including individual settings) and related information see our <a class=\"cc__link\" href=\"/privacy\">privacy policy page</a>."
+        "title": "మరింత సమాచారం",
+        "description": "మా గోప్యతా విధానం, ట్రాకింగ్ సేవలు (వ్యక్తిగత సెట్టింగ్‌లతో సహా) మరియు సంబంధిత సమాచారం గురించి మరింత తెలుసుకోవడానికి మా <a class=\"cc__link\" href=\"/privacy\">గోప్యతా విధానం పేజీ</a>ని చూడండి."
       }
     ]
   }

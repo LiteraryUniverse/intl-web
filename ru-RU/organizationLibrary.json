@@ -20,7 +20,7 @@
   "organizationLibrary.tier.creatorPool": "Процент пула авторов",
   "organizationLibrary.tier.allocation": "Метрика распределения",
   "organizationLibrary.tier.savePolicy": "Сохранить политику Библиотеки",
-  "organizationLibrary.paymentDescriptor": "LU Library",
+  "organizationLibrary.paymentDescriptor": "Библиотека LU",
   "organizationLibrary.payoutReady": "Получатель выплат готов",
   "organizationLibrary.payoutRequired": "Требуется настройка выплат",
   "organizationLibrary.activeTiers": "{count, plural, one {# активный уровень} few {# активных уровня} many {# активных уровней} other {# активного уровня}}",

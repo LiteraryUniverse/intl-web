@@ -5,7 +5,7 @@
   "form.validator.minNumber": "{min, number} से अधिक होना चाहिए",
   "form.validator.maxNumber": "{max, number} से कम होना चाहिए",
   "form.validator.maxLength": "{max, number} {what, select,\n    characters {वर्णों}\n    tags {टैग}\n    genres {विधाओं}\n    numbers {संख्याओं}\n    other {}\n  } से कम होना चाहिए",
-  "form.validator.minLength": "Must be at least {min, number} {what, select,\n    characters {characters}\n    tags {tags}\n    genres {genres}\n    genre {genre}\n    numbers {numbers}\n    other {}\n  }",
+  "form.validator.minLength": "कम से कम {min, number} {what, select, characters {अक्षर} tags {टैग} genres {शैलियाँ} genre {शैली} numbers {अंक} other {}} होने चाहिए",
   "form.validator.email": "एक मान्य ईमेल होनी चाहिए",
   "form.validator.url": "एक मान्य URL होनी चाहिए",
   "form.validator.slug": "URL का एक मान्य हिस्सा होना चाहिए",

@@ -26,12 +26,12 @@
   "readingList.delete.warning": "Er du sikker på at du vil slette listen «{name}»? Denne handlingen kan ikke angres.",
   "readingList.delete.itemsInfo": "Dette fjerner listen, men ikke selve historiene eller universene.",
   "readingList.delete.confirm.button": "Slett liste",
-  "readingList.delete.deleting": "Deleting...",
+  "readingList.delete.deleting": "Sletter...",
   "readingList.public.title": "Offentlige leselister",
   "readingList.public.noLists": "Ingen offentlige leselister ennå",
   "readingList.public.seo.title": "Leselistene til {username}",
   "readingList.public.seo.description": "Bla gjennom de kuraterte leselistene til {username} med historier og universer på Literary Universe.",
   "readingList.public.list.seo.title": "{listName} - Leseliste av {username}",
   "readingList.public.list.seo.description": "Utforsk den kuraterte leselisten «{listName}» av {username}, med historier og universer på Literary Universe.",
-  "readingList.public.list.description": "Description: {description}"
+  "readingList.public.list.description": "Beskrivelse: {description}"
 }

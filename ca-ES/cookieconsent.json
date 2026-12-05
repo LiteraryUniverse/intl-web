@@ -13,7 +13,7 @@
     "acceptNecessaryBtn": "Rebutja-ho tot 🙅",
     "savePreferencesBtn": "Desa les preferències 💾",
     "closeIconLabel": "Tanca la finestra",
-    "serviceCounterLabel": "Service|Services",
+    "serviceCounterLabel": "Servei|Serveis",
     "sections": [
       {
         "title": "Ús de galetes 🍪",
@@ -25,7 +25,7 @@
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
+        "title": "Analítica 📊",
         "description": "Utilitzem diversos serveis d'analítica per obtenir informació sobre com fas servir el nostre lloc web i millorar les nostres accions publicitàries.\n<ul>\n<li>Analítica (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): mesura l'ús del lloc, el rendiment i els errors per millorar Literary Universe. No s'instal·len galetes per a l'analítica, però es poden tractar dades tècniques limitades i identificadors. Cal consentiment.</li>\n<li>Retargeting (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): ens ajuda a avaluar campanyes i a mostrar promocions rellevants sobre Literary Universe en altres llocs web. No s'instal·len galetes al nostre lloc per a això, però es poden fer servir tecnologies o identificadors similars. Cal consentiment.</li>\n</ul>",
         "linkedCategory": "analytics"
       },

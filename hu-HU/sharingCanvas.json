@@ -1,5 +1,5 @@
 {
-	"sharing.canvas.by": "by",
-	"sharing.canvas.chapter": "Chapter {chapterNumber}",
-	"sharing.canvas.publishesOn": "Publishes on {date}"
+	"sharing.canvas.by": "írta:",
+	"sharing.canvas.chapter": "{chapterNumber}. fejezet",
+	"sharing.canvas.publishesOn": "Megjelenik: {date}"
 }

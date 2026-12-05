@@ -1,32 +1,32 @@
 {
   "consentModal": {
-    "title": "Hello traveller, it's cookie time! 🍪",
+    "title": "नमस्कार प्रवासी, कुकीची वेळ झाली! 🍪",
     "description": "Literary Universe चालू ठेवण्यासाठी आम्ही आवश्यक कुकीज वापरतो. तुम्ही विश्लेषण आणि पृष्ठात जोडलेल्या सामाजिक बटणांनाही परवानगी देऊ शकता. कोणत्या ऐच्छिक सुविधा वापरायच्या आहेत ते निवडा.",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "showPreferencesBtn": "Manage preferences 🔧",
-    "footer": "<a href=\"/privacy\">Privacy Policy</a>\n<a href=\"/tos\">Terms and conditions</a>"
+    "acceptAllBtn": "सर्व स्वीकारा 🙏",
+    "acceptNecessaryBtn": "सर्व नाकारा 🙅",
+    "showPreferencesBtn": "प्राधान्ये व्यवस्थापित करा 🔧",
+    "footer": "<a href=\"/privacy\">गोपनीयता धोरण</a>\n<a href=\"/tos\">अटी आणि शर्ती</a>"
   },
   "preferencesModal": {
-    "title": "Consent Preferences Center",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "savePreferencesBtn": "Save preferences 💾",
-    "closeIconLabel": "Close modal",
-    "serviceCounterLabel": "Service|Services",
+    "title": "संमती प्राधान्य केंद्र",
+    "acceptAllBtn": "सर्व स्वीकारा 🙏",
+    "acceptNecessaryBtn": "सर्व नाकारा 🙅",
+    "savePreferencesBtn": "प्राधान्ये जतन करा 💾",
+    "closeIconLabel": "विंडो बंद करा",
+    "serviceCounterLabel": "सेवा|सेवा",
     "sections": [
       {
-        "title": "Cookie Usage 🍪",
+        "title": "कुकी वापर 🍪",
         "description": "आवश्यक कुकीज तुमचे खाते आणि देयके सुरळीत चालू ठेवतात. विश्लेषण आणि पृष्ठात जोडलेली सामाजिक बटणे ऐच्छिक आहेत. या निवडी तुम्ही येथे कधीही बदलू शकता."
       },
       {
-        "title": "Strictly Necessary Cookies <span class=\"pm__badge\">Always Enabled</span>",
-        "description": "These cookies are from our hosting and payment provider that ensure that the application works correctly and you can connect.",
+        "title": "अत्यंत आवश्यक कुकीज <span class=\"pm__badge\">नेहमी सक्षम</span>",
+        "description": "या कुकीज आमच्या होस्टिंग आणि पेमेंट प्रदात्याच्या आहेत, ज्या अ‍ॅप्लिकेशन योग्यरित्या चालते आणि तुम्ही कनेक्ट होऊ शकता याची खात्री करतात.",
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
-        "description": "We utilize various analytics services to get information about how you use our website and improve our advertising efforts.\n<ul>\n<li>Analytics (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Measures site usage, performance, and errors to improve Literary Universe. No cookies are set for analytics, but limited technical data and identifiers may be processed. Consent required.</li>\n<li>Retargeting (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Helps us assess campaigns and show relevant promotions about Literary Universe on other websites. No cookies are set on our site for this, but similar technologies or identifiers may be used. Consent required.</li>\n</ul>",
+        "title": "विश्लेषण 📊",
+        "description": "तुम्ही आमची वेबसाइट कशी वापरता याची माहिती मिळवण्यासाठी आणि आमचे जाहिरात प्रयत्न सुधारण्यासाठी आम्ही विविध विश्लेषण सेवा वापरतो.\n<ul>\n<li>विश्लेषण (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Literary Universe सुधारण्यासाठी साइटचा वापर, कार्यक्षमता आणि त्रुटी मोजते. विश्लेषणासाठी कोणत्याही कुकीज सेट केल्या जात नाहीत, परंतु मर्यादित तांत्रिक डेटा आणि ओळखकर्त्यांवर प्रक्रिया होऊ शकते. संमती आवश्यक.</li>\n<li>रीटार्गेटिंग (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): मोहिमांचे मूल्यमापन करण्यास आणि इतर वेबसाइट्सवर Literary Universe बद्दल संबंधित जाहिराती दाखवण्यास आम्हाला मदत करते. यासाठी आमच्या साइटवर कोणत्याही कुकीज सेट केल्या जात नाहीत, परंतु तत्सम तंत्रज्ञान किंवा ओळखकर्ते वापरले जाऊ शकतात. संमती आवश्यक.</li>\n</ul>",
         "linkedCategory": "analytics"
       },
       {
@@ -35,8 +35,8 @@
         "linkedCategory": "social"
       },
       {
-        "title": "More information",
-        "description": "For more information on our privacy policy, tracking services (including individual settings) and related information see our <a class=\"cc__link\" href=\"/privacy\">privacy policy page</a>."
+        "title": "अधिक माहिती",
+        "description": "आमचे गोपनीयता धोरण, ट्रॅकिंग सेवा (वैयक्तिक सेटिंग्जसह) आणि संबंधित माहितीसाठी आमचे <a class=\"cc__link\" href=\"/privacy\">गोपनीयता धोरण पृष्ठ</a> पहा."
       }
     ]
   }

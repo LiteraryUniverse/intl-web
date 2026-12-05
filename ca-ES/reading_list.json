@@ -26,12 +26,12 @@
   "readingList.delete.warning": "Segur que vols eliminar la llista \"{name}\"? Aquesta acció no es pot desfer.",
   "readingList.delete.itemsInfo": "Això eliminarà la llista, però no les històries ni els universos.",
   "readingList.delete.confirm.button": "Elimina la llista",
-  "readingList.delete.deleting": "Deleting...",
+  "readingList.delete.deleting": "Suprimint...",
   "readingList.public.title": "Llistes de lectura públiques",
   "readingList.public.noLists": "Encara no hi ha llistes de lectura públiques",
   "readingList.public.seo.title": "Llistes de lectura de {username}",
   "readingList.public.seo.description": "Explora les llistes de lectura d'històries i universos seleccionades per {username} a Literary Universe.",
   "readingList.public.list.seo.title": "{listName} - Llista de lectura de {username}",
   "readingList.public.list.seo.description": "Explora «{listName}», la llista de lectura seleccionada per {username}, amb històries i universos de Literary Universe.",
-  "readingList.public.list.description": "Description: {description}"
+  "readingList.public.list.description": "Descripció: {description}"
 }

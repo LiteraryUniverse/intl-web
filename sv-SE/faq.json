@@ -130,7 +130,7 @@
   "faq.answer.encyclopedia.visibility": "Du kan ange att poster eller delar av poster ska vara offentliga eller privata.",
   "faq.question.encyclopedia.troubleshooting": "Vad händer om jag inte kan hitta eller redigera en post?",
   "faq.answer.encyclopedia.troubleshooting": "Försök att uppdatera sidan. Om problemet kvarstår, kontrollera dina behörigheter eller kontakta support.",
-  "faq.section.organization": "Organizations",
+  "faq.section.organization": "Organisationer",
   "faq.section.comicArtApps": "Publicera serier från din ritapp",
   "faq.question.comicApps.workflow": "Hur får jag upp mina seriesidor på Literary Universe?",
   "faq.answer.comicApps.workflow": "Exportera dina sidor från ritappen som numrerade PNG- eller JPEG-filer och dra sedan hela mappen (eller de valda filerna) till siddroppzonen i seriekapitelredigeraren. Filer sorteras efter filnamn med förståelse för siffror — page2 kommer före page10 — så numrerade exporter kommer i rätt sidordning. Sidor konverteras automatiskt till WebP vid uppladdning för att spara utrymme och bandbredd.",

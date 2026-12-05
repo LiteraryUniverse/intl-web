@@ -26,12 +26,12 @@
   "readingList.delete.warning": "আপনি কি নিশ্চিত যে আপনি \"{name}\" তালিকাটি মুছে ফেলতে চান? এই পদক্ষেপ পূর্বাবস্থায় ফেরানো যাবে না।",
   "readingList.delete.itemsInfo": "এতে তালিকাটি সরানো হবে, কিন্তু গল্প বা মহাবিশ্বগুলি নয়।",
   "readingList.delete.confirm.button": "তালিকা মুছুন",
-  "readingList.delete.deleting": "Deleting...",
+  "readingList.delete.deleting": "মুছে ফেলা হচ্ছে...",
   "readingList.public.title": "সর্বজনীন পড়ার তালিকা",
   "readingList.public.noLists": "এখনও কোনো সর্বজনীন পড়ার তালিকা নেই",
   "readingList.public.seo.title": "{username}-এর পড়ার তালিকা",
   "readingList.public.seo.description": "Literary Universe-এ {username}-এর বাছাই করা গল্প ও মহাবিশ্বের পড়ার তালিকাগুলি ঘুরে দেখুন।",
   "readingList.public.list.seo.title": "{listName} - {username}-এর পড়ার তালিকা",
   "readingList.public.list.seo.description": "Literary Universe-এর গল্প ও মহাবিশ্ব নিয়ে {username}-এর বাছাই করা পড়ার তালিকা “{listName}” ঘুরে দেখুন।",
-  "readingList.public.list.description": "Description: {description}"
+  "readingList.public.list.description": "বিবরণ: {description}"
 }

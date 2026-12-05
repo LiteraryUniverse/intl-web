@@ -1,7 +1,7 @@
 {
   "faq.section.about": "Rólunk",
   "faq.section.settings": "Beállítások",
-  "faq.section.discovery": "Discovery",
+  "faq.section.discovery": "Felfedezés",
   "faq.section.reader": "Olvasó",
   "faq.section.library": "Könyvtár",
   "faq.section.workshop": "Műhely",
@@ -130,7 +130,7 @@
   "faq.answer.encyclopedia.visibility": "A bejegyzéseket vagy a bejegyzések egy részét beállíthatja nyilvánosnak vagy privátnak.",
   "faq.question.encyclopedia.troubleshooting": "Mi történik, ha nem találok vagy nem tudok szerkeszteni egy bejegyzést?",
   "faq.answer.encyclopedia.troubleshooting": "Próbálja meg frissíteni az oldalt. Ha a probléma továbbra is fennáll, ellenőrizze a jogosultságokat, vagy lépjen kapcsolatba az ügyfélszolgálattal.",
-  "faq.section.organization": "Organizations",
+  "faq.section.organization": "Szervezetek",
   "faq.section.comicArtApps": "Képregények közzététele a rajzalkalmazásodból",
   "faq.question.comicApps.workflow": "Hogyan juttatom fel a képregényoldalaimat a Literary Universe-re?",
   "faq.answer.comicApps.workflow": "Exportáld az oldalakat a rajzalkalmazásodból számozott PNG vagy JPEG fájlokként, majd húzd a teljes mappát (vagy a kiválasztott fájlokat) a képregényfejezet-szerkesztő oldal-ledobási zónájára. A fájlok fájlnév szerint rendeződnek, a számokat ismerve — a page2 a page10 elé kerül —, így a számozott exportok a megfelelő oldalsorrendben érkeznek. Az oldalak feltöltéskor automatikusan WebP-re konvertálódnak, hogy helyet és sávszélességet spóroljanak.",

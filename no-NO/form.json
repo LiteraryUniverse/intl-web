@@ -5,7 +5,7 @@
   "form.validator.minNumber": "Må være større enn {min, number}",
   "form.validator.maxNumber": "Må være lavere enn {max, number}",
   "form.validator.maxLength": "Må være færre enn {max, number} {what, select,\n    characters {tegn}\n    tags {tagger}\n    genres {sjangre}\n    numbers {tall}\n    other {}\n  }",
-  "form.validator.minLength": "Must be at least {min, number} {what, select,\n    characters {characters}\n    tags {tags}\n    genres {genres}\n    genre {genre}\n    numbers {numbers}\n    other {}\n  }",
+  "form.validator.minLength": "Må være minst {min, number} {what, select,\n    characters {tegn}\n    tags {stikkord}\n    genres {sjangre}\n    genre {sjanger}\n    numbers {tall}\n    other {}\n  }",
   "form.validator.email": "Må være en gyldig e-postadresse",
   "form.validator.url": "Må være en gyldig URL",
   "form.validator.slug": "Må være en gyldig del av URL",

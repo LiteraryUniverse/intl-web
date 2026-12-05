@@ -20,7 +20,7 @@
   "organizationLibrary.tier.creatorPool": "Alkotói alap százaléka",
   "organizationLibrary.tier.allocation": "Elosztási mérőszám",
   "organizationLibrary.tier.savePolicy": "Könyvtárszabályzat mentése",
-  "organizationLibrary.paymentDescriptor": "LU Library",
+  "organizationLibrary.paymentDescriptor": "LU Könyvtár",
   "organizationLibrary.payoutReady": "Kifizetési címzett kész",
   "organizationLibrary.payoutRequired": "Kifizetés beállítása szükséges",
   "organizationLibrary.activeTiers": "{count, plural, one {# aktív szint} other {# aktív szint}}",

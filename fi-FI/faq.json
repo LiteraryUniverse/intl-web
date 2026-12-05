@@ -1,7 +1,7 @@
 {
   "faq.section.about": "Tietoa meistä",
   "faq.section.settings": "Asetukset",
-  "faq.section.discovery": "Discovery",
+  "faq.section.discovery": "Löytäminen",
   "faq.section.reader": "Lukija",
   "faq.section.library": "Kirjasto",
   "faq.section.workshop": "Työpaja",
@@ -130,7 +130,7 @@
   "faq.answer.encyclopedia.visibility": "Voit asettaa merkinnät tai osan merkinnöistä julkisiksi tai yksityisiksi.",
   "faq.question.encyclopedia.troubleshooting": "Mitä jos en löydä tai muokkaa merkintää?",
   "faq.answer.encyclopedia.troubleshooting": "Kokeile päivittää sivu. Jos ongelma jatkuu, tarkista käyttöoikeudet tai ota yhteyttä asiakaspalveluun.",
-  "faq.section.organization": "Organizations",
+  "faq.section.organization": "Organisaatiot",
   "faq.section.comicArtApps": "Sarjakuvien julkaiseminen piirrossovelluksesta",
   "faq.question.comicApps.workflow": "Miten saan sarjakuvasivuni Literary Universeen?",
   "faq.answer.comicApps.workflow": "Vie sivut piirrossovelluksesta numeroituina PNG- tai JPEG-tiedostoina ja vedä sitten koko kansio (tai valitut tiedostot) sivujen pudotusalueelle sarjakuvan luvun muokkaimessa. Tiedostot järjestetään tiedostonimen mukaan numerot ymmärtäen — page2 tulee ennen page10:tä — joten numeroidut viennit saapuvat oikeassa sivujärjestyksessä. Sivut muunnetaan automaattisesti WebP:ksi latauksen aikana tilan ja kaistanleveyden säästämiseksi.",

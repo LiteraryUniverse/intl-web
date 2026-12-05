@@ -1,7 +1,7 @@
 {
   "roadmap.meta.description": "Rencana pengembangan Literary Universe.",
   "roadmap.ariaTimeOptions": "Pilihan untuk item-item dalam roadmap berdasarkan status mereka.",
-  "roadmap.state.backlog": "Backlog",
+  "roadmap.state.backlog": "Daftar tunggu",
   "roadmap.state.inprogress": "Sedang berlangsung",
   "roadmap.state.preview": "Pratinjau",
   "roadmap.state.beta": "Beta",
@@ -14,7 +14,7 @@
   "roadmap.eta.q2.long": "Kuartal kedua",
   "roadmap.eta.q3.long": "Kuartal ketiga",
   "roadmap.eta.q4.long": "Kuartal keempat",
-  "roadmap.backlog": "Backlog",
+  "roadmap.backlog": "Daftar tunggu",
   "roadmap.history": "Sejarah pengembangan",
   "roadmap.item.inBacklog": "Kami berencana untuk mengembangkan fitur ini di masa depan.",
   "roadmap.item.inProgress": "Pengembangan fitur ini telah dimulai pada {startedAt, date}.",

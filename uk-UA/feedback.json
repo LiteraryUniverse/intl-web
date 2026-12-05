@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Зняти блокування",
   "feedback.resolution.active": "Активні скарги",
   "feedback.resolution.resolved": "Вирішені скарги",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Показати",
   "feedback.resolution.staffResolution": "Рішення команди",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Модерація",
   "feedback.resolution.restricted": "Ваш обліковий запис обмежено",
   "feedback.resolution.restrictedHint": "Тут ви можете прочитати рішення модерації та попросити про перегляд.",
   "feedback.report.reference": "Номер справи: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Зберігання переглянуто",
   "feedback.history.copyrightHandling": "Опрацювання щодо авторського права зафіксовано",
   "feedback.history.note": "Примітка команди",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Записано"
 }

@@ -30,10 +30,10 @@
   "universe.storiesCount": "Universumin tarinoiden kokonaismäärä",
   "universe.createdAt": "Luotu: {date}",
   "universe.authors.none": "Tekijöitä koskevia tietoja ei ole saatavilla.",
-  "universe.blog.title": "{universe} - News & Updates",
+  "universe.blog.title": "{universe} - Uutiset ja päivitykset",
   "universe.fanarts.allowComments": "Salli kommentit",
-  "universe.createdby": "Created by",
+  "universe.createdby": "Luonut",
   "universe.fanArt.picture": "Fanitaidekuva",
-  "universe.stories": "Stories",
+  "universe.stories": "Tarinat",
   "universe.stories.otherLanguages": "Muilla kielillä"
 }

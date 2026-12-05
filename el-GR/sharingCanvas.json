@@ -1,5 +1,5 @@
 {
-	"sharing.canvas.by": "by",
-	"sharing.canvas.chapter": "Chapter {chapterNumber}",
-	"sharing.canvas.publishesOn": "Publishes on {date}"
+	"sharing.canvas.by": "από",
+	"sharing.canvas.chapter": "Κεφάλαιο {chapterNumber}",
+	"sharing.canvas.publishesOn": "Δημοσιεύεται στις {date}"
 }

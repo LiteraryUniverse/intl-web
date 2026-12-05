@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Zrušiť blokovanie",
   "feedback.resolution.active": "Aktívne hlásenia",
   "feedback.resolution.resolved": "Vyriešené hlásenia",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Zobraziť",
   "feedback.resolution.staffResolution": "Rozhodnutie tímu",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Moderovanie",
   "feedback.resolution.restricted": "Váš účet je obmedzený",
   "feedback.resolution.restrictedHint": "Tu si môžete prečítať rozhodnutia moderácie a požiadať o preskúmanie.",
   "feedback.report.reference": "Referenčné číslo prípadu: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Uchovávanie skontrolované",
   "feedback.history.copyrightHandling": "Postup pri autorských právach zaznamenaný",
   "feedback.history.note": "Poznámka tímu",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Zaznamenané"
 }

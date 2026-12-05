@@ -88,7 +88,7 @@
   "forums.post.edit": "تعديل الرد",
   "forums.post.delete": "حذف الرد",
   "forums.post.deleteConfirm": "هل تريد حذف هذا الرد؟ لن يظهر بعد ذلك في هذا النقاش.",
-  "forums.post.editedAt": "Edited {at, date, medium}",
+  "forums.post.editedAt": "عُدّل في {at, date, medium}",
   "forums.post.deleted": "حُذف هذا الرد.",
   "forums.post.hidden": "هذا الرد مخفي بقرار من الإشراف.",
   "forums.category.threads": "{count, plural, zero {لا توجد مناقشات} one {مناقشة واحدة} two {مناقشتان} few {# مناقشات} many {# مناقشة} other {# مناقشة}}",

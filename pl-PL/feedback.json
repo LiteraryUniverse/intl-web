@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Zdejmij blokadę",
   "feedback.resolution.active": "Aktywne zgłoszenia",
   "feedback.resolution.resolved": "Rozpatrzone zgłoszenia",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Pokaż",
   "feedback.resolution.staffResolution": "Rozstrzygnięcie zespołu",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Moderacja",
   "feedback.resolution.restricted": "Twoje konto jest ograniczone",
   "feedback.resolution.restrictedHint": "Tutaj możesz przeczytać decyzje moderacji i poprosić o ponowne rozpatrzenie.",
   "feedback.report.reference": "Numer sprawy: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Zweryfikowano okres przechowywania",
   "feedback.history.copyrightHandling": "Odnotowano czynności dotyczące praw autorskich",
   "feedback.history.note": "Notatka zespołu",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Zarejestrowano"
 }

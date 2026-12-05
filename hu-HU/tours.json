@@ -5,7 +5,7 @@
     "skip": "Bemutató kihagyása",
     "close": "Záró túra",
     "end": "Bemutató befejezése",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "{current, number}. lépés / {total, number}",
     "keyboardHint": "Navigálás a nyílbillentyűkkel, bezárás az ESC billentyűvel",
     "start": "Bemutató indítása"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Irányítópult",
         "content": "A személyes kezdőlapod a legfrissebb történésekkel, innen éred el a műhelyedet, a könyvtáradat és a közösségi funkciókat."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Felfedezés",
         "content": "Fedezd fel a többi felhasználó történeteit és univerzumait. Olvasd el a szerzők kulisszatitkait és elmélyült blogbejegyzéseit. Találd meg a következő kedvenc olvasmányodat!"
       },
       "social": {
-        "title": "Social",
+        "title": "Közösségi",
         "content": "A megosztott öröm tízszeres öröm! Keress hasonló gondolkodású emberekből álló csoportokat, csatlakozz a Discordunkhoz, és nézd meg, ki van még a Literary Universe-en!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Vázlat",
         "content": "A Vázlat a személyes jegyzetfüzeted, amely mindig kéznél van, ha ötleteket, jegyzeteket vagy gondolatokat vetnél papírra."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Értesítések",
         "content": "Értesülj a megjegyzésekről, az új követőkről és a közösség egyéb történéseiről."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Üzenetek",
         "content": "Beszélgess más írókkal és bétaolvasókkal, és dolgozzatok együtt projekteken."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profil",
         "content": "Kezeld a személyes adataidat, a preferenciáidat és a fiókbeállításaidat."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Műhely",
         "content": "Az alkotótered, ahol megírhatod, szerkesztheted és kezelheted a történeteidet és univerzumaidat."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Ebből az oldalsávból gyorsan elérheted a fontos funkciókat és eszközöket."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Készen állsz az alkotásra?",
       "content": "Íróként a Műhely az a hely, ahol a varázslat megtörténik! Kezdj új történetet, folytass egy meglévőt, vagy építsd tovább az univerzumodat. Az olvasóid már várnak!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Készen állsz a felfedezésre?",
       "content": "Olvasóként a Felfedezés a kapud a nagyszerű történetekhez! Ismerj meg új műfajokat, kövesd a kedvenc szerzőidet, és állíts össze olvasási listákat. Jó olvasást!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Irány a Műhely",
+    "readerActionButton": "Irány a Felfedezés",
     "takeTour": "Új vagy itt? Nézz körül gyorsan az irányítópultodon!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "A cím szerkesztéséhez kattints rá."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "A szerző jegyzetei",
       "content": "Írj személyes megjegyzéseket a fejezetedhez, vagy akár csak egy üzenetet a közönségednek. Ez a fejezet előtt jelenik meg az olvasóidnak (ugyanúgy, mint itt), és jó módja annak, hogy bejelentéseket tegyél vagy megoszd a gondolataidat az eddigi történetről."
     },
     "storyText": {
@@ -328,11 +328,11 @@
       "content": "Nézd meg a bétaolvasók, a kollaborátorok és más olvasók megjegyzéseit ehhez a fejezethez, és válaszolj rájuk. Tartsd a kapcsolatot a közönségeddel, és szerezz értékes visszajelzéseket."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Teendők és feladatok",
       "content": "Közzététel előtt van néhány fontos dolog, amelyet érdemes ellenőrizni. Itt rejtőzik a közzététel előtti teendőlista és néhány további, kisebb, de érdekes ellenőriznivaló."
     },
     "ai": {
-      "title": "AI Assistant",
+      "title": "MI-asszisztens",
       "content": "Kérdezd az asszisztenst a történetedről, az univerzumodról és az enciklopédiádról. Ellenőrizni tudja a következetességet, átolvas egy szövegrészt, vagy utánanéz valaminek. Az írásoddal kapcsolatos kérdésekre válaszol, de nem ír helyetted. A saját API-kulcsoddal működik, amelyet a beállításaidban adhatsz meg."
     },
     "getStarted": {
@@ -386,7 +386,7 @@
       "content": "Mindenképp nézd át az enciklopédiád beállításait: válaszd ki, mely kategóriákat szeretnéd használni, állíts be üdvözlő üzenetet, és add meg az enciklopédia többi adatát."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Készen állsz az alkotásra!",
       "content": "Most már ismered az alapokat! Térj vissza a műhelyedbe, és építsd tovább az univerzumodat, vagy kezdj el bejegyzéseket adni az enciklopédiádhoz. Jó írást!"
     }
   },

@@ -2,7 +2,7 @@
   "comment.write": "Skriv din kommentar",
   "comment.quote.missing": "Den siterte passasjen finnes ikke lenger i dette kapittelet. Fjern sitatet eller velg en annen passasje.",
   "comments.none": "Beklager, ingen kommentarer å vise.",
-  "comments.total": "There {count, plural,\n    =0 {are no comments}\n    one {is 1 comment}\n    other {are # comments}\n  }.",
+  "comments.total": "Det {count, plural,\n    =0 {er ingen kommentarer}\n    one {er 1 kommentar}\n    other {er # kommentarer}\n  }.",
   "comments.show.older": "Vis eldre kommentarer",
   "comments.feedback.sharing": "Forfatteren deler denne historien og er ikke ute etter tilbakemeldinger.",
   "comments.feedback.impressions": "Forfatteren vil gjerne høre inntrykkene dine.",

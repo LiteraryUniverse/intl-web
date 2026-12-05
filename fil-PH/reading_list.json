@@ -26,12 +26,12 @@
   "readingList.delete.warning": "Sigurado ka bang gusto mong tanggalin ang listahang \"{name}\"? Hindi na mababawi ang aksyong ito.",
   "readingList.delete.itemsInfo": "Aalisin nito ang listahan ngunit hindi ang mismong mga kuwento o uniberso.",
   "readingList.delete.confirm.button": "Tanggalin ang Listahan",
-  "readingList.delete.deleting": "Deleting...",
+  "readingList.delete.deleting": "Binubura...",
   "readingList.public.title": "Mga Pampublikong Listahan ng Pagbasa",
   "readingList.public.noLists": "Wala pang pampublikong listahan ng pagbasa",
   "readingList.public.seo.title": "Mga Listahan ng Pagbasa ni {username}",
   "readingList.public.seo.description": "I-browse ang mga piniling listahan ng pagbasa ni {username} ng mga kuwento at uniberso sa Literary Universe.",
   "readingList.public.list.seo.title": "{listName} - Listahan ng Pagbasa ni {username}",
   "readingList.public.list.seo.description": "Tuklasin ang piniling listahan ng pagbasa ni {username} na “{listName}” na nagtatampok ng mga kuwento at uniberso sa Literary Universe.",
-  "readingList.public.list.description": "Description: {description}"
+  "readingList.public.list.description": "Paglalarawan: {description}"
 }

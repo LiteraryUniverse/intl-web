@@ -54,7 +54,7 @@
   "appearances.reader.ahead": "+{count, number} Teie ees",
   "appearances.reader.help": "Kus {entry} esineb, nii kaugele kui olete lugenud. Kõik, mis on veel ees, jääb peidetuks, kuni otsustate selle paljastada.",
   "appearances.reader.notStarted": "Te pole selle looga veel alustanud.",
-  "appearances.reader.spoiler": "Spoiler",
+  "appearances.reader.spoiler": "Rikkuja",
   "appearances.reader.storyLine": "{count, plural, one {# peatükk} other {# peatükki}}{reached, select, 0 {} other { · olete peatükis {reached}}}",
   "appearances.reader.title": "Esines lugudes",
   "appearances.review": "Vajab Teie ülevaatust",

@@ -1,5 +1,5 @@
 {
-	"sharing.canvas.by": "by",
-	"sharing.canvas.chapter": "Chapter {chapterNumber}",
-	"sharing.canvas.publishesOn": "Publishes on {date}"
+	"sharing.canvas.by": "द्वारा",
+	"sharing.canvas.chapter": "अध्याय {chapterNumber}",
+	"sharing.canvas.publishesOn": "{date} केँ प्रकाशित होयत"
 }

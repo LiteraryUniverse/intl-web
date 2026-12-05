@@ -1,7 +1,7 @@
 {
   "roadmap.meta.description": "Planer för utveckling av Literary Universe.",
   "roadmap.ariaTimeOptions": "Val för vägkarteelement baserat på deras status.",
-  "roadmap.state.backlog": "Backlog",
+  "roadmap.state.backlog": "Backlogg",
   "roadmap.state.inprogress": "Pågående",
   "roadmap.state.preview": "Förhandsgranskning",
   "roadmap.state.beta": "Beta",
@@ -14,7 +14,7 @@
   "roadmap.eta.q2.long": "Andra kvartalet",
   "roadmap.eta.q3.long": "Tredje kvartalet",
   "roadmap.eta.q4.long": "Fjärde kvartalet",
-  "roadmap.backlog": "Backlog",
+  "roadmap.backlog": "Backlogg",
   "roadmap.history": "Utvecklingshistorik",
   "roadmap.item.inBacklog": "Vi planerar att utveckla denna funktion i framtiden.",
   "roadmap.item.inProgress": "Utvecklingen av funktionen har påbörjats {startedAt, date}.",

@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "BANを解除する",
   "feedback.resolution.active": "対応中の報告",
   "feedback.resolution.resolved": "解決済みの報告",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "表示",
   "feedback.resolution.staffResolution": "スタッフによる解決内容",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "モデレーション",
   "feedback.resolution.restricted": "あなたのアカウントは制限されています",
   "feedback.resolution.restrictedHint": "ここでモデレーションの決定を確認し、再審査を依頼できます。",
   "feedback.report.reference": "案件番号：{reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "保存期間を確認",
   "feedback.history.copyrightHandling": "著作権対応を記録",
   "feedback.history.note": "スタッフのメモ",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "記録済み"
 }

@@ -54,7 +54,7 @@
   "appearances.reader.ahead": "আপনার সামনে +{count, number}",
   "appearances.reader.help": "আপনি যতদূর পড়েছেন, {entry} কোথায় কোথায় আছে। সামনের সবকিছু লুকানো থাকবে, যতক্ষণ না আপনি দেখাতে বেছে নেন।",
   "appearances.reader.notStarted": "আপনি এখনও এই গল্পটি শুরু করেননি।",
-  "appearances.reader.spoiler": "Spoiler",
+  "appearances.reader.spoiler": "স্পয়লার",
   "appearances.reader.storyLine": "{count, plural, one {# অধ্যায়} other {# অধ্যায়}}{reached, select, 0 {} other { · আপনি অধ্যায় {reached}-এ আছেন}}",
   "appearances.reader.title": "যেসব গল্পে আছে",
   "appearances.review": "আপনার পর্যালোচনা প্রয়োজন",

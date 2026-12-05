@@ -19,9 +19,9 @@
   "personalNotes.type.encEntry": "গ্রন্থমালা এন্ট্রি",
   "personalNotes.type.revTextBlock": "পরিবর্তিত পাঠ ব্লক",
   "personalNotes.recentSearches": "সাম্প্রতিক অনুসন্ধানগুলি:",
-  "personalNotes.myNotes": "My Personal Notes",
-  "personalNotes.hasNotes": "Has Personal Notes",
-  "personalNotes.recentSearched": "Recent Searches:",
-  "personalNotes.search.noFound": "No items found",
-  "personalNotes.type": "Type"
+  "personalNotes.myNotes": "মোৰ ব্যক্তিগত টোকা",
+  "personalNotes.hasNotes": "ব্যক্তিগত টোকা আছে",
+  "personalNotes.recentSearched": "শেহতীয়া সন্ধান:",
+  "personalNotes.search.noFound": "কোনো বস্তু পোৱা নগ'ল",
+  "personalNotes.type": "প্ৰকাৰ"
 }

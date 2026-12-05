@@ -88,7 +88,7 @@
   "forums.post.edit": "Редактировать ответ",
   "forums.post.delete": "Удалить ответ",
   "forums.post.deleteConfirm": "Удалить этот ответ? Он больше не будет отображаться в этом обсуждении.",
-  "forums.post.editedAt": "Edited {at, date, medium}",
+  "forums.post.editedAt": "Изменено {at, date, medium}",
   "forums.post.deleted": "Этот ответ был удалён.",
   "forums.post.hidden": "Этот ответ скрыт модерацией.",
   "forums.category.threads": "{count, plural, one {# обсуждение} few {# обсуждения} many {# обсуждений} other {# обсуждения}}",

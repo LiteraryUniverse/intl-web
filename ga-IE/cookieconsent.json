@@ -1,32 +1,32 @@
 {
   "consentModal": {
-    "title": "Hello traveller, it's cookie time! 🍪",
+    "title": "Dia duit, a thaistealaí, tá sé in am na bhfianán! 🍪",
     "description": "Úsáidimid fianáin riachtanacha chun Literary Universe a choinneáil ag obair. Is féidir leat anailísíocht agus cnaipí sóisialta leabaithe a cheadú freisin. Roghnaigh na gnéithe roghnacha is mian leat a úsáid.",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "showPreferencesBtn": "Manage preferences 🔧",
-    "footer": "<a href=\"/privacy\">Privacy Policy</a>\n<a href=\"/tos\">Terms and conditions</a>"
+    "acceptAllBtn": "Glac le gach ceann 🙏",
+    "acceptNecessaryBtn": "Diúltaigh do gach ceann 🙅",
+    "showPreferencesBtn": "Bainistigh roghanna 🔧",
+    "footer": "<a href=\"/privacy\">Polasaí príobháideachta</a>\n<a href=\"/tos\">Téarmaí agus coinníollacha</a>"
   },
   "preferencesModal": {
-    "title": "Consent Preferences Center",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "savePreferencesBtn": "Save preferences 💾",
-    "closeIconLabel": "Close modal",
-    "serviceCounterLabel": "Service|Services",
+    "title": "Ionad roghanna toilithe",
+    "acceptAllBtn": "Glac le gach ceann 🙏",
+    "acceptNecessaryBtn": "Diúltaigh do gach ceann 🙅",
+    "savePreferencesBtn": "Sábháil roghanna 💾",
+    "closeIconLabel": "Dún an fhuinneog",
+    "serviceCounterLabel": "Seirbhís|Seirbhísí",
     "sections": [
       {
-        "title": "Cookie Usage 🍪",
+        "title": "Úsáid fianán 🍪",
         "description": "Coinníonn fianáin riachtanacha do chuntas agus d’íocaíochtaí ag obair. Tá anailísíocht agus cnaipí sóisialta leabaithe roghnach. Is féidir leat na roghanna seo a athrú anseo am ar bith."
       },
       {
-        "title": "Strictly Necessary Cookies <span class=\"pm__badge\">Always Enabled</span>",
-        "description": "These cookies are from our hosting and payment provider that ensure that the application works correctly and you can connect.",
+        "title": "Fianáin atá fíor-riachtanach <span class=\"pm__badge\">Cumasaithe i gcónaí</span>",
+        "description": "Is ónár soláthraí óstála agus íocaíochta na fianáin seo, a chinntíonn go n-oibríonn an feidhmchlár i gceart agus gur féidir leat ceangal.",
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
-        "description": "We utilize various analytics services to get information about how you use our website and improve our advertising efforts.\n<ul>\n<li>Analytics (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Measures site usage, performance, and errors to improve Literary Universe. No cookies are set for analytics, but limited technical data and identifiers may be processed. Consent required.</li>\n<li>Retargeting (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Helps us assess campaigns and show relevant promotions about Literary Universe on other websites. No cookies are set on our site for this, but similar technologies or identifiers may be used. Consent required.</li>\n</ul>",
+        "title": "Anailísíocht 📊",
+        "description": "Úsáidimid seirbhísí anailísíochta éagsúla chun eolas a fháil faoin gcaoi a n-úsáideann tú ár suíomh gréasáin agus chun ár bhfógraíocht a fheabhsú.\n<ul>\n<li>Anailísíocht (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Tomhaiseann sé úsáid an tsuímh, feidhmíocht agus earráidí chun Literary Universe a fheabhsú. Ní shocraítear aon fhianáin don anailísíocht, ach d’fhéadfaí sonraí teicniúla teoranta agus aitheantóirí a phróiseáil. Tá toiliú riachtanach.</li>\n<li>Athspriocdhíriú (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Cabhraíonn sé linn feachtais a mheas agus ardú céime ábhartha faoi Literary Universe a thaispeáint ar shuíomhanna gréasáin eile. Ní shocraítear aon fhianáin ar ár suíomh chuige seo, ach d’fhéadfaí teicneolaíochtaí nó aitheantóirí comhchosúla a úsáid. Tá toiliú riachtanach.</li>\n</ul>",
         "linkedCategory": "analytics"
       },
       {
@@ -35,8 +35,8 @@
         "linkedCategory": "social"
       },
       {
-        "title": "More information",
-        "description": "For more information on our privacy policy, tracking services (including individual settings) and related information see our <a class=\"cc__link\" href=\"/privacy\">privacy policy page</a>."
+        "title": "Tuilleadh eolais",
+        "description": "Le haghaidh tuilleadh eolais faoinár bpolasaí príobháideachta, faoi sheirbhísí rianaithe (lena n-áirítear socruithe aonair) agus faisnéis ghaolmhar, féach ar ár <a class=\"cc__link\" href=\"/privacy\">leathanach polasaí príobháideachta</a>."
       }
     ]
   }

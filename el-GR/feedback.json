@@ -63,7 +63,7 @@
   "feedback.resolution.desc": "Διαχείριση και επίλυση αναφερόμενων παραβιάσεων",
   "feedback.reportType.aiGenerated": "Περιεχόμενο που παράγεται από τεχνητή νοημοσύνη",
   "feedback.resolution.aiGeneration": "Κατάσταση γενιάς AI",
-  "feedback.resolution.aiGenerated": "AI Generated",
+  "feedback.resolution.aiGenerated": "Δημιουργήθηκε με ΤΝ",
   "feedback.resolution.notAiGenerated": "Δεν παράγεται από AI",
   "feedback.center.noReports": "Όλα εντάξει! Δεν έχουν αναφερθεί παραβάσεις.",
   "feedback.reportType.unknown": "Άγνωστος",
@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Άρση αποκλεισμού",
   "feedback.resolution.active": "Ενεργές αναφορές",
   "feedback.resolution.resolved": "Επιλυμένες αναφορές",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Εμφάνιση",
   "feedback.resolution.staffResolution": "Απόφαση του προσωπικού",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Εποπτεία",
   "feedback.resolution.restricted": "Ο λογαριασμός σας έχει περιοριστεί",
   "feedback.resolution.restrictedHint": "Εδώ μπορείτε να διαβάσετε τις αποφάσεις εποπτείας και να ζητήσετε επανεξέταση.",
   "feedback.report.reference": "Αριθμός αναφοράς υπόθεσης: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Η διατήρηση επανεξετάστηκε",
   "feedback.history.copyrightHandling": "Ο χειρισμός πνευματικών δικαιωμάτων καταγράφηκε",
   "feedback.history.note": "Σημείωση προσωπικού",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Καταγράφηκε"
 }

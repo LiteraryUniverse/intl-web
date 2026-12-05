@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Levantar el veto",
   "feedback.resolution.active": "Reportes activos",
   "feedback.resolution.resolved": "Reportes resueltos",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Mostrar",
   "feedback.resolution.staffResolution": "Resolución del equipo",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Moderación",
   "feedback.resolution.restricted": "Tu cuenta está restringida",
   "feedback.resolution.restrictedHint": "Aquí puedes leer las decisiones de moderación y solicitar una revisión.",
   "feedback.report.reference": "Referencia del caso: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Conservación revisada",
   "feedback.history.copyrightHandling": "Gestión de derechos de autor registrada",
   "feedback.history.note": "Nota del equipo",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Registrado"
 }

@@ -1,16 +1,16 @@
 {
   "rating.name": "Rating",
-  "rating.explained": "Age rating and restriction.",
+  "rating.explained": "Rating lan watesan umur.",
   "rating.all": "All",
-  "rating.desc.all": "Accessible to all ages and groups.",
-  "rating.teens": "Teens",
-  "rating.desc.teens": "Suitable for an audience between ages 12 and 18.",
-  "rating.mature": "Mature",
-  "rating.desc.mature": "Contains advance themes, crude language and implicit scenes.",
-  "rating.explicit": "Explicit",
-  "rating.desc.explicit": "Contains explicit scenes.",
-  "rating.selection.all": "All - Accessible to all ages and groups.",
-  "rating.selection.teens": "Teens (12-18) - Suitable for audience between ages 12 and 18.",
-  "rating.selection.mature": "Mature (18+) - Contains advance themes, crude language and implicit scenes.",
-  "rating.selection.explicit": "Explicit (21+) - Contains explicit scenes."
+  "rating.desc.all": "Bisa diakses kabeh umur lan klompok.",
+  "rating.teens": "Remaja",
+  "rating.desc.teens": "Cocog kanggo pamirsa umur 12 nganti 18.",
+  "rating.mature": "Diwasa",
+  "rating.desc.mature": "Ngemot tema lanjutan, basa kasar lan adegan implisit.",
+  "rating.explicit": "Eksplisit",
+  "rating.desc.explicit": "Ngemot adegan eksplisit.",
+  "rating.selection.all": "Kabeh - Bisa diakses kabeh umur lan klompok.",
+  "rating.selection.teens": "Remaja (12-18) - Cocog kanggo pamirsa umur 12 nganti 18.",
+  "rating.selection.mature": "Diwasa (18+) - Ngemot tema lanjutan, basa kasar lan adegan implisit.",
+  "rating.selection.explicit": "Eksplisit (21+) - Ngemot adegan eksplisit."
 }

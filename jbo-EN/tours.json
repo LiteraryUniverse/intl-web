@@ -1,420 +1,420 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
-    "skip": "Skip Tour",
-    "close": "Close Tour",
-    "end": "End Tour",
-    "progress": "Step {current, number} of {total, number}",
-    "keyboardHint": "Use arrow keys to navigate, ESC to close",
-    "start": "Start Tour"
+    "next": "bavla'i",
+    "previous": "prula'i",
+    "skip": "rivbi le nu gidva",
+    "close": "ganlo le nu gidva",
+    "end": "fanmo le nu gidva",
+    "progress": "pagbu li {current, number} le li {total, number}",
+    "keyboardHint": ".i ko pilno lo jimte batke lo nu muvdu .i ko pilno la ESC lo nu ganlo",
+    "start": "cfari le nu gidva"
   },
   "dashboard": {
-    "title": "Welcome to Your Dashboard",
+    "title": "fi'i do bu'u le do se du'u pilno lo nu tadji",
     "welcome": {
-      "title": "Welcome to Literary Universe",
-      "content": "Let's take a quick tour of your dashboard to help you get started with your writing journey."
+      "title": "fi'i do bu'u la Literary Universe",
+      "content": ".i ko'a gidva do sutra le do se du'u pilno lo nu tadji lo nu do cfari le do nu ciska"
     },
     "topMenu": {
-      "title": "Main Navigation",
-      "content": "This is your main navigation menu. Let's go through each item."
+      "title": "ralju liste be lo nu muvdu",
+      "content": ".i ti ralju liste be lo nu muvdu .i mi'o ca catlu ro lo se vasru"
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
-        "content": "Your personal homepage with activity updates, and access to your workshop, library, and social features."
+        "title": "lo se du'u pilno lo nu tadji",
+        "content": ".i ti do sevzi ralju papri .i ti jarco lo nu cnino fasnu gi'e se pilno lo nu klama le do zbasu kumfa .e le do ckursro .e lo jikca se pilno"
       },
       "discovery": {
-        "title": "Discovery",
-        "content": "Explore stories and universes created by other users. Read behind the scenes and in-depth blog posts from the authors. Find your next favorite read!"
+        "title": "lo se du'u pilno lo nu facki",
+        "content": ".i ko facki lo lisri .e lo kensa poi drata pilno cu zbasu .i ko tcidu lo blogi notci be lo finti be'o poi skicu le nu zbasu .i ko facki lo bavla'i se nelci be do"
       },
       "social": {
-        "title": "Social",
-        "content": "Shared joy is 10x the joy! Find groups of like minded people, join our Discord and discover who else is on Literary Universe!"
+        "title": ".i lo se jacfa",
+        "content": ".i lo se kansa gleki cu dirba pa no roi .i ko facki lo girzu be lo simsa prenu .i ko cmima la Discord .i ko facki lo drata pe la Literary Universe"
       },
       "scratchpad": {
-        "title": "Scratchpad",
-        "content": "Scratchpad is your personal notebook that is always available for you to jot down ideas, notes, and thoughts."
+        "title": "lo se du'u pilno lo nu xanri",
+        "content": ".i le do sevzi karni be lo nu ciska cu se pilno ro roi lo nu do ciska lo sidbo .e lo notci .e lo se pensi"
       },
       "notifications": {
-        "title": "Notifications",
-        "content": "Stay updated with comments, follows, and other community interactions."
+        "title": "lo jungau notci",
+        "content": ".i ko djuno lo cnino se cusku .e lo cnino jersi .e lo drata nu jikca"
       },
       "messages": {
-        "title": "Messages",
-        "content": "Communicate with other writers, beta readers, and collaborate on projects."
+        "title": "lo notci",
+        "content": ".i ko tavla lo drata finti .e lo pamoi tcidu .i ko kansa gunka lo se zukte"
       },
       "profile": {
-        "title": "Profile",
-        "content": "Manage your personal information, preferences, and account settings."
+        "title": "lo se du'u pilno lo nu cmene",
+        "content": ".i ko jitro lo datni be do .e lo se nelci .e lo te cuxna be le do jaspu"
       },
       "workshop": {
-        "title": "Workshop",
-        "content": "Your creative space for writing, editing, and managing your stories and universes."
+        "title": "lo se du'u pilno lo nu xarci",
+        "content": ".i ti do finti kumfa lo nu ciska .e lo nu stika .e lo nu jitro le do lisri .e le do kensa"
       },
       "library": {
-        "title": "Your Library",
-        "content": "Access all your saved stories, reading lists, and downloaded content in one place."
+        "title": "le do Ckursro",
+        "content": ".i ko pilno ro le do se rejgau lisri .e lo liste be lo se tcidu .e lo se kibycpa ne'i pa kumfa"
       }
     },
     "leftMenu": {
-      "title": "Quick Access Menu",
-      "content": "This sidebar provides quick access to important features and tools."
+      "title": "liste be lo sutra se pilno",
+      "content": ".i le ti stuzi liste cu sutra jarco lo vajni se pilno .e lo tutci"
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
-      "content": "As a writer, your Workshop is where the magic happens! Start a new story, continue writing an existing one, or build out your universe. Your readers are waiting!"
+      "title": "xu do bredi lo nu zbasu",
+      "content": ".i do finti .i lo makfa cu fasnu ne'i le do se du'u pilno lo nu xarci .i ko cfari pa cnino lisri .a ko ranji lo nu ciska pa lisri .a ko zbasu le do kensa .i le do tcidu cu denpa"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
-      "content": "As a reader, Discovery is your gateway to amazing stories! Explore new genres, follow your favorite authors, and build your reading lists. Happy reading!"
+      "title": "xu do bredi lo nu facki",
+      "content": ".i do tcidu .i le se du'u pilno lo nu facki cu vorme lo mutce xamgu lisri .i ko facki lo cnino klesi .i ko jersi le do se nelci finti .i ko zbasu le do liste be lo se tcidu .i ko gleki tcidu"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
-    "takeTour": "New here? Take a quick tour of your dashboard!"
+    "writerActionButton": "klama le se du'u pilno lo nu xarci",
+    "readerActionButton": "klama le se du'u pilno lo nu facki",
+    "takeTour": ".i xu do cnino .i ko sutra se gidva le do se du'u pilno lo nu tadji"
   },
   "workshop": {
-    "title": "Welcome to Your Workshop",
+    "title": "fi'i do bu'u le do se du'u pilno lo nu xarci",
     "welcome": {
-      "title": "Welcome to Literary Universe Workshop",
-      "content": "Your Workshop is the heart of your creative journey on Literary Universe. Here you can create, manage, and collaborate on your stories and universes."
+      "title": "fi'i do bu'u le se du'u pilno lo nu xarci pe la Literary Universe",
+      "content": ".i le do se du'u pilno lo nu xarci cu risna le do nu finti bu'u la Literary Universe .i ti do zbasu gi'e jitro gi'e kansa gunka le do lisri .e le do kensa"
     },
     "theWay": {
-      "title": "The Way of the Author",
-      "content": "Track your progress as a writer with The Way of the Author. This gamified system helps you level up by completing writing milestones and engaging with the community. Click here to learn more about how it works."
+      "title": "le tadji be lo finti",
+      "content": ".i ko jundi le do nu farvi lo ka finti kei sepi'o le tadji be lo finti .i le ti kelci ciste cu sidju do lo nu galtu le do larmo'a kei sepi'o lo nu mulgau lo ciska selfarvi gi'e jikca le girzu .i ko catke ti lo nu do djuno lo du'u ri tadji ma kau"
     },
     "startCreating": {
-      "title": "Start Something New",
-      "content": "Start creating asks what you want to make: a universe for stories that share a world, a story that stands on its own, fan fiction, or a comic. It walks you through the first decisions and leaves you with a draft. Nothing is published until you publish it."
+      "title": "cfari pa cnino",
+      "content": ".i ra preti lo du'u do djica lo nu zbasu ma kau: pa kensa be lo lisri poi kansa pa munje, pa lisri poi sevzi, pa fanfi'o lisri, pa pixra lisri .i ra gidva do le pamoi cuxna gi'e dunda pa cfari ciska .i no da se gubni kei ca'o le nu do gubni ri"
     },
     "projects": {
-      "title": "All Your Projects",
-      "content": "Every universe, story, comic and audiobook you own or work on is listed here. The buttons on the right switch between covers and a compact list. Invitations to collaborate, translate or beta read show up above the list as requests you can accept or decline."
+      "title": "ro le do se zukte",
+      "content": ".i ti liste ro lo kensa .e lo lisri .e lo pixra lisri .e lo tirna cukta poi do ponse gi'e gunka .i le batke ne le pritu cu cenba lo ka jarco lo crane pixra kei .a lo ka cmalu liste .i lo vrusi'u be lo nu kansa gunka .a lo nu fanva .a lo nu pamoi tcidu cu se jarco gapru le liste .i do ka'e te'a'a .a toltupli"
     },
     "filters": {
-      "title": "Find the Project You Need",
-      "content": "Access narrows the list to projects you own, projects you are on the team for, translations, or stories you review as a beta reader. Format and Status narrow it further, and Sort puts the most recently updated project first."
+      "title": "facki le se zukte poi do nitcu",
+      "content": ".i la'o gy.Access.gy. jdikygau le liste fi lo se zukte poi do ponse .a lo se zukte poi do cmima lo ke'a girzu .a lo fanva .a lo lisri poi do pamoi tcidu .i la'o gy.Format.gy. .e la'o gy.Status.gy. jdikygau le liste .i la'o gy.Sort.gy. punji lo se zukte poi puzi binxo cy'o ku'o pamoi"
     },
     "theWayFinish": {
-      "title": "Continue Your Journey",
-      "content": "Remember to check back here to see your progress on The Way of the Author. Keep writing, collaborating, and engaging with the community to level up! Now, let's start writing!"
+      "title": "ranji le do nu klama",
+      "content": ".i ko morji lo nu xruti ti lo nu catlu le do nu farvi bu'u le tadji be lo finti .i ko ranji lo nu ciska .e lo nu kansa gunka .e lo nu jikca lo girzu lo nu do galtu .i ca mi'o cfari lo nu ciska"
     }
   },
   "library": {
-    "title": "Your Personal Library",
+    "title": "le do sevzi Ckursro",
     "continueReading": {
-      "title": "Continue Reading",
-      "content": "Welcome to your personal library! Here you can see the stories and universes you've added to track your reading progress. The Continue Reading section shows your most recently accessed content so you can easily pick up where you left off."
+      "title": "ranji lo nu tcidu",
+      "content": ".i fi'i do bu'u le do sevzi Ckursro .i ti do viska lo lisri .e lo kensa poi do jmina lo nu jundi le do nu tcidu .i le pagbu be lo nu ranji lo nu tcidu cu jarco lo se tcidu poi do puzi pilno .i do sampu ranji ti'u le se tcidu"
     },
     "all": {
-      "title": "Your Complete Library",
-      "content": "This tab shows everything in your library. The tabs beside it narrow it down to stories, purchases, audiobooks, manga and comics, or universes. Add a story or universe to your library to get updates and keep your place."
+      "title": "le mulno be le do Ckursro",
+      "content": ".i le ti pagbu cu jarco ro le se vasru be le do Ckursro .i le pagbu poi zvati le ti jdikygau ri fi lo lisri .a lo se te vecnu .a lo tirna cukta .a lo pixra lisri .a lo kensa .i ko jmina pa lisri .a pa kensa le do Ckursro lo nu do te benji lo nu cnino gi'e morji le do stuzi"
     },
     "stories": {
-      "title": "Your Stories",
-      "content": "All the stories you've added to your library are organized here. Keep track of your reading progress, get notified about new chapters, and never lose your place in your favorite tales."
+      "title": "le do lisri",
+      "content": ".i ro lo lisri poi do jmina le do Ckursro cu se ganzu ti .i ko jundi le do nu tcidu .i ko se jungau lo cnino pagbu .i ko na krasi'u le do stuzi ne'i le do se nelci lisri"
     },
     "universes": {
-      "title": "Your Universes",
-      "content": "Universes you've added to your library appear here. Stay updated on new stories within these universes, explore their encyclopedias, and engage with the community features."
+      "title": "le do kensa",
+      "content": ".i lo kensa poi do jmina le do Ckursro cu se jarco ti .i ko djuno lo cnino lisri ne'i le kensa .i ko facki le ri ciksi vreji .i ko jikca le girzu"
     },
     "readingLists": {
-      "title": "Reading Lists",
-      "content": "Create and manage your personal reading lists here. Organize stories by themes, series, or any criteria that makes sense to you. Share your lists with others or keep them private."
+      "title": "liste be lo se tcidu",
+      "content": ".i ti do zbasu gi'e jitro le do sevzi liste be lo se tcidu .i ko ganzu lo lisri lo ka se casnu .a lo ka porsi .a lo drata ka poi do jinvi lo ka mapti .i ko fatri le do liste lo drata .a ko mipri ri"
     },
     "personalNotes": {
-      "title": "Personal Notes",
-      "content": "With a platform subscription, you can add personal notes to any story, universe, or encyclopedia entry. Keep track of your thoughts, theories, and insights as you read and explore Literary Universe."
+      "title": "sevzi notci",
+      "content": ".i ca lo nu do pleji lo terdi pilno kei do ka'e jmina lo sevzi notci ro lo lisri .a lo kensa .a lo ciksi vreji se ciska .i ko jundi le do se pensi .e le do teorema .e le do jimpe ca lo nu do tcidu gi'e facki la Literary Universe"
     },
     "getStarted": {
-      "title": "Ready to Build Your Library?",
-      "content": "Start adding stories and universes to your library from Discovery. Track your reading progress, create reading lists, and enhance your experience with personal notes. Your literary journey awaits!"
+      "title": "xu do bredi lo nu zbasu le do Ckursro",
+      "content": ".i ko cfari lo nu jmina lo lisri .e lo kensa le do Ckursro sepi'o le se du'u pilno lo nu facki .i ko jundi le do nu tcidu .i ko zbasu lo liste be lo se tcidu .i ko xagzengau le do nu pilno sepi'o lo sevzi notci .i le do cukta nu klama cu denpa"
     }
   },
   "universe": {
-    "title": "Universe Workshop",
+    "title": "le se du'u pilno lo nu xarci be lo kensa",
     "welcome": {
-      "title": "Welcome to Your Universe Workshop!",
-      "content": "Congratulations on creating your first universe! This is your command center for building and managing your literary world. Let's explore all the powerful tools available to bring your universe to life."
+      "title": "fi'i do bu'u le se du'u pilno lo nu xarci be le do kensa",
+      "content": ".i ui do zbasu le do pamoi kensa .i ti le do jatna kumfa lo nu zbasu gi'e jitro le do cukta munje .i mi'o ca facki ro lo vlipa tutci poi jmive gasnu le do kensa"
     },
     "stories": {
-      "title": "Manage Your Stories",
-      "content": "This is where you manage all the stories within your universe. Create new stories, edit existing ones, and organize your narrative across multiple interconnected tales. Each story can benefit from the shared universe encyclopedia and community features."
+      "title": "jitro le do lisri",
+      "content": ".i ti do jitro ro le lisri ne'i le do kensa .i ko zbasu lo cnino lisri .i ko stika lo zasti lisri .i ko ganzu le do skicu fi lo so'i lisri poi simxu jorne .i ro lo lisri ka'e pilno le ciksi vreji pe le kensa .e le girzu se pilno"
     },
     "encyclopedia": {
-      "title": "Build Your Encyclopedia",
-      "content": "Create and manage your universe's encyclopedia - the knowledge base that brings your world to life. Add characters, locations, lore, and other details that readers can explore. A rich encyclopedia makes your universe more immersive and helps readers understand the context of your stories."
+      "title": "zbasu le do ciksi vreji",
+      "content": ".i ko zbasu gi'e jitro le ciksi vreji be le do kensa noi ke'a datni vreji gi'e jmive gasnu le do munje .i ko jmina lo jai lisri prenu .e lo stuzi .e lo citri .e lo drata se lisri poi lo tcidu ka'e facki .i lo mutce ciksi vreji cu gasnu lo nu le do kensa cu zmadu lo ka se nerkla gi'e sidju lo tcidu lo nu jimpe le lisri"
     },
     "page": {
-      "title": "Your Universe Page",
-      "content": "This is your universe's public page where visitors can learn about your world, read your stories, explore the encyclopedia, and engage with your community. Customize this page to showcase your universe and attract new readers."
+      "title": "le papri be le do kensa",
+      "content": ".i ti le gubni papri be le do kensa .i lo vitke cu ka'e facki le do munje gi'e tcidu le do lisri gi'e facki le ciksi vreji gi'e jikca le do girzu .i ko galfi le ti papri lo nu jarco le do kensa gi'e trina lo cnino tcidu"
     },
     "translations": {
-      "title": "Manage Translations",
-      "content": "Coordinate translations of your universe content into other languages. Manage translators, track progress, and ensure your stories reach a global audience. Translations help you connect with readers worldwide."
+      "title": "jitro lo fanva",
+      "content": ".i ko jitro lo nu fanva le se vasru be le do kensa fo lo drata bangu .i ko jitro lo fanva prenu .i ko jundi lo nu farvi .i ko gasnu lo nu le do lisri cu klama ro lo tcidu be'o ne lo terdi .i lo fanva cu sidju do lo nu jorne lo tcidu ne ro lo gugde"
     },
     "fanManager": {
-      "title": "Fan Manager",
-      "content": "Manage fan interactions and creations inspired by your universe. Track fan fiction, art, and other community content. Engage with your fans and build a thriving community around your world."
+      "title": "jitro lo fanfi'o",
+      "content": ".i ko jitro lo nu jikca lo fanfi'o .e lo se zbasu poi le do kensa cu krasi .i ko jundi lo fanfi'o lisri .e lo larcu .e lo drata se zbasu be le girzu .i ko jikca le do fanfi'o gi'e zbasu pa banro girzu be le do munje"
     },
     "statistics": {
-      "title": "Track Your Success",
-      "content": "Monitor your universe's performance with detailed analytics. See reader engagement, popular stories, encyclopedia views, and other metrics that help you understand what resonates with your audience."
+      "title": "jundi le do nu snada",
+      "content": ".i ko catlu le nu le do kensa cu snada kei sepi'o lo tcila datni .i ko viska lo nu lo tcidu cu jikca .e lo se nelci lisri .e lo nu catlu le ciksi vreji .e lo drata merli poi sidju do lo nu jimpe lo du'u le do tcidu cu nelci ma kau"
     },
     "forum": {
-      "title": "Internal Planning Forum",
-      "content": "Your universe's internal forum for planning and coordination with collaborators and translators. Discuss story arcs, world-building details, and coordinate your creative efforts. This private space helps your team work together effectively."
+      "title": "ne'i casnu kumfa be lo nu platu",
+      "content": ".i ti ne'i casnu kumfa be le do kensa lo nu platu gi'e kansa gunka lo kansa finti .e lo fanva prenu .i ko casnu lo lisri pagbu .e lo tcila be le munje .i ko jitro lo kansa nu finti .i le ti sivni kumfa cu sidju le do girzu lo nu xamgu kansa gunka"
     },
     "collaborators": {
-      "title": "Manage Collaborators",
-      "content": "Invite writers, artists, and other creators to collaborate on your universe. Assign roles and permissions, manage access levels, and build a team to help develop your world together."
+      "title": "jitro lo kansa finti",
+      "content": ".i ko vrusi'u lo finti .e lo larcu .e lo drata zbasu prenu lo nu kansa gunka le do kensa .i ko dunda lo se gunka .e lo curmi .i ko jitro lo ka ka'e pilno .i ko zbasu pa girzu poi kansa zbasu le do munje"
     },
     "monetization": {
-      "title": "Revenue Settings",
-      "content": "Configure how you monetize your universe and its content. Set up premium access, manage subscriptions, and establish revenue sharing with collaborators. Turn your creative work into a sustainable income stream."
+      "title": "te cuxna be lo nu jinga",
+      "content": ".i ko cuxna lo du'u do jinga ma kau le do kensa .e le ri se vasru .i ko zbasu lo xagmau pilno .i ko jitro lo nu pleji .i ko cuxna lo nu fatri lo jdini lo kansa finti .i ko binxo le do finti gunka lo vitno jdini"
     },
     "resolutionCenter": {
-      "title": "Resolution Center",
-      "content": "Handle disputes, content violations, and other issues that may arise in your universe. This centralized system helps maintain a positive community and resolve conflicts efficiently."
+      "title": "jatna kumfa be lo nu sasfli",
+      "content": ".i ko jitro lo nu fapro .e lo nu spofu lo javni .e lo drata nabmi poi ka'e fasnu ne'i le do kensa .i le ti jatna ciste cu sidju lo nu le girzu cu xamgu gi'e sutra sasfli lo nu fapro"
     },
     "settings": {
-      "title": "Universe Settings",
-      "content": "Configure your universe's core settings including privacy, access controls, categories, and other fundamental options. These settings determine how your universe operates and who can interact with it."
+      "title": "te cuxna be le kensa",
+      "content": ".i ko cuxna le jicmu te cuxna be le do kensa .i ri vasru lo ka sivni .e lo ka ka'e pilno .e lo klesi .e lo drata jicmu te cuxna .i le ti te cuxna cu jdice lo du'u le do kensa cu gunka ma kau .e lo du'u ma kau ka'e jikca ri"
     },
     "forumSettings": {
-      "title": "Forum Configuration",
-      "content": "Fine-tune your universe forum settings. Create categories, set moderation rules, configure permissions, and customize the discussion spaces to best serve your community needs."
+      "title": "te cuxna be le casnu kumfa",
+      "content": ".i ko tcila cuxna le te cuxna be le casnu kumfa be le do kensa .i ko zbasu lo klesi .i ko cuxna lo javni be lo nu jitro lo casnu .i ko cuxna lo curmi .i ko galfi lo casnu kumfa lo nu ri xamgu mapti le do girzu"
     },
     "getStarted": {
-      "title": "Ready to Build Your Universe?",
-      "content": "You now have all the tools you need to create a rich, engaging universe. Start by adding some stories, building out your encyclopedia, and inviting collaborators. Your literary world awaits creation!"
+      "title": "xu do bredi lo nu zbasu le do kensa",
+      "content": ".i ca do ponse ro lo tutci poi do nitcu lo nu zbasu pa xamgu gi'e se cinri kensa .i ko cfari lo nu jmina lo lisri gi'e zbasu le do ciksi vreji gi'e vrusi'u lo kansa finti .i le do cukta munje cu denpa lo nu zbasu"
     }
   },
   "story": {
-    "title": "Story Dashboard",
+    "title": "le se du'u pilno lo nu tadji be le lisri",
     "welcome": {
-      "title": "Welcome to Your Story Dashboard!",
-      "content": "This is your story's command center where you manage all aspects of your narrative. Here you can write chapters, organize your story structure, collaborate with others, and track your progress. Let's explore the key features."
+      "title": "fi'i do bu'u le se du'u pilno lo nu tadji be le do lisri",
+      "content": ".i ti le jatna kumfa be le do lisri noi do jitro ro le pagbu be le do skicu bu'u ke'a .i ti do ciska lo ckupau .e ganzu le stura be le do lisri .e kansa gunka lo drata .e jundi le do nu farvi .i mi'o ca facki le vajni se pilno"
     },
     "addChapter": {
-      "title": "Adding New Chapters",
-      "content": "This is where you add new chapters to your story. Click the \"New chapter\" button to create a new chapter. Your story will automatically organize chapters in the correct order. You can also add chapters from the bottom of the chapter list."
+      "title": "jmina lo cnino ckupau",
+      "content": ".i ti do jmina lo cnino ckupau le do lisri .i ko catke le batke po'u \"lo cnino ckupau\" lo nu zbasu pa cnino ckupau .i le do lisri cu zmiku porgau lo ckupau .i do ji'a ka'e jmina lo ckupau ti'a le liste be lo ckupau"
     },
     "statistics": {
-      "title": "Track Your Progress",
-      "content": "Monitor your writing progress and audience engagement with detailed statistics. See how many readers you have, track chapter views, and analyze your story's performance over time."
+      "title": "jundi le do nu farvi",
+      "content": ".i ko catlu le do nu farvi lo ka ciska .e lo nu le tcidu cu jikca kei sepi'o lo tcila datni .i ko viska lo du'u le do tcidu cu klani ma kau .i ko jundi lo nu catlu lo ckupau .i ko lanli le nu le do lisri cu snada ca lo temci"
     },
     "collaborators": {
-      "title": "Manage Collaborators",
-      "content": "Invite other writers to collaborate on your story. Assign different roles and permissions, coordinate writing efforts, and manage your creative team. Perfect for group writing projects."
+      "title": "jitro lo kansa finti",
+      "content": ".i ko vrusi'u lo drata finti lo nu kansa gunka le do lisri .i ko dunda lo frica se gunka .e lo curmi .i ko jitro lo nu ciska .e le do finti girzu .i ri mapti lo girzu se zukte be lo nu ciska"
     },
     "translations": {
-      "title": "Translation Management",
-      "content": "Coordinate translations of your story into other languages. Manage translators, track translation progress, and make your story accessible to a global audience."
+      "title": "jitro lo fanva",
+      "content": ".i ko jitro lo nu fanva le do lisri fo lo drata bangu .i ko jitro lo fanva prenu .i ko jundi lo nu farvi lo nu fanva .i ko gasnu lo nu ro lo tcidu ne lo terdi cu ka'e tcidu le do lisri"
     },
     "monetization": {
-      "title": "Revenue Settings",
-      "content": "Configure how you monetize your story. Set up premium chapters, manage subscription options, and establish revenue sharing with collaborators. Turn your writing into income."
+      "title": "te cuxna be lo nu jinga",
+      "content": ".i ko cuxna lo du'u do jinga ma kau le do lisri .i ko zbasu lo xagmau ckupau .i ko jitro lo te cuxna be lo nu pleji .i ko cuxna lo nu fatri lo jdini lo kansa finti .i ko binxo le do ciska lo jdini"
     },
     "settings": {
-      "title": "Story Settings",
-      "content": "Configure your story's core settings including privacy, publication options, categories, and other fundamental preferences. These settings determine how your story appears and functions."
+      "title": "te cuxna be le lisri",
+      "content": ".i ko cuxna le jicmu te cuxna be le do lisri .i ri vasru lo ka sivni .e lo te cuxna be lo nu gubni .e lo klesi .e lo drata jicmu se nelci .i le ti te cuxna cu jdice lo du'u le do lisri cu se jarco gi'e gunka ma kau"
     },
     "notes": {
-      "title": "Overview Notes",
-      "content": "Keep track of your story's overall structure, plot points, character arcs, and important notes. This is your personal planning space for organizing your narrative."
+      "title": "notci be lo nu jarco lo mulno",
+      "content": ".i ko jundi le mulno stura be le do lisri .e lo pagbu be le lisri .e lo nu lo jai lisri prenu cu binxo .e lo vajni notci .i ti le do sevzi kumfa be lo nu platu lo nu ganzu le do skicu"
     },
     "challenges": {
-      "title": "Personal Writing Challenges",
-      "content": "Set personal writing goals and track your progress with challenges. Create daily or weekly word count targets, set deadlines for chapters, and motivate yourself to maintain consistent writing habits. This is your private tool for staying on track with your writing schedule."
+      "title": "sevzi nu nandu be lo nu ciska",
+      "content": ".i ko cuxna lo sevzi te zukte be lo nu ciska gi'e jundi le do nu farvi sepi'o lo nu nandu .i ko zbasu lo djedi .a lo jeftu te zukte be lo klani be lo valsi .i ko cuxna lo detri be lo nu mulno lo ckupau .i ko krasi le do nu ciska roroi .i ti le do sevzi tutci lo nu do ranji le do nu ciska"
     },
     "storylines": {
-      "title": "Storylines Management",
-      "content": "Organize your story into different plotlines and threads. Track character arcs, subplots, and narrative elements. Perfect for complex stories with multiple interconnected elements."
+      "title": "jitro lo lisri dandu",
+      "content": ".i ko ganzu le do lisri fi lo frica lisri dandu .i ko jundi lo nu lo jai lisri prenu cu binxo .e lo cmalu lisri dandu .e lo pagbu be le skicu .i ri mapti lo pluja lisri poi vasru so'i lo simxu jorne pagbu"
     },
     "scenesManager": {
-      "title": "Scenes Manager",
-      "content": "Organize and manage individual scenes within your chapters. Track scene progress, reorder scenes, and maintain the flow of your narrative structure."
+      "title": "jitro lo jai lisri stuzi",
+      "content": ".i ko ganzu gi'e jitro lo pa pa jai lisri stuzi ne'i le do ckupau .i ko jundi lo nu farvi .i ko basygau lo porsi be lo jai lisri stuzi .i ko ranji le nu le do skicu cu rirxe"
     },
     "legal": {
-      "title": "Legal Documents",
-      "content": "Access important legal documents related to your story, including copyright information, publishing agreements, and rights management. Keep your legal affairs in order."
+      "title": "flalu papri",
+      "content": ".i ko catlu lo vajni flalu papri pe le do lisri .i ri vasru lo datni be lo ka ponse lo ckupau .e lo kansa javni be lo nu gubni .e lo nu jitro lo curmi .i ko ganzu le do flalu se zukte"
     },
     "publicVersion": {
-      "title": "Public Version",
-      "content": "View your story as it appears to readers on the public site. Check formatting, test links, and ensure everything looks perfect before sharing with your audience."
+      "title": "gubni ve lisri",
+      "content": ".i ko catlu le do lisri to'e lo nu ri se jarco lo tcidu bu'u le gubni papri .i ko cipra le tarmi .e le judri .i ko birti lo du'u ro da xamgu kei ca'o lo nu do fatri ri le do tcidu"
     },
     "sharing": {
-      "title": "Share Your Story",
-      "content": "Share your story on social media with pre-prepared text and links for popular platforms. Get ready-to-use content that showcases your work and helps you reach new readers across different social networks."
+      "title": "fatri le do lisri",
+      "content": ".i ko fatri le do lisri bu'u lo girzu tcana sepi'o lo bredi se ciska .e lo judri be lo se nelci tcana .i ko te benji lo bredi se vasru poi jarco le do gunka gi'e sidju do lo nu klama lo cnino tcidu bu'u lo frica girzu tcana"
     },
     "resolutionCenter": {
-      "title": "Resolution Center",
-      "content": "Handle any legal disputes, Terms of Service violations, or other issues related to your story. This centralized center lists all reported problems and provides tools to resolve conflicts and maintain a positive community environment."
+      "title": "jatna kumfa be lo nu sasfli",
+      "content": ".i ko jitro lo flalu nu fapro .e lo nu spofu lo javni be lo nu pilno .e lo drata nabmi pe le do lisri .i le ti jatna kumfa cu liste ro lo se tcidu nabmi gi'e dunda lo tutci lo nu sasfli lo nu fapro gi'e ranji lo xamgu girzu"
     },
     "statuses": {
-      "title": "Story Status Management",
-      "content": "Control your story's publication status with these important options. \"Active\" means your story is being updated regularly. \"On hiatus\" indicates a temporary break. \"Cancelled\" means you've stopped writing. \"Finished\" marks your story complete. Choose the status that best reflects your current writing situation. Note: Stories automatically change to \"On hiatus\" after 6 months of no development, and to \"Cancelled\" after another 6 months of inactivity."
+      "title": "jitro le tai be le lisri",
+      "content": ".i ko jitro le tai be lo nu gubni le do lisri sepi'o le ti vajni te cuxna .i lu ca'o se ciska li'u smuni lo du'u le do lisri cu roroi se cnino .i lu denpa li'u smuni lo nu dukse'u stali .i lu se sisti li'u smuni lo du'u do sisti lo nu ciska .i lu mulno li'u smuni lo du'u le do lisri cu mulno .i ko cuxna le tai poi xamgu skicu le do ca nu ciska .i ju'i: lo lisri cu zmiku binxo lu denpa li'u ba lo xa masti be lo nu na binxo .i ri binxo lu se sisti li'u ba lo xa masti be lo nu na gunka"
     },
     "getStarted": {
-      "title": "Ready to Start Writing?",
-      "content": "You now know how to manage every aspect of your story. Start by adding your first chapter, then explore the various tools available. Your story awaits creation!"
+      "title": "xu do bredi lo nu cfari lo nu ciska",
+      "content": ".i ca do djuno lo du'u jitro ro le pagbu be le do lisri .i ko cfari lo nu jmina le do pamoi ckupau .i ba bo ko facki le so'i se pilno tutci .i le do lisri cu denpa lo nu zbasu"
     }
   },
   "storyEditor": {
-    "title": "Story Editor Tour",
+    "title": "gidva be le lisri stika tutci",
     "welcome": {
-      "title": "Welcome to the Story Editor!",
-      "content": "This is your writing workspace where you'll craft your stories. The editor provides powerful tools to help you write, organize, and publish your work. Let's explore the key features."
+      "title": "fi'i do bu'u le lisri stika tutci",
+      "content": ".i ti le do kumfa be lo nu ciska noi do finti le do lisri bu'u ke'a .i le stika tutci cu dunda lo vlipa tutci poi sidju do lo nu ciska .e ganzu .e gubni le do gunka .i mi'o ca facki le vajni se pilno"
     },
     "textSize": {
-      "title": "Text Size Control",
-      "content": "Adjust the text size for comfortable reading while you write. Switch between normal and large text sizes to reduce eye strain during long writing sessions."
+      "title": "jitro lo barda be lo lerpoi",
+      "content": ".i ko galfi lo barda be lo lerpoi lo nu frili tcidu ca lo nu do ciska .i ko cenba fi lo fadni .e lo barda lerpoi lo nu le kanla cu na tatpi ca lo clani nu ciska"
     },
     "darkMode": {
-      "title": "Dark Mode Toggle",
-      "content": "Switch between light and dark themes. Dark mode is easier on the eyes during nighttime writing sessions and helps maintain focus."
+      "title": "cenba lo manku tarmi",
+      "content": ".i ko cenba fi lo carmi .e lo manku tarmi .i lo manku tarmi cu frili le kanla ca lo nicte nu ciska gi'e sidju lo nu do jundi"
     },
     "accessibility": {
-      "title": "Accessibility Tools",
-      "content": "Access dyslexia-friendly fonts, paragraph highlighting, and other accessibility features for your comfort."
+      "title": "tutci be lo ka frili pilno",
+      "content": ".i ko pilno lo lerfu tarmi poi mapti lo na'e frili tcidu prenu .e lo nu gusygau lo jufpau .e lo drata se pilno be lo ka frili pilno"
     },
     "asideToggle": {
-      "title": "Toggle Aside Panel",
-      "content": "Show or hide the aside panel. The aside contains helpful tools like your scratchpad, story notes, encyclopedia, comments, and AI assistant."
+      "title": "cenba le stuzi pagbu",
+      "content": ".i ko jarco .a mipri le stuzi pagbu .i le stuzi pagbu cu vasru lo sidju tutci po'u le do se du'u pilno lo nu xanri .e lo notci be le lisri .e le ciksi vreji .e lo se cusku .e le AI sidju"
     },
     "fullscreen": {
-      "title": "Fullscreen Mode",
-      "content": "Enter fullscreen mode to maximize your writing space and eliminate distractions. Perfect for focused writing sessions."
+      "title": "mulno vidni tarmi",
+      "content": ".i ko pilno lo mulno vidni tarmi lo nu zmadu le do kumfa be lo nu ciska gi'e vimcu lo nu cinri drata .i ri mapti lo jundi nu ciska"
     },
     "saveButton": {
-      "title": "Save Your Work",
-      "content": "Save your draft automatically. Your work is saved as you type, but you can also manually save at any time."
+      "title": "rejgau le do gunka",
+      "content": ".i le do cfari ciska cu zmiku se rejgau .i le do gunka cu se rejgau ca lo nu do ciska .i ku'i do ka'e rejgau ri ca ro lo temci"
     },
     "publishMenu": {
-      "title": "Publishing Options",
-      "content": "Once you are done with your draft it is time to create a revision. You can create a revision for beta readers or for the public. Once you decide to publish you get control of when the chapter goes live."
+      "title": "te cuxna be lo nu gubni",
+      "content": ".i ca lo nu do mulno le do cfari ciska kei do zbasu pa basti .i do ka'e zbasu pa basti lo pamoi tcidu .a lo gubni .i ca lo nu do cuxna lo nu gubni kei do jitro lo du'u le ckupau cu gubni ca ma kau"
     },
     "chapterTitle": {
-      "title": "Chapter Title",
-      "content": "Click on the title to edit its name."
+      "title": "cmene be le ckupau",
+      "content": ".i ko catke le cmene lo nu stika ri"
     },
     "authorsNotes": {
-      "title": "Author's Notes",
-      "content": "Write personal notes about your chapter or just a message to the audience. This will be shown before the chapter to your readers (just like here) and is an effective way to make announcements or share thoughts about the story so far."
+      "title": "Notci pe'a le Jufra",
+      "content": ".i ko ciska lo sevzi notci be le do ckupau .a pa notci lo tcidu .i ri se jarco le do tcidu ca'o le ckupau to simsa ti toi .i ri xamgu lo nu jungau .a lo nu fatri lo se pensi be le ca lisri"
     },
     "storyText": {
-      "title": "Main Story Text",
-      "content": "This is your main writing area where your story comes to life. Write your chapter content here with full rich text editing capabilities."
+      "title": "ralju lisri se ciska",
+      "content": ".i ti le do ralju kumfa be lo nu ciska noi le do lisri cu jmive bu'u ke'a .i ko ciska le se vasru be le do ckupau ti sepi'o lo mulno tutci be lo nu stika lo lerpoi"
     },
     "asidePanel": {
-      "title": "Sidebar Toolbox",
-      "content": "The aside panel contains helpful tools and information. Use the menu at the top to switch between different views like your scratchpad, encyclopedia references, comments, and AI Assistant."
+      "title": "tutci tanxe be le stuzi pagbu",
+      "content": ".i le stuzi pagbu cu vasru lo sidju tutci .e lo datni .i ko pilno le liste gapru lo nu cenba fi lo frica se jarco po'u le do se du'u pilno lo nu xanri .e lo se sitna be le ciksi vreji .e lo se cusku .e le AI sidju"
     },
     "scratchpad": {
-      "title": "Personal Scratchpad",
-      "content": "Your personal scratchpad is always available for jotting down ideas, notes, or inspiration. Keep track of thoughts that don't fit in the main story but might be useful later."
+      "title": "le do sevzi se du'u pilno lo nu xanri",
+      "content": ".i le do sevzi se du'u pilno lo nu xanri cu roroi se pilno lo nu ciska lo sidbo .e lo notci .e lo se krasi .i ko jundi lo se pensi poi na mapti le ralju lisri gi'e ku'i ka'e plixau ba"
     },
     "asideNotes": {
-      "title": "Story Notes",
-      "content": "Access your story's overall notes and planning materials. Keep track of plot outlines, character arcs, world-building details, and other organizational information."
+      "title": "notci be le lisri",
+      "content": ".i ko pilno le mulno notci .e le se platu be le do lisri .i ko jundi lo lisri stura .e lo nu lo jai lisri prenu cu binxo .e lo tcila be le munje .e lo drata datni be lo nu ganzu"
     },
     "encyclopedia": {
-      "title": "Encyclopedia Access",
-      "content": "Quick access to your universe's encyclopedia. Reference character details, locations, lore, and other world-building elements while you write. Other buttons here will allow you to search and add new entries."
+      "title": "pilno le ciksi vreji",
+      "content": ".i ko sutra pilno le ciksi vreji be le do kensa .i ko sitna lo tcila be lo jai lisri prenu .e lo stuzi .e lo citri .e lo drata pagbu be le munje ca lo nu do ciska .i lo drata batke ti cu sidju do lo nu sisku gi'e jmina lo cnino se ciska"
     },
     "comments": {
-      "title": "Chapter Comments",
-      "content": "View and respond to comments on this chapter from beta readers, collaborators, and other readers. Engage with your audience and get valuable feedback."
+      "title": "se cusku be le ckupau",
+      "content": ".i ko catlu gi'e spuda lo se cusku be le ti ckupau be'o poi lo pamoi tcidu .e lo kansa finti .e lo drata tcidu cu cusku .i ko jikca le do tcidu gi'e te benji lo plixau se jinvi"
     },
     "todo": {
-      "title": "Todos & Task",
-      "content": "Before you publish there are important things to check on. A pre-publish To Do list and other smaller interesting things to check on hide here."
+      "title": "lo se zukte .e lo gunka",
+      "content": ".i lo vajni cu nitcu lo nu cipra ca'o lo nu gubni .i pa liste be lo se zukte be lo nu gubni .e lo drata cmalu se cinri cu mipri ti"
     },
     "ai": {
-      "title": "AI Assistant",
-      "content": "Ask the assistant about your story, universe and encyclopedia. It can check consistency, proofread a passage or look something up. It answers questions about your writing and does not write for you. It runs on your own API key, which you add in your settings."
+      "title": "AI sidju",
+      "content": ".i ko preti le sidju fi le do lisri .e le do kensa .e le ciksi vreji .i ri ka'e cipra lo ka mapti .e cikre lo jufpau .e sisku lo datni .i ri spuda lo preti be fi le do se ciska gi'e na ciska do mu'i .i ri pilno le do API ckiku noi do jmina ke'a bu'u le do te cuxna"
     },
     "getStarted": {
-      "title": "Ready to Start Writing?",
-      "content": "You now know how to use all the powerful features of the story editor. Start writing your chapter, explore the tools as you need them. If you ever need help check out our help, The Way of the Author or reach out to us. Now let's write some stories!"
+      "title": "xu do bredi lo nu cfari lo nu ciska",
+      "content": ".i ca do djuno lo du'u pilno ro le vlipa se pilno be le lisri stika tutci .i ko cfari lo nu ciska le do ckupau .i ko facki le tutci ca lo nu do nitcu .i ca lo nu do nitcu lo sidju kei ko catlu le sidju papri .a le tadji be lo finti .a ko tavla mi'a .i ca mi'o ciska lo lisri"
     }
   },
   "storyTranslator": {
-    "title": "Story Translator Tour",
+    "title": "gidva be le lisri fanva tutci",
     "welcome": {
-      "title": "Welcome to the Story Translator!",
-      "content": "Let’s take a quick look around. Use this workspace to translate the original text while keeping reference material at your fingertips."
+      "title": "fi'i do bu'u le lisri fanva tutci",
+      "content": ".i mi'o sutra catlu .i ko pilno le ti kumfa lo nu fanva le krasi se ciska ca lo nu lo se sitna cu jibni do"
     },
     "originalColumn": {
-      "title": "Original Text on the Left",
-      "content": "The left side shows the original chapter and author notes. Keep it open as your reference while you work."
+      "title": "krasi se ciska zunle",
+      "content": ".i le zunle cu jarco le krasi ckupau .e lo notci be le finti .i ko kalri ri ca lo nu do gunka"
     },
     "translationColumn": {
-      "title": "Translate on the Right",
-      "content": "Write your translation on the right. Everything you save here becomes the version that readers of this language will see."
+      "title": "fanva pritu",
+      "content": ".i ko ciska le do se fanva pritu .i ro lo se rejgau be do ti cu binxo le ve lisri poi lo tcidu be le ti bangu cu viska"
     },
     "encyclopedia": {
-      "title": "Universe Encyclopedia Access",
-      "content": "Need lore or terminology? In our sidebar you can find access to the universe encyclopedia to get a better understanding of the universe."
+      "title": "pilno le ciksi vreji be le kensa",
+      "content": ".i xu do nitcu lo citri .a lo valsi .i le stuzi pagbu cu se pilno lo nu catlu le ciksi vreji be le kensa lo nu do xagmau jimpe le kensa"
     }
   },
   "encyclopedia": {
-    "title": "Welcome to the Encyclopedia",
+    "title": "fi'i do bu'u le ciksi vreji",
     "welcome": {
-      "title": "Your Universe Encyclopedia",
-      "content": "Welcome to your encyclopedia! This is where you organize all the knowledge about your universe and share them with your fans."
+      "title": "le ciksi vreji be le do kensa",
+      "content": ".i fi'i do bu'u le do ciksi vreji .i ti do ganzu ro lo se djuno be le do kensa gi'e fatri ri le do fanfi'o"
     },
     "tabs": {
-      "title": "Organize Your Content",
-      "content": "Switch between \"Categories\" and \"Groups\" views. Categories show entries organized by type (Characters, Locations, etc.), while Groups let you view entries by their custom field groupings that is set by parent entries and so on."
+      "title": "ganzu le do se vasru",
+      "content": ".i ko cenba fi lu lo klesi li'u .e lu lo grupu li'u .i lo klesi cu jarco lo se ciska poi se ganzu lo ka klesi (lo jai lisri prenu .e lo stuzi .e lo drata) .i lo grupu cu jarco lo se ciska poi se ganzu lo sevzi grupu be lo datni poi lo rirni se ciska cu cuxna"
     },
     "categories": {
-      "title": "Your Categories",
-      "content": "Here are your encyclopedia categories. Each category has its own template for organizing information. Click on any category to expand it and see the entries within."
+      "title": "le do klesi",
+      "content": ".i ti le klesi be le do ciksi vreji .i ro lo klesi cu ponse lo sevzi morna be lo nu ganzu lo datni .i ko catke pa klesi lo nu kalri ri gi'e viska le se ciska ne'i ri"
     },
     "search": {
-      "title": "Find What You Need",
-      "content": "Use the search to quickly find any entry in your encyclopedia. Search by name, content, or tags to locate information instantly."
+      "title": "facki le se nitcu",
+      "content": ".i ko pilno le sisku tutci lo nu sutra facki ro lo se ciska ne'i le do ciksi vreji .i ko sisku fi lo cmene .a lo se vasru .a lo tcita lo nu zi facki lo datni"
     },
     "add": {
-      "title": "Create New Entries",
-      "content": "Add new entries to your encyclopedia. Each category has its own form template to get you started, but you can adjust them as you wish."
+      "title": "zbasu lo cnino se ciska",
+      "content": ".i ko jmina lo cnino se ciska le do ciksi vreji .i ro lo klesi cu ponse lo sevzi morna be lo nu cfari .i ku'i do ka'e galfi ri ca lo nu do djica"
     },
     "settings": {
-      "title": "Customize Your Encyclopedia",
-      "content": "Make sure to check your encyclopedia settings to select which categories you want to use, set welcome message and set other encyclopedia details."
+      "title": "galfi le do ciksi vreji",
+      "content": ".i ko cipra le te cuxna be le do ciksi vreji lo nu cuxna le klesi poi do djica lo nu pilno .e lo nu cuxna lo notci be lo nu fi'i .e lo drata tcila"
     },
     "finish": {
-      "title": "Ready to Create!",
-      "content": "Now you know the basics! Return to your workshop to continue building your universe, or start adding entries to your encyclopedia. Happy writing!"
+      "title": "do bredi lo nu zbasu",
+      "content": ".i ca do djuno le jicmu .i ko xruti le do se du'u pilno lo nu xarci lo nu ranji lo nu zbasu le do kensa .a ko cfari lo nu jmina lo se ciska le do ciksi vreji .i ko gleki ciska"
     }
   },
   "betaReader": {
-    "title": "Beta Reader Guide",
+    "title": "gidva be lo pamoi tcidu",
     "welcome": {
-      "title": "Welcome to Beta Reading!",
-      "content": "As a beta reader, you play a crucial role in helping authors improve their stories. Your feedback helps catch issues, improve clarity, and make stories more enjoyable for readers. This guide will show you how to navigate the beta reading interface and provide effective feedback."
+      "title": "fi'i do bu'u lo nu pamoi tcidu",
+      "content": ".i do pamoi tcidu .i do vajni sidju lo finti lo nu xagmygau le ri lisri .i le do se jinvi cu sidju lo nu facki lo nabmi .e xagmygau lo ka klina .e gasnu lo nu le lisri cu zmadu lo ka se gleki .i le ti gidva cu jarco lo du'u do pilno le kumfa be lo nu pamoi tcidu gi'e dunda lo xamgu se jinvi kei ma kau"
     },
     "comments": {
-      "title": "Your Primary Communication Tool",
-      "content": "This is where you leave comments for the author! Click here to open the comments panel. You can add general chapter feedback, highlight specific passages, ask questions, or suggest improvements. Your comments are the main way you communicate with the author."
+      "title": "le do ralju tutci be lo nu tavla",
+      "content": ".i ti do cusku lo se cusku le finti .i ko catke ti lo nu kalri le pagbu be lo se cusku .i do ka'e jmina lo se jinvi be le ckupau .e gusygau lo jufpau .e preti .e stidi lo nu xagmygau .i le do se cusku cu ralju tadji be lo nu do tavla le finti"
     },
     "commentsInterface": {
-      "title": "Commenting Interface",
-      "content": "In the comments panel, you can see existing feedback from other beta readers and add your own. Use the comment box at the bottom to share your thoughts. Be specific about what works well and what could be improved - constructive feedback is most helpful!"
+      "title": "kumfa be lo nu cusku",
+      "content": ".i ne'i le pagbu be lo se cusku kei do viska lo se jinvi be lo drata pamoi tcidu gi'e jmina le do se jinvi .i ko pilno le tanxe be lo se cusku poi cnita lo nu fatri le do se pensi .i ko tcila cusku lo du'u ma kau xamgu .e lo du'u ma kau ka'e xagmygau .i lo zbasu se jinvi cu traji lo ka sidju"
     },
     "passage": {
       "title": "pinka lo pagbu",
       "content": "ko cuxna lo pagbu be lo se ciska gi'e samcu'a lo tavla fukpi poi tolcanci mu'i lo nu lo pinka cu sitna ri .i ca lo nu samcu'a lo se sitna pagbu ne'i lo pinka kei do klama ri ne'i lo se ciska"
     },
     "readingTools": {
-      "title": "Reading Tools",
-      "content": "Use these tools to customize your reading experience. You can adjust text size, toggle dark mode, and enable accessibility features like Open Dyslexic font or paragraph highlighting to make reading more comfortable."
+      "title": "tutci be lo nu tcidu",
+      "content": ".i ko pilno le ti tutci lo nu galfi le do nu tcidu .i do ka'e galfi lo barda be lo lerpoi gi'e cenba lo manku tarmi gi'e pilno lo se pilno be lo ka frili pilno po'u la'o gy.Open Dyslexic.gy. lerfu tarmi .a lo nu gusygau lo jufpau lo nu frili tcidu"
     },
     "getStarted": {
-      "title": "Ready to Provide Feedback?",
-      "content": "Now you know how to navigate the beta reading interface and use the comments feature to communicate with authors. Start by reading the chapter, then open the sidebar and share your thoughtful feedback. Your input helps authors create better stories!"
+      "title": "xu do bredi lo nu dunda lo se jinvi",
+      "content": ".i ca do djuno lo du'u pilno le kumfa be lo nu pamoi tcidu .e le se cusku se pilno lo nu tavla lo finti .i ko cfari lo nu tcidu le ckupau .i ba bo ko kalri le stuzi pagbu gi'e fatri le do se jinvi poi se pensi .i le do se jinvi cu sidju lo finti lo nu zbasu lo xagmau lisri"
     }
   }
 }

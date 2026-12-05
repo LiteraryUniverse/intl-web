@@ -3,7 +3,7 @@
   "events.settings.title": "Mga setting ng kaganapan",
   "events.attendees.title": "Mga dadalo sa event",
   "events.attendance.attending": "Dadalo",
-  "events.attendance.tentative": "Tentative",
+  "events.attendance.tentative": "Hindi pa sigurado",
   "events.attendance.notAttending": "Hindi dadalo",
   "events.details.name": "Pangalan ng kaganapan",
   "events.details.image": "Larawan ng kaganapan",

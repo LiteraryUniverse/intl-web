@@ -19,9 +19,9 @@
   "personalNotes.type.encEntry": "ri ckupau ckupau se cmene",
   "personalNotes.type.revTextBlock": "ri baktu kevna ckupau se cmene",
   "personalNotes.recentSearches": "ricfu ckupau bei",
-  "personalNotes.myNotes": "My Personal Notes",
-  "personalNotes.hasNotes": "Has Personal Notes",
-  "personalNotes.recentSearched": "Recent Searches:",
-  "personalNotes.search.noFound": "No items found",
-  "personalNotes.type": "Type"
+  "personalNotes.myNotes": "lo mi sevzi notci",
+  "personalNotes.hasNotes": "ponse lo sevzi notci",
+  "personalNotes.recentSearched": "lo cnino se sisku:",
+  "personalNotes.search.noFound": ".i no da se facki",
+  "personalNotes.type": "lo klesi"
 }

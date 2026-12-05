@@ -10,9 +10,9 @@
   "pm.to": "ལ་འདི་ལས་",
   "pm.with": "འབྲེལ་བ་འདི་ལས་འབྲེལ་བ་མེད།",
   "pm.send": "ཕྱིར་འདི་ལས་",
-  "pm.conversations.unreadCount": "You have {count, plural,\n    zero {no unread conversations}\n    one {one unread conversation}\n    other {# unread conversations}\n  }.",
+  "pm.conversations.unreadCount": "ཁྱེད་ལ་ {count, plural,\n    =0 {མ་ཀློག་པའི་གླེང་མོལ་མེད}\n    other {མ་ཀློག་པའི་གླེང་མོལ་ # ཡོད}\n  }།",
   "pm.form.minimumParticipants": "ཁྱེད་ཀྱིས་གང་རུང་འབྲེལ་བ་གསརཔ་དང་མིང་གསུམ་པ་ཡིན་ནི་ཡོད།",
-  "pm.form.maxParticipants": "You can have maximum of {maxPeople, plural,\n    one {one person}\n    other {# people}\n  } in a conversation.",
+  "pm.form.maxParticipants": "གླེང་མོལ་ཞིག་ཏུ་མང་མཐར་ {maxPeople, plural,\n    other {མི་ #}\n  } ཡོད་ཆོག",
   "pm.new.aria": "འཕྲིན་ལས་གསར་བསྡུ་བསྐྱེད།",
   "pm.new.buttonTitle": "འཕྲིན་ལས་འདི་ལས་འཕྲིན་བཀོད་པ།"
 }

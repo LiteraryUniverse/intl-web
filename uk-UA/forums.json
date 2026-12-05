@@ -88,7 +88,7 @@
   "forums.post.edit": "Редагувати відповідь",
   "forums.post.delete": "Видалити відповідь",
   "forums.post.deleteConfirm": "Видалити цю відповідь? Вона більше не відображатиметься в цьому обговоренні.",
-  "forums.post.editedAt": "Edited {at, date, medium}",
+  "forums.post.editedAt": "Змінено {at, date, medium}",
   "forums.post.deleted": "Цю відповідь видалено.",
   "forums.post.hidden": "Цю відповідь приховано модерацією.",
   "forums.category.threads": "{count, plural, one {# дискусія} few {# дискусії} many {# дискусій} other {# дискусії}}",

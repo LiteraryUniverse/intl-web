@@ -72,7 +72,7 @@
   "audiobook.settings.multiEditionHelp": "Naudokite tai, kai istorija turi kelias garso knygas (pvz., žmogaus įgarsintą ir DI įgarsintą leidimą arba skirtingų komandų leidimus), kad klausytojai galėtų jas atskirti.",
   "audiobook.settings.voiceProvider": "Balso paslaugų teikėjas (nebūtina)",
   "audiobook.sleepActive": "Atkūrimas sustos maždaug po {minutes} min",
-  "audiobook.sleepMinutes": "{minutes} min",
+  "audiobook.sleepMinutes": "{minutes} min.",
   "audiobook.sleepTimer": "Miego laikmatis",
   "audiobook.split": "Pajamų pasidalijimas",
   "audiobook.split.author": "Autorius",

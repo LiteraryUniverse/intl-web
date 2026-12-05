@@ -2,7 +2,7 @@
   "comment.write": "撰寫你的評論",
   "comment.quote.missing": "引用的文字已不在本章節中。請移除引用或選取其他文字。",
   "comments.none": "抱歉，沒有評論可以顯示。",
-  "comments.total": "There {count, plural,\n    =0 {are no comments}\n    one {is 1 comment}\n    other {are # comments}\n  }.",
+  "comments.total": "{count, plural, =0 {目前沒有留言} other {共有 # 則留言}}。",
   "comments.show.older": "顯示較早的評論",
   "comments.feedback.sharing": "作者只是分享這篇故事，並不徵求回饋。",
   "comments.feedback.impressions": "作者很想聽聽你的感想。",

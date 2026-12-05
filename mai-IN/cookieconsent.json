@@ -1,32 +1,32 @@
 {
   "consentModal": {
-    "title": "Hello traveller, it's cookie time! 🍪",
+    "title": "नमस्कार यात्री, कुकीक समय आबि गेल! 🍪",
     "description": "Literary Universe केँ चलैत रखबाक लेल हमसभ आवश्यक कुकीक उपयोग करैत छी। अहाँ विश्लेषण आ पृष्ठमे जोड़ल सामाजिक बटनक अनुमतियो दऽ सकैत छी। चुनू जे अहाँ कोन वैकल्पिक सुविधा उपयोग करऽ चाहैत छी।",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "showPreferencesBtn": "Manage preferences 🔧",
-    "footer": "<a href=\"/privacy\">Privacy Policy</a>\n<a href=\"/tos\">Terms and conditions</a>"
+    "acceptAllBtn": "सभ स्वीकार करू 🙏",
+    "acceptNecessaryBtn": "सभ अस्वीकार करू 🙅",
+    "showPreferencesBtn": "प्राथमिकता सम्हारू 🔧",
+    "footer": "<a href=\"/privacy\">गोपनीयता नीति</a>\n<a href=\"/tos\">नियम आ शर्त</a>"
   },
   "preferencesModal": {
-    "title": "Consent Preferences Center",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "savePreferencesBtn": "Save preferences 💾",
-    "closeIconLabel": "Close modal",
-    "serviceCounterLabel": "Service|Services",
+    "title": "सहमति प्राथमिकता केन्द्र",
+    "acceptAllBtn": "सभ स्वीकार करू 🙏",
+    "acceptNecessaryBtn": "सभ अस्वीकार करू 🙅",
+    "savePreferencesBtn": "प्राथमिकता सहेजू 💾",
+    "closeIconLabel": "विंडो बन्द करू",
+    "serviceCounterLabel": "सेवा|सेवा सभ",
     "sections": [
       {
-        "title": "Cookie Usage 🍪",
+        "title": "कुकीक उपयोग 🍪",
         "description": "आवश्यक कुकी अहाँक खाता आ भुगतान केँ काज करैत रखैत अछि। विश्लेषण आ पृष्ठमे जोड़ल सामाजिक बटन वैकल्पिक अछि। अहाँ एतय कहियो ई चयन बदलि सकैत छी।"
       },
       {
-        "title": "Strictly Necessary Cookies <span class=\"pm__badge\">Always Enabled</span>",
-        "description": "These cookies are from our hosting and payment provider that ensure that the application works correctly and you can connect.",
+        "title": "अत्यन्त आवश्यक कुकी <span class=\"pm__badge\">सदिखन सक्रिय</span>",
+        "description": "ई कुकी हमर होस्टिंग आ भुगतान प्रदातासँ अछि जे सुनिश्चित करैत अछि जे एप्लिकेशन ठीकसँ काज करय आ अहाँ जुड़ि सकी।",
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
-        "description": "We utilize various analytics services to get information about how you use our website and improve our advertising efforts.\n<ul>\n<li>Analytics (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Measures site usage, performance, and errors to improve Literary Universe. No cookies are set for analytics, but limited technical data and identifiers may be processed. Consent required.</li>\n<li>Retargeting (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Helps us assess campaigns and show relevant promotions about Literary Universe on other websites. No cookies are set on our site for this, but similar technologies or identifiers may be used. Consent required.</li>\n</ul>",
+        "title": "विश्लेषण 📊",
+        "description": "अहाँ हमर वेबसाइटक उपयोग कोना करैत छी से जानबाक लेल आ अपन विज्ञापन प्रयासकेँ सुधारबाक लेल हम विभिन्न विश्लेषण सेवाक उपयोग करैत छी।\n<ul>\n<li>विश्लेषण (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Literary Universe केँ सुधारबाक लेल साइटक उपयोग, प्रदर्शन आ त्रुटि मापैत अछि। विश्लेषणक लेल कोनो कुकी सेट नहि होइत अछि, मुदा सीमित तकनीकी डेटा आ पहिचानकर्ता प्रोसेस भऽ सकैत अछि। सहमति आवश्यक।</li>\n<li>रिटारगेटिंग (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): अभियानक मूल्यांकन करबामे आ आन वेबसाइट पर Literary Universe सम्बन्धी प्रासंगिक प्रचार देखएबामे हमर मदति करैत अछि। एहि लेल हमर साइट पर कोनो कुकी सेट नहि होइत अछि, मुदा समान तकनीक वा पहिचानकर्ताक उपयोग भऽ सकैत अछि। सहमति आवश्यक।</li>\n</ul>",
         "linkedCategory": "analytics"
       },
       {
@@ -35,8 +35,8 @@
         "linkedCategory": "social"
       },
       {
-        "title": "More information",
-        "description": "For more information on our privacy policy, tracking services (including individual settings) and related information see our <a class=\"cc__link\" href=\"/privacy\">privacy policy page</a>."
+        "title": "आओर जानकारी",
+        "description": "हमर गोपनीयता नीति, ट्रैकिंग सेवा (व्यक्तिगत सेटिंग्स सहित) आ सम्बन्धित जानकारीक लेल हमर <a class=\"cc__link\" href=\"/privacy\">गोपनीयता नीति पृष्ठ</a> देखू।"
       }
     ]
   }

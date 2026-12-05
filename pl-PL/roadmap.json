@@ -1,7 +1,7 @@
 {
   "roadmap.meta.description": "Plany rozwoju Literary Universe.",
   "roadmap.ariaTimeOptions": "Wybór elementów mapy drogowej na podstawie ich statusu.",
-  "roadmap.state.backlog": "Backlog",
+  "roadmap.state.backlog": "Zaległe",
   "roadmap.state.inprogress": "W trakcie realizacji",
   "roadmap.state.preview": "Podgląd",
   "roadmap.state.beta": "Beta",
@@ -14,7 +14,7 @@
   "roadmap.eta.q2.long": "Drugi kwartał",
   "roadmap.eta.q3.long": "Trzeci kwartał",
   "roadmap.eta.q4.long": "Czwarty kwartał",
-  "roadmap.backlog": "Backlog",
+  "roadmap.backlog": "Zaległe",
   "roadmap.history": "Historia rozwoju",
   "roadmap.item.inBacklog": "Planujemy rozwijać tę funkcję w przyszłości.",
   "roadmap.item.inProgress": "Rozwój cechy rozpoczął się {startedAt, date}.",

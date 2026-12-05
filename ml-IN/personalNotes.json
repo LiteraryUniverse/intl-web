@@ -19,9 +19,9 @@
   "personalNotes.type.encEntry": "എഞ്ചിക്കളേഡിയ എൻട്രി",
   "personalNotes.type.revTextBlock": "പരിശീലന പഠന ബ്ലോക്ക്",
   "personalNotes.recentSearches": "പുതിയ തിരയൽകൾ:",
-  "personalNotes.myNotes": "My Personal Notes",
-  "personalNotes.hasNotes": "Has Personal Notes",
-  "personalNotes.recentSearched": "Recent Searches:",
-  "personalNotes.search.noFound": "No items found",
-  "personalNotes.type": "Type"
+  "personalNotes.myNotes": "എന്റെ വ്യക്തിഗത കുറിപ്പുകൾ",
+  "personalNotes.hasNotes": "വ്യക്തിഗത കുറിപ്പുകളുണ്ട്",
+  "personalNotes.recentSearched": "സമീപകാല തിരയലുകൾ:",
+  "personalNotes.search.noFound": "ഇനങ്ങളൊന്നും കണ്ടെത്തിയില്ല",
+  "personalNotes.type": "തരം"
 }

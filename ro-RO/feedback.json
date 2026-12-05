@@ -72,7 +72,7 @@
   "feedback.report.status.accepted": "Acceptat",
   "feedback.report.status.disputed": "Disputat",
   "feedback.report.status.fixed": "Fix",
-  "feedback.report.status.invalid": "Invalid",
+  "feedback.report.status.invalid": "Nevalid",
   "feedback.report.status.rejected": "Respins",
   "feedback.report.dateDetails": "Creat: {createdAt, date} | Actualizat: {updatedAt, date}",
   "feedback.report.quickResolution": "Rezoluție rapidă",
@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Ridică blocarea",
   "feedback.resolution.active": "Raportări active",
   "feedback.resolution.resolved": "Raportări soluționate",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Afișează",
   "feedback.resolution.staffResolution": "Rezoluția echipei",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Moderare",
   "feedback.resolution.restricted": "Contul tău este restricționat",
   "feedback.resolution.restrictedHint": "Aici poți citi deciziile de moderare și poți solicita o reexaminare.",
   "feedback.report.reference": "Referința cazului: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Păstrare examinată",
   "feedback.history.copyrightHandling": "Tratarea drepturilor de autor înregistrată",
   "feedback.history.note": "Notă a echipei",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Înregistrat"
 }

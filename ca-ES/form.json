@@ -5,7 +5,7 @@
   "form.validator.minNumber": "Ha de ser més gran que {min, number}",
   "form.validator.maxNumber": "Ha de ser més petit que {max, number}",
   "form.validator.maxLength": "Ha de tenir menys de {max, number} {what, select,\n    characters {caràcters}\n    tags {etiquetes}\n    genres {gèneres}\n    numbers {números}\n    other {}\n  }",
-  "form.validator.minLength": "Must be at least {min, number} {what, select,\n    characters {characters}\n    tags {tags}\n    genres {genres}\n    genre {genre}\n    numbers {numbers}\n    other {}\n  }",
+  "form.validator.minLength": "Ha de tenir com a mínim {min, number} {what, select,\n    characters {caràcters}\n    tags {etiquetes}\n    genres {gèneres}\n    genre {gènere}\n    numbers {números}\n    other {}\n  }",
   "form.validator.email": "Ha de ser un correu electrònic vàlid",
   "form.validator.url": "Ha de ser un URL vàlid",
   "form.validator.slug": "Ha de ser una part vàlida de l'URL",

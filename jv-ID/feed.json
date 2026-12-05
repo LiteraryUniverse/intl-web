@@ -1,8 +1,8 @@
 {
   "feed.name": "Stream",
-  "feed.post.new": "New post",
-  "feed.post.like": "Like post",
-  "feed.post.unlike": "Unlike post",
-  "feed.empty": "No entries in the feed.",
-  "feed.placeholder": "What's on your mind?"
+  "feed.post.new": "Kiriman anyar",
+  "feed.post.like": "Senengi kiriman",
+  "feed.post.unlike": "Batal nyenengi kiriman",
+  "feed.empty": "Ora ana entri ing feed.",
+  "feed.placeholder": "Apa sing lagi sampeyan pikirake?"
 }

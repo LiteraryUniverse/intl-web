@@ -19,9 +19,9 @@
   "personalNotes.type.encEntry": "འབྲི་རིམ་ནང་བསྟན།",
   "personalNotes.type.revTextBlock": "སྙན་ཞུས་གསལ་བཤད་པའི་གྲུབ།",
   "personalNotes.recentSearches": "འཕྲོགས་པ་འཚོལ་ཞིབ།",
-  "personalNotes.myNotes": "My Personal Notes",
-  "personalNotes.hasNotes": "Has Personal Notes",
-  "personalNotes.recentSearched": "Recent Searches:",
-  "personalNotes.search.noFound": "No items found",
-  "personalNotes.type": "Type"
+  "personalNotes.myNotes": "ངའི་སྒེར་གྱི་ཟིན་བྲིས།",
+  "personalNotes.hasNotes": "སྒེར་གྱི་ཟིན་བྲིས་ཡོད།",
+  "personalNotes.recentSearched": "ཉེ་ཆར་གྱི་འཚོལ་བཤེར།",
+  "personalNotes.search.noFound": "རྣམ་གྲངས་རྙེད་མ་བྱུང་།",
+  "personalNotes.type": "རིགས།"
 }

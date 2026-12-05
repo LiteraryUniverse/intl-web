@@ -54,7 +54,7 @@
   "appearances.reader.ahead": "+{count, number} més endavant",
   "appearances.reader.help": "On apareix {entry}, fins on has llegit. Tot el que queda per davant roman amagat fins que decideixis revelar-ho.",
   "appearances.reader.notStarted": "Encara no has començat aquesta història.",
-  "appearances.reader.spoiler": "Spoiler",
+  "appearances.reader.spoiler": "Espòiler",
   "appearances.reader.storyLine": "{count, plural, one {# capítol} other {# capítols}}{reached, select, 0 {} other { · vas pel cap. {reached}}}",
   "appearances.reader.title": "Apareix a històries",
   "appearances.review": "Cal que ho revisis",

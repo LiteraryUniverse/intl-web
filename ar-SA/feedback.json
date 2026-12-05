@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "رفع الحظر",
   "feedback.resolution.active": "البلاغات النشطة",
   "feedback.resolution.resolved": "البلاغات المحلولة",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "عرض",
   "feedback.resolution.staffResolution": "قرار فريق العمل",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "الإشراف",
   "feedback.resolution.restricted": "حسابك مقيَّد",
   "feedback.resolution.restrictedHint": "يمكنك هنا قراءة قرارات الإشراف وطلب مراجعة.",
   "feedback.report.reference": "مرجع الحالة: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "رُوجع الاحتفاظ",
   "feedback.history.copyrightHandling": "سُجّلت معالجة حقوق النشر",
   "feedback.history.note": "ملاحظة من فريق العمل",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "مسجّل"
 }

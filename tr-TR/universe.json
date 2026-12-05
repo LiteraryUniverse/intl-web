@@ -30,10 +30,10 @@
   "universe.storiesCount": "Evrendeki toplam hikaye sayısı",
   "universe.createdAt": "Oluşturuldu: {date}",
   "universe.authors.none": "Yazar bilgisi mevcut değildir.",
-  "universe.blog.title": "{universe} - News & Updates",
+  "universe.blog.title": "{universe} - Haberler ve Güncellemeler",
   "universe.fanarts.allowComments": "Yorumlara izin ver",
-  "universe.createdby": "Created by",
+  "universe.createdby": "Oluşturan",
   "universe.fanArt.picture": "Hayran sanatı görseli",
-  "universe.stories": "Stories",
+  "universe.stories": "Hikayeler",
   "universe.stories.otherLanguages": "Diğer dillerde"
 }

@@ -1,5 +1,5 @@
 {
-	"sharing.canvas.by": "by",
-	"sharing.canvas.chapter": "Chapter {chapterNumber}",
-	"sharing.canvas.publishesOn": "Publishes on {date}"
+	"sharing.canvas.by": "von",
+	"sharing.canvas.chapter": "Kapitel {chapterNumber}",
+	"sharing.canvas.publishesOn": "Erscheint am {date}"
 }

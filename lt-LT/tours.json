@@ -5,7 +5,7 @@
     "skip": "Praleisti ekskursiją",
     "close": "Uždaras turas",
     "end": "Baigti ekskursiją",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "{current, number} žingsnis iš {total, number}",
     "keyboardHint": "Naršykite rodyklių klavišais, uždarykite klavišu ESC",
     "start": "Pradėti ekskursiją"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Valdymo skydelis",
         "content": "Jūsų asmeninis pradžios puslapis su veiklos naujienomis ir prieiga prie dirbtuvės, bibliotekos bei socialinių funkcijų."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Paieška",
         "content": "Tyrinėkite kitų naudotojų sukurtas istorijas ir visatas. Skaitykite autorių užkulisių pasakojimus ir išsamius tinklaraščio įrašus. Raskite kitą mėgstamą skaitinį!"
       },
       "social": {
-        "title": "Social",
+        "title": "Socialinis",
         "content": "Pasidalytas džiaugsmas yra dešimteriopas džiaugsmas! Raskite bendraminčių grupes, prisijunkite prie mūsų Discord ir sužinokite, kas dar yra Literary Universe!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Užrašų knygelė",
         "content": "Užrašų knygelė yra jūsų asmeninis bloknotas, visada po ranka idėjoms, pastaboms ir mintims užsirašyti."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Pranešimai",
         "content": "Sužinokite apie komentarus, naujus sekėjus ir kitą bendruomenės veiklą."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Pranešimai",
         "content": "Bendraukite su kitais rašytojais ir beta skaitytojais, dirbkite prie projektų kartu."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profilis",
         "content": "Tvarkykite asmeninę informaciją, nuostatas ir paskyros nustatymus."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "Dirbtuvė",
         "content": "Jūsų kūrybinė erdvė, kurioje rašote, redaguojate ir tvarkote savo istorijas bei visatas."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "Ši šoninė juosta suteikia greitą prieigą prie svarbių funkcijų ir įrankių."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Pasiruošę kurti?",
       "content": "Rašytojui visa magija vyksta skiltyje „Dirbtuvė“! Pradėkite naują istoriją, tęskite jau pradėtą arba plėtokite savo visatą. Skaitytojai laukia!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Pasiruošę atrasti?",
       "content": "Skaitytojui skiltis „Paieška“ yra vartai į nuostabias istorijas! Atraskite naujus žanrus, sekite mėgstamus autorius ir kurkite skaitymo sąrašus. Malonaus skaitymo!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Eiti į Dirbtuvę",
+    "readerActionButton": "Eiti į Paiešką",
     "takeTour": "Pirmą kartą čia? Trumpai apžvelkite savo valdymo skydelį!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "Spustelėkite pavadinimą, kad jį pakeistumėte."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Autoriaus pastabos",
       "content": "Parašykite asmenines pastabas apie skyrių arba tiesiog žinutę skaitytojams. Jos bus rodomos skaitytojams prieš skyrių (kaip čia), ir tai patogus būdas ką nors paskelbti ar pasidalyti mintimis apie istoriją."
     },
     "storyText": {
@@ -328,11 +328,11 @@
       "content": "Skaitykite šio skyriaus komentarus, kuriuos paliko beta skaitytojai, bendradarbiai ir kiti skaitytojai, ir atsakykite į juos. Bendraukite su auditorija ir gaukite vertingų atsiliepimų."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Darbai ir užduotys",
       "content": "Prieš publikuojant verta patikrinti kelis svarbius dalykus. Čia slepiasi darbų prieš publikavimą sąrašas ir kitos naudingos smulkmenos."
     },
     "ai": {
-      "title": "AI Assistant",
+      "title": "DI asistentas",
       "content": "Klauskite asistento apie savo istoriją, visatą ir enciklopediją. Jis gali patikrinti nuoseklumą, perskaityti ištrauką ieškodamas klaidų arba ką nors surasti. Jis atsako į klausimus apie jūsų tekstą ir nerašo už jus. Jis veikia su jūsų paties API raktu, kurį pridedate nustatymuose."
     },
     "getStarted": {
@@ -386,7 +386,7 @@
       "content": "Būtinai užsukite į enciklopedijos nustatymus: pasirinkite norimas kategorijas, nustatykite pasisveikinimo žinutę ir kitus parametrus."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Pasiruošę kurti!",
       "content": "Dabar žinote pagrindus! Grįžkite į dirbtuvę ir toliau kurkite visatą arba pradėkite pildyti enciklopediją įrašais. Sėkmės rašant!"
     }
   },

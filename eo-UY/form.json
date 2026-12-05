@@ -5,7 +5,7 @@
   "form.validator.minNumber": "Devas esti pli granda ol {min, number}",
   "form.validator.maxNumber": "Devas esti malpli granda ol {max, number}",
   "form.validator.maxLength": "Devas esti malpli ol {max, number} {what, select,\n    characters {signoj}\n    tags {etikedoj}\n    genres {ĝenroj}\n    numbers {nombroj}\n    other {}\n  }",
-  "form.validator.minLength": "Must be at least {min, number} {what, select,\n    characters {characters}\n    tags {tags}\n    genres {genres}\n    genre {genre}\n    numbers {numbers}\n    other {}\n  }",
+  "form.validator.minLength": "Devas esti almenaŭ {min, number} {what, select,\n    characters {signoj}\n    tags {etikedoj}\n    genres {ĝenroj}\n    genre {ĝenro}\n    numbers {ciferoj}\n    other {}\n  }",
   "form.validator.email": "Devus esti valida retpoŝto",
   "form.validator.url": "Devas esti valida retpaĝa adreso",
   "form.validator.slug": "Devus esti valida parto de URL",

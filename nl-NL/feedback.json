@@ -124,9 +124,9 @@
   "feedback.resolution.action.unban": "Verbanning opheffen",
   "feedback.resolution.active": "Actieve meldingen",
   "feedback.resolution.resolved": "Afgehandelde meldingen",
-  "feedback.report.filterStatus": "Show",
+  "feedback.report.filterStatus": "Weergeven",
   "feedback.resolution.staffResolution": "Besluit van het team",
-  "feedback.resolution.moderation": "Moderation",
+  "feedback.resolution.moderation": "Moderatie",
   "feedback.resolution.restricted": "Je account is beperkt",
   "feedback.resolution.restrictedHint": "Hier kun je moderatiebesluiten lezen en een herbeoordeling aanvragen.",
   "feedback.report.reference": "Zaakreferentie: {reference}",
@@ -166,5 +166,5 @@
   "feedback.history.retention": "Bewaring beoordeeld",
   "feedback.history.copyrightHandling": "Auteursrechtelijke afhandeling vastgelegd",
   "feedback.history.note": "Notitie van het team",
-  "feedback.report.status.recorded": "Recorded"
+  "feedback.report.status.recorded": "Geregistreerd"
 }

@@ -1,11 +1,11 @@
 {
   "common": {
-    "next": "Next",
-    "previous": "Previous",
+    "next": "Berikutnya",
+    "previous": "Sebelumnya",
     "skip": "Lewati tur",
     "close": "Tutup tur",
     "end": "Akhiri tur",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "Langkah {current, number} dari {total, number}",
     "keyboardHint": "Gunakan tombol panah untuk bernavigasi, ESC untuk menutup",
     "start": "Mulai tur"
   },
@@ -21,31 +21,31 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "Dasbor",
         "content": "Beranda pribadi Anda dengan pembaruan aktivitas serta akses ke workshop, pustaka, dan fitur sosial Anda."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "Jelajah",
         "content": "Jelajahi cerita dan universe yang dibuat pengguna lain. Baca kisah di balik layar dan tulisan blog mendalam dari para penulis. Temukan bacaan favorit Anda berikutnya!"
       },
       "social": {
-        "title": "Social",
+        "title": "Sosial",
         "content": "Kegembiraan yang dibagikan jadi 10 kali lipat! Temukan grup orang-orang yang sepemikiran, bergabunglah dengan Discord kami, dan cari tahu siapa lagi yang ada di Literary Universe!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "Coretan",
         "content": "Coretan adalah buku catatan pribadi yang selalu tersedia untuk mencatat ide, catatan, dan pemikiran Anda."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "Notifikasi",
         "content": "Ikuti terus komentar, pengikut baru, dan interaksi komunitas lainnya."
       },
       "messages": {
-        "title": "Messages",
+        "title": "Pesan",
         "content": "Berkomunikasi dengan penulis lain dan pembaca beta, serta berkolaborasi dalam proyek."
       },
       "profile": {
-        "title": "Profile",
+        "title": "Profil",
         "content": "Kelola informasi pribadi, preferensi, dan pengaturan akun Anda."
       },
       "workshop": {
@@ -62,15 +62,15 @@
       "content": "Bilah sisi ini memberikan akses cepat ke fitur dan alat penting."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "Siap Berkarya?",
       "content": "Sebagai penulis, Workshop adalah tempat keajaiban terjadi! Mulai cerita baru, lanjutkan cerita yang sudah ada, atau kembangkan universe Anda. Pembaca Anda sudah menunggu!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "Siap Menjelajah?",
       "content": "Sebagai pembaca, Jelajah adalah gerbang Anda menuju cerita-cerita luar biasa! Jelajahi genre baru, ikuti penulis favorit Anda, dan susun daftar bacaan Anda. Selamat membaca!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "Buka Workshop",
+    "readerActionButton": "Buka Jelajah",
     "takeTour": "Baru di sini? Ikuti tur singkat dasbor Anda!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "Klik judul untuk mengubah namanya."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "Catatan Penulis",
       "content": "Tulis catatan pribadi tentang bab Anda atau sekadar pesan untuk pembaca. Catatan ini akan ditampilkan kepada pembaca sebelum bab (seperti di sini) dan merupakan cara yang efektif untuk menyampaikan pengumuman atau berbagi pemikiran tentang cerita sejauh ini."
     },
     "storyText": {
@@ -328,11 +328,11 @@
       "content": "Lihat dan balas komentar pada bab ini dari pembaca beta, kolaborator, dan pembaca lainnya. Berinteraksilah dengan pembaca Anda dan dapatkan masukan yang berharga."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "Daftar Tugas & Tugas",
       "content": "Sebelum menerbitkan, ada hal-hal penting yang perlu diperiksa. Daftar tugas pra-terbit dan hal-hal kecil menarik lainnya yang perlu dicek tersimpan di sini."
     },
     "ai": {
-      "title": "AI Assistant",
+      "title": "Asisten AI",
       "content": "Tanyakan kepada asisten tentang cerita, universe, dan ensiklopedia Anda. Ia dapat memeriksa konsistensi, mengoreksi sebuah bagian, atau mencarikan sesuatu. Ia menjawab pertanyaan tentang tulisan Anda dan tidak menulis untuk Anda. Asisten ini berjalan dengan kunci API Anda sendiri, yang Anda tambahkan di pengaturan."
     },
     "getStarted": {
@@ -386,7 +386,7 @@
       "content": "Pastikan Anda memeriksa pengaturan ensiklopedia untuk memilih kategori yang ingin digunakan, mengatur pesan sambutan, dan menetapkan detail ensiklopedia lainnya."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "Siap Berkarya!",
       "content": "Sekarang Anda sudah tahu dasar-dasarnya! Kembali ke workshop untuk terus membangun universe Anda, atau mulailah menambahkan entri ke ensiklopedia. Selamat menulis!"
     }
   },

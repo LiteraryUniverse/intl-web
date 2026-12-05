@@ -1,5 +1,5 @@
 {
-	"sharing.canvas.by": "by",
-	"sharing.canvas.chapter": "Chapter {chapterNumber}",
-	"sharing.canvas.publishesOn": "Publishes on {date}"
+	"sharing.canvas.by": "deur",
+	"sharing.canvas.chapter": "Hoofstuk {chapterNumber}",
+	"sharing.canvas.publishesOn": "Word gepubliseer op {date}"
 }

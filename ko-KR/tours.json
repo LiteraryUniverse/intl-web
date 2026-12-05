@@ -5,7 +5,7 @@
     "skip": "둘러보기 건너뛰기",
     "close": "둘러보기 닫기",
     "end": "둘러보기 종료",
-    "progress": "Step {current, number} of {total, number}",
+    "progress": "{total, number}단계 중 {current, number}단계",
     "keyboardHint": "화살표 키로 이동, ESC로 닫기",
     "start": "둘러보기 시작"
   },
@@ -21,35 +21,35 @@
     },
     "topMenuItems": {
       "dashboard": {
-        "title": "Dashboard",
+        "title": "대시보드",
         "content": "활동 소식을 확인하고 작업장, 도서관, 소셜 기능으로 이동할 수 있는 나만의 홈페이지입니다."
       },
       "discovery": {
-        "title": "Discovery",
+        "title": "탐색",
         "content": "다른 사용자가 만든 이야기와 우주를 탐색하세요. 작가들이 들려주는 비하인드 스토리와 깊이 있는 블로그 글도 읽을 수 있습니다. 다음에 읽을 최고의 작품을 찾아보세요!"
       },
       "social": {
-        "title": "Social",
+        "title": "소셜",
         "content": "기쁨은 나누면 10배가 됩니다! 마음이 맞는 사람들의 그룹을 찾고, Discord에 참여하고, Literary Universe에 누가 있는지 알아보세요!"
       },
       "scratchpad": {
-        "title": "Scratchpad",
+        "title": "스크래치패드",
         "content": "스크래치패드는 아이디어, 메모, 생각을 언제든 적어 둘 수 있는 나만의 노트입니다."
       },
       "notifications": {
-        "title": "Notifications",
+        "title": "알림",
         "content": "댓글, 팔로우 및 기타 커뮤니티 활동 소식을 확인하세요."
       },
       "messages": {
-        "title": "Messages",
+        "title": "메시지",
         "content": "다른 작가, 베타 리더와 소통하고 프로젝트를 함께 진행하세요."
       },
       "profile": {
-        "title": "Profile",
+        "title": "프로필",
         "content": "개인 정보, 환경 설정, 계정 설정을 관리하세요."
       },
       "workshop": {
-        "title": "Workshop",
+        "title": "작업장",
         "content": "이야기와 우주를 쓰고, 편집하고, 관리하는 창작 공간입니다."
       },
       "library": {
@@ -62,15 +62,15 @@
       "content": "이 사이드바에서 중요한 기능과 도구로 빠르게 이동할 수 있습니다."
     },
     "writerEncouragement": {
-      "title": "Ready to Create?",
+      "title": "창작할 준비가 되셨나요?",
       "content": "작가에게 작업장은 마법이 일어나는 곳입니다! 새 이야기를 시작하거나, 쓰던 이야기를 이어 가거나, 우주를 넓혀 보세요. 독자들이 기다리고 있습니다!"
     },
     "readerEncouragement": {
-      "title": "Ready to Explore?",
+      "title": "탐험할 준비가 되셨나요?",
       "content": "독자에게 탐색은 멋진 이야기로 들어가는 문입니다! 새로운 장르를 살펴보고, 좋아하는 작가를 팔로우하고, 읽기 목록을 만들어 보세요. 즐거운 독서 되세요!"
     },
-    "writerActionButton": "Go to Workshop",
-    "readerActionButton": "Go to Discovery",
+    "writerActionButton": "작업장으로 가기",
+    "readerActionButton": "탐색으로 가기",
     "takeTour": "처음이신가요? 대시보드를 간단히 둘러보세요!"
   },
   "workshop": {
@@ -300,7 +300,7 @@
       "content": "제목을 클릭하면 이름을 편집할 수 있습니다."
     },
     "authorsNotes": {
-      "title": "Author's Notes",
+      "title": "작가의 말",
       "content": "챕터에 대한 개인적인 메모나 독자에게 전하는 말을 적어 보세요. (여기처럼) 챕터 앞에 독자에게 표시되며, 공지를 하거나 지금까지의 이야기에 대한 생각을 나누기에 좋은 방법입니다."
     },
     "storyText": {
@@ -328,11 +328,11 @@
       "content": "베타 리더, 공동 참여자, 다른 독자가 이 챕터에 남긴 댓글을 보고 답하세요. 독자와 소통하며 소중한 피드백을 얻을 수 있습니다."
     },
     "todo": {
-      "title": "Todos & Task",
+      "title": "할 일 및 작업",
       "content": "게시하기 전에 확인해야 할 중요한 사항이 있습니다. 게시 전 할 일 목록과 그 밖의 소소한 확인 사항이 여기에 숨어 있습니다."
     },
     "ai": {
-      "title": "AI Assistant",
+      "title": "AI 어시스턴트",
       "content": "이야기, 우주, 백과사전에 대해 어시스턴트에게 물어보세요. 일관성을 점검하고, 문장을 교정하고, 무언가를 찾아 줄 수 있습니다. 글에 관한 질문에 답할 뿐 대신 써 주지는 않습니다. 설정에서 추가하는 본인의 API 키로 작동합니다."
     },
     "getStarted": {
@@ -386,7 +386,7 @@
       "content": "백과사전 설정을 꼭 확인하여 사용할 카테고리를 선택하고, 환영 메시지와 그 밖의 세부 사항을 설정하세요."
     },
     "finish": {
-      "title": "Ready to Create!",
+      "title": "창작할 준비 완료!",
       "content": "이제 기본은 익혔습니다! 작업장으로 돌아가 우주를 계속 만들거나 백과사전에 항목을 추가해 보세요. 즐거운 글쓰기 되세요!"
     }
   },

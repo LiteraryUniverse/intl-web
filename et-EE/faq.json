@@ -1,7 +1,7 @@
 {
   "faq.section.about": "Meist",
   "faq.section.settings": "Seaded",
-  "faq.section.discovery": "Discovery",
+  "faq.section.discovery": "Avastamine",
   "faq.section.reader": "Lugeja",
   "faq.section.library": "Raamatukogu",
   "faq.section.workshop": "Töötuba",
@@ -130,7 +130,7 @@
   "faq.answer.encyclopedia.visibility": "Saate määrata kirjed või osa kirjetest avalikuks või privaatseks.",
   "faq.question.encyclopedia.troubleshooting": "Mis siis, kui ma ei leia või ei saa kirjet muuta?",
   "faq.answer.encyclopedia.troubleshooting": "Proovige lehte värskendada. Kui probleem püsib, kontrollige oma õigusi või võtke ühendust klienditoega.",
-  "faq.section.organization": "Organizations",
+  "faq.section.organization": "Organisatsioonid",
   "faq.section.comicArtApps": "Koomiksite avaldamine joonistusäpist",
   "faq.question.comicApps.workflow": "Kuidas saan oma koomiksilehed Literary Universe’i?",
   "faq.answer.comicApps.workflow": "Ekspordi lehed joonistusäpist nummerdatud PNG- või JPEG-failidena ning lohista kogu kaust (või valitud failid) koomiksi peatüki redaktori lehtede langetustsooni. Failid järjestatakse failinime järgi numbreid mõistes — page2 tuleb enne page10 — nii et nummerdatud ekspordid saabuvad õiges lehejärjekorras. Lehed teisendatakse üleslaadimisel automaatselt WebP-ks, et säästa ruumi ja ribalaiust.",

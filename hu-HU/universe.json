@@ -30,10 +30,10 @@
   "universe.storiesCount": "A történetek száma az univerzumban",
   "universe.createdAt": "Létrehozva: {date}",
   "universe.authors.none": "A szerzőkről nem áll rendelkezésre információ.",
-  "universe.blog.title": "{universe} - News & Updates",
+  "universe.blog.title": "{universe} – Hírek és frissítések",
   "universe.fanarts.allowComments": "Hozzászólások engedélyezése",
-  "universe.createdby": "Created by",
+  "universe.createdby": "Készítette",
   "universe.fanArt.picture": "Rajongói művészeti kép",
-  "universe.stories": "Stories",
+  "universe.stories": "Történetek",
   "universe.stories.otherLanguages": "Más nyelveken"
 }

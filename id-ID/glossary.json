@@ -59,7 +59,7 @@
   "glossary.filter.plain": "Biasa {count}",
   "glossary.filter.missing": "Bahasa belum ada {count}",
   "glossary.chip.story": "Cerita",
-  "glossary.chip.universe": "Universe",
+  "glossary.chip.universe": "Semesta",
   "glossary.chip.standalone": "Mandiri",
   "glossary.chip.terms": "{count, plural, other {# istilah}}",
   "glossary.chip.readOnly": "Hanya baca",

@@ -28,12 +28,12 @@
   "universe.fanFiction.create": "Opprett ny fan fiction",
   "universe.fanFiction.notAllowed": "Dette universet tillater ikke visning av fanfiksjon.",
   "universe.storiesCount": "Totalt antall historier i universet",
-  "universe.createdAt": "Created: {date}",
+  "universe.createdAt": "Opprettet: {date}",
   "universe.authors.none": "Ingen informasjon om forfattere tilgjengelig.",
-  "universe.blog.title": "{universe} - News & Updates",
+  "universe.blog.title": "{universe} – Nyheter og oppdateringer",
   "universe.fanarts.allowComments": "Tillat kommentarer",
-  "universe.createdby": "Created by",
+  "universe.createdby": "Opprettet av",
   "universe.fanArt.picture": "Fankunstbilde",
-  "universe.stories": "Stories",
+  "universe.stories": "Historier",
   "universe.stories.otherLanguages": "På andre språk"
 }

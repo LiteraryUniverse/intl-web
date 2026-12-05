@@ -1,32 +1,32 @@
 {
   "consentModal": {
-    "title": "Hello traveller, it's cookie time! 🍪",
+    "title": "Om Swastyastu pamargi, sampun galah cookie! 🍪",
     "description": "Iraga nganggen cookie sane perlu mangda Literary Universe prasida majalan. Ragane taler prasida ngidinin analitik miwah tombol sosial sane kasisipang. Pilih fitur pilihan sane jagi ragane anggen.",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "showPreferencesBtn": "Manage preferences 🔧",
-    "footer": "<a href=\"/privacy\">Privacy Policy</a>\n<a href=\"/tos\">Terms and conditions</a>"
+    "acceptAllBtn": "Trima sami 🙏",
+    "acceptNecessaryBtn": "Tolak sami 🙅",
+    "showPreferencesBtn": "Atur pilihan 🔧",
+    "footer": "<a href=\"/privacy\">Kawicaksanaan Privasi</a>\n<a href=\"/tos\">Syarat lan Katentuan</a>"
   },
   "preferencesModal": {
-    "title": "Consent Preferences Center",
-    "acceptAllBtn": "Accept all 🙏",
-    "acceptNecessaryBtn": "Reject all 🙅",
-    "savePreferencesBtn": "Save preferences 💾",
-    "closeIconLabel": "Close modal",
-    "serviceCounterLabel": "Service|Services",
+    "title": "Pusat Pilihan Persetujuan",
+    "acceptAllBtn": "Trima sami 🙏",
+    "acceptNecessaryBtn": "Tolak sami 🙅",
+    "savePreferencesBtn": "Simpen pilihan 💾",
+    "closeIconLabel": "Tutup jendela",
+    "serviceCounterLabel": "Layanan|Layanan",
     "sections": [
       {
-        "title": "Cookie Usage 🍪",
+        "title": "Panganggén Cookie 🍪",
         "description": "Cookie sane perlu ngawinang akun miwah pembayaran ragane tetep majalan. Analitik miwah tombol sosial sane kasisipang punika pilihan. Ragane prasida ngubah pilihan puniki ring iriki kapan manten."
       },
       {
-        "title": "Strictly Necessary Cookies <span class=\"pm__badge\">Always Enabled</span>",
-        "description": "These cookies are from our hosting and payment provider that ensure that the application works correctly and you can connect.",
+        "title": "Cookie sané Pinih Perlu <span class=\"pm__badge\">Setata Murip</span>",
+        "description": "Cookie puniki saking panyedia hosting miwah pambayaran iraga sané mastiang aplikasi mamargi becik miwah ragané prasida kaungkulang.",
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
-        "description": "We utilize various analytics services to get information about how you use our website and improve our advertising efforts.\n<ul>\n<li>Analytics (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Measures site usage, performance, and errors to improve Literary Universe. No cookies are set for analytics, but limited technical data and identifiers may be processed. Consent required.</li>\n<li>Retargeting (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Helps us assess campaigns and show relevant promotions about Literary Universe on other websites. No cookies are set on our site for this, but similar technologies or identifiers may be used. Consent required.</li>\n</ul>",
+        "title": "Analitik 📊",
+        "description": "Iraga nganggén makudang-kudang layanan analitik anggén molihang informasi indik sapunapi ragané nganggén situs web iraga miwah ngaluwihang upaya iklan iraga.\n<ul>\n<li>Analitik (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Ngukur panganggén situs, kinerja, miwah kaiwangan anggén ngaluwihang Literary Universe. Nénten wénten cookie kapasang anggén analitik, nanging data téknis sané winates miwah pengenal prasida kaolah. Mabuat persetujuan.</li>\n<li>Retargeting (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): Nulungin iraga nimbang kampanye miwah nyihnayang promosi sané cocok indik Literary Universe ring situs web lianan. Nénten wénten cookie kapasang ring situs iraga anggén puniki, nanging téknologi utawi pengenal sané pateh prasida kaanggén. Mabuat persetujuan.</li>\n</ul>",
         "linkedCategory": "analytics"
       },
       {
@@ -35,8 +35,8 @@
         "linkedCategory": "social"
       },
       {
-        "title": "More information",
-        "description": "For more information on our privacy policy, tracking services (including individual settings) and related information see our <a class=\"cc__link\" href=\"/privacy\">privacy policy page</a>."
+        "title": "Informasi sané lianan",
+        "description": "Anggén informasi sané lianan indik kawicaksanaan privasi iraga, layanan palacakan (kalebet pangaturan soang-soang) miwah informasi sané mapaiketan, cingakin <a class=\"cc__link\" href=\"/privacy\">kaca kawicaksanaan privasi</a> iraga."
       }
     ]
   }

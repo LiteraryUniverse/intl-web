@@ -1,5 +1,5 @@
 {
-	"sharing.canvas.by": "by",
-	"sharing.canvas.chapter": "Chapter {chapterNumber}",
-	"sharing.canvas.publishesOn": "Publishes on {date}"
+	"sharing.canvas.by": "രചന:",
+	"sharing.canvas.chapter": "അധ്യായം {chapterNumber}",
+	"sharing.canvas.publishesOn": "{date}-ന് പ്രസിദ്ധീകരിക്കും"
 }

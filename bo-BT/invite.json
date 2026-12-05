@@ -183,6 +183,6 @@
   "invite.author.memberWelcome": "ཕྱིར་བསུ་ཞུ། ཁྱེད་ཀྱི་པར་སྐྲུན་བྱས་པའི་དཔེ་ཆའི་སྐོར་ང་ཚོ་ལ་ཤོད། ང་ཚོས་དེ་དག་ཁྱེར་འོང་བར་རོགས་པ་བྱེད།",
   "invite.offer.sample": "བསྐྱར་ཚོད་བཟོ་རྩོམ་ཆེད་ཀྱི་དཔེ་འབུལ་འདོན། ངོ་མའི་འབུལ་འདོན་ཡིག་ཆ་དང་ཚོང་འབུལ་ཨང་རྟགས་འདིར་འཇོག།",
   "invite.offer.sampleCta": "འཆར་གཞི་རྣམས་བལྟོས།",
-  "invite.from.memberAccount": "You already have an account.",
-  "invite.from.faqMemberSignIn": "Then sign in. Everything on this page is already part of your account."
+  "invite.from.memberAccount": "ཁྱེད་ལ་ཐོ་ཁོངས་ཡོད་ཟིན།",
+  "invite.from.faqMemberSignIn": "དེ་ན་ནང་འཛུལ་གནང་། ཤོག་ངོས་འདིའི་ཚང་མ་ཁྱེད་ཀྱི་ཐོ་ཁོངས་ཀྱི་ཆ་ཤས་ཡིན་ཟིན།"
 }

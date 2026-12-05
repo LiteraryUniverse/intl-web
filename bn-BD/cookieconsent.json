@@ -13,7 +13,7 @@
     "acceptNecessaryBtn": "সব প্রত্যাখ্যান করুন 🙅",
     "savePreferencesBtn": "পছন্দ সংরক্ষণ করুন 💾",
     "closeIconLabel": "মোডাল বন্ধ করুন",
-    "serviceCounterLabel": "Service|Services",
+    "serviceCounterLabel": "সেবা|সেবাসমূহ",
     "sections": [
       {
         "title": "কুকির ব্যবহার 🍪",
@@ -25,7 +25,7 @@
         "linkedCategory": "necessary"
       },
       {
-        "title": "Analytics 📊",
+        "title": "অ্যানালিটিক্স 📊",
         "description": "আপনি কীভাবে আমাদের ওয়েবসাইট ব্যবহার করেন সে সম্পর্কে তথ্য পেতে এবং আমাদের বিজ্ঞাপন প্রচেষ্টা উন্নত করতে আমরা বিভিন্ন অ্যানালিটিক্স পরিষেবা ব্যবহার করি।\n<ul>\n<li>অ্যানালিটিক্স (<a href=\"https://ostr.io/signup/Xsqyndibky6MXbh6N\" target=\"_blank\" rel=\"noopener noreferrer\">Ostr.io</a>): Literary Universe-কে উন্নত করতে সাইটের ব্যবহার, পারফরম্যান্স ও ত্রুটি পরিমাপ করে। অ্যানালিটিক্সের জন্য কোনো কুকি সেট করা হয় না, তবে সীমিত প্রযুক্তিগত ডেটা ও শনাক্তকারী প্রক্রিয়া করা হতে পারে। সম্মতি প্রয়োজন।</li>\n<li>রিটার্গেটিং (<a href=\"https://o-seznam.cz/reklama/sklik\" rel=\"noopener noreferrer\">Sklik</a>): ক্যাম্পেইন মূল্যায়ন করতে এবং অন্য ওয়েবসাইটে Literary Universe সম্পর্কে প্রাসঙ্গিক প্রচারণা দেখাতে আমাদের সাহায্য করে। এর জন্য আমাদের সাইটে কোনো কুকি সেট করা হয় না, তবে অনুরূপ প্রযুক্তি বা শনাক্তকারী ব্যবহার করা হতে পারে। সম্মতি প্রয়োজন।</li>\n</ul>",
         "linkedCategory": "analytics"
       },

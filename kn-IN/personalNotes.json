@@ -19,9 +19,9 @@
   "personalNotes.type.encEntry": "ವಿಜ್ಞಾನಕೋಶ ಎಂಟ್ರಿ",
   "personalNotes.type.revTextBlock": "ಮರುಮುದ್ರಣ ಪಠ್ಯ ಬ್ಲಾಕ್",
   "personalNotes.recentSearches": "ಇತ್ತಿಚೇಲವೂ ಹುಡುಕಾಟ:",
-  "personalNotes.myNotes": "My Personal Notes",
-  "personalNotes.hasNotes": "Has Personal Notes",
-  "personalNotes.recentSearched": "Recent Searches:",
-  "personalNotes.search.noFound": "No items found",
-  "personalNotes.type": "Type"
+  "personalNotes.myNotes": "ನನ್ನ ವೈಯಕ್ತಿಕ ಟಿಪ್ಪಣಿಗಳು",
+  "personalNotes.hasNotes": "ವೈಯಕ್ತಿಕ ಟಿಪ್ಪಣಿಗಳಿವೆ",
+  "personalNotes.recentSearched": "ಇತ್ತೀಚಿನ ಹುಡುಕಾಟಗಳು:",
+  "personalNotes.search.noFound": "ಯಾವುದೇ ಐಟಂಗಳು ಕಂಡುಬಂದಿಲ್ಲ",
+  "personalNotes.type": "ಪ್ರಕಾರ"
 }

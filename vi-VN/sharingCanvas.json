@@ -1,5 +1,5 @@
 {
-	"sharing.canvas.by": "by",
-	"sharing.canvas.chapter": "Chapter {chapterNumber}",
-	"sharing.canvas.publishesOn": "Publishes on {date}"
+	"sharing.canvas.by": "của",
+	"sharing.canvas.chapter": "Chương {chapterNumber}",
+	"sharing.canvas.publishesOn": "Xuất bản vào {date}"
 }
