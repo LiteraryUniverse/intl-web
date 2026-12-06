@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "Luo uusi fanifiktiota",
   "universe.fanFiction.notAllowed": "Tämä Universumi ei salli fanifiktion näyttämistä.",
   "universe.storiesCount": "Universumin tarinoiden kokonaismäärä",
+  "universe.licenseAndRating": "Lisenssi ja ikäluokitus",
   "universe.createdAt": "Luotu: {date}",
   "universe.authors.none": "Tekijöitä koskevia tietoja ei ole saatavilla.",
   "universe.blog.title": "{universe} - Uutiset ja päivitykset",

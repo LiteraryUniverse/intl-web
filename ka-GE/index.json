@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "შექმენი ახალი ფან ფიქცია",
   "universe.fanFiction.notAllowed": "ეს უნივერსუმი არ არის ნებადართული ფან ფიქციების ჩვენებას.",
   "universe.storiesCount": "სამყაროში ისტორიების საერთო რაოდენობა",
+  "universe.licenseAndRating": "ლიცენზია და რეიტინგი",
   "universe.createdAt": "შექმნილია: {date}",
   "universe.authors.none": "ინფორმაცია ავტორების შესახებ არ არის.",
   "universe.blog.title": "{universe} - სიახლეები და განახლებები",

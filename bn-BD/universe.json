@@ -28,6 +28,7 @@
   "universe.fanFiction.create": "নতুন ফ্যান ফিকশন তৈরি করুন",
   "universe.fanFiction.notAllowed": "এই বিশ্বে ফ্যান ফিকশন প্রদর্শন করা অনুমোদিত নয়।",
   "universe.storiesCount": "মহাবিশ্বে গল্পের মোট সংখ্যা",
+  "universe.licenseAndRating": "লাইসেন্স ও রেটিং",
   "universe.createdAt": "তৈরি: {date}",
   "universe.authors.none": "লেখকদের কোনো তথ্য উপলব্ধ নেই।",
   "universe.blog.title": "{universe} - সংবাদ ও হালনাগাদ",

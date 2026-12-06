@@ -28,6 +28,7 @@
   "universe.fanFiction.create": "Opret ny fan fiction",
   "universe.fanFiction.notAllowed": "Dette Univers tillader ikke visning af fan fiction.",
   "universe.storiesCount": "Samlet antal historier i universet",
+  "universe.licenseAndRating": "Licens og bedømmelse",
   "universe.createdAt": "Oprettet: {date}",
   "universe.authors.none": "Ingen oplysninger om forfattere tilgængelige.",
   "universe.blog.title": "{universe} - nyheder og opdateringer",

@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "Creează o nouă ficțiune fan",
   "universe.fanFiction.notAllowed": "Această Univers nu permite afișarea ficțiunii fan.",
   "universe.storiesCount": "Numărul total de povești din univers",
+  "universe.licenseAndRating": "Licență și clasificare",
   "universe.createdAt": "Creat: {date}",
   "universe.authors.none": "Nu sunt disponibile informații privind autorii.",
   "universe.blog.title": "{universe} - Noutăți și actualizări",

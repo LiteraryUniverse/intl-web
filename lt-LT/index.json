@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "Kurti naują fanų kūrinį",
   "universe.fanFiction.notAllowed": "Šis Visata neleidžia rodyti fanų kūrybos.",
   "universe.storiesCount": "Bendras istorijų skaičius visatoje",
+  "universe.licenseAndRating": "Licencija ir įvertinimas",
   "universe.createdAt": "Sukurta: {date}",
   "universe.authors.none": "Informacijos apie autorius nėra.",
   "universe.blog.title": "{universe} – naujienos ir atnaujinimai",

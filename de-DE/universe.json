@@ -28,6 +28,7 @@
   "universe.fanFiction.create": "Eine neue Fanfiction erstellen",
   "universe.fanFiction.notAllowed": "Dieses Universum erlaubt keine Anzeige von Fan-Fiction.",
   "universe.storiesCount": "Gesamtzahl der Geschichten im Universum",
+  "universe.licenseAndRating": "Lizenz & Altersfreigabe",
   "universe.createdAt": "Erstellt: {date}",
   "universe.authors.none": "Keine Angaben zum Autor verfügbar.",
   "universe.blog.title": "{universe} – Neuigkeiten & Updates",

@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "नयी फैन फिक्शन बनाएं",
   "universe.fanFiction.notAllowed": "यह ब्रह्मांड फैन फिक्शन दिखाने की अनुमति नहीं देता है।",
   "universe.storiesCount": "ब्रह्मांड में कहानियों की कुल संख्या",
+  "universe.licenseAndRating": "लाइसेंस और रेटिंग",
   "universe.createdAt": "बनाया गया: {date}",
   "universe.authors.none": "लेखकों की कोई जानकारी उपलब्ध नहीं है।",
   "universe.blog.title": "{universe} - समाचार और अपडेट",

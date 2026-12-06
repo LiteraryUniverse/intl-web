@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "Opprett ny fan fiction",
   "universe.fanFiction.notAllowed": "Dette universet tillater ikke visning av fanfiksjon.",
   "universe.storiesCount": "Totalt antall historier i universet",
+  "universe.licenseAndRating": "Lisens og vurdering",
   "universe.createdAt": "Opprettet: {date}",
   "universe.authors.none": "Ingen informasjon om forfattere tilgjengelig.",
   "universe.blog.title": "{universe} – Nyheter og oppdateringer",

@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "Vytvořit novou fan fikci",
   "universe.fanFiction.notAllowed": "Tento Vesmír neumožňuje zobrazení fanouškovské fikce.",
   "universe.storiesCount": "Celkový počet příběhů ve vesmíru",
+  "universe.licenseAndRating": "Licence a věkové hodnocení",
   "universe.createdAt": "Vytvořeno: {date}",
   "universe.authors.none": "Informace o autorech nejsou k dispozici.",
   "universe.blog.title": "{universe} – Novinky a aktualizace",

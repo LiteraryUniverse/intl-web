@@ -28,6 +28,7 @@
   "universe.fanFiction.create": "പുതിയ ഫാൻ ഫിക്ഷൻ സൃഷ്ടിക്കുക",
   "universe.fanFiction.notAllowed": "ഈ യൂണിവേഴ്‌സ് ഫാൻ ഫിക്ഷൻ കാണിക്കാൻ അനുവദിക്കുന്നില്ല.",
   "universe.storiesCount": "ബ്രഹ്മാണ്ഡത്തിലെ ആകെ കഥകളുടെ എണ്ണം",
+  "universe.licenseAndRating": "ലൈസൻസും റേറ്റിംഗും",
   "universe.createdAt": "സൃഷ്ടിച്ചത്: {date}",
   "universe.authors.none": "രചയിതാക്കളെക്കുറിച്ചുള്ള വിവരങ്ങളൊന്നും ലഭ്യമല്ല.",
   "universe.blog.title": "{universe} - വാർത്തകളും അപ്‌ഡേറ്റുകളും",

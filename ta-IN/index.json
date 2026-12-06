@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "புதிய புனைப்பட கதையை உருவாக்குங்கள்",
   "universe.fanFiction.notAllowed": "இந்த உலகம் பக்கம் உரையாற்ற அனுமதிக்காது.",
   "universe.storiesCount": "உலகத்தில் உள்ள மொத்தக் கதைகளின் எண்ணிக்கை",
+  "universe.licenseAndRating": "உரிமம் மற்றும் மதிப்பீடு",
   "universe.createdAt": "உருவாக்கப்பட்டது: {date}",
   "universe.authors.none": "ஆசிரியர் தகவல் இல்லை.",
   "universe.blog.title": "{universe} - செய்திகள் & புதுப்பிப்புகள்",

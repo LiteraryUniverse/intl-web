@@ -28,6 +28,7 @@
   "universe.fanFiction.create": "Tạo fan fiction mới",
   "universe.fanFiction.notAllowed": "Vũ trụ này không cho phép hiển thị fan fiction.",
   "universe.storiesCount": "Tổng số câu chuyện trong vũ trụ",
+  "universe.licenseAndRating": "Giấy phép và đánh giá",
   "universe.createdAt": "Tạo bởi: {date}",
   "universe.authors.none": "Không có thông tin về tác giả.",
   "universe.blog.title": "{universe} - Tin tức và cập nhật",

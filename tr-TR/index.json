@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "Yeni hayran kurgusu oluştur",
   "universe.fanFiction.notAllowed": "Bu Evren hayran kurgusunu göstermeye izin vermez.",
   "universe.storiesCount": "Evrendeki toplam hikaye sayısı",
+  "universe.licenseAndRating": "Lisans ve derecelendirme",
   "universe.createdAt": "Oluşturuldu: {date}",
   "universe.authors.none": "Yazar bilgisi mevcut değildir.",
   "universe.blog.title": "{universe} - Haberler ve Güncellemeler",

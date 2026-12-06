@@ -28,6 +28,7 @@
   "universe.fanFiction.create": "नयाँ फ्यान फिक्शन सिर्जना गर्नुहोस्",
   "universe.fanFiction.notAllowed": "यो ब्रह्माण्डले फ्यान फिक्सन देखाउन अनुमति दिन्छैन।",
   "universe.storiesCount": "ब्रह्माण्डमा रहेका कथाहरूको कुल सङ्ख्या",
+  "universe.licenseAndRating": "इजाजतपत्र र रेटिङ्ग",
   "universe.createdAt": "बनाइएको: {date}",
   "universe.authors.none": "लेखकहरूबारे कुनै जानकारी उपलब्ध छैन।",
   "universe.blog.title": "{universe} - समाचार र अद्यावधिकहरू",

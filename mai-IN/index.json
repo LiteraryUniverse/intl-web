@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "नया फैन फिक्शन बनाएं",
   "universe.fanFiction.notAllowed": "यह ब्रह्माण्ड फैन फिक्शन दिखाने की अनुमति नहीं देता।",
   "universe.storiesCount": "ब्रह्माण्डमे कथाक कुल संख्या",
+  "universe.licenseAndRating": "License & Rating",
   "universe.createdAt": "बनाओल गेल: {date}",
   "universe.authors.none": "लेखकक कोनो जानकारी उपलब्ध नहि।",
   "universe.blog.title": "{universe} - समाचार आ अपडेट",

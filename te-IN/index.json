@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "కొత్త ఫ్యాన్ ఫిక్షన్ సృష్టించండి",
   "universe.fanFiction.notAllowed": "ఈ యూనివర్స్ ఫ్యాన్ ఫిక్షన్ చూపించడం అనుమతించదు.",
   "universe.storiesCount": "విశ్వంలోని మొత్తం కథల సంఖ్య",
+  "universe.licenseAndRating": "లైసెన్స్ మరియు రేటింగ్",
   "universe.createdAt": "సృష్టించినది: {date}",
   "universe.authors.none": "రచయితల సమాచారం అందుబాటులో లేదు.",
   "universe.blog.title": "{universe} - వార్తలు & అప్‌డేట్‌లు",

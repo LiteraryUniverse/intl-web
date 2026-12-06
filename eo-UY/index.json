@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "Krei novan fanfikcion",
   "universe.fanFiction.notAllowed": "Ĉi tiu Universo ne permesas montri fanfikcion.",
   "universe.storiesCount": "Tuta nombro de rakontoj en la universo",
+  "universe.licenseAndRating": "Permesilo kaj klasifiko",
   "universe.createdAt": "Kreita: {date}",
   "universe.authors.none": "Neniuj informoj pri aŭtoroj disponeblas.",
   "universe.blog.title": "{universe} - Novaĵoj kaj ĝisdatigoj",

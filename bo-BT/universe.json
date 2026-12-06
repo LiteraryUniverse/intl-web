@@ -28,6 +28,7 @@
   "universe.fanFiction.create": "གསར་བསྐྱོད་འགན་སྡུད་གསར་བསྐྱོད་གི་འགྲེལ་བཤད་གསར་བསྐྱོད་གི་ཡིག་ཆ་རྩ་བ་བཞིན་དུ་བཅུག་གི་འགྲེལ་བཤད་གསར་བསྐྱོད་གི་མིག་རྣམ་པར་བསྐྱེད་པ།",
   "universe.fanFiction.notAllowed": "སྒྲིག་འཇུག་མེད་པའི་འབྲི་རྩོམ་འདི་བསྐོར་བྱེད་མེད།",
   "universe.storiesCount": "འཇིག་རྟེན་ནང་གི་སྒྲུང་གི་གྲངས་བསྡོམས།",
+  "universe.licenseAndRating": "License & Rating",
   "universe.createdAt": "བཟོས་དུས། {date}",
   "universe.authors.none": "རྩོམ་པ་པོའི་ཆ་འཕྲིན་མེད།",
   "universe.blog.title": "{universe} - གསར་འགྱུར་དང་གསར་བསྒྱུར།",

@@ -28,6 +28,7 @@
   "universe.fanFiction.create": "নতুন ফ্যান ফিকশন তৈরি কৰক",
   "universe.fanFiction.notAllowed": "এই বিশ্বটোত ফ্যান ফিকশন প্রদর্শন কৰিব নদাই।",
   "universe.storiesCount": "ব্ৰহ্মাণ্ডত থকা কাহিনীৰ মুঠ সংখ্যা",
+  "universe.licenseAndRating": "License & Rating",
   "universe.createdAt": "সৃষ্টি কৰা: {date}",
   "universe.authors.none": "লেখকৰ কোনো তথ্য উপলব্ধ নহয়।",
   "universe.blog.title": "{universe} - বাতৰি আৰু আপডেট",

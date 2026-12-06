@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "إنشاء قصة خيالية جديدة",
   "universe.fanFiction.notAllowed": "هذا الكون لا يسمح بعرض القصص الخيالية للمعجبين.",
   "universe.storiesCount": "إجمالي عدد القصص في الكون",
+  "universe.licenseAndRating": "الترخيص والتصنيف",
   "universe.createdAt": "تم إنشاؤها: {date}",
   "universe.authors.none": "لا تتوفر معلومات عن المؤلفين.",
   "universe.blog.title": "{universe} - الأخبار والتحديثات",

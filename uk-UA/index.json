@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "Створити нову фантастичну історію",
   "universe.fanFiction.notAllowed": "Цей Всесвіт не дозволяє показу фанфіків.",
   "universe.storiesCount": "Загальна кількість історій у всесвіті",
+  "universe.licenseAndRating": "Ліцензія та рейтинг",
   "universe.createdAt": "Створено: {date}",
   "universe.authors.none": "Інформація про авторів відсутня.",
   "universe.blog.title": "{universe} — Новини та оновлення",

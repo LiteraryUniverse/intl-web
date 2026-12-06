@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "Crear nova ficció de fans",
   "universe.fanFiction.notAllowed": "Aquest Univers no permet mostrar ficció de fans.",
   "universe.storiesCount": "Nombre total d'històries de l'univers",
+  "universe.licenseAndRating": "Llicència i classificació",
   "universe.createdAt": "Creat: {date}",
   "universe.authors.none": "No hi ha informació d'autors disponible.",
   "universe.blog.title": "{universe} - Notícies i novetats",

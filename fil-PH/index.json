@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "Gumawa ng bagong fan fiction",
   "universe.fanFiction.notAllowed": "Ang Universe na ito ay hindi nagpapahintulot ng pagpapakita ng fan fiction.",
   "universe.storiesCount": "Kabuuang bilang ng mga kwento sa uniberso",
+  "universe.licenseAndRating": "Lisensya at pangkat",
   "universe.createdAt": "Ginawa: {date}",
   "universe.authors.none": "Walang available na impormasyon tungkol sa mga may-akda.",
   "universe.blog.title": "{universe} - Balita at Update",

@@ -28,6 +28,7 @@
   "universe.fanFiction.create": "បង្កើតរឿងក្បកថ្មី",
   "universe.fanFiction.notAllowed": "រដ្ឋនេះមិនអនុញ្ញាតឱ្យបង្ហាញរឿងកូរ៉េអ្នកសិក្សាអ្នកអភិបាលទេ។",
   "universe.storiesCount": "ចំនួនរឿងសរុបនៅក្នុងសកលលោក",
+  "universe.licenseAndRating": "License & Rating",
   "universe.createdAt": "បានបង្កើត៖ {date}",
   "universe.authors.none": "មិនមានព័ត៌មានអ្នកនិពន្ធទេ។",
   "universe.blog.title": "{universe} - ព័ត៌មាន និងបច្ចុប្បន្នភាព",

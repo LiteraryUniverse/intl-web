@@ -28,6 +28,7 @@
   "universe.fanFiction.create": "Cruthaigh scéal nua de léiriú na bhfanna",
   "universe.fanFiction.notAllowed": "Ní cheadaíonn an Domhan seo taispeáint ficsean lucht leanúna.",
   "universe.storiesCount": "Líon iomlán na scéalta sa chruinne",
+  "universe.licenseAndRating": "License & Rating",
   "universe.createdAt": "Cruthaithe: {date}",
   "universe.authors.none": "Níl aon fhaisnéis faoi údair ar fáil.",
   "universe.blog.title": "{universe} - Nuacht agus Nuashonruithe",

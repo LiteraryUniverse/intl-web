@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "Utwórz nową fanfiction",
   "universe.fanFiction.notAllowed": "Ten Wszechświat nie pozwala na wyświetlanie fan fiction.",
   "universe.storiesCount": "Całkowita liczba historii we wszechświecie",
+  "universe.licenseAndRating": "Licencja i klasyfikacja",
   "universe.createdAt": "Utworzono: {date}",
   "universe.authors.none": "Brak dostępnych informacji o autorach.",
   "universe.blog.title": "{universe} – Aktualności i nowości",

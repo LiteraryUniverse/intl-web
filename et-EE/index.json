@@ -7513,6 +7513,7 @@
   "universe.fanFiction.create": "Loo uus fännifiktsioon",
   "universe.fanFiction.notAllowed": "See Universum ei võimalda fännifiktsiooni näitamist.",
   "universe.storiesCount": "Lugude koguarv universumis",
+  "universe.licenseAndRating": "Litsents ja hinnang",
   "universe.createdAt": "Loodud: {date}",
   "universe.authors.none": "Andmed autorite kohta puuduvad.",
   "universe.blog.title": "{universe} – uudised ja värskendused",
