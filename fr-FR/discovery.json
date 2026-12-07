@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Ajouter un livre audio",
   "discover.empty.comic.text": "Téléversez vos planches et les lecteurs trouveront votre bande dessinée ici.",
   "discover.empty.comic.cta": "Téléverser une bande dessinée",
-  "discover.empty.allLanguages": "Afficher les titres dans toutes les langues"
+  "discover.empty.allLanguages": "Afficher les titres dans toutes les langues",
+  "discovery.readingYear.title": "Votre année de lecture jusqu'ici",
+  "discovery.readingYear.link": "Votre niveau de lecteur",
+  "discovery.readingYear.chapters": "Chapitres lus",
+  "discovery.readingYear.stories": "Histoires lues",
+  "discovery.readingYear.days": "Jours de lecture",
+  "discovery.readingYear.streak": "Série actuelle en semaines"
 }

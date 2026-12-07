@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "Panulis nggunakake pandandan sampeyan: {change}. Pamaca bakal ndeleng nalika bab diterbitake maneh.",
   "notification.typoFix.rejected.subject": "Pandandan sampeyan ora digunakake ing “{title}”",
   "notification.typoFix.rejected.body": "Panulis wis maca pandandan sampeyan lan njaga teks kaya asline: {change}",
-  "notifications.workflow.typoFix": "Usulan pandandan salah ketik"
+  "notifications.workflow.typoFix": "Usulan pandandan salah ketik",
+  "notification.readerLevelUp.subject": "Sampeyan wis tekan tingkat pamaca {level, number}",
+  "notification.readerLevelUp.body": "Anggone sampeyan maca ngunggahake sampeyan sak tingkat. Delengen apa sing dijaluk tingkat sabanjure.",
+  "notification.readerLevelUp.action": "Deleng tingkat pamaca sampeyan",
+  "notifications.workflow.theWayReaderLevelUp": "Tingkat pamaca"
 }

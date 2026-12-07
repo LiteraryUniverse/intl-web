@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Tambahang buku audio",
   "discover.empty.comic.text": "Unggahang kaca-kaca ragané tur pamaca pacang manggihin komik ragané iriki.",
   "discover.empty.comic.cta": "Unggahang komik",
-  "discover.empty.allLanguages": "Edengang murda ring sami basa"
+  "discover.empty.allLanguages": "Edengang murda ring sami basa",
+  "discovery.readingYear.title": "Warsa ngwacen ragané ngantos mangkin",
+  "discovery.readingYear.link": "Tingkat pangwacen ragané",
+  "discovery.readingYear.chapters": "Bab sané sampun kawacen",
+  "discovery.readingYear.stories": "Satua sané sampun kawacen",
+  "discovery.readingYear.days": "Rahina ngwacen",
+  "discovery.readingYear.streak": "Minggu maturut-turut sané mangkin"
 }

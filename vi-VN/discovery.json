@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Thêm sách nói",
   "discover.empty.comic.text": "Tải các trang của bạn lên và độc giả sẽ tìm thấy truyện tranh của bạn ở đây.",
   "discover.empty.comic.cta": "Tải truyện tranh lên",
-  "discover.empty.allLanguages": "Hiển thị tác phẩm bằng mọi ngôn ngữ"
+  "discover.empty.allLanguages": "Hiển thị tác phẩm bằng mọi ngôn ngữ",
+  "discovery.readingYear.title": "Năm đọc sách của bạn tính đến nay",
+  "discovery.readingYear.link": "Cấp độ độc giả của bạn",
+  "discovery.readingYear.chapters": "Số chương đã đọc",
+  "discovery.readingYear.stories": "Số câu chuyện đã đọc",
+  "discovery.readingYear.days": "Số ngày có đọc",
+  "discovery.readingYear.streak": "Chuỗi hiện tại tính theo tuần"
 }

@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Aldonu aŭdlibron",
   "discover.empty.comic.text": "Alŝutu viajn paĝojn, kaj legantoj trovos vian komikson ĉi tie.",
   "discover.empty.comic.cta": "Alŝutu komikson",
-  "discover.empty.allLanguages": "Montri titolojn en ĉiuj lingvoj"
+  "discover.empty.allLanguages": "Montri titolojn en ĉiuj lingvoj",
+  "discovery.readingYear.title": "Via lega jaro ĝis nun",
+  "discovery.readingYear.link": "Via leganta nivelo",
+  "discovery.readingYear.chapters": "Legitaj ĉapitroj",
+  "discovery.readingYear.stories": "Legitaj rakontoj",
+  "discovery.readingYear.days": "Tagoj kun legado",
+  "discovery.readingYear.streak": "Nuna serio en semajnoj"
 }

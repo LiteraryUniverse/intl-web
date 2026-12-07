@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Añadir un audiolibro",
   "discover.empty.comic.text": "Sube tus páginas y los lectores encontrarán aquí tu cómic.",
   "discover.empty.comic.cta": "Subir un cómic",
-  "discover.empty.allLanguages": "Mostrar títulos en todos los idiomas"
+  "discover.empty.allLanguages": "Mostrar títulos en todos los idiomas",
+  "discovery.readingYear.title": "Tu año de lectura hasta ahora",
+  "discovery.readingYear.link": "Tu nivel de lector",
+  "discovery.readingYear.chapters": "Capítulos leídos",
+  "discovery.readingYear.stories": "Historias leídas",
+  "discovery.readingYear.days": "Días con lectura",
+  "discovery.readingYear.streak": "Racha actual en semanas"
 }

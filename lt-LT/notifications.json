@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "Autorius panaudojo jūsų taisymą: {change}. Skaitytojai jį pamatys, kai skyrius bus paskelbtas iš naujo.",
   "notification.typoFix.rejected.subject": "Jūsų taisymas nepanaudotas istorijoje „{title}“",
   "notification.typoFix.rejected.body": "Autorius perskaitė jūsų taisymą ir paliko tekstą nepakeistą: {change}",
-  "notifications.workflow.typoFix": "Pasiūlyti rašybos klaidų taisymai"
+  "notifications.workflow.typoFix": "Pasiūlyti rašybos klaidų taisymai",
+  "notification.readerLevelUp.subject": "Pasiekėte {level, number} skaitytojo lygį",
+  "notification.readerLevelUp.body": "Skaitydami pakilote lygiu aukščiau. Pažiūrėkite, ko reikia kitam lygiui.",
+  "notification.readerLevelUp.action": "Peržiūrėkite savo skaitytojo lygį",
+  "notifications.workflow.theWayReaderLevelUp": "Skaitytojo lygis"
 }

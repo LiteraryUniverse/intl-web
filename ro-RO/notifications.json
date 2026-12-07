@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "Autorul a folosit corectura ta: {change}. Cititorii o văd după ce capitolul este publicat din nou.",
   "notification.typoFix.rejected.subject": "Corectura ta nu a fost folosită în „{title}”",
   "notification.typoFix.rejected.body": "Autorul ți-a citit corectura și a păstrat textul neschimbat: {change}",
-  "notifications.workflow.typoFix": "Corecturi sugerate pentru greșeli"
+  "notifications.workflow.typoFix": "Corecturi sugerate pentru greșeli",
+  "notification.readerLevelUp.subject": "Ai ajuns la nivelul de cititor {level, number}",
+  "notification.readerLevelUp.body": "Lectura te-a urcat un nivel. Vezi ce cere următorul.",
+  "notification.readerLevelUp.action": "Vezi nivelul tău de cititor",
+  "notifications.workflow.theWayReaderLevelUp": "Nivel de cititor"
 }

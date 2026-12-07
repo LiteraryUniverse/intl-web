@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "A szerző felhasználta a javításodat: {change}. Az olvasók akkor látják, amikor a fejezetet újra közzéteszik.",
   "notification.typoFix.rejected.subject": "A javításodat nem használták fel ebben: „{title}”",
   "notification.typoFix.rejected.body": "A szerző elolvasta a javításodat, és meghagyta a szöveget úgy, ahogy volt: {change}",
-  "notifications.workflow.typoFix": "Javasolt elírásjavítások"
+  "notifications.workflow.typoFix": "Javasolt elírásjavítások",
+  "notification.readerLevelUp.subject": "Új olvasói szintet értél el: {level, number}",
+  "notification.readerLevelUp.body": "Az olvasással egy szinttel feljebb léptél. Nézd meg, mit kér a következő.",
+  "notification.readerLevelUp.action": "Olvasói szinted megtekintése",
+  "notifications.workflow.theWayReaderLevelUp": "Olvasói szint"
 }

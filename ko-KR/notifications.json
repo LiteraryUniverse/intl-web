@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "작가가 내 수정을 반영했습니다: {change}. 챕터가 다시 게시되면 독자에게 보입니다.",
   "notification.typoFix.rejected.subject": "“{title}”에 내 수정이 반영되지 않았습니다",
   "notification.typoFix.rejected.body": "작가가 내 수정을 읽어 보고 본문을 그대로 두었습니다: {change}",
-  "notifications.workflow.typoFix": "제안된 오타 수정"
+  "notifications.workflow.typoFix": "제안된 오타 수정",
+  "notification.readerLevelUp.subject": "독자 레벨 {level, number}에 도달했습니다",
+  "notification.readerLevelUp.body": "꾸준히 읽은 덕분에 레벨이 올랐습니다. 다음 레벨에 필요한 것을 확인해 보세요.",
+  "notification.readerLevelUp.action": "내 독자 레벨 보기",
+  "notifications.workflow.theWayReaderLevelUp": "독자 레벨"
 }

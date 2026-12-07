@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Pridėti audioknygą",
   "discover.empty.comic.text": "Įkelkite savo puslapius, ir skaitytojai ras jūsų komiksą čia.",
   "discover.empty.comic.cta": "Įkelti komiksą",
-  "discover.empty.allLanguages": "Rodyti kūrinius visomis kalbomis"
+  "discover.empty.allLanguages": "Rodyti kūrinius visomis kalbomis",
+  "discovery.readingYear.title": "Jūsų skaitymo metai iki šiol",
+  "discovery.readingYear.link": "Jūsų skaitytojo lygis",
+  "discovery.readingYear.chapters": "Perskaityta skyrių",
+  "discovery.readingYear.stories": "Skaityta istorijų",
+  "discovery.readingYear.days": "Dienų, kai skaitėte",
+  "discovery.readingYear.streak": "Dabartinė serija savaitėmis"
 }

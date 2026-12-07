@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "ഒരു ഓഡിയോബുക്ക് ചേർക്കുക",
   "discover.empty.comic.text": "നിങ്ങളുടെ പേജുകൾ അപ്‌ലോഡ് ചെയ്യുക, വായനക്കാർ നിങ്ങളുടെ കോമിക് ഇവിടെ കണ്ടെത്തും.",
   "discover.empty.comic.cta": "ഒരു കോമിക് അപ്‌ലോഡ് ചെയ്യുക",
-  "discover.empty.allLanguages": "എല്ലാ ഭാഷകളിലെയും തലക്കെട്ടുകൾ കാണിക്കുക"
+  "discover.empty.allLanguages": "എല്ലാ ഭാഷകളിലെയും തലക്കെട്ടുകൾ കാണിക്കുക",
+  "discovery.readingYear.title": "ഈ വർഷം ഇതുവരെയുള്ള നിങ്ങളുടെ വായന",
+  "discovery.readingYear.link": "നിങ്ങളുടെ വായനാ ലെവൽ",
+  "discovery.readingYear.chapters": "വായിച്ച അദ്ധ്യായങ്ങൾ",
+  "discovery.readingYear.stories": "വായിച്ച കഥകൾ",
+  "discovery.readingYear.days": "വായിച്ച ദിവസങ്ങൾ",
+  "discovery.readingYear.streak": "ആഴ്ചകളിൽ നിലവിലെ പരമ്പര"
 }

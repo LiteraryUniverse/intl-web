@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Hörbuch hinzufügen",
   "discover.empty.comic.text": "Laden Sie Ihre Seiten hoch, und Leser finden Ihren Comic hier.",
   "discover.empty.comic.cta": "Comic hochladen",
-  "discover.empty.allLanguages": "Titel in allen Sprachen anzeigen"
+  "discover.empty.allLanguages": "Titel in allen Sprachen anzeigen",
+  "discovery.readingYear.title": "Ihr bisheriges Lesejahr",
+  "discovery.readingYear.link": "Ihr Leser-Level",
+  "discovery.readingYear.chapters": "Gelesene Kapitel",
+  "discovery.readingYear.stories": "Gelesene Geschichten",
+  "discovery.readingYear.days": "Lesetage",
+  "discovery.readingYear.streak": "Aktuelle Serie in Wochen"
 }

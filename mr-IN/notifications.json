@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "लेखकाने तुमची दुरुस्ती वापरली: {change}. प्रकरण पुन्हा प्रकाशित झाल्यावर वाचकांना ते दिसेल.",
   "notification.typoFix.rejected.subject": "“{title}” मध्ये तुमची दुरुस्ती वापरली गेली नाही",
   "notification.typoFix.rejected.body": "लेखकाने तुमची दुरुस्ती वाचली आणि मजकूर होता तसाच ठेवला: {change}",
-  "notifications.workflow.typoFix": "सुचवलेल्या टायपो दुरुस्त्या"
+  "notifications.workflow.typoFix": "सुचवलेल्या टायपो दुरुस्त्या",
+  "notification.readerLevelUp.subject": "तुम्ही वाचक स्तर {level, number} गाठला",
+  "notification.readerLevelUp.body": "तुमच्या वाचनाने तुम्हाला एक स्तर वर नेले. पुढच्या स्तरासाठी काय लागते ते पाहा.",
+  "notification.readerLevelUp.action": "तुमचा वाचक स्तर पाहा",
+  "notifications.workflow.theWayReaderLevelUp": "वाचक स्तर"
 }

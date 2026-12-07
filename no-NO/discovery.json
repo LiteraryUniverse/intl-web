@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Legg til en lydbok",
   "discover.empty.comic.text": "Last opp sidene dine, så finner leserne tegneserien din her.",
   "discover.empty.comic.cta": "Last opp en tegneserie",
-  "discover.empty.allLanguages": "Vis titler på alle språk"
+  "discover.empty.allLanguages": "Vis titler på alle språk",
+  "discovery.readingYear.title": "Leseåret ditt så langt",
+  "discovery.readingYear.link": "Ditt lesernivå",
+  "discovery.readingYear.chapters": "Leste kapitler",
+  "discovery.readingYear.stories": "Leste historier",
+  "discovery.readingYear.days": "Dager med lesing",
+  "discovery.readingYear.streak": "Nåværende rekke i uker"
 }

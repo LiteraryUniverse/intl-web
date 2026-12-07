@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "Autor skorzystał z Twojej poprawki: {change}. Czytelnicy zobaczą ją po ponownym opublikowaniu rozdziału.",
   "notification.typoFix.rejected.subject": "Twoja poprawka nie została użyta w „{title}”",
   "notification.typoFix.rejected.body": "Autor przeczytał Twoją poprawkę i zostawił tekst bez zmian: {change}",
-  "notifications.workflow.typoFix": "Proponowane poprawki literówek"
+  "notifications.workflow.typoFix": "Proponowane poprawki literówek",
+  "notification.readerLevelUp.subject": "Masz nowy poziom czytelnika: {level, number}",
+  "notification.readerLevelUp.body": "Dzięki czytaniu masz wyższy poziom. Zobacz, czego wymaga następny.",
+  "notification.readerLevelUp.action": "Zobacz swój poziom czytelnika",
+  "notifications.workflow.theWayReaderLevelUp": "Poziom czytelnika"
 }

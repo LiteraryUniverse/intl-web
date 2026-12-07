@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Tambahkan buku audio",
   "discover.empty.comic.text": "Unggah halaman Anda dan pembaca akan menemukan komik Anda di sini.",
   "discover.empty.comic.cta": "Unggah komik",
-  "discover.empty.allLanguages": "Tampilkan judul dalam semua bahasa"
+  "discover.empty.allLanguages": "Tampilkan judul dalam semua bahasa",
+  "discovery.readingYear.title": "Tahun membaca Anda sejauh ini",
+  "discovery.readingYear.link": "Level Pembaca Anda",
+  "discovery.readingYear.chapters": "Bab dibaca",
+  "discovery.readingYear.stories": "Cerita dibaca",
+  "discovery.readingYear.days": "Hari membaca",
+  "discovery.readingYear.streak": "Beruntun saat ini dalam minggu"
 }

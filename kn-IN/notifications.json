@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "ಲೇಖಕರು ನಿಮ್ಮ ತಿದ್ದುಪಡಿಯನ್ನು ಬಳಸಿದ್ದಾರೆ: {change}. ಅಧ್ಯಾಯ ಮತ್ತೆ ಪ್ರಕಟವಾದಾಗ ಓದುಗರು ಅದನ್ನು ನೋಡುತ್ತಾರೆ.",
   "notification.typoFix.rejected.subject": "\"{title}\" ನಲ್ಲಿ ನಿಮ್ಮ ತಿದ್ದುಪಡಿಯನ್ನು ಬಳಸಲಾಗಿಲ್ಲ",
   "notification.typoFix.rejected.body": "ಲೇಖಕರು ನಿಮ್ಮ ತಿದ್ದುಪಡಿಯನ್ನು ಓದಿ ಪಠ್ಯವನ್ನು ಹಾಗೆಯೇ ಉಳಿಸಿದ್ದಾರೆ: {change}",
-  "notifications.workflow.typoFix": "ಸೂಚಿಸಿದ ಮುದ್ರಣದೋಷ ತಿದ್ದುಪಡಿಗಳು"
+  "notifications.workflow.typoFix": "ಸೂಚಿಸಿದ ಮುದ್ರಣದೋಷ ತಿದ್ದುಪಡಿಗಳು",
+  "notification.readerLevelUp.subject": "ನೀವು ಓದುಗ ಹಂತ {level, number} ತಲುಪಿದ್ದೀರಿ",
+  "notification.readerLevelUp.body": "ನಿಮ್ಮ ಓದು ನಿಮ್ಮನ್ನು ಒಂದು ಹಂತ ಮೇಲಕ್ಕೆ ಏರಿಸಿದೆ. ಮುಂದಿನ ಹಂತಕ್ಕೆ ಏನು ಬೇಕು ಎಂದು ನೋಡಿ.",
+  "notification.readerLevelUp.action": "ನಿಮ್ಮ ಓದುಗ ಹಂತವನ್ನು ನೋಡಿ",
+  "notifications.workflow.theWayReaderLevelUp": "ಓದುಗ ಹಂತ"
 }

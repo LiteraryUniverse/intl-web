@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Adaugă o carte audio",
   "discover.empty.comic.text": "Încarcă-ți paginile, iar cititorii îți vor găsi banda desenată aici.",
   "discover.empty.comic.cta": "Încarcă o bandă desenată",
-  "discover.empty.allLanguages": "Afișează titlurile în toate limbile"
+  "discover.empty.allLanguages": "Afișează titlurile în toate limbile",
+  "discovery.readingYear.title": "Anul tău de lectură până acum",
+  "discovery.readingYear.link": "Nivelul tău de cititor",
+  "discovery.readingYear.chapters": "Capitole citite",
+  "discovery.readingYear.stories": "Povești citite",
+  "discovery.readingYear.days": "Zile cu lectură",
+  "discovery.readingYear.streak": "Seria actuală, în săptămâni"
 }

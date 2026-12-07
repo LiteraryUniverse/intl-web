@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Додати аудіокнигу",
   "discover.empty.comic.text": "Завантажте свої сторінки, і читачі знайдуть ваш комікс тут.",
   "discover.empty.comic.cta": "Завантажити комікс",
-  "discover.empty.allLanguages": "Показати твори всіма мовами"
+  "discover.empty.allLanguages": "Показати твори всіма мовами",
+  "discovery.readingYear.title": "Ваш рік читання на сьогодні",
+  "discovery.readingYear.link": "Ваш рівень читача",
+  "discovery.readingYear.chapters": "Прочитано розділів",
+  "discovery.readingYear.stories": "Прочитано історій",
+  "discovery.readingYear.days": "Днів із читанням",
+  "discovery.readingYear.streak": "Поточна серія в тижнях"
 }

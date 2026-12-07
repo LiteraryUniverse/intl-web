@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "作者採用了你的修正：{change}。章節重新發布後，讀者就會看到。",
   "notification.typoFix.rejected.subject": "你的修正未被「{title}」採用",
   "notification.typoFix.rejected.body": "作者讀過你的修正，並維持原文不變：{change}",
-  "notifications.workflow.typoFix": "錯字修正建議"
+  "notifications.workflow.typoFix": "錯字修正建議",
+  "notification.readerLevelUp.subject": "您已達到讀者等級 {level, number}",
+  "notification.readerLevelUp.body": "您的閱讀讓您升了一級。看看下一級需要什麼。",
+  "notification.readerLevelUp.action": "查看您的讀者等級",
+  "notifications.workflow.theWayReaderLevelUp": "讀者等級"
 }

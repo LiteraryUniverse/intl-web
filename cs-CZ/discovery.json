@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Přidat audioknihu",
   "discover.empty.comic.text": "Nahrajte své stránky a čtenáři najdou váš komiks tady.",
   "discover.empty.comic.cta": "Nahrát komiks",
-  "discover.empty.allLanguages": "Zobrazit tituly ve všech jazycích"
+  "discover.empty.allLanguages": "Zobrazit tituly ve všech jazycích",
+  "discovery.readingYear.title": "Váš dosavadní čtenářský rok",
+  "discovery.readingYear.link": "Vaše čtenářská úroveň",
+  "discovery.readingYear.chapters": "Přečtené kapitoly",
+  "discovery.readingYear.stories": "Přečtené příběhy",
+  "discovery.readingYear.days": "Dny se čtením",
+  "discovery.readingYear.streak": "Aktuální série v týdnech"
 }

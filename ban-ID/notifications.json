@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "Pangawi nganggén pamecikan ragané: {change}. Pamaca nyingaknyané rikala bab punika kawedarang malih.",
   "notification.typoFix.rejected.subject": "Pamecikan ragané nénten kaanggén ring “{title}”",
   "notification.typoFix.rejected.body": "Pangawi sampun maca pamecikan ragané tur netepang téks sakadi sadurungnyané: {change}",
-  "notifications.workflow.typoFix": "Usulan pamecikan salah ketik"
+  "notifications.workflow.typoFix": "Usulan pamecikan salah ketik",
+  "notification.readerLevelUp.subject": "Ragané sampun polih tingkat pangwacen {level, number}",
+  "notification.readerLevelUp.body": "Sangkaning ngwacen, ragané munggah atingkat. Cingak napi sané kaperluang ring tingkat salanturnyané.",
+  "notification.readerLevelUp.action": "Cingak tingkat pangwacen ragané",
+  "notifications.workflow.theWayReaderLevelUp": "Tingkat pangwacen"
 }

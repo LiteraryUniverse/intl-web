@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Afegeix un audiollibre",
   "discover.empty.comic.text": "Puja les teves pàgines i els lectors trobaran el teu còmic aquí.",
   "discover.empty.comic.cta": "Puja un còmic",
-  "discover.empty.allLanguages": "Mostra títols en tots els idiomes"
+  "discover.empty.allLanguages": "Mostra títols en tots els idiomes",
+  "discovery.readingYear.title": "El teu any de lectura fins ara",
+  "discovery.readingYear.link": "El teu nivell de lector",
+  "discovery.readingYear.chapters": "Capítols llegits",
+  "discovery.readingYear.stories": "Històries llegides",
+  "discovery.readingYear.days": "Dies amb lectura",
+  "discovery.readingYear.streak": "Ratxa actual en setmanes"
 }

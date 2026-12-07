@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "Автор скористався вашим виправленням: {change}. Читачі побачать його після повторної публікації розділу.",
   "notification.typoFix.rejected.subject": "Ваше виправлення не використано в «{title}»",
   "notification.typoFix.rejected.body": "Автор прочитав ваше виправлення й залишив текст як був: {change}",
-  "notifications.workflow.typoFix": "Запропоновані виправлення помилок"
+  "notifications.workflow.typoFix": "Запропоновані виправлення помилок",
+  "notification.readerLevelUp.subject": "Ви досягли рівня читача {level, number}",
+  "notification.readerLevelUp.body": "Завдяки читанню ваш рівень зріс. Подивіться, що потрібно для наступного.",
+  "notification.readerLevelUp.action": "Переглянути рівень читача",
+  "notifications.workflow.theWayReaderLevelUp": "Рівень читача"
 }

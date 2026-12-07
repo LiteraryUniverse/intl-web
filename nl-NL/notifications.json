@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "De auteur heeft je verbetering overgenomen: {change}. Lezers zien het zodra het hoofdstuk opnieuw wordt gepubliceerd.",
   "notification.typoFix.rejected.subject": "Je verbetering is niet overgenomen in “{title}”",
   "notification.typoFix.rejected.body": "De auteur heeft je verbetering gelezen en de tekst gelaten zoals die was: {change}",
-  "notifications.workflow.typoFix": "Voorgestelde verbeteringen van typfouten"
+  "notifications.workflow.typoFix": "Voorgestelde verbeteringen van typfouten",
+  "notification.readerLevelUp.subject": "Je hebt lezersniveau {level, number} bereikt",
+  "notification.readerLevelUp.body": "Door te lezen ben je een niveau gestegen. Bekijk wat je voor het volgende nodig hebt.",
+  "notification.readerLevelUp.action": "Bekijk je lezersniveau",
+  "notifications.workflow.theWayReaderLevelUp": "Lezersniveau"
 }

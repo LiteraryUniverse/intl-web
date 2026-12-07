@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Tilføj en lydbog",
   "discover.empty.comic.text": "Upload dine sider, så finder læserne din tegneserie her.",
   "discover.empty.comic.cta": "Upload en tegneserie",
-  "discover.empty.allLanguages": "Vis titler på alle sprog"
+  "discover.empty.allLanguages": "Vis titler på alle sprog",
+  "discovery.readingYear.title": "Din læsning i år indtil nu",
+  "discovery.readingYear.link": "Dit læserniveau",
+  "discovery.readingYear.chapters": "Læste kapitler",
+  "discovery.readingYear.stories": "Læste historier",
+  "discovery.readingYear.days": "Dage med læsning",
+  "discovery.readingYear.streak": "Nuværende stime i uger"
 }

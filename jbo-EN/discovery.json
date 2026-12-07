@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "ko jmina lo tirna cukta",
   "discover.empty.comic.text": ".i ko kibdu'a lo do papri .i lo tcidu ba facki lo do pixra lisri ti",
   "discover.empty.comic.cta": "ko kibdu'a lo pixra lisri",
-  "discover.empty.allLanguages": "ko jarco lo se finti bu'u ro bangu"
+  "discover.empty.allLanguages": "ko jarco lo se finti bu'u ro bangu",
+  "discovery.readingYear.title": "le nu do tcidu ca le cabna nanca ji'e lo cabdei",
+  "discovery.readingYear.link": "le do tcidu senta",
+  "discovery.readingYear.chapters": "se tcidu pagbu",
+  "discovery.readingYear.stories": "se tcidu lisri",
+  "discovery.readingYear.days": "tcidu djedi",
+  "discovery.readingYear.streak": "cabna clani porsi be lo tcidu jeftu"
 }

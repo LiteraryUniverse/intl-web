@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Προσθέστε ένα ηχητικό βιβλίο",
   "discover.empty.comic.text": "Ανεβάστε τις σελίδες σας και οι αναγνώστες θα βρουν το κόμικ σας εδώ.",
   "discover.empty.comic.cta": "Ανεβάστε ένα κόμικ",
-  "discover.empty.allLanguages": "Εμφάνιση τίτλων σε όλες τις γλώσσες"
+  "discover.empty.allLanguages": "Εμφάνιση τίτλων σε όλες τις γλώσσες",
+  "discovery.readingYear.title": "Η αναγνωστική σας χρονιά μέχρι τώρα",
+  "discovery.readingYear.link": "Το επίπεδο αναγνώστη σας",
+  "discovery.readingYear.chapters": "Κεφάλαια που διαβάσατε",
+  "discovery.readingYear.stories": "Ιστορίες που διαβάσατε",
+  "discovery.readingYear.days": "Ημέρες με ανάγνωση",
+  "discovery.readingYear.streak": "Τρέχον σερί σε εβδομάδες"
 }

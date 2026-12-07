@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "Автор воспользовался вашим исправлением: {change}. Читатели увидят его после повторной публикации главы.",
   "notification.typoFix.rejected.subject": "Ваше исправление не использовано в «{title}»",
   "notification.typoFix.rejected.body": "Автор прочитал ваше исправление и оставил текст как был: {change}",
-  "notifications.workflow.typoFix": "Предложенные исправления опечаток"
+  "notifications.workflow.typoFix": "Предложенные исправления опечаток",
+  "notification.readerLevelUp.subject": "Вы достигли уровня читателя {level, number}",
+  "notification.readerLevelUp.body": "Благодаря чтению уровень вырос. Посмотрите, что нужно для следующего.",
+  "notification.readerLevelUp.action": "Посмотреть уровень читателя",
+  "notifications.workflow.theWayReaderLevelUp": "Уровень читателя"
 }

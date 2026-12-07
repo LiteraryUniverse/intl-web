@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "Die Autorin oder der Autor hat deine Korrektur übernommen: {change}. Leserinnen und Leser sehen sie, sobald das Kapitel erneut veröffentlicht wird.",
   "notification.typoFix.rejected.subject": "Deine Korrektur wurde in „{title}“ nicht übernommen",
   "notification.typoFix.rejected.body": "Die Autorin oder der Autor hat deine Korrektur gelesen und den Text unverändert gelassen: {change}",
-  "notifications.workflow.typoFix": "Vorgeschlagene Tippfehler-Korrekturen"
+  "notifications.workflow.typoFix": "Vorgeschlagene Tippfehler-Korrekturen",
+  "notification.readerLevelUp.subject": "Sie haben Leser-Level {level, number} erreicht",
+  "notification.readerLevelUp.body": "Ihr Lesen hat Sie ein Level weitergebracht. Sehen Sie nach, was das nächste verlangt.",
+  "notification.readerLevelUp.action": "Ihr Leser-Level ansehen",
+  "notifications.workflow.theWayReaderLevelUp": "Leser-Level"
 }

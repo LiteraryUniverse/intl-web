@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "Ο συγγραφέας χρησιμοποίησε τη διόρθωσή σου: {change}. Οι αναγνώστες θα τη δουν όταν το κεφάλαιο δημοσιευτεί ξανά.",
   "notification.typoFix.rejected.subject": "Η διόρθωσή σου δεν χρησιμοποιήθηκε στο «{title}»",
   "notification.typoFix.rejected.body": "Ο συγγραφέας διάβασε τη διόρθωσή σου και άφησε το κείμενο όπως ήταν: {change}",
-  "notifications.workflow.typoFix": "Προτεινόμενες διορθώσεις τυπογραφικών"
+  "notifications.workflow.typoFix": "Προτεινόμενες διορθώσεις τυπογραφικών",
+  "notification.readerLevelUp.subject": "Φτάσατε στο επίπεδο αναγνώστη {level, number}",
+  "notification.readerLevelUp.body": "Το διάβασμά σας σάς ανέβασε ένα επίπεδο. Δείτε τι ζητά το επόμενο.",
+  "notification.readerLevelUp.action": "Δείτε το επίπεδο αναγνώστη σας",
+  "notifications.workflow.theWayReaderLevelUp": "Επίπεδο αναγνώστη"
 }

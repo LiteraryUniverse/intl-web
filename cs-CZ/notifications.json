@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "Autor využil vaši opravu: {change}. Čtenáři ji uvidí, až bude kapitola znovu zveřejněna.",
   "notification.typoFix.rejected.subject": "Vaše oprava nebyla použita v díle „{title}“",
   "notification.typoFix.rejected.body": "Autor si vaši opravu přečetl a nechal text beze změny: {change}",
-  "notifications.workflow.typoFix": "Navržené opravy překlepů"
+  "notifications.workflow.typoFix": "Navržené opravy překlepů",
+  "notification.readerLevelUp.subject": "Dosáhli jste čtenářské úrovně {level, number}",
+  "notification.readerLevelUp.body": "Čtením jste postoupili o úroveň výš. Podívejte se, co vyžaduje ta další.",
+  "notification.readerLevelUp.action": "Zobrazit čtenářskou úroveň",
+  "notifications.workflow.theWayReaderLevelUp": "Čtenářská úroveň"
 }

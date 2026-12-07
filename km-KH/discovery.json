@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "បន្ថែមសៀវភៅសំឡេង",
   "discover.empty.comic.text": "ផ្ទុកឡើងទំព័ររបស់អ្នក ហើយអ្នកអាននឹងរកឃើញរឿងកំប្លែងរបស់អ្នកនៅទីនេះ។",
   "discover.empty.comic.cta": "ផ្ទុកឡើងរឿងកំប្លែង",
-  "discover.empty.allLanguages": "បង្ហាញចំណងជើងជាគ្រប់ភាសា"
+  "discover.empty.allLanguages": "បង្ហាញចំណងជើងជាគ្រប់ភាសា",
+  "discovery.readingYear.title": "ឆ្នាំនៃការអានរបស់អ្នកមកដល់ពេលនេះ",
+  "discovery.readingYear.link": "កម្រិតអ្នកអានរបស់អ្នក",
+  "discovery.readingYear.chapters": "ជំពូកដែលបានអាន",
+  "discovery.readingYear.stories": "រឿងដែលបានអាន",
+  "discovery.readingYear.days": "ថ្ងៃដែលបានអាន",
+  "discovery.readingYear.streak": "ស៊េរីបច្ចុប្បន្នគិតជាសប្ដាហ៍"
 }

@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Add an audiobook",
   "discover.empty.comic.text": "Upload your pages and readers will find your comic here.",
   "discover.empty.comic.cta": "Upload a comic",
-  "discover.empty.allLanguages": "Show titles in every language"
+  "discover.empty.allLanguages": "Show titles in every language",
+  "discovery.readingYear.title": "Your reading year so far",
+  "discovery.readingYear.link": "Your reader level",
+  "discovery.readingYear.chapters": "Chapters read",
+  "discovery.readingYear.stories": "Stories read",
+  "discovery.readingYear.days": "Days with reading",
+  "discovery.readingYear.streak": "Current streak in weeks"
 }

@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "སྒྲ་དེབ་ཅིག་སྣོན།",
   "discover.empty.comic.text": "ཁྱེད་ཀྱི་ཤོག་ངོས་ཡར་འཇུག་བྱས་ན་ཀློག་མཁན་གྱིས་ཁྱེད་ཀྱི་རི་མོའི་སྒྲུང་འདིར་རྙེད།",
   "discover.empty.comic.cta": "རི་མོའི་སྒྲུང་ཞིག་ཡར་འཇུག",
-  "discover.empty.allLanguages": "སྐད་ཡིག་ཚང་མའི་ཁ་བྱང་སྟོན།"
+  "discover.empty.allLanguages": "སྐད་ཡིག་ཚང་མའི་ཁ་བྱང་སྟོན།",
+  "discovery.readingYear.title": "ད་བར་ཁྱེད་ཀྱི་ལོ་འདིའི་ཀློག་པ།",
+  "discovery.readingYear.link": "ཁྱེད་ཀྱི་ཀློག་མཁན་རིམ་པ།",
+  "discovery.readingYear.chapters": "ཀློག་ཟིན་པའི་ལེའུ",
+  "discovery.readingYear.stories": "ཀློག་ཟིན་པའི་སྒྲུང",
+  "discovery.readingYear.days": "ཀློག་པའི་ཉིན་གྲངས",
+  "discovery.readingYear.streak": "ད་ལྟའི་རྒྱུན་གྱི་གཟའ་འཁོར་གྲངས"
 }

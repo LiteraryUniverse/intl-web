@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "The author used your fix: {change}. Readers see it when the chapter is published again.",
   "notification.typoFix.rejected.subject": "Your fix wasn't used in \"{title}\"",
   "notification.typoFix.rejected.body": "The author read your fix and kept the text as it was: {change}",
-  "notifications.workflow.typoFix": "Suggested typo fixes"
+  "notifications.workflow.typoFix": "Suggested typo fixes",
+  "notification.readerLevelUp.subject": "You reached reader level {level, number}",
+  "notification.readerLevelUp.body": "Your reading took you up a level. See what the next one asks for.",
+  "notification.readerLevelUp.action": "See your reader level",
+  "notifications.workflow.theWayReaderLevelUp": "Reader level"
 }

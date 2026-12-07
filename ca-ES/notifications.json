@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "L'autor o l'autora ha fet servir la teva correcció: {change}. Els lectors ho veuran quan el capítol es torni a publicar.",
   "notification.typoFix.rejected.subject": "La teva correcció no s'ha fet servir a «{title}»",
   "notification.typoFix.rejected.body": "L'autor o l'autora ha llegit la teva correcció i ha deixat el text tal com era: {change}",
-  "notifications.workflow.typoFix": "Correccions de faltes suggerides"
+  "notifications.workflow.typoFix": "Correccions de faltes suggerides",
+  "notification.readerLevelUp.subject": "Has arribat al nivell de lector {level, number}",
+  "notification.readerLevelUp.body": "La lectura t'ha fet pujar un nivell. Mira què demana el següent.",
+  "notification.readerLevelUp.action": "Mira el teu nivell de lector",
+  "notifications.workflow.theWayReaderLevelUp": "Nivell de lector"
 }

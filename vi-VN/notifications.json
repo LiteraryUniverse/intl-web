@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "Tác giả đã dùng đề xuất sửa của bạn: {change}. Độc giả sẽ thấy thay đổi khi chương được xuất bản lại.",
   "notification.typoFix.rejected.subject": "Đề xuất sửa của bạn không được dùng trong “{title}”",
   "notification.typoFix.rejected.body": "Tác giả đã đọc đề xuất sửa của bạn và giữ nguyên văn bản: {change}",
-  "notifications.workflow.typoFix": "Đề xuất sửa lỗi chính tả"
+  "notifications.workflow.typoFix": "Đề xuất sửa lỗi chính tả",
+  "notification.readerLevelUp.subject": "Bạn đã đạt cấp độ độc giả {level, number}",
+  "notification.readerLevelUp.body": "Việc đọc đã giúp bạn lên một cấp. Hãy xem cấp tiếp theo yêu cầu gì.",
+  "notification.readerLevelUp.action": "Xem cấp độ độc giả của bạn",
+  "notifications.workflow.theWayReaderLevelUp": "Cấp độ độc giả"
 }

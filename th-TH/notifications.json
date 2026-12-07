@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "ผู้แต่งนำการแก้ไขของคุณไปใช้: {change} ผู้อ่านจะเห็นเมื่อมีการเผยแพร่บทนี้อีกครั้ง",
   "notification.typoFix.rejected.subject": "การแก้ไขของคุณไม่ได้ถูกใช้ใน “{title}”",
   "notification.typoFix.rejected.body": "ผู้แต่งอ่านการแก้ไขของคุณแล้วคงข้อความเดิมไว้: {change}",
-  "notifications.workflow.typoFix": "การแก้คำผิดที่มีผู้เสนอ"
+  "notifications.workflow.typoFix": "การแก้คำผิดที่มีผู้เสนอ",
+  "notification.readerLevelUp.subject": "คุณมาถึงระดับผู้อ่าน {level, number} แล้ว",
+  "notification.readerLevelUp.body": "การอ่านของคุณพาคุณขึ้นมาอีกหนึ่งระดับ ดูว่าระดับถัดไปต้องทำอะไรบ้าง",
+  "notification.readerLevelUp.action": "ดูระดับผู้อ่านของคุณ",
+  "notifications.workflow.theWayReaderLevelUp": "ระดับผู้อ่าน"
 }

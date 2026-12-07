@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "ಆಡಿಯೊಬುಕ್ ಸೇರಿಸಿ",
   "discover.empty.comic.text": "ನಿಮ್ಮ ಪುಟಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ, ಓದುಗರು ನಿಮ್ಮ ಕಾಮಿಕ್ ಅನ್ನು ಇಲ್ಲಿ ಕಾಣುತ್ತಾರೆ.",
   "discover.empty.comic.cta": "ಕಾಮಿಕ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
-  "discover.empty.allLanguages": "ಎಲ್ಲಾ ಭಾಷೆಗಳ ಶೀರ್ಷಿಕೆಗಳನ್ನು ತೋರಿಸಿ"
+  "discover.empty.allLanguages": "ಎಲ್ಲಾ ಭಾಷೆಗಳ ಶೀರ್ಷಿಕೆಗಳನ್ನು ತೋರಿಸಿ",
+  "discovery.readingYear.title": "ಈ ವರ್ಷ ಇಲ್ಲಿಯವರೆಗಿನ ನಿಮ್ಮ ಓದು",
+  "discovery.readingYear.link": "ನಿಮ್ಮ ಓದುಗ ಹಂತ",
+  "discovery.readingYear.chapters": "ಓದಿದ ಅಧ್ಯಾಯಗಳು",
+  "discovery.readingYear.stories": "ಓದಿದ ಕಥೆಗಳು",
+  "discovery.readingYear.days": "ಓದಿದ ದಿನಗಳು",
+  "discovery.readingYear.streak": "ವಾರಗಳಲ್ಲಿ ಪ್ರಸ್ತುತ ಸರಣಿ"
 }

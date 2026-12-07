@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "ऑडिओबुक जोडा",
   "discover.empty.comic.text": "तुमची पाने अपलोड करा, वाचक तुमचे कॉमिक येथे शोधतील.",
   "discover.empty.comic.cta": "कॉमिक अपलोड करा",
-  "discover.empty.allLanguages": "सर्व भाषांमधील शीर्षके दाखवा"
+  "discover.empty.allLanguages": "सर्व भाषांमधील शीर्षके दाखवा",
+  "discovery.readingYear.title": "या वर्षातील तुमचे आतापर्यंतचे वाचन",
+  "discovery.readingYear.link": "तुमचा वाचक स्तर",
+  "discovery.readingYear.chapters": "वाचलेले अध्याय",
+  "discovery.readingYear.stories": "वाचलेल्या कथा",
+  "discovery.readingYear.days": "वाचनाचे दिवस",
+  "discovery.readingYear.streak": "आठवड्यांमधील सध्याची मालिका"
 }

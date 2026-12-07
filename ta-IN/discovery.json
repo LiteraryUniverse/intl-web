@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "ஒலிநூலைச் சேருங்கள்",
   "discover.empty.comic.text": "உங்கள் பக்கங்களைப் பதிவேற்றுங்கள், வாசகர்கள் உங்கள் காமிக்கை இங்கே கண்டுகொள்வார்கள்.",
   "discover.empty.comic.cta": "காமிக்கைப் பதிவேற்றுங்கள்",
-  "discover.empty.allLanguages": "எல்லா மொழிகளிலும் உள்ள தலைப்புகளைக் காட்டு"
+  "discover.empty.allLanguages": "எல்லா மொழிகளிலும் உள்ள தலைப்புகளைக் காட்டு",
+  "discovery.readingYear.title": "இந்த ஆண்டில் இதுவரை உங்கள் வாசிப்பு",
+  "discovery.readingYear.link": "உங்கள் வாசகர் நிலை",
+  "discovery.readingYear.chapters": "படித்த அத்தியாயங்கள்",
+  "discovery.readingYear.stories": "படித்த கதைகள்",
+  "discovery.readingYear.days": "படித்த நாட்கள்",
+  "discovery.readingYear.streak": "வாரங்களில் தற்போதைய தொடர்ச்சி"
 }

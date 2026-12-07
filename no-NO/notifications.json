@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "Forfatteren brukte rettelsen din: {change}. Leserne ser den når kapittelet publiseres på nytt.",
   "notification.typoFix.rejected.subject": "Rettelsen din ble ikke brukt i «{title}»",
   "notification.typoFix.rejected.body": "Forfatteren leste rettelsen din og lot teksten stå som den var: {change}",
-  "notifications.workflow.typoFix": "Foreslåtte rettelser av skrivefeil"
+  "notifications.workflow.typoFix": "Foreslåtte rettelser av skrivefeil",
+  "notification.readerLevelUp.subject": "Du har nådd lesernivå {level, number}",
+  "notification.readerLevelUp.body": "Lesingen din tok deg opp et nivå. Se hva det neste krever.",
+  "notification.readerLevelUp.action": "Se lesernivået ditt",
+  "notifications.workflow.theWayReaderLevelUp": "Lesernivå"
 }

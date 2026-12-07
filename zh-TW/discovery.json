@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "新增有聲書",
   "discover.empty.comic.text": "上傳您的頁面，讀者就會在這裡找到您的漫畫。",
   "discover.empty.comic.cta": "上傳漫畫",
-  "discover.empty.allLanguages": "顯示所有語言的作品"
+  "discover.empty.allLanguages": "顯示所有語言的作品",
+  "discovery.readingYear.title": "您今年至今的閱讀",
+  "discovery.readingYear.link": "您的讀者等級",
+  "discovery.readingYear.chapters": "已讀章節",
+  "discovery.readingYear.stories": "已讀故事",
+  "discovery.readingYear.days": "閱讀天數",
+  "discovery.readingYear.streak": "目前連續週數"
 }

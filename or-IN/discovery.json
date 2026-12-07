@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "ଏକ ଅଡିଓବୁକ୍ ଯୋଡ଼ନ୍ତୁ",
   "discover.empty.comic.text": "ଆପଣଙ୍କ ପୃଷ୍ଠା ଅପଲୋଡ୍ କରନ୍ତୁ ଏବଂ ପାଠକମାନେ ଆପଣଙ୍କ କମିକ୍ ଏଠାରେ ପାଇବେ।",
   "discover.empty.comic.cta": "ଏକ କମିକ୍ ଅପଲୋଡ୍ କରନ୍ତୁ",
-  "discover.empty.allLanguages": "ପ୍ରତ୍ୟେକ ଭାଷାରେ ଶୀର୍ଷକ ଦେଖାନ୍ତୁ"
+  "discover.empty.allLanguages": "ପ୍ରତ୍ୟେକ ଭାଷାରେ ଶୀର୍ଷକ ଦେଖାନ୍ତୁ",
+  "discovery.readingYear.title": "ଏହି ବର୍ଷ ଏପର୍ଯ୍ୟନ୍ତ ଆପଣଙ୍କ ପଢ଼ା",
+  "discovery.readingYear.link": "ଆପଣଙ୍କ ପାଠକ ସ୍ତର",
+  "discovery.readingYear.chapters": "ପଢ଼ାଯାଇଥିବା ଅଧ୍ୟାୟ",
+  "discovery.readingYear.stories": "ପଢ଼ାଯାଇଥିବା କାହାଣୀ",
+  "discovery.readingYear.days": "ପଢ଼ିଥିବା ଦିନ",
+  "discovery.readingYear.streak": "ସପ୍ତାହ ହିସାବରେ ବର୍ତ୍ତମାନର ଧାରା"
 }

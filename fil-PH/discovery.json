@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Magdagdag ng audiobook",
   "discover.empty.comic.text": "I-upload ang iyong mga pahina at dito makikita ng mga mambabasa ang iyong komiks.",
   "discover.empty.comic.cta": "Mag-upload ng komiks",
-  "discover.empty.allLanguages": "Ipakita ang mga pamagat sa lahat ng wika"
+  "discover.empty.allLanguages": "Ipakita ang mga pamagat sa lahat ng wika",
+  "discovery.readingYear.title": "Ang iyong taon ng pagbabasa hanggang ngayon",
+  "discovery.readingYear.link": "Ang iyong antas bilang mambabasa",
+  "discovery.readingYear.chapters": "Mga kabanatang nabasa",
+  "discovery.readingYear.stories": "Mga kwentong nabasa",
+  "discovery.readingYear.days": "Mga araw na nagbasa ka",
+  "discovery.readingYear.streak": "Kasalukuyang streak sa linggo"
 }

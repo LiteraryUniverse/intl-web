@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "লেখকে আপোনাৰ শুধৰণি ব্যৱহাৰ কৰিছে: {change}। অধ্যায়টো পুনৰ প্ৰকাশ হ'লে পাঠকে ইয়াক দেখিব।",
   "notification.typoFix.rejected.subject": "“{title}” ত আপোনাৰ শুধৰণি ব্যৱহাৰ কৰা নহ'ল",
   "notification.typoFix.rejected.body": "লেখকে আপোনাৰ শুধৰণি পঢ়িলে আৰু পাঠটো আগৰ দৰেই ৰাখিলে: {change}",
-  "notifications.workflow.typoFix": "পৰামৰ্শ দিয়া বানান শুধৰণি"
+  "notifications.workflow.typoFix": "পৰামৰ্শ দিয়া বানান শুধৰণি",
+  "notification.readerLevelUp.subject": "আপুনি পাঠক স্তৰ {level, number} ত উপনীত হৈছে",
+  "notification.readerLevelUp.body": "আপোনাৰ পঢ়াই আপোনাক এক স্তৰ ওপৰলৈ নিলে। পৰৱৰ্তী স্তৰৰ বাবে কি লাগে চাওক।",
+  "notification.readerLevelUp.action": "আপোনাৰ পাঠক স্তৰ চাওক",
+  "notifications.workflow.theWayReaderLevelUp": "পাঠক স্তৰ"
 }

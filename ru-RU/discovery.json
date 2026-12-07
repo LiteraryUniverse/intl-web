@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Добавить аудиокнигу",
   "discover.empty.comic.text": "Загрузите свои страницы, и читатели найдут ваш комикс здесь.",
   "discover.empty.comic.cta": "Загрузить комикс",
-  "discover.empty.allLanguages": "Показать произведения на всех языках"
+  "discover.empty.allLanguages": "Показать произведения на всех языках",
+  "discovery.readingYear.title": "Ваш год чтения на сегодня",
+  "discovery.readingYear.link": "Ваш уровень читателя",
+  "discovery.readingYear.chapters": "Прочитано глав",
+  "discovery.readingYear.stories": "Прочитано историй",
+  "discovery.readingYear.days": "Дней с чтением",
+  "discovery.readingYear.streak": "Текущая серия в неделях"
 }

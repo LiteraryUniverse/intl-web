@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Lägg till en ljudbok",
   "discover.empty.comic.text": "Ladda upp dina sidor, så hittar läsarna din serie här.",
   "discover.empty.comic.cta": "Ladda upp en serie",
-  "discover.empty.allLanguages": "Visa titlar på alla språk"
+  "discover.empty.allLanguages": "Visa titlar på alla språk",
+  "discovery.readingYear.title": "Din läsning hittills i år",
+  "discovery.readingYear.link": "Din läsarnivå",
+  "discovery.readingYear.chapters": "Lästa kapitel",
+  "discovery.readingYear.stories": "Lästa berättelser",
+  "discovery.readingYear.days": "Dagar med läsning",
+  "discovery.readingYear.streak": "Nuvarande svit i veckor"
 }

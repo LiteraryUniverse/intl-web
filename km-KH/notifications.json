@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "អ្នកនិពន្ធបានប្រើការកែតម្រូវរបស់អ្នក៖ {change}។ អ្នកអាននឹងឃើញវានៅពេលជំពូកត្រូវបានបោះពុម្ពផ្សាយម្តងទៀត។",
   "notification.typoFix.rejected.subject": "ការកែតម្រូវរបស់អ្នកមិនត្រូវបានប្រើនៅក្នុង \"{title}\" ទេ",
   "notification.typoFix.rejected.body": "អ្នកនិពន្ធបានអានការកែតម្រូវរបស់អ្នក ហើយរក្សាអត្ថបទដដែល៖ {change}",
-  "notifications.workflow.typoFix": "ការកែកំហុសអក្ខរាវិរុទ្ធដែលបានស្នើ"
+  "notifications.workflow.typoFix": "ការកែកំហុសអក្ខរាវិរុទ្ធដែលបានស្នើ",
+  "notification.readerLevelUp.subject": "អ្នកបានឡើងដល់កម្រិតអ្នកអាន {level, number}",
+  "notification.readerLevelUp.body": "ការអានរបស់អ្នកបាននាំអ្នកឡើងមួយកម្រិត។ មើលថាកម្រិតបន្ទាប់ទាមទារអ្វីខ្លះ។",
+  "notification.readerLevelUp.action": "មើលកម្រិតអ្នកអានរបស់អ្នក",
+  "notifications.workflow.theWayReaderLevelUp": "កម្រិតអ្នកអាន"
 }

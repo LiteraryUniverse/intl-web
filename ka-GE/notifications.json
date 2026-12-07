@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "ავტორმა თქვენი შესწორება გამოიყენა: {change}. მკითხველები ამას დაინახავენ, როცა თავი ხელახლა გამოქვეყნდება.",
   "notification.typoFix.rejected.subject": "თქვენი შესწორება არ გამოიყენეს ისტორიაში „{title}“",
   "notification.typoFix.rejected.body": "ავტორმა თქვენი შესწორება გაეცნო და ტექსტი უცვლელი დატოვა: {change}",
-  "notifications.workflow.typoFix": "შემოთავაზებული შესწორებები"
+  "notifications.workflow.typoFix": "შემოთავაზებული შესწორებები",
+  "notification.readerLevelUp.subject": "თქვენ მიაღწიეთ მკითხველის დონეს: {level, number}",
+  "notification.readerLevelUp.body": "კითხვამ ერთი დონით აგამაღლათ. ნახეთ, რას მოითხოვს შემდეგი დონე.",
+  "notification.readerLevelUp.action": "ნახეთ თქვენი მკითხველის დონე",
+  "notifications.workflow.theWayReaderLevelUp": "მკითხველის დონე"
 }

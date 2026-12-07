@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": ".i lo finti pu pilno lo do drani: {change} .i lo tcidu ba viska ri ca lo nu lo ckupau cu rigubni",
   "notification.typoFix.rejected.subject": ".i lo do drani na pu se pilno bu'u \"{title}\"",
   "notification.typoFix.rejected.body": ".i lo finti pu tcidu lo do drani gi'e ralte lo selci'a noi pu zasti: {change}",
-  "notifications.workflow.typoFix": "lo se stidi drani be lo srera"
+  "notifications.workflow.typoFix": "lo se stidi drani be lo srera",
+  "notification.readerLevelUp.subject": "do ba'o cpacu lo {level, number} moi tcidu senta",
+  "notification.readerLevelUp.body": "le do tcidu senta cu zenba ki'u lo nu do tcidu .i ko catlu lo sarcu be lo bavla'i senta",
+  "notification.readerLevelUp.action": "catlu le do tcidu senta",
+  "notifications.workflow.theWayReaderLevelUp": "tcidu senta"
 }

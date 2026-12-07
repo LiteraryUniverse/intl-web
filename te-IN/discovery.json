@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "ఆడియోబుక్‌ను జోడించండి",
   "discover.empty.comic.text": "మీ పేజీలను అప్‌లోడ్ చేయండి, పాఠకులు మీ కామిక్‌ను ఇక్కడ కనుగొంటారు.",
   "discover.empty.comic.cta": "కామిక్‌ను అప్‌లోడ్ చేయండి",
-  "discover.empty.allLanguages": "అన్ని భాషల్లోని శీర్షికలను చూపించు"
+  "discover.empty.allLanguages": "అన్ని భాషల్లోని శీర్షికలను చూపించు",
+  "discovery.readingYear.title": "ఈ సంవత్సరం ఇప్పటివరకు మీ పఠనం",
+  "discovery.readingYear.link": "మీ పాఠక స్థాయి",
+  "discovery.readingYear.chapters": "చదివిన అధ్యాయాలు",
+  "discovery.readingYear.stories": "చదివిన కథలు",
+  "discovery.readingYear.days": "చదివిన రోజులు",
+  "discovery.readingYear.streak": "వారాల్లో ప్రస్తుత వరుస"
 }

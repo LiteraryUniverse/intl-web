@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "La aŭtoro uzis vian korekton: {change}. Legantoj vidos ĝin kiam la ĉapitro denove estos publikigita.",
   "notification.typoFix.rejected.subject": "Via korekto ne estis uzata en «{title}»",
   "notification.typoFix.rejected.body": "La aŭtoro legis vian korekton kaj lasis la tekston kiel ĝi estis: {change}",
-  "notifications.workflow.typoFix": "Proponitaj korektoj de tajperaroj"
+  "notifications.workflow.typoFix": "Proponitaj korektoj de tajperaroj",
+  "notification.readerLevelUp.subject": "Vi atingis legantan nivelon {level, number}",
+  "notification.readerLevelUp.body": "Via legado levis vin je unu nivelo. Vidu, kion postulas la sekva.",
+  "notification.readerLevelUp.action": "Vidu vian legantan nivelon",
+  "notifications.workflow.theWayReaderLevelUp": "Leganta nivelo"
 }

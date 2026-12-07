@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "Yazar düzeltmenizi kullandı: {change}. Okurlar bölüm yeniden yayımlandığında görür.",
   "notification.typoFix.rejected.subject": "Düzeltmeniz “{title}” içinde kullanılmadı",
   "notification.typoFix.rejected.body": "Yazar düzeltmenizi okudu ve metni olduğu gibi bıraktı: {change}",
-  "notifications.workflow.typoFix": "Önerilen yazım hatası düzeltmeleri"
+  "notifications.workflow.typoFix": "Önerilen yazım hatası düzeltmeleri",
+  "notification.readerLevelUp.subject": "{level, number}. okuyucu seviyesine ulaştınız",
+  "notification.readerLevelUp.body": "Okumalarınız sizi bir seviye yukarı taşıdı. Bir sonraki seviyenin ne istediğine bakın.",
+  "notification.readerLevelUp.action": "Okuyucu seviyenizi görün",
+  "notifications.workflow.theWayReaderLevelUp": "Okuyucu seviyesi"
 }

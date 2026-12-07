@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "लेखक ने आपका सुधार अपनाया: {change}। अध्याय दोबारा प्रकाशित होने पर पाठकों को यह दिखेगा।",
   "notification.typoFix.rejected.subject": "“{title}” में आपका सुधार नहीं अपनाया गया",
   "notification.typoFix.rejected.body": "लेखक ने आपका सुधार पढ़ा और पाठ को जैसा था वैसा ही रखा: {change}",
-  "notifications.workflow.typoFix": "सुझाए गए टाइपो सुधार"
+  "notifications.workflow.typoFix": "सुझाए गए टाइपो सुधार",
+  "notification.readerLevelUp.subject": "आप पाठक स्तर {level, number} पर पहुँच गए",
+  "notification.readerLevelUp.body": "आपके पढ़ने ने आपको एक स्तर ऊपर पहुँचा दिया। देखें कि अगले स्तर के लिए क्या चाहिए।",
+  "notification.readerLevelUp.action": "अपना पाठक स्तर देखें",
+  "notifications.workflow.theWayReaderLevelUp": "पाठक स्तर"
 }

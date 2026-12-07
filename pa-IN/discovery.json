@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "ਆਡੀਓਬੁੱਕ ਜੋੜੋ",
   "discover.empty.comic.text": "ਆਪਣੇ ਪੰਨੇ ਅੱਪਲੋਡ ਕਰੋ ਅਤੇ ਪਾਠਕ ਤੁਹਾਡਾ ਕਾਮਿਕ ਇੱਥੇ ਲੱਭ ਲੈਣਗੇ।",
   "discover.empty.comic.cta": "ਕਾਮਿਕ ਅੱਪਲੋਡ ਕਰੋ",
-  "discover.empty.allLanguages": "ਹਰ ਭਾਸ਼ਾ ਦੇ ਸਿਰਲੇਖ ਦਿਖਾਓ"
+  "discover.empty.allLanguages": "ਹਰ ਭਾਸ਼ਾ ਦੇ ਸਿਰਲੇਖ ਦਿਖਾਓ",
+  "discovery.readingYear.title": "ਇਸ ਸਾਲ ਹੁਣ ਤੱਕ ਤੁਹਾਡੀ ਪੜ੍ਹਾਈ",
+  "discovery.readingYear.link": "ਤੁਹਾਡਾ ਪਾਠਕ ਪੱਧਰ",
+  "discovery.readingYear.chapters": "ਪੜ੍ਹੇ ਗਏ ਅਧਿਆਇ",
+  "discovery.readingYear.stories": "ਪੜ੍ਹੀਆਂ ਗਈਆਂ ਕਹਾਣੀਆਂ",
+  "discovery.readingYear.days": "ਪੜ੍ਹਨ ਵਾਲੇ ਦਿਨ",
+  "discovery.readingYear.streak": "ਹਫ਼ਤਿਆਂ ਵਿੱਚ ਮੌਜੂਦਾ ਲੜੀ"
 }

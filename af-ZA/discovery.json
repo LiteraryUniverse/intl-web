@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Voeg ’n oudioboek by",
   "discover.empty.comic.text": "Laai jou bladsye op, en lesers sal jou strokiesprent hier vind.",
   "discover.empty.comic.cta": "Laai ’n strokiesprent op",
-  "discover.empty.allLanguages": "Wys titels in alle tale"
+  "discover.empty.allLanguages": "Wys titels in alle tale",
+  "discovery.readingYear.title": "Jou leesjaar tot dusver",
+  "discovery.readingYear.link": "Jou leservlak",
+  "discovery.readingYear.chapters": "Hoofstukke gelees",
+  "discovery.readingYear.stories": "Stories gelees",
+  "discovery.readingYear.days": "Dae waarop jy gelees het",
+  "discovery.readingYear.streak": "Huidige reeks in weke"
 }

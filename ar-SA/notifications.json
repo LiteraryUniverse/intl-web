@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "اعتمد المؤلف تصحيحك: {change}. يراه القرّاء عند إعادة نشر الفصل.",
   "notification.typoFix.rejected.subject": "لم يُعتمد تصحيحك في «{title}»",
   "notification.typoFix.rejected.body": "قرأ المؤلف تصحيحك وأبقى النص كما كان: {change}",
-  "notifications.workflow.typoFix": "تصحيحات الأخطاء الإملائية المقترحة"
+  "notifications.workflow.typoFix": "تصحيحات الأخطاء الإملائية المقترحة",
+  "notification.readerLevelUp.subject": "وصلت إلى مستوى القارئ {level, number}",
+  "notification.readerLevelUp.body": "قراءتك رفعتك مستوى. اطّلع على ما يتطلبه المستوى التالي.",
+  "notification.readerLevelUp.action": "عرض مستوى القارئ الخاص بك",
+  "notifications.workflow.theWayReaderLevelUp": "مستوى القارئ"
 }

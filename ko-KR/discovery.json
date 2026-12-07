@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "오디오북 추가",
   "discover.empty.comic.text": "페이지를 업로드하면 독자들이 여기에서 내 만화를 찾을 수 있습니다.",
   "discover.empty.comic.cta": "만화 업로드",
-  "discover.empty.allLanguages": "모든 언어의 작품 보기"
+  "discover.empty.allLanguages": "모든 언어의 작품 보기",
+  "discovery.readingYear.title": "올해 지금까지의 독서",
+  "discovery.readingYear.link": "내 독자 레벨",
+  "discovery.readingYear.chapters": "읽은 챕터",
+  "discovery.readingYear.stories": "읽은 스토리",
+  "discovery.readingYear.days": "읽은 날",
+  "discovery.readingYear.streak": "현재 연속 기록(주)"
 }

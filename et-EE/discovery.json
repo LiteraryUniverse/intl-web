@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Lisa audioraamat",
   "discover.empty.comic.text": "Laadi oma lehed üles ja lugejad leiavad sinu koomiksi siit.",
   "discover.empty.comic.cta": "Laadi koomiks üles",
-  "discover.empty.allLanguages": "Näita pealkirju kõigis keeltes"
+  "discover.empty.allLanguages": "Näita pealkirju kõigis keeltes",
+  "discovery.readingYear.title": "Teie senine lugemisaasta",
+  "discovery.readingYear.link": "Teie lugejatase",
+  "discovery.readingYear.chapters": "Loetud peatükke",
+  "discovery.readingYear.stories": "Loetud lugusid",
+  "discovery.readingYear.days": "Lugemispäevi",
+  "discovery.readingYear.streak": "Praegune seeria nädalates"
 }

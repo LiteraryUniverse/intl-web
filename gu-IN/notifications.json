@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "લેખકે તમારા સુધારાનો ઉપયોગ કર્યો: {change}. પ્રકરણ ફરીથી પ્રકાશિત થશે ત્યારે વાચકો તે જોશે.",
   "notification.typoFix.rejected.subject": "«{title}» માં તમારા સુધારાનો ઉપયોગ થયો નથી",
   "notification.typoFix.rejected.body": "લેખકે તમારો સુધારો વાંચ્યો અને લખાણ જેમ હતું તેમ રહેવા દીધું: {change}",
-  "notifications.workflow.typoFix": "સૂચવેલા જોડણી સુધારા"
+  "notifications.workflow.typoFix": "સૂચવેલા જોડણી સુધારા",
+  "notification.readerLevelUp.subject": "તમે વાચક સ્તર {level, number} પર પહોંચ્યા",
+  "notification.readerLevelUp.body": "તમારા વાંચને તમને એક સ્તર ઉપર પહોંચાડ્યા. આગળના સ્તર માટે શું જોઈએ તે જુઓ.",
+  "notification.readerLevelUp.action": "તમારું વાચક સ્તર જુઓ",
+  "notifications.workflow.theWayReaderLevelUp": "વાચક સ્તર"
 }

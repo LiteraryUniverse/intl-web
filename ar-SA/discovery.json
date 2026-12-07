@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "أضف كتابًا صوتيًا",
   "discover.empty.comic.text": "ارفع صفحاتك وسيجد القرّاء قصتك المصورة هنا.",
   "discover.empty.comic.cta": "ارفع قصة مصورة",
-  "discover.empty.allLanguages": "عرض الأعمال بكل اللغات"
+  "discover.empty.allLanguages": "عرض الأعمال بكل اللغات",
+  "discovery.readingYear.title": "عامك في القراءة حتى الآن",
+  "discovery.readingYear.link": "مستوى القارئ الخاص بك",
+  "discovery.readingYear.chapters": "الفصول المقروءة",
+  "discovery.readingYear.stories": "القصص المقروءة",
+  "discovery.readingYear.days": "أيام القراءة",
+  "discovery.readingYear.streak": "السلسلة الحالية بالأسابيع"
 }

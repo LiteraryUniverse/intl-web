@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "作者があなたの修正を採用しました: {change}。章が再公開されると読者に反映されます。",
   "notification.typoFix.rejected.subject": "「{title}」であなたの修正は採用されませんでした",
   "notification.typoFix.rejected.body": "作者はあなたの修正を読み、本文はそのままにしました: {change}",
-  "notifications.workflow.typoFix": "誤字の修正提案"
+  "notifications.workflow.typoFix": "誤字の修正提案",
+  "notification.readerLevelUp.subject": "読者レベル {level, number} に到達しました",
+  "notification.readerLevelUp.body": "読書を重ねてレベルが上がりました。次のレベルの条件を確認しましょう。",
+  "notification.readerLevelUp.action": "読者レベルを見る",
+  "notifications.workflow.theWayReaderLevelUp": "読者レベル"
 }

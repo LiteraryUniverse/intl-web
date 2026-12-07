@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "ਲੇਖਕ ਨੇ ਤੁਹਾਡਾ ਸੁਧਾਰ ਵਰਤਿਆ: {change}। ਅਧਿਆਇ ਦੁਬਾਰਾ ਪ੍ਰਕਾਸ਼ਿਤ ਹੋਣ 'ਤੇ ਪਾਠਕ ਇਸ ਨੂੰ ਦੇਖਣਗੇ।",
   "notification.typoFix.rejected.subject": "\"{title}\" ਵਿੱਚ ਤੁਹਾਡਾ ਸੁਧਾਰ ਨਹੀਂ ਵਰਤਿਆ ਗਿਆ",
   "notification.typoFix.rejected.body": "ਲੇਖਕ ਨੇ ਤੁਹਾਡਾ ਸੁਧਾਰ ਪੜ੍ਹਿਆ ਅਤੇ ਪਾਠ ਜਿਵੇਂ ਸੀ ਉਵੇਂ ਹੀ ਰੱਖਿਆ: {change}",
-  "notifications.workflow.typoFix": "ਸੁਝਾਏ ਗਏ ਗਲਤੀ-ਸੁਧਾਰ"
+  "notifications.workflow.typoFix": "ਸੁਝਾਏ ਗਏ ਗਲਤੀ-ਸੁਧਾਰ",
+  "notification.readerLevelUp.subject": "ਤੁਸੀਂ ਪਾਠਕ ਪੱਧਰ {level, number} 'ਤੇ ਪਹੁੰਚ ਗਏ ਹੋ",
+  "notification.readerLevelUp.body": "ਤੁਹਾਡੀ ਪੜ੍ਹਾਈ ਨੇ ਤੁਹਾਨੂੰ ਇੱਕ ਪੱਧਰ ਉੱਪਰ ਪਹੁੰਚਾ ਦਿੱਤਾ ਹੈ। ਦੇਖੋ ਕਿ ਅਗਲੇ ਪੱਧਰ ਲਈ ਕੀ ਚਾਹੀਦਾ ਹੈ।",
+  "notification.readerLevelUp.action": "ਆਪਣਾ ਪਾਠਕ ਪੱਧਰ ਦੇਖੋ",
+  "notifications.workflow.theWayReaderLevelUp": "ਪਾਠਕ ਪੱਧਰ"
 }

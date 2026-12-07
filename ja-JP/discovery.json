@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "オーディオブックを追加",
   "discover.empty.comic.text": "ページをアップロードすれば、読者がここであなたのコミックを見つけてくれます。",
   "discover.empty.comic.cta": "コミックをアップロード",
-  "discover.empty.allLanguages": "すべての言語の作品を表示"
+  "discover.empty.allLanguages": "すべての言語の作品を表示",
+  "discovery.readingYear.title": "今年のこれまでの読書",
+  "discovery.readingYear.link": "読者レベル",
+  "discovery.readingYear.chapters": "読んだ章",
+  "discovery.readingYear.stories": "読んだ物語",
+  "discovery.readingYear.days": "読んだ日数",
+  "discovery.readingYear.streak": "現在の連続記録（週数）"
 }

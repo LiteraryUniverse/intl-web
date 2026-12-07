@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "המחבר השתמש בתיקון שלכם: {change}. הקוראים יראו אותו כשהפרק יפורסם שוב.",
   "notification.typoFix.rejected.subject": "בתיקון שלכם לא נעשה שימוש ב־“{title}”",
   "notification.typoFix.rejected.body": "המחבר קרא את התיקון שלכם והשאיר את הטקסט כפי שהיה: {change}",
-  "notifications.workflow.typoFix": "תיקוני שגיאות מוצעים"
+  "notifications.workflow.typoFix": "תיקוני שגיאות מוצעים",
+  "notification.readerLevelUp.subject": "הגעתם לרמת קורא {level, number}",
+  "notification.readerLevelUp.body": "הקריאה שלכם העלתה אתכם רמה. בדקו מה נדרש לרמה הבאה.",
+  "notification.readerLevelUp.action": "צפו ברמת הקורא שלכם",
+  "notifications.workflow.theWayReaderLevelUp": "רמת קורא"
 }

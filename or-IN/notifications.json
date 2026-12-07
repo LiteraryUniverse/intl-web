@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "ଲେଖକ ଆପଣଙ୍କ ସଂଶୋଧନ ବ୍ୟବହାର କରିଛନ୍ତି: {change}। ଅଧ୍ୟାୟ ପୁଣି ପ୍ରକାଶ ହେଲେ ପାଠକମାନେ ଏହା ଦେଖିବେ।",
   "notification.typoFix.rejected.subject": "\"{title}\"ରେ ଆପଣଙ୍କ ସଂଶୋଧନ ବ୍ୟବହାର ହେଲା ନାହିଁ",
   "notification.typoFix.rejected.body": "ଲେଖକ ଆପଣଙ୍କ ସଂଶୋଧନ ପଢ଼ିଲେ ଏବଂ ପାଠ୍ୟକୁ ଯେପରି ଥିଲା ସେହିପରି ରଖିଲେ: {change}",
-  "notifications.workflow.typoFix": "ପ୍ରସ୍ତାବିତ ବନାନ ସଂଶୋଧନ"
+  "notifications.workflow.typoFix": "ପ୍ରସ୍ତାବିତ ବନାନ ସଂଶୋଧନ",
+  "notification.readerLevelUp.subject": "ଆପଣ ପାଠକ ସ୍ତର {level, number} ରେ ପହଞ୍ଚିଛନ୍ତି",
+  "notification.readerLevelUp.body": "ଆପଣଙ୍କ ପଢ଼ା ଆପଣଙ୍କୁ ଗୋଟିଏ ସ୍ତର ଉପରକୁ ନେଇଛି। ପରବର୍ତ୍ତୀ ସ୍ତର ପାଇଁ କ'ଣ ଦରକାର ଦେଖନ୍ତୁ।",
+  "notification.readerLevelUp.action": "ଆପଣଙ୍କ ପାଠକ ସ୍ତର ଦେଖନ୍ତୁ",
+  "notifications.workflow.theWayReaderLevelUp": "ପାଠକ ସ୍ତର"
 }

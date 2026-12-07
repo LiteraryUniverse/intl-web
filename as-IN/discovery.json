@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "এটা অডিঅ' বুক যোগ কৰক",
   "discover.empty.comic.text": "আপোনাৰ পৃষ্ঠাবোৰ আপলোড কৰক আৰু পাঠকে ইয়াত আপোনাৰ কমিক বিচাৰি পাব।",
   "discover.empty.comic.cta": "এটা কমিক আপলোড কৰক",
-  "discover.empty.allLanguages": "সকলো ভাষাৰ শিৰোনাম দেখুৱাওক"
+  "discover.empty.allLanguages": "সকলো ভাষাৰ শিৰোনাম দেখুৱাওক",
+  "discovery.readingYear.title": "এই বছৰত এতিয়ালৈকে আপোনাৰ পঢ়া",
+  "discovery.readingYear.link": "আপোনাৰ পাঠক স্তৰ",
+  "discovery.readingYear.chapters": "পঢ়া অধ্যায়",
+  "discovery.readingYear.stories": "পঢ়া গল্প",
+  "discovery.readingYear.days": "পঢ়া দিন",
+  "discovery.readingYear.streak": "সপ্তাহৰ হিচাপত বৰ্তমানৰ শৃংখলা"
 }

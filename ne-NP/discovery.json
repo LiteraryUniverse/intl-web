@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "अडियोबुक थप्नुहोस्",
   "discover.empty.comic.text": "आफ्ना पृष्ठहरू अपलोड गर्नुहोस्, र पाठकहरूले तपाईंको कमिक यहीँ भेट्टाउनेछन्।",
   "discover.empty.comic.cta": "कमिक अपलोड गर्नुहोस्",
-  "discover.empty.allLanguages": "सबै भाषाका शीर्षकहरू देखाउनुहोस्"
+  "discover.empty.allLanguages": "सबै भाषाका शीर्षकहरू देखाउनुहोस्",
+  "discovery.readingYear.title": "यस वर्ष अहिलेसम्मको तपाईंको पढाइ",
+  "discovery.readingYear.link": "तपाईंको पाठक स्तर",
+  "discovery.readingYear.chapters": "पढिएका अध्यायहरू",
+  "discovery.readingYear.stories": "पढिएका कथाहरू",
+  "discovery.readingYear.days": "पढेका दिनहरू",
+  "discovery.readingYear.streak": "हालको शृङ्खला (हप्तामा)"
 }

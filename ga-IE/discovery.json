@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Cuir closleabhar leis",
   "discover.empty.comic.text": "Uaslódáil do leathanaigh agus aimseoidh léitheoirí do ghreannán anseo.",
   "discover.empty.comic.cta": "Uaslódáil greannán",
-  "discover.empty.allLanguages": "Taispeáin teidil i ngach teanga"
+  "discover.empty.allLanguages": "Taispeáin teidil i ngach teanga",
+  "discovery.readingYear.title": "Do bhliain léitheoireachta go dtí seo",
+  "discovery.readingYear.link": "Do leibhéal léitheora",
+  "discovery.readingYear.chapters": "Caibidlí léite",
+  "discovery.readingYear.stories": "Scéalta léite",
+  "discovery.readingYear.days": "Laethanta léitheoireachta",
+  "discovery.readingYear.streak": "An tsraith reatha i seachtainí"
 }

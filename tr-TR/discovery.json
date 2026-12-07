@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Sesli kitap ekleyin",
   "discover.empty.comic.text": "Sayfalarınızı yükleyin; okurlar çizgi romanınızı burada bulacak.",
   "discover.empty.comic.cta": "Çizgi roman yükleyin",
-  "discover.empty.allLanguages": "Tüm dillerdeki eserleri göster"
+  "discover.empty.allLanguages": "Tüm dillerdeki eserleri göster",
+  "discovery.readingYear.title": "Şu ana kadarki okuma yılınız",
+  "discovery.readingYear.link": "Okuyucu Seviyeniz",
+  "discovery.readingYear.chapters": "Okunan bölümler",
+  "discovery.readingYear.stories": "Okunan hikayeler",
+  "discovery.readingYear.days": "Okuma yapılan günler",
+  "discovery.readingYear.streak": "Hafta olarak mevcut seri"
 }

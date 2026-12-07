@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "অডিওবুক যোগ করুন",
   "discover.empty.comic.text": "আপনার পৃষ্ঠাগুলো আপলোড করুন, পাঠকেরা এখানে আপনার কমিকস খুঁজে পাবেন।",
   "discover.empty.comic.cta": "কমিকস আপলোড করুন",
-  "discover.empty.allLanguages": "সব ভাষার শিরোনাম দেখান"
+  "discover.empty.allLanguages": "সব ভাষার শিরোনাম দেখান",
+  "discovery.readingYear.title": "এ বছর এ পর্যন্ত আপনার পড়া",
+  "discovery.readingYear.link": "আপনার পাঠক স্তর",
+  "discovery.readingYear.chapters": "পড়া অধ্যায়",
+  "discovery.readingYear.stories": "পড়া গল্প",
+  "discovery.readingYear.days": "পড়ার দিন",
+  "discovery.readingYear.streak": "সপ্তাহের হিসাবে বর্তমান ধারাবাহিকতা"
 }

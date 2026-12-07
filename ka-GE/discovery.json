@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "დაამატეთ აუდიოწიგნი",
   "discover.empty.comic.text": "ატვირთეთ თქვენი გვერდები და მკითხველები თქვენს კომიქსს აქ იპოვიან.",
   "discover.empty.comic.cta": "ატვირთეთ კომიქსი",
-  "discover.empty.allLanguages": "ნაწარმოებების ჩვენება ყველა ენაზე"
+  "discover.empty.allLanguages": "ნაწარმოებების ჩვენება ყველა ენაზე",
+  "discovery.readingYear.title": "თქვენი კითხვის წელი დღემდე",
+  "discovery.readingYear.link": "თქვენი მკითხველის დონე",
+  "discovery.readingYear.chapters": "წაკითხული თავები",
+  "discovery.readingYear.stories": "წაკითხული ისტორიები",
+  "discovery.readingYear.days": "კითხვის დღეები",
+  "discovery.readingYear.streak": "მიმდინარე სერია კვირებში"
 }

@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "लेखक अहाँक सुधारक उपयोग कयलनि: {change}। अध्याय फेरसँ प्रकाशित भेला पर पाठक एकरा देखताह।",
   "notification.typoFix.rejected.subject": "“{title}” मे अहाँक सुधारक उपयोग नहि भेल",
   "notification.typoFix.rejected.body": "लेखक अहाँक सुधार पढ़लनि आ पाठ जहिनाक तहिना रखलनि: {change}",
-  "notifications.workflow.typoFix": "सुझाओल वर्तनी सुधार"
+  "notifications.workflow.typoFix": "सुझाओल वर्तनी सुधार",
+  "notification.readerLevelUp.subject": "अहाँ पाठक स्तर {level, number} पर पहुँचि गेलहुँ",
+  "notification.readerLevelUp.body": "अहाँक पढ़ाइ अहाँकेँ एक स्तर ऊपर लऽ गेल। देखू जे अगिला स्तर लेल की चाही।",
+  "notification.readerLevelUp.action": "अपन पाठक स्तर देखू",
+  "notifications.workflow.theWayReaderLevelUp": "पाठक स्तर"
 }

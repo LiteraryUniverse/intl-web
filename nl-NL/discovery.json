@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Luisterboek toevoegen",
   "discover.empty.comic.text": "Upload je pagina’s en lezers vinden je strip hier.",
   "discover.empty.comic.cta": "Strip uploaden",
-  "discover.empty.allLanguages": "Titels in alle talen tonen"
+  "discover.empty.allLanguages": "Titels in alle talen tonen",
+  "discovery.readingYear.title": "Jouw leesjaar tot nu toe",
+  "discovery.readingYear.link": "Je lezersniveau",
+  "discovery.readingYear.chapters": "Gelezen hoofdstukken",
+  "discovery.readingYear.stories": "Gelezen verhalen",
+  "discovery.readingYear.days": "Leesdagen",
+  "discovery.readingYear.streak": "Huidige reeks in weken"
 }

@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "O autor usou a sua correção: {change}. Os leitores veem a mudança quando o capítulo for publicado de novo.",
   "notification.typoFix.rejected.subject": "Sua correção não foi usada em “{title}”",
   "notification.typoFix.rejected.body": "O autor leu a sua correção e manteve o texto como estava: {change}",
-  "notifications.workflow.typoFix": "Correções de erros de digitação sugeridas"
+  "notifications.workflow.typoFix": "Correções de erros de digitação sugeridas",
+  "notification.readerLevelUp.subject": "Você chegou ao nível de leitor {level, number}",
+  "notification.readerLevelUp.body": "Sua leitura fez você subir de nível. Veja o que o próximo pede.",
+  "notification.readerLevelUp.action": "Ver seu nível de leitor",
+  "notifications.workflow.theWayReaderLevelUp": "Nível de leitor"
 }

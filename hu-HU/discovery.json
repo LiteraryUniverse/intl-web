@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Hangoskönyv hozzáadása",
   "discover.empty.comic.text": "Töltsd fel az oldalaidat, és az olvasók itt megtalálják a képregényedet.",
   "discover.empty.comic.cta": "Képregény feltöltése",
-  "discover.empty.allLanguages": "Címek megjelenítése minden nyelven"
+  "discover.empty.allLanguages": "Címek megjelenítése minden nyelven",
+  "discovery.readingYear.title": "Az idei olvasási éved eddig",
+  "discovery.readingYear.link": "Olvasói szinted",
+  "discovery.readingYear.chapters": "Elolvasott fejezetek",
+  "discovery.readingYear.stories": "Olvasott történetek",
+  "discovery.readingYear.days": "Olvasással töltött napok",
+  "discovery.readingYear.streak": "Jelenlegi sorozat hetekben"
 }

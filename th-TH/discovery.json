@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "เพิ่มหนังสือเสียง",
   "discover.empty.comic.text": "อัปโหลดหน้าการ์ตูนของคุณ แล้วผู้อ่านจะพบการ์ตูนของคุณที่นี่",
   "discover.empty.comic.cta": "อัปโหลดการ์ตูน",
-  "discover.empty.allLanguages": "แสดงผลงานในทุกภาษา"
+  "discover.empty.allLanguages": "แสดงผลงานในทุกภาษา",
+  "discovery.readingYear.title": "ปีแห่งการอ่านของคุณจนถึงตอนนี้",
+  "discovery.readingYear.link": "ระดับผู้อ่านของคุณ",
+  "discovery.readingYear.chapters": "บทที่อ่านแล้ว",
+  "discovery.readingYear.stories": "เรื่องราวที่อ่านแล้ว",
+  "discovery.readingYear.days": "จำนวนวันที่อ่าน",
+  "discovery.readingYear.streak": "สถิติต่อเนื่องปัจจุบัน (สัปดาห์)"
 }

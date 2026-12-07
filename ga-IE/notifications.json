@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "D’úsáid an t-údar do cheartúchán: {change}. Feiceann léitheoirí é nuair a fhoilsítear an chaibidil arís.",
   "notification.typoFix.rejected.subject": "Níor úsáideadh do cheartúchán in “{title}”",
   "notification.typoFix.rejected.body": "Léigh an t-údar do cheartúchán agus choinnigh sé an téacs mar a bhí: {change}",
-  "notifications.workflow.typoFix": "Ceartúcháin litrithe mholta"
+  "notifications.workflow.typoFix": "Ceartúcháin litrithe mholta",
+  "notification.readerLevelUp.subject": "Bhain tú leibhéal léitheora {level, number} amach",
+  "notification.readerLevelUp.body": "Thug do chuid léitheoireachta leibhéal suas thú. Féach cad a theastaíonn don chéad cheann eile.",
+  "notification.readerLevelUp.action": "Féach ar do leibhéal léitheora",
+  "notifications.workflow.theWayReaderLevelUp": "Leibhéal léitheora"
 }

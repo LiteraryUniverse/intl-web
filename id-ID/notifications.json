@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "Penulis memakai perbaikan Anda: {change}. Pembaca akan melihatnya setelah bab ini diterbitkan ulang.",
   "notification.typoFix.rejected.subject": "Perbaikan Anda tidak dipakai di “{title}”",
   "notification.typoFix.rejected.body": "Penulis sudah membaca perbaikan Anda dan tetap mempertahankan teks aslinya: {change}",
-  "notifications.workflow.typoFix": "Saran perbaikan salah ketik"
+  "notifications.workflow.typoFix": "Saran perbaikan salah ketik",
+  "notification.readerLevelUp.subject": "Anda mencapai level pembaca {level, number}",
+  "notification.readerLevelUp.body": "Kegiatan membaca Anda membawa Anda naik satu level. Lihat apa yang diminta level berikutnya.",
+  "notification.readerLevelUp.action": "Lihat level pembaca Anda",
+  "notifications.workflow.theWayReaderLevelUp": "Level pembaca"
 }

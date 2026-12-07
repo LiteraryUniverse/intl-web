@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "Tambah buku audio",
   "discover.empty.comic.text": "Unggah kaca-kaca sampeyan lan pamaca bakal nemokake komik sampeyan ing kene.",
   "discover.empty.comic.cta": "Unggah komik",
-  "discover.empty.allLanguages": "Tampilake judhul ing kabeh basa"
+  "discover.empty.allLanguages": "Tampilake judhul ing kabeh basa",
+  "discovery.readingYear.title": "Taun maca sampeyan nganti saiki",
+  "discovery.readingYear.link": "Tingkat pamaca sampeyan",
+  "discovery.readingYear.chapters": "Bab sing wis diwaca",
+  "discovery.readingYear.stories": "Crita sing wis diwaca",
+  "discovery.readingYear.days": "Dina maca",
+  "discovery.readingYear.streak": "Runtutan saiki (minggu)"
 }

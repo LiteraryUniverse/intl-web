@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "Die skrywer het jou regstelling gebruik: {change}. Lesers sien dit wanneer die hoofstuk weer gepubliseer word.",
   "notification.typoFix.rejected.subject": "Jou regstelling is nie gebruik in «{title}» nie",
   "notification.typoFix.rejected.body": "Die skrywer het jou regstelling gelees en die teks gelaat soos dit was: {change}",
-  "notifications.workflow.typoFix": "Voorgestelde tikfoutregstellings"
+  "notifications.workflow.typoFix": "Voorgestelde tikfoutregstellings",
+  "notification.readerLevelUp.subject": "Jy het leservlak {level, number} bereik",
+  "notification.readerLevelUp.body": "Jou leeswerk het jou 'n vlak hoër geneem. Kyk wat die volgende een vra.",
+  "notification.readerLevelUp.action": "Bekyk jou leservlak",
+  "notifications.workflow.theWayReaderLevelUp": "Leservlak"
 }

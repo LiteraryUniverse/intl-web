@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "རྩོམ་པ་པོས་ཁྱེད་ཀྱི་བཅོས་སྒྲིག་བེད་སྤྱོད་བྱས། {change}། ལེའུ་ཡང་བསྐྱར་སྤེལ་སྐབས་ཀློག་མཁན་གྱིས་མཐོང་།",
   "notification.typoFix.rejected.subject": "ཁྱེད་ཀྱི་བཅོས་སྒྲིག་ “{title}” ནང་བེད་སྤྱོད་མ་བྱས།",
   "notification.typoFix.rejected.body": "རྩོམ་པ་པོས་ཁྱེད་ཀྱི་བཅོས་སྒྲིག་ཀློག་ནས་ཡི་གེ་སྔར་བཞིན་ཉར། {change}",
-  "notifications.workflow.typoFix": "ཡིག་ནོར་བཅོས་སྒྲིག་གི་གྲོས་འཆར།"
+  "notifications.workflow.typoFix": "ཡིག་ནོར་བཅོས་སྒྲིག་གི་གྲོས་འཆར།",
+  "notification.readerLevelUp.subject": "ཁྱེད་ཀློག་མཁན་རིམ་པ་ {level, number} ལ་སླེབས་ཡོད།",
+  "notification.readerLevelUp.body": "ཁྱེད་ཀྱིས་ཀློག་པར་བརྟེན་ནས་རིམ་པ་གཅིག་ཡར་འཕར་སོང་། རིམ་པ་རྗེས་མར་ག་རེ་དགོས་མིན་ལ་གཟིགས་རོགས།",
+  "notification.readerLevelUp.action": "ཁྱེད་ཀྱི་ཀློག་མཁན་རིམ་པར་ལྟ་བ།",
+  "notifications.workflow.theWayReaderLevelUp": "ཀློག་མཁན་རིམ་པ།"
 }

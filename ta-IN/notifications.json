@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "ஆசிரியர் உங்கள் திருத்தத்தைப் பயன்படுத்தினார்: {change}. அத்தியாயம் மீண்டும் வெளியிடப்படும்போது வாசகர்கள் அதைப் பார்ப்பார்கள்.",
   "notification.typoFix.rejected.subject": "“{title}” பகுதியில் உங்கள் திருத்தம் பயன்படுத்தப்படவில்லை",
   "notification.typoFix.rejected.body": "ஆசிரியர் உங்கள் திருத்தத்தைப் படித்து, உரையை அப்படியே வைத்திருந்தார்: {change}",
-  "notifications.workflow.typoFix": "பரிந்துரைக்கப்பட்ட எழுத்துப் பிழைத் திருத்தங்கள்"
+  "notifications.workflow.typoFix": "பரிந்துரைக்கப்பட்ட எழுத்துப் பிழைத் திருத்தங்கள்",
+  "notification.readerLevelUp.subject": "நீங்கள் வாசகர் நிலை {level, number}-ஐ அடைந்துவிட்டீர்கள்",
+  "notification.readerLevelUp.body": "உங்கள் வாசிப்பு உங்களை ஒரு நிலை மேலே உயர்த்தியுள்ளது. அடுத்த நிலைக்கு என்ன தேவை என்று பாருங்கள்.",
+  "notification.readerLevelUp.action": "உங்கள் வாசகர் நிலையைப் பாருங்கள்",
+  "notifications.workflow.theWayReaderLevelUp": "வாசகர் நிலை"
 }

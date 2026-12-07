@@ -131,5 +131,11 @@
   "discover.empty.audiobook.cta": "ऑडियोबुक जोड़ू",
   "discover.empty.comic.text": "अपन पृष्ठ अपलोड करू आ पाठक अहाँक कॉमिक एतय पाओत।",
   "discover.empty.comic.cta": "कॉमिक अपलोड करू",
-  "discover.empty.allLanguages": "सभ भाषामे शीर्षक देखाउ"
+  "discover.empty.allLanguages": "सभ भाषामे शीर्षक देखाउ",
+  "discovery.readingYear.title": "एहि साल एखन धरि अहाँक पढ़ाइ",
+  "discovery.readingYear.link": "अहाँक पाठक स्तर",
+  "discovery.readingYear.chapters": "पढ़ल गेल अध्याय",
+  "discovery.readingYear.stories": "पढ़ल गेल कथा",
+  "discovery.readingYear.days": "पढ़बाक दिन",
+  "discovery.readingYear.streak": "सप्ताहमे वर्तमान श्रृंखला"
 }

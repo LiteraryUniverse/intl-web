@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "രചയിതാവ് നിങ്ങളുടെ തിരുത്ത് ഉപയോഗിച്ചു: {change}. അധ്യായം വീണ്ടും പ്രസിദ്ധീകരിക്കുമ്പോൾ വായനക്കാർ അത് കാണും.",
   "notification.typoFix.rejected.subject": "“{title}” എന്നതിൽ നിങ്ങളുടെ തിരുത്ത് ഉപയോഗിച്ചില്ല",
   "notification.typoFix.rejected.body": "രചയിതാവ് നിങ്ങളുടെ തിരുത്ത് വായിച്ചു, വാചകം മാറ്റമില്ലാതെ നിലനിർത്തി: {change}",
-  "notifications.workflow.typoFix": "നിർദ്ദേശിച്ച അക്ഷരത്തെറ്റ് തിരുത്തലുകൾ"
+  "notifications.workflow.typoFix": "നിർദ്ദേശിച്ച അക്ഷരത്തെറ്റ് തിരുത്തലുകൾ",
+  "notification.readerLevelUp.subject": "നിങ്ങൾ വായനാ ലെവൽ {level, number}-ൽ എത്തി",
+  "notification.readerLevelUp.body": "നിങ്ങളുടെ വായന നിങ്ങളെ ഒരു ലെവൽ മുകളിലെത്തിച്ചു. അടുത്ത ലെവലിന് എന്താണ് വേണ്ടതെന്ന് കാണുക.",
+  "notification.readerLevelUp.action": "നിങ്ങളുടെ വായനാ ലെവൽ കാണുക",
+  "notifications.workflow.theWayReaderLevelUp": "വായനാ ലെവൽ"
 }

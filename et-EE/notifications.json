@@ -252,5 +252,9 @@
   "notification.typoFix.applied.body": "Autor kasutas sinu parandust: {change}. Lugejad näevad seda, kui peatükk uuesti avaldatakse.",
   "notification.typoFix.rejected.subject": "Sinu parandust ei kasutatud teoses „{title}“",
   "notification.typoFix.rejected.body": "Autor luges sinu parandust ja jättis teksti samaks: {change}",
-  "notifications.workflow.typoFix": "Pakutud trükivigade parandused"
+  "notifications.workflow.typoFix": "Pakutud trükivigade parandused",
+  "notification.readerLevelUp.subject": "Jõudsite lugejatasemele {level, number}",
+  "notification.readerLevelUp.body": "Lugemine viis teid taseme võrra kõrgemale. Vaadake, mida järgmine tase nõuab.",
+  "notification.readerLevelUp.action": "Vaadake oma lugejataset",
+  "notifications.workflow.theWayReaderLevelUp": "Lugejatase"
 }
