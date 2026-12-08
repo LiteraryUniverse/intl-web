@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "কোনো অধ্যায়ত বানান ভুল দেখিলে শুধৰণিৰ পৰামৰ্শ দিয়ক। লেখকে সেইটো প্ৰয়োগ কৰিলেহে গণনা কৰা হয়।",
   "theWay.task.readerLikes.title": "লাইক অৰ্জন কৰক",
   "theWay.task.readerLikes.progress": "পোৱা লাইক: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "আন কোনোৱে আপোনাৰ মন্তব্য, ফীড পোষ্ট বা ফৰাম পোষ্টত দিয়া প্ৰতিটো লাইক গণনা হয়। আপোনাৰ নিজৰ লাইক গণনা কৰা নহয়।"
+  "theWay.task.readerLikes.description": "আন কোনোৱে আপোনাৰ মন্তব্য, ফীড পোষ্ট বা ফৰাম পোষ্টত দিয়া প্ৰতিটো লাইক গণনা হয়। আপোনাৰ নিজৰ লাইক আৰু আপোনাৰ নিজৰ অধ্যায়ৰ তলত লিখা মন্তব্যত পোৱা লাইক গণনা কৰা নহয়।"
 }

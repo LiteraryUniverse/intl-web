@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Yéning ragané nyingakin salah ketik ring bab, usulang pamecikan. Punika kaitung risampuné panyurat nganggén pamecikan punika.",
   "theWay.task.readerLikes.title": "Peroleh like",
   "theWay.task.readerLikes.progress": "Like sané katampi: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Sakancan like sané kaicén olih anak sané lianan ring komentar, postingan feed, utawi postingan forum ragané kaitung. Like ragané ngraga nénten kaitung."
+  "theWay.task.readerLikes.description": "Sakancan like sané kaicén olih anak sané lianan ring komentar, postingan feed, utawi postingan forum ragané kaitung. Like ragané ngraga miwah like ring komentar ring sor bab ragané ngraga nénten kaitung."
 }

@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Quand vous repérez une coquille dans un chapitre, suggérez une correction. Elle compte dès que l'auteur l'applique.",
   "theWay.task.readerLikes.title": "Recevez des « J'aime »",
   "theWay.task.readerLikes.progress": "« J'aime » reçus : {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Chaque « J'aime » que quelqu'un d'autre donne à votre commentaire, à votre publication du fil ou à votre message du forum compte. Vos propres « J'aime » ne comptent pas."
+  "theWay.task.readerLikes.description": "Chaque « J'aime » que quelqu'un d'autre donne à votre commentaire, à votre publication du fil ou à votre message du forum compte. Vos propres « J'aime » et les « J'aime » sur les commentaires sous vos propres chapitres ne comptent pas."
 }

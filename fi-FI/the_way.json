@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Kun huomaat luvussa kirjoitusvirheen, ehdota korjausta. Se lasketaan, kun kirjailija ottaa sen käyttöön.",
   "theWay.task.readerLikes.title": "Kerää tykkäyksiä",
   "theWay.task.readerLikes.progress": "Saadut tykkäykset: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Jokainen tykkäys, jonka joku muu antaa kommentillesi, syötteen julkaisullesi tai keskustelualueen viestillesi, lasketaan. Omia tykkäyksiäsi ei lasketa."
+  "theWay.task.readerLikes.description": "Jokainen tykkäys, jonka joku muu antaa kommentillesi, syötteen julkaisullesi tai keskustelualueen viestillesi, lasketaan. Omia tykkäyksiäsi ja omien lukujesi kommenttien tykkäyksiä ei lasketa."
 }

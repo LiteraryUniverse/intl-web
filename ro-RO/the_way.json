@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Când observi o greșeală într-un capitol, sugerează o corectură. Contează după ce autorul o aplică.",
   "theWay.task.readerLikes.title": "Primește aprecieri",
   "theWay.task.readerLikes.progress": "Aprecieri primite: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Fiecare apreciere pe care o dă altcineva comentariului, postării din feed sau postării de pe forum a ta contează. Aprecierile tale nu contează."
+  "theWay.task.readerLikes.description": "Fiecare apreciere pe care o dă altcineva comentariului, postării din feed sau postării de pe forum a ta contează. Aprecierile tale și aprecierile pentru comentariile de la propriile tale capitole nu contează."
 }

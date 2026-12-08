@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "ko stidi lo drani ca lo nu do zgana lo srera ne'i lo pagbu .i lo drani cu se kancu ba lo nu lo finti cu pilno dy",
   "theWay.task.readerLikes.title": "ko cpacu lo nu nelci",
   "theWay.task.readerLikes.progress": "se cpacu nu nelci: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "ro nu drata cu nelci lo do pinka .e lo do notci pe lo vreji .e lo do notci pe lo casnu stuzi cu se kancu .i lo nu nelci poi do mi'e cu na se kancu"
+  "theWay.task.readerLikes.description": "ro nu drata cu nelci lo do pinka .e lo do notci pe lo vreji .e lo do notci pe lo casnu stuzi cu se kancu .i lo nu nelci poi do mi'e .e lo nu nelci be lo pinka be lo pagbu poi do finti cu na se kancu"
 }

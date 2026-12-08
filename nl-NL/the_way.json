@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Als je een typfout in een hoofdstuk ziet, stel dan een verbetering voor. Die telt zodra de auteur de verbetering toepast.",
   "theWay.task.readerLikes.title": "Verdien likes",
   "theWay.task.readerLikes.progress": "Ontvangen likes: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Elke like die iemand anders geeft op je reactie, feedpost of forumbericht telt mee. Je eigen likes tellen niet."
+  "theWay.task.readerLikes.description": "Elke like die iemand anders geeft op je reactie, feedpost of forumbericht telt mee. Je eigen likes en likes op reacties onder je eigen hoofdstukken tellen niet mee."
 }

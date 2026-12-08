@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Kiam vi rimarkas tajperaron en ĉapitro, proponu korekton. Ĝi kalkuliĝas, kiam la aŭtoro aplikas ĝin.",
   "theWay.task.readerLikes.title": "Gajnu ŝatojn",
   "theWay.task.readerLikes.progress": "Ricevitaj ŝatoj: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Ĉiu ŝato, kiun iu alia donas al via komento, fluo-afiŝo aŭ forumo-afiŝo, kalkuliĝas. Viaj propraj ŝatoj ne kalkuliĝas."
+  "theWay.task.readerLikes.description": "Ĉiu ŝato, kiun iu alia donas al via komento, fluo-afiŝo aŭ forumo-afiŝo, kalkuliĝas. Viaj propraj ŝatoj kaj ŝatoj al komentoj sub viaj propraj ĉapitroj ne kalkuliĝas."
 }

@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "When you spot a typo in a chapter, suggest a fix. It counts once the author applies it.",
   "theWay.task.readerLikes.title": "Earn likes",
   "theWay.task.readerLikes.progress": "Likes received: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Every like someone else gives your comment, feed post or forum post counts. Your own likes do not."
+  "theWay.task.readerLikes.description": "Every like someone else gives your comment, feed post or forum post counts. Your own likes and likes on comments under your own chapters do not."
 }

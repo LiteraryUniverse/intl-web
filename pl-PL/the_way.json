@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Gdy zauważysz literówkę w rozdziale, zaproponuj poprawkę. Liczy się, gdy autor ją zastosuje.",
   "theWay.task.readerLikes.title": "Zdobywaj polubienia",
   "theWay.task.readerLikes.progress": "Otrzymane polubienia: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Liczy się każde polubienie, które ktoś inny da Twojemu komentarzowi, wpisowi w aktualnościach lub postowi na forum. Własne polubienia się nie liczą."
+  "theWay.task.readerLikes.description": "Liczy się każde polubienie, które ktoś inny da Twojemu komentarzowi, wpisowi w aktualnościach lub postowi na forum. Własne polubienia i polubienia komentarzy pod własnymi rozdziałami się nie liczą."
 }

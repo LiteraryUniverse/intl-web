@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Quando noti un refuso in un capitolo, suggerisci una correzione. Conta quando l'autore la applica.",
   "theWay.task.readerLikes.title": "Ottieni mi piace",
   "theWay.task.readerLikes.progress": "Mi piace ricevuti: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Conta ogni mi piace che un altro mette a un tuo commento, a un tuo post nel feed o a un tuo post nel forum. I tuoi mi piace non contano."
+  "theWay.task.readerLikes.description": "Conta ogni mi piace che un altro mette a un tuo commento, a un tuo post nel feed o a un tuo post nel forum. I tuoi mi piace e i mi piace ai commenti sotto i tuoi capitoli non contano."
 }

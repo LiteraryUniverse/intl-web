@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "जब आपको किसी अध्याय में टाइपो दिखे, तो सुधार सुझाएँ। लेखक के उसे लागू करने पर वह गिना जाता है।",
   "theWay.task.readerLikes.title": "पसंद पाएँ",
   "theWay.task.readerLikes.progress": "मिली पसंद: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "कोई और आपकी टिप्पणी, फ़ीड पोस्ट या फ़ोरम पोस्ट को जो भी पसंद देता है, वह गिना जाता है। आपकी अपनी पसंद नहीं गिनी जाती।"
+  "theWay.task.readerLikes.description": "कोई और आपकी टिप्पणी, फ़ीड पोस्ट या फ़ोरम पोस्ट को जो भी पसंद देता है, वह गिना जाता है। आपकी अपनी पसंद और आपके अपने अध्यायों के नीचे की टिप्पणियों पर मिली पसंद नहीं गिनी जातीं।"
 }

@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Quando você encontrar um erro de digitação em um capítulo, sugira uma correção. Ela conta assim que o autor a aplica.",
   "theWay.task.readerLikes.title": "Ganhar curtidas",
   "theWay.task.readerLikes.progress": "Curtidas recebidas: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Toda curtida que outra pessoa der ao seu comentário, publicação no feed ou publicação no fórum conta. Suas próprias curtidas não contam."
+  "theWay.task.readerLikes.description": "Toda curtida que outra pessoa der ao seu comentário, publicação no feed ou publicação no fórum conta. Suas próprias curtidas e as curtidas em comentários nos seus próprios capítulos não contam."
 }

@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Wanneer jy 'n tikfout in 'n hoofstuk opmerk, stel 'n regstelling voor. Dit tel sodra die outeur dit toepas.",
   "theWay.task.readerLikes.title": "Verdien likes",
   "theWay.task.readerLikes.progress": "Likes ontvang: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Elke like wat iemand anders aan jou kommentaar, stroompos of forumpos gee, tel. Jou eie likes tel nie."
+  "theWay.task.readerLikes.description": "Elke like wat iemand anders aan jou kommentaar, stroompos of forumpos gee, tel. Jou eie likes en likes op kommentaar onder jou eie hoofstukke tel nie."
 }

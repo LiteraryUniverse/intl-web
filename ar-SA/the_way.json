@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "عندما تلاحظ خطأً إملائيًا في فصل، اقترح تصحيحًا. يُحتسب بعد أن يطبّقه المؤلف.",
   "theWay.task.readerLikes.title": "اكسب إعجابات",
   "theWay.task.readerLikes.progress": "الإعجابات المستلمة: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "يُحتسب كل إعجاب يمنحه شخص آخر لتعليقك أو منشورك في الخلاصة أو منشورك في المنتدى. إعجاباتك أنت لا تُحتسب."
+  "theWay.task.readerLikes.description": "يُحتسب كل إعجاب يمنحه شخص آخر لتعليقك أو منشورك في الخلاصة أو منشورك في المنتدى. إعجاباتك أنت والإعجابات على التعليقات على فصولك أنت لا تُحتسب."
 }

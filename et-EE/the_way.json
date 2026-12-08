@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Kui märkate peatükis trükiviga, pakkuge parandus. See läheb arvesse, kui autor selle rakendab.",
   "theWay.task.readerLikes.title": "Koguge meeldimisi",
   "theWay.task.readerLikes.progress": "Saadud meeldimisi: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Arvesse läheb iga meeldimine, mille keegi teine annab teie kommentaarile, voopostitusele või foorumipostitusele. Teie enda meeldimised ei lähe arvesse."
+  "theWay.task.readerLikes.description": "Arvesse läheb iga meeldimine, mille keegi teine annab teie kommentaarile, voopostitusele või foorumipostitusele. Teie enda meeldimised ja meeldimised kommentaaridele teie enda peatükkide all ei lähe arvesse."
 }

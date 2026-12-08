@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Keď si v kapitole všimnete preklep, navrhnite opravu. Počíta sa, len čo ju autor použije.",
   "theWay.task.readerLikes.title": "Získavať páči sa mi",
   "theWay.task.readerLikes.progress": "Získané páči sa mi: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Počíta sa každé páči sa mi, ktoré niekto iný dá vášmu komentáru, príspevku v kanáli alebo príspevku vo fóre. Vaše vlastné sa nepočítajú."
+  "theWay.task.readerLikes.description": "Počíta sa každé páči sa mi, ktoré niekto iný dá vášmu komentáru, príspevku v kanáli alebo príspevku vo fóre. Vaše vlastné a tie pri komentároch pod vlastnými kapitolami sa nepočítajú."
 }

@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Nuair a thugann tú botún litrithe faoi deara i gcaibidil, mol ceartúchán. Áirítear é a luaithe a chuireann an t-údar i bhfeidhm é.",
   "theWay.task.readerLikes.title": "Faigh “Is maith liom”",
   "theWay.task.readerLikes.progress": "“Is maith liom” faighte: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Áirítear gach “Is maith liom” a thugann duine eile do do thrácht, do do phost sa fhotha nó do do phost sa fhóram. Ní áirítear do chuid “Is maith liom” féin."
+  "theWay.task.readerLikes.description": "Áirítear gach “Is maith liom” a thugann duine eile do do thrácht, do do phost sa fhotha nó do do phost sa fhóram. Ní áirítear do chuid “Is maith liom” féin ná “Is maith liom” ar thráchtanna faoi do chaibidlí féin."
 }

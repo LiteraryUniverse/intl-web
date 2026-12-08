@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "在章節中發現錯字時，請建議修正。作者套用後就會計入。",
   "theWay.task.readerLikes.title": "獲得喜歡",
   "theWay.task.readerLikes.progress": "已獲得的喜歡：{currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "其他人對您的評論、動態貼文或論壇貼文給予的每個喜歡都會計入。您自己的喜歡不會計入。"
+  "theWay.task.readerLikes.description": "其他人對您的評論、動態貼文或論壇貼文給予的每個喜歡都會計入。您自己的喜歡，以及在您自己章節下的評論所獲得的喜歡，不會計入。"
 }

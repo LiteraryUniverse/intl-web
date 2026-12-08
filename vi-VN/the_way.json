@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Khi thấy lỗi chính tả trong một chương, hãy đề xuất sửa. Đề xuất được tính khi tác giả áp dụng.",
   "theWay.task.readerLikes.title": "Nhận lượt thích",
   "theWay.task.readerLikes.progress": "Số lượt thích đã nhận: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Mỗi lượt thích người khác dành cho bình luận, bài đăng trên bảng tin hoặc bài đăng trên diễn đàn của bạn đều được tính. Lượt thích của chính bạn không được tính."
+  "theWay.task.readerLikes.description": "Mỗi lượt thích người khác dành cho bình luận, bài đăng trên bảng tin hoặc bài đăng trên diễn đàn của bạn đều được tính. Lượt thích của chính bạn và lượt thích cho bình luận dưới các chương của chính bạn không được tính."
 }

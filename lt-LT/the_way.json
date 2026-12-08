@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Pastebėję rašybos klaidą skyriuje, pasiūlykite taisymą. Jis įskaičiuojamas, kai autorius jį pritaiko.",
   "theWay.task.readerLikes.title": "Gaukite patiktukų",
   "theWay.task.readerLikes.progress": "Gauta patiktukų: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Skaičiuojamas kiekvienas patiktukas, kurį kitas žmogus skiria jūsų komentarui, srauto įrašui ar forumo įrašui. Jūsų pačių patiktukai neskaičiuojami."
+  "theWay.task.readerLikes.description": "Skaičiuojamas kiekvienas patiktukas, kurį kitas žmogus skiria jūsų komentarui, srauto įrašui ar forumo įrašui. Jūsų pačių patiktukai ir patiktukai komentarams po jūsų pačių skyriais neskaičiuojami."
 }

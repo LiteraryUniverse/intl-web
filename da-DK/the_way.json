@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Når du får øje på en slåfejl i et kapitel, kan du foreslå en rettelse. Den tæller, når forfatteren anvender den.",
   "theWay.task.readerLikes.title": "Få likes",
   "theWay.task.readerLikes.progress": "Modtagne likes: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Hvert like, som en anden giver din kommentar, dit feedopslag eller dit forumopslag, tæller. Dine egne likes tæller ikke."
+  "theWay.task.readerLikes.description": "Hvert like, som en anden giver din kommentar, dit feedopslag eller dit forumopslag, tæller. Dine egne likes og likes på kommentarer under dine egne kapitler tæller ikke."
 }

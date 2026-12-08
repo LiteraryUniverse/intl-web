@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "ଅଧ୍ୟାୟରେ ବନାନ ଭୁଲ ଦେଖିଲେ ସଂଶୋଧନର ପ୍ରସ୍ତାବ ଦିଅନ୍ତୁ। ଲେଖକ ଏହାକୁ ଲାଗୁ କଲେ ଏହା ଗଣାଯାଏ।",
   "theWay.task.readerLikes.title": "ପସନ୍ଦ ଅର୍ଜନ କରନ୍ତୁ",
   "theWay.task.readerLikes.progress": "ମିଳିଥିବା ପସନ୍ଦ: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "ଆପଣଙ୍କ ମନ୍ତବ୍ୟ, ଫିଡ୍ ପୋଷ୍ଟ କିମ୍ବା ଫୋରମ୍ ପୋଷ୍ଟକୁ ଅନ୍ୟ କେହି ଦେଇଥିବା ପ୍ରତ୍ୟେକ ପସନ୍ଦ ଗଣାଯାଏ। ଆପଣଙ୍କ ନିଜ ପସନ୍ଦ ଗଣାଯାଏ ନାହିଁ।"
+  "theWay.task.readerLikes.description": "ଆପଣଙ୍କ ମନ୍ତବ୍ୟ, ଫିଡ୍ ପୋଷ୍ଟ କିମ୍ବା ଫୋରମ୍ ପୋଷ୍ଟକୁ ଅନ୍ୟ କେହି ଦେଇଥିବା ପ୍ରତ୍ୟେକ ପସନ୍ଦ ଗଣାଯାଏ। ଆପଣଙ୍କ ନିଜ ପସନ୍ଦ ଏବଂ ଆପଣଙ୍କ ନିଜ ଅଧ୍ୟାୟ ତଳେ ଥିବା ମତାମତର ପସନ୍ଦ ଗଣାଯାଏ ନାହିଁ।"
 }

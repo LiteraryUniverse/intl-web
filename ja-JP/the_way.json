@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "章で誤字を見つけたら、修正を提案しましょう。作者が適用するとカウントされます。",
   "theWay.task.readerLikes.title": "いいねをもらう",
   "theWay.task.readerLikes.progress": "もらったいいね：{currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "あなたのコメント、フィード投稿、フォーラム投稿に他の人が付けたいいねがすべてカウントされます。自分で付けたいいねはカウントされません。"
+  "theWay.task.readerLikes.description": "あなたのコメント、フィード投稿、フォーラム投稿に他の人が付けたいいねがすべてカウントされます。自分で付けたいいねと、自分の章へのコメントに付いたいいねはカウントされません。"
 }

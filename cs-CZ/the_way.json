@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Když si v kapitole všimnete překlepu, navrhněte opravu. Počítá se, jakmile ji autor použije.",
   "theWay.task.readerLikes.title": "Sbírejte „líbí se“",
   "theWay.task.readerLikes.progress": "Získaná „líbí se“: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Počítá se každé „líbí se“, které někdo jiný dá vašemu komentáři, příspěvku nebo příspěvku ve fóru. Vaše vlastní se nepočítají."
+  "theWay.task.readerLikes.description": "Počítá se každé „líbí se“, které někdo jiný dá vašemu komentáři, příspěvku nebo příspěvku ve fóru. Vaše vlastní a ta u komentářů pod vašimi vlastními kapitolami se nepočítají."
 }

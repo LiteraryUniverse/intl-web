@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Cuando veas una errata en un capítulo, sugiere una corrección. Cuenta cuando el autor la aplica.",
   "theWay.task.readerLikes.title": "Consigue me gusta",
   "theWay.task.readerLikes.progress": "Me gusta recibidos: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Cada me gusta que otra persona dé a tu comentario, a tu publicación del feed o a tu publicación del foro cuenta. Tus propios me gusta no cuentan."
+  "theWay.task.readerLikes.description": "Cada me gusta que otra persona dé a tu comentario, a tu publicación del feed o a tu publicación del foro cuenta. Tus propios me gusta y los me gusta en comentarios en tus propios capítulos no cuentan."
 }

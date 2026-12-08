@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "כשאתם מבחינים בשגיאת הקלדה בפרק, הציעו תיקון. הוא נספר ברגע שהמחבר מחיל אותו.",
   "theWay.task.readerLikes.title": "קבלו לייקים",
   "theWay.task.readerLikes.progress": "לייקים שהתקבלו: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "כל לייק שמישהו אחר נותן לתגובה, לפוסט בפיד או לפוסט בפורום שכתבתם נספר. לייקים שלכם עצמכם אינם נספרים."
+  "theWay.task.readerLikes.description": "כל לייק שמישהו אחר נותן לתגובה, לפוסט בפיד או לפוסט בפורום שכתבתם נספר. לייקים שלכם עצמכם ולייקים על תגובות מתחת לפרקים שכתבתם בעצמכם אינם נספרים."
 }

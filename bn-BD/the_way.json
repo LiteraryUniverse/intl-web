@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "কোনো অধ্যায়ে বানান ভুল চোখে পড়লে সংশোধনের প্রস্তাব দিন। লেখক তা প্রয়োগ করলে সেটি গণনা হয়।",
   "theWay.task.readerLikes.title": "লাইক অর্জন করুন",
   "theWay.task.readerLikes.progress": "প্রাপ্ত লাইক: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "অন্য কেউ আপনার মন্তব্য, ফিড পোস্ট বা ফোরাম পোস্টে যত লাইক দেয়, সবই গণনা হয়। আপনার নিজের লাইক গণনা হয় না।"
+  "theWay.task.readerLikes.description": "অন্য কেউ আপনার মন্তব্য, ফিড পোস্ট বা ফোরাম পোস্টে যত লাইক দেয়, সবই গণনা হয়। আপনার নিজের লাইক এবং আপনার নিজের অধ্যায়ের নিচে লেখা মন্তব্যের লাইক গণনা হয় না।"
 }

@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Jika Anda menemukan salah ketik di sebuah bab, sarankan perbaikannya. Perbaikan dihitung setelah penulis menerapkannya.",
   "theWay.task.readerLikes.title": "Mendapatkan suka",
   "theWay.task.readerLikes.progress": "Suka yang diterima: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Setiap suka dari orang lain untuk komentar, pos feed, atau pos forum Anda dihitung. Suka dari Anda sendiri tidak dihitung."
+  "theWay.task.readerLikes.description": "Setiap suka dari orang lain untuk komentar, pos feed, atau pos forum Anda dihitung. Suka dari Anda sendiri dan suka pada komentar di bawah bab Anda sendiri tidak dihitung."
 }

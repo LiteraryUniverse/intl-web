@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Quan vegis una falta en un capítol, suggereix una correcció. Compta quan l'autor l'aplica.",
   "theWay.task.readerLikes.title": "Aconsegueix m'agrada",
   "theWay.task.readerLikes.progress": "M'agrada rebuts: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Cada m'agrada que una altra persona doni al teu comentari, a la teva publicació del feed o a la teva publicació del fòrum compta. Els teus propis m'agrada no compten."
+  "theWay.task.readerLikes.description": "Cada m'agrada que una altra persona doni al teu comentari, a la teva publicació del feed o a la teva publicació del fòrum compta. Els teus propis m'agrada i els m'agrada als comentaris als teus propis capítols no compten."
 }

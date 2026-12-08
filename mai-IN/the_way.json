@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "जखन अहाँकेँ कोनो अध्यायमे वर्तनीक गलती देखाइ दिअए, तँ सुधार सुझाउ। लेखक ओकरा लागू करथि तखन ओ गनल जाइत अछि।",
   "theWay.task.readerLikes.title": "पसिन्न पाउ",
   "theWay.task.readerLikes.progress": "भेटल पसिन्न: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "अहाँक टिप्पणी, फीड पोस्ट वा फोरम पोस्टकेँ आन लोक जे पसिन्न दैत छथि, से सभ गनल जाइत अछि। अहाँक अपन पसिन्न नहि गनल जाइत अछि।"
+  "theWay.task.readerLikes.description": "अहाँक टिप्पणी, फीड पोस्ट वा फोरम पोस्टकेँ आन लोक जे पसिन्न दैत छथि, से सभ गनल जाइत अछि। अहाँक अपन पसिन्न आ अहाँक अपन अध्यायक नीचाँक टिप्पणीपरक पसिन्न नहि गनल जाइत अछि।"
 }

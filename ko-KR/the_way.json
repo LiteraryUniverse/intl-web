@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "챕터에서 오타를 발견하면 수정을 제안해 보세요. 작가가 반영하면 집계됩니다.",
   "theWay.task.readerLikes.title": "좋아요 받기",
   "theWay.task.readerLikes.progress": "받은 좋아요: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "다른 사람이 내 댓글, 피드 게시물, 포럼 게시물에 누른 좋아요는 모두 집계됩니다. 내가 누른 좋아요는 집계되지 않습니다."
+  "theWay.task.readerLikes.description": "다른 사람이 내 댓글, 피드 게시물, 포럼 게시물에 누른 좋아요는 모두 집계됩니다. 내가 누른 좋아요와 내가 쓴 챕터에 달린 댓글의 좋아요는 집계되지 않습니다."
 }

@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "När du ser ett skrivfel i ett kapitel kan du föreslå en rättning. Den räknas när författaren har infört den.",
   "theWay.task.readerLikes.title": "Få gillningar",
   "theWay.task.readerLikes.progress": "Mottagna gillningar: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Varje gillning som någon annan ger din kommentar, ditt flödesinlägg eller ditt foruminlägg räknas. Dina egna gillningar räknas inte."
+  "theWay.task.readerLikes.description": "Varje gillning som någon annan ger din kommentar, ditt flödesinlägg eller ditt foruminlägg räknas. Dina egna gillningar och gillningar på kommentarer under dina egna kapitel räknas inte."
 }

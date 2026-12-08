@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Kapag may napansin kang typo sa isang kabanata, magmungkahi ng pagwawasto. Binibilang ito kapag inilapat na ito ng may-akda.",
   "theWay.task.readerLikes.title": "Makakuha ng mga like",
   "theWay.task.readerLikes.progress": "Mga like na natanggap: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Binibilang ang bawat like na ibinibigay ng iba sa komento, feed post, o forum post mo. Hindi binibilang ang sarili mong mga like."
+  "theWay.task.readerLikes.description": "Binibilang ang bawat like na ibinibigay ng iba sa komento, feed post, o forum post mo. Hindi binibilang ang sarili mong mga like at ang mga like sa mga komento sa sarili mong mga kabanata."
 }

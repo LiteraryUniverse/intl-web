@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Ha elírást veszel észre egy fejezetben, javasolj javítást. Akkor számít, amikor a szerző alkalmazza.",
   "theWay.task.readerLikes.title": "Szerezz kedvelést",
   "theWay.task.readerLikes.progress": "Kapott kedvelések: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Minden kedvelés számít, amelyet más ad a hozzászólásodra, hírfolyam-bejegyzésedre vagy fórumbejegyzésedre. A saját kedvelésed nem számít."
+  "theWay.task.readerLikes.description": "Minden kedvelés számít, amelyet más ad a hozzászólásodra, hírfolyam-bejegyzésedre vagy fórumbejegyzésedre. A saját kedvelésed és a saját fejezeteid alatti hozzászólásokra adott kedvelések nem számítanak."
 }

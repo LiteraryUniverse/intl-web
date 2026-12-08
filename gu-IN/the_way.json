@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "અધ્યાયમાં જોડણીની ભૂલ દેખાય ત્યારે સુધારો સૂચવો. લેખક તેને લાગુ કરે એટલે તે ગણાય છે.",
   "theWay.task.readerLikes.title": "લાઇક મેળવો",
   "theWay.task.readerLikes.progress": "મળેલા લાઇક: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "બીજું કોઈ તમારી ટિપ્પણી, ફીડ પોસ્ટ કે ફોરમ પોસ્ટને લાઇક કરે તે દરેક લાઇક ગણાય છે. તમારા પોતાના લાઇક ગણાતા નથી."
+  "theWay.task.readerLikes.description": "બીજું કોઈ તમારી ટિપ્પણી, ફીડ પોસ્ટ કે ફોરમ પોસ્ટને લાઇક કરે તે દરેક લાઇક ગણાય છે. તમારા પોતાના લાઇક અને તમારા પોતાના અધ્યાયો નીચેની ટિપ્પણીઓ પરના લાઇક ગણાતા નથી."
 }

@@ -165,5 +165,5 @@
   "theWay.task.readerFixes.description": "Bir bölümde yazım hatası fark ettiğinizde düzeltme önerin. Yazar düzeltmeyi uyguladığında sayılır.",
   "theWay.task.readerLikes.title": "Beğeni kazanın",
   "theWay.task.readerLikes.progress": "Alınan beğeniler: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Başka birinin yorumunuza, akış gönderinize veya forum gönderinize verdiği her beğeni sayılır. Kendi beğenileriniz sayılmaz."
+  "theWay.task.readerLikes.description": "Başka birinin yorumunuza, akış gönderinize veya forum gönderinize verdiği her beğeni sayılır. Kendi beğenileriniz ve kendi bölümlerinizin altındaki yorumlara gelen beğeniler sayılmaz."
 }
