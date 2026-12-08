@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Soang-soang bab kaitung wantah apisan, yadiastun ragané malih-malih ngwacen.",
   "theWay.task.readerStories.title": "Ngwacen satua sané malianan",
   "theWay.task.readerStories.progress": "Satua sané sampun kawacen: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "Satua kaitung risampuné ragané ngwacen silih tunggil babnyané.",
+  "theWay.task.readerStories.description": "Satua kaitung risampuné ragané ngwacen utawi mirengang silih tunggil babnyané. Komik kaitung risampuné ragané ngungkab komik punika.",
   "theWay.task.readerDays.title": "Ngwacen ring rahina sané malianan",
   "theWay.task.readerDays.progress": "Rahina ngwacen: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Nyabran rahina ragané ngwacen kaitung. Rahinané nénten patut maturut-turut.",

@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "כל פרק נספר פעם אחת, גם אם תחזרו אליו שוב ושוב.",
   "theWay.task.readerStories.title": "קראו סיפורים שונים",
   "theWay.task.readerStories.progress": "סיפורים שנקראו: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "סיפור נספר ברגע שקראתם אחד מהפרקים שלו.",
+  "theWay.task.readerStories.description": "סיפור נספר ברגע שקראתם אחד מהפרקים שלו או האזנתם לאחד מהם. קומיקס נספר ברגע שפתחתם אותו.",
   "theWay.task.readerDays.title": "קראו בימים שונים",
   "theWay.task.readerDays.progress": "ימי קריאה: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "כל יום שבו קראתם נספר. הימים לא חייבים להיות רצופים.",

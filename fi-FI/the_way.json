@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Jokainen luku lasketaan kerran, vaikka palaisit siihen kuinka usein.",
   "theWay.task.readerStories.title": "Lue eri tarinoita",
   "theWay.task.readerStories.progress": "Luetut tarinat: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "Tarina lasketaan, kun olet lukenut siitä yhden luvun.",
+  "theWay.task.readerStories.description": "Tarina lasketaan, kun olet lukenut tai kuunnellut siitä yhden luvun. Sarjakuva lasketaan, kun avaat sen.",
   "theWay.task.readerDays.title": "Lue eri päivinä",
   "theWay.task.readerDays.progress": "Lukupäivät: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Jokainen päivä, jona luet, lasketaan. Päivien ei tarvitse olla peräkkäisiä.",

@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Varje kapitel räknas en gång, hur ofta du än återvänder till det.",
   "theWay.task.readerStories.title": "Läs olika berättelser",
   "theWay.task.readerStories.progress": "Lästa berättelser: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "En berättelse räknas när du har läst ett av dess kapitel.",
+  "theWay.task.readerStories.description": "En berättelse räknas när du har läst eller lyssnat på ett av dess kapitel. En serie räknas när du öppnar den.",
   "theWay.task.readerDays.title": "Läs på olika dagar",
   "theWay.task.readerDays.progress": "Dagar med läsning: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Varje dag du läser räknas. Dagarna behöver inte vara i följd.",

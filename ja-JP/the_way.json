@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "同じ章を何度読み返しても、カウントは1回です。",
   "theWay.task.readerStories.title": "さまざまな物語を読む",
   "theWay.task.readerStories.progress": "読んだ物語：{currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "物語は、章を1つ読むとカウントされます。",
+  "theWay.task.readerStories.description": "物語は、章を1つ読むか聴くとカウントされます。コミックは、開くとカウントされます。",
   "theWay.task.readerDays.title": "いろいろな日に読む",
   "theWay.task.readerDays.progress": "読んだ日数：{currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "読んだ日はすべてカウントされます。連続している必要はありません。",

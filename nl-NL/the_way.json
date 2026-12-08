@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Elk hoofdstuk telt één keer, hoe vaak je er ook naar terugkeert.",
   "theWay.task.readerStories.title": "Lees verschillende verhalen",
   "theWay.task.readerStories.progress": "Gelezen verhalen: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "Een verhaal telt zodra je een van de hoofdstukken hebt gelezen.",
+  "theWay.task.readerStories.description": "Een verhaal telt zodra je een van de hoofdstukken hebt gelezen of beluisterd. Een strip telt zodra je hem opent.",
   "theWay.task.readerDays.title": "Lees op verschillende dagen",
   "theWay.task.readerDays.progress": "Leesdagen: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Elke dag waarop je leest telt. De dagen hoeven niet op elkaar te volgen.",

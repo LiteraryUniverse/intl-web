@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Mỗi chương chỉ được tính một lần, dù bạn đọc lại bao nhiêu lần.",
   "theWay.task.readerStories.title": "Đọc nhiều câu chuyện khác nhau",
   "theWay.task.readerStories.progress": "Số câu chuyện đã đọc: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "Một câu chuyện được tính khi bạn đã đọc một chương của nó.",
+  "theWay.task.readerStories.description": "Một câu chuyện được tính khi bạn đã đọc hoặc nghe một chương của nó. Truyện tranh được tính khi bạn mở nó.",
   "theWay.task.readerDays.title": "Đọc vào nhiều ngày khác nhau",
   "theWay.task.readerDays.progress": "Số ngày có đọc: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Mỗi ngày bạn đọc đều được tính. Các ngày không cần phải liên tiếp.",

@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "ਹਰ ਅਧਿਆਇ ਇੱਕ ਵਾਰ ਹੀ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ, ਭਾਵੇਂ ਤੁਸੀਂ ਉਸ 'ਤੇ ਕਿੰਨੀ ਵੀ ਵਾਰ ਵਾਪਸ ਆਓ।",
   "theWay.task.readerStories.title": "ਵੱਖ-ਵੱਖ ਕਹਾਣੀਆਂ ਪੜ੍ਹੋ",
   "theWay.task.readerStories.progress": "ਪੜ੍ਹੀਆਂ ਗਈਆਂ ਕਹਾਣੀਆਂ: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "ਕਿਸੇ ਕਹਾਣੀ ਦਾ ਇੱਕ ਅਧਿਆਇ ਪੜ੍ਹ ਲੈਣ 'ਤੇ ਉਹ ਕਹਾਣੀ ਗਿਣੀ ਜਾਂਦੀ ਹੈ।",
+  "theWay.task.readerStories.description": "ਕਿਸੇ ਕਹਾਣੀ ਦਾ ਇੱਕ ਅਧਿਆਇ ਪੜ੍ਹ ਜਾਂ ਸੁਣ ਲੈਣ 'ਤੇ ਉਹ ਕਹਾਣੀ ਗਿਣੀ ਜਾਂਦੀ ਹੈ। ਕਾਮਿਕ ਖੋਲ੍ਹਣ 'ਤੇ ਉਹ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।",
   "theWay.task.readerDays.title": "ਵੱਖ-ਵੱਖ ਦਿਨਾਂ 'ਤੇ ਪੜ੍ਹੋ",
   "theWay.task.readerDays.progress": "ਪੜ੍ਹਨ ਵਾਲੇ ਦਿਨ: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "ਜਿਸ ਵੀ ਦਿਨ ਤੁਸੀਂ ਪੜ੍ਹਦੇ ਹੋ, ਉਹ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ। ਦਿਨਾਂ ਦਾ ਲਗਾਤਾਰ ਹੋਣਾ ਜ਼ਰੂਰੀ ਨਹੀਂ।",

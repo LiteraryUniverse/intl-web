@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Każdy rozdział liczy się raz, bez względu na to, jak często do niego wracasz.",
   "theWay.task.readerStories.title": "Czytaj różne opowieści",
   "theWay.task.readerStories.progress": "Czytane opowieści: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "Opowieść liczy się, gdy przeczytasz jeden z jej rozdziałów.",
+  "theWay.task.readerStories.description": "Opowieść liczy się, gdy przeczytasz jeden z jej rozdziałów lub go wysłuchasz. Komiks liczy się, gdy go otworzysz.",
   "theWay.task.readerDays.title": "Czytaj w różne dni",
   "theWay.task.readerDays.progress": "Dni z czytaniem: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Liczy się każdy dzień, w którym czytasz. Dni nie muszą następować po sobie.",

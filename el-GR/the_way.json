@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Κάθε κεφάλαιο μετράει μία φορά, όσο συχνά κι αν επιστρέφετε σε αυτό.",
   "theWay.task.readerStories.title": "Διαβάστε διαφορετικές ιστορίες",
   "theWay.task.readerStories.progress": "Ιστορίες που διαβάσατε: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "Μια ιστορία μετράει μόλις διαβάσετε ένα από τα κεφάλαιά της.",
+  "theWay.task.readerStories.description": "Μια ιστορία μετράει μόλις διαβάσετε ή ακούσετε ένα από τα κεφάλαιά της. Ένα κόμικ μετράει μόλις το ανοίξετε.",
   "theWay.task.readerDays.title": "Διαβάστε σε διαφορετικές ημέρες",
   "theWay.task.readerDays.progress": "Ημέρες με ανάγνωση: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Κάθε ημέρα που διαβάζετε μετράει. Οι ημέρες δεν χρειάζεται να είναι συνεχόμενες.",

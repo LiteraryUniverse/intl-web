@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "প্রতিটি অধ্যায় একবারই গণনা হয়, আপনি যতবারই তাতে ফিরে আসুন না কেন।",
   "theWay.task.readerStories.title": "ভিন্ন ভিন্ন গল্প পড়ুন",
   "theWay.task.readerStories.progress": "পড়া গল্প: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "কোনো গল্পের একটি অধ্যায় পড়লেই সেই গল্পটি গণনা হয়।",
+  "theWay.task.readerStories.description": "কোনো গল্পের একটি অধ্যায় পড়লে বা শুনলেই সেই গল্পটি গণনা হয়। কোনো কমিক্স খুললেই সেটি গণনা হয়।",
   "theWay.task.readerDays.title": "ভিন্ন ভিন্ন দিনে পড়ুন",
   "theWay.task.readerDays.progress": "পড়ার দিন: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "যেদিনই আপনি পড়েন, সেদিনটি গণনা হয়। দিনগুলি পরপর হতে হবে না।",

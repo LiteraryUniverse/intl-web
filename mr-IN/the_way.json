@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "तुम्ही कितीही वेळा परत आलात तरी प्रत्येक अध्याय एकदाच मोजला जातो.",
   "theWay.task.readerStories.title": "वेगवेगळ्या कथा वाचा",
   "theWay.task.readerStories.progress": "वाचलेल्या कथा: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "कथेचा एक अध्याय वाचला की ती कथा मोजली जाते.",
+  "theWay.task.readerStories.description": "कथेचा एक अध्याय वाचला किंवा ऐकला की ती कथा मोजली जाते. कॉमिक उघडले की ते कॉमिक मोजले जाते.",
   "theWay.task.readerDays.title": "वेगवेगळ्या दिवशी वाचा",
   "theWay.task.readerDays.progress": "वाचनाचे दिवस: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "तुम्ही वाचलेला प्रत्येक दिवस मोजला जातो. दिवस सलग असण्याची गरज नाही.",

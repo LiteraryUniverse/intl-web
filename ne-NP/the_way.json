@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "तपाईं जति पटक फर्के पनि प्रत्येक अध्याय एक पटक मात्र गनिन्छ।",
   "theWay.task.readerStories.title": "फरक-फरक कथाहरू पढ्नुहोस्",
   "theWay.task.readerStories.progress": "पढिएका कथाहरू: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "कथाको एउटा अध्याय पढेपछि त्यो कथा गनिन्छ।",
+  "theWay.task.readerStories.description": "कथाको एउटा अध्याय पढेपछि वा सुनेपछि त्यो कथा गनिन्छ। कमिक खोलेपछि त्यो कमिक गनिन्छ।",
   "theWay.task.readerDays.title": "फरक-फरक दिनमा पढ्नुहोस्",
   "theWay.task.readerDays.progress": "पढेका दिनहरू: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "तपाईंले पढेको हरेक दिन गनिन्छ। दिनहरू लगातार हुनु पर्दैन।",

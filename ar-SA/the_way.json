@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "يُحتسب كل فصل مرة واحدة مهما تكررت عودتك إليه.",
   "theWay.task.readerStories.title": "قراءة قصص مختلفة",
   "theWay.task.readerStories.progress": "القصص المقروءة: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "تُحتسب القصة بعد أن تقرأ أحد فصولها.",
+  "theWay.task.readerStories.description": "تُحتسب القصة بعد أن تقرأ أحد فصولها أو تستمع إليه. تُحتسب القصة المصورة بمجرد أن تفتحها.",
   "theWay.task.readerDays.title": "القراءة في أيام مختلفة",
   "theWay.task.readerDays.progress": "أيام القراءة: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "يُحتسب كل يوم تقرأ فيه. لا يشترط أن تكون الأيام متتالية.",

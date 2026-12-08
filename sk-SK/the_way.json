@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Každá kapitola sa počíta len raz, nech sa k nej vraciate akokoľvek často.",
   "theWay.task.readerStories.title": "Čítať rôzne príbehy",
   "theWay.task.readerStories.progress": "Čítané príbehy: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "Príbeh sa počíta, len čo prečítate jednu z jeho kapitol.",
+  "theWay.task.readerStories.description": "Príbeh sa počíta, len čo prečítate alebo si vypočujete jednu z jeho kapitol. Komiks sa počíta, len čo ho otvoríte.",
   "theWay.task.readerDays.title": "Čítať v rôzne dni",
   "theWay.task.readerDays.progress": "Dni s čítaním: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Počíta sa každý deň, keď čítate. Dni nemusia ísť po sebe.",

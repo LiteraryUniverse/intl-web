@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Каждая глава засчитывается один раз, сколько бы раз Вы к ней ни возвращались.",
   "theWay.task.readerStories.title": "Читайте разные истории",
   "theWay.task.readerStories.progress": "Прочитано историй: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "История засчитывается, как только Вы прочитаете одну из её глав.",
+  "theWay.task.readerStories.description": "История засчитывается, как только Вы прочитаете или прослушаете одну из её глав. Комикс засчитывается, как только Вы его откроете.",
   "theWay.task.readerDays.title": "Читайте в разные дни",
   "theWay.task.readerDays.progress": "Дней с чтением: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Засчитывается каждый день, когда Вы читаете. Дни не обязательно должны идти подряд.",

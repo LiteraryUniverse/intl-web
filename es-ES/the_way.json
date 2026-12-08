@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Cada capítulo cuenta una sola vez, por muchas veces que vuelvas a él.",
   "theWay.task.readerStories.title": "Lee historias diferentes",
   "theWay.task.readerStories.progress": "Historias leídas: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "Una historia cuenta cuando has leído uno de sus capítulos.",
+  "theWay.task.readerStories.description": "Una historia cuenta cuando has leído o escuchado uno de sus capítulos. Un cómic cuenta cuando lo abres.",
   "theWay.task.readerDays.title": "Lee en días diferentes",
   "theWay.task.readerDays.progress": "Días con lectura: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Cada día que lees cuenta. No hace falta que los días sean seguidos.",

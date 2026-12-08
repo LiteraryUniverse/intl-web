@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Minden fejezet egyszer számít, akárhányszor térsz vissza hozzá.",
   "theWay.task.readerStories.title": "Olvass különböző történeteket",
   "theWay.task.readerStories.progress": "Olvasott történetek: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "Egy történet akkor számít, ha már elolvastad egy fejezetét.",
+  "theWay.task.readerStories.description": "Egy történet akkor számít, ha már elolvastad vagy meghallgattad egy fejezetét. Egy képregény akkor számít, ha megnyitottad.",
   "theWay.task.readerDays.title": "Olvass különböző napokon",
   "theWay.task.readerDays.progress": "Olvasással töltött napok: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Minden nap számít, amikor olvasol. A napoknak nem kell egymást követniük.",

@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "같은 챕터는 몇 번을 다시 읽어도 한 번만 집계됩니다.",
   "theWay.task.readerStories.title": "다양한 스토리 읽기",
   "theWay.task.readerStories.progress": "읽은 스토리: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "스토리의 챕터를 하나 읽으면 그 스토리가 집계됩니다.",
+  "theWay.task.readerStories.description": "스토리의 챕터를 하나 읽거나 들으면 그 스토리가 집계됩니다. 만화는 열면 집계됩니다.",
   "theWay.task.readerDays.title": "여러 날에 걸쳐 읽기",
   "theWay.task.readerDays.progress": "읽은 날: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "읽은 날은 모두 집계됩니다. 연속된 날이 아니어도 됩니다.",

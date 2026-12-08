@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "మీరు ఎన్నిసార్లు తిరిగి వచ్చినా ప్రతి అధ్యాయం ఒక్కసారే లెక్కించబడుతుంది.",
   "theWay.task.readerStories.title": "వేర్వేరు కథలు చదవండి",
   "theWay.task.readerStories.progress": "చదివిన కథలు: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "ఒక కథలోని ఒక అధ్యాయాన్ని చదివిన వెంటనే ఆ కథ లెక్కలోకి వస్తుంది.",
+  "theWay.task.readerStories.description": "ఒక కథలోని ఒక అధ్యాయాన్ని చదివిన లేదా విన్న వెంటనే ఆ కథ లెక్కలోకి వస్తుంది. కామిక్‌ను తెరిచిన వెంటనే అది లెక్కలోకి వస్తుంది.",
   "theWay.task.readerDays.title": "వేర్వేరు రోజుల్లో చదవండి",
   "theWay.task.readerDays.progress": "చదివిన రోజులు: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "మీరు చదివిన ప్రతి రోజూ లెక్కలోకి వస్తుంది. రోజులు వరుసగా ఉండాల్సిన అవసరం లేదు.",

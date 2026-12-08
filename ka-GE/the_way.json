@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "თითოეული თავი ერთხელ ითვლება, რამდენჯერაც არ უნდა დაუბრუნდეთ მას.",
   "theWay.task.readerStories.title": "წაიკითხეთ სხვადასხვა ისტორია",
   "theWay.task.readerStories.progress": "წაკითხული ისტორიები: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "ისტორია ითვლება, როგორც კი მის ერთ თავს წაიკითხავთ.",
+  "theWay.task.readerStories.description": "ისტორია ითვლება, როგორც კი მის ერთ თავს წაიკითხავთ ან მოისმენთ. კომიქსი ითვლება, როგორც კი მას გახსნით.",
   "theWay.task.readerDays.title": "იკითხეთ სხვადასხვა დღეს",
   "theWay.task.readerDays.progress": "კითხვის დღეები: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "ითვლება ყოველი დღე, როცა კითხულობთ. აუცილებელი არ არის, დღეები ერთმანეთს მიჰყვებოდეს.",

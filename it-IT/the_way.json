@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Ogni capitolo conta una sola volta, per quante volte tu ci ritorni.",
   "theWay.task.readerStories.title": "Leggi storie diverse",
   "theWay.task.readerStories.progress": "Storie lette: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "Una storia conta quando ne hai letto un capitolo.",
+  "theWay.task.readerStories.description": "Una storia conta quando ne hai letto o ascoltato un capitolo. Un fumetto conta quando lo apri.",
   "theWay.task.readerDays.title": "Leggi in giorni diversi",
   "theWay.task.readerDays.progress": "Giorni di lettura: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Ogni giorno in cui leggi conta. Non serve che i giorni siano consecutivi.",

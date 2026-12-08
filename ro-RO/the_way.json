@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Fiecare capitol contează o singură dată, oricât de des revii la el.",
   "theWay.task.readerStories.title": "Citește povești diferite",
   "theWay.task.readerStories.progress": "Povești citite: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "O poveste contează după ce ai citit unul dintre capitolele ei.",
+  "theWay.task.readerStories.description": "O poveste contează după ce ai citit sau ai ascultat unul dintre capitolele ei. O bandă desenată contează după ce o deschizi.",
   "theWay.task.readerDays.title": "Citește în zile diferite",
   "theWay.task.readerDays.progress": "Zile cu lectură: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Fiecare zi în care citești contează. Zilele nu trebuie să fie la rând.",

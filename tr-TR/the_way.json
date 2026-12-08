@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Her bölüm, ona kaç kez dönerseniz dönün yalnızca bir kez sayılır.",
   "theWay.task.readerStories.title": "Farklı hikayeler okuyun",
   "theWay.task.readerStories.progress": "Okunan hikayeler: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "Bir hikaye, bölümlerinden birini okuduğunuzda sayılır.",
+  "theWay.task.readerStories.description": "Bir hikaye, bölümlerinden birini okuduğunuzda veya dinlediğinizde sayılır. Bir çizgi roman ise açtığınızda sayılır.",
   "theWay.task.readerDays.title": "Farklı günlerde okuyun",
   "theWay.task.readerDays.progress": "Okuma yapılan günler: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Okuduğunuz her gün sayılır. Günlerin art arda olması gerekmez.",

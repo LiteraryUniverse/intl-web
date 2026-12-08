@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "દરેક અધ્યાય એક જ વાર ગણાય છે, ભલે તમે તેના પર ગમે તેટલી વાર પાછા આવો.",
   "theWay.task.readerStories.title": "જુદી જુદી વાર્તાઓ વાંચો",
   "theWay.task.readerStories.progress": "વાંચેલી વાર્તાઓ: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "તમે વાર્તાનો એક અધ્યાય વાંચો એટલે તે વાર્તા ગણાય છે.",
+  "theWay.task.readerStories.description": "તમે વાર્તાનો એક અધ્યાય વાંચો કે સાંભળો એટલે તે વાર્તા ગણાય છે. તમે કૉમિક ખોલો એટલે તે કૉમિક ગણાય છે.",
   "theWay.task.readerDays.title": "જુદા જુદા દિવસે વાંચો",
   "theWay.task.readerDays.progress": "વાંચનના દિવસો: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "તમે વાંચો તે દરેક દિવસ ગણાય છે. દિવસો સળંગ હોવા જરૂરી નથી.",

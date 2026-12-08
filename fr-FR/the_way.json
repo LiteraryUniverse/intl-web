@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Chaque chapitre compte une seule fois, même si vous y revenez souvent.",
   "theWay.task.readerStories.title": "Lire des histoires différentes",
   "theWay.task.readerStories.progress": "Histoires lues : {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "Une histoire compte dès que vous avez lu l'un de ses chapitres.",
+  "theWay.task.readerStories.description": "Une histoire compte dès que vous avez lu ou écouté l'un de ses chapitres. Une bande dessinée compte dès que vous l'ouvrez.",
   "theWay.task.readerDays.title": "Lire à des jours différents",
   "theWay.task.readerDays.progress": "Jours de lecture : {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Chaque jour où vous lisez compte. Les jours n'ont pas besoin de se suivre.",

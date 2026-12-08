@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "प्रत्येक अध्याय एक्के बेर गनल जाइत अछि, अहाँ ओहि पर कतबो बेर घुरि कऽ आबी।",
   "theWay.task.readerStories.title": "अलग-अलग कथा पढ़ू",
   "theWay.task.readerStories.progress": "पढ़ल गेल कथा: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "कोनो कथाक एकटा अध्याय पढ़ि लेलाक बाद ओ कथा गनल जाइत अछि।",
+  "theWay.task.readerStories.description": "कोनो कथाक एकटा अध्याय पढ़ि वा सुनि लेलाक बाद ओ कथा गनल जाइत अछि। कोनो कॉमिक खोललाक बाद ओ कॉमिक गनल जाइत अछि।",
   "theWay.task.readerDays.title": "अलग-अलग दिन पढ़ू",
   "theWay.task.readerDays.progress": "पढ़बाक दिन: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "जाहि दिन अहाँ पढ़ैत छी, से दिन गनल जाइत अछि। दिन सभ लगातार होयब जरूरी नहि अछि।",

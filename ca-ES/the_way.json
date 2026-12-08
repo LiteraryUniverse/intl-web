@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Cada capítol compta una sola vegada, per més cops que hi tornis.",
   "theWay.task.readerStories.title": "Llegeix històries diferents",
   "theWay.task.readerStories.progress": "Històries llegides: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "Una història compta quan n'has llegit un capítol.",
+  "theWay.task.readerStories.description": "Una història compta quan n'has llegit o escoltat un capítol. Un còmic compta quan l'obres.",
   "theWay.task.readerDays.title": "Llegeix en dies diferents",
   "theWay.task.readerDays.progress": "Dies amb lectura: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Cada dia que llegeixes compta. Els dies no han de ser seguits.",

@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Each chapter counts once, however often you come back to it.",
   "theWay.task.readerStories.title": "Read different stories",
   "theWay.task.readerStories.progress": "Stories read: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "A story counts once you have read one of its chapters.",
+  "theWay.task.readerStories.description": "A story counts once you have read or listened to one of its chapters. A comic counts once you open it.",
   "theWay.task.readerDays.title": "Read on different days",
   "theWay.task.readerDays.progress": "Days with reading: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Every day you read counts. The days do not have to be in a row.",

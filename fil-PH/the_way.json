@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Isang beses lang binibilang ang bawat kabanata, gaano man kadalas mo itong balikan.",
   "theWay.task.readerStories.title": "Magbasa ng iba't ibang kwento",
   "theWay.task.readerStories.progress": "Mga kwentong nabasa: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "Binibilang ang isang kwento kapag nabasa mo na ang isa sa mga kabanata nito.",
+  "theWay.task.readerStories.description": "Binibilang ang isang kwento kapag nabasa o napakinggan mo na ang isa sa mga kabanata nito. Binibilang ang isang komiks kapag binuksan mo ito.",
   "theWay.task.readerDays.title": "Magbasa sa iba't ibang araw",
   "theWay.task.readerDays.progress": "Mga araw na nagbasa ka: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Binibilang ang bawat araw na nagbabasa ka. Hindi kailangang magkakasunod ang mga araw.",

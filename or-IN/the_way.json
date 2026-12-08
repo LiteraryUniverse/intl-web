@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "ଆପଣ ଯେତେଥର ଫେରି ଆସିଲେ ମଧ୍ୟ ପ୍ରତ୍ୟେକ ଅଧ୍ୟାୟ ଥରେ ମାତ୍ର ଗଣାଯାଏ।",
   "theWay.task.readerStories.title": "ଭିନ୍ନ ଭିନ୍ନ କାହାଣୀ ପଢ଼ନ୍ତୁ",
   "theWay.task.readerStories.progress": "ପଢ଼ାଯାଇଥିବା କାହାଣୀ: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "କାହାଣୀର ଗୋଟିଏ ଅଧ୍ୟାୟ ପଢ଼ିଲେ ସେହି କାହାଣୀ ଗଣାଯାଏ।",
+  "theWay.task.readerStories.description": "କାହାଣୀର ଗୋଟିଏ ଅଧ୍ୟାୟ ପଢ଼ିଲେ କିମ୍ବା ଶୁଣିଲେ ସେହି କାହାଣୀ ଗଣାଯାଏ। କମିକ୍ ଖୋଲିଲେ ସେହି କମିକ୍ ଗଣାଯାଏ।",
   "theWay.task.readerDays.title": "ଭିନ୍ନ ଭିନ୍ନ ଦିନରେ ପଢ଼ନ୍ତୁ",
   "theWay.task.readerDays.progress": "ପଢ଼ିଥିବା ଦିନ: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "ଆପଣ ପଢ଼ୁଥିବା ପ୍ରତ୍ୟେକ ଦିନ ଗଣାଯାଏ। ଦିନଗୁଡ଼ିକ ଲଗାତାର ହେବା ଦରକାର ନାହିଁ।",

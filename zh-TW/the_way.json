@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "每個章節只計算一次，無論您重讀多少次。",
   "theWay.task.readerStories.title": "閱讀不同的故事",
   "theWay.task.readerStories.progress": "已讀故事：{currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "只要讀過故事中的一個章節，該故事就會計入。",
+  "theWay.task.readerStories.description": "只要讀過或收聽過故事中的一個章節，該故事就會計入。漫畫只要開啟就會計入。",
   "theWay.task.readerDays.title": "在不同的日子閱讀",
   "theWay.task.readerDays.progress": "閱讀天數：{currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "您閱讀的每一天都會計入，不必連續。",

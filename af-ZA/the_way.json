@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Elke hoofstuk tel een keer, maak nie saak hoe dikwels jy daarna terugkeer nie.",
   "theWay.task.readerStories.title": "Lees verskillende stories",
   "theWay.task.readerStories.progress": "Stories gelees: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "'n Storie tel sodra jy een van sy hoofstukke gelees het.",
+  "theWay.task.readerStories.description": "'n Storie tel sodra jy een van sy hoofstukke gelees of daarna geluister het. 'n Strokiesprent tel sodra jy dit oopmaak.",
   "theWay.task.readerDays.title": "Lees op verskillende dae",
   "theWay.task.readerDays.progress": "Dae waarop jy gelees het: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Elke dag waarop jy lees, tel. Die dae hoef nie ná mekaar te wees nie.",

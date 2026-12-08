@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "நீங்கள் எத்தனை முறை திரும்பி வந்தாலும் ஒவ்வொரு அத்தியாயமும் ஒரு முறை மட்டுமே கணக்கிடப்படும்.",
   "theWay.task.readerStories.title": "வெவ்வேறு கதைகளைப் படியுங்கள்",
   "theWay.task.readerStories.progress": "படித்த கதைகள்: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "ஒரு கதையின் ஓர் அத்தியாயத்தைப் படித்ததும் அந்தக் கதை கணக்கிடப்படும்.",
+  "theWay.task.readerStories.description": "ஒரு கதையின் ஓர் அத்தியாயத்தைப் படித்ததும் அல்லது கேட்டதும் அந்தக் கதை கணக்கிடப்படும். ஒரு காமிக்கைத் திறந்ததும் அது கணக்கிடப்படும்.",
   "theWay.task.readerDays.title": "வெவ்வேறு நாட்களில் படியுங்கள்",
   "theWay.task.readerDays.progress": "படித்த நாட்கள்: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "நீங்கள் படிக்கும் ஒவ்வொரு நாளும் கணக்கிடப்படும். நாட்கள் தொடர்ச்சியாக இருக்க வேண்டியதில்லை.",

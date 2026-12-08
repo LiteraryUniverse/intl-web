@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "ជំពូកនីមួយៗរាប់តែម្តង ទោះបីអ្នកត្រឡប់មកអានវាប៉ុន្មានដងក៏ដោយ។",
   "theWay.task.readerStories.title": "អានរឿងផ្សេងៗគ្នា",
   "theWay.task.readerStories.progress": "រឿងដែលបានអាន៖ {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "រឿងមួយត្រូវបានរាប់ នៅពេលអ្នកបានអានជំពូកណាមួយរបស់វា។",
+  "theWay.task.readerStories.description": "រឿងមួយត្រូវបានរាប់ នៅពេលអ្នកបានអាន ឬស្ដាប់ជំពូកណាមួយរបស់វា។ សៀវភៅតុក្កតាមួយត្រូវបានរាប់ នៅពេលអ្នកបើកវា។",
   "theWay.task.readerDays.title": "អាននៅថ្ងៃផ្សេងៗគ្នា",
   "theWay.task.readerDays.progress": "ថ្ងៃដែលបានអាន៖ {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "រាល់ថ្ងៃដែលអ្នកអានត្រូវបានរាប់។ ថ្ងៃទាំងនោះមិនចាំបាច់ជាប់គ្នាទេ។",

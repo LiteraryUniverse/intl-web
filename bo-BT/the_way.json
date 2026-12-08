@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "ལེའུ་རེ་རེ་ཐེངས་གཅིག་མ་གཏོགས་མི་རྩི། ཁྱེད་ཐེངས་ག་ཚོད་ཕྱིར་ལོག་ཀྱང་འདྲ།",
   "theWay.task.readerStories.title": "སྒྲུང་མི་འདྲ་བ་ཀློག་པ།",
   "theWay.task.readerStories.progress": "ཀློག་ཟིན་པའི་སྒྲུང: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "སྒྲུང་ཞིག་གི་ལེའུ་གཅིག་ཀློག་ཚར་ན་སྒྲུང་དེ་རྩི་གི་རེད།",
+  "theWay.task.readerStories.description": "སྒྲུང་ཞིག་གི་ལེའུ་གཅིག་ཀློག་ཚར་བའམ་ཉན་ཚར་ན་སྒྲུང་དེ་རྩི་གི་རེད། རི་མོའི་སྒྲུང་ཞིག་ཁ་ཕྱེས་ན་དེ་རྩི་གི་རེད།",
   "theWay.task.readerDays.title": "ཉིན་མི་འདྲ་བར་ཀློག་པ།",
   "theWay.task.readerDays.progress": "ཀློག་པའི་ཉིན་གྲངས: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "ཁྱེད་ཀྱིས་ཀློག་པའི་ཉིན་རེ་རེ་རྩི་གི་རེད། ཉིན་དེ་དག་བར་མ་ཆད་པ་ཡིན་མི་དགོས།",

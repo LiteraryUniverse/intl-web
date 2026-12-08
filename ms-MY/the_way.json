@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Setiap bab dikira sekali sahaja, tidak kira berapa kerap anda kembali membacanya.",
   "theWay.task.readerStories.title": "Baca cerita yang berbeza",
   "theWay.task.readerStories.progress": "Cerita dibaca: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "Sesebuah cerita dikira sebaik sahaja anda membaca salah satu babnya.",
+  "theWay.task.readerStories.description": "Sesebuah cerita dikira sebaik sahaja anda membaca atau mendengar salah satu babnya. Sesebuah komik dikira sebaik sahaja anda membukanya.",
   "theWay.task.readerDays.title": "Baca pada hari yang berbeza",
   "theWay.task.readerDays.progress": "Hari membaca: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Setiap hari anda membaca akan dikira. Hari-hari itu tidak perlu berturut-turut.",

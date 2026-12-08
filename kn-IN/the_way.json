@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "ನೀವು ಎಷ್ಟೇ ಬಾರಿ ಮರಳಿ ಬಂದರೂ ಪ್ರತಿ ಅಧ್ಯಾಯವನ್ನು ಒಮ್ಮೆ ಮಾತ್ರ ಎಣಿಸಲಾಗುತ್ತದೆ.",
   "theWay.task.readerStories.title": "ಬೇರೆ ಬೇರೆ ಕಥೆಗಳನ್ನು ಓದಿ",
   "theWay.task.readerStories.progress": "ಓದಿದ ಕಥೆಗಳು: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "ಕಥೆಯ ಒಂದು ಅಧ್ಯಾಯವನ್ನು ಓದಿದ ಕೂಡಲೇ ಆ ಕಥೆಯನ್ನು ಎಣಿಸಲಾಗುತ್ತದೆ.",
+  "theWay.task.readerStories.description": "ಕಥೆಯ ಒಂದು ಅಧ್ಯಾಯವನ್ನು ಓದಿದ ಅಥವಾ ಕೇಳಿದ ಕೂಡಲೇ ಆ ಕಥೆಯನ್ನು ಎಣಿಸಲಾಗುತ್ತದೆ. ಕಾಮಿಕ್ ಅನ್ನು ತೆರೆದ ಕೂಡಲೇ ಅದನ್ನು ಎಣಿಸಲಾಗುತ್ತದೆ.",
   "theWay.task.readerDays.title": "ಬೇರೆ ಬೇರೆ ದಿನಗಳಲ್ಲಿ ಓದಿ",
   "theWay.task.readerDays.progress": "ಓದಿದ ದಿನಗಳು: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "ನೀವು ಓದುವ ಪ್ರತಿ ದಿನವೂ ಎಣಿಕೆಯಾಗುತ್ತದೆ. ದಿನಗಳು ಸತತವಾಗಿರಬೇಕಾಗಿಲ್ಲ.",

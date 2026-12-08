@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "প্ৰতিটো অধ্যায় এবাৰহে গণনা কৰা হয়, আপুনি যিমানবাৰেই তালৈ উভতি নাহক কিয়।",
   "theWay.task.readerStories.title": "বেলেগ বেলেগ গল্প পঢ়ক",
   "theWay.task.readerStories.progress": "পঢ়া গল্প: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "কোনো গল্পৰ এটা অধ্যায় পঢ়িলেই সেই গল্পটো গণনা কৰা হয়।",
+  "theWay.task.readerStories.description": "কোনো গল্পৰ এটা অধ্যায় পঢ়িলে বা শুনিলেই সেই গল্পটো গণনা কৰা হয়। কোনো কমিক খুলিলেই সেই কমিকখন গণনা কৰা হয়।",
   "theWay.task.readerDays.title": "বেলেগ বেলেগ দিনত পঢ়ক",
   "theWay.task.readerDays.progress": "পঢ়া দিন: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "আপুনি পঢ়া প্ৰতিটো দিন গণনা কৰা হয়। দিনবোৰ একেৰাহে হোৱাৰ প্ৰয়োজন নাই।",

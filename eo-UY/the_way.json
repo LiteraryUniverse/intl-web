@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Ĉiu ĉapitro kalkuliĝas unu fojon, kiom ajn ofte vi revenas al ĝi.",
   "theWay.task.readerStories.title": "Legu diversajn rakontojn",
   "theWay.task.readerStories.progress": "Legitaj rakontoj: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "Rakonto kalkuliĝas, kiam vi legis unu el ĝiaj ĉapitroj.",
+  "theWay.task.readerStories.description": "Rakonto kalkuliĝas, kiam vi legis aŭ aŭskultis unu el ĝiaj ĉapitroj. Komikso kalkuliĝas, kiam vi malfermas ĝin.",
   "theWay.task.readerDays.title": "Legu en diversaj tagoj",
   "theWay.task.readerDays.progress": "Tagoj kun legado: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Ĉiu tago, en kiu vi legas, kalkuliĝas. La tagoj ne devas esti sinsekvaj.",

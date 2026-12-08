@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "हर अध्याय एक ही बार गिना जाता है, चाहे आप उस पर कितनी भी बार लौटें।",
   "theWay.task.readerStories.title": "अलग-अलग कहानियाँ पढ़ें",
   "theWay.task.readerStories.progress": "पढ़ी गई कहानियाँ: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "कोई कहानी तब गिनी जाती है जब आप उसका एक अध्याय पढ़ लेते हैं।",
+  "theWay.task.readerStories.description": "कोई कहानी तब गिनी जाती है जब आप उसका एक अध्याय पढ़ या सुन लेते हैं। कोई कॉमिक तब गिनी जाती है जब आप उसे खोलते हैं।",
   "theWay.task.readerDays.title": "अलग-अलग दिनों में पढ़ें",
   "theWay.task.readerDays.progress": "पढ़ने वाले दिन: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "जिस भी दिन आप पढ़ते हैं, वह गिना जाता है। दिनों का लगातार होना ज़रूरी नहीं है।",

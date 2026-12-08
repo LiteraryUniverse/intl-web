@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "ro pagbu cu se kancu paroi .i ju do za'ure'u tcidu py",
   "theWay.task.readerStories.title": "tcidu lo vrici lisri",
   "theWay.task.readerStories.progress": "se tcidu lisri: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "lo lisri cu se kancu ba lo nu do tcidu pa pagbu be ly",
+  "theWay.task.readerStories.description": "lo lisri cu se kancu ba lo nu do tcidu ja tirna pa pagbu be ly .i lo pixra lisri cu se kancu ba lo nu do kargau ri",
   "theWay.task.readerDays.title": "tcidu ca lo vrici djedi",
   "theWay.task.readerDays.progress": "tcidu djedi: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "ro djedi poi do tcidu ca ke'a cu se kancu .i na sarcu fa lo nu lo djedi cu simxu lo ka lamji",

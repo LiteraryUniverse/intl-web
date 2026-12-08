@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Iga peatükk läheb arvesse ühe korra, ükskõik kui tihti te selle juurde tagasi tulete.",
   "theWay.task.readerStories.title": "Lugege erinevaid lugusid",
   "theWay.task.readerStories.progress": "Loetud lugusid: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "Lugu läheb arvesse, kui olete lugenud ühe selle peatüki.",
+  "theWay.task.readerStories.description": "Lugu läheb arvesse, kui olete lugenud või kuulanud ühe selle peatüki. Koomiks läheb arvesse, kui selle avate.",
   "theWay.task.readerDays.title": "Lugege eri päevadel",
   "theWay.task.readerDays.progress": "Lugemispäevi: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Iga päev, mil loete, läheb arvesse. Päevad ei pea olema järjest.",

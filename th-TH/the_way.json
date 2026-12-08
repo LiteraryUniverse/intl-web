@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "แต่ละบทจะนับเพียงครั้งเดียว ไม่ว่าคุณจะกลับมาอ่านบ่อยแค่ไหน",
   "theWay.task.readerStories.title": "อ่านเรื่องราวที่หลากหลาย",
   "theWay.task.readerStories.progress": "เรื่องราวที่อ่านแล้ว: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "เรื่องราวจะถูกนับเมื่อคุณอ่านบทใดบทหนึ่งของเรื่องนั้นแล้ว",
+  "theWay.task.readerStories.description": "เรื่องราวจะถูกนับเมื่อคุณอ่านหรือฟังบทใดบทหนึ่งของเรื่องนั้นแล้ว ส่วนการ์ตูนจะถูกนับเมื่อคุณเปิดเรื่องนั้น",
   "theWay.task.readerDays.title": "อ่านในวันที่ต่างกัน",
   "theWay.task.readerDays.progress": "จำนวนวันที่อ่าน: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "ทุกวันที่คุณอ่านจะถูกนับ โดยไม่จำเป็นต้องเป็นวันที่ติดต่อกัน",

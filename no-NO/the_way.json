@@ -137,7 +137,7 @@
   "theWay.task.readerChapters.description": "Hvert kapittel teller én gang, uansett hvor ofte du kommer tilbake til det.",
   "theWay.task.readerStories.title": "Les forskjellige historier",
   "theWay.task.readerStories.progress": "Leste historier: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerStories.description": "En historie teller når du har lest ett av kapitlene i den.",
+  "theWay.task.readerStories.description": "En historie teller når du har lest eller lyttet til ett av kapitlene i den. En tegneserie teller når du åpner den.",
   "theWay.task.readerDays.title": "Les på forskjellige dager",
   "theWay.task.readerDays.progress": "Dager med lesing: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerDays.description": "Hver dag du leser, teller. Dagene trenger ikke å komme på rad.",
