@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "Oorsignotas van die storie",
   "workshop.ai.context.notes.universe": "Heelalnotas",
   "workshop.ai.context.openChapter": "Oop hoofstuk",
+  "workshop.ai.context.openEntry": "Oop inskrywing",
   "workshop.ai.context.entries": "{count, plural, one {# inskrywing} other {# inskrywings}}",
   "workshop.ai.context.entriesOmitted": "Hierdie ensiklopedie is te groot om inskrywing vir inskrywing te lys. Kies volgens kategorie.",
   "workshop.ai.context.preset.label": "Voorinstelling",

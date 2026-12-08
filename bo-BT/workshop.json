@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "སྒྲུང་གི་སྤྱིར་གཟིགས་ཟིན་བྲིས",
   "workshop.ai.context.notes.universe": "འཇིག་རྟེན་གྱི་ཟིན་བྲིས",
   "workshop.ai.context.openChapter": "ཁ་ཕྱེས་པའི་ལེའུ",
+  "workshop.ai.context.openEntry": "ཁ་ཕྱེས་པའི་ཚན་པ",
   "workshop.ai.context.entries": "{count, plural, other {ཐོ་འགོད་ #}}",
   "workshop.ai.context.entriesOmitted": "བརྡ་འཚོལ་འདི་ཆེ་དྲགས་པས་ཐོ་འགོད་རེ་རེ་བཞིན་འགོད་མི་ཐུབ། དབྱེ་ཚན་ལྟར་འདེམས་རོགས།",
   "workshop.ai.context.preset.label": "སྔོན་སྒྲིག",

@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "Catetan ringkesan satua",
   "workshop.ai.context.notes.universe": "Catetan jagat",
   "workshop.ai.context.openChapter": "Bab sané kabuka",
+  "workshop.ai.context.openEntry": "Éntri sané kabuka",
   "workshop.ai.context.entries": "{count, plural, one {# entri} other {# entri}}",
   "workshop.ai.context.entriesOmitted": "Ensiklopedi puniki ageng pisan, nenten prasida kadaftarang entri nyabran entri. Pilih manut kategori.",
   "workshop.ai.context.preset.label": "Preset",

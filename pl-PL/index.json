@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "Notatki poglądowe opowieści",
   "workshop.ai.context.notes.universe": "Notatki uniwersum",
   "workshop.ai.context.openChapter": "Otwarty rozdział",
+  "workshop.ai.context.openEntry": "Otwarte hasło",
   "workshop.ai.context.entries": "{count, plural, one {# wpis} few {# wpisy} many {# wpisów} other {# wpisu}}",
   "workshop.ai.context.entriesOmitted": "Ta encyklopedia jest zbyt duża, aby wyświetlić każdy wpis osobno. Wybierz według kategorii.",
   "workshop.ai.context.preset.label": "Zestaw ustawień",

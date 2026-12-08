@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "କାହାଣୀର ସାରାଂଶ ଟିପ୍ପଣୀ",
   "workshop.ai.context.notes.universe": "ବିଶ୍ୱର ଟିପ୍ପଣୀ",
   "workshop.ai.context.openChapter": "ଖୋଲା ଅଧ୍ୟାୟ",
+  "workshop.ai.context.openEntry": "ଖୋଲା ପ୍ରବିଷ୍ଟି",
   "workshop.ai.context.entries": "{count, plural, one {# ପ୍ରବିଷ୍ଟି} other {# ପ୍ରବିଷ୍ଟି}}",
   "workshop.ai.context.entriesOmitted": "ଏହି ବିଶ୍ୱକୋଷ ଏତେ ବଡ଼ ଯେ ପ୍ରତ୍ୟେକ ପ୍ରବିଷ୍ଟିକୁ ଅଲଗା ଭାବେ ଦେଖାଇ ହେବ ନାହିଁ। ବର୍ଗ ଅନୁସାରେ ବାଛନ୍ତୁ।",
   "workshop.ai.context.preset.label": "ପ୍ରିସେଟ୍",

@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "ਕਹਾਣੀ ਦੇ ਵੇਰਵੇ ਨੋਟਸ",
   "workshop.ai.context.notes.universe": "ਬ੍ਰਹਿਮੰਡ ਦੇ ਨੋਟਸ",
   "workshop.ai.context.openChapter": "ਖੁੱਲ੍ਹਾ ਅਧਿਆਇ",
+  "workshop.ai.context.openEntry": "ਖੁੱਲ੍ਹੀ ਐਂਟਰੀ",
   "workshop.ai.context.entries": "{count, plural, one {# ਇੰਦਰਾਜ਼} other {# ਇੰਦਰਾਜ਼}}",
   "workshop.ai.context.entriesOmitted": "ਇਹ ਵਿਸ਼ਵਕੋਸ਼ ਇੰਨਾ ਵੱਡਾ ਹੈ ਕਿ ਹਰ ਇੰਦਰਾਜ਼ ਨੂੰ ਵੱਖਰੇ ਤੌਰ ਉੱਤੇ ਨਹੀਂ ਦਿਖਾਇਆ ਜਾ ਸਕਦਾ। ਸ਼੍ਰੇਣੀ ਅਨੁਸਾਰ ਚੁਣੋ।",
   "workshop.ai.context.preset.label": "ਪ੍ਰੀਸੈੱਟ",

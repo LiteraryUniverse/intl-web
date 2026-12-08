@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "കഥയുടെ അവലോകന നോട്ടുകൾ",
   "workshop.ai.context.notes.universe": "ബ്രഹ്മാണ്ഡത്തിന്റെ നോട്ടുകൾ",
   "workshop.ai.context.openChapter": "തുറന്നിരിക്കുന്ന അദ്ധ്യായം",
+  "workshop.ai.context.openEntry": "തുറന്നിരിക്കുന്ന എൻട്രി",
   "workshop.ai.context.entries": "{count, plural, one {# എൻട്രി} other {# എൻട്രികൾ}}",
   "workshop.ai.context.entriesOmitted": "ഈ വിജ്ഞാനകോശം ഓരോ എൻട്രിയായി പട്ടികപ്പെടുത്താൻ കഴിയാത്തത്ര വലുതാണ്. വിഭാഗം അനുസരിച്ച് തിരഞ്ഞെടുക്കുക.",
   "workshop.ai.context.preset.label": "പ്രീസെറ്റ്",

@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "Nota gambaran keseluruhan cerita",
   "workshop.ai.context.notes.universe": "Nota univers",
   "workshop.ai.context.openChapter": "Bab terbuka",
+  "workshop.ai.context.openEntry": "Entri terbuka",
   "workshop.ai.context.entries": "{count, plural, other {# entri}}",
   "workshop.ai.context.entriesOmitted": "Ensiklopedia ini terlalu besar untuk disenaraikan entri demi entri. Pilih mengikut kategori.",
   "workshop.ai.context.preset.label": "Pratetap",

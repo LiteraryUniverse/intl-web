@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "Overzichtsnotities van het verhaal",
   "workshop.ai.context.notes.universe": "Universumnotities",
   "workshop.ai.context.openChapter": "Geopend hoofdstuk",
+  "workshop.ai.context.openEntry": "Geopend item",
   "workshop.ai.context.entries": "{count, plural, one {# item} other {# items}}",
   "workshop.ai.context.entriesOmitted": "Deze encyclopedie is te groot om elk item apart te tonen. Kies per categorie.",
   "workshop.ai.context.preset.label": "Voorinstelling",

@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "Mga tala sa pangkalahatan ng kuwento",
   "workshop.ai.context.notes.universe": "Mga tala ng uniberso",
   "workshop.ai.context.openChapter": "Nakabukas na kabanata",
+  "workshop.ai.context.openEntry": "Nakabukas na entry",
   "workshop.ai.context.entries": "{count, plural, one {# entry} other {# entry}}",
   "workshop.ai.context.entriesOmitted": "Masyadong malaki ang ensiklopedyang ito para ilista ang bawat entry. Pumili ayon sa kategorya.",
   "workshop.ai.context.preset.label": "Preset",

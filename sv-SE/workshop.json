@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "Berättelsens översiktliga anteckningar",
   "workshop.ai.context.notes.universe": "Universumanteckningar",
   "workshop.ai.context.openChapter": "Öppet kapitel",
+  "workshop.ai.context.openEntry": "Öppet inlägg",
   "workshop.ai.context.entries": "{count, plural, one {# inlägg} other {# inlägg}}",
   "workshop.ai.context.entriesOmitted": "Den här encyklopedin är för stor för att visa varje inlägg för sig. Välj efter kategori.",
   "workshop.ai.context.preset.label": "Förinställning",

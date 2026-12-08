@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "Poznámky z přehledu příběhu",
   "workshop.ai.context.notes.universe": "Poznámky k vesmíru",
   "workshop.ai.context.openChapter": "Otevřená kapitola",
+  "workshop.ai.context.openEntry": "Otevřené heslo",
   "workshop.ai.context.entries": "{count, plural, one {# heslo} few {# hesla} many {# hesla} other {# hesel}}",
   "workshop.ai.context.entriesOmitted": "Tato encyklopedie je příliš rozsáhlá na to, aby se vypsala heslo po hesle. Vybírejte podle kategorií.",
   "workshop.ai.context.preset.label": "Předvolba",

@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "Notas gerais da história",
   "workshop.ai.context.notes.universe": "Notas do universo",
   "workshop.ai.context.openChapter": "Capítulo aberto",
+  "workshop.ai.context.openEntry": "Entrada aberta",
   "workshop.ai.context.entries": "{count, plural, one {# entrada} many {# entradas} other {# entradas}}",
   "workshop.ai.context.entriesOmitted": "Esta enciclopédia é demasiado grande para listar entrada a entrada. Escolha por categoria.",
   "workshop.ai.context.preset.label": "Predefinição",

@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "Catatan ringkasan cerita",
   "workshop.ai.context.notes.universe": "Catatan universe",
   "workshop.ai.context.openChapter": "Bab yang terbuka",
+  "workshop.ai.context.openEntry": "Entri yang terbuka",
   "workshop.ai.context.entries": "{count, plural, other {# entri}}",
   "workshop.ai.context.entriesOmitted": "Ensiklopedia ini terlalu besar untuk ditampilkan entri demi entri. Pilih berdasarkan kategori.",
   "workshop.ai.context.preset.label": "Prasetel",

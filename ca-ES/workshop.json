@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "Notes del resum de la història",
   "workshop.ai.context.notes.universe": "Notes de l'univers",
   "workshop.ai.context.openChapter": "Capítol obert",
+  "workshop.ai.context.openEntry": "Entrada oberta",
   "workshop.ai.context.entries": "{count, plural, one {# entrada} many {# d'entrades} other {# entrades}}",
   "workshop.ai.context.entriesOmitted": "Aquesta enciclopèdia és massa gran per llistar-la entrada per entrada. Tria per categoria.",
   "workshop.ai.context.preset.label": "Plantilla",

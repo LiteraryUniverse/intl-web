@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "Обзорные заметки к истории",
   "workshop.ai.context.notes.universe": "Заметки о вселенной",
   "workshop.ai.context.openChapter": "Открытая глава",
+  "workshop.ai.context.openEntry": "Открытая статья",
   "workshop.ai.context.entries": "{count, plural, one {# статья} few {# статьи} many {# статей} other {# статьи}}",
   "workshop.ai.context.entriesOmitted": "Эта энциклопедия слишком велика, чтобы показывать каждую статью отдельно. Выбирайте по категориям.",
   "workshop.ai.context.preset.label": "Пресет",

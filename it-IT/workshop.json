@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "Note generali della storia",
   "workshop.ai.context.notes.universe": "Note dell'universo",
   "workshop.ai.context.openChapter": "Capitolo aperto",
+  "workshop.ai.context.openEntry": "Voce aperta",
   "workshop.ai.context.entries": "{count, plural, one {# voce} many {# di voci} other {# voci}}",
   "workshop.ai.context.entriesOmitted": "Questa enciclopedia è troppo grande per essere elencata voce per voce. Scegli per categoria.",
   "workshop.ai.context.preset.label": "Preimpostazione",

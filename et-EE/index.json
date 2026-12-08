@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "Loo ülevaatemärkmed",
   "workshop.ai.context.notes.universe": "Universumi märkmed",
   "workshop.ai.context.openChapter": "Avatud peatükk",
+  "workshop.ai.context.openEntry": "Avatud kirje",
   "workshop.ai.context.entries": "{count, plural, one {# kirje} other {# kirjet}}",
   "workshop.ai.context.entriesOmitted": "See entsüklopeedia on kirjete ükshaaval loetlemiseks liiga suur. Vali kategooria järgi.",
   "workshop.ai.context.preset.label": "Eelseadistus",

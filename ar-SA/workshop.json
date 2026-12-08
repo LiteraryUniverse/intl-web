@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "ملاحظات النظرة العامة على القصة",
   "workshop.ai.context.notes.universe": "ملاحظات الكون",
   "workshop.ai.context.openChapter": "الفصل المفتوح",
+  "workshop.ai.context.openEntry": "الإدخال المفتوح",
   "workshop.ai.context.entries": "{count, plural, zero {# إدخال} one {إدخال واحد} two {إدخالان} few {# إدخالات} many {# إدخالًا} other {# إدخال}}",
   "workshop.ai.context.entriesOmitted": "هذه الموسوعة أكبر من أن تُعرض إدخالًا إدخالًا. اختر حسب التصنيف.",
   "workshop.ai.context.preset.label": "إعداد مسبق",

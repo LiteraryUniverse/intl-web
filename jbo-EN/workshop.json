@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "lisri ralju notci",
   "workshop.ai.context.notes.universe": "munje notci",
   "workshop.ai.context.openChapter": "kalri ckupau",
+  "workshop.ai.context.openEntry": "kalri vreji",
   "workshop.ai.context.entries": "{count, plural, one {# datni pagbu} other {# datni pagbu}}",
   "workshop.ai.context.entriesOmitted": "le vi vlaste cu dukse le ka barda kei le nu liste ro datni pagbu .i ko cuxna sepi'o le klesi",
   "workshop.ai.context.preset.label": "se rejgau cuxna",

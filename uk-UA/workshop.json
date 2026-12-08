@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "Оглядові нотатки до історії",
   "workshop.ai.context.notes.universe": "Нотатки всесвіту",
   "workshop.ai.context.openChapter": "Відкритий розділ",
+  "workshop.ai.context.openEntry": "Відкрита стаття",
   "workshop.ai.context.entries": "{count, plural, one {# стаття} few {# статті} many {# статей} other {# статті}}",
   "workshop.ai.context.entriesOmitted": "Ця енциклопедія завелика, щоб показувати кожну статтю окремо. Вибирайте за категоріями.",
   "workshop.ai.context.preset.label": "Шаблон",

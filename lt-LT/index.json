@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "Apibendrintos istorijos pastabos",
   "workshop.ai.context.notes.universe": "Visatos pastabos",
   "workshop.ai.context.openChapter": "Atidarytas skyrius",
+  "workshop.ai.context.openEntry": "Atidarytas įrašas",
   "workshop.ai.context.entries": "{count, plural, one {# įrašas} few {# įrašai} many {# įrašo} other {# įrašų}}",
   "workshop.ai.context.entriesOmitted": "Ši enciklopedija per didelė, kad būtų galima pateikti kiekvieną įrašą atskirai. Rinkitės pagal kategoriją.",
   "workshop.ai.context.preset.label": "Rinkinys",

@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "కథ అవలోకనం గమనికలు",
   "workshop.ai.context.notes.universe": "యూనివర్స్ గమనికలు",
   "workshop.ai.context.openChapter": "తెరిచి ఉన్న అధ్యాయం",
+  "workshop.ai.context.openEntry": "తెరిచి ఉన్న ఎంట్రీ",
   "workshop.ai.context.entries": "{count, plural, one {# ఎంట్రీ} other {# ఎంట్రీలు}}",
   "workshop.ai.context.entriesOmitted": "ఈ విజ్ఞానకోశం ఒక్కో ఎంట్రీని జాబితా చేయడానికి చాలా పెద్దది. వర్గం వారీగా ఎంచుకోండి.",
   "workshop.ai.context.preset.label": "ప్రీసెట్",

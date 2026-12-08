@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "Ghi chú tổng quan của câu chuyện",
   "workshop.ai.context.notes.universe": "Ghi chú vũ trụ",
   "workshop.ai.context.openChapter": "Chương đang mở",
+  "workshop.ai.context.openEntry": "Mục đang mở",
   "workshop.ai.context.entries": "{count, plural, other {# mục}}",
   "workshop.ai.context.entriesOmitted": "Bách khoa toàn thư này quá lớn để liệt kê từng mục. Hãy chọn theo danh mục.",
   "workshop.ai.context.preset.label": "Thiết lập sẵn",

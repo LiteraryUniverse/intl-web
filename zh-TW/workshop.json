@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "故事概述筆記",
   "workshop.ai.context.notes.universe": "宇宙筆記",
   "workshop.ai.context.openChapter": "開啟中的章節",
+  "workshop.ai.context.openEntry": "開啟中的條目",
   "workshop.ai.context.entries": "{count, plural, other {# 個條目}}",
   "workshop.ai.context.entriesOmitted": "這部百科全書太大，無法逐一列出條目。請依分類選擇。",
   "workshop.ai.context.preset.label": "預設組合",

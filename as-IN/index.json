@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "গল্পৰ ওভাৰভিউ নোটস",
   "workshop.ai.context.notes.universe": "ব্ৰহ্মাণ্ডৰ নোটস",
   "workshop.ai.context.openChapter": "খোলা অধ্যায়",
+  "workshop.ai.context.openEntry": "খোলা প্ৰৱিষ্টি",
   "workshop.ai.context.entries": "{count, plural, one {# টা প্ৰৱিষ্টি} other {# টা প্ৰৱিষ্টি}}",
   "workshop.ai.context.entriesOmitted": "এই বিশ্বকোষখন ইমান ডাঙৰ যে প্ৰতিটো প্ৰৱিষ্টি তালিকাভুক্ত কৰিব নোৱাৰি। শ্ৰেণী অনুসৰি বাছনি কৰক।",
   "workshop.ai.context.preset.label": "প্ৰিছেট",

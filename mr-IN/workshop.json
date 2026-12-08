@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "कथेच्या अवलोकन टिपा",
   "workshop.ai.context.notes.universe": "ब्रह्मांडाच्या टिपा",
   "workshop.ai.context.openChapter": "उघडलेला अध्याय",
+  "workshop.ai.context.openEntry": "उघडलेली नोंद",
   "workshop.ai.context.entries": "{count, plural, one {# नोंद} other {# नोंदी}}",
   "workshop.ai.context.entriesOmitted": "हा विश्वकोश प्रत्येक नोंद स्वतंत्रपणे दाखवण्यासाठी खूप मोठा आहे. श्रेणीनुसार निवडा.",
   "workshop.ai.context.preset.label": "प्रीसेट",

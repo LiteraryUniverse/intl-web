@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "Tarinan yleiskatsausmuistiinpanot",
   "workshop.ai.context.notes.universe": "Universumin muistiinpanot",
   "workshop.ai.context.openChapter": "Avoin luku",
+  "workshop.ai.context.openEntry": "Avoin merkintä",
   "workshop.ai.context.entries": "{count, plural, one {# merkintä} other {# merkintää}}",
   "workshop.ai.context.entriesOmitted": "Tämä tietosanakirja on liian suuri lueteltavaksi merkintä kerrallaan. Valitse kategorian mukaan.",
   "workshop.ai.context.preset.label": "Esiasetus",

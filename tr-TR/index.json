@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "Hikayenin genel notları",
   "workshop.ai.context.notes.universe": "Evren notları",
   "workshop.ai.context.openChapter": "Açık bölüm",
+  "workshop.ai.context.openEntry": "Açık giriş",
   "workshop.ai.context.entries": "{count, plural, one {# giriş} other {# giriş}}",
   "workshop.ai.context.entriesOmitted": "Bu ansiklopedi, girişleri tek tek listelemek için çok büyük. Kategoriye göre seçin.",
   "workshop.ai.context.preset.label": "Ön ayar",

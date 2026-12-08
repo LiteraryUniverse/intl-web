@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "הערות כלליות לסיפור",
   "workshop.ai.context.notes.universe": "הערות היקום",
   "workshop.ai.context.openChapter": "הפרק הפתוח",
+  "workshop.ai.context.openEntry": "הערך הפתוח",
   "workshop.ai.context.entries": "{count, plural, one {ערך אחד} two {שני ערכים} other {# ערכים}}",
   "workshop.ai.context.entriesOmitted": "האנציקלופדיה הזו גדולה מכדי להציג כל ערך בנפרד. בחרו לפי קטגוריה.",
   "workshop.ai.context.preset.label": "ערכה שמורה",

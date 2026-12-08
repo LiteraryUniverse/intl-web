@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "ისტორიის მიმოხილვის შენიშვნები",
   "workshop.ai.context.notes.universe": "სამყაროს შენიშვნები",
   "workshop.ai.context.openChapter": "გახსნილი თავი",
+  "workshop.ai.context.openEntry": "გახსნილი ჩანაწერი",
   "workshop.ai.context.entries": "{count, plural, one {# ჩანაწერი} other {# ჩანაწერი}}",
   "workshop.ai.context.entriesOmitted": "ეს ენციკლოპედია ძალიან დიდია იმისთვის, რომ ჩანაწერები სათითაოდ ჩამოითვალოს. აირჩიეთ კატეგორიის მიხედვით.",
   "workshop.ai.context.preset.label": "პრესეტი",

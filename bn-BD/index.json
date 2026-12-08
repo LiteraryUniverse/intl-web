@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "গল্পের সংক্ষিপ্ত বিবরণের নোট",
   "workshop.ai.context.notes.universe": "বিশ্বের নোট",
   "workshop.ai.context.openChapter": "খোলা অধ্যায়",
+  "workshop.ai.context.openEntry": "খোলা এন্ট্রি",
   "workshop.ai.context.entries": "{count, plural, one {#টি এন্ট্রি} other {#টি এন্ট্রি}}",
   "workshop.ai.context.entriesOmitted": "এই এনসাইক্লোপিডিয়া এত বড় যে প্রতিটি এন্ট্রি আলাদা করে দেখানো যায় না। বিভাগ অনুযায়ী বেছে নিন।",
   "workshop.ai.context.preset.label": "প্রিসেট",

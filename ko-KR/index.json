@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "이야기 개요 메모",
   "workshop.ai.context.notes.universe": "우주 메모",
   "workshop.ai.context.openChapter": "열려 있는 장",
+  "workshop.ai.context.openEntry": "열려 있는 항목",
   "workshop.ai.context.entries": "{count, plural, other {항목 #개}}",
   "workshop.ai.context.entriesOmitted": "이 백과사전은 너무 커서 항목별로 표시할 수 없습니다. 카테고리별로 선택하세요.",
   "workshop.ai.context.preset.label": "프리셋",

@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "Oversiktsnotater for historien",
   "workshop.ai.context.notes.universe": "Universnotater",
   "workshop.ai.context.openChapter": "Åpent kapittel",
+  "workshop.ai.context.openEntry": "Åpen oppføring",
   "workshop.ai.context.entries": "{count, plural, one {# oppføring} other {# oppføringer}}",
   "workshop.ai.context.entriesOmitted": "Dette leksikonet er for stort til å vise hver oppføring for seg. Velg etter kategori.",
   "workshop.ai.context.preset.label": "Forhåndsinnstilling",

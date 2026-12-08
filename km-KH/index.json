@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "កំណត់ចំណាំទូទៅនៃរឿង",
   "workshop.ai.context.notes.universe": "កំណត់ត្រាចក្រវាល",
   "workshop.ai.context.openChapter": "ជំពូកដែលកំពុងបើក",
+  "workshop.ai.context.openEntry": "ធាតុដែលកំពុងបើក",
   "workshop.ai.context.entries": "{count, plural, other {ធាតុ #}}",
   "workshop.ai.context.entriesOmitted": "សព្វវចនាធិប្បាយនេះធំពេក មិនអាចរាយម្តងមួយធាតុបានទេ។ សូមជ្រើសរើសតាមប្រភេទ។",
   "workshop.ai.context.preset.label": "ការកំណត់ជាមុន",

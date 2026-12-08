@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "ಕಥೆಯ ಅವಲೋಕನ ಟಿಪ್ಪಣಿಗಳು",
   "workshop.ai.context.notes.universe": "ವಿಶ್ವದ ಟಿಪ್ಪಣಿಗಳು",
   "workshop.ai.context.openChapter": "ತೆರೆದಿರುವ ಅಧ್ಯಾಯ",
+  "workshop.ai.context.openEntry": "ತೆರೆದಿರುವ ನಮೂದು",
   "workshop.ai.context.entries": "{count, plural, one {# ನಮೂದು} other {# ನಮೂದುಗಳು}}",
   "workshop.ai.context.entriesOmitted": "ಈ ವಿಶ್ವಕೋಶವು ಪ್ರತಿ ನಮೂದನ್ನು ಪಟ್ಟಿ ಮಾಡಲು ತುಂಬಾ ದೊಡ್ಡದಾಗಿದೆ. ವರ್ಗದ ಪ್ರಕಾರ ಆಯ್ಕೆಮಾಡಿ.",
   "workshop.ai.context.preset.label": "ಪ್ರಿಸೆಟ್",

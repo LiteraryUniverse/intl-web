@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "Notes d'aperçu de l'histoire",
   "workshop.ai.context.notes.universe": "Notes d'univers",
   "workshop.ai.context.openChapter": "Chapitre ouvert",
+  "workshop.ai.context.openEntry": "Entrée ouverte",
   "workshop.ai.context.entries": "{count, plural, one {# entrée} many {# d'entrées} other {# entrées}}",
   "workshop.ai.context.entriesOmitted": "Cette encyclopédie est trop volumineuse pour afficher chaque entrée. Choisissez par catégorie.",
   "workshop.ai.context.preset.label": "Préréglage",

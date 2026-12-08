@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "कहानी के अवलोकन नोट्स",
   "workshop.ai.context.notes.universe": "ब्रह्मांड नोट्स",
   "workshop.ai.context.openChapter": "खुला अध्याय",
+  "workshop.ai.context.openEntry": "खुली प्रविष्टि",
   "workshop.ai.context.entries": "{count, plural, one {# प्रविष्टि} other {# प्रविष्टियाँ}}",
   "workshop.ai.context.entriesOmitted": "यह ज्ञानकोश इतना बड़ा है कि हर प्रविष्टि अलग से नहीं दिखाई जा सकती। श्रेणी के अनुसार चुनें।",
   "workshop.ai.context.preset.label": "प्रीसेट",

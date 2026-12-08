@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "物語の概要メモ",
   "workshop.ai.context.notes.universe": "宇宙のメモ",
   "workshop.ai.context.openChapter": "開いている章",
+  "workshop.ai.context.openEntry": "開いている項目",
   "workshop.ai.context.entries": "{count, plural, other {#項目}}",
   "workshop.ai.context.entriesOmitted": "このエンサイクロペディアは大きすぎるため、項目を1件ずつ表示できません。カテゴリー単位で選んでください。",
   "workshop.ai.context.preset.label": "プリセット",

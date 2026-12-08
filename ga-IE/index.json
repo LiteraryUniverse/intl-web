@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "Nótaí forbhreathnaithe an scéil",
   "workshop.ai.context.notes.universe": "Nótaí na cruinne",
   "workshop.ai.context.openChapter": "Caibidil oscailte",
+  "workshop.ai.context.openEntry": "Iontráil oscailte",
   "workshop.ai.context.entries": "{count, plural, one {# iontráil} two {# iontráil} few {# iontráil} many {# n-iontráil} other {# iontráil}}",
   "workshop.ai.context.entriesOmitted": "Tá an eagnaíocht seo rómhór le gach iontráil a liostú ina haonar. Roghnaigh de réir catagóire.",
   "workshop.ai.context.preset.label": "Réamhshocrú",

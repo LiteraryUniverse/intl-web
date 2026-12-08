@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "Anotações gerais da história",
   "workshop.ai.context.notes.universe": "Notas do universo",
   "workshop.ai.context.openChapter": "Capítulo aberto",
+  "workshop.ai.context.openEntry": "Verbete aberto",
   "workshop.ai.context.entries": "{count, plural, one {# verbete} many {# verbetes} other {# verbetes}}",
   "workshop.ai.context.entriesOmitted": "Esta enciclopédia é grande demais para listar verbete por verbete. Escolha por categoria.",
   "workshop.ai.context.preset.label": "Predefinição",

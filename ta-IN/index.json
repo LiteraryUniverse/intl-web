@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "கதை மேலோட்டக் குறிப்புகள்",
   "workshop.ai.context.notes.universe": "உலகக் குறிப்புகள்",
   "workshop.ai.context.openChapter": "திறந்துள்ள அத்தியாயம்",
+  "workshop.ai.context.openEntry": "திறந்துள்ள பதிவு",
   "workshop.ai.context.entries": "{count, plural, one {# பதிவு} other {# பதிவுகள்}}",
   "workshop.ai.context.entriesOmitted": "இந்தக் கலைக்களஞ்சியம் ஒவ்வொரு பதிவாகப் பட்டியலிட முடியாத அளவுக்குப் பெரியது. வகை வாரியாகத் தேர்ந்தெடுங்கள்.",
   "workshop.ai.context.preset.label": "முன்னமைவு",

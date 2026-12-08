@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "Σημειώσεις επισκόπησης ιστορίας",
   "workshop.ai.context.notes.universe": "Σημειώσεις σύμπαντος",
   "workshop.ai.context.openChapter": "Ανοιχτό κεφάλαιο",
+  "workshop.ai.context.openEntry": "Ανοιχτή καταχώρηση",
   "workshop.ai.context.entries": "{count, plural, one {# καταχώρηση} other {# καταχωρήσεις}}",
   "workshop.ai.context.entriesOmitted": "Αυτή η εγκυκλοπαίδεια είναι πολύ μεγάλη για να εμφανιστεί καταχώρηση προς καταχώρηση. Επιλέξτε ανά κατηγορία.",
   "workshop.ai.context.preset.label": "Προρύθμιση",

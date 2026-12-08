@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "Story overview notes",
   "workshop.ai.context.notes.universe": "Universe notes",
   "workshop.ai.context.openChapter": "Open chapter",
+  "workshop.ai.context.openEntry": "Open entry",
   "workshop.ai.context.entries": "{count, plural, one {# entry} other {# entries}}",
   "workshop.ai.context.entriesOmitted": "This encyclopedia is too large to list entry by entry. Choose by category.",
   "workshop.ai.context.preset.label": "Preset",

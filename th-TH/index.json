@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "บันทึกภาพรวมของเรื่อง",
   "workshop.ai.context.notes.universe": "บันทึกจักรวาล",
   "workshop.ai.context.openChapter": "ตอนที่เปิดอยู่",
+  "workshop.ai.context.openEntry": "รายการที่เปิดอยู่",
   "workshop.ai.context.entries": "{count, plural, other {# รายการ}}",
   "workshop.ai.context.entriesOmitted": "สารานุกรมนี้ใหญ่เกินกว่าจะแสดงทีละรายการ โปรดเลือกตามหมวดหมู่",
   "workshop.ai.context.preset.label": "ชุดค่าที่ตั้งไว้",

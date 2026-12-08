@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "Noter fra historiens overblik",
   "workshop.ai.context.notes.universe": "Universets noter",
   "workshop.ai.context.openChapter": "Åbent kapitel",
+  "workshop.ai.context.openEntry": "Åbent opslag",
   "workshop.ai.context.entries": "{count, plural, one {# opslag} other {# opslag}}",
   "workshop.ai.context.entriesOmitted": "Denne encyklopædi er for stor til at blive vist opslag for opslag. Vælg efter kategori.",
   "workshop.ai.context.preset.label": "Forudindstilling",

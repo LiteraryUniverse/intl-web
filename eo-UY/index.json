@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "Superrigardo-notoj de la rakonto",
   "workshop.ai.context.notes.universe": "Notoj de la universo",
   "workshop.ai.context.openChapter": "Malfermita ĉapitro",
+  "workshop.ai.context.openEntry": "Malfermita ero",
   "workshop.ai.context.entries": "{count, plural, one {# ero} other {# eroj}}",
   "workshop.ai.context.entriesOmitted": "Ĉi tiu enciklopedio estas tro granda por listigi ĉiun eron aparte. Elektu laŭ kategorio.",
   "workshop.ai.context.preset.label": "Antaŭagordo",

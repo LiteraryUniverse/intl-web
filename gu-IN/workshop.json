@@ -1478,6 +1478,7 @@
   "workshop.ai.context.notes.story": "વાર્તાની ઝાંખી નોંધો",
   "workshop.ai.context.notes.universe": "બ્રહ્માંડની નોંધો",
   "workshop.ai.context.openChapter": "ખુલ્લો અધ્યાય",
+  "workshop.ai.context.openEntry": "ખુલ્લી એન્ટ્રી",
   "workshop.ai.context.entries": "{count, plural, one {# એન્ટ્રી} other {# એન્ટ્રીઓ}}",
   "workshop.ai.context.entriesOmitted": "આ મહાકોશ એટલો મોટો છે કે દરેક એન્ટ્રી અલગથી બતાવી શકાતી નથી. વર્ગ પ્રમાણે પસંદ કરો.",
   "workshop.ai.context.preset.label": "પ્રીસેટ",

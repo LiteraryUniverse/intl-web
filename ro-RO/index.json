@@ -9178,6 +9178,7 @@
   "workshop.ai.context.notes.story": "Note de prezentare ale poveștii",
   "workshop.ai.context.notes.universe": "Notițele universului",
   "workshop.ai.context.openChapter": "Capitol deschis",
+  "workshop.ai.context.openEntry": "Intrare deschisă",
   "workshop.ai.context.entries": "{count, plural, one {# intrare} few {# intrări} other {# de intrări}}",
   "workshop.ai.context.entriesOmitted": "Această enciclopedie este prea mare pentru a afișa fiecare intrare. Alege după categorie.",
   "workshop.ai.context.preset.label": "Presetare",
