@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "Dias com leitura",
   "theWay.readerLevel.stats.library": "Obras na sua biblioteca",
   "theWay.readerLevel.stats.comments": "Comentários escritos",
+  "theWay.readerLevel.stats.likes": "Curtidas recebidas",
   "theWay.readerLevel.stats.finished": "Histórias concluídas",
   "theWay.readerLevel.stats.finishedMonth": "Histórias concluídas neste mês",
   "theWay.readerLevel.stats.genres": "Gêneros explorados",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "Todo o tempo que você passa ouvindo audiolivros é somado.",
   "theWay.task.readerFixes.title": "Sugerir correções de erros de digitação",
   "theWay.task.readerFixes.progress": "Correções de erros de digitação aplicadas: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Quando você encontrar um erro de digitação em um capítulo, sugira uma correção. Ela conta assim que o autor a aplica."
+  "theWay.task.readerFixes.description": "Quando você encontrar um erro de digitação em um capítulo, sugira uma correção. Ela conta assim que o autor a aplica.",
+  "theWay.task.readerLikes.title": "Ganhar curtidas",
+  "theWay.task.readerLikes.progress": "Curtidas recebidas: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Toda curtida que outra pessoa der ao seu comentário, publicação no feed ou publicação no fórum conta. Suas próprias curtidas não contam."
 }

@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "വായിച്ച ദിവസങ്ങൾ",
   "theWay.readerLevel.stats.library": "നിങ്ങളുടെ ലൈബ്രറിയിലെ കൃതികൾ",
   "theWay.readerLevel.stats.comments": "എഴുതിയ അഭിപ്രായങ്ങൾ",
+  "theWay.readerLevel.stats.likes": "ലഭിച്ച ഇഷ്ടങ്ങൾ",
   "theWay.readerLevel.stats.finished": "പൂർത്തിയാക്കിയ കഥകൾ",
   "theWay.readerLevel.stats.finishedMonth": "ഈ മാസം പൂർത്തിയാക്കിയ കഥകൾ",
   "theWay.readerLevel.stats.genres": "പരിചയപ്പെട്ട വിഭാഗങ്ങൾ",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "ഓഡിയോബുക്കുകൾ കേൾക്കാൻ നിങ്ങൾ ചെലവഴിക്കുന്ന സമയമെല്ലാം കൂട്ടിച്ചേർക്കും.",
   "theWay.task.readerFixes.title": "അക്ഷരത്തെറ്റ് തിരുത്തലുകൾ നിർദ്ദേശിക്കുക",
   "theWay.task.readerFixes.progress": "പ്രയോഗിച്ച അക്ഷരത്തെറ്റ് തിരുത്തലുകൾ: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "ഒരു അദ്ധ്യായത്തിൽ അക്ഷരത്തെറ്റ് കണ്ടാൽ തിരുത്ത് നിർദ്ദേശിക്കുക. രചയിതാവ് അത് പ്രയോഗിച്ചാൽ അത് കണക്കാക്കും."
+  "theWay.task.readerFixes.description": "ഒരു അദ്ധ്യായത്തിൽ അക്ഷരത്തെറ്റ് കണ്ടാൽ തിരുത്ത് നിർദ്ദേശിക്കുക. രചയിതാവ് അത് പ്രയോഗിച്ചാൽ അത് കണക്കാക്കും.",
+  "theWay.task.readerLikes.title": "ഇഷ്ടങ്ങൾ നേടുക",
+  "theWay.task.readerLikes.progress": "ലഭിച്ച ഇഷ്ടങ്ങൾ: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "നിങ്ങളുടെ അഭിപ്രായത്തിനോ ഫീഡ് പോസ്റ്റിനോ ഫോറം പോസ്റ്റിനോ മറ്റൊരാൾ നൽകുന്ന ഓരോ ഇഷ്ടവും കണക്കാക്കും. നിങ്ങളുടെ സ്വന്തം ഇഷ്ടങ്ങൾ കണക്കാക്കില്ല."
 }

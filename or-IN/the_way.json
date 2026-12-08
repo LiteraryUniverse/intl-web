@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "ପଢ଼ିଥିବା ଦିନ",
   "theWay.readerLevel.stats.library": "ଆପଣଙ୍କ ଲାଇବ୍ରେରୀରେ ଥିବା ରଚନା",
   "theWay.readerLevel.stats.comments": "ଲେଖାଯାଇଥିବା ମତାମତ",
+  "theWay.readerLevel.stats.likes": "ମିଳିଥିବା ପସନ୍ଦ",
   "theWay.readerLevel.stats.finished": "ଶେଷ ପର୍ଯ୍ୟନ୍ତ ପଢ଼ାଯାଇଥିବା କାହାଣୀ",
   "theWay.readerLevel.stats.finishedMonth": "ଏହି ମାସରେ ଶେଷ ପର୍ଯ୍ୟନ୍ତ ପଢ଼ାଯାଇଥିବା କାହାଣୀ",
   "theWay.readerLevel.stats.genres": "ଅନ୍ୱେଷଣ କରାଯାଇଥିବା ଧାରା",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "ଆପଣ ଅଡିଓବୁକ୍ ଶୁଣିବାରେ ବିତାଇଥିବା ସମସ୍ତ ସମୟ ଯୋଡ଼ାଯାଏ।",
   "theWay.task.readerFixes.title": "ବନାନ ସଂଶୋଧନର ପ୍ରସ୍ତାବ ଦିଅନ୍ତୁ",
   "theWay.task.readerFixes.progress": "ଲାଗୁ ହୋଇଥିବା ବନାନ ସଂଶୋଧନ: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "ଅଧ୍ୟାୟରେ ବନାନ ଭୁଲ ଦେଖିଲେ ସଂଶୋଧନର ପ୍ରସ୍ତାବ ଦିଅନ୍ତୁ। ଲେଖକ ଏହାକୁ ଲାଗୁ କଲେ ଏହା ଗଣାଯାଏ।"
+  "theWay.task.readerFixes.description": "ଅଧ୍ୟାୟରେ ବନାନ ଭୁଲ ଦେଖିଲେ ସଂଶୋଧନର ପ୍ରସ୍ତାବ ଦିଅନ୍ତୁ। ଲେଖକ ଏହାକୁ ଲାଗୁ କଲେ ଏହା ଗଣାଯାଏ।",
+  "theWay.task.readerLikes.title": "ପସନ୍ଦ ଅର୍ଜନ କରନ୍ତୁ",
+  "theWay.task.readerLikes.progress": "ମିଳିଥିବା ପସନ୍ଦ: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "ଆପଣଙ୍କ ମନ୍ତବ୍ୟ, ଫିଡ୍ ପୋଷ୍ଟ କିମ୍ବା ଫୋରମ୍ ପୋଷ୍ଟକୁ ଅନ୍ୟ କେହି ଦେଇଥିବା ପ୍ରତ୍ୟେକ ପସନ୍ଦ ଗଣାଯାଏ। ଆପଣଙ୍କ ନିଜ ପସନ୍ଦ ଗଣାଯାଏ ନାହିଁ।"
 }

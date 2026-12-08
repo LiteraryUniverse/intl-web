@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "Ημέρες με ανάγνωση",
   "theWay.readerLevel.stats.library": "Έργα στη βιβλιοθήκη σας",
   "theWay.readerLevel.stats.comments": "Σχόλια που γράψατε",
+  "theWay.readerLevel.stats.likes": "«Μου αρέσει» που λάβατε",
   "theWay.readerLevel.stats.finished": "Ιστορίες που ολοκληρώσατε",
   "theWay.readerLevel.stats.finishedMonth": "Ιστορίες που ολοκληρώσατε αυτόν τον μήνα",
   "theWay.readerLevel.stats.genres": "Είδη που εξερευνήσατε",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "Όλος ο χρόνος που περνάτε ακούγοντας ηχητικά βιβλία αθροίζεται.",
   "theWay.task.readerFixes.title": "Προτείνετε διορθώσεις τυπογραφικών",
   "theWay.task.readerFixes.progress": "Διορθώσεις τυπογραφικών που εφαρμόστηκαν: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Όταν εντοπίσετε ένα τυπογραφικό λάθος σε ένα κεφάλαιο, προτείνετε μια διόρθωση. Μετράει μόλις ο συγγραφέας την εφαρμόσει."
+  "theWay.task.readerFixes.description": "Όταν εντοπίσετε ένα τυπογραφικό λάθος σε ένα κεφάλαιο, προτείνετε μια διόρθωση. Μετράει μόλις ο συγγραφέας την εφαρμόσει.",
+  "theWay.task.readerLikes.title": "Αποκτήστε «Μου αρέσει»",
+  "theWay.task.readerLikes.progress": "«Μου αρέσει» που λάβατε: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Μετράει κάθε «Μου αρέσει» που δίνει κάποιος άλλος στο σχόλιο, στη δημοσίευση ροής ή στη δημοσίευση φόρουμ σας. Τα δικά σας «Μου αρέσει» δεν μετράνε."
 }

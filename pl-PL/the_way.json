@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "Dni z czytaniem",
   "theWay.readerLevel.stats.library": "Utwory w Twojej biblioteczce",
   "theWay.readerLevel.stats.comments": "Napisane komentarze",
+  "theWay.readerLevel.stats.likes": "Otrzymane polubienia",
   "theWay.readerLevel.stats.finished": "Ukończone opowieści",
   "theWay.readerLevel.stats.finishedMonth": "Opowieści ukończone w tym miesiącu",
   "theWay.readerLevel.stats.genres": "Poznane gatunki",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "Cały czas spędzony na słuchaniu audiobooków się sumuje.",
   "theWay.task.readerFixes.title": "Proponuj poprawki literówek",
   "theWay.task.readerFixes.progress": "Zastosowane poprawki literówek: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Gdy zauważysz literówkę w rozdziale, zaproponuj poprawkę. Liczy się, gdy autor ją zastosuje."
+  "theWay.task.readerFixes.description": "Gdy zauważysz literówkę w rozdziale, zaproponuj poprawkę. Liczy się, gdy autor ją zastosuje.",
+  "theWay.task.readerLikes.title": "Zdobywaj polubienia",
+  "theWay.task.readerLikes.progress": "Otrzymane polubienia: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Liczy się każde polubienie, które ktoś inny da Twojemu komentarzowi, wpisowi w aktualnościach lub postowi na forum. Własne polubienia się nie liczą."
 }

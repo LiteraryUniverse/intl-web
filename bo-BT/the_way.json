@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "ཀློག་པའི་ཉིན་གྲངས",
   "theWay.readerLevel.stats.library": "ཁྱེད་ཀྱི་དཔེ་མཛོད་ནང་གི་བརྩམས་ཆོས",
   "theWay.readerLevel.stats.comments": "བྲིས་ཟིན་པའི་མཆན",
+  "theWay.readerLevel.stats.likes": "ཐོབ་པའི་དགའ་མོས",
   "theWay.readerLevel.stats.finished": "མཇུག་བར་ཀློག་ཟིན་པའི་སྒྲུང",
   "theWay.readerLevel.stats.finishedMonth": "ཟླ་བ་འདིར་མཇུག་བར་ཀློག་ཟིན་པའི་སྒྲུང",
   "theWay.readerLevel.stats.genres": "འཚོལ་ཞིབ་བྱས་པའི་རིགས་ཁག",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "ཁྱེད་ཀྱིས་སྒྲ་དེབ་ལ་ཉན་པའི་དུས་ཚོད་ཚང་མ་མཉམ་དུ་བསྡོམས་ཀྱི་རེད།",
   "theWay.task.readerFixes.title": "ཡིག་ནོར་བཅོས་སྒྲིག་གི་གྲོས་འཆར་འདོན་པ།",
   "theWay.task.readerFixes.progress": "བེད་སྤྱོད་བྱས་པའི་ཡིག་ནོར་བཅོས་སྒྲིག: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "ལེའུ་ཞིག་ནང་ཡིག་ནོར་མཐོང་ན་བཅོས་སྒྲིག་གི་གྲོས་འཆར་འདོན་རོགས། རྩོམ་པ་པོས་དེ་བེད་སྤྱོད་བྱས་རྗེས་རྩི་གི་རེད།"
+  "theWay.task.readerFixes.description": "ལེའུ་ཞིག་ནང་ཡིག་ནོར་མཐོང་ན་བཅོས་སྒྲིག་གི་གྲོས་འཆར་འདོན་རོགས། རྩོམ་པ་པོས་དེ་བེད་སྤྱོད་བྱས་རྗེས་རྩི་གི་རེད།",
+  "theWay.task.readerLikes.title": "དགའ་མོས་ཐོབ་པ།",
+  "theWay.task.readerLikes.progress": "ཐོབ་པའི་དགའ་མོས: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "གཞན་གྱིས་ཁྱེད་ཀྱི་མཆན་དང་། འཕྲིན་ཡིག་ (feed) ཀྱི་ཡིག་ཆ། ཚོགས་འདུའི་ཡིག་ཆ་ལ་བྱིན་པའི་དགའ་མོས་ཚང་མ་རྩིས་སུ་འཇུག ཁྱེད་རང་གི་དགའ་མོས་རྩི་གི་མ་རེད།"
 }

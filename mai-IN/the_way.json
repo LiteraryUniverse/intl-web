@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "पढ़बाक दिन",
   "theWay.readerLevel.stats.library": "अहाँक पुस्तकालयमे रचना",
   "theWay.readerLevel.stats.comments": "लिखल गेल टिप्पणी",
+  "theWay.readerLevel.stats.likes": "भेटल पसिन्न",
   "theWay.readerLevel.stats.finished": "पूरा कएल गेल कथा",
   "theWay.readerLevel.stats.finishedMonth": "एहि मास पूरा कएल गेल कथा",
   "theWay.readerLevel.stats.genres": "आजमाओल गेल विधा",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "अडियोबुक सुनबामे बिताओल अहाँक सभटा समय जुड़ैत जाइत अछि।",
   "theWay.task.readerFixes.title": "वर्तनी सुधार सुझाउ",
   "theWay.task.readerFixes.progress": "लागू भेल वर्तनी सुधार: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "जखन अहाँकेँ कोनो अध्यायमे वर्तनीक गलती देखाइ दिअए, तँ सुधार सुझाउ। लेखक ओकरा लागू करथि तखन ओ गनल जाइत अछि।"
+  "theWay.task.readerFixes.description": "जखन अहाँकेँ कोनो अध्यायमे वर्तनीक गलती देखाइ दिअए, तँ सुधार सुझाउ। लेखक ओकरा लागू करथि तखन ओ गनल जाइत अछि।",
+  "theWay.task.readerLikes.title": "पसिन्न पाउ",
+  "theWay.task.readerLikes.progress": "भेटल पसिन्न: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "अहाँक टिप्पणी, फीड पोस्ट वा फोरम पोस्टकेँ आन लोक जे पसिन्न दैत छथि, से सभ गनल जाइत अछि। अहाँक अपन पसिन्न नहि गनल जाइत अछि।"
 }

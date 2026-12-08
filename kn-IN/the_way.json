@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "ಓದಿದ ದಿನಗಳು",
   "theWay.readerLevel.stats.library": "ನಿಮ್ಮ ಗ್ರಂಥಾಲಯದಲ್ಲಿರುವ ಕೃತಿಗಳು",
   "theWay.readerLevel.stats.comments": "ಬರೆದ ಟಿಪ್ಪಣಿಗಳು",
+  "theWay.readerLevel.stats.likes": "ಪಡೆದ ಇಷ್ಟಗಳು",
   "theWay.readerLevel.stats.finished": "ಪೂರ್ಣಗೊಳಿಸಿದ ಕಥೆಗಳು",
   "theWay.readerLevel.stats.finishedMonth": "ಈ ತಿಂಗಳು ಪೂರ್ಣಗೊಳಿಸಿದ ಕಥೆಗಳು",
   "theWay.readerLevel.stats.genres": "ಅನ್ವೇಷಿಸಿದ ಪ್ರಕಾರಗಳು",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "ನೀವು ಆಡಿಯೊ ಪುಸ್ತಕಗಳನ್ನು ಕೇಳಲು ಕಳೆಯುವ ಎಲ್ಲ ಸಮಯವೂ ಸೇರುತ್ತಾ ಹೋಗುತ್ತದೆ.",
   "theWay.task.readerFixes.title": "ಮುದ್ರಣದೋಷ ತಿದ್ದುಪಡಿಗಳನ್ನು ಸೂಚಿಸಿ",
   "theWay.task.readerFixes.progress": "ಅನ್ವಯಿಸಿದ ಮುದ್ರಣದೋಷ ತಿದ್ದುಪಡಿಗಳು: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "ಅಧ್ಯಾಯದಲ್ಲಿ ಮುದ್ರಣದೋಷ ಕಂಡರೆ ತಿದ್ದುಪಡಿಯನ್ನು ಸೂಚಿಸಿ. ಲೇಖಕರು ಅದನ್ನು ಅನ್ವಯಿಸಿದ ಕೂಡಲೇ ಅದನ್ನು ಎಣಿಸಲಾಗುತ್ತದೆ."
+  "theWay.task.readerFixes.description": "ಅಧ್ಯಾಯದಲ್ಲಿ ಮುದ್ರಣದೋಷ ಕಂಡರೆ ತಿದ್ದುಪಡಿಯನ್ನು ಸೂಚಿಸಿ. ಲೇಖಕರು ಅದನ್ನು ಅನ್ವಯಿಸಿದ ಕೂಡಲೇ ಅದನ್ನು ಎಣಿಸಲಾಗುತ್ತದೆ.",
+  "theWay.task.readerLikes.title": "ಇಷ್ಟಗಳನ್ನು ಗಳಿಸಿ",
+  "theWay.task.readerLikes.progress": "ಪಡೆದ ಇಷ್ಟಗಳು: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "ಬೇರೆಯವರು ನಿಮ್ಮ ಕಾಮೆಂಟ್, ಫೀಡ್ ಪೋಸ್ಟ್ ಅಥವಾ ವೇದಿಕೆ ಪೋಸ್ಟ್‌ಗೆ ನೀಡುವ ಪ್ರತಿ ಇಷ್ಟವನ್ನೂ ಎಣಿಸಲಾಗುತ್ತದೆ. ನಿಮ್ಮ ಸ್ವಂತ ಇಷ್ಟಗಳನ್ನು ಎಣಿಸಲಾಗುವುದಿಲ್ಲ."
 }

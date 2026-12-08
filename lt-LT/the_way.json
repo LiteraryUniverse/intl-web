@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "Dienų, kai skaitėte",
   "theWay.readerLevel.stats.library": "Kūrinių jūsų bibliotekoje",
   "theWay.readerLevel.stats.comments": "Parašyta komentarų",
+  "theWay.readerLevel.stats.likes": "Gauta patiktukų",
   "theWay.readerLevel.stats.finished": "Baigta istorijų",
   "theWay.readerLevel.stats.finishedMonth": "Šį mėnesį baigta istorijų",
   "theWay.readerLevel.stats.genres": "Atrasta žanrų",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "Visas laikas, kurį klausotės garso knygų, sumuojamas.",
   "theWay.task.readerFixes.title": "Siūlykite rašybos klaidų taisymus",
   "theWay.task.readerFixes.progress": "Pritaikyta rašybos klaidų taisymų: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Pastebėję rašybos klaidą skyriuje, pasiūlykite taisymą. Jis įskaičiuojamas, kai autorius jį pritaiko."
+  "theWay.task.readerFixes.description": "Pastebėję rašybos klaidą skyriuje, pasiūlykite taisymą. Jis įskaičiuojamas, kai autorius jį pritaiko.",
+  "theWay.task.readerLikes.title": "Gaukite patiktukų",
+  "theWay.task.readerLikes.progress": "Gauta patiktukų: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Skaičiuojamas kiekvienas patiktukas, kurį kitas žmogus skiria jūsų komentarui, srauto įrašui ar forumo įrašui. Jūsų pačių patiktukai neskaičiuojami."
 }

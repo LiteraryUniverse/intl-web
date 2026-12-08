@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "చదివిన రోజులు",
   "theWay.readerLevel.stats.library": "మీ లైబ్రరీలోని రచనలు",
   "theWay.readerLevel.stats.comments": "రాసిన వ్యాఖ్యలు",
+  "theWay.readerLevel.stats.likes": "వచ్చిన ఇష్టాలు",
   "theWay.readerLevel.stats.finished": "పూర్తిగా చదివిన కథలు",
   "theWay.readerLevel.stats.finishedMonth": "ఈ నెలలో పూర్తిగా చదివిన కథలు",
   "theWay.readerLevel.stats.genres": "అన్వేషించిన శైలులు",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "ఆడియోబుక్‌లు వింటూ మీరు గడిపిన సమయమంతా కలుపబడుతుంది.",
   "theWay.task.readerFixes.title": "అచ్చుతప్పుల దిద్దుబాట్లను సూచించండి",
   "theWay.task.readerFixes.progress": "వర్తింపజేసిన అచ్చుతప్పుల దిద్దుబాట్లు: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "అధ్యాయంలో అచ్చుతప్పు కనిపిస్తే, దిద్దుబాటును సూచించండి. రచయిత దాన్ని వర్తింపజేసిన తర్వాత అది లెక్కలోకి వస్తుంది."
+  "theWay.task.readerFixes.description": "అధ్యాయంలో అచ్చుతప్పు కనిపిస్తే, దిద్దుబాటును సూచించండి. రచయిత దాన్ని వర్తింపజేసిన తర్వాత అది లెక్కలోకి వస్తుంది.",
+  "theWay.task.readerLikes.title": "ఇష్టాలను పొందండి",
+  "theWay.task.readerLikes.progress": "వచ్చిన ఇష్టాలు: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "మీ వ్యాఖ్య, ఫీడ్ పోస్ట్ లేదా ఫోరమ్ పోస్ట్‌కు మరొకరు ఇచ్చే ప్రతి ఇష్టం లెక్కలోకి వస్తుంది. మీ సొంత ఇష్టాలు లెక్కలోకి రావు."
 }

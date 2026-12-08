@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "वाचनाचे दिवस",
   "theWay.readerLevel.stats.library": "तुमच्या लायब्ररीतील कलाकृती",
   "theWay.readerLevel.stats.comments": "लिहिलेल्या टिप्पण्या",
+  "theWay.readerLevel.stats.likes": "मिळालेल्या आवडी",
   "theWay.readerLevel.stats.finished": "पूर्ण केलेल्या कथा",
   "theWay.readerLevel.stats.finishedMonth": "या महिन्यात पूर्ण केलेल्या कथा",
   "theWay.readerLevel.stats.genres": "धुंडाळलेल्या शैली",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "तुम्ही ऑडिओबुक ऐकण्यात घालवलेला सगळा वेळ जमा होत जातो.",
   "theWay.task.readerFixes.title": "टायपो दुरुस्त्या सुचवा",
   "theWay.task.readerFixes.progress": "लागू केलेल्या टायपो दुरुस्त्या: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "अध्यायात टायपो दिसला की दुरुस्ती सुचवा. लेखकाने ती लागू केली की ती मोजली जाते."
+  "theWay.task.readerFixes.description": "अध्यायात टायपो दिसला की दुरुस्ती सुचवा. लेखकाने ती लागू केली की ती मोजली जाते.",
+  "theWay.task.readerLikes.title": "आवडी मिळवा",
+  "theWay.task.readerLikes.progress": "मिळालेल्या आवडी: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "इतर कोणी तुमची टिप्पणी, फीड पोस्ट किंवा फोरम पोस्ट आवडली म्हणून दिलेली प्रत्येक आवड मोजली जाते. तुमच्या स्वतःच्या आवडी मोजल्या जात नाहीत."
 }

@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "Lukupäivät",
   "theWay.readerLevel.stats.library": "Teoksia kirjastossasi",
   "theWay.readerLevel.stats.comments": "Kirjoitetut kommentit",
+  "theWay.readerLevel.stats.likes": "Saadut tykkäykset",
   "theWay.readerLevel.stats.finished": "Loppuun luetut tarinat",
   "theWay.readerLevel.stats.finishedMonth": "Tässä kuussa loppuun luetut tarinat",
   "theWay.readerLevel.stats.genres": "Tutkitut genret",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "Kaikki äänikirjojen kuunteluun käyttämäsi aika lasketaan yhteen.",
   "theWay.task.readerFixes.title": "Ehdota kirjoitusvirheiden korjauksia",
   "theWay.task.readerFixes.progress": "Käyttöön otetut kirjoitusvirheiden korjaukset: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Kun huomaat luvussa kirjoitusvirheen, ehdota korjausta. Se lasketaan, kun kirjailija ottaa sen käyttöön."
+  "theWay.task.readerFixes.description": "Kun huomaat luvussa kirjoitusvirheen, ehdota korjausta. Se lasketaan, kun kirjailija ottaa sen käyttöön.",
+  "theWay.task.readerLikes.title": "Kerää tykkäyksiä",
+  "theWay.task.readerLikes.progress": "Saadut tykkäykset: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Jokainen tykkäys, jonka joku muu antaa kommentillesi, syötteen julkaisullesi tai keskustelualueen viestillesi, lasketaan. Omia tykkäyksiäsi ei lasketa."
 }

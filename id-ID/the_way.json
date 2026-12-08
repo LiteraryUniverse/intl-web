@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "Hari membaca",
   "theWay.readerLevel.stats.library": "Karya di pustaka Anda",
   "theWay.readerLevel.stats.comments": "Komentar ditulis",
+  "theWay.readerLevel.stats.likes": "Suka diterima",
   "theWay.readerLevel.stats.finished": "Cerita selesai dibaca",
   "theWay.readerLevel.stats.finishedMonth": "Cerita selesai dibaca bulan ini",
   "theWay.readerLevel.stats.genres": "Genre dijelajahi",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "Seluruh waktu yang Anda habiskan untuk mendengarkan buku audio akan dijumlahkan.",
   "theWay.task.readerFixes.title": "Menyarankan perbaikan salah ketik",
   "theWay.task.readerFixes.progress": "Perbaikan salah ketik yang diterapkan: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Jika Anda menemukan salah ketik di sebuah bab, sarankan perbaikannya. Perbaikan dihitung setelah penulis menerapkannya."
+  "theWay.task.readerFixes.description": "Jika Anda menemukan salah ketik di sebuah bab, sarankan perbaikannya. Perbaikan dihitung setelah penulis menerapkannya.",
+  "theWay.task.readerLikes.title": "Mendapatkan suka",
+  "theWay.task.readerLikes.progress": "Suka yang diterima: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Setiap suka dari orang lain untuk komentar, pos feed, atau pos forum Anda dihitung. Suka dari Anda sendiri tidak dihitung."
 }

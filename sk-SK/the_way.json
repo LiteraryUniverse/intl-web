@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "Dni s čítaním",
   "theWay.readerLevel.stats.library": "Diela vo vašej knižnici",
   "theWay.readerLevel.stats.comments": "Napísané komentáre",
+  "theWay.readerLevel.stats.likes": "Získané páči sa mi",
   "theWay.readerLevel.stats.finished": "Dočítané príbehy",
   "theWay.readerLevel.stats.finishedMonth": "Dočítané príbehy tento mesiac",
   "theWay.readerLevel.stats.genres": "Objavené žánre",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "Všetok čas strávený počúvaním audiokníh sa sčítava.",
   "theWay.task.readerFixes.title": "Navrhovať opravy preklepov",
   "theWay.task.readerFixes.progress": "Použité opravy preklepov: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Keď si v kapitole všimnete preklep, navrhnite opravu. Počíta sa, len čo ju autor použije."
+  "theWay.task.readerFixes.description": "Keď si v kapitole všimnete preklep, navrhnite opravu. Počíta sa, len čo ju autor použije.",
+  "theWay.task.readerLikes.title": "Získavať páči sa mi",
+  "theWay.task.readerLikes.progress": "Získané páči sa mi: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Počíta sa každé páči sa mi, ktoré niekto iný dá vášmu komentáru, príspevku v kanáli alebo príspevku vo fóre. Vaše vlastné sa nepočítajú."
 }

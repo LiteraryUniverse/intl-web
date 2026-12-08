@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "পড়ার দিন",
   "theWay.readerLevel.stats.library": "আপনার লাইব্রেরিতে রচনা",
   "theWay.readerLevel.stats.comments": "লেখা মন্তব্য",
+  "theWay.readerLevel.stats.likes": "প্রাপ্ত লাইক",
   "theWay.readerLevel.stats.finished": "পড়ে শেষ করা গল্প",
   "theWay.readerLevel.stats.finishedMonth": "এই মাসে পড়ে শেষ করা গল্প",
   "theWay.readerLevel.stats.genres": "ঘুরে দেখা ধরন",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "অডিওবুক শুনে কাটানো আপনার সব সময় যোগ হতে থাকে।",
   "theWay.task.readerFixes.title": "বানান সংশোধনের প্রস্তাব দিন",
   "theWay.task.readerFixes.progress": "প্রয়োগ করা বানান সংশোধন: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "কোনো অধ্যায়ে বানান ভুল চোখে পড়লে সংশোধনের প্রস্তাব দিন। লেখক তা প্রয়োগ করলে সেটি গণনা হয়।"
+  "theWay.task.readerFixes.description": "কোনো অধ্যায়ে বানান ভুল চোখে পড়লে সংশোধনের প্রস্তাব দিন। লেখক তা প্রয়োগ করলে সেটি গণনা হয়।",
+  "theWay.task.readerLikes.title": "লাইক অর্জন করুন",
+  "theWay.task.readerLikes.progress": "প্রাপ্ত লাইক: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "অন্য কেউ আপনার মন্তব্য, ফিড পোস্ট বা ফোরাম পোস্টে যত লাইক দেয়, সবই গণনা হয়। আপনার নিজের লাইক গণনা হয় না।"
 }

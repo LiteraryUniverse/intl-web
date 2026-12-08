@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "Olvasással töltött napok",
   "theWay.readerLevel.stats.library": "Művek a könyvtáradban",
   "theWay.readerLevel.stats.comments": "Megírt hozzászólások",
+  "theWay.readerLevel.stats.likes": "Kapott kedvelések",
   "theWay.readerLevel.stats.finished": "Befejezett történetek",
   "theWay.readerLevel.stats.finishedMonth": "Ebben a hónapban befejezett történetek",
   "theWay.readerLevel.stats.genres": "Felfedezett műfajok",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "A hangoskönyvek hallgatásával töltött összes időd összeadódik.",
   "theWay.task.readerFixes.title": "Javasolj elírásjavításokat",
   "theWay.task.readerFixes.progress": "Alkalmazott elírásjavítások: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Ha elírást veszel észre egy fejezetben, javasolj javítást. Akkor számít, amikor a szerző alkalmazza."
+  "theWay.task.readerFixes.description": "Ha elírást veszel észre egy fejezetben, javasolj javítást. Akkor számít, amikor a szerző alkalmazza.",
+  "theWay.task.readerLikes.title": "Szerezz kedvelést",
+  "theWay.task.readerLikes.progress": "Kapott kedvelések: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Minden kedvelés számít, amelyet más ad a hozzászólásodra, hírfolyam-bejegyzésedre vagy fórumbejegyzésedre. A saját kedvelésed nem számít."
 }

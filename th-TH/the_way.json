@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "จำนวนวันที่อ่าน",
   "theWay.readerLevel.stats.library": "ผลงานในห้องสมุดของคุณ",
   "theWay.readerLevel.stats.comments": "ความคิดเห็นที่เขียน",
+  "theWay.readerLevel.stats.likes": "การกดถูกใจที่ได้รับ",
   "theWay.readerLevel.stats.finished": "เรื่องราวที่อ่านจบแล้ว",
   "theWay.readerLevel.stats.finishedMonth": "เรื่องราวที่อ่านจบแล้วในเดือนนี้",
   "theWay.readerLevel.stats.genres": "ประเภทที่ได้สำรวจ",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "เวลาทั้งหมดที่คุณใช้ฟังหนังสือเสียงจะถูกนับรวมกัน",
   "theWay.task.readerFixes.title": "เสนอการแก้คำผิด",
   "theWay.task.readerFixes.progress": "การแก้คำผิดที่ถูกนำไปใช้: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "เมื่อคุณเจอคำผิดในบท ให้เสนอการแก้ไข โดยจะนับเมื่อผู้เขียนนำไปใช้แล้ว"
+  "theWay.task.readerFixes.description": "เมื่อคุณเจอคำผิดในบท ให้เสนอการแก้ไข โดยจะนับเมื่อผู้เขียนนำไปใช้แล้ว",
+  "theWay.task.readerLikes.title": "รับการกดถูกใจ",
+  "theWay.task.readerLikes.progress": "การกดถูกใจที่ได้รับ: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "ทุกการกดถูกใจที่ผู้อื่นมอบให้ความคิดเห็น โพสต์ในฟีด หรือโพสต์ในฟอรัมของคุณจะถูกนับ การกดถูกใจของคุณเองไม่นับ"
 }

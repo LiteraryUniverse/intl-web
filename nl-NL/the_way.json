@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "Leesdagen",
   "theWay.readerLevel.stats.library": "Werken in je bibliotheek",
   "theWay.readerLevel.stats.comments": "Geschreven reacties",
+  "theWay.readerLevel.stats.likes": "Ontvangen likes",
   "theWay.readerLevel.stats.finished": "Uitgelezen verhalen",
   "theWay.readerLevel.stats.finishedMonth": "Uitgelezen verhalen deze maand",
   "theWay.readerLevel.stats.genres": "Verkende genres",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "Alle tijd die je naar luisterboeken luistert, wordt bij elkaar opgeteld.",
   "theWay.task.readerFixes.title": "Stel verbeteringen van typfouten voor",
   "theWay.task.readerFixes.progress": "Toegepaste verbeteringen van typfouten: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Als je een typfout in een hoofdstuk ziet, stel dan een verbetering voor. Die telt zodra de auteur de verbetering toepast."
+  "theWay.task.readerFixes.description": "Als je een typfout in een hoofdstuk ziet, stel dan een verbetering voor. Die telt zodra de auteur de verbetering toepast.",
+  "theWay.task.readerLikes.title": "Verdien likes",
+  "theWay.task.readerLikes.progress": "Ontvangen likes: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Elke like die iemand anders geeft op je reactie, feedpost of forumbericht telt mee. Je eigen likes tellen niet."
 }

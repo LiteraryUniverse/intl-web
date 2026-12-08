@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "tcidu djedi",
   "theWay.readerLevel.stats.library": "se finti ne'i le do ckusro",
   "theWay.readerLevel.stats.comments": "se ciska pinka",
+  "theWay.readerLevel.stats.likes": "se cpacu nu nelci",
   "theWay.readerLevel.stats.finished": "mulno se tcidu lisri",
   "theWay.readerLevel.stats.finishedMonth": "mulno se tcidu lisri ca le cabna masti",
   "theWay.readerLevel.stats.genres": "se facki larlei",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "ro temci poi do tirna lo sance cukta ca ke'a cu se sumji",
   "theWay.task.readerFixes.title": "stidi lo drani be lo srera",
   "theWay.task.readerFixes.progress": "se pilno drani be lo srera: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "ko stidi lo drani ca lo nu do zgana lo srera ne'i lo pagbu .i lo drani cu se kancu ba lo nu lo finti cu pilno dy"
+  "theWay.task.readerFixes.description": "ko stidi lo drani ca lo nu do zgana lo srera ne'i lo pagbu .i lo drani cu se kancu ba lo nu lo finti cu pilno dy",
+  "theWay.task.readerLikes.title": "ko cpacu lo nu nelci",
+  "theWay.task.readerLikes.progress": "se cpacu nu nelci: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "ro nu drata cu nelci lo do pinka .e lo do notci pe lo vreji .e lo do notci pe lo casnu stuzi cu se kancu .i lo nu nelci poi do mi'e cu na se kancu"
 }

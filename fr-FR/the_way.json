@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "Jours de lecture",
   "theWay.readerLevel.stats.library": "Œuvres dans votre bibliothèque",
   "theWay.readerLevel.stats.comments": "Commentaires écrits",
+  "theWay.readerLevel.stats.likes": "« J'aime » reçus",
   "theWay.readerLevel.stats.finished": "Histoires terminées",
   "theWay.readerLevel.stats.finishedMonth": "Histoires terminées ce mois-ci",
   "theWay.readerLevel.stats.genres": "Genres explorés",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "Tout le temps que vous passez à écouter des livres audio s'additionne.",
   "theWay.task.readerFixes.title": "Suggérer des corrections de coquilles",
   "theWay.task.readerFixes.progress": "Corrections de coquilles appliquées : {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Quand vous repérez une coquille dans un chapitre, suggérez une correction. Elle compte dès que l'auteur l'applique."
+  "theWay.task.readerFixes.description": "Quand vous repérez une coquille dans un chapitre, suggérez une correction. Elle compte dès que l'auteur l'applique.",
+  "theWay.task.readerLikes.title": "Recevez des « J'aime »",
+  "theWay.task.readerLikes.progress": "« J'aime » reçus : {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Chaque « J'aime » que quelqu'un d'autre donne à votre commentaire, à votre publication du fil ou à votre message du forum compte. Vos propres « J'aime » ne comptent pas."
 }

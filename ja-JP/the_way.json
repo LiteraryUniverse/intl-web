@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "読んだ日数",
   "theWay.readerLevel.stats.library": "ライブラリーの作品数",
   "theWay.readerLevel.stats.comments": "書いたコメント",
+  "theWay.readerLevel.stats.likes": "もらったいいね",
   "theWay.readerLevel.stats.finished": "読み終えた物語",
   "theWay.readerLevel.stats.finishedMonth": "今月読み終えた物語",
   "theWay.readerLevel.stats.genres": "読んだジャンル",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "オーディオブックを聴いた時間はすべて合計されます。",
   "theWay.task.readerFixes.title": "誤字の修正を提案する",
   "theWay.task.readerFixes.progress": "適用された誤字修正：{currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "章で誤字を見つけたら、修正を提案しましょう。作者が適用するとカウントされます。"
+  "theWay.task.readerFixes.description": "章で誤字を見つけたら、修正を提案しましょう。作者が適用するとカウントされます。",
+  "theWay.task.readerLikes.title": "いいねをもらう",
+  "theWay.task.readerLikes.progress": "もらったいいね：{currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "あなたのコメント、フィード投稿、フォーラム投稿に他の人が付けたいいねがすべてカウントされます。自分で付けたいいねはカウントされません。"
 }

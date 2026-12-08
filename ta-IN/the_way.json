@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "படித்த நாட்கள்",
   "theWay.readerLevel.stats.library": "உங்கள் நூலகத்தில் உள்ள படைப்புகள்",
   "theWay.readerLevel.stats.comments": "எழுதிய கருத்துக்கள்",
+  "theWay.readerLevel.stats.likes": "பெற்ற விருப்பங்கள்",
   "theWay.readerLevel.stats.finished": "முழுமையாகப் படித்த கதைகள்",
   "theWay.readerLevel.stats.finishedMonth": "இந்த மாதம் முழுமையாகப் படித்த கதைகள்",
   "theWay.readerLevel.stats.genres": "ஆராய்ந்த வகைகள்",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "ஆடியோபுக்குகளைக் கேட்க நீங்கள் செலவிடும் நேரம் முழுவதும் கூட்டப்படும்.",
   "theWay.task.readerFixes.title": "எழுத்துப் பிழைத் திருத்தங்களைப் பரிந்துரையுங்கள்",
   "theWay.task.readerFixes.progress": "பயன்படுத்தப்பட்ட எழுத்துப் பிழைத் திருத்தங்கள்: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "ஓர் அத்தியாயத்தில் எழுத்துப் பிழையைக் கண்டால், திருத்தத்தைப் பரிந்துரையுங்கள். ஆசிரியர் அதைப் பயன்படுத்தியதும் அது கணக்கிடப்படும்."
+  "theWay.task.readerFixes.description": "ஓர் அத்தியாயத்தில் எழுத்துப் பிழையைக் கண்டால், திருத்தத்தைப் பரிந்துரையுங்கள். ஆசிரியர் அதைப் பயன்படுத்தியதும் அது கணக்கிடப்படும்.",
+  "theWay.task.readerLikes.title": "விருப்பங்களைப் பெறுங்கள்",
+  "theWay.task.readerLikes.progress": "பெற்ற விருப்பங்கள்: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "உங்கள் கருத்து, ஊட்டப் பதிவு அல்லது மன்றப் பதிவுக்கு வேறொருவர் அளிக்கும் ஒவ்வொரு விருப்பமும் கணக்கிடப்படும். உங்கள் சொந்த விருப்பங்கள் கணக்கிடப்படாது."
 }

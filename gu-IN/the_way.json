@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "વાંચનના દિવસો",
   "theWay.readerLevel.stats.library": "તમારી લાઇબ્રેરીમાં કૃતિઓ",
   "theWay.readerLevel.stats.comments": "લખેલી ટિપ્પણીઓ",
+  "theWay.readerLevel.stats.likes": "મળેલા લાઇક",
   "theWay.readerLevel.stats.finished": "પૂરી કરેલી વાર્તાઓ",
   "theWay.readerLevel.stats.finishedMonth": "આ મહિને પૂરી કરેલી વાર્તાઓ",
   "theWay.readerLevel.stats.genres": "અજમાવેલી શૈલીઓ",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "તમે ઑડિયોબુક સાંભળવામાં વિતાવેલો બધો સમય ઉમેરાતો જાય છે.",
   "theWay.task.readerFixes.title": "જોડણી સુધારા સૂચવો",
   "theWay.task.readerFixes.progress": "લાગુ કરાયેલા જોડણી સુધારા: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "અધ્યાયમાં જોડણીની ભૂલ દેખાય ત્યારે સુધારો સૂચવો. લેખક તેને લાગુ કરે એટલે તે ગણાય છે."
+  "theWay.task.readerFixes.description": "અધ્યાયમાં જોડણીની ભૂલ દેખાય ત્યારે સુધારો સૂચવો. લેખક તેને લાગુ કરે એટલે તે ગણાય છે.",
+  "theWay.task.readerLikes.title": "લાઇક મેળવો",
+  "theWay.task.readerLikes.progress": "મળેલા લાઇક: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "બીજું કોઈ તમારી ટિપ્પણી, ફીડ પોસ્ટ કે ફોરમ પોસ્ટને લાઇક કરે તે દરેક લાઇક ગણાય છે. તમારા પોતાના લાઇક ગણાતા નથી."
 }

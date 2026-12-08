@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "Giorni di lettura",
   "theWay.readerLevel.stats.library": "Opere nella tua libreria",
   "theWay.readerLevel.stats.comments": "Commenti scritti",
+  "theWay.readerLevel.stats.likes": "Mi piace ricevuti",
   "theWay.readerLevel.stats.finished": "Storie finite",
   "theWay.readerLevel.stats.finishedMonth": "Storie finite questo mese",
   "theWay.readerLevel.stats.genres": "Generi esplorati",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "Tutto il tempo che passi ad ascoltare audiolibri si somma.",
   "theWay.task.readerFixes.title": "Suggerisci correzioni di refusi",
   "theWay.task.readerFixes.progress": "Correzioni di refusi applicate: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Quando noti un refuso in un capitolo, suggerisci una correzione. Conta quando l'autore la applica."
+  "theWay.task.readerFixes.description": "Quando noti un refuso in un capitolo, suggerisci una correzione. Conta quando l'autore la applica.",
+  "theWay.task.readerLikes.title": "Ottieni mi piace",
+  "theWay.task.readerLikes.progress": "Mi piace ricevuti: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Conta ogni mi piace che un altro mette a un tuo commento, a un tuo post nel feed o a un tuo post nel forum. I tuoi mi piace non contano."
 }

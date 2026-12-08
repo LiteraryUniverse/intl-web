@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "Okuma yapılan günler",
   "theWay.readerLevel.stats.library": "Kütüphanenizdeki eserler",
   "theWay.readerLevel.stats.comments": "Yazılan yorumlar",
+  "theWay.readerLevel.stats.likes": "Alınan beğeniler",
   "theWay.readerLevel.stats.finished": "Bitirilen hikayeler",
   "theWay.readerLevel.stats.finishedMonth": "Bu ay bitirilen hikayeler",
   "theWay.readerLevel.stats.genres": "Keşfedilen türler",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "Sesli kitap dinleyerek geçirdiğiniz tüm süre toplanır.",
   "theWay.task.readerFixes.title": "Yazım hatası düzeltmeleri önerin",
   "theWay.task.readerFixes.progress": "Uygulanan yazım hatası düzeltmeleri: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Bir bölümde yazım hatası fark ettiğinizde düzeltme önerin. Yazar düzeltmeyi uyguladığında sayılır."
+  "theWay.task.readerFixes.description": "Bir bölümde yazım hatası fark ettiğinizde düzeltme önerin. Yazar düzeltmeyi uyguladığında sayılır.",
+  "theWay.task.readerLikes.title": "Beğeni kazanın",
+  "theWay.task.readerLikes.progress": "Alınan beğeniler: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Başka birinin yorumunuza, akış gönderinize veya forum gönderinize verdiği her beğeni sayılır. Kendi beğenileriniz sayılmaz."
 }

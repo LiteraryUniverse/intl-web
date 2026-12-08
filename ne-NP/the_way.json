@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "पढेका दिनहरू",
   "theWay.readerLevel.stats.library": "तपाईंको पुस्तकालयमा भएका कृतिहरू",
   "theWay.readerLevel.stats.comments": "लेखिएका टिप्पणीहरू",
+  "theWay.readerLevel.stats.likes": "पाएका मनपराइहरू",
   "theWay.readerLevel.stats.finished": "पूरा पढिएका कथाहरू",
   "theWay.readerLevel.stats.finishedMonth": "यो महिना पूरा पढिएका कथाहरू",
   "theWay.readerLevel.stats.genres": "अन्वेषण गरिएका विधाहरू",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "तपाईंले अडियोबुक सुन्न बिताएको सबै समय जोडिन्छ।",
   "theWay.task.readerFixes.title": "टाइपो सुधार सुझाउनुहोस्",
   "theWay.task.readerFixes.progress": "लागू गरिएका टाइपो सुधारहरू: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "अध्यायमा टाइपो भेट्नुभयो भने सुधार सुझाउनुहोस्। लेखकले त्यो लागू गरेपछि गनिन्छ।"
+  "theWay.task.readerFixes.description": "अध्यायमा टाइपो भेट्नुभयो भने सुधार सुझाउनुहोस्। लेखकले त्यो लागू गरेपछि गनिन्छ।",
+  "theWay.task.readerLikes.title": "मनपराइहरू पाउनुहोस्",
+  "theWay.task.readerLikes.progress": "पाएका मनपराइहरू: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "अरू कसैले तपाईंको टिप्पणी, फिड पोस्ट वा फोरम पोस्टमा दिएको प्रत्येक मनपराइ गनिन्छ। तपाईंका आफ्नै मनपराइ गनिँदैनन्।"
 }

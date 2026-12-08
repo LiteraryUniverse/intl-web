@@ -122,6 +122,7 @@
   "theWay.readerLevel.stats.days": "Dager med lesing",
   "theWay.readerLevel.stats.library": "Verk i biblioteket ditt",
   "theWay.readerLevel.stats.comments": "Skrevne kommentarer",
+  "theWay.readerLevel.stats.likes": "Mottatte likes",
   "theWay.readerLevel.stats.finished": "Fullførte historier",
   "theWay.readerLevel.stats.finishedMonth": "Fullførte historier denne måneden",
   "theWay.readerLevel.stats.genres": "Utforskede sjangre",
@@ -161,5 +162,8 @@
   "theWay.task.readerListening.description": "All tiden du bruker på å lytte til lydbøker, legges sammen.",
   "theWay.task.readerFixes.title": "Foreslå rettelser av skrivefeil",
   "theWay.task.readerFixes.progress": "Rettelser av skrivefeil som er brukt: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Når du ser en skrivefeil i et kapittel, kan du foreslå en rettelse. Den teller når forfatteren har brukt den."
+  "theWay.task.readerFixes.description": "Når du ser en skrivefeil i et kapittel, kan du foreslå en rettelse. Den teller når forfatteren har brukt den.",
+  "theWay.task.readerLikes.title": "Få likes",
+  "theWay.task.readerLikes.progress": "Mottatte likes: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Hver like en annen gir kommentaren, feedinnlegget eller forumsinnlegget ditt, teller. Dine egne likes teller ikke."
 }
