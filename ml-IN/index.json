@@ -1104,6 +1104,7 @@
   "blog.widget.readingLists.description": "വാചകം (ഒരു ലിസ്റ്റ് മാത്രമുള്ളപ്പോൾ വിവരണത്തിന് പകരം)",
   "blog.widget.bookCovers": "പുസ്തകത്തിന്റെ കവറുകൾ",
   "blog.widget.bookCovers.hint": "കാണിക്കേണ്ട പുസ്തകങ്ങൾ തിരഞ്ഞെടുക്കുക. വായനക്കാർ കവറുകൾ മാത്രമേ കാണൂ, ഓരോ കവറും അതിന്റെ പുസ്തകം തുറക്കുന്നു.",
+  "blog.widget.bookCovers.unavailable": "പുസ്തകം ലഭ്യമല്ല",
   "blog.section.mailingList": "മെയിലിംഗ് ലിസ്റ്റ്",
   "blog.pages.templates.mailingList": "മെയിലിംഗ് ലിസ്റ്റ്",
   "blog.pages.templates.mailingList.hint": "നിങ്ങളുടെ മെയിലിംഗ് ലിസ്റ്റിനുള്ള ഒരു സൈൻ-അപ്പ് ഫോം.",

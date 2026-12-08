@@ -1104,6 +1104,7 @@
   "blog.widget.readingLists.description": "Texte (remplace la description s’il n’y a qu’une liste)",
   "blog.widget.bookCovers": "Couvertures de livres",
   "blog.widget.bookCovers.hint": "Choisissez les livres à afficher. Les lecteurs ne voient que leurs couvertures, et chaque couverture ouvre son livre.",
+  "blog.widget.bookCovers.unavailable": "Livre indisponible",
   "blog.section.mailingList": "Liste de diffusion",
   "blog.pages.templates.mailingList": "Liste de diffusion",
   "blog.pages.templates.mailingList.hint": "Un formulaire d'inscription à votre liste de diffusion.",

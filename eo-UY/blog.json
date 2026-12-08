@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "Teksto (anstataŭas la priskribon, se estas nur unu listo)",
   "blog.widget.bookCovers": "Librokovriloj",
   "blog.widget.bookCovers.hint": "Elektu montrotajn librojn. Legantoj vidas nur iliajn kovrilojn, kaj ĉiu kovrilo malfermas sian libron.",
+  "blog.widget.bookCovers.unavailable": "Libro ne disponebla",
   "blog.section.mailingList": "Dissendolisto",
   "blog.pages.templates.mailingList": "Dissendolisto",
   "blog.pages.templates.mailingList.hint": "Aliĝilo por via dissendolisto.",

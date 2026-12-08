@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "ଲେଖା (ଗୋଟିଏ ତାଲିକାର ବର୍ଣ୍ଣନାକୁ ବଦଳାଏ)",
   "blog.widget.bookCovers": "ବହିର ମଲାଟ",
   "blog.widget.bookCovers.hint": "ଦେଖାଇବା ପାଇଁ ବହି ବାଛନ୍ତୁ। ପାଠକମାନେ କେବଳ ମଲାଟ ଦେଖନ୍ତି, ଏବଂ ପ୍ରତ୍ୟେକ ମଲାଟ ନିଜ ବହି ଖୋଲେ।",
+  "blog.widget.bookCovers.unavailable": "ବହି ଉପଲବ୍ଧ ନାହିଁ",
   "blog.section.mailingList": "ମେଲିଂ ତାଲିକା",
   "blog.pages.templates.mailingList": "ମେଲିଂ ତାଲିକା",
   "blog.pages.templates.mailingList.hint": "ଆପଣଙ୍କ ମେଲିଂ ତାଲିକା ପାଇଁ ଏକ ସାଇନ୍ ଅପ୍ ଫର୍ମ।",

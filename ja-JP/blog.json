@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "テキスト（リストが1つのとき、説明の代わりに表示）",
   "blog.widget.bookCovers": "本の表紙",
   "blog.widget.bookCovers.hint": "表示する本を選んでください。読者には表紙だけが表示され、表紙を開くとその本に移動します。",
+  "blog.widget.bookCovers.unavailable": "この本は利用できません",
   "blog.section.mailingList": "メーリングリスト",
   "blog.pages.templates.mailingList": "メーリングリスト",
   "blog.pages.templates.mailingList.hint": "メーリングリストの登録フォームです。",

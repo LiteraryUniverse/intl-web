@@ -1104,6 +1104,7 @@
   "blog.widget.readingLists.description": "Teks (vervang die beskrywing van ’n enkele lys)",
   "blog.widget.bookCovers": "Boekomslae",
   "blog.widget.bookCovers.hint": "Kies boeke om te wys. Lesers sien net hul omslae, en elke omslag maak sy boek oop.",
+  "blog.widget.bookCovers.unavailable": "Boek nie beskikbaar nie",
   "blog.section.mailingList": "Possery",
   "blog.pages.templates.mailingList": "Possery",
   "blog.pages.templates.mailingList.hint": "'n Inskrywingsvorm vir jou possery.",

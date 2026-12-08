@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "Téacs (in áit cur síos liosta aonair)",
   "blog.widget.bookCovers": "Clúdaigh leabhar",
   "blog.widget.bookCovers.hint": "Roghnaigh na leabhair le taispeáint. Ní fheiceann léitheoirí ach a gclúdaigh, agus osclaíonn gach clúdach a leabhar féin.",
+  "blog.widget.bookCovers.unavailable": "Níl an leabhar ar fáil",
   "blog.section.mailingList": "Liosta seoltaí",
   "blog.pages.templates.mailingList": "Liosta seoltaí",
   "blog.pages.templates.mailingList.hint": "Foirm chlárúcháin do do liosta seoltaí.",

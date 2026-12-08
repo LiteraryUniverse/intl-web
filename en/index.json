@@ -1104,6 +1104,7 @@
   "blog.widget.readingLists.description": "Text (replaces the description of a single list)",
   "blog.widget.bookCovers": "Book covers",
   "blog.widget.bookCovers.hint": "Choose books to show. Readers see only their covers, and each cover opens its book.",
+  "blog.widget.bookCovers.unavailable": "Book unavailable",
   "blog.section.mailingList": "Mailing list",
   "blog.pages.templates.mailingList": "Mailing list",
   "blog.pages.templates.mailingList.hint": "A sign-up form for your mailing list.",

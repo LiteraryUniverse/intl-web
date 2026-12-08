@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "લખાણ (એક જ યાદી હોય ત્યારે તેના વર્ણનને બદલે)",
   "blog.widget.bookCovers": "પુસ્તકનાં મુખપૃષ્ઠ",
   "blog.widget.bookCovers.hint": "બતાવવા માટે પુસ્તકો પસંદ કરો. વાચકો ફક્ત મુખપૃષ્ઠ જ જુએ છે, અને દરેક મુખપૃષ્ઠ તેનું પુસ્તક ખોલે છે.",
+  "blog.widget.bookCovers.unavailable": "પુસ્તક ઉપલબ્ધ નથી",
   "blog.section.mailingList": "મેઇલિંગ લિસ્ટ",
   "blog.pages.templates.mailingList": "મેઇલિંગ લિસ્ટ",
   "blog.pages.templates.mailingList.hint": "તમારા મેઇલિંગ લિસ્ટ માટેનું સાઇન-અપ ફોર્મ.",

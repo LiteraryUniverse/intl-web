@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "Tekst (asendab kirjelduse, kui loend on ainult üks)",
   "blog.widget.bookCovers": "Raamatukaaned",
   "blog.widget.bookCovers.hint": "Vali raamatud, mida näidata. Lugejad näevad ainult kaasi ja iga kaas avab oma raamatu.",
+  "blog.widget.bookCovers.unavailable": "Raamat pole saadaval",
   "blog.section.mailingList": "Postiloend",
   "blog.pages.templates.mailingList": "Postiloend",
   "blog.pages.templates.mailingList.hint": "Liitumisvorm teie postiloendi jaoks.",

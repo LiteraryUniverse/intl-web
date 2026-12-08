@@ -1104,6 +1104,7 @@
   "blog.widget.readingLists.description": "Testo (sostituisce la descrizione se c’è una sola lista)",
   "blog.widget.bookCovers": "Copertine dei libri",
   "blog.widget.bookCovers.hint": "Scegli i libri da mostrare. I lettori vedono solo le copertine e ogni copertina apre il suo libro.",
+  "blog.widget.bookCovers.unavailable": "Libro non disponibile",
   "blog.section.mailingList": "Mailing list",
   "blog.pages.templates.mailingList": "Mailing list",
   "blog.pages.templates.mailingList.hint": "Un modulo di iscrizione per la sua mailing list.",

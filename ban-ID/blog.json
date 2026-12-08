@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "Téks (ngentos deskripsi daftar tunggal)",
   "blog.widget.bookCovers": "Sampul buku",
   "blog.widget.bookCovers.hint": "Pilih buku sané jagi kaedengang. Pamaca wantah ngeton sampulipun, tur sabilang sampul ngungkab bukunnyané.",
+  "blog.widget.bookCovers.unavailable": "Buku nénten wénten",
   "blog.section.mailingList": "Daftar surat",
   "blog.pages.templates.mailingList": "Daftar surat",
   "blog.pages.templates.mailingList.hint": "Formulir pendaftaran anggén daftar surat ragané.",

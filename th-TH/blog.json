@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "ข้อความ (ใช้แทนคำอธิบายเมื่อมีเพียงรายการเดียว)",
   "blog.widget.bookCovers": "ปกหนังสือ",
   "blog.widget.bookCovers.hint": "เลือกหนังสือที่จะแสดง ผู้อ่านจะเห็นเพียงปก และปกแต่ละเล่มจะเปิดหนังสือเล่มนั้น",
+  "blog.widget.bookCovers.unavailable": "ไม่มีหนังสือเล่มนี้",
   "blog.section.mailingList": "รายชื่ออีเมล",
   "blog.pages.templates.mailingList": "รายชื่ออีเมล",
   "blog.pages.templates.mailingList.hint": "แบบฟอร์มสมัครรายชื่ออีเมลของคุณ",

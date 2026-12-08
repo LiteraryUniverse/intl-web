@@ -1104,6 +1104,7 @@
   "blog.widget.readingLists.description": "Κείμενο (αντικαθιστά την περιγραφή όταν υπάρχει μόνο μία λίστα)",
   "blog.widget.bookCovers": "Εξώφυλλα βιβλίων",
   "blog.widget.bookCovers.hint": "Επιλέξτε τα βιβλία που θα εμφανίζονται. Οι αναγνώστες βλέπουν μόνο τα εξώφυλλα, και κάθε εξώφυλλο ανοίγει το βιβλίο του.",
+  "blog.widget.bookCovers.unavailable": "Το βιβλίο δεν είναι διαθέσιμο",
   "blog.section.mailingList": "Λίστα αλληλογραφίας",
   "blog.pages.templates.mailingList": "Λίστα αλληλογραφίας",
   "blog.pages.templates.mailingList.hint": "Μια φόρμα εγγραφής για τη λίστα αλληλογραφίας σας.",

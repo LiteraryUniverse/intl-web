@@ -1104,6 +1104,7 @@
   "blog.widget.readingLists.description": "Teksto (papalit sa paglalarawan kung iisa lang ang listahan)",
   "blog.widget.bookCovers": "Mga pabalat ng aklat",
   "blog.widget.bookCovers.hint": "Piliin ang mga aklat na ipapakita. Mga pabalat lang ang nakikita ng mga mambabasa, at binubuksan ng bawat pabalat ang aklat nito.",
+  "blog.widget.bookCovers.unavailable": "Hindi available ang aklat",
   "blog.section.mailingList": "Mailing list",
   "blog.pages.templates.mailingList": "Mailing list",
   "blog.pages.templates.mailingList.hint": "Isang sign-up form para sa iyong mailing list.",

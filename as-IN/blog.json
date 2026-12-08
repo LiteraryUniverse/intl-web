@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "পাঠ (এটা তালিকাৰ বিৱৰণৰ সলনি)",
   "blog.widget.bookCovers": "কিতাপৰ বেটুপাত",
   "blog.widget.bookCovers.hint": "দেখুৱাবলৈ কিতাপ বাছক। পাঠকে কেৱল বেটুপাতহে দেখিব, আৰু প্ৰতিটো বেটুপাতে নিজৰ কিতাপখন খোলে।",
+  "blog.widget.bookCovers.unavailable": "কিতাপখন উপলব্ধ নহয়",
   "blog.section.mailingList": "মেইলিং তালিকা",
   "blog.pages.templates.mailingList": "মেইলিং তালিকা",
   "blog.pages.templates.mailingList.hint": "আপোনাৰ মেইলিং তালিকাৰ বাবে এখন চাইন-আপ ফৰ্ম।",

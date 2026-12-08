@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "पाठ (एउटा मात्र सूची हुँदा विवरणको सट्टा)",
   "blog.widget.bookCovers": "पुस्तकका आवरण",
   "blog.widget.bookCovers.hint": "देखाउने पुस्तकहरू छान्नुहोस्। पाठकहरूले आवरण मात्र देख्छन्, र प्रत्येक आवरणले आफ्नो पुस्तक खोल्छ।",
+  "blog.widget.bookCovers.unavailable": "पुस्तक उपलब्ध छैन",
   "blog.section.mailingList": "मेलिङ लिस्ट",
   "blog.pages.templates.mailingList": "मेलिङ लिस्ट",
   "blog.pages.templates.mailingList.hint": "तपाईंको मेलिङ लिस्टका लागि साइन-अप फारम।",

@@ -1104,6 +1104,7 @@
   "blog.widget.readingLists.description": "Teks (ngganti deskripsi siji daftar)",
   "blog.widget.bookCovers": "Sampul buku",
   "blog.widget.bookCovers.hint": "Pilih buku sing arep ditampilake. Para pamaca mung weruh sampule, lan saben sampul mbukak bukune.",
+  "blog.widget.bookCovers.unavailable": "Buku ora kasedhiya",
   "blog.section.mailingList": "Milis",
   "blog.pages.templates.mailingList": "Milis",
   "blog.pages.templates.mailingList.hint": "Formulir pandaftaran kanggo milis sampeyan.",

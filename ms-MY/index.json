@@ -1104,6 +1104,7 @@
   "blog.widget.readingLists.description": "Teks (menggantikan penerangan jika hanya ada satu senarai)",
   "blog.widget.bookCovers": "Kulit buku",
   "blog.widget.bookCovers.hint": "Pilih buku untuk dipaparkan. Pembaca hanya melihat kulitnya, dan setiap kulit membuka bukunya.",
+  "blog.widget.bookCovers.unavailable": "Buku tidak tersedia",
   "blog.section.mailingList": "Senarai mel",
   "blog.pages.templates.mailingList": "Senarai mel",
   "blog.pages.templates.mailingList.hint": "Borang pendaftaran untuk senarai mel anda.",

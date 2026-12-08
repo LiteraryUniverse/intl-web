@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "Szöveg (egyetlen lista esetén a leírása helyett)",
   "blog.widget.bookCovers": "Könyvborítók",
   "blog.widget.bookCovers.hint": "Válaszd ki a megjelenítendő könyveket. Az olvasók csak a borítókat látják, és minden borító a saját könyvét nyitja meg.",
+  "blog.widget.bookCovers.unavailable": "A könyv nem érhető el",
   "blog.section.mailingList": "Levelezőlista",
   "blog.pages.templates.mailingList": "Levelezőlista",
   "blog.pages.templates.mailingList.hint": "Feliratkozási űrlap a levelezőlistájához.",

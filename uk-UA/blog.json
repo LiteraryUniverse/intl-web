@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "Текст (замінює опис, якщо список один)",
   "blog.widget.bookCovers": "Обкладинки книжок",
   "blog.widget.bookCovers.hint": "Виберіть книжки для показу. Читачі бачать лише обкладинки, і кожна обкладинка відкриває свою книжку.",
+  "blog.widget.bookCovers.unavailable": "Книжка недоступна",
   "blog.section.mailingList": "Список розсилки",
   "blog.pages.templates.mailingList": "Список розсилки",
   "blog.pages.templates.mailingList.hint": "Форма підписки на ваш список розсилки.",

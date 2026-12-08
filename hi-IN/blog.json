@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "पाठ (केवल एक सूची होने पर उसके विवरण की जगह)",
   "blog.widget.bookCovers": "किताबों के कवर",
   "blog.widget.bookCovers.hint": "दिखाने के लिए किताबें चुनें। पाठकों को सिर्फ़ कवर दिखेंगे, और हर कवर अपनी किताब खोलता है।",
+  "blog.widget.bookCovers.unavailable": "किताब उपलब्ध नहीं है",
   "blog.section.mailingList": "मेलिंग लिस्ट",
   "blog.pages.templates.mailingList": "मेलिंग लिस्ट",
   "blog.pages.templates.mailingList.hint": "आपकी मेलिंग लिस्ट के लिए साइन-अप फ़ॉर्म।",

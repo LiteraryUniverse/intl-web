@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "Текст (заменяет описание, если список один)",
   "blog.widget.bookCovers": "Обложки книг",
   "blog.widget.bookCovers.hint": "Выберите книги для показа. Читатели видят только обложки, и каждая обложка открывает свою книгу.",
+  "blog.widget.bookCovers.unavailable": "Книга недоступна",
   "blog.section.mailingList": "Список рассылки",
   "blog.pages.templates.mailingList": "Список рассылки",
   "blog.pages.templates.mailingList.hint": "Форма подписки на ваш список рассылки.",

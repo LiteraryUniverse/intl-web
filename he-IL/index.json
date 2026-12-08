@@ -1104,6 +1104,7 @@
   "blog.widget.readingLists.description": "טקסט (מחליף את התיאור כשיש רשימה אחת בלבד)",
   "blog.widget.bookCovers": "כריכות ספרים",
   "blog.widget.bookCovers.hint": "בחרו ספרים להצגה. הקוראים רואים רק את הכריכות, וכל כריכה פותחת את הספר שלה.",
+  "blog.widget.bookCovers.unavailable": "הספר אינו זמין",
   "blog.section.mailingList": "רשימת תפוצה",
   "blog.pages.templates.mailingList": "רשימת תפוצה",
   "blog.pages.templates.mailingList.hint": "טופס הרשמה לרשימת התפוצה שלכם.",

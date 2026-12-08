@@ -1104,6 +1104,7 @@
   "blog.widget.readingLists.description": "Teksti (korvaa kuvauksen, kun listoja on vain yksi)",
   "blog.widget.bookCovers": "Kirjojen kannet",
   "blog.widget.bookCovers.hint": "Valitse näytettävät kirjat. Lukijat näkevät vain kannet, ja jokainen kansi avaa oman kirjansa.",
+  "blog.widget.bookCovers.unavailable": "Kirja ei ole saatavilla",
   "blog.section.mailingList": "Postituslista",
   "blog.pages.templates.mailingList": "Postituslista",
   "blog.pages.templates.mailingList.hint": "Liittymislomake postituslistallesi.",

@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "వచనం (ఒకే జాబితా ఉన్నప్పుడు వివరణకు బదులుగా)",
   "blog.widget.bookCovers": "పుస్తకాల ముఖచిత్రాలు",
   "blog.widget.bookCovers.hint": "చూపించాల్సిన పుస్తకాలను ఎంచుకోండి. పాఠకులకు ముఖచిత్రాలు మాత్రమే కనిపిస్తాయి, ప్రతి ముఖచిత్రం తన పుస్తకాన్ని తెరుస్తుంది.",
+  "blog.widget.bookCovers.unavailable": "పుస్తకం అందుబాటులో లేదు",
   "blog.section.mailingList": "మెయిలింగ్ జాబితా",
   "blog.pages.templates.mailingList": "మెయిలింగ్ జాబితా",
   "blog.pages.templates.mailingList.hint": "మీ మెయిలింగ్ జాబితా కోసం సైన్-అప్ ఫారమ్.",

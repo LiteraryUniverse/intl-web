@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "Tekst (zastępuje opis, gdy lista jest tylko jedna)",
   "blog.widget.bookCovers": "Okładki książek",
   "blog.widget.bookCovers.hint": "Wybierz książki do pokazania. Czytelnicy widzą tylko okładki, a każda okładka otwiera swoją książkę.",
+  "blog.widget.bookCovers.unavailable": "Książka niedostępna",
   "blog.section.mailingList": "Lista mailingowa",
   "blog.pages.templates.mailingList": "Lista mailingowa",
   "blog.pages.templates.mailingList.hint": "Formularz zapisu na Twoją listę mailingową.",

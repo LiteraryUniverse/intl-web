@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "ཡི་གེ (ཀློག་ཐོ་གཅིག་གི་འགྲེལ་བཤད་ཚབ་བྱེད།)",
   "blog.widget.bookCovers": "དེབ་ཀྱི་ཁ་ཤོག",
   "blog.widget.bookCovers.hint": "སྟོན་རྒྱུའི་དཔེ་དེབ་འདེམས། ཀློག་མཁན་གྱིས་ཁ་ཤོག་ཁོ་ན་མཐོང་ཞིང་། ཁ་ཤོག་རེ་རེས་རང་གི་དཔེ་དེབ་ཁ་ཕྱེ།",
+  "blog.widget.bookCovers.unavailable": "དཔེ་དེབ་མི་འདུག",
   "blog.section.mailingList": "ཡིག་འཕྲིན་ཐོ་གཞུང་།",
   "blog.pages.templates.mailingList": "ཡིག་འཕྲིན་ཐོ་གཞུང་།",
   "blog.pages.templates.mailingList.hint": "ཁྱེད་ཀྱི་ཡིག་འཕྲིན་ཐོ་གཞུང་གི་ཐོ་འགོད་རེའུ་མིག",

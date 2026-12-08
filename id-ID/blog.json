@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "Teks (menggantikan deskripsi jika hanya ada satu daftar)",
   "blog.widget.bookCovers": "Sampul buku",
   "blog.widget.bookCovers.hint": "Pilih buku yang ingin ditampilkan. Pembaca hanya melihat sampulnya, dan setiap sampul membuka bukunya.",
+  "blog.widget.bookCovers.unavailable": "Buku tidak tersedia",
   "blog.section.mailingList": "Milis",
   "blog.pages.templates.mailingList": "Milis",
   "blog.pages.templates.mailingList.hint": "Formulir pendaftaran untuk milis Anda.",

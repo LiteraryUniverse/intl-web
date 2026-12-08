@@ -1104,6 +1104,7 @@
   "blog.widget.readingLists.description": "文字（只有一個清單時取代其說明）",
   "blog.widget.bookCovers": "書籍封面",
   "blog.widget.bookCovers.hint": "選擇要展示的書。讀者只會看到封面，點擊封面即可開啟該書。",
+  "blog.widget.bookCovers.unavailable": "無法取得這本書",
   "blog.section.mailingList": "郵寄名單",
   "blog.pages.templates.mailingList": "郵寄名單",
   "blog.pages.templates.mailingList.hint": "您的郵寄名單訂閱表單。",

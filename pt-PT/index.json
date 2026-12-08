@@ -1104,6 +1104,7 @@
   "blog.widget.readingLists.description": "Texto (substitui a descrição quando há uma única lista)",
   "blog.widget.bookCovers": "Capas de livros",
   "blog.widget.bookCovers.hint": "Escolha os livros a mostrar. Os leitores veem apenas as capas, e cada capa abre o respetivo livro.",
+  "blog.widget.bookCovers.unavailable": "Livro indisponível",
   "blog.section.mailingList": "Lista de correio",
   "blog.pages.templates.mailingList": "Lista de correio",
   "blog.pages.templates.mailingList.hint": "Um formulário de subscrição para a sua lista de correio.",

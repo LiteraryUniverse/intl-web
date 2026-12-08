@@ -1104,6 +1104,7 @@
   "blog.widget.readingLists.description": "selci'a (basti lo velski be pa liste)",
   "blog.widget.bookCovers": "lo cukta gacri",
   "blog.widget.bookCovers.hint": ".i ko cuxna lo cukta poi jarco .i lo tcidu cu viska lo gacri po'o .i ro gacri cu kalri lo cukta be ri",
+  "blog.widget.bookCovers.unavailable": "lo cukta na se kargau",
   "blog.section.mailingList": "xatra liste",
   "blog.pages.templates.mailingList": "xatra liste",
   "blog.pages.templates.mailingList.hint": "lo cmibi'o fomti be lo do xatra liste",

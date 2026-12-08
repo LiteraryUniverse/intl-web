@@ -824,6 +824,7 @@
   "blog.widget.readingLists.description": "Tekst (erstatter beskrivelsen når det bare er én liste)",
   "blog.widget.bookCovers": "Bokomslag",
   "blog.widget.bookCovers.hint": "Velg bøkene som skal vises. Leserne ser bare omslagene, og hvert omslag åpner sin bok.",
+  "blog.widget.bookCovers.unavailable": "Boken er ikke tilgjengelig",
   "blog.section.mailingList": "E-postliste",
   "blog.pages.templates.mailingList": "E-postliste",
   "blog.pages.templates.mailingList.hint": "Et påmeldingsskjema for e-postlisten din.",

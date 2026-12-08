@@ -1104,6 +1104,7 @@
   "blog.widget.readingLists.description": "লেখা (একটিমাত্র তালিকা থাকলে তার বিবরণের বদলে)",
   "blog.widget.bookCovers": "বইয়ের প্রচ্ছদ",
   "blog.widget.bookCovers.hint": "দেখানোর জন্য বই বেছে নিন। পাঠকরা শুধু প্রচ্ছদগুলো দেখবেন, আর প্রতিটি প্রচ্ছদ তার বইটি খোলে।",
+  "blog.widget.bookCovers.unavailable": "বইটি পাওয়া যাচ্ছে না",
   "blog.section.mailingList": "মেইলিং লিস্ট",
   "blog.pages.templates.mailingList": "মেইলিং লিস্ট",
   "blog.pages.templates.mailingList.hint": "আপনার মেইলিং লিস্টের জন্য একটি সাইন-আপ ফর্ম।",
