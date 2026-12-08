@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "ΤΟ ΤΕΛΟΣ",
   "reader.storyEnd.description": "Έχετε φτάσει στο τέλος της ιστορίας.",
+  "reader.storyEnd.audiobook.title": "Προτιμάτε να ακούσετε;",
+  "reader.storyEnd.audiobook.lead": "Το {title} υπάρχει και ως ηχητικό βιβλίο.",
+  "reader.storyEnd.comic.title": "Προτιμάτε εικόνες;",
+  "reader.storyEnd.comic.lead": "Το {title} υπάρχει και ως κόμικ.",
+  "reader.storyEnd.coverAlt": "Εξώφυλλο: {title}",
   "reader.externalSale.heading": "Δεν είναι ακόμα εδώ",
   "reader.externalSale.description": "Αυτή η ιστορία δεν είναι διαθέσιμη στο Literary Universe, αλλά μπορείτε να την αποκτήσετε από άλλα μέρη.",
   "reader.storyTBC.heading": "Συνεχίζεται...",

@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "Die EINDE",
   "reader.storyEnd.description": "Jy het die einde van die storie bereik.",
+  "reader.storyEnd.audiobook.title": "Luister jy liewer?",
+  "reader.storyEnd.audiobook.lead": "{title} is ook 'n klankboek.",
+  "reader.storyEnd.comic.title": "Verkies jy prente?",
+  "reader.storyEnd.comic.lead": "{title} is ook 'n strokiesprent.",
+  "reader.storyEnd.coverAlt": "Omslag van {title}",
   "reader.externalSale.heading": "Nog nie hier nie",
   "reader.externalSale.description": "Hierdie storie is nie beskikbaar op Literary Universe nie, maar jy kan dit op ander plekke kry.",
   "reader.storyTBC.heading": "Om voort te gaan...",

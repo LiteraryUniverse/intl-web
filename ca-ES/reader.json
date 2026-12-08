@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "EL FINAL",
   "reader.storyEnd.description": "Has arribat al final de la història.",
+  "reader.storyEnd.audiobook.title": "Prefereixes escoltar?",
+  "reader.storyEnd.audiobook.lead": "{title} també és un audiollibre.",
+  "reader.storyEnd.comic.title": "Prefereixes les imatges?",
+  "reader.storyEnd.comic.lead": "{title} també és un còmic.",
+  "reader.storyEnd.coverAlt": "Portada de {title}",
   "reader.externalSale.heading": "Encara no aquí",
   "reader.externalSale.description": "Aquesta història no està disponible a Literary Universe, però la pots trobar en altres llocs.",
   "reader.storyTBC.heading": "Continuarà...",

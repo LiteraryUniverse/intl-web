@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "SFÂRȘITUL",
   "reader.storyEnd.description": "Ai ajuns la sfârșitul poveștii.",
+  "reader.storyEnd.audiobook.title": "Preferi să asculți?",
+  "reader.storyEnd.audiobook.lead": "{title} este și carte audio.",
+  "reader.storyEnd.comic.title": "Preferi imaginile?",
+  "reader.storyEnd.comic.lead": "{title} este și bandă desenată.",
+  "reader.storyEnd.coverAlt": "Copertă: {title}",
   "reader.externalSale.heading": "Nu aici încă",
   "reader.externalSale.description": "Această poveste nu este disponibilă pe Literary Universe, dar o poți găsi în alte locuri.",
   "reader.storyTBC.heading": "Va continua...",

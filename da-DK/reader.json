@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "SLUT",
   "reader.storyEnd.description": "Du har nået slutningen på historien.",
+  "reader.storyEnd.audiobook.title": "Vil du hellere lytte?",
+  "reader.storyEnd.audiobook.lead": "{title} findes også som lydbog.",
+  "reader.storyEnd.comic.title": "Vil du hellere have billeder?",
+  "reader.storyEnd.comic.lead": "{title} findes også som tegneserie.",
+  "reader.storyEnd.coverAlt": "Omslag: {title}",
   "reader.externalSale.heading": "Ikke her endnu",
   "reader.externalSale.description": "Denne historie er ikke tilgængelig på Literary Universe, men du kan få den andre steder.",
   "reader.storyTBC.heading": "Fortsættelse følger...",

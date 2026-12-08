@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "KONIEC",
   "reader.storyEnd.description": "Dotarliśmy do końca opowieści.",
+  "reader.storyEnd.audiobook.title": "Wolisz słuchać?",
+  "reader.storyEnd.audiobook.lead": "{title} jest też audiobookiem.",
+  "reader.storyEnd.comic.title": "Wolisz obrazki?",
+  "reader.storyEnd.comic.lead": "{title} jest też komiksem.",
+  "reader.storyEnd.coverAlt": "Okładka: {title}",
   "reader.externalSale.heading": "Już niedaleko",
   "reader.externalSale.description": "Ta opowieść jest dostępna na Literary Universe, ale możesz ją uzyskać również w innym miejscach.",
   "reader.storyTBC.heading": "Ciąg dalszy nastąpi...",

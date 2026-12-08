@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "VÉGE",
   "reader.storyEnd.description": "Elérted a történet végét.",
+  "reader.storyEnd.audiobook.title": "Inkább hallgatnád?",
+  "reader.storyEnd.audiobook.lead": "A(z) {title} hangoskönyvként is elérhető.",
+  "reader.storyEnd.comic.title": "Inkább képekben?",
+  "reader.storyEnd.comic.lead": "A(z) {title} képregényként is elérhető.",
+  "reader.storyEnd.coverAlt": "Borító: {title}",
   "reader.externalSale.heading": "Még nincs itt",
   "reader.externalSale.description": "Ez a történet nem elérhető a Literary Universe-ben, de beszerezheted más helyeken.",
   "reader.storyTBC.heading": "Folytatás következik...",

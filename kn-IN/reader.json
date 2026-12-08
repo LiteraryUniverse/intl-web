@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "ಕೊನೆ",
   "reader.storyEnd.description": "ನೀವು ಕಥೆಯ ಕೊನೆಗೆ ಬಂದಿದ್ದೀರಿ.",
+  "reader.storyEnd.audiobook.title": "Prefer to listen?",
+  "reader.storyEnd.audiobook.lead": "{title} is also an audio book.",
+  "reader.storyEnd.comic.title": "Prefer pictures?",
+  "reader.storyEnd.comic.lead": "{title} is also a comic.",
+  "reader.storyEnd.coverAlt": "Cover of {title}",
   "reader.externalSale.heading": "ಇಲ್ಲಿ ಇನ್ನೂ ಇಲ್ಲ",
   "reader.externalSale.description": "ಈ ಕಥೆಯನ್ನು ಸಾಹಿತ್ಯ ಯೂನಿವರ್ಸ್‌ನಲ್ಲಿ ಪಡೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ, ಆದರೆ ನೀವು ಇತರ ಸ್ಥಳಗಳಲ್ಲಿ ಪಡೆಯಬಹುದು.",
   "reader.storyTBC.heading": "ಮುಂದುವರಿಯುತ್ತಿದೆ...",

@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "མཇུག",
   "reader.storyEnd.description": "ཁྱེད་སྒྲུང་གི་མཇུག་ལ་སླེབས།",
+  "reader.storyEnd.audiobook.title": "Prefer to listen?",
+  "reader.storyEnd.audiobook.lead": "{title} is also an audio book.",
+  "reader.storyEnd.comic.title": "Prefer pictures?",
+  "reader.storyEnd.comic.lead": "{title} is also a comic.",
+  "reader.storyEnd.coverAlt": "Cover of {title}",
   "reader.externalSale.heading": "ད་དུང་འདིར་མི་འདུག",
   "reader.externalSale.description": "སྒྲུང་འདི་ Literary Universe ཐོག་མི་འདུག་ཀྱང་། ས་གཞན་ནས་ཐོབ་ཐུབ།",
   "reader.storyTBC.heading": "མུ་མཐུད་ཡོད...",

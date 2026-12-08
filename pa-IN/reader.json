@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "ਅੰਤ",
   "reader.storyEnd.description": "ਤੁਸੀਂ ਕਹਾਣੀ ਦਾ ਅੰਤ ਪਹੁੰਚ ਗਏ ਹੋ।",
+  "reader.storyEnd.audiobook.title": "ਸੁਣਨਾ ਪਸੰਦ ਹੈ?",
+  "reader.storyEnd.audiobook.lead": "{title} ਆਡੀਓ ਬੁੱਕ ਵਜੋਂ ਵੀ ਉਪਲਬਧ ਹੈ।",
+  "reader.storyEnd.comic.title": "ਤਸਵੀਰਾਂ ਪਸੰਦ ਹਨ?",
+  "reader.storyEnd.comic.lead": "{title} ਕਾਮਿਕ ਵਜੋਂ ਵੀ ਉਪਲਬਧ ਹੈ।",
+  "reader.storyEnd.coverAlt": "{title} ਦਾ ਕਵਰ",
   "reader.externalSale.heading": "ਹਾਲੇ ਨਹੀਂ",
   "reader.externalSale.description": "ਇਹ ਕਹਾਣੀ Literary Universe ਤੇ ਉਪਲਬਧ ਨਹੀਂ ਹੈ, ਪਰ ਤੁਸੀਂ ਇਹ ਹੋਰ ਸਥਾਨਾਂ ਤੋਂ ਪ੍ਰਾਪਤ ਕਰ ਸਕਦੇ ਹੋ।",
   "reader.storyTBC.heading": "ਜਾਰੀ ਰੱਖਣਾ ਹੈ...",

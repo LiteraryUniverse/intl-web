@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "จบ",
   "reader.storyEnd.description": "คุณได้มาถึงจุดสิ้นสุดของเรื่องราวแล้ว",
+  "reader.storyEnd.audiobook.title": "ชอบฟังมากกว่าไหม",
+  "reader.storyEnd.audiobook.lead": "{title} มีแบบหนังสือเสียงด้วย",
+  "reader.storyEnd.comic.title": "ชอบภาพมากกว่าไหม",
+  "reader.storyEnd.comic.lead": "{title} มีแบบการ์ตูนด้วย",
+  "reader.storyEnd.coverAlt": "ปกของ {title}",
   "reader.externalSale.heading": "ยังไม่มีที่นี่",
   "reader.externalSale.description": "เรื่องราวนี้ไม่สามารถใช้งานบน Literary Universe ได้ แต่คุณสามารถหาเรื่องราวนี้ได้ในที่อื่น",
   "reader.storyTBC.heading": "จะดำเนินการต่อ...",

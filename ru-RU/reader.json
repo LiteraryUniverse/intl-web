@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "КОНЕЦ",
   "reader.storyEnd.description": "Вы подошли к концу истории.",
+  "reader.storyEnd.audiobook.title": "Предпочитаете слушать?",
+  "reader.storyEnd.audiobook.lead": "«{title}» есть и в виде аудиокниги.",
+  "reader.storyEnd.comic.title": "Предпочитаете картинки?",
+  "reader.storyEnd.comic.lead": "«{title}» есть и в виде комикса.",
+  "reader.storyEnd.coverAlt": "Обложка: {title}",
   "reader.externalSale.heading": "Пока нет",
   "reader.externalSale.description": "Эта история недоступна на Literary Universe, но вы можете получить её в других местах.",
   "reader.storyTBC.heading": "Продолжение следует...",

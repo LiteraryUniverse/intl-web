@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "समाप्ति",
   "reader.storyEnd.description": "तपाइँले कथा समाप्त गर्नुभयो।",
+  "reader.storyEnd.audiobook.title": "सुन्न रुचाउनुहुन्छ?",
+  "reader.storyEnd.audiobook.lead": "{title} अडियो बुकको रूपमा पनि उपलब्ध छ।",
+  "reader.storyEnd.comic.title": "चित्रहरू रुचाउनुहुन्छ?",
+  "reader.storyEnd.comic.lead": "{title} कमिकको रूपमा पनि उपलब्ध छ।",
+  "reader.storyEnd.coverAlt": "{title} को कभर",
   "reader.externalSale.heading": "अझैँ यहाँ छैन",
   "reader.externalSale.description": "यो कथा साहित्यिक विश्वमा उपलब्ध छैन, तर तपाईं यसलाई अन्य ठाउँमा प्राप्त गर्न सक्नुहुन्छ।",
   "reader.storyTBC.heading": "जारी राखिने...",

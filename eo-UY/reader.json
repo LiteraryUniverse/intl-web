@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "Fino",
   "reader.storyEnd.description": "Vi atingis la finon de la rakonto.",
+  "reader.storyEnd.audiobook.title": "Ĉu vi preferas aŭskulti?",
+  "reader.storyEnd.audiobook.lead": "{title} ekzistas ankaŭ kiel sonlibro.",
+  "reader.storyEnd.comic.title": "Ĉu vi preferas bildojn?",
+  "reader.storyEnd.comic.lead": "{title} ekzistas ankaŭ kiel komikso.",
+  "reader.storyEnd.coverAlt": "Kovrilo de {title}",
   "reader.externalSale.heading": "Ne ĉi tie ankoraŭ",
   "reader.externalSale.description": "Ĉi tiu rakonto ne estas havebla en Literatura Universo, sed vi povas aĉeti ĝin en aliaj lokoj.",
   "reader.storyTBC.heading": "Daŭrigos...",

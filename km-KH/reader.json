@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "ចប់ដំណើរការ",
   "reader.storyEnd.description": "អ្នកបានបញ្ចប់ដំណើរការនេះហើយ។",
+  "reader.storyEnd.audiobook.title": "Prefer to listen?",
+  "reader.storyEnd.audiobook.lead": "{title} is also an audio book.",
+  "reader.storyEnd.comic.title": "Prefer pictures?",
+  "reader.storyEnd.comic.lead": "{title} is also a comic.",
+  "reader.storyEnd.coverAlt": "Cover of {title}",
   "reader.externalSale.heading": "មិនទាន់មាននៅទីនេះទេ",
   "reader.externalSale.description": "រឿងនេះមិនអាចរកបាននៅលើ Literary Universe ទេ ប៉ុន្តែអ្នកអាចទិញវានៅកន្លែងផ្សេងៗ។",
   "reader.storyTBC.heading": "នឹងបន្តទៀត...",

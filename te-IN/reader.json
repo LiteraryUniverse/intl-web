@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "ముగింపు",
   "reader.storyEnd.description": "మీరు కథ ముగింపుకు వచ్చారు.",
+  "reader.storyEnd.audiobook.title": "వినడం ఇష్టమా?",
+  "reader.storyEnd.audiobook.lead": "{title} ఆడియో పుస్తకంగా కూడా ఉంది.",
+  "reader.storyEnd.comic.title": "చిత్రాలు ఇష్టమా?",
+  "reader.storyEnd.comic.lead": "{title} కామిక్‌గా కూడా ఉంది.",
+  "reader.storyEnd.coverAlt": "{title} కవర్",
   "reader.externalSale.heading": "ఇక్కడ లేదు",
   "reader.externalSale.description": "ఈ కథ లిటరరీ యూనివర్స్‌లో అందుబాటులో లేదు, కానీ మీరు ఇతర ప్రదేశాలలో పొందవచ్చు.",
   "reader.storyTBC.heading": "కొనసాగించబడదు...",

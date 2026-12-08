@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "KONIEC",
   "reader.storyEnd.description": "Dostali ste sa na koniec príbehu.",
+  "reader.storyEnd.audiobook.title": "Radšej počúvate?",
+  "reader.storyEnd.audiobook.lead": "{title} je aj audiokniha.",
+  "reader.storyEnd.comic.title": "Radšej obrázky?",
+  "reader.storyEnd.comic.lead": "{title} je aj komiks.",
+  "reader.storyEnd.coverAlt": "Obálka: {title}",
   "reader.externalSale.heading": "Ešte tu nie je",
   "reader.externalSale.description": "Tento príbeh nie je dostupný na Literárnom vesmíre, ale môžete ho získať na iných miestach.",
   "reader.storyTBC.heading": "Na pokračovanie...",

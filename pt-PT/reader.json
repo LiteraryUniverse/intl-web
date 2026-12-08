@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "FIM",
   "reader.storyEnd.description": "Chegou ao fim da história.",
+  "reader.storyEnd.audiobook.title": "Prefere ouvir?",
+  "reader.storyEnd.audiobook.lead": "{title} também é um audiolivro.",
+  "reader.storyEnd.comic.title": "Prefere imagens?",
+  "reader.storyEnd.comic.lead": "{title} também é uma banda desenhada.",
+  "reader.storyEnd.coverAlt": "Capa de {title}",
   "reader.externalSale.heading": "Ainda não chegou",
   "reader.externalSale.description": "Esta história não está disponível no Universo Literário, mas pode ser obtida noutros locais.",
   "reader.storyTBC.heading": "A continuar...",

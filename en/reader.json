@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "The END",
   "reader.storyEnd.description": "You have reached the end of the story.",
+  "reader.storyEnd.audiobook.title": "Prefer to listen?",
+  "reader.storyEnd.audiobook.lead": "{title} is also an audio book.",
+  "reader.storyEnd.comic.title": "Prefer pictures?",
+  "reader.storyEnd.comic.lead": "{title} is also a comic.",
+  "reader.storyEnd.coverAlt": "Cover of {title}",
   "reader.externalSale.heading": "Not here yet",
   "reader.externalSale.description": "This story is not available on Literary Universe, but you can get it in other places.",
   "reader.storyTBC.heading": "To be continued...",

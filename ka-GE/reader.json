@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "დასასასი",
   "reader.storyEnd.description": "თქვენ მიაღწევთ ისტორიის ბოლოს.",
+  "reader.storyEnd.audiobook.title": "მოსმენა გირჩევნიათ?",
+  "reader.storyEnd.audiobook.lead": "{title} აუდიოწიგნადაც არსებობს.",
+  "reader.storyEnd.comic.title": "სურათები გირჩევნიათ?",
+  "reader.storyEnd.comic.lead": "{title} კომიქსადაც არსებობს.",
+  "reader.storyEnd.coverAlt": "ყდა: {title}",
   "reader.externalSale.heading": "ჯერ არ მოგეწონათ",
   "reader.externalSale.description": "ეს ისტორია არ არის ხელმისაწვდომი Literary Universe-ზე, მაგრამ შეგიძლიათ მისი შესატყვისი ადგილის მიღება სხვა ადგილებიდან.",
   "reader.storyTBC.heading": "გაგრძელება...",

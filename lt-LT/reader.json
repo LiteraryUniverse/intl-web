@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "PABAIGA",
   "reader.storyEnd.description": "Jūs pasiekėte istorijos pabaigą.",
+  "reader.storyEnd.audiobook.title": "Mieliau klausytumėtės?",
+  "reader.storyEnd.audiobook.lead": "„{title}“ yra ir garso knyga.",
+  "reader.storyEnd.comic.title": "Mieliau paveikslėliai?",
+  "reader.storyEnd.comic.lead": "„{title}“ yra ir komiksas.",
+  "reader.storyEnd.coverAlt": "Viršelis: {title}",
   "reader.externalSale.heading": "Dar nėra čia",
   "reader.externalSale.description": "Šios istorijos nėra galima perskaityti ne Literatūrinėje Visatoje, bet ją galima rasti kitur.",
   "reader.storyTBC.heading": "Tęsiama...",

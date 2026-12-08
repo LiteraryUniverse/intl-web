@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "An Críoch",
   "reader.storyEnd.description": "Tá tú tar éis teacht ar chríoch an scéil.",
+  "reader.storyEnd.audiobook.title": "Prefer to listen?",
+  "reader.storyEnd.audiobook.lead": "{title} is also an audio book.",
+  "reader.storyEnd.comic.title": "Prefer pictures?",
+  "reader.storyEnd.comic.lead": "{title} is also a comic.",
+  "reader.storyEnd.coverAlt": "Cover of {title}",
   "reader.externalSale.heading": "Níl sé anseo go fóill",
   "reader.externalSale.description": "Níl an scéal seo ar fáil ar Literary Universe ach is féidir leat é a fháil in áiteanna eile.",
   "reader.storyTBC.heading": "Leanfaidh sé",

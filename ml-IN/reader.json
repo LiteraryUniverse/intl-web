@@ -1,6 +1,11 @@
 {
   "reader.storyEnd.heading": "അവസാനം",
   "reader.storyEnd.description": "നിങ്ങൾ കഥയുടെ അവസാനത്തിലേക്ക് എത്തിച്ചേര്‍ന്നു.",
+  "reader.storyEnd.audiobook.title": "കേൾക്കാനാണോ ഇഷ്ടം?",
+  "reader.storyEnd.audiobook.lead": "{title} ഓഡിയോ പുസ്തകമായും ലഭ്യമാണ്.",
+  "reader.storyEnd.comic.title": "ചിത്രങ്ങളാണോ ഇഷ്ടം?",
+  "reader.storyEnd.comic.lead": "{title} കോമിക്കായും ലഭ്യമാണ്.",
+  "reader.storyEnd.coverAlt": "{title}-ന്റെ കവർ",
   "reader.externalSale.heading": "ഇതിനാൽ ഇല്ല",
   "reader.externalSale.description": "ഈ കഥ ലിറ്റററി യൂണിവേഴ്‌സിലും ലഭ്യമല്ല, പക്ഷേ മറ്റു സ്ഥലങ്ങളിൽ ലഭ്യമാണ്.",
   "reader.storyTBC.heading": "അടുത്തത് തുടരും...",
