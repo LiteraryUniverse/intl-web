@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "Muudetud {date}",
   "blog.admin.untitled": "Pealkirjata",
   "blog.admin.viewsUnit": "{count, plural, one {vaatamine} other {vaatamist}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# vaatamine} other {# vaatamist}} juurdepääsuga lugejatelt · {locked, plural, one {# vaatamine} other {# vaatamist}} külastajatelt, kes ei saanud seda lugeda",
   "blog.admin.commentsUnit": "{count, plural, one {kommentaar} other {kommentaari}}",
   "blog.admin.addPage": "Lisa leht",
   "blog.byline.feed": "RSS-voog",

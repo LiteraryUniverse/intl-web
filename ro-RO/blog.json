@@ -392,6 +392,7 @@
   "blog.admin.editedOn": "Editat pe {date}",
   "blog.admin.untitled": "Fără titlu",
   "blog.admin.viewsUnit": "{count, plural, one {vizualizare} few {vizualizări} other {de vizualizări}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# vizualizare} few {# vizualizări} other {# de vizualizări}} de la cititori cu acces · {locked, plural, one {# vizualizare} few {# vizualizări} other {# de vizualizări}} de la vizitatori care nu au putut-o citi",
   "blog.admin.commentsUnit": "{count, plural, one {comentariu} few {comentarii} other {de comentarii}}",
   "blog.admin.addPage": "Adaugă pagină",
   "blog.byline.feed": "Flux RSS",

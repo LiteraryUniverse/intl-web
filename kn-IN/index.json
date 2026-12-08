@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "{date} ಸಂಪಾದಿಸಲಾಗಿದೆ",
   "blog.admin.untitled": "ಶೀರ್ಷಿಕೆರಹಿತ",
   "blog.admin.viewsUnit": "{count, plural, one {ವೀಕ್ಷಣೆ} other {ವೀಕ್ಷಣೆಗಳು}}",
+  "blog.admin.viewsSplit": "ಪ್ರವೇಶ ಹೊಂದಿರುವ ಓದುಗರಿಂದ {read, plural, one {# ವೀಕ್ಷಣೆ} other {# ವೀಕ್ಷಣೆಗಳು}} · ಇದನ್ನು ಓದಲಾಗದ ಸಂದರ್ಶಕರಿಂದ {locked, plural, one {# ವೀಕ್ಷಣೆ} other {# ವೀಕ್ಷಣೆಗಳು}}",
   "blog.admin.commentsUnit": "{count, plural, one {ಕಾಮೆಂಟ್} other {ಕಾಮೆಂಟ್‌ಗಳು}}",
   "blog.admin.addPage": "ಪುಟ ಸೇರಿಸಿ",
   "blog.byline.feed": "RSS ಫೀಡ್",

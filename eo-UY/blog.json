@@ -392,6 +392,7 @@
   "blog.admin.editedOn": "Redaktita {date}",
   "blog.admin.untitled": "Sentitola",
   "blog.admin.viewsUnit": "{count, plural, one {vido} other {vidoj}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# vido} other {# vidoj}} de legantoj kun aliro · {locked, plural, one {# vido} other {# vidoj}} de vizitantoj, kiuj ne povis legi ĝin",
   "blog.admin.commentsUnit": "{count, plural, one {komento} other {komentoj}}",
   "blog.admin.addPage": "Aldoni paĝon",
   "blog.byline.feed": "RSS-fluo",

@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "แก้ไขเมื่อ {date}",
   "blog.admin.untitled": "ไม่มีชื่อ",
   "blog.admin.viewsUnit": "{count, plural, other {การเข้าชม}}",
+  "blog.admin.viewsSplit": "{read, plural, other {การเข้าชม # ครั้ง}} จากผู้อ่านที่มีสิทธิ์เข้าถึง · {locked, plural, other {การเข้าชม # ครั้ง}} จากผู้เยี่ยมชมที่อ่านไม่ได้",
   "blog.admin.commentsUnit": "{count, plural, other {ความคิดเห็น}}",
   "blog.admin.addPage": "เพิ่มหน้า",
   "blog.byline.feed": "ฟีด RSS",

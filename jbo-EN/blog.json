@@ -392,6 +392,7 @@
   "blog.admin.editedOn": "se stika ca {date}",
   "blog.admin.untitled": "na se cmene",
   "blog.admin.viewsUnit": "{count, plural, one {nu viska} other {nu viska}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# nu viska} other {# nu viska}} po lo tcidu poi se curmi · {locked, plural, one {# nu viska} other {# nu viska}} po lo vitke poi na pu kakne lo nu tcidu ri",
   "blog.admin.commentsUnit": "{count, plural, one {nu pinka} other {nu pinka}}",
   "blog.admin.addPage": "jmina lo papri",
   "blog.byline.feed": "lo RSS ke notci tcana",

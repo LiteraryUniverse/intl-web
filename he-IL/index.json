@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "נערך ב-{date}",
   "blog.admin.untitled": "ללא כותרת",
   "blog.admin.viewsUnit": "{count, plural, one {צפייה} other {צפיות}}",
+  "blog.admin.viewsSplit": "{read, plural, one {צפייה אחת} two {# צפיות} other {# צפיות}} של קוראים עם גישה · {locked, plural, one {צפייה אחת} two {# צפיות} other {# צפיות}} של מבקרים שלא הצליחו לקרוא אותו",
   "blog.admin.commentsUnit": "{count, plural, one {תגובה} other {תגובות}}",
   "blog.admin.addPage": "הוספת עמוד",
   "blog.byline.feed": "הזנת RSS",

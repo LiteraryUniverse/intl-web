@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "{date} ના રોજ સંપાદિત",
   "blog.admin.untitled": "શીર્ષક વિનાનું",
   "blog.admin.viewsUnit": "{count, plural, one {વ્યૂ} other {વ્યૂ}}",
+  "blog.admin.viewsSplit": "ઍક્સેસ ધરાવતા વાચકો દ્વારા {read, plural, one {# વ્યૂ} other {# વ્યૂ}} · તે વાંચી ન શકનારા મુલાકાતીઓ દ્વારા {locked, plural, one {# વ્યૂ} other {# વ્યૂ}}",
   "blog.admin.commentsUnit": "{count, plural, one {ટિપ્પણી} other {ટિપ્પણીઓ}}",
   "blog.admin.addPage": "પૃષ્ઠ ઉમેરો",
   "blog.byline.feed": "RSS ફીડ",

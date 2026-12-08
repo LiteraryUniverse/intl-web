@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "In-edit noong {date}",
   "blog.admin.untitled": "Walang pamagat",
   "blog.admin.viewsUnit": "{count, plural, one {view} other {view}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# view} other {# view}} mula sa mga mambabasang may access · {locked, plural, one {# view} other {# view}} mula sa mga bisitang hindi ito nabasa",
   "blog.admin.commentsUnit": "{count, plural, one {komento} other {komento}}",
   "blog.admin.addPage": "Magdagdag ng pahina",
   "blog.byline.feed": "RSS feed",

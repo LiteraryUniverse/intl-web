@@ -392,6 +392,7 @@
   "blog.admin.editedOn": "Επεξεργασία: {date}",
   "blog.admin.untitled": "Χωρίς τίτλο",
   "blog.admin.viewsUnit": "{count, plural, one {προβολή} other {προβολές}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# προβολή} other {# προβολές}} από αναγνώστες με πρόσβαση · {locked, plural, one {# προβολή} other {# προβολές}} από επισκέπτες που δεν μπόρεσαν να τη διαβάσουν",
   "blog.admin.commentsUnit": "{count, plural, one {σχόλιο} other {σχόλια}}",
   "blog.admin.addPage": "Προσθήκη σελίδας",
   "blog.byline.feed": "Ροή RSS",

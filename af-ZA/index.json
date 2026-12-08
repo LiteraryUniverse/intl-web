@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "Gewysig {date}",
   "blog.admin.untitled": "Naamloos",
   "blog.admin.viewsUnit": "{count, plural, one {besigtiging} other {besigtigings}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# besigtiging} other {# besigtigings}} deur lesers met toegang · {locked, plural, one {# besigtiging} other {# besigtigings}} deur besoekers wat dit nie kon lees nie",
   "blog.admin.commentsUnit": "{count, plural, one {kommentaar} other {kommentare}}",
   "blog.admin.addPage": "Voeg bladsy by",
   "blog.byline.feed": "RSS-voer",

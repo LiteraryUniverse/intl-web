@@ -392,6 +392,7 @@
   "blog.admin.editedOn": "რედაქტირდა {date}",
   "blog.admin.untitled": "უსათაურო",
   "blog.admin.viewsUnit": "{count, plural, one {ნახვა} other {ნახვა}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# ნახვა} other {# ნახვა}} წვდომის მქონე მკითხველებისგან · {locked, plural, one {# ნახვა} other {# ნახვა}} ვიზიტორებისგან, რომლებმაც ვერ წაიკითხეს",
   "blog.admin.commentsUnit": "{count, plural, one {კომენტარი} other {კომენტარი}}",
   "blog.admin.addPage": "გვერდის დამატება",
   "blog.byline.feed": "RSS არხი",

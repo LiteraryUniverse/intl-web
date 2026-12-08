@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "{date} को संपादित",
   "blog.admin.untitled": "शीर्षकहीन",
   "blog.admin.viewsUnit": "{count, plural, one {व्यू} other {व्यू}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# व्यू} other {# व्यू}} पहुँच वाले पाठकों से · {locked, plural, one {# व्यू} other {# व्यू}} उन आगंतुकों से जो इसे पढ़ नहीं सके",
   "blog.admin.commentsUnit": "{count, plural, one {टिप्पणी} other {टिप्पणियाँ}}",
   "blog.admin.addPage": "पृष्ठ जोड़ें",
   "blog.byline.feed": "RSS फ़ीड",

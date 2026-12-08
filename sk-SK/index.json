@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "Upravené {date}",
   "blog.admin.untitled": "Bez názvu",
   "blog.admin.viewsUnit": "{count, plural, one {zobrazenie} few {zobrazenia} many {zobrazenia} other {zobrazení}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# zobrazenie} few {# zobrazenia} many {# zobrazenia} other {# zobrazení}} od čitateľov s prístupom · {locked, plural, one {# zobrazenie} few {# zobrazenia} many {# zobrazenia} other {# zobrazení}} od návštevníkov, ktorí si ho nemohli prečítať",
   "blog.admin.commentsUnit": "{count, plural, one {komentár} few {komentáre} many {komentára} other {komentárov}}",
   "blog.admin.addPage": "Pridať stránku",
   "blog.byline.feed": "RSS kanál",

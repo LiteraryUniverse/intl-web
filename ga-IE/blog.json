@@ -392,6 +392,7 @@
   "blog.admin.editedOn": "Curtha in eagar {date}",
   "blog.admin.untitled": "Gan teideal",
   "blog.admin.viewsUnit": "{count, plural, other {amharc}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# amharc} two {# amharc} few {# amharc} many {# amharc} other {# amharc}} ó léitheoirí a bhfuil rochtain acu · {locked, plural, one {# amharc} two {# amharc} few {# amharc} many {# amharc} other {# amharc}} ó chuairteoirí nach raibh in ann í a léamh",
   "blog.admin.commentsUnit": "{count, plural, other {trácht}}",
   "blog.admin.addPage": "Cuir leathanach leis",
   "blog.byline.feed": "Fotha RSS",

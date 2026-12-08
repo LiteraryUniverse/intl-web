@@ -392,6 +392,7 @@
   "blog.admin.editedOn": "Muokattu {date}",
   "blog.admin.untitled": "Otsikoimaton",
   "blog.admin.viewsUnit": "{count, plural, one {katselu} other {katselua}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# katselu} other {# katselua}} lukijoilta, joilla on pääsy · {locked, plural, one {# katselu} other {# katselua}} kävijöiltä, jotka eivät voineet lukea sitä",
   "blog.admin.commentsUnit": "{count, plural, one {kommentti} other {kommenttia}}",
   "blog.admin.addPage": "Lisää sivu",
   "blog.byline.feed": "RSS-syöte",

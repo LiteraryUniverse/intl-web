@@ -392,6 +392,7 @@
   "blog.admin.editedOn": "Kaobah {date}",
   "blog.admin.untitled": "Tanpa murda",
   "blog.admin.viewsUnit": "{count, plural, other {tontonan}}",
+  "blog.admin.viewsSplit": "{read, plural, other {# tontonan}} saking pamaos sané madué akses · {locked, plural, other {# tontonan}} saking pangunjung sané nénten prasida ngwacén",
   "blog.admin.commentsUnit": "{count, plural, other {koméntar}}",
   "blog.admin.addPage": "Tambahang kaca",
   "blog.byline.feed": "Feed RSS",

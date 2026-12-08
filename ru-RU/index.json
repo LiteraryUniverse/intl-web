@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "Изменено {date}",
   "blog.admin.untitled": "Без названия",
   "blog.admin.viewsUnit": "{count, plural, one {просмотр} few {просмотра} many {просмотров} other {просмотра}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# просмотр} few {# просмотра} many {# просмотров} other {# просмотра}} от читателей с доступом · {locked, plural, one {# просмотр} few {# просмотра} many {# просмотров} other {# просмотра}} от посетителей, которые не смогли её прочитать",
   "blog.admin.commentsUnit": "{count, plural, one {комментарий} few {комментария} many {комментариев} other {комментария}}",
   "blog.admin.addPage": "Добавить страницу",
   "blog.byline.feed": "RSS-лента",

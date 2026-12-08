@@ -392,6 +392,7 @@
   "blog.admin.editedOn": "{date} ସମ୍ପାଦିତ",
   "blog.admin.untitled": "ଶୀର୍ଷକହୀନ",
   "blog.admin.viewsUnit": "{count, plural, one {ଦର୍ଶନ} other {ଦର୍ଶନ}}",
+  "blog.admin.viewsSplit": "ପ୍ରବେଶାଧିକାର ଥିବା ପାଠକଙ୍କର {read, plural, one {# ଦର୍ଶନ} other {# ଦର୍ଶନ}} · ଏହା ପଢ଼ିପାରିନଥିବା ପରିଦର୍ଶକଙ୍କର {locked, plural, one {# ଦର୍ଶନ} other {# ଦର୍ଶନ}}",
   "blog.admin.commentsUnit": "{count, plural, one {ମନ୍ତବ୍ୟ} other {ମନ୍ତବ୍ୟ}}",
   "blog.admin.addPage": "ପୃଷ୍ଠା ଯୋଡ଼ନ୍ତୁ",
   "blog.byline.feed": "RSS ଫିଡ୍",

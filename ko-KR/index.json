@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "{date} 수정",
   "blog.admin.untitled": "제목 없음",
   "blog.admin.viewsUnit": "{count, plural, other {조회}}",
+  "blog.admin.viewsSplit": "접근 권한이 있는 독자의 조회 {read, plural, other {#회}} · 읽지 못한 방문자의 조회 {locked, plural, other {#회}}",
   "blog.admin.commentsUnit": "{count, plural, other {댓글}}",
   "blog.admin.addPage": "페이지 추가",
   "blog.byline.feed": "RSS 피드",

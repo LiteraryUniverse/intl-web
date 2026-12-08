@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "{date} ত সম্পাদিত",
   "blog.admin.untitled": "শিৰোনামবিহীন",
   "blog.admin.viewsUnit": "{count, plural, one {দৰ্শন} other {দৰ্শন}}",
+  "blog.admin.viewsSplit": "প্ৰৱেশাধিকাৰ থকা পাঠকসকলৰ {read, plural, one {# দৰ্শন} other {# দৰ্শন}} · ইয়াক পঢ়িব নোৱাৰা দৰ্শনাৰ্থীসকলৰ {locked, plural, one {# দৰ্শন} other {# দৰ্শন}}",
   "blog.admin.commentsUnit": "{count, plural, one {মন্তব্য} other {মন্তব্য}}",
   "blog.admin.addPage": "পৃষ্ঠা যোগ কৰক",
   "blog.byline.feed": "RSS ফীড",

@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "បានកែសម្រួល {date}",
   "blog.admin.untitled": "គ្មានចំណងជើង",
   "blog.admin.viewsUnit": "{count, plural, other {ការមើល}}",
+  "blog.admin.viewsSplit": "{read, plural, other {ការមើល #}} ដោយអ្នកអានដែលមានសិទ្ធិចូលប្រើ · {locked, plural, other {ការមើល #}} ដោយអ្នកទស្សនាដែលមិនអាចអានវាបាន",
   "blog.admin.commentsUnit": "{count, plural, other {មតិយោបល់}}",
   "blog.admin.addPage": "បន្ថែមទំព័រ",
   "blog.byline.feed": "RSS feed",

@@ -392,6 +392,7 @@
   "blog.admin.editedOn": "عُدّل في {date}",
   "blog.admin.untitled": "بدون عنوان",
   "blog.admin.viewsUnit": "{count, plural, one {مشاهدة} few {مشاهدات} other {مشاهدة}}",
+  "blog.admin.viewsSplit": "{read, plural, zero {# مشاهدة} one {مشاهدة واحدة} two {مشاهدتان} few {# مشاهدات} many {# مشاهدةً} other {# مشاهدة}} من قرّاء لديهم حق الوصول · {locked, plural, zero {# مشاهدة} one {مشاهدة واحدة} two {مشاهدتان} few {# مشاهدات} many {# مشاهدةً} other {# مشاهدة}} من زوار لم يتمكنوا من قراءته",
   "blog.admin.commentsUnit": "{count, plural, one {تعليق} few {تعليقات} other {تعليق}}",
   "blog.admin.addPage": "إضافة صفحة",
   "blog.byline.feed": "خلاصة RSS",

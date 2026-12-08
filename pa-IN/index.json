@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "{date} ਨੂੰ ਸੋਧਿਆ",
   "blog.admin.untitled": "ਬਿਨਾਂ ਸਿਰਲੇਖ",
   "blog.admin.viewsUnit": "{count, plural, one {ਵਿਊ} other {ਵਿਊ}}",
+  "blog.admin.viewsSplit": "ਪਹੁੰਚ ਵਾਲੇ ਪਾਠਕਾਂ ਦੇ {read, plural, one {# ਵਿਊ} other {# ਵਿਊ}} · ਇਸਨੂੰ ਪੜ੍ਹ ਨਾ ਸਕਣ ਵਾਲੇ ਵਿਜ਼ਿਟਰਾਂ ਦੇ {locked, plural, one {# ਵਿਊ} other {# ਵਿਊ}}",
   "blog.admin.commentsUnit": "{count, plural, one {ਟਿੱਪਣੀ} other {ਟਿੱਪਣੀਆਂ}}",
   "blog.admin.addPage": "ਪੰਨਾ ਜੋੜੋ",
   "blog.byline.feed": "RSS ਫੀਡ",

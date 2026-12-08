@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "Disunting {date}",
   "blog.admin.untitled": "Tanpa tajuk",
   "blog.admin.viewsUnit": "{count, plural, other {paparan}}",
+  "blog.admin.viewsSplit": "{read, plural, other {# paparan}} oleh pembaca yang mempunyai akses · {locked, plural, other {# paparan}} oleh pelawat yang tidak dapat membacanya",
   "blog.admin.commentsUnit": "{count, plural, other {komen}}",
   "blog.admin.addPage": "Tambah halaman",
   "blog.byline.feed": "Suapan RSS",

@@ -392,6 +392,7 @@
   "blog.admin.editedOn": "Bearbeitet: {date}",
   "blog.admin.untitled": "Ohne Titel",
   "blog.admin.viewsUnit": "{count, plural, one {Aufruf} other {Aufrufe}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# Aufruf} other {# Aufrufe}} von Lesern mit Zugang · {locked, plural, one {# Aufruf} other {# Aufrufe}} von Besuchern, die ihn nicht lesen konnten",
   "blog.admin.commentsUnit": "{count, plural, one {Kommentar} other {Kommentare}}",
   "blog.admin.addPage": "Seite hinzufügen",
   "blog.byline.feed": "RSS-Feed",

@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "Bewerkt: {date}",
   "blog.admin.untitled": "Zonder titel",
   "blog.admin.viewsUnit": "{count, plural, one {weergave} other {weergaven}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# weergave} other {# weergaven}} door lezers met toegang · {locked, plural, one {# weergave} other {# weergaven}} door bezoekers die het niet konden lezen",
   "blog.admin.commentsUnit": "{count, plural, one {reactie} other {reacties}}",
   "blog.admin.addPage": "Pagina toevoegen",
   "blog.byline.feed": "RSS-feed",

@@ -392,6 +392,7 @@
   "blog.admin.editedOn": "{date}に編集",
   "blog.admin.untitled": "無題",
   "blog.admin.viewsUnit": "{count, plural, other {閲覧}}",
+  "blog.admin.viewsSplit": "アクセス権のある読者の閲覧 {read, plural, other {#件}} · 読めなかった訪問者の閲覧 {locked, plural, other {#件}}",
   "blog.admin.commentsUnit": "{count, plural, other {コメント}}",
   "blog.admin.addPage": "ページを追加",
   "blog.byline.feed": "RSSフィード",

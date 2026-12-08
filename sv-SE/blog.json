@@ -392,6 +392,7 @@
   "blog.admin.editedOn": "Redigerad {date}",
   "blog.admin.untitled": "Utan titel",
   "blog.admin.viewsUnit": "{count, plural, one {visning} other {visningar}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# visning} other {# visningar}} av läsare med åtkomst · {locked, plural, one {# visning} other {# visningar}} av besökare som inte kunde läsa det",
   "blog.admin.commentsUnit": "{count, plural, one {kommentar} other {kommentarer}}",
   "blog.admin.addPage": "Lägg till sida",
   "blog.byline.feed": "RSS-flöde",

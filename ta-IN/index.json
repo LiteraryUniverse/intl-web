@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "{date} அன்று திருத்தப்பட்டது",
   "blog.admin.untitled": "தலைப்பில்லாதது",
   "blog.admin.viewsUnit": "{count, plural, one {பார்வை} other {பார்வைகள்}}",
+  "blog.admin.viewsSplit": "அணுகல் உள்ள வாசகர்களின் {read, plural, one {# பார்வை} other {# பார்வைகள்}} · இதைப் படிக்க முடியாத பார்வையாளர்களின் {locked, plural, one {# பார்வை} other {# பார்வைகள்}}",
   "blog.admin.commentsUnit": "{count, plural, one {கருத்து} other {கருத்துக்கள்}}",
   "blog.admin.addPage": "பக்கம் சேர்",
   "blog.byline.feed": "RSS ஊட்டம்",

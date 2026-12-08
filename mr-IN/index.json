@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "{date} रोजी संपादित",
   "blog.admin.untitled": "शीर्षक नाही",
   "blog.admin.viewsUnit": "{count, plural, one {व्ह्यू} other {व्ह्यूज}}",
+  "blog.admin.viewsSplit": "प्रवेश असलेल्या वाचकांचे {read, plural, one {# व्ह्यू} other {# व्ह्यूज}} · ज्यांना ते वाचता आले नाही अशा अभ्यागतांचे {locked, plural, one {# व्ह्यू} other {# व्ह्यूज}}",
   "blog.admin.commentsUnit": "{count, plural, one {टिप्पणी} other {टिप्पण्या}}",
   "blog.admin.addPage": "पृष्ठ जोडा",
   "blog.byline.feed": "RSS फीड",

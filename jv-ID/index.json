@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "Disunting {date}",
   "blog.admin.untitled": "Tanpa judhul",
   "blog.admin.viewsUnit": "{count, plural, other {tontonan}}",
+  "blog.admin.viewsSplit": "{read, plural, other {# tontonan}} saka pamaca sing nduweni akses · {locked, plural, other {# tontonan}} saka pengunjung sing ora bisa macane",
   "blog.admin.commentsUnit": "{count, plural, other {komentar}}",
   "blog.admin.addPage": "Tambah kaca",
   "blog.byline.feed": "Feed RSS",

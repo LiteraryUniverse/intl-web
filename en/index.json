@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "Edited {date}",
   "blog.admin.untitled": "Untitled",
   "blog.admin.viewsUnit": "{count, plural, one {view} other {views}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# view} other {# views}} by readers with access · {locked, plural, one {# view} other {# views}} by visitors who couldn't read it",
   "blog.admin.commentsUnit": "{count, plural, one {comment} other {comments}}",
   "blog.admin.addPage": "Add page",
   "blog.byline.feed": "RSS feed",

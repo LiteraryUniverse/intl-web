@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "{date} তারিখে সম্পাদিত",
   "blog.admin.untitled": "শিরোনামহীন",
   "blog.admin.viewsUnit": "{count, plural, one {ভিউ} other {ভিউ}}",
+  "blog.admin.viewsSplit": "প্রবেশাধিকারপ্রাপ্ত পাঠকদের {read, plural, one {# ভিউ} other {# ভিউ}} · যেসব দর্শনার্থী এটি পড়তে পারেননি তাদের {locked, plural, one {# ভিউ} other {# ভিউ}}",
   "blog.admin.commentsUnit": "{count, plural, one {মন্তব্য} other {মন্তব্য}}",
   "blog.admin.addPage": "পৃষ্ঠা যোগ করুন",
   "blog.byline.feed": "RSS ফিড",

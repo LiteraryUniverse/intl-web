@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "編輯於 {date}",
   "blog.admin.untitled": "未命名",
   "blog.admin.viewsUnit": "{count, plural, other {次瀏覽}}",
+  "blog.admin.viewsSplit": "具有存取權的讀者 {read, plural, other {# 次瀏覽}} · 無法閱讀的訪客 {locked, plural, other {# 次瀏覽}}",
   "blog.admin.commentsUnit": "{count, plural, other {則評論}}",
   "blog.admin.addPage": "新增頁面",
   "blog.byline.feed": "RSS 訂閱",

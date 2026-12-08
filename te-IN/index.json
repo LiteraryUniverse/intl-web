@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "{date}న సవరించబడింది",
   "blog.admin.untitled": "శీర్షిక లేదు",
   "blog.admin.viewsUnit": "{count, plural, one {వీక్షణ} other {వీక్షణలు}}",
+  "blog.admin.viewsSplit": "యాక్సెస్ ఉన్న పాఠకుల {read, plural, one {# వీక్షణ} other {# వీక్షణలు}} · దీన్ని చదవలేకపోయిన సందర్శకుల {locked, plural, one {# వీక్షణ} other {# వీక్షణలు}}",
   "blog.admin.commentsUnit": "{count, plural, one {వ్యాఖ్య} other {వ్యాఖ్యలు}}",
   "blog.admin.addPage": "పేజీని జోడించు",
   "blog.byline.feed": "RSS ఫీడ్",

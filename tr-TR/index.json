@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "Düzenlendi: {date}",
   "blog.admin.untitled": "Başlıksız",
   "blog.admin.viewsUnit": "{count, plural, one {görüntüleme} other {görüntüleme}}",
+  "blog.admin.viewsSplit": "Erişimi olan okurlardan {read, plural, one {# görüntüleme} other {# görüntüleme}} · okuyamayan ziyaretçilerden {locked, plural, one {# görüntüleme} other {# görüntüleme}}",
   "blog.admin.commentsUnit": "{count, plural, one {yorum} other {yorum}}",
   "blog.admin.addPage": "Sayfa ekle",
   "blog.byline.feed": "RSS akışı",

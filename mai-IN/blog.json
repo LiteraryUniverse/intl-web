@@ -392,6 +392,7 @@
   "blog.admin.editedOn": "{date} संपादित",
   "blog.admin.untitled": "बिना शीर्षक",
   "blog.admin.viewsUnit": "{count, plural, one {दृश्य} other {दृश्य}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# दृश्य} other {# दृश्य}} पहुँचबला पाठकसँ · {locked, plural, one {# दृश्य} other {# दृश्य}} ओहि आगंतुकसँ जे एकरा पढ़ि नहि सकलाह",
   "blog.admin.commentsUnit": "{count, plural, one {टिप्पणी} other {टिप्पणी}}",
   "blog.admin.addPage": "पृष्ठ जोड़ू",
   "blog.byline.feed": "RSS फ़ीड",

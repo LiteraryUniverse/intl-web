@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "Redigert {date}",
   "blog.admin.untitled": "Uten tittel",
   "blog.admin.viewsUnit": "{count, plural, one {visning} other {visninger}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# visning} other {# visninger}} av lesere med tilgang · {locked, plural, one {# visning} other {# visninger}} av besøkende som ikke kunne lese det",
   "blog.admin.commentsUnit": "{count, plural, one {kommentar} other {kommentarer}}",
   "blog.admin.addPage": "Legg til side",
   "blog.byline.feed": "RSS-strøm",

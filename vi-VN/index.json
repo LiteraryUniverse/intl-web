@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "Sửa ngày {date}",
   "blog.admin.untitled": "Chưa có tiêu đề",
   "blog.admin.viewsUnit": "{count, plural, other {lượt xem}}",
+  "blog.admin.viewsSplit": "{read, plural, other {# lượt xem}} từ người đọc có quyền truy cập · {locked, plural, other {# lượt xem}} từ khách truy cập không đọc được bài",
   "blog.admin.commentsUnit": "{count, plural, other {bình luận}}",
   "blog.admin.addPage": "Thêm trang",
   "blog.byline.feed": "Nguồn cấp RSS",

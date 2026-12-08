@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "Upraveno {date}",
   "blog.admin.untitled": "Bez názvu",
   "blog.admin.viewsUnit": "{count, plural, one {zobrazení} few {zobrazení} many {zobrazení} other {zobrazení}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# zobrazení} few {# zobrazení} many {# zobrazení} other {# zobrazení}} od čtenářů s přístupem · {locked, plural, one {# zobrazení} few {# zobrazení} many {# zobrazení} other {# zobrazení}} od návštěvníků, kteří si ho nemohli přečíst",
   "blog.admin.commentsUnit": "{count, plural, one {komentář} few {komentáře} many {komentáře} other {komentářů}}",
   "blog.admin.addPage": "Přidat stránku",
   "blog.byline.feed": "RSS kanál",

@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "Змінено {date}",
   "blog.admin.untitled": "Без назви",
   "blog.admin.viewsUnit": "{count, plural, one {перегляд} few {перегляди} many {переглядів} other {перегляду}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# перегляд} few {# перегляди} many {# переглядів} other {# перегляду}} від читачів із доступом · {locked, plural, one {# перегляд} few {# перегляди} many {# переглядів} other {# перегляду}} від відвідувачів, які не змогли його прочитати",
   "blog.admin.commentsUnit": "{count, plural, one {коментар} few {коментарі} many {коментарів} other {коментаря}}",
   "blog.admin.addPage": "Додати сторінку",
   "blog.byline.feed": "RSS-стрічка",

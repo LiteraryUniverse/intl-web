@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "Redaguota {date}",
   "blog.admin.untitled": "Be pavadinimo",
   "blog.admin.viewsUnit": "{count, plural, one {peržiūra} few {peržiūros} many {peržiūros} other {peržiūrų}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# peržiūra} few {# peržiūros} many {# peržiūros} other {# peržiūrų}} prieigą turinčių skaitytojų · {locked, plural, one {# peržiūra} few {# peržiūros} many {# peržiūros} other {# peržiūrų}} lankytojų, kurie negalėjo jo perskaityti",
   "blog.admin.commentsUnit": "{count, plural, one {komentaras} few {komentarai} many {komentaro} other {komentarų}}",
   "blog.admin.addPage": "Pridėti puslapį",
   "blog.byline.feed": "RSS srautas",

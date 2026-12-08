@@ -392,6 +392,7 @@
   "blog.admin.editedOn": "{date} ལ་རྩོམ་སྒྲིག་བྱས།",
   "blog.admin.untitled": "ཁ་བྱང་མེད།",
   "blog.admin.viewsUnit": "{count, plural, other {ལྟ་ཐེངས།}}",
+  "blog.admin.viewsSplit": "འཛུལ་ཆོག་ཡོད་པའི་ཀློག་མཁན་གྱི་{read, plural, other {ལྟ་ཐེངས་ #}} · ཀློག་མ་ཐུབ་པའི་ལྟ་མཁན་གྱི་{locked, plural, other {ལྟ་ཐེངས་ #}}",
   "blog.admin.commentsUnit": "{count, plural, other {བསམ་འཆར།}}",
   "blog.admin.addPage": "ཤོག་ངོས་སྣོན།",
   "blog.byline.feed": "RSS འཕྲིན་རྒྱུན།",

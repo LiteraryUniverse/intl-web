@@ -392,6 +392,7 @@
   "blog.admin.editedOn": "{date}-ന് തിരുത്തി",
   "blog.admin.untitled": "ശീർഷകമില്ല",
   "blog.admin.viewsUnit": "{count, plural, one {കാഴ്ച} other {കാഴ്ചകൾ}}",
+  "blog.admin.viewsSplit": "ആക്സസ് ഉള്ള വായനക്കാരിൽ നിന്ന് {read, plural, one {# കാഴ്ച} other {# കാഴ്ചകൾ}} · ഇത് വായിക്കാനാകാത്ത സന്ദർശകരിൽ നിന്ന് {locked, plural, one {# കാഴ്ച} other {# കാഴ്ചകൾ}}",
   "blog.admin.commentsUnit": "{count, plural, one {അഭിപ്രായം} other {അഭിപ്രായങ്ങൾ}}",
   "blog.admin.addPage": "പേജ് ചേർക്കുക",
   "blog.byline.feed": "RSS ഫീഡ്",

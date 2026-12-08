@@ -672,6 +672,7 @@
   "blog.admin.editedOn": "Szerkesztve: {date}",
   "blog.admin.untitled": "Cím nélkül",
   "blog.admin.viewsUnit": "{count, plural, one {megtekintés} other {megtekintés}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# megtekintés} other {# megtekintés}} hozzáféréssel rendelkező olvasóktól · {locked, plural, one {# megtekintés} other {# megtekintés}} olyan látogatóktól, akik nem olvashatták el",
   "blog.admin.commentsUnit": "{count, plural, one {hozzászólás} other {hozzászólás}}",
   "blog.admin.addPage": "Oldal hozzáadása",
   "blog.byline.feed": "RSS-hírcsatorna",

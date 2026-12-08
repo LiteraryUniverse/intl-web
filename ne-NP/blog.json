@@ -392,6 +392,7 @@
   "blog.admin.editedOn": "{date} मा सम्पादित",
   "blog.admin.untitled": "शीर्षकविहीन",
   "blog.admin.viewsUnit": "{count, plural, one {भ्यु} other {भ्यु}}",
+  "blog.admin.viewsSplit": "{read, plural, one {# भ्यु} other {# भ्यु}} पहुँच भएका पाठकबाट · {locked, plural, one {# भ्यु} other {# भ्यु}} यो पढ्न नसकेका आगन्तुकबाट",
   "blog.admin.commentsUnit": "{count, plural, one {टिप्पणी} other {टिप्पणीहरू}}",
   "blog.admin.addPage": "पृष्ठ थप्नुहोस्",
   "blog.byline.feed": "RSS फिड",
