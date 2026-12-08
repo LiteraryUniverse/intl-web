@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "เลือกรายการอ่านสาธารณะเพื่อแสดงพร้อมผลงานในรายการ",
   "blog.widget.readingLists.heading": "หัวเรื่อง (ใช้แทนชื่อเมื่อมีเพียงรายการเดียว)",
   "blog.widget.readingLists.description": "ข้อความ (ใช้แทนคำอธิบายเมื่อมีเพียงรายการเดียว)",
+  "blog.widget.bookCovers": "ปกหนังสือ",
+  "blog.widget.bookCovers.hint": "เลือกหนังสือที่จะแสดง ผู้อ่านจะเห็นเพียงปก และปกแต่ละเล่มจะเปิดหนังสือเล่มนั้น",
   "blog.section.mailingList": "รายชื่ออีเมล",
   "blog.pages.templates.mailingList": "รายชื่ออีเมล",
   "blog.pages.templates.mailingList.hint": "แบบฟอร์มสมัครรายชื่ออีเมลของคุณ",

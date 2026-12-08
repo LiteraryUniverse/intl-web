@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "Επιλέξτε δημόσιες λίστες ανάγνωσης για να εμφανιστούν με τα έργα τους.",
   "blog.widget.readingLists.heading": "Επικεφαλίδα (αντικαθιστά το όνομα όταν υπάρχει μόνο μία λίστα)",
   "blog.widget.readingLists.description": "Κείμενο (αντικαθιστά την περιγραφή όταν υπάρχει μόνο μία λίστα)",
+  "blog.widget.bookCovers": "Εξώφυλλα βιβλίων",
+  "blog.widget.bookCovers.hint": "Επιλέξτε τα βιβλία που θα εμφανίζονται. Οι αναγνώστες βλέπουν μόνο τα εξώφυλλα, και κάθε εξώφυλλο ανοίγει το βιβλίο του.",
   "blog.section.mailingList": "Λίστα αλληλογραφίας",
   "blog.pages.templates.mailingList": "Λίστα αλληλογραφίας",
   "blog.pages.templates.mailingList.hint": "Μια φόρμα εγγραφής για τη λίστα αλληλογραφίας σας.",

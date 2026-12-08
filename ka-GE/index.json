@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "აირჩიეთ საჯარო საკითხავი სიები, რომ ნაწარმოებებთან ერთად გამოჩნდეს.",
   "blog.widget.readingLists.heading": "სათაური (ცვლის სახელს, თუ სია მხოლოდ ერთია)",
   "blog.widget.readingLists.description": "ტექსტი (ცვლის აღწერას, თუ სია მხოლოდ ერთია)",
+  "blog.widget.bookCovers": "წიგნის ყდები",
+  "blog.widget.bookCovers.hint": "აირჩიეთ საჩვენებელი წიგნები. მკითხველები მხოლოდ ყდებს ხედავენ და ყოველი ყდა თავის წიგნს ხსნის.",
   "blog.section.mailingList": "საფოსტო სია",
   "blog.pages.templates.mailingList": "საფოსტო სია",
   "blog.pages.templates.mailingList.hint": "რეგისტრაციის ფორმა თქვენი საფოსტო სიისთვის.",

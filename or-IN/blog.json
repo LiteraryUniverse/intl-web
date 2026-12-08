@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "ସେଗୁଡ଼ିକର ରଚନା ସହ ଦେଖାଇବା ପାଇଁ ସାର୍ବଜନୀନ ପଠନ ତାଲିକା ବାଛନ୍ତୁ।",
   "blog.widget.readingLists.heading": "ଶୀର୍ଷକ (ଗୋଟିଏ ତାଲିକାର ନାମକୁ ବଦଳାଏ)",
   "blog.widget.readingLists.description": "ଲେଖା (ଗୋଟିଏ ତାଲିକାର ବର୍ଣ୍ଣନାକୁ ବଦଳାଏ)",
+  "blog.widget.bookCovers": "ବହିର ମଲାଟ",
+  "blog.widget.bookCovers.hint": "ଦେଖାଇବା ପାଇଁ ବହି ବାଛନ୍ତୁ। ପାଠକମାନେ କେବଳ ମଲାଟ ଦେଖନ୍ତି, ଏବଂ ପ୍ରତ୍ୟେକ ମଲାଟ ନିଜ ବହି ଖୋଲେ।",
   "blog.section.mailingList": "ମେଲିଂ ତାଲିକା",
   "blog.pages.templates.mailingList": "ମେଲିଂ ତାଲିକା",
   "blog.pages.templates.mailingList.hint": "ଆପଣଙ୍କ ମେଲିଂ ତାଲିକା ପାଇଁ ଏକ ସାଇନ୍ ଅପ୍ ଫର୍ମ।",

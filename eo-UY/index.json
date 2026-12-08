@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "Elektu publikajn leglistojn por montri ilin kun iliaj verkoj.",
   "blog.widget.readingLists.heading": "Titolo (anstataŭas la nomon, se estas nur unu listo)",
   "blog.widget.readingLists.description": "Teksto (anstataŭas la priskribon, se estas nur unu listo)",
+  "blog.widget.bookCovers": "Librokovriloj",
+  "blog.widget.bookCovers.hint": "Elektu montrotajn librojn. Legantoj vidas nur iliajn kovrilojn, kaj ĉiu kovrilo malfermas sian libron.",
   "blog.section.mailingList": "Dissendolisto",
   "blog.pages.templates.mailingList": "Dissendolisto",
   "blog.pages.templates.mailingList.hint": "Aliĝilo por via dissendolisto.",

@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "공개 읽기 목록을 선택하면 작품과 함께 여기에 표시됩니다.",
   "blog.widget.readingLists.heading": "제목 (목록이 하나일 때 이름 대신 표시)",
   "blog.widget.readingLists.description": "텍스트 (목록이 하나일 때 설명 대신 표시)",
+  "blog.widget.bookCovers": "책 표지",
+  "blog.widget.bookCovers.hint": "보여 줄 책을 고르세요. 독자에게는 표지만 보이며, 표지를 누르면 해당 책이 열립니다.",
   "blog.section.mailingList": "메일링 리스트",
   "blog.pages.templates.mailingList": "메일링 리스트",
   "blog.pages.templates.mailingList.hint": "메일링 리스트 가입 양식입니다.",

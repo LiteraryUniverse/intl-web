@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "Scelga liste di lettura pubbliche per mostrarle con le loro opere.",
   "blog.widget.readingLists.heading": "Titolo (sostituisce il nome se c’è una sola lista)",
   "blog.widget.readingLists.description": "Testo (sostituisce la descrizione se c’è una sola lista)",
+  "blog.widget.bookCovers": "Copertine dei libri",
+  "blog.widget.bookCovers.hint": "Scegli i libri da mostrare. I lettori vedono solo le copertine e ogni copertina apre il suo libro.",
   "blog.section.mailingList": "Mailing list",
   "blog.pages.templates.mailingList": "Mailing list",
   "blog.pages.templates.mailingList.hint": "Un modulo di iscrizione per la sua mailing list.",

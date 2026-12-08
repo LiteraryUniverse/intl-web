@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "Wybierz publiczne listy czytelnicze, aby pokazać je wraz z utworami.",
   "blog.widget.readingLists.heading": "Nagłówek (zastępuje nazwę, gdy lista jest tylko jedna)",
   "blog.widget.readingLists.description": "Tekst (zastępuje opis, gdy lista jest tylko jedna)",
+  "blog.widget.bookCovers": "Okładki książek",
+  "blog.widget.bookCovers.hint": "Wybierz książki do pokazania. Czytelnicy widzą tylko okładki, a każda okładka otwiera swoją książkę.",
   "blog.section.mailingList": "Lista mailingowa",
   "blog.pages.templates.mailingList": "Lista mailingowa",
   "blog.pages.templates.mailingList.hint": "Formularz zapisu na Twoją listę mailingową.",

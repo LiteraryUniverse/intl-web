@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "Tria llistes de lectura públiques per mostrar-les amb les seves obres.",
   "blog.widget.readingLists.heading": "Encapçalament (substitueix el nom si hi ha una sola llista)",
   "blog.widget.readingLists.description": "Text (substitueix la descripció si hi ha una sola llista)",
+  "blog.widget.bookCovers": "Cobertes de llibres",
+  "blog.widget.bookCovers.hint": "Tria els llibres que vols mostrar. Els lectors només en veuen les cobertes, i cada coberta obre el seu llibre.",
   "blog.section.mailingList": "Llista de correu",
   "blog.pages.templates.mailingList": "Llista de correu",
   "blog.pages.templates.mailingList.hint": "Un formulari de subscripció per a la teva llista de correu.",

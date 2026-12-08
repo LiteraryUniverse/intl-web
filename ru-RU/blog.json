@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "Выберите открытые списки для чтения, чтобы показать их вместе с произведениями.",
   "blog.widget.readingLists.heading": "Заголовок (заменяет название, если список один)",
   "blog.widget.readingLists.description": "Текст (заменяет описание, если список один)",
+  "blog.widget.bookCovers": "Обложки книг",
+  "blog.widget.bookCovers.hint": "Выберите книги для показа. Читатели видят только обложки, и каждая обложка открывает свою книгу.",
   "blog.section.mailingList": "Список рассылки",
   "blog.pages.templates.mailingList": "Список рассылки",
   "blog.pages.templates.mailingList.hint": "Форма подписки на ваш список рассылки.",

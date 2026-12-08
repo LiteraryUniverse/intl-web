@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "Pilih daftar wacén publik anggén ngedengang sareng karya-karyannyané.",
   "blog.widget.readingLists.heading": "Murda (ngentos wasta daftar tunggal)",
   "blog.widget.readingLists.description": "Téks (ngentos deskripsi daftar tunggal)",
+  "blog.widget.bookCovers": "Sampul buku",
+  "blog.widget.bookCovers.hint": "Pilih buku sané jagi kaedengang. Pamaca wantah ngeton sampulipun, tur sabilang sampul ngungkab bukunnyané.",
   "blog.section.mailingList": "Daftar surat",
   "blog.pages.templates.mailingList": "Daftar surat",
   "blog.pages.templates.mailingList.hint": "Formulir pendaftaran anggén daftar surat ragané.",

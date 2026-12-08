@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "Kies openbare leeslijsten om ze met hun werken te tonen.",
   "blog.widget.readingLists.heading": "Kop (vervangt de naam als er maar één lijst is)",
   "blog.widget.readingLists.description": "Tekst (vervangt de beschrijving als er maar één lijst is)",
+  "blog.widget.bookCovers": "Boekomslagen",
+  "blog.widget.bookCovers.hint": "Kies de boeken die je wilt tonen. Lezers zien alleen de omslagen, en elk omslag opent zijn boek.",
   "blog.section.mailingList": "Mailinglijst",
   "blog.pages.templates.mailingList": "Mailinglijst",
   "blog.pages.templates.mailingList.hint": "Een aanmeldformulier voor uw mailinglijst.",

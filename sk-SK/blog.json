@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "Vyberte verejné zoznamy čítania, zobrazia sa tu aj s dielami.",
   "blog.widget.readingLists.heading": "Nadpis (nahradí názov, ak je zoznam len jeden)",
   "blog.widget.readingLists.description": "Text (nahradí popis, ak je zoznam len jeden)",
+  "blog.widget.bookCovers": "Obálky kníh",
+  "blog.widget.bookCovers.hint": "Vyberte knihy, ktoré chcete ukázať. Čitatelia uvidia iba ich obálky a každá obálka otvorí svoju knihu.",
   "blog.section.mailingList": "Zoznam adresátov",
   "blog.pages.templates.mailingList": "Zoznam adresátov",
   "blog.pages.templates.mailingList.hint": "Prihlasovací formulár do vášho zoznamu adresátov.",

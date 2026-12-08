@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "公開されている読書リストを選ぶと、作品と一緒にここに表示されます。",
   "blog.widget.readingLists.heading": "見出し（リストが1つのとき、名前の代わりに表示）",
   "blog.widget.readingLists.description": "テキスト（リストが1つのとき、説明の代わりに表示）",
+  "blog.widget.bookCovers": "本の表紙",
+  "blog.widget.bookCovers.hint": "表示する本を選んでください。読者には表紙だけが表示され、表紙を開くとその本に移動します。",
   "blog.section.mailingList": "メーリングリスト",
   "blog.pages.templates.mailingList": "メーリングリスト",
   "blog.pages.templates.mailingList.hint": "メーリングリストの登録フォームです。",

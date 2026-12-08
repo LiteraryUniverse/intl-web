@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "Alege liste de lectură publice ca să le afișezi împreună cu operele lor.",
   "blog.widget.readingLists.heading": "Titlu (înlocuiește numele când există o singură listă)",
   "blog.widget.readingLists.description": "Text (înlocuiește descrierea când există o singură listă)",
+  "blog.widget.bookCovers": "Coperți de cărți",
+  "blog.widget.bookCovers.hint": "Alege cărțile de afișat. Cititorii văd doar copertele, iar fiecare copertă deschide cartea ei.",
   "blog.section.mailingList": "Listă de corespondență",
   "blog.pages.templates.mailingList": "Listă de corespondență",
   "blog.pages.templates.mailingList.hint": "Un formular de abonare la lista ta de corespondență.",

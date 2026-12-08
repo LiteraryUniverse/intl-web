@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "ជ្រើសរើសបញ្ជីអានសាធារណៈ ដើម្បីបង្ហាញវាជាមួយស្នាដៃរបស់វា។",
   "blog.widget.readingLists.heading": "ចំណងជើង (ជំនួសឈ្មោះនៃបញ្ជីតែមួយ)",
   "blog.widget.readingLists.description": "អត្ថបទ (ជំនួសការពិពណ៌នានៃបញ្ជីតែមួយ)",
+  "blog.widget.bookCovers": "គម្របសៀវភៅ",
+  "blog.widget.bookCovers.hint": "ជ្រើសរើសសៀវភៅដែលត្រូវបង្ហាញ។ អ្នកអានឃើញតែគម្របប៉ុណ្ណោះ ហើយគម្របនីមួយៗបើកសៀវភៅរបស់វា។",
   "blog.section.mailingList": "បញ្ជីសំបុត្រ",
   "blog.pages.templates.mailingList": "បញ្ជីសំបុត្រ",
   "blog.pages.templates.mailingList.hint": "ទម្រង់ចុះឈ្មោះសម្រាប់បញ្ជីសំបុត្ររបស់អ្នក។",

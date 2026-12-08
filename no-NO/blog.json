@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "Velg offentlige leselister for å vise dem med verkene i dem.",
   "blog.widget.readingLists.heading": "Overskrift (erstatter navnet når det bare er én liste)",
   "blog.widget.readingLists.description": "Tekst (erstatter beskrivelsen når det bare er én liste)",
+  "blog.widget.bookCovers": "Bokomslag",
+  "blog.widget.bookCovers.hint": "Velg bøkene som skal vises. Leserne ser bare omslagene, og hvert omslag åpner sin bok.",
   "blog.section.mailingList": "E-postliste",
   "blog.pages.templates.mailingList": "E-postliste",
   "blog.pages.templates.mailingList.hint": "Et påmeldingsskjema for e-postlisten din.",

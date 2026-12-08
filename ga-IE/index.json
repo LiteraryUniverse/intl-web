@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "Roghnaigh liostaí léitheoireachta poiblí chun iad a thaispeáint lena saothair.",
   "blog.widget.readingLists.heading": "Ceannteideal (in áit ainm liosta aonair)",
   "blog.widget.readingLists.description": "Téacs (in áit cur síos liosta aonair)",
+  "blog.widget.bookCovers": "Clúdaigh leabhar",
+  "blog.widget.bookCovers.hint": "Roghnaigh na leabhair le taispeáint. Ní fheiceann léitheoirí ach a gclúdaigh, agus osclaíonn gach clúdach a leabhar féin.",
   "blog.section.mailingList": "Liosta seoltaí",
   "blog.pages.templates.mailingList": "Liosta seoltaí",
   "blog.pages.templates.mailingList.hint": "Foirm chlárúcháin do do liosta seoltaí.",

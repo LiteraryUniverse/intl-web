@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "اختر قوائم قراءة عامة لعرضها مع أعمالها.",
   "blog.widget.readingLists.heading": "عنوان (يحل محل اسم القائمة إن كانت واحدة)",
   "blog.widget.readingLists.description": "نص (يحل محل وصف القائمة إن كانت واحدة)",
+  "blog.widget.bookCovers": "أغلفة الكتب",
+  "blog.widget.bookCovers.hint": "اختر الكتب التي تريد عرضها. يرى القراء أغلفتها فقط، وكل غلاف يفتح كتابه.",
   "blog.section.mailingList": "القائمة البريدية",
   "blog.pages.templates.mailingList": "القائمة البريدية",
   "blog.pages.templates.mailingList.hint": "نموذج اشتراك للقائمة البريدية الخاصة بك.",

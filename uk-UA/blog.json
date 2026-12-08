@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "Виберіть публічні списки для читання, щоб показати їх разом із творами.",
   "blog.widget.readingLists.heading": "Заголовок (замінює назву, якщо список один)",
   "blog.widget.readingLists.description": "Текст (замінює опис, якщо список один)",
+  "blog.widget.bookCovers": "Обкладинки книжок",
+  "blog.widget.bookCovers.hint": "Виберіть книжки для показу. Читачі бачать лише обкладинки, і кожна обкладинка відкриває свою книжку.",
   "blog.section.mailingList": "Список розсилки",
   "blog.pages.templates.mailingList": "Список розсилки",
   "blog.pages.templates.mailingList.hint": "Форма підписки на ваш список розсилки.",

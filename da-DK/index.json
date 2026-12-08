@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "Vælg offentlige læselister for at vise dem med deres værker.",
   "blog.widget.readingLists.heading": "Overskrift (erstatter navnet, når der kun er én liste)",
   "blog.widget.readingLists.description": "Tekst (erstatter beskrivelsen, når der kun er én liste)",
+  "blog.widget.bookCovers": "Bogomslag",
+  "blog.widget.bookCovers.hint": "Vælg de bøger, der skal vises. Læserne ser kun omslagene, og hvert omslag åbner sin bog.",
   "blog.section.mailingList": "Mailingliste",
   "blog.pages.templates.mailingList": "Mailingliste",
   "blog.pages.templates.mailingList.hint": "En tilmeldingsformular til din mailingliste.",

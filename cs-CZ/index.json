@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "Vyberte veřejné seznamy četby, zobrazí se tu i s díly.",
   "blog.widget.readingLists.heading": "Nadpis (nahradí název, je-li seznam jen jeden)",
   "blog.widget.readingLists.description": "Text (nahradí popis, je-li seznam jen jeden)",
+  "blog.widget.bookCovers": "Obálky knih",
+  "blog.widget.bookCovers.hint": "Vyberte knihy, které chcete ukázat. Čtenáři uvidí jen jejich obálky a každá obálka otevře svou knihu.",
   "blog.section.mailingList": "Seznam odběratelů",
   "blog.pages.templates.mailingList": "Seznam odběratelů",
   "blog.pages.templates.mailingList.hint": "Přihlašovací formulář k vašemu seznamu odběratelů.",

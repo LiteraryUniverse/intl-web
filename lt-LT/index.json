@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "Pasirinkite viešus skaitymo sąrašus, kad jie būtų rodomi su kūriniais.",
   "blog.widget.readingLists.heading": "Antraštė (pakeičia pavadinimą, kai sąrašas tik vienas)",
   "blog.widget.readingLists.description": "Tekstas (pakeičia aprašymą, kai sąrašas tik vienas)",
+  "blog.widget.bookCovers": "Knygų viršeliai",
+  "blog.widget.bookCovers.hint": "Pasirinkite rodomas knygas. Skaitytojai mato tik viršelius, o kiekvienas viršelis atveria savo knygą.",
   "blog.section.mailingList": "Pašto sąrašas",
   "blog.pages.templates.mailingList": "Pašto sąrašas",
   "blog.pages.templates.mailingList.hint": "Jūsų pašto sąrašo registracijos forma.",

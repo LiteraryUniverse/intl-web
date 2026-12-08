@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "ಸಾರ್ವಜನಿಕ ಓದುವ ಪಟ್ಟಿಗಳನ್ನು ಅವುಗಳ ಕೃತಿಗಳೊಂದಿಗೆ ತೋರಿಸಲು ಆಯ್ಕೆಮಾಡಿ.",
   "blog.widget.readingLists.heading": "ಶಿರೋನಾಮೆ (ಒಂದೇ ಪಟ್ಟಿಯ ಹೆಸರನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ)",
   "blog.widget.readingLists.description": "ಪಠ್ಯ (ಒಂದೇ ಪಟ್ಟಿಯ ವಿವರಣೆಯನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ)",
+  "blog.widget.bookCovers": "ಪುಸ್ತಕದ ಮುಖಪುಟಗಳು",
+  "blog.widget.bookCovers.hint": "ತೋರಿಸಬೇಕಾದ ಪುಸ್ತಕಗಳನ್ನು ಆರಿಸಿ. ಓದುಗರು ಮುಖಪುಟಗಳನ್ನು ಮಾತ್ರ ನೋಡುತ್ತಾರೆ, ಮತ್ತು ಪ್ರತಿಯೊಂದು ಮುಖಪುಟವೂ ತನ್ನ ಪುಸ್ತಕವನ್ನು ತೆರೆಯುತ್ತದೆ.",
   "blog.section.mailingList": "ಮೇಲಿಂಗ್ ಪಟ್ಟಿ",
   "blog.pages.templates.mailingList": "ಮೇಲಿಂಗ್ ಪಟ್ಟಿ",
   "blog.pages.templates.mailingList.hint": "ನಿಮ್ಮ ಮೇಲಿಂಗ್ ಪಟ್ಟಿಗಾಗಿ ಸೈನ್-ಅಪ್ ಫಾರ್ಮ್.",

@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "בחרו רשימות קריאה ציבוריות כדי להציג אותן עם היצירות שבהן.",
   "blog.widget.readingLists.heading": "כותרת (מחליפה את השם כשיש רשימה אחת בלבד)",
   "blog.widget.readingLists.description": "טקסט (מחליף את התיאור כשיש רשימה אחת בלבד)",
+  "blog.widget.bookCovers": "כריכות ספרים",
+  "blog.widget.bookCovers.hint": "בחרו ספרים להצגה. הקוראים רואים רק את הכריכות, וכל כריכה פותחת את הספר שלה.",
   "blog.section.mailingList": "רשימת תפוצה",
   "blog.pages.templates.mailingList": "רשימת תפוצה",
   "blog.pages.templates.mailingList.hint": "טופס הרשמה לרשימת התפוצה שלכם.",

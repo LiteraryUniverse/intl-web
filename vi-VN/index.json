@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "Chọn danh sách đọc công khai để hiển thị cùng các tác phẩm trong đó.",
   "blog.widget.readingLists.heading": "Tiêu đề (thay cho tên khi chỉ có một danh sách)",
   "blog.widget.readingLists.description": "Văn bản (thay cho mô tả khi chỉ có một danh sách)",
+  "blog.widget.bookCovers": "Bìa sách",
+  "blog.widget.bookCovers.hint": "Chọn sách để hiển thị. Người đọc chỉ thấy bìa, và mỗi bìa sẽ mở cuốn sách của nó.",
   "blog.section.mailingList": "Danh sách gửi thư",
   "blog.pages.templates.mailingList": "Danh sách gửi thư",
   "blog.pages.templates.mailingList.hint": "Biểu mẫu đăng ký vào danh sách gửi thư của bạn.",

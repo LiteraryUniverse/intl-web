@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "Välj offentliga läslistor för att visa dem med sina verk.",
   "blog.widget.readingLists.heading": "Rubrik (ersätter namnet när det bara finns en lista)",
   "blog.widget.readingLists.description": "Text (ersätter beskrivningen när det bara finns en lista)",
+  "blog.widget.bookCovers": "Bokomslag",
+  "blog.widget.bookCovers.hint": "Välj vilka böcker som ska visas. Läsarna ser bara omslagen, och varje omslag öppnar sin bok.",
   "blog.section.mailingList": "E-postlista",
   "blog.pages.templates.mailingList": "E-postlista",
   "blog.pages.templates.mailingList.hint": "Ett anmälningsformulär till din e-postlista.",

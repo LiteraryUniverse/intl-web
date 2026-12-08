@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "सार्वजनिक पढ़ने की सूचियाँ चुनें, वे अपनी रचनाओं के साथ यहाँ दिखेंगी।",
   "blog.widget.readingLists.heading": "शीर्षक (केवल एक सूची होने पर उसके नाम की जगह)",
   "blog.widget.readingLists.description": "पाठ (केवल एक सूची होने पर उसके विवरण की जगह)",
+  "blog.widget.bookCovers": "किताबों के कवर",
+  "blog.widget.bookCovers.hint": "दिखाने के लिए किताबें चुनें। पाठकों को सिर्फ़ कवर दिखेंगे, और हर कवर अपनी किताब खोलता है।",
   "blog.section.mailingList": "मेलिंग लिस्ट",
   "blog.pages.templates.mailingList": "मेलिंग लिस्ट",
   "blog.pages.templates.mailingList.hint": "आपकी मेलिंग लिस्ट के लिए साइन-अप फ़ॉर्म।",

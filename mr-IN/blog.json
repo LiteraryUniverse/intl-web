@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "सार्वजनिक वाचन सूची निवडा, त्या त्यांच्या साहित्यकृतींसह येथे दिसतील.",
   "blog.widget.readingLists.heading": "शीर्षक (एकच यादी असल्यास तिच्या नावाऐवजी)",
   "blog.widget.readingLists.description": "मजकूर (एकच यादी असल्यास तिच्या वर्णनाऐवजी)",
+  "blog.widget.bookCovers": "पुस्तकांची मुखपृष्ठे",
+  "blog.widget.bookCovers.hint": "दाखवायची पुस्तके निवडा. वाचकांना फक्त मुखपृष्ठे दिसतात, आणि प्रत्येक मुखपृष्ठ त्याचे पुस्तक उघडते.",
   "blog.section.mailingList": "मेलिंग लिस्ट",
   "blog.pages.templates.mailingList": "मेलिंग लिस्ट",
   "blog.pages.templates.mailingList.hint": "तुमच्या मेलिंग लिस्टसाठी साइन-अप फॉर्म.",

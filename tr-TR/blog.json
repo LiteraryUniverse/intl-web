@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "Eserleriyle birlikte göstermek için halka açık okuma listeleri seçin.",
   "blog.widget.readingLists.heading": "Başlık (tek liste olduğunda adının yerine geçer)",
   "blog.widget.readingLists.description": "Metin (tek liste olduğunda açıklamasının yerine geçer)",
+  "blog.widget.bookCovers": "Kitap kapakları",
+  "blog.widget.bookCovers.hint": "Gösterilecek kitapları seçin. Okurlar yalnızca kapakları görür ve her kapak kendi kitabını açar.",
   "blog.section.mailingList": "E-posta listesi",
   "blog.pages.templates.mailingList": "E-posta listesi",
   "blog.pages.templates.mailingList.hint": "E-posta listeniz için bir kayıt formu.",

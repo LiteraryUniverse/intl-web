@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "Kies openbare leeslyste om hulle saam met hul werke te wys.",
   "blog.widget.readingLists.heading": "Opskrif (vervang die naam van ’n enkele lys)",
   "blog.widget.readingLists.description": "Teks (vervang die beskrywing van ’n enkele lys)",
+  "blog.widget.bookCovers": "Boekomslae",
+  "blog.widget.bookCovers.hint": "Kies boeke om te wys. Lesers sien net hul omslae, en elke omslag maak sy boek oop.",
   "blog.section.mailingList": "Possery",
   "blog.pages.templates.mailingList": "Possery",
   "blog.pages.templates.mailingList.hint": "'n Inskrywingsvorm vir jou possery.",

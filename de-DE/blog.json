@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "Wählen Sie öffentliche Leselisten aus, um sie mit ihren Werken anzuzeigen.",
   "blog.widget.readingLists.heading": "Überschrift (ersetzt den Namen, wenn es nur eine Liste ist)",
   "blog.widget.readingLists.description": "Text (ersetzt die Beschreibung, wenn es nur eine Liste ist)",
+  "blog.widget.bookCovers": "Buchcover",
+  "blog.widget.bookCovers.hint": "Wählen Sie die Bücher aus, die gezeigt werden sollen. Leser sehen nur die Cover, und jedes Cover öffnet sein Buch.",
   "blog.section.mailingList": "Mailingliste",
   "blog.pages.templates.mailingList": "Mailingliste",
   "blog.pages.templates.mailingList.hint": "Ein Anmeldeformular für Ihre Mailingliste.",

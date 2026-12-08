@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "Válasszon nyilvános olvasási listákat, hogy a műveikkel együtt jelenjenek meg.",
   "blog.widget.readingLists.heading": "Címsor (egyetlen lista esetén a neve helyett)",
   "blog.widget.readingLists.description": "Szöveg (egyetlen lista esetén a leírása helyett)",
+  "blog.widget.bookCovers": "Könyvborítók",
+  "blog.widget.bookCovers.hint": "Válaszd ki a megjelenítendő könyveket. Az olvasók csak a borítókat látják, és minden borító a saját könyvét nyitja meg.",
   "blog.section.mailingList": "Levelezőlista",
   "blog.pages.templates.mailingList": "Levelezőlista",
   "blog.pages.templates.mailingList.hint": "Feliratkozási űrlap a levelezőlistájához.",

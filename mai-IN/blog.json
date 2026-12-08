@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "सार्वजनिक पढ़बाक सूची चुनू जाहिसँ ओकर रचनाक संग ओकरा देखाओल जाय।",
   "blog.widget.readingLists.heading": "शीर्षक (एकटा सूचीक नाम बदलैत अछि)",
   "blog.widget.readingLists.description": "पाठ (एकटा सूचीक विवरण बदलैत अछि)",
+  "blog.widget.bookCovers": "पोथीक आवरण",
+  "blog.widget.bookCovers.hint": "देखेबाक लेल पोथी चुनू। पाठक केवल आवरण देखैत छथि, आ प्रत्येक आवरण अपन पोथी खोलैत अछि।",
   "blog.section.mailingList": "मेलिंग सूची",
   "blog.pages.templates.mailingList": "मेलिंग सूची",
   "blog.pages.templates.mailingList.hint": "अहाँक मेलिंग सूचीक लेल साइन-अप फ़ॉर्म।",

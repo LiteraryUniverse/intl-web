@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "பொது வாசிப்புப் பட்டியல்களைத் தேர்ந்தெடுக்கவும், அவை படைப்புகளுடன் இங்கே காட்டப்படும்.",
   "blog.widget.readingLists.heading": "தலைப்பு (ஒரே ஒரு பட்டியல் இருந்தால் பெயருக்குப் பதிலாக)",
   "blog.widget.readingLists.description": "உரை (ஒரே ஒரு பட்டியல் இருந்தால் விளக்கத்திற்குப் பதிலாக)",
+  "blog.widget.bookCovers": "புத்தக அட்டைகள்",
+  "blog.widget.bookCovers.hint": "காட்ட வேண்டிய புத்தகங்களைத் தேர்ந்தெடுக்கவும். வாசகர்கள் அட்டைகளை மட்டுமே பார்ப்பார்கள், ஒவ்வொரு அட்டையும் அதன் புத்தகத்தைத் திறக்கும்.",
   "blog.section.mailingList": "அஞ்சல் பட்டியல்",
   "blog.pages.templates.mailingList": "அஞ்சல் பட்டியல்",
   "blog.pages.templates.mailingList.hint": "உங்கள் அஞ்சல் பட்டியலுக்கான பதிவுப் படிவம்.",

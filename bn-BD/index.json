@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "সর্বজনীন পড়ার তালিকা বেছে নিন, সেগুলো রচনাসহ এখানে দেখানো হবে।",
   "blog.widget.readingLists.heading": "শিরোনাম (একটিমাত্র তালিকা থাকলে তার নামের বদলে)",
   "blog.widget.readingLists.description": "লেখা (একটিমাত্র তালিকা থাকলে তার বিবরণের বদলে)",
+  "blog.widget.bookCovers": "বইয়ের প্রচ্ছদ",
+  "blog.widget.bookCovers.hint": "দেখানোর জন্য বই বেছে নিন। পাঠকরা শুধু প্রচ্ছদগুলো দেখবেন, আর প্রতিটি প্রচ্ছদ তার বইটি খোলে।",
   "blog.section.mailingList": "মেইলিং লিস্ট",
   "blog.pages.templates.mailingList": "মেইলিং লিস্ট",
   "blog.pages.templates.mailingList.hint": "আপনার মেইলিং লিস্টের জন্য একটি সাইন-আপ ফর্ম।",

@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "Valitse julkisia lukulistoja, niin ne näkyvät tässä teoksineen.",
   "blog.widget.readingLists.heading": "Otsikko (korvaa nimen, kun listoja on vain yksi)",
   "blog.widget.readingLists.description": "Teksti (korvaa kuvauksen, kun listoja on vain yksi)",
+  "blog.widget.bookCovers": "Kirjojen kannet",
+  "blog.widget.bookCovers.hint": "Valitse näytettävät kirjat. Lukijat näkevät vain kannet, ja jokainen kansi avaa oman kirjansa.",
   "blog.section.mailingList": "Postituslista",
   "blog.pages.templates.mailingList": "Postituslista",
   "blog.pages.templates.mailingList.hint": "Liittymislomake postituslistallesi.",

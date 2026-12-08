@@ -1102,6 +1102,8 @@
   "blog.widget.readingLists.hint": "Escolha listas de leitura públicas para as mostrar com as respetivas obras.",
   "blog.widget.readingLists.heading": "Título (substitui o nome quando há uma única lista)",
   "blog.widget.readingLists.description": "Texto (substitui a descrição quando há uma única lista)",
+  "blog.widget.bookCovers": "Capas de livros",
+  "blog.widget.bookCovers.hint": "Escolha os livros a mostrar. Os leitores veem apenas as capas, e cada capa abre o respetivo livro.",
   "blog.section.mailingList": "Lista de correio",
   "blog.pages.templates.mailingList": "Lista de correio",
   "blog.pages.templates.mailingList.hint": "Um formulário de subscrição para a sua lista de correio.",

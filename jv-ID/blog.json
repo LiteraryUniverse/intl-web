@@ -822,6 +822,8 @@
   "blog.widget.readingLists.hint": "Pilih daftar wacan umum kanggo nampilake bareng karya-karyane.",
   "blog.widget.readingLists.heading": "Judhul (ngganti jeneng siji daftar)",
   "blog.widget.readingLists.description": "Teks (ngganti deskripsi siji daftar)",
+  "blog.widget.bookCovers": "Sampul buku",
+  "blog.widget.bookCovers.hint": "Pilih buku sing arep ditampilake. Para pamaca mung weruh sampule, lan saben sampul mbukak bukune.",
   "blog.section.mailingList": "Milis",
   "blog.pages.templates.mailingList": "Milis",
   "blog.pages.templates.mailingList.hint": "Formulir pandaftaran kanggo milis sampeyan.",
