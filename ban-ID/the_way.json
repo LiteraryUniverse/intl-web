@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Rahina ngwacen",
   "theWay.readerLevel.stats.library": "Karya ring perpustakaan ragané",
   "theWay.readerLevel.stats.comments": "Komentar sané sampun kasurat",
-  "theWay.readerLevel.stats.likes": "Like sané katampi",
+  "theWay.readerLevel.stats.likes": "Like ring asiki grup utawi klub pangemar",
   "theWay.readerLevel.stats.finished": "Satua sané sampun puput kawacen",
   "theWay.readerLevel.stats.finishedMonth": "Satua sané sampun puput kawacen sasih puniki",
   "theWay.readerLevel.stats.genres": "Genre sané sampun katelusurin",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Pamecikan salah ketik sané kaanggén: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "Yéning ragané nyingakin salah ketik ring bab, usulang pamecikan. Punika kaitung risampuné panyurat nganggén pamecikan punika.",
   "theWay.task.readerLikes.title": "Peroleh like",
-  "theWay.task.readerLikes.progress": "Like sané katampi: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Sakancan like sané kaicén olih anak sané lianan ring komentar, postingan feed, utawi postingan forum ragané kaitung. Like ragané ngraga miwah like ring komentar ring sor bab ragané ngraga nénten kaitung."
+  "theWay.task.readerLikes.progress": "Like ring asiki grup utawi klub pangemar: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Like saking anggota lianan ring pos, komentar miwah pasaur forum ragané ring grup utawi klub pangemar kaitung. Yéning ragané sareng ring makudang-kudang, sané kaitung wantah genah sané madué like pinih akéh."
 }

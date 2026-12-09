@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Dni z czytaniem",
   "theWay.readerLevel.stats.library": "Utwory w Twojej biblioteczce",
   "theWay.readerLevel.stats.comments": "Napisane komentarze",
-  "theWay.readerLevel.stats.likes": "Otrzymane polubienia",
+  "theWay.readerLevel.stats.likes": "Polubienia w jednej grupie lub fanklubie",
   "theWay.readerLevel.stats.finished": "Ukończone opowieści",
   "theWay.readerLevel.stats.finishedMonth": "Opowieści ukończone w tym miesiącu",
   "theWay.readerLevel.stats.genres": "Poznane gatunki",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Zastosowane poprawki literówek: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "Gdy zauważysz literówkę w rozdziale, zaproponuj poprawkę. Liczy się, gdy autor ją zastosuje.",
   "theWay.task.readerLikes.title": "Zdobywaj polubienia",
-  "theWay.task.readerLikes.progress": "Otrzymane polubienia: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Liczy się każde polubienie, które ktoś inny da Twojemu komentarzowi, wpisowi w aktualnościach lub postowi na forum. Własne polubienia i polubienia komentarzy pod własnymi rozdziałami się nie liczą."
+  "theWay.task.readerLikes.progress": "Polubienia w jednej grupie lub fanklubie: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Liczą się polubienia od innych członków pod Twoimi postami, komentarzami i odpowiedziami na forum w grupie lub fanklubie. Jeśli należysz do kilku, liczą się polubienia stamtąd, gdzie masz ich najwięcej."
 }

@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "படித்த நாட்கள்",
   "theWay.readerLevel.stats.library": "உங்கள் நூலகத்தில் உள்ள படைப்புகள்",
   "theWay.readerLevel.stats.comments": "எழுதிய கருத்துக்கள்",
-  "theWay.readerLevel.stats.likes": "பெற்ற விருப்பங்கள்",
+  "theWay.readerLevel.stats.likes": "ஒரு குழு அல்லது ரசிகர் மன்றத்தில் விருப்பங்கள்",
   "theWay.readerLevel.stats.finished": "முழுமையாகப் படித்த கதைகள்",
   "theWay.readerLevel.stats.finishedMonth": "இந்த மாதம் முழுமையாகப் படித்த கதைகள்",
   "theWay.readerLevel.stats.genres": "ஆராய்ந்த வகைகள்",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "பயன்படுத்தப்பட்ட எழுத்துப் பிழைத் திருத்தங்கள்: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "ஓர் அத்தியாயத்தில் எழுத்துப் பிழையைக் கண்டால், திருத்தத்தைப் பரிந்துரையுங்கள். ஆசிரியர் அதைப் பயன்படுத்தியதும் அது கணக்கிடப்படும்.",
   "theWay.task.readerLikes.title": "விருப்பங்களைப் பெறுங்கள்",
-  "theWay.task.readerLikes.progress": "பெற்ற விருப்பங்கள்: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "உங்கள் கருத்து, ஊட்டப் பதிவு அல்லது மன்றப் பதிவுக்கு வேறொருவர் அளிக்கும் ஒவ்வொரு விருப்பமும் கணக்கிடப்படும். உங்கள் சொந்த விருப்பங்களும், உங்கள் சொந்த அத்தியாயங்களின் கீழ் உள்ள கருத்துக்களுக்கான விருப்பங்களும் கணக்கிடப்படாது."
+  "theWay.task.readerLikes.progress": "ஒரு குழு அல்லது ரசிகர் மன்றத்தில் விருப்பங்கள்: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "ஒரு குழு அல்லது ரசிகர் மன்றத்தில் உங்கள் பதிவுகள், கருத்துகள் மற்றும் மன்றப் பதில்களுக்குப் பிற உறுப்பினர்கள் அளிக்கும் விருப்பங்கள் கணக்கிடப்படும். நீங்கள் பலவற்றில் இருந்தால், உங்களுக்கு அதிக விருப்பங்கள் உள்ள ஒன்று மட்டும் கணக்கிடப்படும்."
 }

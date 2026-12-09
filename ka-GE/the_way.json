@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "კითხვის დღეები",
   "theWay.readerLevel.stats.library": "ნაწარმოებები თქვენს ბიბლიოთეკაში",
   "theWay.readerLevel.stats.comments": "დაწერილი კომენტარები",
-  "theWay.readerLevel.stats.likes": "მიღებული მოწონებები",
+  "theWay.readerLevel.stats.likes": "მოწონებები ერთ ჯგუფში ან ფანკლუბში",
   "theWay.readerLevel.stats.finished": "დასრულებული ისტორიები",
   "theWay.readerLevel.stats.finishedMonth": "ამ თვეში დასრულებული ისტორიები",
   "theWay.readerLevel.stats.genres": "აღმოჩენილი ჟანრები",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "გამოყენებული შესწორებები: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "თუ თავში ბეჭდურ შეცდომას შეამჩნევთ, შესთავაზეთ შესწორება. ის ითვლება, როგორც კი ავტორი მას გამოიყენებს.",
   "theWay.task.readerLikes.title": "მიიღეთ მოწონებები",
-  "theWay.task.readerLikes.progress": "მიღებული მოწონებები: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "ითვლება ყოველი მოწონება, რომელსაც სხვა თქვენს კომენტარს, ფიდის პოსტს ან ფორუმის პოსტს მოუწონებს. თქვენი საკუთარი მოწონებები და თქვენ მიერ დაწერილი თავების ქვეშ დატოვებულ კომენტარებზე მოწონებები არ ითვლება."
+  "theWay.task.readerLikes.progress": "მოწონებები ერთ ჯგუფში ან ფანკლუბში: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "ითვლება სხვა წევრების მოწონებები თქვენს პოსტებზე, კომენტარებსა და ფორუმის პასუხებზე ჯგუფში ან ფანკლუბში. თუ რამდენიმეში ხართ, ითვლება ის, სადაც ყველაზე მეტი მოწონება გაქვთ."
 }

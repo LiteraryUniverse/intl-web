@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Mga araw na nagbasa ka",
   "theWay.readerLevel.stats.library": "Mga akda sa iyong aklatan",
   "theWay.readerLevel.stats.comments": "Mga komentong naisulat",
-  "theWay.readerLevel.stats.likes": "Mga like na natanggap",
+  "theWay.readerLevel.stats.likes": "Mga like sa isang grupo o fan club",
   "theWay.readerLevel.stats.finished": "Mga kwentong natapos",
   "theWay.readerLevel.stats.finishedMonth": "Mga kwentong natapos ngayong buwan",
   "theWay.readerLevel.stats.genres": "Mga genre na natuklasan",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Mga pagwawasto ng typo na nailapat: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "Kapag may napansin kang typo sa isang kabanata, magmungkahi ng pagwawasto. Binibilang ito kapag inilapat na ito ng may-akda.",
   "theWay.task.readerLikes.title": "Makakuha ng mga like",
-  "theWay.task.readerLikes.progress": "Mga like na natanggap: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Binibilang ang bawat like na ibinibigay ng iba sa komento, feed post, o forum post mo. Hindi binibilang ang sarili mong mga like at ang mga like sa mga komento sa sarili mong mga kabanata."
+  "theWay.task.readerLikes.progress": "Mga like sa isang grupo o fan club: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Binibilang ang mga like mula sa ibang miyembro sa iyong mga post, komento, at sagot sa forum sa isang grupo o fan club. Kung kasali ka sa ilan, ang binibilang ay kung saan ka may pinakamaraming like."
 }

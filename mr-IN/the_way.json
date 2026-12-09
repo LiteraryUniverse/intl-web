@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "वाचनाचे दिवस",
   "theWay.readerLevel.stats.library": "तुमच्या लायब्ररीतील कलाकृती",
   "theWay.readerLevel.stats.comments": "लिहिलेल्या टिप्पण्या",
-  "theWay.readerLevel.stats.likes": "मिळालेल्या आवडी",
+  "theWay.readerLevel.stats.likes": "एका गटात किंवा फॅन क्लबमध्ये मिळालेल्या आवडी",
   "theWay.readerLevel.stats.finished": "पूर्ण केलेल्या कथा",
   "theWay.readerLevel.stats.finishedMonth": "या महिन्यात पूर्ण केलेल्या कथा",
   "theWay.readerLevel.stats.genres": "धुंडाळलेल्या शैली",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "लागू केलेल्या टायपो दुरुस्त्या: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "अध्यायात टायपो दिसला की दुरुस्ती सुचवा. लेखकाने ती लागू केली की ती मोजली जाते.",
   "theWay.task.readerLikes.title": "आवडी मिळवा",
-  "theWay.task.readerLikes.progress": "मिळालेल्या आवडी: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "इतर कोणी तुमची टिप्पणी, फीड पोस्ट किंवा फोरम पोस्ट आवडली म्हणून दिलेली प्रत्येक आवड मोजली जाते. तुमच्या स्वतःच्या आवडी आणि तुमच्या स्वतःच्या अध्यायांखालील टिप्पण्यांवरच्या आवडी मोजल्या जात नाहीत."
+  "theWay.task.readerLikes.progress": "एका गटात किंवा फॅन क्लबमध्ये मिळालेल्या आवडी: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "गटात किंवा फॅन क्लबमध्ये तुमच्या पोस्ट, टिप्पण्या आणि फोरम उत्तरांना इतर सदस्यांकडून मिळालेल्या आवडी मोजल्या जातात. तुम्ही अनेकांमध्ये असाल, तर जिथे तुम्हाला सर्वाधिक आवडी मिळाल्या आहेत तेच मोजले जाते."
 }

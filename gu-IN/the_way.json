@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "વાંચનના દિવસો",
   "theWay.readerLevel.stats.library": "તમારી લાઇબ્રેરીમાં કૃતિઓ",
   "theWay.readerLevel.stats.comments": "લખેલી ટિપ્પણીઓ",
-  "theWay.readerLevel.stats.likes": "મળેલા લાઇક",
+  "theWay.readerLevel.stats.likes": "એક જૂથ કે ફેન ક્લબમાં મળેલા લાઇક",
   "theWay.readerLevel.stats.finished": "પૂરી કરેલી વાર્તાઓ",
   "theWay.readerLevel.stats.finishedMonth": "આ મહિને પૂરી કરેલી વાર્તાઓ",
   "theWay.readerLevel.stats.genres": "અજમાવેલી શૈલીઓ",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "લાગુ કરાયેલા જોડણી સુધારા: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "અધ્યાયમાં જોડણીની ભૂલ દેખાય ત્યારે સુધારો સૂચવો. લેખક તેને લાગુ કરે એટલે તે ગણાય છે.",
   "theWay.task.readerLikes.title": "લાઇક મેળવો",
-  "theWay.task.readerLikes.progress": "મળેલા લાઇક: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "બીજું કોઈ તમારી ટિપ્પણી, ફીડ પોસ્ટ કે ફોરમ પોસ્ટને લાઇક કરે તે દરેક લાઇક ગણાય છે. તમારા પોતાના લાઇક અને તમારા પોતાના અધ્યાયો નીચેની ટિપ્પણીઓ પરના લાઇક ગણાતા નથી."
+  "theWay.task.readerLikes.progress": "એક જૂથ કે ફેન ક્લબમાં મળેલા લાઇક: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "જૂથ કે ફેન ક્લબમાં તમારી પોસ્ટ, ટિપ્પણીઓ અને ફોરમ જવાબો પર બીજા સભ્યોએ આપેલા લાઇક ગણાય છે. તમે એકથી વધુમાં હો, તો જ્યાં તમારા સૌથી વધુ લાઇક છે તે ગણાય છે."
 }

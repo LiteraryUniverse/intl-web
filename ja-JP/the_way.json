@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "読んだ日数",
   "theWay.readerLevel.stats.library": "ライブラリーの作品数",
   "theWay.readerLevel.stats.comments": "書いたコメント",
-  "theWay.readerLevel.stats.likes": "もらったいいね",
+  "theWay.readerLevel.stats.likes": "1つのグループまたはファンクラブでのいいね",
   "theWay.readerLevel.stats.finished": "読み終えた物語",
   "theWay.readerLevel.stats.finishedMonth": "今月読み終えた物語",
   "theWay.readerLevel.stats.genres": "読んだジャンル",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "適用された誤字修正：{currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "章で誤字を見つけたら、修正を提案しましょう。作者が適用するとカウントされます。",
   "theWay.task.readerLikes.title": "いいねをもらう",
-  "theWay.task.readerLikes.progress": "もらったいいね：{currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "あなたのコメント、フィード投稿、フォーラム投稿に他の人が付けたいいねがすべてカウントされます。自分で付けたいいねと、自分の章へのコメントに付いたいいねはカウントされません。"
+  "theWay.task.readerLikes.progress": "1つのグループまたはファンクラブでのいいね：{currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "グループやファンクラブで、あなたの投稿、コメント、フォーラムの返信に他のメンバーが付けたいいねがカウントされます。複数に参加している場合は、いいねが最も多いところがカウントされます。"
 }

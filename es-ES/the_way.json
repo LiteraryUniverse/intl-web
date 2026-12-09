@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Días con lectura",
   "theWay.readerLevel.stats.library": "Obras en tu biblioteca",
   "theWay.readerLevel.stats.comments": "Comentarios escritos",
-  "theWay.readerLevel.stats.likes": "Me gusta recibidos",
+  "theWay.readerLevel.stats.likes": "Me gusta en un solo grupo o club de fans",
   "theWay.readerLevel.stats.finished": "Historias terminadas",
   "theWay.readerLevel.stats.finishedMonth": "Historias terminadas este mes",
   "theWay.readerLevel.stats.genres": "Géneros explorados",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Correcciones de erratas aplicadas: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "Cuando veas una errata en un capítulo, sugiere una corrección. Cuenta cuando el autor la aplica.",
   "theWay.task.readerLikes.title": "Consigue me gusta",
-  "theWay.task.readerLikes.progress": "Me gusta recibidos: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Cada me gusta que otra persona dé a tu comentario, a tu publicación del feed o a tu publicación del foro cuenta. Tus propios me gusta y los me gusta en comentarios en tus propios capítulos no cuentan."
+  "theWay.task.readerLikes.progress": "Me gusta en un solo grupo o club de fans: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Cuentan los me gusta de otros miembros en tus publicaciones, comentarios y respuestas del foro en un grupo o club de fans. Si estás en varios, cuenta aquel en el que tienes más me gusta."
 }

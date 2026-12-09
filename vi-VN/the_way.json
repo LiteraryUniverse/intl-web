@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Số ngày có đọc",
   "theWay.readerLevel.stats.library": "Số tác phẩm trong thư viện của bạn",
   "theWay.readerLevel.stats.comments": "Số bình luận đã viết",
-  "theWay.readerLevel.stats.likes": "Số lượt thích đã nhận",
+  "theWay.readerLevel.stats.likes": "Số lượt thích trong một nhóm hoặc câu lạc bộ người hâm mộ",
   "theWay.readerLevel.stats.finished": "Số câu chuyện đã đọc xong",
   "theWay.readerLevel.stats.finishedMonth": "Số câu chuyện đã đọc xong trong tháng này",
   "theWay.readerLevel.stats.genres": "Số thể loại đã khám phá",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Số đề xuất sửa lỗi chính tả đã được áp dụng: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "Khi thấy lỗi chính tả trong một chương, hãy đề xuất sửa. Đề xuất được tính khi tác giả áp dụng.",
   "theWay.task.readerLikes.title": "Nhận lượt thích",
-  "theWay.task.readerLikes.progress": "Số lượt thích đã nhận: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Mỗi lượt thích người khác dành cho bình luận, bài đăng trên bảng tin hoặc bài đăng trên diễn đàn của bạn đều được tính. Lượt thích của chính bạn và lượt thích cho bình luận dưới các chương của chính bạn không được tính."
+  "theWay.task.readerLikes.progress": "Số lượt thích trong một nhóm hoặc câu lạc bộ người hâm mộ: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Lượt thích từ các thành viên khác cho bài đăng, bình luận và phản hồi trên diễn đàn của bạn trong một nhóm hoặc câu lạc bộ người hâm mộ sẽ được tính. Nếu bạn tham gia nhiều nơi, nơi bạn có nhiều lượt thích nhất sẽ được tính."
 }

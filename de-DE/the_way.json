@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Lesetage",
   "theWay.readerLevel.stats.library": "Werke in Ihrer Bibliothek",
   "theWay.readerLevel.stats.comments": "Geschriebene Kommentare",
-  "theWay.readerLevel.stats.likes": "Erhaltene Likes",
+  "theWay.readerLevel.stats.likes": "Likes in einer Gruppe oder einem Fanclub",
   "theWay.readerLevel.stats.finished": "Zu Ende gelesene Geschichten",
   "theWay.readerLevel.stats.finishedMonth": "Zu Ende gelesene Geschichten in diesem Monat",
   "theWay.readerLevel.stats.genres": "Erkundete Genres",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Übernommene Tippfehler-Korrekturen: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "Wenn Ihnen in einem Kapitel ein Tippfehler auffällt, schlagen Sie eine Korrektur vor. Sie zählt, sobald der Autor sie übernimmt.",
   "theWay.task.readerLikes.title": "Likes sammeln",
-  "theWay.task.readerLikes.progress": "Erhaltene Likes: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Jedes Like, das jemand anderes Ihrem Kommentar, Feed-Beitrag oder Forumsbeitrag gibt, zählt. Ihre eigenen Likes und Likes auf Kommentare unter Ihren eigenen Kapiteln zählen nicht."
+  "theWay.task.readerLikes.progress": "Likes in einer Gruppe oder einem Fanclub: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Es zählen Likes anderer Mitglieder für Ihre Beiträge, Kommentare und Forenantworten in einer Gruppe oder einem Fanclub. Wenn Sie in mehreren sind, zählt die Gruppe oder der Fanclub mit den meisten Likes."
 }

@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Dias com leitura",
   "theWay.readerLevel.stats.library": "Obras na sua biblioteca",
   "theWay.readerLevel.stats.comments": "Comentários escritos",
-  "theWay.readerLevel.stats.likes": "Gostos recebidos",
+  "theWay.readerLevel.stats.likes": "Gostos num só grupo ou clube de fãs",
   "theWay.readerLevel.stats.finished": "Histórias concluídas",
   "theWay.readerLevel.stats.finishedMonth": "Histórias concluídas este mês",
   "theWay.readerLevel.stats.genres": "Géneros explorados",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Correções de gralhas aplicadas: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "Quando encontrar uma gralha num capítulo, sugira uma correção. Conta assim que o autor a aplicar.",
   "theWay.task.readerLikes.title": "Receba gostos",
-  "theWay.task.readerLikes.progress": "Gostos recebidos: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Todos os gostos que outra pessoa der ao seu comentário, publicação no feed ou publicação no fórum contam. Os seus próprios gostos e os gostos em comentários nos seus próprios capítulos não contam."
+  "theWay.task.readerLikes.progress": "Gostos num só grupo ou clube de fãs: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Contam os gostos de outros membros nas suas publicações, comentários e respostas no fórum num grupo ou clube de fãs. Se estiver em vários, conta aquele em que tem mais gostos."
 }

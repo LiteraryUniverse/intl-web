@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Laethanta léitheoireachta",
   "theWay.readerLevel.stats.library": "Saothair i do leabharlann",
   "theWay.readerLevel.stats.comments": "Tráchtanna scríofa",
-  "theWay.readerLevel.stats.likes": "“Is maith liom” faighte",
+  "theWay.readerLevel.stats.likes": "“Is maith liom” i ngrúpa nó i gclub lucht leanúna amháin",
   "theWay.readerLevel.stats.finished": "Scéalta críochnaithe",
   "theWay.readerLevel.stats.finishedMonth": "Scéalta críochnaithe an mhí seo",
   "theWay.readerLevel.stats.genres": "Seánraí taiscéalta",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Ceartúcháin litrithe curtha i bhfeidhm: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "Nuair a thugann tú botún litrithe faoi deara i gcaibidil, mol ceartúchán. Áirítear é a luaithe a chuireann an t-údar i bhfeidhm é.",
   "theWay.task.readerLikes.title": "Faigh “Is maith liom”",
-  "theWay.task.readerLikes.progress": "“Is maith liom” faighte: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Áirítear gach “Is maith liom” a thugann duine eile do do thrácht, do do phost sa fhotha nó do do phost sa fhóram. Ní áirítear do chuid “Is maith liom” féin ná “Is maith liom” ar thráchtanna faoi do chaibidlí féin."
+  "theWay.task.readerLikes.progress": "“Is maith liom” i ngrúpa nó i gclub lucht leanúna amháin: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Áirítear “Is maith liom” ó bhaill eile ar do phostálacha, do thráchtanna agus d'fhreagraí fóraim i ngrúpa nó i gclub lucht leanúna. Má tá tú i níos mó ná ceann amháin, áirítear an ceann ina bhfuil an líon is mó “Is maith liom” agat."
 }

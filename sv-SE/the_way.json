@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Dagar med läsning",
   "theWay.readerLevel.stats.library": "Verk i ditt bibliotek",
   "theWay.readerLevel.stats.comments": "Skrivna kommentarer",
-  "theWay.readerLevel.stats.likes": "Mottagna gillningar",
+  "theWay.readerLevel.stats.likes": "Gillningar i en enda grupp eller fanklubb",
   "theWay.readerLevel.stats.finished": "Färdiglästa berättelser",
   "theWay.readerLevel.stats.finishedMonth": "Färdiglästa berättelser den här månaden",
   "theWay.readerLevel.stats.genres": "Utforskade genrer",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Införda rättningar av skrivfel: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "När du ser ett skrivfel i ett kapitel kan du föreslå en rättning. Den räknas när författaren har infört den.",
   "theWay.task.readerLikes.title": "Få gillningar",
-  "theWay.task.readerLikes.progress": "Mottagna gillningar: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Varje gillning som någon annan ger din kommentar, ditt flödesinlägg eller ditt foruminlägg räknas. Dina egna gillningar och gillningar på kommentarer under dina egna kapitel räknas inte."
+  "theWay.task.readerLikes.progress": "Gillningar i en enda grupp eller fanklubb: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Gillningar från andra medlemmar på dina inlägg, kommentarer och forumsvar i en grupp eller fanklubb räknas. Är du med i flera räknas den där du har flest gillningar."
 }

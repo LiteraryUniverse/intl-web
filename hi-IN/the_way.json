@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "पढ़ने वाले दिन",
   "theWay.readerLevel.stats.library": "आपके पुस्तकालय में रचनाएँ",
   "theWay.readerLevel.stats.comments": "लिखी गई टिप्पणियाँ",
-  "theWay.readerLevel.stats.likes": "मिली पसंद",
+  "theWay.readerLevel.stats.likes": "एक समूह या फैन क्लब में मिली पसंद",
   "theWay.readerLevel.stats.finished": "पूरी की गई कहानियाँ",
   "theWay.readerLevel.stats.finishedMonth": "इस महीने पूरी की गई कहानियाँ",
   "theWay.readerLevel.stats.genres": "आज़माई गई शैलियाँ",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "लागू किए गए टाइपो सुधार: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "जब आपको किसी अध्याय में टाइपो दिखे, तो सुधार सुझाएँ। लेखक के उसे लागू करने पर वह गिना जाता है।",
   "theWay.task.readerLikes.title": "पसंद पाएँ",
-  "theWay.task.readerLikes.progress": "मिली पसंद: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "कोई और आपकी टिप्पणी, फ़ीड पोस्ट या फ़ोरम पोस्ट को जो भी पसंद देता है, वह गिना जाता है। आपकी अपनी पसंद और आपके अपने अध्यायों के नीचे की टिप्पणियों पर मिली पसंद नहीं गिनी जातीं।"
+  "theWay.task.readerLikes.progress": "एक समूह या फैन क्लब में मिली पसंद: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "किसी समूह या फैन क्लब में आपकी पोस्ट, टिप्पणियों और फ़ोरम उत्तरों पर दूसरे सदस्यों से मिली पसंद गिनी जाती हैं। अगर आप कई में हैं, तो वही गिना जाता है जहाँ आपको सबसे ज़्यादा पसंद मिली हैं।"
 }

@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Dies amb lectura",
   "theWay.readerLevel.stats.library": "Obres a la teva biblioteca",
   "theWay.readerLevel.stats.comments": "Comentaris escrits",
-  "theWay.readerLevel.stats.likes": "M'agrada rebuts",
+  "theWay.readerLevel.stats.likes": "M'agrada en un sol grup o club de fans",
   "theWay.readerLevel.stats.finished": "Històries acabades",
   "theWay.readerLevel.stats.finishedMonth": "Històries acabades aquest mes",
   "theWay.readerLevel.stats.genres": "Gèneres explorats",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Correccions de faltes aplicades: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "Quan vegis una falta en un capítol, suggereix una correcció. Compta quan l'autor l'aplica.",
   "theWay.task.readerLikes.title": "Aconsegueix m'agrada",
-  "theWay.task.readerLikes.progress": "M'agrada rebuts: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Cada m'agrada que una altra persona doni al teu comentari, a la teva publicació del feed o a la teva publicació del fòrum compta. Els teus propis m'agrada i els m'agrada als comentaris als teus propis capítols no compten."
+  "theWay.task.readerLikes.progress": "M'agrada en un sol grup o club de fans: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Compten els m'agrada d'altres membres a les teves publicacions, comentaris i respostes del fòrum en un grup o club de fans. Si ets en més d'un, compta aquell on tens més m'agrada."
 }

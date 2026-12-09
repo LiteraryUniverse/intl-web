@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Dni s čítaním",
   "theWay.readerLevel.stats.library": "Diela vo vašej knižnici",
   "theWay.readerLevel.stats.comments": "Napísané komentáre",
-  "theWay.readerLevel.stats.likes": "Získané páči sa mi",
+  "theWay.readerLevel.stats.likes": "Páči sa mi v jednej skupine alebo fanklube",
   "theWay.readerLevel.stats.finished": "Dočítané príbehy",
   "theWay.readerLevel.stats.finishedMonth": "Dočítané príbehy tento mesiac",
   "theWay.readerLevel.stats.genres": "Objavené žánre",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Použité opravy preklepov: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "Keď si v kapitole všimnete preklep, navrhnite opravu. Počíta sa, len čo ju autor použije.",
   "theWay.task.readerLikes.title": "Získavať páči sa mi",
-  "theWay.task.readerLikes.progress": "Získané páči sa mi: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Počíta sa každé páči sa mi, ktoré niekto iný dá vášmu komentáru, príspevku v kanáli alebo príspevku vo fóre. Vaše vlastné a tie pri komentároch pod vlastnými kapitolami sa nepočítajú."
+  "theWay.task.readerLikes.progress": "Páči sa mi v jednej skupine alebo fanklube: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Počítajú sa páči sa mi od ostatných členov pri vašich príspevkoch, komentároch a odpovediach vo fóre v skupine alebo fanklube. Ak ste vo viacerých, počítajú sa tie odtiaľ, kde ich máte najviac."
 }

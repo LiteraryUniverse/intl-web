@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Днів із читанням",
   "theWay.readerLevel.stats.library": "Творів у вашій книгозбірні",
   "theWay.readerLevel.stats.comments": "Написано коментарів",
-  "theWay.readerLevel.stats.likes": "Отримано вподобань",
+  "theWay.readerLevel.stats.likes": "Вподобань в одній групі чи фан-клубі",
   "theWay.readerLevel.stats.finished": "Дочитано історій",
   "theWay.readerLevel.stats.finishedMonth": "Дочитано історій цього місяця",
   "theWay.readerLevel.stats.genres": "Відкрито жанрів",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Застосовано виправлень помилок: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "Коли помітите помилку в розділі, запропонуйте виправлення. Воно зараховується, щойно автор його застосує.",
   "theWay.task.readerLikes.title": "Отримуйте вподобання",
-  "theWay.task.readerLikes.progress": "Отримано вподобань: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Зараховується кожне вподобання, яке хтось інший ставить вашому коментарю, допису в стрічці чи допису на форумі. Ваші власні вподобання та вподобання коментарів під вашими власними розділами не зараховуються."
+  "theWay.task.readerLikes.progress": "Вподобань в одній групі чи фан-клубі: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Зараховуються вподобання інших учасників за ваші публікації, коментарі та відповіді на форумі в групі чи фан-клубі. Якщо ви берете участь у кількох, зараховуються вподобання звідти, де їх у вас найбільше."
 }

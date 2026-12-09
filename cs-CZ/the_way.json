@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Dny se čtením",
   "theWay.readerLevel.stats.library": "Díla ve vaší knihovně",
   "theWay.readerLevel.stats.comments": "Napsané komentáře",
-  "theWay.readerLevel.stats.likes": "Získaná „líbí se“",
+  "theWay.readerLevel.stats.likes": "„Líbí se“ v jedné skupině nebo fanklubu",
   "theWay.readerLevel.stats.finished": "Dočtené příběhy",
   "theWay.readerLevel.stats.finishedMonth": "Dočtené příběhy tento měsíc",
   "theWay.readerLevel.stats.genres": "Objevené žánry",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Použité opravy překlepů: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "Když si v kapitole všimnete překlepu, navrhněte opravu. Počítá se, jakmile ji autor použije.",
   "theWay.task.readerLikes.title": "Sbírejte „líbí se“",
-  "theWay.task.readerLikes.progress": "Získaná „líbí se“: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Počítá se každé „líbí se“, které někdo jiný dá vašemu komentáři, příspěvku nebo příspěvku ve fóru. Vaše vlastní a ta u komentářů pod vašimi vlastními kapitolami se nepočítají."
+  "theWay.task.readerLikes.progress": "„Líbí se“ v jedné skupině nebo fanklubu: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Počítají se „líbí se“ od ostatních členů u vašich příspěvků, komentářů a odpovědí ve fóru ve skupině nebo fanklubu. Pokud jste ve více skupinách nebo fanklubech, rozhoduje ta skupina nebo ten fanklub, kde jich máte nejvíce."
 }

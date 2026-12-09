@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Days with reading",
   "theWay.readerLevel.stats.library": "Works in your library",
   "theWay.readerLevel.stats.comments": "Comments written",
-  "theWay.readerLevel.stats.likes": "Likes received",
+  "theWay.readerLevel.stats.likes": "Likes in one group or fan club",
   "theWay.readerLevel.stats.finished": "Stories finished",
   "theWay.readerLevel.stats.finishedMonth": "Stories finished this month",
   "theWay.readerLevel.stats.genres": "Genres explored",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Typo fixes applied: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "When you spot a typo in a chapter, suggest a fix. It counts once the author applies it.",
   "theWay.task.readerLikes.title": "Earn likes",
-  "theWay.task.readerLikes.progress": "Likes received: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Every like someone else gives your comment, feed post or forum post counts. Your own likes and likes on comments under your own chapters do not."
+  "theWay.task.readerLikes.progress": "Likes in one group or fan club: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Likes from other members on your posts, comments and forum replies in a group or fan club count. If you are in several, the one where you have the most likes counts."
 }

@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Lugemispäevi",
   "theWay.readerLevel.stats.library": "Teoseid teie raamatukogus",
   "theWay.readerLevel.stats.comments": "Kirjutatud kommentaare",
-  "theWay.readerLevel.stats.likes": "Saadud meeldimisi",
+  "theWay.readerLevel.stats.likes": "Meeldimisi ühes grupis või fänniklubis",
   "theWay.readerLevel.stats.finished": "Lõpuni loetud lugusid",
   "theWay.readerLevel.stats.finishedMonth": "Sel kuul lõpuni loetud lugusid",
   "theWay.readerLevel.stats.genres": "Avastatud žanre",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Rakendatud trükivigade parandusi: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "Kui märkate peatükis trükiviga, pakkuge parandus. See läheb arvesse, kui autor selle rakendab.",
   "theWay.task.readerLikes.title": "Koguge meeldimisi",
-  "theWay.task.readerLikes.progress": "Saadud meeldimisi: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Arvesse läheb iga meeldimine, mille keegi teine annab teie kommentaarile, voopostitusele või foorumipostitusele. Teie enda meeldimised ja meeldimised kommentaaridele teie enda peatükkide all ei lähe arvesse."
+  "theWay.task.readerLikes.progress": "Meeldimisi ühes grupis või fänniklubis: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Arvesse lähevad teiste liikmete meeldimised teie postitustele, kommentaaridele ja foorumivastustele grupis või fänniklubis. Kui olete mitmes, läheb arvesse see, kus teil on kõige rohkem meeldimisi."
 }

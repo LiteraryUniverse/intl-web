@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Tagoj kun legado",
   "theWay.readerLevel.stats.library": "Verkoj en via biblioteko",
   "theWay.readerLevel.stats.comments": "Skribitaj komentoj",
-  "theWay.readerLevel.stats.likes": "Ricevitaj ŝatoj",
+  "theWay.readerLevel.stats.likes": "Ŝatoj en unu grupo aŭ fanklubo",
   "theWay.readerLevel.stats.finished": "Finlegitaj rakontoj",
   "theWay.readerLevel.stats.finishedMonth": "Finlegitaj rakontoj ĉi-monate",
   "theWay.readerLevel.stats.genres": "Esploritaj ĝenroj",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Aplikitaj korektoj de tajperaroj: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "Kiam vi rimarkas tajperaron en ĉapitro, proponu korekton. Ĝi kalkuliĝas, kiam la aŭtoro aplikas ĝin.",
   "theWay.task.readerLikes.title": "Gajnu ŝatojn",
-  "theWay.task.readerLikes.progress": "Ricevitaj ŝatoj: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Ĉiu ŝato, kiun iu alia donas al via komento, fluo-afiŝo aŭ forumo-afiŝo, kalkuliĝas. Viaj propraj ŝatoj kaj ŝatoj al komentoj sub viaj propraj ĉapitroj ne kalkuliĝas."
+  "theWay.task.readerLikes.progress": "Ŝatoj en unu grupo aŭ fanklubo: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Kalkuliĝas ŝatoj de aliaj membroj al viaj afiŝoj, komentoj kaj forumaj respondoj en grupo aŭ fanklubo. Se vi estas en pluraj, kalkuliĝas tiu, en kiu vi havas la plej multajn ŝatojn."
 }

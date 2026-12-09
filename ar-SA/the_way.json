@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "أيام القراءة",
   "theWay.readerLevel.stats.library": "الأعمال في مكتبتك",
   "theWay.readerLevel.stats.comments": "التعليقات المكتوبة",
-  "theWay.readerLevel.stats.likes": "الإعجابات المستلمة",
+  "theWay.readerLevel.stats.likes": "الإعجابات في مجموعة واحدة أو نادي معجبين واحد",
   "theWay.readerLevel.stats.finished": "القصص التي أنهيتها",
   "theWay.readerLevel.stats.finishedMonth": "القصص التي أنهيتها هذا الشهر",
   "theWay.readerLevel.stats.genres": "الأنواع المستكشفة",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "تصحيحات الأخطاء الإملائية المطبّقة: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "عندما تلاحظ خطأً إملائيًا في فصل، اقترح تصحيحًا. يُحتسب بعد أن يطبّقه المؤلف.",
   "theWay.task.readerLikes.title": "اكسب إعجابات",
-  "theWay.task.readerLikes.progress": "الإعجابات المستلمة: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "يُحتسب كل إعجاب يمنحه شخص آخر لتعليقك أو منشورك في الخلاصة أو منشورك في المنتدى. إعجاباتك أنت والإعجابات على التعليقات على فصولك أنت لا تُحتسب."
+  "theWay.task.readerLikes.progress": "الإعجابات في مجموعة واحدة أو نادي معجبين واحد: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "تُحتسب إعجابات الأعضاء الآخرين على منشوراتك وتعليقاتك وردودك في المنتدى ضمن مجموعة أو نادي معجبين. إذا كنت عضوًا في أكثر من واحد، يُحتسب الذي لديك فيه أكبر عدد من الإعجابات."
 }

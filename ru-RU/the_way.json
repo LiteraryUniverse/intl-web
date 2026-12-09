@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Дней с чтением",
   "theWay.readerLevel.stats.library": "Произведений в библиотеке",
   "theWay.readerLevel.stats.comments": "Написано комментариев",
-  "theWay.readerLevel.stats.likes": "Получено лайков",
+  "theWay.readerLevel.stats.likes": "Лайков в одной группе или фан-клубе",
   "theWay.readerLevel.stats.finished": "Дочитано историй",
   "theWay.readerLevel.stats.finishedMonth": "Дочитано историй в этом месяце",
   "theWay.readerLevel.stats.genres": "Открыто жанров",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Применено исправлений опечаток: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "Если Вы заметили опечатку в главе, предложите исправление. Оно засчитывается, когда автор его применит.",
   "theWay.task.readerLikes.title": "Получайте лайки",
-  "theWay.task.readerLikes.progress": "Получено лайков: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Засчитывается каждый лайк, который кто-то другой поставит Вашему комментарию, публикации в ленте или сообщению на форуме. Ваши собственные лайки и лайки комментариев под Вашими собственными главами не засчитываются."
+  "theWay.task.readerLikes.progress": "Лайков в одной группе или фан-клубе: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Засчитываются лайки других участников за Ваши публикации, комментарии и ответы на форуме в группе или фан-клубе. Если Вы состоите в нескольких, засчитываются лайки оттуда, где их у Вас больше всего."
 }

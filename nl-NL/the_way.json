@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Leesdagen",
   "theWay.readerLevel.stats.library": "Werken in je bibliotheek",
   "theWay.readerLevel.stats.comments": "Geschreven reacties",
-  "theWay.readerLevel.stats.likes": "Ontvangen likes",
+  "theWay.readerLevel.stats.likes": "Likes in één groep of fanclub",
   "theWay.readerLevel.stats.finished": "Uitgelezen verhalen",
   "theWay.readerLevel.stats.finishedMonth": "Uitgelezen verhalen deze maand",
   "theWay.readerLevel.stats.genres": "Verkende genres",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Toegepaste verbeteringen van typfouten: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "Als je een typfout in een hoofdstuk ziet, stel dan een verbetering voor. Die telt zodra de auteur de verbetering toepast.",
   "theWay.task.readerLikes.title": "Verdien likes",
-  "theWay.task.readerLikes.progress": "Ontvangen likes: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Elke like die iemand anders geeft op je reactie, feedpost of forumbericht telt mee. Je eigen likes en likes op reacties onder je eigen hoofdstukken tellen niet mee."
+  "theWay.task.readerLikes.progress": "Likes in één groep of fanclub: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Likes van andere leden op je posts, reacties en forumantwoorden in een groep of fanclub tellen mee. Zit je in meerdere, dan telt die waar je de meeste likes hebt."
 }

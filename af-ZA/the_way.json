@@ -122,7 +122,7 @@
   "theWay.readerLevel.stats.days": "Dae waarop jy gelees het",
   "theWay.readerLevel.stats.library": "Werke in jou biblioteek",
   "theWay.readerLevel.stats.comments": "Kommentaar geskryf",
-  "theWay.readerLevel.stats.likes": "Likes ontvang",
+  "theWay.readerLevel.stats.likes": "Likes in een groep of aanhangerklub",
   "theWay.readerLevel.stats.finished": "Stories klaar gelees",
   "theWay.readerLevel.stats.finishedMonth": "Stories klaar gelees hierdie maand",
   "theWay.readerLevel.stats.genres": "Genres verken",
@@ -164,6 +164,6 @@
   "theWay.task.readerFixes.progress": "Tikfoutregstellings toegepas: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFixes.description": "Wanneer jy 'n tikfout in 'n hoofstuk opmerk, stel 'n regstelling voor. Dit tel sodra die outeur dit toepas.",
   "theWay.task.readerLikes.title": "Verdien likes",
-  "theWay.task.readerLikes.progress": "Likes ontvang: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Elke like wat iemand anders aan jou kommentaar, stroompos of forumpos gee, tel. Jou eie likes en likes op kommentaar onder jou eie hoofstukke tel nie."
+  "theWay.task.readerLikes.progress": "Likes in een groep of aanhangerklub: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerLikes.description": "Likes van ander lede op jou plasings, kommentaar en forumantwoorde in 'n groep of aanhangerklub tel. As jy in meer as een is, tel die een waar jy die meeste likes het."
 }
