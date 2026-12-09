@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "পড়া গল্প",
   "theWay.readerLevel.stats.days": "পড়ার দিন",
   "theWay.readerLevel.stats.library": "আপনার লাইব্রেরিতে রচনা",
-  "theWay.readerLevel.stats.comments": "লেখা মন্তব্য",
-  "theWay.readerLevel.stats.likes": "একটি গ্রুপ বা ফ্যান ক্লাবে পাওয়া লাইক",
+  "theWay.readerLevel.stats.participation": "মন্তব্য ও পোস্ট",
   "theWay.readerLevel.stats.finished": "পড়ে শেষ করা গল্প",
   "theWay.readerLevel.stats.finishedMonth": "এই মাসে পড়ে শেষ করা গল্প",
   "theWay.readerLevel.stats.genres": "ঘুরে দেখা ধরন",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "আপনার লাইব্রেরিতে রচনা সংরক্ষণ করুন",
   "theWay.task.readerLibrary.progress": "আপনার লাইব্রেরিতে রচনা: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "গল্প, কমিক্স ও বিশ্ব আপনার লাইব্রেরিতে যুক্ত করুন, যাতে পরে আবার খুঁজে পান।",
-  "theWay.task.readerComments.title": "মন্তব্য লিখুন",
-  "theWay.task.readerComments.progress": "লেখা মন্তব্য: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "লেখককে জানান তাঁর অধ্যায়টি আপনার কেমন লেগেছে। আপনার নিজের অধ্যায়ের নিচে লেখা মন্তব্য গণনা হয় না।",
+  "theWay.task.readerParticipation.title": "অংশ নিন",
+  "theWay.task.readerParticipation.progress": "মন্তব্য ও পোস্ট: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "আপনার লেখা মন্তব্য, ফোরামের থ্রেড ও উত্তর, এবং ফিডের পোস্ট সবই গণনা হয়। আপনার নিজের অধ্যায়ের নিচে লেখা মন্তব্য গণনা হয় না।",
   "theWay.task.readerFinished.title": "গল্প পড়ে শেষ করুন",
   "theWay.task.readerFinished.progress": "পড়ে শেষ করা গল্প: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "কোনো গল্পের সর্বশেষ প্রকাশিত অধ্যায়ের শেষ পর্যন্ত পড়লেই সেই গল্পটি গণনা হয়।",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "অডিওবুক শুনে কাটানো আপনার সব সময় যোগ হতে থাকে।",
   "theWay.task.readerFixes.title": "বানান সংশোধনের প্রস্তাব দিন",
   "theWay.task.readerFixes.progress": "প্রয়োগ করা বানান সংশোধন: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "কোনো অধ্যায়ে বানান ভুল চোখে পড়লে সংশোধনের প্রস্তাব দিন। লেখক তা প্রয়োগ করলে সেটি গণনা হয়।",
-  "theWay.task.readerLikes.title": "লাইক অর্জন করুন",
-  "theWay.task.readerLikes.progress": "একটি গ্রুপ বা ফ্যান ক্লাবে পাওয়া লাইক: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "কোনো গ্রুপ বা ফ্যান ক্লাবে আপনার পোস্ট, মন্তব্য ও ফোরামের উত্তরে অন্য সদস্যদের দেওয়া লাইক গণনা হয়। আপনি একাধিকটিতে থাকলে, যেখানে আপনার লাইক সবচেয়ে বেশি সেটিই গণনা হয়।"
+  "theWay.task.readerFixes.description": "কোনো অধ্যায়ে বানান ভুল চোখে পড়লে সংশোধনের প্রস্তাব দিন। লেখক তা প্রয়োগ করলে সেটি গণনা হয়।"
 }

@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Čítané príbehy",
   "theWay.readerLevel.stats.days": "Dni s čítaním",
   "theWay.readerLevel.stats.library": "Diela vo vašej knižnici",
-  "theWay.readerLevel.stats.comments": "Napísané komentáre",
-  "theWay.readerLevel.stats.likes": "Páči sa mi v jednej skupine alebo fanklube",
+  "theWay.readerLevel.stats.participation": "Komentáre a príspevky",
   "theWay.readerLevel.stats.finished": "Dočítané príbehy",
   "theWay.readerLevel.stats.finishedMonth": "Dočítané príbehy tento mesiac",
   "theWay.readerLevel.stats.genres": "Objavené žánre",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Ukladať diela do knižnice",
   "theWay.task.readerLibrary.progress": "Diela vo vašej knižnici: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Pridajte si príbehy, komiksy a vesmíry do knižnice, aby ste ich znova našli.",
-  "theWay.task.readerComments.title": "Písať komentáre",
-  "theWay.task.readerComments.progress": "Napísané komentáre: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Napíšte autorovi, čo si myslíte o jeho kapitole. Komentáre pod vlastnými kapitolami sa nepočítajú.",
+  "theWay.task.readerParticipation.title": "Zapájať sa",
+  "theWay.task.readerParticipation.progress": "Komentáre a príspevky: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Počítajú sa všetky vaše komentáre, vlákna a odpovede vo fóre aj príspevky v informačnom kanáli. Komentáre pod vlastnými kapitolami sa nepočítajú.",
   "theWay.task.readerFinished.title": "Dočítať príbehy",
   "theWay.task.readerFinished.progress": "Dočítané príbehy: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Príbeh sa počíta, len čo dočítate jeho poslednú zverejnenú kapitolu.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Všetok čas strávený počúvaním audiokníh sa sčítava.",
   "theWay.task.readerFixes.title": "Navrhovať opravy preklepov",
   "theWay.task.readerFixes.progress": "Použité opravy preklepov: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Keď si v kapitole všimnete preklep, navrhnite opravu. Počíta sa, len čo ju autor použije.",
-  "theWay.task.readerLikes.title": "Získavať páči sa mi",
-  "theWay.task.readerLikes.progress": "Páči sa mi v jednej skupine alebo fanklube: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Počítajú sa páči sa mi od ostatných členov pri vašich príspevkoch, komentároch a odpovediach vo fóre v skupine alebo fanklube. Ak ste vo viacerých, počítajú sa tie odtiaľ, kde ich máte najviac."
+  "theWay.task.readerFixes.description": "Keď si v kapitole všimnete preklep, navrhnite opravu. Počíta sa, len čo ju autor použije."
 }

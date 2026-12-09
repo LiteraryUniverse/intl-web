@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Læste historier",
   "theWay.readerLevel.stats.days": "Dage med læsning",
   "theWay.readerLevel.stats.library": "Værker i dit bibliotek",
-  "theWay.readerLevel.stats.comments": "Skrevne kommentarer",
-  "theWay.readerLevel.stats.likes": "Likes i én gruppe eller fanklub",
+  "theWay.readerLevel.stats.participation": "Kommentarer og opslag",
   "theWay.readerLevel.stats.finished": "Færdiglæste historier",
   "theWay.readerLevel.stats.finishedMonth": "Færdiglæste historier denne måned",
   "theWay.readerLevel.stats.genres": "Udforskede genrer",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Gem værker i dit bibliotek",
   "theWay.task.readerLibrary.progress": "Værker i dit bibliotek: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Tilføj historier, tegneserier og universer til dit bibliotek, så du kan finde dem igen.",
-  "theWay.task.readerComments.title": "Skriv kommentarer",
-  "theWay.task.readerComments.progress": "Skrevne kommentarer: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Fortæl en forfatter, hvad du syntes om kapitlet. Kommentarer under dine egne kapitler tæller ikke.",
+  "theWay.task.readerParticipation.title": "Vær med",
+  "theWay.task.readerParticipation.progress": "Kommentarer og opslag: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Kommentarer, forumtråde og -svar samt feedopslag, du skriver, tæller alle med. Kommentarer under dine egne kapitler tæller ikke.",
   "theWay.task.readerFinished.title": "Læs historier færdig",
   "theWay.task.readerFinished.progress": "Færdiglæste historier: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "En historie tæller, når du har læst dens sidste udgivne kapitel til ende.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Al den tid, du bruger på at lytte til lydbøger, lægges sammen.",
   "theWay.task.readerFixes.title": "Foreslå rettelser af slåfejl",
   "theWay.task.readerFixes.progress": "Anvendte rettelser af slåfejl: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Når du får øje på en slåfejl i et kapitel, kan du foreslå en rettelse. Den tæller, når forfatteren anvender den.",
-  "theWay.task.readerLikes.title": "Få likes",
-  "theWay.task.readerLikes.progress": "Likes i én gruppe eller fanklub: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Likes fra andre medlemmer på dine opslag, kommentarer og forumsvar i en gruppe eller fanklub tæller. Er du med i flere, tæller den, hvor du har flest likes."
+  "theWay.task.readerFixes.description": "Når du får øje på en slåfejl i et kapitel, kan du foreslå en rettelse. Den tæller, når forfatteren anvender den."
 }

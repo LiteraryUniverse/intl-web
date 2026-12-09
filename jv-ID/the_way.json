@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Crita sing wis diwaca",
   "theWay.readerLevel.stats.days": "Dina maca",
   "theWay.readerLevel.stats.library": "Karya ing perpustakaan sampeyan",
-  "theWay.readerLevel.stats.comments": "Komentar sing wis ditulis",
-  "theWay.readerLevel.stats.likes": "Rasa seneng ing siji klompok utawa klub penggemar",
+  "theWay.readerLevel.stats.participation": "Komentar lan kiriman",
   "theWay.readerLevel.stats.finished": "Crita sing wis dirampungake",
   "theWay.readerLevel.stats.finishedMonth": "Crita sing wis dirampungake sasi iki",
   "theWay.readerLevel.stats.genres": "Genre sing wis dijlajahi",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Nyimpen karya ing perpustakaan sampeyan",
   "theWay.task.readerLibrary.progress": "Karya ing perpustakaan sampeyan: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Tambahake crita, komik, lan jagad menyang perpustakaan sampeyan supaya gampang ditemokake maneh.",
-  "theWay.task.readerComments.title": "Nulis komentar",
-  "theWay.task.readerComments.progress": "Komentar sing wis ditulis: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Kandhakna marang panulis apa panemu sampeyan babagan babe. Komentar ing ngisor bab sampeyan dhewe ora dietung.",
+  "theWay.task.readerParticipation.title": "Melu urun rembug",
+  "theWay.task.readerParticipation.progress": "Komentar lan kiriman: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Komentar, utas lan wangsulan forum, sarta kiriman ing feed sing sampeyan tulis kabeh dietung. Komentar ing ngisor bab sampeyan dhewe ora dietung.",
   "theWay.task.readerFinished.title": "Ngrampungake crita",
   "theWay.task.readerFinished.progress": "Crita sing wis dirampungake: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Crita dietung sawise sampeyan maca nganti pungkasan bab pungkasan sing wis diterbitake.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Kabeh wektu sing sampeyan gunakake kanggo ngrungokake buku audio dijumlahake.",
   "theWay.task.readerFixes.title": "Ngusulake pandandan salah ketik",
   "theWay.task.readerFixes.progress": "Pandandan salah ketik sing wis ditrapake: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Yen sampeyan nemokake salah ketik ing sawijining bab, usulna pandandane. Pandandan iku dietung sawise panulis ngetrapake.",
-  "theWay.task.readerLikes.title": "Entuk rasa seneng",
-  "theWay.task.readerLikes.progress": "Rasa seneng ing siji klompok utawa klub penggemar: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Rasa seneng saka anggota liya kanggo kiriman, komentar, lan wangsulan forum sampeyan ing klompok utawa klub penggemar dietung. Yen sampeyan melu luwih saka siji, sing dietung yaiku sing rasa senenge paling akeh."
+  "theWay.task.readerFixes.description": "Yen sampeyan nemokake salah ketik ing sawijining bab, usulna pandandane. Pandandan iku dietung sawise panulis ngetrapake."
 }

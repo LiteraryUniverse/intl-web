@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Satua sané sampun kawacen",
   "theWay.readerLevel.stats.days": "Rahina ngwacen",
   "theWay.readerLevel.stats.library": "Karya ring perpustakaan ragané",
-  "theWay.readerLevel.stats.comments": "Komentar sané sampun kasurat",
-  "theWay.readerLevel.stats.likes": "Like ring asiki grup utawi klub pangemar",
+  "theWay.readerLevel.stats.participation": "Komentar miwah pos",
   "theWay.readerLevel.stats.finished": "Satua sané sampun puput kawacen",
   "theWay.readerLevel.stats.finishedMonth": "Satua sané sampun puput kawacen sasih puniki",
   "theWay.readerLevel.stats.genres": "Genre sané sampun katelusurin",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Nyimpen karya ring perpustakaan ragané",
   "theWay.task.readerLibrary.progress": "Karya ring perpustakaan ragané: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Tambahang satua, komik, miwah jagat ka perpustakaan ragané mangda aluh kapolihang malih.",
-  "theWay.task.readerComments.title": "Nyurat komentar",
-  "theWay.task.readerComments.progress": "Komentar sané sampun kasurat: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Uningayang ring panyurat napi pikayun ragané indik babnyané. Komentar ring sor bab ragané ngraga nénten kaitung.",
+  "theWay.task.readerParticipation.title": "Nyarengin",
+  "theWay.task.readerParticipation.progress": "Komentar miwah pos: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Komentar, utas miwah pasaur forum, taler pos feed sané kasurat ragané makasami kaitung. Komentar ring sor bab ragané ngraga nénten kaitung.",
   "theWay.task.readerFinished.title": "Muputang satua",
   "theWay.task.readerFinished.progress": "Satua sané sampun puput kawacen: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Satua kaitung risampuné ragané ngwacen ngantos pamuput bab pinih untat sané sampun kawedarang.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Makasami galah sané anggén ragané mirengang buku audio kapupulang.",
   "theWay.task.readerFixes.title": "Ngusulang pamecikan salah ketik",
   "theWay.task.readerFixes.progress": "Pamecikan salah ketik sané kaanggén: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Yéning ragané nyingakin salah ketik ring bab, usulang pamecikan. Punika kaitung risampuné panyurat nganggén pamecikan punika.",
-  "theWay.task.readerLikes.title": "Peroleh like",
-  "theWay.task.readerLikes.progress": "Like ring asiki grup utawi klub pangemar: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Like saking anggota lianan ring pos, komentar miwah pasaur forum ragané ring grup utawi klub pangemar kaitung. Yéning ragané sareng ring makudang-kudang, sané kaitung wantah genah sané madué like pinih akéh."
+  "theWay.task.readerFixes.description": "Yéning ragané nyingakin salah ketik ring bab, usulang pamecikan. Punika kaitung risampuné panyurat nganggén pamecikan punika."
 }

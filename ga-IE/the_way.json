@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Scéalta léite",
   "theWay.readerLevel.stats.days": "Laethanta léitheoireachta",
   "theWay.readerLevel.stats.library": "Saothair i do leabharlann",
-  "theWay.readerLevel.stats.comments": "Tráchtanna scríofa",
-  "theWay.readerLevel.stats.likes": "“Is maith liom” i ngrúpa nó i gclub lucht leanúna amháin",
+  "theWay.readerLevel.stats.participation": "Tráchtanna agus postálacha",
   "theWay.readerLevel.stats.finished": "Scéalta críochnaithe",
   "theWay.readerLevel.stats.finishedMonth": "Scéalta críochnaithe an mhí seo",
   "theWay.readerLevel.stats.genres": "Seánraí taiscéalta",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Sábháil saothair i do leabharlann",
   "theWay.task.readerLibrary.progress": "Saothair i do leabharlann: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Cuir scéalta, greannáin agus cruinní le do leabharlann le go mbeidh tú in ann teacht orthu arís.",
-  "theWay.task.readerComments.title": "Scríobh tráchtanna",
-  "theWay.task.readerComments.progress": "Tráchtanna scríofa: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Inis don údar cad a cheap tú faoin gcaibidil. Ní áirítear tráchtanna faoi do chaibidlí féin.",
+  "theWay.task.readerParticipation.title": "Glac páirt",
+  "theWay.task.readerParticipation.progress": "Tráchtanna agus postálacha: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Áirítear gach trácht, gach snáithe agus freagra fóraim, agus gach postáil fotha a scríobhann tú. Ní áirítear tráchtanna faoi do chaibidlí féin.",
   "theWay.task.readerFinished.title": "Críochnaigh scéalta",
   "theWay.task.readerFinished.progress": "Scéalta críochnaithe: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Áirítear scéal a luaithe a bhíonn an chaibidil dheireanach a foilsíodh de léite go deireadh agat.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Suimítear an t-am ar fad a chaitheann tú ag éisteacht le closleabhair.",
   "theWay.task.readerFixes.title": "Mol ceartúcháin litrithe",
   "theWay.task.readerFixes.progress": "Ceartúcháin litrithe curtha i bhfeidhm: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Nuair a thugann tú botún litrithe faoi deara i gcaibidil, mol ceartúchán. Áirítear é a luaithe a chuireann an t-údar i bhfeidhm é.",
-  "theWay.task.readerLikes.title": "Faigh “Is maith liom”",
-  "theWay.task.readerLikes.progress": "“Is maith liom” i ngrúpa nó i gclub lucht leanúna amháin: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Áirítear “Is maith liom” ó bhaill eile ar do phostálacha, do thráchtanna agus d'fhreagraí fóraim i ngrúpa nó i gclub lucht leanúna. Má tá tú i níos mó ná ceann amháin, áirítear an ceann ina bhfuil an líon is mó “Is maith liom” agat."
+  "theWay.task.readerFixes.description": "Nuair a thugann tú botún litrithe faoi deara i gcaibidil, mol ceartúchán. Áirítear é a luaithe a chuireann an t-údar i bhfeidhm é."
 }

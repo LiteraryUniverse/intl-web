@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Legitaj rakontoj",
   "theWay.readerLevel.stats.days": "Tagoj kun legado",
   "theWay.readerLevel.stats.library": "Verkoj en via biblioteko",
-  "theWay.readerLevel.stats.comments": "Skribitaj komentoj",
-  "theWay.readerLevel.stats.likes": "Ŝatoj en unu grupo aŭ fanklubo",
+  "theWay.readerLevel.stats.participation": "Komentoj kaj afiŝoj",
   "theWay.readerLevel.stats.finished": "Finlegitaj rakontoj",
   "theWay.readerLevel.stats.finishedMonth": "Finlegitaj rakontoj ĉi-monate",
   "theWay.readerLevel.stats.genres": "Esploritaj ĝenroj",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Konservu verkojn en via biblioteko",
   "theWay.task.readerLibrary.progress": "Verkoj en via biblioteko: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Aldonu rakontojn, komiksojn kaj universojn al via biblioteko, por ke vi povu retrovi ilin.",
-  "theWay.task.readerComments.title": "Skribu komentojn",
-  "theWay.task.readerComments.progress": "Skribitaj komentoj: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Diru al aŭtoro, kion vi opinias pri ties ĉapitro. Komentoj sub viaj propraj ĉapitroj ne kalkuliĝas.",
+  "theWay.task.readerParticipation.title": "Partoprenu",
+  "theWay.task.readerParticipation.progress": "Komentoj kaj afiŝoj: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Kalkuliĝas ĉiuj komentoj, forumaj fadenoj kaj respondoj, kaj fluaj afiŝoj, kiujn vi skribas. Komentoj sub viaj propraj ĉapitroj ne kalkuliĝas.",
   "theWay.task.readerFinished.title": "Finlegu rakontojn",
   "theWay.task.readerFinished.progress": "Finlegitaj rakontoj: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Rakonto kalkuliĝas, kiam vi legis ĝis la fino de ĝia lasta publikigita ĉapitro.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "La tuta tempo, kiun vi pasigas aŭskultante sonlibrojn, sumiĝas.",
   "theWay.task.readerFixes.title": "Proponu korektojn de tajperaroj",
   "theWay.task.readerFixes.progress": "Aplikitaj korektoj de tajperaroj: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Kiam vi rimarkas tajperaron en ĉapitro, proponu korekton. Ĝi kalkuliĝas, kiam la aŭtoro aplikas ĝin.",
-  "theWay.task.readerLikes.title": "Gajnu ŝatojn",
-  "theWay.task.readerLikes.progress": "Ŝatoj en unu grupo aŭ fanklubo: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Kalkuliĝas ŝatoj de aliaj membroj al viaj afiŝoj, komentoj kaj forumaj respondoj en grupo aŭ fanklubo. Se vi estas en pluraj, kalkuliĝas tiu, en kiu vi havas la plej multajn ŝatojn."
+  "theWay.task.readerFixes.description": "Kiam vi rimarkas tajperaron en ĉapitro, proponu korekton. Ĝi kalkuliĝas, kiam la aŭtoro aplikas ĝin."
 }

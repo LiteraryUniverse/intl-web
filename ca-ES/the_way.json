@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Històries llegides",
   "theWay.readerLevel.stats.days": "Dies amb lectura",
   "theWay.readerLevel.stats.library": "Obres a la teva biblioteca",
-  "theWay.readerLevel.stats.comments": "Comentaris escrits",
-  "theWay.readerLevel.stats.likes": "M'agrada en un sol grup o club de fans",
+  "theWay.readerLevel.stats.participation": "Comentaris i publicacions",
   "theWay.readerLevel.stats.finished": "Històries acabades",
   "theWay.readerLevel.stats.finishedMonth": "Històries acabades aquest mes",
   "theWay.readerLevel.stats.genres": "Gèneres explorats",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Desa obres a la teva biblioteca",
   "theWay.task.readerLibrary.progress": "Obres a la teva biblioteca: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Afegeix històries, còmics i universos a la teva biblioteca per poder-los retrobar.",
-  "theWay.task.readerComments.title": "Escriu comentaris",
-  "theWay.task.readerComments.progress": "Comentaris escrits: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Explica a un autor què t'ha semblat el seu capítol. Els comentaris als teus propis capítols no compten.",
+  "theWay.task.readerParticipation.title": "Participa",
+  "theWay.task.readerParticipation.progress": "Comentaris i publicacions: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Compten tots els comentaris, els fils i les respostes del fòrum i les publicacions del feed que escrius. Els comentaris als teus propis capítols no compten.",
   "theWay.task.readerFinished.title": "Acaba històries",
   "theWay.task.readerFinished.progress": "Històries acabades: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Una història compta quan has llegit fins al final de l'últim capítol publicat.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Tot el temps que passes escoltant audiollibres se suma.",
   "theWay.task.readerFixes.title": "Suggereix correccions de faltes",
   "theWay.task.readerFixes.progress": "Correccions de faltes aplicades: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Quan vegis una falta en un capítol, suggereix una correcció. Compta quan l'autor l'aplica.",
-  "theWay.task.readerLikes.title": "Aconsegueix m'agrada",
-  "theWay.task.readerLikes.progress": "M'agrada en un sol grup o club de fans: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Compten els m'agrada d'altres membres a les teves publicacions, comentaris i respostes del fòrum en un grup o club de fans. Si ets en més d'un, compta aquell on tens més m'agrada."
+  "theWay.task.readerFixes.description": "Quan vegis una falta en un capítol, suggereix una correcció. Compta quan l'autor l'aplica."
 }

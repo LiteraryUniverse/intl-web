@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "ཀློག་ཟིན་པའི་སྒྲུང",
   "theWay.readerLevel.stats.days": "ཀློག་པའི་ཉིན་གྲངས",
   "theWay.readerLevel.stats.library": "ཁྱེད་ཀྱི་དཔེ་མཛོད་ནང་གི་བརྩམས་ཆོས",
-  "theWay.readerLevel.stats.comments": "བྲིས་ཟིན་པའི་མཆན",
-  "theWay.readerLevel.stats.likes": "ཚོ་ཁག་གམ་དད་ལྡན་ཚོགས་པ་གཅིག་ནང་གི་དགའ་མོས",
+  "theWay.readerLevel.stats.participation": "མཆན་དང་འགྲེམས་ཡིག",
   "theWay.readerLevel.stats.finished": "མཇུག་བར་ཀློག་ཟིན་པའི་སྒྲུང",
   "theWay.readerLevel.stats.finishedMonth": "ཟླ་བ་འདིར་མཇུག་བར་ཀློག་ཟིན་པའི་སྒྲུང",
   "theWay.readerLevel.stats.genres": "འཚོལ་ཞིབ་བྱས་པའི་རིགས་ཁག",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "བརྩམས་ཆོས་ཁྱེད་ཀྱི་དཔེ་མཛོད་དུ་ཉར་བ།",
   "theWay.task.readerLibrary.progress": "ཁྱེད་ཀྱི་དཔེ་མཛོད་ནང་གི་བརྩམས་ཆོས: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "སྒྲུང་དང་། རི་མོ་སྒྲུང་། འཇིག་རྟེན་བཅས་ཁྱེད་ཀྱི་དཔེ་མཛོད་དུ་བསྣན་ན་སླར་ཡང་རྙེད་སླ།",
-  "theWay.task.readerComments.title": "མཆན་འབྲི་བ།",
-  "theWay.task.readerComments.progress": "བྲིས་ཟིན་པའི་མཆན: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "རྩོམ་པ་པོར་ཁོང་གི་ལེའུ་དེར་ཁྱེད་ལ་བསམ་ཚུལ་ག་རེ་ཡོད་པ་ཤོད་རོགས། ཁྱེད་རང་གི་ལེའུའི་འོག་གི་མཆན་རྩི་གི་མ་རེད།",
+  "theWay.task.readerParticipation.title": "མཉམ་ཞུགས་བྱེད་པ།",
+  "theWay.task.readerParticipation.progress": "མཆན་དང་འགྲེམས་ཡིག: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "ཁྱེད་ཀྱིས་བྲིས་པའི་མཆན་དང་། གྲོས་མོལ་ཚོགས་ཀྱི་གླེང་གཞི་དང་ལན། གསར་འཕྲིན་འགྲེམས་ཡིག་བཅས་ཚང་མ་རྩིས་སུ་འཇུག ཁྱེད་རང་གི་ལེའུའི་འོག་གི་མཆན་རྩི་གི་མ་རེད།",
   "theWay.task.readerFinished.title": "སྒྲུང་མཇུག་བར་ཀློག་པ།",
   "theWay.task.readerFinished.progress": "མཇུག་བར་ཀློག་ཟིན་པའི་སྒྲུང: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "སྒྲུང་ཞིག་གི་སྤེལ་ཟིན་པའི་ལེའུ་མཐའ་མའི་མཇུག་བར་ཀློག་ཚར་ན་སྒྲུང་དེ་རྩི་གི་རེད།",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "ཁྱེད་ཀྱིས་སྒྲ་དེབ་ལ་ཉན་པའི་དུས་ཚོད་ཚང་མ་མཉམ་དུ་བསྡོམས་ཀྱི་རེད།",
   "theWay.task.readerFixes.title": "ཡིག་ནོར་བཅོས་སྒྲིག་གི་གྲོས་འཆར་འདོན་པ།",
   "theWay.task.readerFixes.progress": "བེད་སྤྱོད་བྱས་པའི་ཡིག་ནོར་བཅོས་སྒྲིག: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "ལེའུ་ཞིག་ནང་ཡིག་ནོར་མཐོང་ན་བཅོས་སྒྲིག་གི་གྲོས་འཆར་འདོན་རོགས། རྩོམ་པ་པོས་དེ་བེད་སྤྱོད་བྱས་རྗེས་རྩི་གི་རེད།",
-  "theWay.task.readerLikes.title": "དགའ་མོས་ཐོབ་པ།",
-  "theWay.task.readerLikes.progress": "ཚོ་ཁག་གམ་དད་ལྡན་ཚོགས་པ་གཅིག་ནང་གི་དགའ་མོས: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "ཚོ་ཁག་གམ་དད་ལྡན་ཚོགས་པའི་ནང་ཁྱེད་ཀྱི་འགྲེམས་ཡིག་དང་། མཆན། གྲོས་མོལ་ཚོགས་ཀྱི་ལན་བཅས་ལ་ཚོགས་མི་གཞན་གྱིས་བྱིན་པའི་དགའ་མོས་རྩིས་སུ་འཇུག ཁྱེད་ཚོགས་པ་མང་པོའི་ནང་ཡོད་ན། དགའ་མོས་མང་ཤོས་ཡོད་སའི་ཚོགས་པ་དེ་རྩིས་སུ་འཇུག"
+  "theWay.task.readerFixes.description": "ལེའུ་ཞིག་ནང་ཡིག་ནོར་མཐོང་ན་བཅོས་སྒྲིག་གི་གྲོས་འཆར་འདོན་རོགས། རྩོམ་པ་པོས་དེ་བེད་སྤྱོད་བྱས་རྗེས་རྩི་གི་རེད།"
 }

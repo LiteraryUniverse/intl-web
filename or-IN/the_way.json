@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "ପଢ଼ାଯାଇଥିବା କାହାଣୀ",
   "theWay.readerLevel.stats.days": "ପଢ଼ିଥିବା ଦିନ",
   "theWay.readerLevel.stats.library": "ଆପଣଙ୍କ ଲାଇବ୍ରେରୀରେ ଥିବା ରଚନା",
-  "theWay.readerLevel.stats.comments": "ଲେଖାଯାଇଥିବା ମତାମତ",
-  "theWay.readerLevel.stats.likes": "ଗୋଟିଏ ଗୋଷ୍ଠୀ କିମ୍ବା ଫ୍ୟାନ୍ କ୍ଲବରେ ପସନ୍ଦ",
+  "theWay.readerLevel.stats.participation": "ମତାମତ ଓ ପୋଷ୍ଟ",
   "theWay.readerLevel.stats.finished": "ଶେଷ ପର୍ଯ୍ୟନ୍ତ ପଢ଼ାଯାଇଥିବା କାହାଣୀ",
   "theWay.readerLevel.stats.finishedMonth": "ଏହି ମାସରେ ଶେଷ ପର୍ଯ୍ୟନ୍ତ ପଢ଼ାଯାଇଥିବା କାହାଣୀ",
   "theWay.readerLevel.stats.genres": "ଅନ୍ୱେଷଣ କରାଯାଇଥିବା ଧାରା",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "ରଚନାଗୁଡ଼ିକୁ ଆପଣଙ୍କ ଲାଇବ୍ରେରୀରେ ସେଭ୍ କରନ୍ତୁ",
   "theWay.task.readerLibrary.progress": "ଆପଣଙ୍କ ଲାଇବ୍ରେରୀରେ ଥିବା ରଚନା: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "କାହାଣୀ, କମିକ୍ସ ଏବଂ ବିଶ୍ୱଗୁଡ଼ିକୁ ଆପଣଙ୍କ ଲାଇବ୍ରେରୀରେ ଯୋଡ଼ନ୍ତୁ, ଯାହାଫଳରେ ଆପଣ ସେଗୁଡ଼ିକୁ ପୁଣି ଖୋଜିପାରିବେ।",
-  "theWay.task.readerComments.title": "ମତାମତ ଲେଖନ୍ତୁ",
-  "theWay.task.readerComments.progress": "ଲେଖାଯାଇଥିବା ମତାମତ: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "ଲେଖକଙ୍କୁ ଜଣାନ୍ତୁ ଯେ ତାଙ୍କ ଅଧ୍ୟାୟ ଆପଣଙ୍କୁ କେମିତି ଲାଗିଲା। ଆପଣଙ୍କ ନିଜ ଅଧ୍ୟାୟ ତଳେ ଥିବା ମତାମତ ଗଣାଯାଏ ନାହିଁ।",
+  "theWay.task.readerParticipation.title": "ଅଂଶଗ୍ରହଣ କରନ୍ତୁ",
+  "theWay.task.readerParticipation.progress": "ମତାମତ ଓ ପୋଷ୍ଟ: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "ଆପଣ ଲେଖୁଥିବା ମତାମତ, ଫୋରମ୍ ଥ୍ରେଡ୍ ଓ ଉତ୍ତର, ଏବଂ ଫିଡ୍ ପୋଷ୍ଟ ସବୁ ଗଣାଯାଏ। ଆପଣଙ୍କ ନିଜ ଅଧ୍ୟାୟ ତଳେ ଥିବା ମତାମତ ଗଣାଯାଏ ନାହିଁ।",
   "theWay.task.readerFinished.title": "କାହାଣୀ ଶେଷ ପର୍ଯ୍ୟନ୍ତ ପଢ଼ନ୍ତୁ",
   "theWay.task.readerFinished.progress": "ଶେଷ ପର୍ଯ୍ୟନ୍ତ ପଢ଼ାଯାଇଥିବା କାହାଣୀ: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "କାହାଣୀର ଶେଷ ପ୍ରକାଶିତ ଅଧ୍ୟାୟର ଶେଷ ପର୍ଯ୍ୟନ୍ତ ପଢ଼ିଲେ ସେହି କାହାଣୀ ଗଣାଯାଏ।",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "ଆପଣ ଅଡିଓବୁକ୍ ଶୁଣିବାରେ ବିତାଇଥିବା ସମସ୍ତ ସମୟ ଯୋଡ଼ାଯାଏ।",
   "theWay.task.readerFixes.title": "ବନାନ ସଂଶୋଧନର ପ୍ରସ୍ତାବ ଦିଅନ୍ତୁ",
   "theWay.task.readerFixes.progress": "ଲାଗୁ ହୋଇଥିବା ବନାନ ସଂଶୋଧନ: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "ଅଧ୍ୟାୟରେ ବନାନ ଭୁଲ ଦେଖିଲେ ସଂଶୋଧନର ପ୍ରସ୍ତାବ ଦିଅନ୍ତୁ। ଲେଖକ ଏହାକୁ ଲାଗୁ କଲେ ଏହା ଗଣାଯାଏ।",
-  "theWay.task.readerLikes.title": "ପସନ୍ଦ ଅର୍ଜନ କରନ୍ତୁ",
-  "theWay.task.readerLikes.progress": "ଗୋଟିଏ ଗୋଷ୍ଠୀ କିମ୍ବା ଫ୍ୟାନ୍ କ୍ଲବରେ ପସନ୍ଦ: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "ଗୋଟିଏ ଗୋଷ୍ଠୀ କିମ୍ବା ଫ୍ୟାନ୍ କ୍ଲବରେ ଆପଣଙ୍କ ପୋଷ୍ଟ, ମନ୍ତବ୍ୟ ଓ ଫୋରମ୍ ଉତ୍ତରକୁ ଅନ୍ୟ ସଦସ୍ୟମାନେ ଦେଇଥିବା ପସନ୍ଦ ଗଣାଯାଏ। ଆପଣ ଏକାଧିକରେ ଥିଲେ, ଯେଉଁଠି ଆପଣଙ୍କର ସବୁଠାରୁ ଅଧିକ ପସନ୍ଦ ଅଛି, ସେଇଟି ଗଣାଯାଏ।"
+  "theWay.task.readerFixes.description": "ଅଧ୍ୟାୟରେ ବନାନ ଭୁଲ ଦେଖିଲେ ସଂଶୋଧନର ପ୍ରସ୍ତାବ ଦିଅନ୍ତୁ। ଲେଖକ ଏହାକୁ ଲାଗୁ କଲେ ଏହା ଗଣାଯାଏ।"
 }

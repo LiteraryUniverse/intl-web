@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "वाचलेल्या कथा",
   "theWay.readerLevel.stats.days": "वाचनाचे दिवस",
   "theWay.readerLevel.stats.library": "तुमच्या लायब्ररीतील कलाकृती",
-  "theWay.readerLevel.stats.comments": "लिहिलेल्या टिप्पण्या",
-  "theWay.readerLevel.stats.likes": "एका गटात किंवा फॅन क्लबमध्ये मिळालेल्या आवडी",
+  "theWay.readerLevel.stats.participation": "टिप्पण्या आणि पोस्ट",
   "theWay.readerLevel.stats.finished": "पूर्ण केलेल्या कथा",
   "theWay.readerLevel.stats.finishedMonth": "या महिन्यात पूर्ण केलेल्या कथा",
   "theWay.readerLevel.stats.genres": "धुंडाळलेल्या शैली",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "कलाकृती तुमच्या लायब्ररीत सेव्ह करा",
   "theWay.task.readerLibrary.progress": "तुमच्या लायब्ररीतील कलाकृती: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "कथा, कॉमिक्स आणि ब्रह्मांडे तुमच्या लायब्ररीत जोडा, म्हणजे ती तुम्हाला पुन्हा सापडतील.",
-  "theWay.task.readerComments.title": "टिप्पण्या लिहा",
-  "theWay.task.readerComments.progress": "लिहिलेल्या टिप्पण्या: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "लेखकाला त्यांचा अध्याय तुम्हाला कसा वाटला ते सांगा. तुमच्या स्वतःच्या अध्यायांखालील टिप्पण्या मोजल्या जात नाहीत.",
+  "theWay.task.readerParticipation.title": "सहभागी व्हा",
+  "theWay.task.readerParticipation.progress": "टिप्पण्या आणि पोस्ट: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "तुम्ही लिहिलेल्या टिप्पण्या, फोरम थ्रेड आणि उत्तरे, आणि फीड पोस्ट हे सर्व मोजले जाते. तुमच्या स्वतःच्या अध्यायांखालील टिप्पण्या मोजल्या जात नाहीत.",
   "theWay.task.readerFinished.title": "कथा पूर्ण करा",
   "theWay.task.readerFinished.progress": "पूर्ण केलेल्या कथा: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "कथेचा शेवटचा प्रकाशित अध्याय शेवटपर्यंत वाचला की ती कथा मोजली जाते.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "तुम्ही ऑडिओबुक ऐकण्यात घालवलेला सगळा वेळ जमा होत जातो.",
   "theWay.task.readerFixes.title": "टायपो दुरुस्त्या सुचवा",
   "theWay.task.readerFixes.progress": "लागू केलेल्या टायपो दुरुस्त्या: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "अध्यायात टायपो दिसला की दुरुस्ती सुचवा. लेखकाने ती लागू केली की ती मोजली जाते.",
-  "theWay.task.readerLikes.title": "आवडी मिळवा",
-  "theWay.task.readerLikes.progress": "एका गटात किंवा फॅन क्लबमध्ये मिळालेल्या आवडी: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "गटात किंवा फॅन क्लबमध्ये तुमच्या पोस्ट, टिप्पण्या आणि फोरम उत्तरांना इतर सदस्यांकडून मिळालेल्या आवडी मोजल्या जातात. तुम्ही अनेकांमध्ये असाल, तर जिथे तुम्हाला सर्वाधिक आवडी मिळाल्या आहेत तेच मोजले जाते."
+  "theWay.task.readerFixes.description": "अध्यायात टायपो दिसला की दुरुस्ती सुचवा. लेखकाने ती लागू केली की ती मोजली जाते."
 }

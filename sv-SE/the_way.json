@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Lästa berättelser",
   "theWay.readerLevel.stats.days": "Dagar med läsning",
   "theWay.readerLevel.stats.library": "Verk i ditt bibliotek",
-  "theWay.readerLevel.stats.comments": "Skrivna kommentarer",
-  "theWay.readerLevel.stats.likes": "Gillningar i en enda grupp eller fanklubb",
+  "theWay.readerLevel.stats.participation": "Kommentarer och inlägg",
   "theWay.readerLevel.stats.finished": "Färdiglästa berättelser",
   "theWay.readerLevel.stats.finishedMonth": "Färdiglästa berättelser den här månaden",
   "theWay.readerLevel.stats.genres": "Utforskade genrer",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Spara verk i ditt bibliotek",
   "theWay.task.readerLibrary.progress": "Verk i ditt bibliotek: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Lägg till berättelser, serier och universum i ditt bibliotek så att du hittar dem igen.",
-  "theWay.task.readerComments.title": "Skriv kommentarer",
-  "theWay.task.readerComments.progress": "Skrivna kommentarer: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Berätta för en författare vad du tyckte om kapitlet. Kommentarer under dina egna kapitel räknas inte.",
+  "theWay.task.readerParticipation.title": "Delta",
+  "theWay.task.readerParticipation.progress": "Kommentarer och inlägg: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Alla kommentarer, forumtrådar, forumsvar och flödesinlägg du skriver räknas. Kommentarer under dina egna kapitel räknas inte.",
   "theWay.task.readerFinished.title": "Läs klart berättelser",
   "theWay.task.readerFinished.progress": "Färdiglästa berättelser: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "En berättelse räknas när du har läst till slutet av dess senast publicerade kapitel.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "All tid du lyssnar på ljudböcker räknas ihop.",
   "theWay.task.readerFixes.title": "Föreslå rättningar av skrivfel",
   "theWay.task.readerFixes.progress": "Införda rättningar av skrivfel: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "När du ser ett skrivfel i ett kapitel kan du föreslå en rättning. Den räknas när författaren har infört den.",
-  "theWay.task.readerLikes.title": "Få gillningar",
-  "theWay.task.readerLikes.progress": "Gillningar i en enda grupp eller fanklubb: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Gillningar från andra medlemmar på dina inlägg, kommentarer och forumsvar i en grupp eller fanklubb räknas. Är du med i flera räknas den där du har flest gillningar."
+  "theWay.task.readerFixes.description": "När du ser ett skrivfel i ett kapitel kan du föreslå en rättning. Den räknas när författaren har infört den."
 }

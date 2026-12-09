@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Olvasott történetek",
   "theWay.readerLevel.stats.days": "Olvasással töltött napok",
   "theWay.readerLevel.stats.library": "Művek a könyvtáradban",
-  "theWay.readerLevel.stats.comments": "Megírt hozzászólások",
-  "theWay.readerLevel.stats.likes": "Kedvelések egy csoportban vagy rajongói klubban",
+  "theWay.readerLevel.stats.participation": "Hozzászólások és bejegyzések",
   "theWay.readerLevel.stats.finished": "Befejezett történetek",
   "theWay.readerLevel.stats.finishedMonth": "Ebben a hónapban befejezett történetek",
   "theWay.readerLevel.stats.genres": "Felfedezett műfajok",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Ments műveket a könyvtáradba",
   "theWay.task.readerLibrary.progress": "Művek a könyvtáradban: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Adj történeteket, képregényeket és univerzumokat a könyvtáradhoz, hogy később is megtaláld őket.",
-  "theWay.task.readerComments.title": "Írj hozzászólásokat",
-  "theWay.task.readerComments.progress": "Megírt hozzászólások: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Mondd el egy szerzőnek, mit gondoltál a fejezetéről. A saját fejezeteid alatti hozzászólások nem számítanak.",
+  "theWay.task.readerParticipation.title": "Kapcsolódj be",
+  "theWay.task.readerParticipation.progress": "Hozzászólások és bejegyzések: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Minden számít, amit írsz: a hozzászólások, a fórumtémák és -válaszok, valamint a hírfolyam-bejegyzések. A saját fejezeteid alatti hozzászólások nem számítanak.",
   "theWay.task.readerFinished.title": "Fejezz be történeteket",
   "theWay.task.readerFinished.progress": "Befejezett történetek: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Egy történet akkor számít, ha az utolsó közzétett fejezetét is végigolvastad.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "A hangoskönyvek hallgatásával töltött összes időd összeadódik.",
   "theWay.task.readerFixes.title": "Javasolj elírásjavításokat",
   "theWay.task.readerFixes.progress": "Alkalmazott elírásjavítások: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Ha elírást veszel észre egy fejezetben, javasolj javítást. Akkor számít, amikor a szerző alkalmazza.",
-  "theWay.task.readerLikes.title": "Szerezz kedvelést",
-  "theWay.task.readerLikes.progress": "Kedvelések egy csoportban vagy rajongói klubban: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Azok a kedvelések számítanak, amelyeket más tagok adnak a bejegyzéseidre, hozzászólásaidra és fórumválaszaidra egy csoportban vagy rajongói klubban. Ha többnek is tagja vagy, az számít, ahol a legtöbb kedvelésed van."
+  "theWay.task.readerFixes.description": "Ha elírást veszel észre egy fejezetben, javasolj javítást. Akkor számít, amikor a szerző alkalmazza."
 }

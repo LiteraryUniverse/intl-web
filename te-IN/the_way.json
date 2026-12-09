@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "చదివిన కథలు",
   "theWay.readerLevel.stats.days": "చదివిన రోజులు",
   "theWay.readerLevel.stats.library": "మీ లైబ్రరీలోని రచనలు",
-  "theWay.readerLevel.stats.comments": "రాసిన వ్యాఖ్యలు",
-  "theWay.readerLevel.stats.likes": "ఒక సమూహం లేదా ఫ్యాన్ క్లబ్‌లో ఇష్టాలు",
+  "theWay.readerLevel.stats.participation": "వ్యాఖ్యలు మరియు పోస్ట్‌లు",
   "theWay.readerLevel.stats.finished": "పూర్తిగా చదివిన కథలు",
   "theWay.readerLevel.stats.finishedMonth": "ఈ నెలలో పూర్తిగా చదివిన కథలు",
   "theWay.readerLevel.stats.genres": "అన్వేషించిన శైలులు",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "రచనలను మీ లైబ్రరీలో సేవ్ చేయండి",
   "theWay.task.readerLibrary.progress": "మీ లైబ్రరీలోని రచనలు: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "కథలు, కామిక్స్, యూనివర్స్‌లను మీ లైబ్రరీకి జోడించండి, అప్పుడు వాటిని మళ్లీ సులభంగా కనుగొనవచ్చు.",
-  "theWay.task.readerComments.title": "వ్యాఖ్యలు రాయండి",
-  "theWay.task.readerComments.progress": "రాసిన వ్యాఖ్యలు: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "రచయిత అధ్యాయం గురించి మీకు ఏమనిపించిందో వారికి చెప్పండి. మీ సొంత అధ్యాయాల కింద రాసిన వ్యాఖ్యలు లెక్కలోకి రావు.",
+  "theWay.task.readerParticipation.title": "పాల్గొనండి",
+  "theWay.task.readerParticipation.progress": "వ్యాఖ్యలు మరియు పోస్ట్‌లు: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "మీరు రాసే వ్యాఖ్యలు, ఫోరమ్ థ్రెడ్‌లు మరియు సమాధానాలు, ఫీడ్ పోస్ట్‌లు అన్నీ లెక్కలోకి వస్తాయి. మీ సొంత అధ్యాయాల కింద రాసిన వ్యాఖ్యలు లెక్కలోకి రావు.",
   "theWay.task.readerFinished.title": "కథలను పూర్తిగా చదవండి",
   "theWay.task.readerFinished.progress": "పూర్తిగా చదివిన కథలు: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "ఒక కథలో చివరిగా ప్రచురించిన అధ్యాయాన్ని చివరి వరకు చదివిన వెంటనే ఆ కథ లెక్కలోకి వస్తుంది.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "ఆడియోబుక్‌లు వింటూ మీరు గడిపిన సమయమంతా కలుపబడుతుంది.",
   "theWay.task.readerFixes.title": "అచ్చుతప్పుల దిద్దుబాట్లను సూచించండి",
   "theWay.task.readerFixes.progress": "వర్తింపజేసిన అచ్చుతప్పుల దిద్దుబాట్లు: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "అధ్యాయంలో అచ్చుతప్పు కనిపిస్తే, దిద్దుబాటును సూచించండి. రచయిత దాన్ని వర్తింపజేసిన తర్వాత అది లెక్కలోకి వస్తుంది.",
-  "theWay.task.readerLikes.title": "ఇష్టాలను పొందండి",
-  "theWay.task.readerLikes.progress": "ఒక సమూహం లేదా ఫ్యాన్ క్లబ్‌లో ఇష్టాలు: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "ఒక సమూహం లేదా ఫ్యాన్ క్లబ్‌లో మీ పోస్ట్‌లు, వ్యాఖ్యలు మరియు ఫోరమ్ సమాధానాలకు ఇతర సభ్యులు ఇచ్చే ఇష్టాలు లెక్కలోకి వస్తాయి. మీరు అనేక వాటిలో ఉంటే, మీకు అత్యధిక ఇష్టాలు ఉన్నది లెక్కలోకి వస్తుంది."
+  "theWay.task.readerFixes.description": "అధ్యాయంలో అచ్చుతప్పు కనిపిస్తే, దిద్దుబాటును సూచించండి. రచయిత దాన్ని వర్తింపజేసిన తర్వాత అది లెక్కలోకి వస్తుంది."
 }

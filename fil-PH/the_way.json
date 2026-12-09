@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Mga kwentong nabasa",
   "theWay.readerLevel.stats.days": "Mga araw na nagbasa ka",
   "theWay.readerLevel.stats.library": "Mga akda sa iyong aklatan",
-  "theWay.readerLevel.stats.comments": "Mga komentong naisulat",
-  "theWay.readerLevel.stats.likes": "Mga like sa isang grupo o fan club",
+  "theWay.readerLevel.stats.participation": "Mga komento at post",
   "theWay.readerLevel.stats.finished": "Mga kwentong natapos",
   "theWay.readerLevel.stats.finishedMonth": "Mga kwentong natapos ngayong buwan",
   "theWay.readerLevel.stats.genres": "Mga genre na natuklasan",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Mag-save ng mga akda sa iyong aklatan",
   "theWay.task.readerLibrary.progress": "Mga akda sa iyong aklatan: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Magdagdag ng mga kwento, komiks at uniberso sa iyong aklatan para mahanap mo ulit ang mga ito.",
-  "theWay.task.readerComments.title": "Sumulat ng mga komento",
-  "theWay.task.readerComments.progress": "Mga komentong naisulat: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Sabihin sa may-akda kung ano ang naisip mo sa kanyang kabanata. Hindi binibilang ang mga komento sa sarili mong mga kabanata.",
+  "theWay.task.readerParticipation.title": "Makilahok",
+  "theWay.task.readerParticipation.progress": "Mga komento at post: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Binibilang ang lahat ng isinusulat mong komento, thread at sagot sa forum, at post sa feed. Hindi binibilang ang mga komento sa sarili mong mga kabanata.",
   "theWay.task.readerFinished.title": "Tumapos ng mga kwento",
   "theWay.task.readerFinished.progress": "Mga kwentong natapos: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Binibilang ang isang kwento kapag nabasa mo na hanggang dulo ang huling nailathalang kabanata nito.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Pinagsasama-sama ang lahat ng oras na ginugugol mo sa pakikinig sa mga audiobook.",
   "theWay.task.readerFixes.title": "Magmungkahi ng mga pagwawasto ng typo",
   "theWay.task.readerFixes.progress": "Mga pagwawasto ng typo na nailapat: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Kapag may napansin kang typo sa isang kabanata, magmungkahi ng pagwawasto. Binibilang ito kapag inilapat na ito ng may-akda.",
-  "theWay.task.readerLikes.title": "Makakuha ng mga like",
-  "theWay.task.readerLikes.progress": "Mga like sa isang grupo o fan club: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Binibilang ang mga like mula sa ibang miyembro sa iyong mga post, komento, at sagot sa forum sa isang grupo o fan club. Kung kasali ka sa ilan, ang binibilang ay kung saan ka may pinakamaraming like."
+  "theWay.task.readerFixes.description": "Kapag may napansin kang typo sa isang kabanata, magmungkahi ng pagwawasto. Binibilang ito kapag inilapat na ito ng may-akda."
 }

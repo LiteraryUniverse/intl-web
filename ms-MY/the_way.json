@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Cerita dibaca",
   "theWay.readerLevel.stats.days": "Hari membaca",
   "theWay.readerLevel.stats.library": "Karya dalam perpustakaan anda",
-  "theWay.readerLevel.stats.comments": "Komen ditulis",
-  "theWay.readerLevel.stats.likes": "Suka dalam satu kumpulan atau kelab peminat",
+  "theWay.readerLevel.stats.participation": "Komen dan pos",
   "theWay.readerLevel.stats.finished": "Cerita habis dibaca",
   "theWay.readerLevel.stats.finishedMonth": "Cerita habis dibaca bulan ini",
   "theWay.readerLevel.stats.genres": "Genre diterokai",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Simpan karya dalam perpustakaan anda",
   "theWay.task.readerLibrary.progress": "Karya dalam perpustakaan anda: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Tambah cerita, komik dan univers ke perpustakaan anda supaya anda boleh mencarinya semula.",
-  "theWay.task.readerComments.title": "Tulis komen",
-  "theWay.task.readerComments.progress": "Komen ditulis: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Beritahu penulis pendapat anda tentang babnya. Komen di bawah bab anda sendiri tidak dikira.",
+  "theWay.task.readerParticipation.title": "Ambil bahagian",
+  "theWay.task.readerParticipation.progress": "Komen dan pos: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Komen, utas dan balasan forum, serta pos suapan yang anda tulis semuanya dikira. Komen di bawah bab anda sendiri tidak dikira.",
   "theWay.task.readerFinished.title": "Baca cerita hingga tamat",
   "theWay.task.readerFinished.progress": "Cerita habis dibaca: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Sesebuah cerita dikira sebaik sahaja anda membaca hingga akhir bab terakhirnya yang telah diterbitkan.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Semua masa yang anda luangkan untuk mendengar buku audio akan dijumlahkan.",
   "theWay.task.readerFixes.title": "Cadangkan pembetulan salah taip",
   "theWay.task.readerFixes.progress": "Pembetulan salah taip diterapkan: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Apabila anda ternampak salah taip dalam sesuatu bab, cadangkan pembetulan. Ia dikira sebaik sahaja penulis menerapkannya.",
-  "theWay.task.readerLikes.title": "Dapatkan suka",
-  "theWay.task.readerLikes.progress": "Suka dalam satu kumpulan atau kelab peminat: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Suka daripada ahli lain pada pos, komen dan balasan forum anda dalam kumpulan atau kelab peminat dikira. Jika anda menyertai beberapa, yang dikira ialah tempat anda mendapat suka terbanyak."
+  "theWay.task.readerFixes.description": "Apabila anda ternampak salah taip dalam sesuatu bab, cadangkan pembetulan. Ia dikira sebaik sahaja penulis menerapkannya."
 }

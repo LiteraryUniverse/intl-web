@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Leste historier",
   "theWay.readerLevel.stats.days": "Dager med lesing",
   "theWay.readerLevel.stats.library": "Verk i biblioteket ditt",
-  "theWay.readerLevel.stats.comments": "Skrevne kommentarer",
-  "theWay.readerLevel.stats.likes": "Likes i én gruppe eller fanklubb",
+  "theWay.readerLevel.stats.participation": "Kommentarer og innlegg",
   "theWay.readerLevel.stats.finished": "Fullførte historier",
   "theWay.readerLevel.stats.finishedMonth": "Fullførte historier denne måneden",
   "theWay.readerLevel.stats.genres": "Utforskede sjangre",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Lagre verk i biblioteket ditt",
   "theWay.task.readerLibrary.progress": "Verk i biblioteket ditt: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Legg til historier, tegneserier og universer i biblioteket ditt, så du finner dem igjen.",
-  "theWay.task.readerComments.title": "Skriv kommentarer",
-  "theWay.task.readerComments.progress": "Skrevne kommentarer: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Fortell en forfatter hva du syntes om kapittelet. Kommentarer under dine egne kapitler teller ikke.",
+  "theWay.task.readerParticipation.title": "Delta",
+  "theWay.task.readerParticipation.progress": "Kommentarer og innlegg: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Alle kommentarer, forumtråder, forumsvar og feedinnlegg du skriver, teller. Kommentarer under dine egne kapitler teller ikke.",
   "theWay.task.readerFinished.title": "Fullfør historier",
   "theWay.task.readerFinished.progress": "Fullførte historier: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "En historie teller når du har lest til slutten av det siste publiserte kapittelet.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "All tiden du bruker på å lytte til lydbøker, legges sammen.",
   "theWay.task.readerFixes.title": "Foreslå rettelser av skrivefeil",
   "theWay.task.readerFixes.progress": "Rettelser av skrivefeil som er brukt: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Når du ser en skrivefeil i et kapittel, kan du foreslå en rettelse. Den teller når forfatteren har brukt den.",
-  "theWay.task.readerLikes.title": "Få likes",
-  "theWay.task.readerLikes.progress": "Likes i én gruppe eller fanklubb: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Likes fra andre medlemmer på innleggene, kommentarene og forumsvarene dine i en gruppe eller fanklubb teller. Er du med i flere, teller den der du har flest likes."
+  "theWay.task.readerFixes.description": "Når du ser en skrivefeil i et kapittel, kan du foreslå en rettelse. Den teller når forfatteren har brukt den."
 }

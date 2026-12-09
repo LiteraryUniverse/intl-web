@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Skaityta istorijų",
   "theWay.readerLevel.stats.days": "Dienų, kai skaitėte",
   "theWay.readerLevel.stats.library": "Kūrinių jūsų bibliotekoje",
-  "theWay.readerLevel.stats.comments": "Parašyta komentarų",
-  "theWay.readerLevel.stats.likes": "Patiktukų vienoje grupėje ar gerbėjų klube",
+  "theWay.readerLevel.stats.participation": "Komentarų ir įrašų",
   "theWay.readerLevel.stats.finished": "Baigta istorijų",
   "theWay.readerLevel.stats.finishedMonth": "Šį mėnesį baigta istorijų",
   "theWay.readerLevel.stats.genres": "Atrasta žanrų",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Išsaugokite kūrinius savo bibliotekoje",
   "theWay.task.readerLibrary.progress": "Kūrinių jūsų bibliotekoje: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Pridėkite istorijų, komiksų ir visatų į savo biblioteką, kad vėliau lengvai juos rastumėte.",
-  "theWay.task.readerComments.title": "Rašykite komentarus",
-  "theWay.task.readerComments.progress": "Parašyta komentarų: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Pasakykite autoriui, ką manote apie jo skyrių. Komentarai po jūsų pačių skyriais neskaičiuojami.",
+  "theWay.task.readerParticipation.title": "Dalyvaukite",
+  "theWay.task.readerParticipation.progress": "Komentarų ir įrašų: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Skaičiuojama viskas, ką parašote: komentarai, forumo temos ir atsakymai, srauto įrašai. Komentarai po jūsų pačių skyriais neskaičiuojami.",
   "theWay.task.readerFinished.title": "Perskaitykite istorijas iki galo",
   "theWay.task.readerFinished.progress": "Baigta istorijų: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Istorija įskaičiuojama, kai perskaitote iki galo paskutinį paskelbtą jos skyrių.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Visas laikas, kurį klausotės garso knygų, sumuojamas.",
   "theWay.task.readerFixes.title": "Siūlykite rašybos klaidų taisymus",
   "theWay.task.readerFixes.progress": "Pritaikyta rašybos klaidų taisymų: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Pastebėję rašybos klaidą skyriuje, pasiūlykite taisymą. Jis įskaičiuojamas, kai autorius jį pritaiko.",
-  "theWay.task.readerLikes.title": "Gaukite patiktukų",
-  "theWay.task.readerLikes.progress": "Patiktukų vienoje grupėje ar gerbėjų klube: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Skaičiuojami kitų narių patiktukai jūsų įrašams, komentarams ir forumo atsakymams grupėje ar gerbėjų klube. Jei priklausote keliems, skaičiuojamas tas, kuriame turite daugiausia patiktukų."
+  "theWay.task.readerFixes.description": "Pastebėję rašybos klaidą skyriuje, pasiūlykite taisymą. Jis įskaičiuojamas, kai autorius jį pritaiko."
 }

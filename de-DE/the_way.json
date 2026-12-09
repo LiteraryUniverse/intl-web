@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Gelesene Geschichten",
   "theWay.readerLevel.stats.days": "Lesetage",
   "theWay.readerLevel.stats.library": "Werke in Ihrer Bibliothek",
-  "theWay.readerLevel.stats.comments": "Geschriebene Kommentare",
-  "theWay.readerLevel.stats.likes": "Likes in einer Gruppe oder einem Fanclub",
+  "theWay.readerLevel.stats.participation": "Kommentare und Beiträge",
   "theWay.readerLevel.stats.finished": "Zu Ende gelesene Geschichten",
   "theWay.readerLevel.stats.finishedMonth": "Zu Ende gelesene Geschichten in diesem Monat",
   "theWay.readerLevel.stats.genres": "Erkundete Genres",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Werke in Ihrer Bibliothek speichern",
   "theWay.task.readerLibrary.progress": "Werke in Ihrer Bibliothek: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Fügen Sie Geschichten, Comics und Universen zu Ihrer Bibliothek hinzu, damit Sie sie wiederfinden.",
-  "theWay.task.readerComments.title": "Kommentare schreiben",
-  "theWay.task.readerComments.progress": "Geschriebene Kommentare: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Sagen Sie einem Autor, wie Ihnen sein Kapitel gefallen hat. Kommentare unter Ihren eigenen Kapiteln zählen nicht.",
+  "theWay.task.readerParticipation.title": "Mitmachen",
+  "theWay.task.readerParticipation.progress": "Kommentare und Beiträge: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Es zählen alle Kommentare, Forenthemen und -antworten sowie Feed-Beiträge, die Sie schreiben. Kommentare unter Ihren eigenen Kapiteln zählen nicht.",
   "theWay.task.readerFinished.title": "Geschichten zu Ende lesen",
   "theWay.task.readerFinished.progress": "Zu Ende gelesene Geschichten: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Eine Geschichte zählt, sobald Sie ihr letztes veröffentlichtes Kapitel zu Ende gelesen haben.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Die gesamte Zeit, die Sie mit dem Hören von Hörbüchern verbringen, wird zusammengezählt.",
   "theWay.task.readerFixes.title": "Tippfehler-Korrekturen vorschlagen",
   "theWay.task.readerFixes.progress": "Übernommene Tippfehler-Korrekturen: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Wenn Ihnen in einem Kapitel ein Tippfehler auffällt, schlagen Sie eine Korrektur vor. Sie zählt, sobald der Autor sie übernimmt.",
-  "theWay.task.readerLikes.title": "Likes sammeln",
-  "theWay.task.readerLikes.progress": "Likes in einer Gruppe oder einem Fanclub: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Es zählen Likes anderer Mitglieder für Ihre Beiträge, Kommentare und Forenantworten in einer Gruppe oder einem Fanclub. Wenn Sie in mehreren sind, zählt die Gruppe oder der Fanclub mit den meisten Likes."
+  "theWay.task.readerFixes.description": "Wenn Ihnen in einem Kapitel ein Tippfehler auffällt, schlagen Sie eine Korrektur vor. Sie zählt, sobald der Autor sie übernimmt."
 }

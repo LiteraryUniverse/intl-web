@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "पढिएका कथाहरू",
   "theWay.readerLevel.stats.days": "पढेका दिनहरू",
   "theWay.readerLevel.stats.library": "तपाईंको पुस्तकालयमा भएका कृतिहरू",
-  "theWay.readerLevel.stats.comments": "लेखिएका टिप्पणीहरू",
-  "theWay.readerLevel.stats.likes": "एउटा समूह वा फ्यान क्लबमा पाएका मनपराइहरू",
+  "theWay.readerLevel.stats.participation": "टिप्पणी र पोस्टहरू",
   "theWay.readerLevel.stats.finished": "पूरा पढिएका कथाहरू",
   "theWay.readerLevel.stats.finishedMonth": "यो महिना पूरा पढिएका कथाहरू",
   "theWay.readerLevel.stats.genres": "अन्वेषण गरिएका विधाहरू",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "कृतिहरू आफ्नो पुस्तकालयमा सुरक्षित गर्नुहोस्",
   "theWay.task.readerLibrary.progress": "तपाईंको पुस्तकालयमा भएका कृतिहरू: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "कथा, कमिक्स र ब्रह्माण्डहरू आफ्नो पुस्तकालयमा थप्नुहोस् ताकि तपाईंले तिनलाई फेरि भेट्टाउन सक्नुहोस्।",
-  "theWay.task.readerComments.title": "टिप्पणीहरू लेख्नुहोस्",
-  "theWay.task.readerComments.progress": "लेखिएका टिप्पणीहरू: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "लेखकलाई उहाँको अध्याय तपाईंलाई कस्तो लाग्यो भनेर बताउनुहोस्। तपाईंका आफ्नै अध्यायमुनिका टिप्पणीहरू गनिँदैनन्।",
+  "theWay.task.readerParticipation.title": "सहभागी हुनुहोस्",
+  "theWay.task.readerParticipation.progress": "टिप्पणी र पोस्टहरू: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "तपाईंले लेख्नुभएका टिप्पणी, फोरम थ्रेड र जवाफ, र फिड पोस्ट सबै गनिन्छन्। तपाईंका आफ्नै अध्यायमुनिका टिप्पणीहरू गनिँदैनन्।",
   "theWay.task.readerFinished.title": "कथाहरू पूरा पढ्नुहोस्",
   "theWay.task.readerFinished.progress": "पूरा पढिएका कथाहरू: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "कथाको पछिल्लो प्रकाशित अध्यायको अन्त्यसम्म पढेपछि त्यो कथा गनिन्छ।",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "तपाईंले अडियोबुक सुन्न बिताएको सबै समय जोडिन्छ।",
   "theWay.task.readerFixes.title": "टाइपो सुधार सुझाउनुहोस्",
   "theWay.task.readerFixes.progress": "लागू गरिएका टाइपो सुधारहरू: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "अध्यायमा टाइपो भेट्नुभयो भने सुधार सुझाउनुहोस्। लेखकले त्यो लागू गरेपछि गनिन्छ।",
-  "theWay.task.readerLikes.title": "मनपराइहरू पाउनुहोस्",
-  "theWay.task.readerLikes.progress": "एउटा समूह वा फ्यान क्लबमा पाएका मनपराइहरू: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "समूह वा फ्यान क्लबमा तपाईंका पोस्ट, टिप्पणी र फोरम जवाफमा अरू सदस्यले दिएका मनपराइ गनिन्छन्। तपाईं धेरैमा हुनुहुन्छ भने जहाँ तपाईंका सबैभन्दा धेरै मनपराइ छन्, त्यही गनिन्छ।"
+  "theWay.task.readerFixes.description": "अध्यायमा टाइपो भेट्नुभयो भने सुधार सुझाउनुहोस्। लेखकले त्यो लागू गरेपछि गनिन्छ।"
 }

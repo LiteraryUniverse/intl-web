@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "पढ़ी गई कहानियाँ",
   "theWay.readerLevel.stats.days": "पढ़ने वाले दिन",
   "theWay.readerLevel.stats.library": "आपके पुस्तकालय में रचनाएँ",
-  "theWay.readerLevel.stats.comments": "लिखी गई टिप्पणियाँ",
-  "theWay.readerLevel.stats.likes": "एक समूह या फैन क्लब में मिली पसंद",
+  "theWay.readerLevel.stats.participation": "टिप्पणियाँ और पोस्ट",
   "theWay.readerLevel.stats.finished": "पूरी की गई कहानियाँ",
   "theWay.readerLevel.stats.finishedMonth": "इस महीने पूरी की गई कहानियाँ",
   "theWay.readerLevel.stats.genres": "आज़माई गई शैलियाँ",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "रचनाएँ अपने पुस्तकालय में सहेजें",
   "theWay.task.readerLibrary.progress": "आपके पुस्तकालय में रचनाएँ: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "कहानियाँ, कॉमिक्स और ब्रह्मांड अपने पुस्तकालय में जोड़ें ताकि आप उन्हें फिर से ढूँढ सकें।",
-  "theWay.task.readerComments.title": "टिप्पणियाँ लिखें",
-  "theWay.task.readerComments.progress": "लिखी गई टिप्पणियाँ: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "लेखक को बताएँ कि आपको उनका अध्याय कैसा लगा। आपके अपने अध्यायों के नीचे की टिप्पणियाँ नहीं गिनी जातीं।",
+  "theWay.task.readerParticipation.title": "हिस्सा लें",
+  "theWay.task.readerParticipation.progress": "टिप्पणियाँ और पोस्ट: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "आपकी लिखी टिप्पणियाँ, फ़ोरम थ्रेड और उत्तर, और फ़ीड पोस्ट सब गिने जाते हैं। आपके अपने अध्यायों के नीचे की टिप्पणियाँ नहीं गिनी जातीं।",
   "theWay.task.readerFinished.title": "कहानियाँ पूरी करें",
   "theWay.task.readerFinished.progress": "पूरी की गई कहानियाँ: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "कोई कहानी तब गिनी जाती है जब आप उसके आख़िरी प्रकाशित अध्याय के अंत तक पढ़ लेते हैं।",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "ऑडियोबुक सुनने में बिताया गया आपका सारा समय जुड़ता जाता है।",
   "theWay.task.readerFixes.title": "टाइपो सुधार सुझाएँ",
   "theWay.task.readerFixes.progress": "लागू किए गए टाइपो सुधार: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "जब आपको किसी अध्याय में टाइपो दिखे, तो सुधार सुझाएँ। लेखक के उसे लागू करने पर वह गिना जाता है।",
-  "theWay.task.readerLikes.title": "पसंद पाएँ",
-  "theWay.task.readerLikes.progress": "एक समूह या फैन क्लब में मिली पसंद: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "किसी समूह या फैन क्लब में आपकी पोस्ट, टिप्पणियों और फ़ोरम उत्तरों पर दूसरे सदस्यों से मिली पसंद गिनी जाती हैं। अगर आप कई में हैं, तो वही गिना जाता है जहाँ आपको सबसे ज़्यादा पसंद मिली हैं।"
+  "theWay.task.readerFixes.description": "जब आपको किसी अध्याय में टाइपो दिखे, तो सुधार सुझाएँ। लेखक के उसे लागू करने पर वह गिना जाता है।"
 }

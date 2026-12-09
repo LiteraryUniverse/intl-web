@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "القصص المقروءة",
   "theWay.readerLevel.stats.days": "أيام القراءة",
   "theWay.readerLevel.stats.library": "الأعمال في مكتبتك",
-  "theWay.readerLevel.stats.comments": "التعليقات المكتوبة",
-  "theWay.readerLevel.stats.likes": "الإعجابات في مجموعة واحدة أو نادي معجبين واحد",
+  "theWay.readerLevel.stats.participation": "التعليقات والمنشورات",
   "theWay.readerLevel.stats.finished": "القصص التي أنهيتها",
   "theWay.readerLevel.stats.finishedMonth": "القصص التي أنهيتها هذا الشهر",
   "theWay.readerLevel.stats.genres": "الأنواع المستكشفة",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "حفظ الأعمال في مكتبتك",
   "theWay.task.readerLibrary.progress": "الأعمال في مكتبتك: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "أضف القصص والقصص المصورة والأكوان إلى مكتبتك لتجدها لاحقًا.",
-  "theWay.task.readerComments.title": "كتابة التعليقات",
-  "theWay.task.readerComments.progress": "التعليقات المكتوبة: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "أخبر المؤلف برأيك في فصله. لا تُحتسب التعليقات على فصولك أنت.",
+  "theWay.task.readerParticipation.title": "المشاركة",
+  "theWay.task.readerParticipation.progress": "التعليقات والمنشورات: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "تُحتسب كل التعليقات ومواضيع المنتدى والردود فيه ومنشورات الخلاصة التي تكتبها. لا تُحتسب التعليقات على فصولك أنت.",
   "theWay.task.readerFinished.title": "إنهاء القصص",
   "theWay.task.readerFinished.progress": "القصص التي أنهيتها: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "تُحتسب القصة بعد أن تقرأ حتى نهاية آخر فصل منشور منها.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "يُجمع كل الوقت الذي تقضيه في الاستماع إلى الكتب الصوتية.",
   "theWay.task.readerFixes.title": "اقتراح تصحيحات للأخطاء الإملائية",
   "theWay.task.readerFixes.progress": "تصحيحات الأخطاء الإملائية المطبّقة: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "عندما تلاحظ خطأً إملائيًا في فصل، اقترح تصحيحًا. يُحتسب بعد أن يطبّقه المؤلف.",
-  "theWay.task.readerLikes.title": "اكسب إعجابات",
-  "theWay.task.readerLikes.progress": "الإعجابات في مجموعة واحدة أو نادي معجبين واحد: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "تُحتسب إعجابات الأعضاء الآخرين على منشوراتك وتعليقاتك وردودك في المنتدى ضمن مجموعة أو نادي معجبين. إذا كنت عضوًا في أكثر من واحد، يُحتسب الذي لديك فيه أكبر عدد من الإعجابات."
+  "theWay.task.readerFixes.description": "عندما تلاحظ خطأً إملائيًا في فصل، اقترح تصحيحًا. يُحتسب بعد أن يطبّقه المؤلف."
 }

@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Storie lette",
   "theWay.readerLevel.stats.days": "Giorni di lettura",
   "theWay.readerLevel.stats.library": "Opere nella tua libreria",
-  "theWay.readerLevel.stats.comments": "Commenti scritti",
-  "theWay.readerLevel.stats.likes": "Mi piace in un solo gruppo o fan club",
+  "theWay.readerLevel.stats.participation": "Commenti e post",
   "theWay.readerLevel.stats.finished": "Storie finite",
   "theWay.readerLevel.stats.finishedMonth": "Storie finite questo mese",
   "theWay.readerLevel.stats.genres": "Generi esplorati",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Salva opere nella tua libreria",
   "theWay.task.readerLibrary.progress": "Opere nella tua libreria: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Aggiungi storie, fumetti e universi alla tua libreria per ritrovarli facilmente.",
-  "theWay.task.readerComments.title": "Scrivi commenti",
-  "theWay.task.readerComments.progress": "Commenti scritti: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Racconta a un autore cosa hai pensato del suo capitolo. I commenti sotto i tuoi capitoli non contano.",
+  "theWay.task.readerParticipation.title": "Partecipa",
+  "theWay.task.readerParticipation.progress": "Commenti e post: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Conta tutto ciò che scrivi: commenti, thread e risposte nel forum, post nel feed. I commenti sotto i tuoi capitoli non contano.",
   "theWay.task.readerFinished.title": "Leggi storie fino alla fine",
   "theWay.task.readerFinished.progress": "Storie finite: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Una storia conta quando arrivi alla fine del suo ultimo capitolo pubblicato.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Tutto il tempo che passi ad ascoltare audiolibri si somma.",
   "theWay.task.readerFixes.title": "Suggerisci correzioni di refusi",
   "theWay.task.readerFixes.progress": "Correzioni di refusi applicate: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Quando noti un refuso in un capitolo, suggerisci una correzione. Conta quando l'autore la applica.",
-  "theWay.task.readerLikes.title": "Ottieni mi piace",
-  "theWay.task.readerLikes.progress": "Mi piace in un solo gruppo o fan club: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Contano i mi piace degli altri membri ai tuoi post, commenti e risposte nel forum in un gruppo o fan club. Se fai parte di più di uno, conta quello in cui hai più mi piace."
+  "theWay.task.readerFixes.description": "Quando noti un refuso in un capitolo, suggerisci una correzione. Conta quando l'autore la applica."
 }

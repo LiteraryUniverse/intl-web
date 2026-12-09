@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "読んだ物語",
   "theWay.readerLevel.stats.days": "読んだ日数",
   "theWay.readerLevel.stats.library": "ライブラリーの作品数",
-  "theWay.readerLevel.stats.comments": "書いたコメント",
-  "theWay.readerLevel.stats.likes": "1つのグループまたはファンクラブでのいいね",
+  "theWay.readerLevel.stats.participation": "コメントと投稿",
   "theWay.readerLevel.stats.finished": "読み終えた物語",
   "theWay.readerLevel.stats.finishedMonth": "今月読み終えた物語",
   "theWay.readerLevel.stats.genres": "読んだジャンル",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "作品をライブラリーに保存する",
   "theWay.task.readerLibrary.progress": "ライブラリーの作品数：{currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "物語、コミック、宇宙をライブラリーに追加して、あとで見つけやすくしましょう。",
-  "theWay.task.readerComments.title": "コメントを書く",
-  "theWay.task.readerComments.progress": "書いたコメント：{currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "章の感想を作者に伝えましょう。自分の章へのコメントはカウントされません。",
+  "theWay.task.readerParticipation.title": "参加する",
+  "theWay.task.readerParticipation.progress": "コメントと投稿：{currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "あなたが書いたコメント、フォーラムのスレッドと返信、フィードの投稿がすべてカウントされます。自分の章へのコメントはカウントされません。",
   "theWay.task.readerFinished.title": "物語を読み終える",
   "theWay.task.readerFinished.progress": "読み終えた物語：{currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "物語は、公開されている最後の章を最後まで読むとカウントされます。",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "オーディオブックを聴いた時間はすべて合計されます。",
   "theWay.task.readerFixes.title": "誤字の修正を提案する",
   "theWay.task.readerFixes.progress": "適用された誤字修正：{currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "章で誤字を見つけたら、修正を提案しましょう。作者が適用するとカウントされます。",
-  "theWay.task.readerLikes.title": "いいねをもらう",
-  "theWay.task.readerLikes.progress": "1つのグループまたはファンクラブでのいいね：{currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "グループやファンクラブで、あなたの投稿、コメント、フォーラムの返信に他のメンバーが付けたいいねがカウントされます。複数に参加している場合は、いいねが最も多いところがカウントされます。"
+  "theWay.task.readerFixes.description": "章で誤字を見つけたら、修正を提案しましょう。作者が適用するとカウントされます。"
 }

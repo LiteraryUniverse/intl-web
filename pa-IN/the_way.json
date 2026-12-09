@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "ਪੜ੍ਹੀਆਂ ਗਈਆਂ ਕਹਾਣੀਆਂ",
   "theWay.readerLevel.stats.days": "ਪੜ੍ਹਨ ਵਾਲੇ ਦਿਨ",
   "theWay.readerLevel.stats.library": "ਤੁਹਾਡੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਰਚਨਾਵਾਂ",
-  "theWay.readerLevel.stats.comments": "ਲਿਖੀਆਂ ਗਈਆਂ ਟਿੱਪਣੀਆਂ",
-  "theWay.readerLevel.stats.likes": "ਇੱਕ ਗਰੁੱਪ ਜਾਂ ਫੈਨ ਕਲੱਬ ਵਿੱਚ ਪਸੰਦਾਂ",
+  "theWay.readerLevel.stats.participation": "ਟਿੱਪਣੀਆਂ ਅਤੇ ਪੋਸਟਾਂ",
   "theWay.readerLevel.stats.finished": "ਪੂਰੀਆਂ ਪੜ੍ਹੀਆਂ ਗਈਆਂ ਕਹਾਣੀਆਂ",
   "theWay.readerLevel.stats.finishedMonth": "ਇਸ ਮਹੀਨੇ ਪੂਰੀਆਂ ਪੜ੍ਹੀਆਂ ਗਈਆਂ ਕਹਾਣੀਆਂ",
   "theWay.readerLevel.stats.genres": "ਖੋਜੀਆਂ ਗਈਆਂ ਸ਼ੈਲੀਆਂ",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "ਰਚਨਾਵਾਂ ਆਪਣੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਸੰਭਾਲੋ",
   "theWay.task.readerLibrary.progress": "ਤੁਹਾਡੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਰਚਨਾਵਾਂ: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "ਕਹਾਣੀਆਂ, ਕਾਮਿਕਸ ਅਤੇ ਬ੍ਰਹਿਮੰਡ ਆਪਣੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ ਤਾਂ ਜੋ ਤੁਸੀਂ ਉਨ੍ਹਾਂ ਨੂੰ ਦੁਬਾਰਾ ਲੱਭ ਸਕੋ।",
-  "theWay.task.readerComments.title": "ਟਿੱਪਣੀਆਂ ਲਿਖੋ",
-  "theWay.task.readerComments.progress": "ਲਿਖੀਆਂ ਗਈਆਂ ਟਿੱਪਣੀਆਂ: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "ਲੇਖਕ ਨੂੰ ਦੱਸੋ ਕਿ ਤੁਹਾਨੂੰ ਉਨ੍ਹਾਂ ਦਾ ਅਧਿਆਇ ਕਿਹੋ ਜਿਹਾ ਲੱਗਿਆ। ਤੁਹਾਡੇ ਆਪਣੇ ਅਧਿਆਇਆਂ ਹੇਠ ਲਿਖੀਆਂ ਟਿੱਪਣੀਆਂ ਨਹੀਂ ਗਿਣੀਆਂ ਜਾਂਦੀਆਂ।",
+  "theWay.task.readerParticipation.title": "ਹਿੱਸਾ ਲਓ",
+  "theWay.task.readerParticipation.progress": "ਟਿੱਪਣੀਆਂ ਅਤੇ ਪੋਸਟਾਂ: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "ਤੁਹਾਡੀਆਂ ਲਿਖੀਆਂ ਟਿੱਪਣੀਆਂ, ਫੋਰਮ ਥ੍ਰੈੱਡ ਤੇ ਜਵਾਬ, ਅਤੇ ਫੀਡ ਪੋਸਟਾਂ ਸਭ ਗਿਣੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਤੁਹਾਡੇ ਆਪਣੇ ਅਧਿਆਇਆਂ ਹੇਠ ਲਿਖੀਆਂ ਟਿੱਪਣੀਆਂ ਨਹੀਂ ਗਿਣੀਆਂ ਜਾਂਦੀਆਂ।",
   "theWay.task.readerFinished.title": "ਕਹਾਣੀਆਂ ਪੂਰੀਆਂ ਪੜ੍ਹੋ",
   "theWay.task.readerFinished.progress": "ਪੂਰੀਆਂ ਪੜ੍ਹੀਆਂ ਗਈਆਂ ਕਹਾਣੀਆਂ: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "ਕੋਈ ਕਹਾਣੀ ਉਦੋਂ ਗਿਣੀ ਜਾਂਦੀ ਹੈ ਜਦੋਂ ਤੁਸੀਂ ਉਸ ਦੇ ਆਖਰੀ ਪ੍ਰਕਾਸ਼ਿਤ ਅਧਿਆਇ ਦੇ ਅੰਤ ਤੱਕ ਪੜ੍ਹ ਲੈਂਦੇ ਹੋ।",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "ਆਡੀਓਬੁੱਕਾਂ ਸੁਣਨ ਵਿੱਚ ਬਿਤਾਇਆ ਤੁਹਾਡਾ ਸਾਰਾ ਸਮਾਂ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ।",
   "theWay.task.readerFixes.title": "ਗਲਤੀ-ਸੁਧਾਰ ਸੁਝਾਓ",
   "theWay.task.readerFixes.progress": "ਲਾਗੂ ਕੀਤੇ ਗਏ ਗਲਤੀ-ਸੁਧਾਰ: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "ਜਦੋਂ ਤੁਹਾਨੂੰ ਕਿਸੇ ਅਧਿਆਇ ਵਿੱਚ ਕੋਈ ਗਲਤੀ ਦਿਸੇ, ਤਾਂ ਸੁਧਾਰ ਸੁਝਾਓ। ਲੇਖਕ ਵੱਲੋਂ ਲਾਗੂ ਕੀਤੇ ਜਾਣ 'ਤੇ ਉਹ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।",
-  "theWay.task.readerLikes.title": "ਪਸੰਦਾਂ ਹਾਸਲ ਕਰੋ",
-  "theWay.task.readerLikes.progress": "ਇੱਕ ਗਰੁੱਪ ਜਾਂ ਫੈਨ ਕਲੱਬ ਵਿੱਚ ਪਸੰਦਾਂ: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "ਕਿਸੇ ਗਰੁੱਪ ਜਾਂ ਫੈਨ ਕਲੱਬ ਵਿੱਚ ਤੁਹਾਡੀਆਂ ਪੋਸਟਾਂ, ਟਿੱਪਣੀਆਂ ਅਤੇ ਫੋਰਮ ਜਵਾਬਾਂ ਨੂੰ ਹੋਰ ਮੈਂਬਰਾਂ ਵੱਲੋਂ ਮਿਲੀਆਂ ਪਸੰਦਾਂ ਗਿਣੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਜੇ ਤੁਸੀਂ ਕਈਆਂ ਵਿੱਚ ਹੋ, ਤਾਂ ਉਹ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ ਜਿੱਥੇ ਤੁਹਾਡੀਆਂ ਸਭ ਤੋਂ ਵੱਧ ਪਸੰਦਾਂ ਹਨ।"
+  "theWay.task.readerFixes.description": "ਜਦੋਂ ਤੁਹਾਨੂੰ ਕਿਸੇ ਅਧਿਆਇ ਵਿੱਚ ਕੋਈ ਗਲਤੀ ਦਿਸੇ, ਤਾਂ ਸੁਧਾਰ ਸੁਝਾਓ। ਲੇਖਕ ਵੱਲੋਂ ਲਾਗੂ ਕੀਤੇ ਜਾਣ 'ਤੇ ਉਹ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।"
 }

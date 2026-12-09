@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "წაკითხული ისტორიები",
   "theWay.readerLevel.stats.days": "კითხვის დღეები",
   "theWay.readerLevel.stats.library": "ნაწარმოებები თქვენს ბიბლიოთეკაში",
-  "theWay.readerLevel.stats.comments": "დაწერილი კომენტარები",
-  "theWay.readerLevel.stats.likes": "მოწონებები ერთ ჯგუფში ან ფანკლუბში",
+  "theWay.readerLevel.stats.participation": "კომენტარები და პოსტები",
   "theWay.readerLevel.stats.finished": "დასრულებული ისტორიები",
   "theWay.readerLevel.stats.finishedMonth": "ამ თვეში დასრულებული ისტორიები",
   "theWay.readerLevel.stats.genres": "აღმოჩენილი ჟანრები",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "შეინახეთ ნაწარმოებები ბიბლიოთეკაში",
   "theWay.task.readerLibrary.progress": "ნაწარმოებები თქვენს ბიბლიოთეკაში: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "დაამატეთ ისტორიები, კომიქსები და უნივერსუმები ბიბლიოთეკაში, რომ შემდეგ ადვილად იპოვოთ.",
-  "theWay.task.readerComments.title": "დაწერეთ კომენტარები",
-  "theWay.task.readerComments.progress": "დაწერილი კომენტარები: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "უთხარით ავტორს, რას ფიქრობთ მის თავზე. თქვენ მიერ დაწერილი თავების ქვეშ დატოვებული კომენტარები არ ითვლება.",
+  "theWay.task.readerParticipation.title": "ჩაერთეთ",
+  "theWay.task.readerParticipation.progress": "კომენტარები და პოსტები: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "ითვლება ყველაფერი, რასაც წერთ: კომენტარები, ფორუმის თემები და პასუხები, ლენტის პოსტები. თქვენ მიერ დაწერილი თავების ქვეშ დატოვებული კომენტარები არ ითვლება.",
   "theWay.task.readerFinished.title": "დაასრულეთ ისტორიები",
   "theWay.task.readerFinished.progress": "დასრულებული ისტორიები: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "ისტორია ითვლება, როგორც კი მის ბოლო გამოქვეყნებულ თავს ბოლომდე წაიკითხავთ.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "აუდიოწიგნების მოსმენაზე დახარჯული მთელი დრო ჯამდება.",
   "theWay.task.readerFixes.title": "შესთავაზეთ შესწორებები",
   "theWay.task.readerFixes.progress": "გამოყენებული შესწორებები: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "თუ თავში ბეჭდურ შეცდომას შეამჩნევთ, შესთავაზეთ შესწორება. ის ითვლება, როგორც კი ავტორი მას გამოიყენებს.",
-  "theWay.task.readerLikes.title": "მიიღეთ მოწონებები",
-  "theWay.task.readerLikes.progress": "მოწონებები ერთ ჯგუფში ან ფანკლუბში: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "ითვლება სხვა წევრების მოწონებები თქვენს პოსტებზე, კომენტარებსა და ფორუმის პასუხებზე ჯგუფში ან ფანკლუბში. თუ რამდენიმეში ხართ, ითვლება ის, სადაც ყველაზე მეტი მოწონება გაქვთ."
+  "theWay.task.readerFixes.description": "თუ თავში ბეჭდურ შეცდომას შეამჩნევთ, შესთავაზეთ შესწორება. ის ითვლება, როგორც კი ავტორი მას გამოიყენებს."
 }

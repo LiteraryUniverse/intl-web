@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "se tcidu lisri",
   "theWay.readerLevel.stats.days": "tcidu djedi",
   "theWay.readerLevel.stats.library": "se finti ne'i le do ckusro",
-  "theWay.readerLevel.stats.comments": "se ciska pinka",
-  "theWay.readerLevel.stats.likes": "nu nelci bu'u pa girzu ja fanza girzu",
+  "theWay.readerLevel.stats.participation": "pinka ja vreji",
   "theWay.readerLevel.stats.finished": "mulno se tcidu lisri",
   "theWay.readerLevel.stats.finishedMonth": "mulno se tcidu lisri ca le cabna masti",
   "theWay.readerLevel.stats.genres": "se facki larlei",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "jmina lo se finti le do ckusro",
   "theWay.task.readerLibrary.progress": "se finti ne'i le do ckusro: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "ko jmina lo lisri .e lo pixra lisri .e lo munje le do ckusro tezu'e lo nu do za'ure'u zvafa'i",
-  "theWay.task.readerComments.title": "ciska lo pinka",
-  "theWay.task.readerComments.progress": "se ciska pinka: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "ko cusku fi lo finti fe lo do se jinvi be fi lo pagbu .i lo pinka be lo pagbu poi do finti cu na se kancu",
+  "theWay.task.readerParticipation.title": "ko kansa",
+  "theWay.task.readerParticipation.progress": "pinka ja vreji: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "lo pinka .e lo casnu porsi .e lo spuda pe lo casnu stuzi .e lo vreji pe lo notci flecu vu'o poi do ciska cu se kancu .i lo pinka be lo pagbu poi do finti cu na se kancu",
   "theWay.task.readerFinished.title": "mulno tcidu lo lisri",
   "theWay.task.readerFinished.progress": "mulno se tcidu lisri: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "lo lisri cu se kancu ba lo nu do mulno tcidu lo romoi gubni pagbu be ly",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "ro temci poi do tirna lo sance cukta ca ke'a cu se sumji",
   "theWay.task.readerFixes.title": "stidi lo drani be lo srera",
   "theWay.task.readerFixes.progress": "se pilno drani be lo srera: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "ko stidi lo drani ca lo nu do zgana lo srera ne'i lo pagbu .i lo drani cu se kancu ba lo nu lo finti cu pilno dy",
-  "theWay.task.readerLikes.title": "ko cpacu lo nu nelci",
-  "theWay.task.readerLikes.progress": "nu nelci bu'u pa girzu ja fanza girzu: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "lo nu lo drata cmima cu nelci lo do vreji .e lo do pinka .e lo do spuda pe lo casnu stuzi bu'u lo girzu ja fanza girzu cu se kancu .i ganai do cmima so'i girzu gi lo girzu poi do cpacu lo traji so'imei nu nelci bu'u ke'a cu se kancu"
+  "theWay.task.readerFixes.description": "ko stidi lo drani ca lo nu do zgana lo srera ne'i lo pagbu .i lo drani cu se kancu ba lo nu lo finti cu pilno dy"
 }

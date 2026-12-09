@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "סיפורים שנקראו",
   "theWay.readerLevel.stats.days": "ימי קריאה",
   "theWay.readerLevel.stats.library": "יצירות בספרייה שלכם",
-  "theWay.readerLevel.stats.comments": "תגובות שנכתבו",
-  "theWay.readerLevel.stats.likes": "לייקים בקבוצה אחת או במועדון מעריצים אחד",
+  "theWay.readerLevel.stats.participation": "תגובות ופוסטים",
   "theWay.readerLevel.stats.finished": "סיפורים שסיימתם",
   "theWay.readerLevel.stats.finishedMonth": "סיפורים שסיימתם החודש",
   "theWay.readerLevel.stats.genres": "ז'אנרים שגיליתם",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "שמרו יצירות בספרייה שלכם",
   "theWay.task.readerLibrary.progress": "יצירות בספרייה שלכם: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "הוסיפו סיפורים, קומיקס ויקומים לספרייה כדי שתוכלו למצוא אותם שוב.",
-  "theWay.task.readerComments.title": "כתבו תגובות",
-  "theWay.task.readerComments.progress": "תגובות שנכתבו: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "ספרו למחבר מה חשבתם על הפרק שלו. תגובות מתחת לפרקים שכתבתם בעצמכם אינן נספרות.",
+  "theWay.task.readerParticipation.title": "קחו חלק",
+  "theWay.task.readerParticipation.progress": "תגובות ופוסטים: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "כל מה שאתם כותבים נספר: תגובות, נושאים ותשובות בפורום ופוסטים בפיד. תגובות מתחת לפרקים שכתבתם בעצמכם אינן נספרות.",
   "theWay.task.readerFinished.title": "סיימו סיפורים",
   "theWay.task.readerFinished.progress": "סיפורים שסיימתם: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "סיפור נספר ברגע שקראתם עד סוף הפרק האחרון שפורסם בו.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "כל הזמן שאתם מאזינים לספרי אודיו מצטבר.",
   "theWay.task.readerFixes.title": "הציעו תיקוני שגיאות",
   "theWay.task.readerFixes.progress": "תיקוני שגיאות שהוחלו: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "כשאתם מבחינים בשגיאת הקלדה בפרק, הציעו תיקון. הוא נספר ברגע שהמחבר מחיל אותו.",
-  "theWay.task.readerLikes.title": "קבלו לייקים",
-  "theWay.task.readerLikes.progress": "לייקים בקבוצה אחת או במועדון מעריצים אחד: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "נספרים לייקים שחברים אחרים נותנים לפוסטים, לתגובות ולתשובות שלכם בפורום בקבוצה או במועדון מעריצים. אם אתם חברים בכמה, נספר המקום שבו יש לכם הכי הרבה לייקים."
+  "theWay.task.readerFixes.description": "כשאתם מבחינים בשגיאת הקלדה בפרק, הציעו תיקון. הוא נספר ברגע שהמחבר מחיל אותו."
 }

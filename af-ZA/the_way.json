@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Stories gelees",
   "theWay.readerLevel.stats.days": "Dae waarop jy gelees het",
   "theWay.readerLevel.stats.library": "Werke in jou biblioteek",
-  "theWay.readerLevel.stats.comments": "Kommentaar geskryf",
-  "theWay.readerLevel.stats.likes": "Likes in een groep of aanhangerklub",
+  "theWay.readerLevel.stats.participation": "Kommentaar en plasings",
   "theWay.readerLevel.stats.finished": "Stories klaar gelees",
   "theWay.readerLevel.stats.finishedMonth": "Stories klaar gelees hierdie maand",
   "theWay.readerLevel.stats.genres": "Genres verken",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Stoor werke in jou biblioteek",
   "theWay.task.readerLibrary.progress": "Werke in jou biblioteek: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Voeg stories, strokiesprente en heelalle by jou biblioteek sodat jy hulle weer kan vind.",
-  "theWay.task.readerComments.title": "Skryf kommentaar",
-  "theWay.task.readerComments.progress": "Kommentaar geskryf: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Vertel 'n outeur wat jy van hul hoofstuk gedink het. Kommentaar onder jou eie hoofstukke tel nie.",
+  "theWay.task.readerParticipation.title": "Neem deel",
+  "theWay.task.readerParticipation.progress": "Kommentaar en plasings: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Alle kommentaar, forumdrade en -antwoorde en voerplasings wat jy skryf, tel. Kommentaar onder jou eie hoofstukke tel nie.",
   "theWay.task.readerFinished.title": "Lees stories klaar",
   "theWay.task.readerFinished.progress": "Stories klaar gelees: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "'n Storie tel sodra jy tot aan die einde van sy laaste gepubliseerde hoofstuk gelees het.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Al die tyd wat jy na klankboeke luister, word bymekaargetel.",
   "theWay.task.readerFixes.title": "Stel tikfoutregstellings voor",
   "theWay.task.readerFixes.progress": "Tikfoutregstellings toegepas: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Wanneer jy 'n tikfout in 'n hoofstuk opmerk, stel 'n regstelling voor. Dit tel sodra die outeur dit toepas.",
-  "theWay.task.readerLikes.title": "Verdien likes",
-  "theWay.task.readerLikes.progress": "Likes in een groep of aanhangerklub: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Likes van ander lede op jou plasings, kommentaar en forumantwoorde in 'n groep of aanhangerklub tel. As jy in meer as een is, tel die een waar jy die meeste likes het."
+  "theWay.task.readerFixes.description": "Wanneer jy 'n tikfout in 'n hoofstuk opmerk, stel 'n regstelling voor. Dit tel sodra die outeur dit toepas."
 }

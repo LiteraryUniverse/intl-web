@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Okunan hikayeler",
   "theWay.readerLevel.stats.days": "Okuma yapılan günler",
   "theWay.readerLevel.stats.library": "Kütüphanenizdeki eserler",
-  "theWay.readerLevel.stats.comments": "Yazılan yorumlar",
-  "theWay.readerLevel.stats.likes": "Tek bir grup veya hayran kulübündeki beğeniler",
+  "theWay.readerLevel.stats.participation": "Yorumlar ve gönderiler",
   "theWay.readerLevel.stats.finished": "Bitirilen hikayeler",
   "theWay.readerLevel.stats.finishedMonth": "Bu ay bitirilen hikayeler",
   "theWay.readerLevel.stats.genres": "Keşfedilen türler",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Kütüphanenize eser kaydedin",
   "theWay.task.readerLibrary.progress": "Kütüphanenizdeki eserler: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Hikayeleri, çizgi romanları ve evrenleri kütüphanenize ekleyin, böylece onları yeniden bulabilirsiniz.",
-  "theWay.task.readerComments.title": "Yorum yazın",
-  "theWay.task.readerComments.progress": "Yazılan yorumlar: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Bir yazara bölümü hakkında ne düşündüğünüzü söyleyin. Kendi bölümlerinizin altındaki yorumlar sayılmaz.",
+  "theWay.task.readerParticipation.title": "Katılın",
+  "theWay.task.readerParticipation.progress": "Yorumlar ve gönderiler: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Yazdığınız yorumlar, forum konuları ve yanıtları ile akış gönderilerinin hepsi sayılır. Kendi bölümlerinizin altındaki yorumlar sayılmaz.",
   "theWay.task.readerFinished.title": "Hikayeleri bitirin",
   "theWay.task.readerFinished.progress": "Bitirilen hikayeler: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Bir hikaye, yayımlanan son bölümünü sonuna kadar okuduğunuzda sayılır.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Sesli kitap dinleyerek geçirdiğiniz tüm süre toplanır.",
   "theWay.task.readerFixes.title": "Yazım hatası düzeltmeleri önerin",
   "theWay.task.readerFixes.progress": "Uygulanan yazım hatası düzeltmeleri: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Bir bölümde yazım hatası fark ettiğinizde düzeltme önerin. Yazar düzeltmeyi uyguladığında sayılır.",
-  "theWay.task.readerLikes.title": "Beğeni kazanın",
-  "theWay.task.readerLikes.progress": "Tek bir grup veya hayran kulübündeki beğeniler: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Bir grup veya hayran kulübündeki gönderilerinize, yorumlarınıza ve forum yanıtlarınıza diğer üyelerden gelen beğeniler sayılır. Birden fazlasına üyeyseniz en çok beğeni aldığınız yer sayılır."
+  "theWay.task.readerFixes.description": "Bir bölümde yazım hatası fark ettiğinizde düzeltme önerin. Yazar düzeltmeyi uyguladığında sayılır."
 }

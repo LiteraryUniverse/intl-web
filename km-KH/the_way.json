@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "រឿងដែលបានអាន",
   "theWay.readerLevel.stats.days": "ថ្ងៃដែលបានអាន",
   "theWay.readerLevel.stats.library": "ស្នាដៃក្នុងបណ្ណាល័យរបស់អ្នក",
-  "theWay.readerLevel.stats.comments": "មតិដែលបានសរសេរ",
-  "theWay.readerLevel.stats.likes": "ការចូលចិត្តក្នុងក្រុម ឬក្លឹបអ្នកគាំទ្រមួយ",
+  "theWay.readerLevel.stats.participation": "មតិ និងការបង្ហោះ",
   "theWay.readerLevel.stats.finished": "រឿងដែលបានអានចប់",
   "theWay.readerLevel.stats.finishedMonth": "រឿងដែលបានអានចប់ក្នុងខែនេះ",
   "theWay.readerLevel.stats.genres": "ប្រភេទរឿងដែលបានស្វែងយល់",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "រក្សាទុកស្នាដៃទៅបណ្ណាល័យរបស់អ្នក",
   "theWay.task.readerLibrary.progress": "ស្នាដៃក្នុងបណ្ណាល័យរបស់អ្នក៖ {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "បន្ថែមរឿង សៀវភៅតុក្កតា និងពិភពលោកទៅបណ្ណាល័យរបស់អ្នក ដើម្បីអាចរកវាឃើញម្តងទៀត។",
-  "theWay.task.readerComments.title": "សរសេរមតិ",
-  "theWay.task.readerComments.progress": "មតិដែលបានសរសេរ៖ {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "ប្រាប់អ្នកនិពន្ធថាអ្នកគិតយ៉ាងណាចំពោះជំពូករបស់ពួកគេ។ មតិនៅក្រោមជំពូករបស់អ្នកផ្ទាល់មិនត្រូវបានរាប់ទេ។",
+  "theWay.task.readerParticipation.title": "ចូលរួម",
+  "theWay.task.readerParticipation.progress": "មតិ និងការបង្ហោះ៖ {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "មតិ ប្រធានបទនិងការឆ្លើយតបលើវេទិកា និងការបង្ហោះលើហ្វីដដែលអ្នកសរសេរ សុទ្ធតែត្រូវបានរាប់។ មតិនៅក្រោមជំពូករបស់អ្នកផ្ទាល់មិនត្រូវបានរាប់ទេ។",
   "theWay.task.readerFinished.title": "អានរឿងឱ្យចប់",
   "theWay.task.readerFinished.progress": "រឿងដែលបានអានចប់៖ {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "រឿងមួយត្រូវបានរាប់ នៅពេលអ្នកអានដល់ចុងបញ្ចប់នៃជំពូកចុងក្រោយដែលបានបោះពុម្ពផ្សាយរបស់វា។",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "ពេលវេលាទាំងអស់ដែលអ្នកចំណាយស្ដាប់សៀវភៅសំឡេងត្រូវបានបូកបញ្ចូលគ្នា។",
   "theWay.task.readerFixes.title": "ស្នើការកែកំហុសអក្ខរាវិរុទ្ធ",
   "theWay.task.readerFixes.progress": "ការកែកំហុសអក្ខរាវិរុទ្ធដែលបានអនុវត្ត៖ {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "នៅពេលអ្នកឃើញកំហុសអក្ខរាវិរុទ្ធក្នុងជំពូកណាមួយ សូមស្នើការកែតម្រូវ។ វាត្រូវបានរាប់ នៅពេលអ្នកនិពន្ធអនុវត្តវា។",
-  "theWay.task.readerLikes.title": "ទទួលបានការចូលចិត្ត",
-  "theWay.task.readerLikes.progress": "ការចូលចិត្តក្នុងក្រុម ឬក្លឹបអ្នកគាំទ្រមួយ៖ {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "ការចូលចិត្តពីសមាជិកផ្សេងទៀតលើការបង្ហោះ មតិ និងការឆ្លើយតបលើវេទិការបស់អ្នក ក្នុងក្រុម ឬក្លឹបអ្នកគាំទ្រ ត្រូវបានរាប់។ ប្រសិនបើអ្នកនៅក្នុងក្រុម ឬក្លឹបច្រើន គេរាប់មួយដែលអ្នកមានការចូលចិត្តច្រើនជាងគេ។"
+  "theWay.task.readerFixes.description": "នៅពេលអ្នកឃើញកំហុសអក្ខរាវិរុទ្ធក្នុងជំពូកណាមួយ សូមស្នើការកែតម្រូវ។ វាត្រូវបានរាប់ នៅពេលអ្នកនិពន្ធអនុវត្តវា។"
 }

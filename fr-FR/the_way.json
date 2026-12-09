@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Histoires lues",
   "theWay.readerLevel.stats.days": "Jours de lecture",
   "theWay.readerLevel.stats.library": "Œuvres dans votre bibliothèque",
-  "theWay.readerLevel.stats.comments": "Commentaires écrits",
-  "theWay.readerLevel.stats.likes": "« J'aime » dans un seul groupe ou fan club",
+  "theWay.readerLevel.stats.participation": "Commentaires et publications",
   "theWay.readerLevel.stats.finished": "Histoires terminées",
   "theWay.readerLevel.stats.finishedMonth": "Histoires terminées ce mois-ci",
   "theWay.readerLevel.stats.genres": "Genres explorés",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Enregistrer des œuvres dans votre bibliothèque",
   "theWay.task.readerLibrary.progress": "Œuvres dans votre bibliothèque : {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Ajoutez des histoires, des bandes dessinées et des univers à votre bibliothèque pour les retrouver facilement.",
-  "theWay.task.readerComments.title": "Écrire des commentaires",
-  "theWay.task.readerComments.progress": "Commentaires écrits : {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Dites à un auteur ce que vous avez pensé de son chapitre. Les commentaires sous vos propres chapitres ne comptent pas.",
+  "theWay.task.readerParticipation.title": "Participer",
+  "theWay.task.readerParticipation.progress": "Commentaires et publications : {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Les commentaires, les fils de discussion et réponses du forum et les publications du fil que vous écrivez comptent tous. Les commentaires sous vos propres chapitres ne comptent pas.",
   "theWay.task.readerFinished.title": "Terminer des histoires",
   "theWay.task.readerFinished.progress": "Histoires terminées : {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Une histoire compte dès que vous avez lu jusqu'au bout son dernier chapitre publié.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Tout le temps que vous passez à écouter des livres audio s'additionne.",
   "theWay.task.readerFixes.title": "Suggérer des corrections de coquilles",
   "theWay.task.readerFixes.progress": "Corrections de coquilles appliquées : {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Quand vous repérez une coquille dans un chapitre, suggérez une correction. Elle compte dès que l'auteur l'applique.",
-  "theWay.task.readerLikes.title": "Recevez des « J'aime »",
-  "theWay.task.readerLikes.progress": "« J'aime » dans un seul groupe ou fan club : {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Les « J'aime » d'autres membres sur vos publications, commentaires et réponses du forum dans un groupe ou un fan club comptent. Si vous faites partie de plusieurs, c'est celui où vous avez le plus de « J'aime » qui compte."
+  "theWay.task.readerFixes.description": "Quand vous repérez une coquille dans un chapitre, suggérez une correction. Elle compte dès que l'auteur l'applique."
 }

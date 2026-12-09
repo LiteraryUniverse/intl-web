@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "ಓದಿದ ಕಥೆಗಳು",
   "theWay.readerLevel.stats.days": "ಓದಿದ ದಿನಗಳು",
   "theWay.readerLevel.stats.library": "ನಿಮ್ಮ ಗ್ರಂಥಾಲಯದಲ್ಲಿರುವ ಕೃತಿಗಳು",
-  "theWay.readerLevel.stats.comments": "ಬರೆದ ಟಿಪ್ಪಣಿಗಳು",
-  "theWay.readerLevel.stats.likes": "ಒಂದು ಗುಂಪು ಅಥವಾ ಅಭಿಮಾನಿ ಕ್ಲಬ್‌ನಲ್ಲಿ ಇಷ್ಟಗಳು",
+  "theWay.readerLevel.stats.participation": "ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಪೋಸ್ಟ್‌ಗಳು",
   "theWay.readerLevel.stats.finished": "ಪೂರ್ಣಗೊಳಿಸಿದ ಕಥೆಗಳು",
   "theWay.readerLevel.stats.finishedMonth": "ಈ ತಿಂಗಳು ಪೂರ್ಣಗೊಳಿಸಿದ ಕಥೆಗಳು",
   "theWay.readerLevel.stats.genres": "ಅನ್ವೇಷಿಸಿದ ಪ್ರಕಾರಗಳು",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "ಕೃತಿಗಳನ್ನು ನಿಮ್ಮ ಗ್ರಂಥಾಲಯಕ್ಕೆ ಉಳಿಸಿ",
   "theWay.task.readerLibrary.progress": "ನಿಮ್ಮ ಗ್ರಂಥಾಲಯದಲ್ಲಿರುವ ಕೃತಿಗಳು: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "ಕಥೆಗಳು, ಕಾಮಿಕ್ಸ್ ಮತ್ತು ಬ್ರಹ್ಮಾಂಡಗಳನ್ನು ನಿಮ್ಮ ಗ್ರಂಥಾಲಯಕ್ಕೆ ಸೇರಿಸಿ, ಆಗ ಅವುಗಳನ್ನು ಮತ್ತೆ ಸುಲಭವಾಗಿ ಹುಡುಕಬಹುದು.",
-  "theWay.task.readerComments.title": "ಟಿಪ್ಪಣಿಗಳನ್ನು ಬರೆಯಿರಿ",
-  "theWay.task.readerComments.progress": "ಬರೆದ ಟಿಪ್ಪಣಿಗಳು: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "ಲೇಖಕರ ಅಧ್ಯಾಯದ ಬಗ್ಗೆ ನಿಮಗೆ ಏನನಿಸಿತು ಎಂದು ಅವರಿಗೆ ತಿಳಿಸಿ. ನಿಮ್ಮ ಸ್ವಂತ ಅಧ್ಯಾಯಗಳ ಕೆಳಗಿನ ಟಿಪ್ಪಣಿಗಳನ್ನು ಎಣಿಸಲಾಗುವುದಿಲ್ಲ.",
+  "theWay.task.readerParticipation.title": "ಭಾಗವಹಿಸಿ",
+  "theWay.task.readerParticipation.progress": "ಟಿಪ್ಪಣಿಗಳು ಮತ್ತು ಪೋಸ್ಟ್‌ಗಳು: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "ನೀವು ಬರೆಯುವ ಟಿಪ್ಪಣಿಗಳು, ವೇದಿಕೆ ಥ್ರೆಡ್‌ಗಳು ಮತ್ತು ಪ್ರತ್ಯುತ್ತರಗಳು, ಹಾಗೂ ಫೀಡ್ ಪೋಸ್ಟ್‌ಗಳು ಎಲ್ಲವನ್ನೂ ಎಣಿಸಲಾಗುತ್ತದೆ. ನಿಮ್ಮ ಸ್ವಂತ ಅಧ್ಯಾಯಗಳ ಕೆಳಗಿನ ಟಿಪ್ಪಣಿಗಳನ್ನು ಎಣಿಸಲಾಗುವುದಿಲ್ಲ.",
   "theWay.task.readerFinished.title": "ಕಥೆಗಳನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ",
   "theWay.task.readerFinished.progress": "ಪೂರ್ಣಗೊಳಿಸಿದ ಕಥೆಗಳು: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "ಕಥೆಯ ಕೊನೆಯ ಪ್ರಕಟಿತ ಅಧ್ಯಾಯವನ್ನು ಕೊನೆಯವರೆಗೆ ಓದಿದ ಕೂಡಲೇ ಆ ಕಥೆಯನ್ನು ಎಣಿಸಲಾಗುತ್ತದೆ.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "ನೀವು ಆಡಿಯೊ ಪುಸ್ತಕಗಳನ್ನು ಕೇಳಲು ಕಳೆಯುವ ಎಲ್ಲ ಸಮಯವೂ ಸೇರುತ್ತಾ ಹೋಗುತ್ತದೆ.",
   "theWay.task.readerFixes.title": "ಮುದ್ರಣದೋಷ ತಿದ್ದುಪಡಿಗಳನ್ನು ಸೂಚಿಸಿ",
   "theWay.task.readerFixes.progress": "ಅನ್ವಯಿಸಿದ ಮುದ್ರಣದೋಷ ತಿದ್ದುಪಡಿಗಳು: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "ಅಧ್ಯಾಯದಲ್ಲಿ ಮುದ್ರಣದೋಷ ಕಂಡರೆ ತಿದ್ದುಪಡಿಯನ್ನು ಸೂಚಿಸಿ. ಲೇಖಕರು ಅದನ್ನು ಅನ್ವಯಿಸಿದ ಕೂಡಲೇ ಅದನ್ನು ಎಣಿಸಲಾಗುತ್ತದೆ.",
-  "theWay.task.readerLikes.title": "ಇಷ್ಟಗಳನ್ನು ಗಳಿಸಿ",
-  "theWay.task.readerLikes.progress": "ಒಂದು ಗುಂಪು ಅಥವಾ ಅಭಿಮಾನಿ ಕ್ಲಬ್‌ನಲ್ಲಿ ಇಷ್ಟಗಳು: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "ಗುಂಪು ಅಥವಾ ಅಭಿಮಾನಿ ಕ್ಲಬ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಪೋಸ್ಟ್‌ಗಳು, ಕಾಮೆಂಟ್‌ಗಳು ಮತ್ತು ವೇದಿಕೆ ಪ್ರತ್ಯುತ್ತರಗಳಿಗೆ ಇತರ ಸದಸ್ಯರು ನೀಡುವ ಇಷ್ಟಗಳನ್ನು ಎಣಿಸಲಾಗುತ್ತದೆ. ನೀವು ಹಲವು ಕಡೆ ಇದ್ದರೆ, ನಿಮಗೆ ಅತಿ ಹೆಚ್ಚು ಇಷ್ಟಗಳು ಇರುವ ಒಂದನ್ನು ಎಣಿಸಲಾಗುತ್ತದೆ."
+  "theWay.task.readerFixes.description": "ಅಧ್ಯಾಯದಲ್ಲಿ ಮುದ್ರಣದೋಷ ಕಂಡರೆ ತಿದ್ದುಪಡಿಯನ್ನು ಸೂಚಿಸಿ. ಲೇಖಕರು ಅದನ್ನು ಅನ್ವಯಿಸಿದ ಕೂಡಲೇ ಅದನ್ನು ಎಣಿಸಲಾಗುತ್ತದೆ."
 }

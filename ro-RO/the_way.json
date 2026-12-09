@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Povești citite",
   "theWay.readerLevel.stats.days": "Zile cu lectură",
   "theWay.readerLevel.stats.library": "Lucrări în biblioteca ta",
-  "theWay.readerLevel.stats.comments": "Comentarii scrise",
-  "theWay.readerLevel.stats.likes": "Aprecieri într-un singur grup sau fan club",
+  "theWay.readerLevel.stats.participation": "Comentarii și postări",
   "theWay.readerLevel.stats.finished": "Povești terminate",
   "theWay.readerLevel.stats.finishedMonth": "Povești terminate luna aceasta",
   "theWay.readerLevel.stats.genres": "Genuri explorate",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Salvează lucrări în biblioteca ta",
   "theWay.task.readerLibrary.progress": "Lucrări în biblioteca ta: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Adaugă povești, benzi desenate și universuri în biblioteca ta, ca să le poți găsi din nou.",
-  "theWay.task.readerComments.title": "Scrie comentarii",
-  "theWay.task.readerComments.progress": "Comentarii scrise: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Spune-i unui autor ce părere ai despre capitolul lui. Comentariile de la propriile tale capitole nu contează.",
+  "theWay.task.readerParticipation.title": "Participă",
+  "theWay.task.readerParticipation.progress": "Comentarii și postări: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Contează toate comentariile, subiectele și răspunsurile de pe forum și postările din flux pe care le scrii. Comentariile de la propriile tale capitole nu contează.",
   "theWay.task.readerFinished.title": "Termină povești",
   "theWay.task.readerFinished.progress": "Povești terminate: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "O poveste contează după ce ai citit până la sfârșitul ultimului ei capitol publicat.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Tot timpul în care asculți cărți audio se adună.",
   "theWay.task.readerFixes.title": "Sugerează corecturi pentru greșeli",
   "theWay.task.readerFixes.progress": "Corecturi de greșeli aplicate: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Când observi o greșeală într-un capitol, sugerează o corectură. Contează după ce autorul o aplică.",
-  "theWay.task.readerLikes.title": "Primește aprecieri",
-  "theWay.task.readerLikes.progress": "Aprecieri într-un singur grup sau fan club: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Contează aprecierile primite de la alți membri la postările, comentariile și răspunsurile tale de pe forum dintr-un grup sau fan club. Dacă ești în mai multe, contează cel în care ai cele mai multe aprecieri."
+  "theWay.task.readerFixes.description": "Când observi o greșeală într-un capitol, sugerează o corectură. Contează după ce autorul o aplică."
 }

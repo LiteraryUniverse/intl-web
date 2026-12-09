@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "படித்த கதைகள்",
   "theWay.readerLevel.stats.days": "படித்த நாட்கள்",
   "theWay.readerLevel.stats.library": "உங்கள் நூலகத்தில் உள்ள படைப்புகள்",
-  "theWay.readerLevel.stats.comments": "எழுதிய கருத்துக்கள்",
-  "theWay.readerLevel.stats.likes": "ஒரு குழு அல்லது ரசிகர் மன்றத்தில் விருப்பங்கள்",
+  "theWay.readerLevel.stats.participation": "கருத்துக்கள் மற்றும் பதிவுகள்",
   "theWay.readerLevel.stats.finished": "முழுமையாகப் படித்த கதைகள்",
   "theWay.readerLevel.stats.finishedMonth": "இந்த மாதம் முழுமையாகப் படித்த கதைகள்",
   "theWay.readerLevel.stats.genres": "ஆராய்ந்த வகைகள்",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "படைப்புகளை உங்கள் நூலகத்தில் சேமியுங்கள்",
   "theWay.task.readerLibrary.progress": "உங்கள் நூலகத்தில் உள்ள படைப்புகள்: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "கதைகள், காமிக்ஸ், உலகங்கள் ஆகியவற்றை உங்கள் நூலகத்தில் சேர்த்தால் அவற்றை மீண்டும் எளிதாகக் கண்டறியலாம்.",
-  "theWay.task.readerComments.title": "கருத்துக்களை எழுதுங்கள்",
-  "theWay.task.readerComments.progress": "எழுதிய கருத்துக்கள்: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "ஆசிரியரின் அத்தியாயத்தைப் பற்றி நீங்கள் என்ன நினைத்தீர்கள் என்பதை அவரிடம் சொல்லுங்கள். உங்கள் சொந்த அத்தியாயங்களின் கீழ் எழுதும் கருத்துக்கள் கணக்கிடப்படாது.",
+  "theWay.task.readerParticipation.title": "பங்கு கொள்ளுங்கள்",
+  "theWay.task.readerParticipation.progress": "கருத்துக்கள் மற்றும் பதிவுகள்: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "நீங்கள் எழுதும் கருத்துக்கள், மன்ற இழைகள் மற்றும் பதில்கள், ஊட்டப் பதிவுகள் அனைத்தும் கணக்கிடப்படும். உங்கள் சொந்த அத்தியாயங்களின் கீழ் எழுதும் கருத்துக்கள் கணக்கிடப்படாது.",
   "theWay.task.readerFinished.title": "கதைகளை முழுமையாகப் படியுங்கள்",
   "theWay.task.readerFinished.progress": "முழுமையாகப் படித்த கதைகள்: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "ஒரு கதையின் கடைசியாக வெளியிடப்பட்ட அத்தியாயத்தின் இறுதி வரை படித்ததும் அந்தக் கதை கணக்கிடப்படும்.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "ஆடியோபுக்குகளைக் கேட்க நீங்கள் செலவிடும் நேரம் முழுவதும் கூட்டப்படும்.",
   "theWay.task.readerFixes.title": "எழுத்துப் பிழைத் திருத்தங்களைப் பரிந்துரையுங்கள்",
   "theWay.task.readerFixes.progress": "பயன்படுத்தப்பட்ட எழுத்துப் பிழைத் திருத்தங்கள்: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "ஓர் அத்தியாயத்தில் எழுத்துப் பிழையைக் கண்டால், திருத்தத்தைப் பரிந்துரையுங்கள். ஆசிரியர் அதைப் பயன்படுத்தியதும் அது கணக்கிடப்படும்.",
-  "theWay.task.readerLikes.title": "விருப்பங்களைப் பெறுங்கள்",
-  "theWay.task.readerLikes.progress": "ஒரு குழு அல்லது ரசிகர் மன்றத்தில் விருப்பங்கள்: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "ஒரு குழு அல்லது ரசிகர் மன்றத்தில் உங்கள் பதிவுகள், கருத்துகள் மற்றும் மன்றப் பதில்களுக்குப் பிற உறுப்பினர்கள் அளிக்கும் விருப்பங்கள் கணக்கிடப்படும். நீங்கள் பலவற்றில் இருந்தால், உங்களுக்கு அதிக விருப்பங்கள் உள்ள ஒன்று மட்டும் கணக்கிடப்படும்."
+  "theWay.task.readerFixes.description": "ஓர் அத்தியாயத்தில் எழுத்துப் பிழையைக் கண்டால், திருத்தத்தைப் பரிந்துரையுங்கள். ஆசிரியர் அதைப் பயன்படுத்தியதும் அது கணக்கிடப்படும்."
 }

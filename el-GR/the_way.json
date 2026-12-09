@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Ιστορίες που διαβάσατε",
   "theWay.readerLevel.stats.days": "Ημέρες με ανάγνωση",
   "theWay.readerLevel.stats.library": "Έργα στη βιβλιοθήκη σας",
-  "theWay.readerLevel.stats.comments": "Σχόλια που γράψατε",
-  "theWay.readerLevel.stats.likes": "«Μου αρέσει» σε μία ομάδα ή fan club",
+  "theWay.readerLevel.stats.participation": "Σχόλια και αναρτήσεις",
   "theWay.readerLevel.stats.finished": "Ιστορίες που ολοκληρώσατε",
   "theWay.readerLevel.stats.finishedMonth": "Ιστορίες που ολοκληρώσατε αυτόν τον μήνα",
   "theWay.readerLevel.stats.genres": "Είδη που εξερευνήσατε",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Αποθηκεύστε έργα στη βιβλιοθήκη σας",
   "theWay.task.readerLibrary.progress": "Έργα στη βιβλιοθήκη σας: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Προσθέστε ιστορίες, κόμικς και σύμπαντα στη βιβλιοθήκη σας για να τα βρίσκετε ξανά.",
-  "theWay.task.readerComments.title": "Γράψτε σχόλια",
-  "theWay.task.readerComments.progress": "Σχόλια που γράψατε: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Πείτε σε έναν συγγραφέα τη γνώμη σας για το κεφάλαιό του. Τα σχόλια στα δικά σας κεφάλαια δεν μετράνε.",
+  "theWay.task.readerParticipation.title": "Λάβετε μέρος",
+  "theWay.task.readerParticipation.progress": "Σχόλια και αναρτήσεις: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Μετράνε όλα όσα γράφετε: σχόλια, νήματα και απαντήσεις στο φόρουμ και αναρτήσεις στη ροή. Τα σχόλια στα δικά σας κεφάλαια δεν μετράνε.",
   "theWay.task.readerFinished.title": "Ολοκληρώστε ιστορίες",
   "theWay.task.readerFinished.progress": "Ιστορίες που ολοκληρώσατε: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Μια ιστορία μετράει μόλις διαβάσετε έως το τέλος το τελευταίο δημοσιευμένο κεφάλαιό της.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Όλος ο χρόνος που περνάτε ακούγοντας ηχητικά βιβλία αθροίζεται.",
   "theWay.task.readerFixes.title": "Προτείνετε διορθώσεις τυπογραφικών",
   "theWay.task.readerFixes.progress": "Διορθώσεις τυπογραφικών που εφαρμόστηκαν: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Όταν εντοπίσετε ένα τυπογραφικό λάθος σε ένα κεφάλαιο, προτείνετε μια διόρθωση. Μετράει μόλις ο συγγραφέας την εφαρμόσει.",
-  "theWay.task.readerLikes.title": "Αποκτήστε «Μου αρέσει»",
-  "theWay.task.readerLikes.progress": "«Μου αρέσει» σε μία ομάδα ή fan club: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Μετράνε τα «Μου αρέσει» από άλλα μέλη στις αναρτήσεις, τα σχόλια και τις απαντήσεις σας στο φόρουμ μέσα σε μια ομάδα ή ένα fan club. Αν συμμετέχετε σε περισσότερα από ένα, μετράει εκείνο όπου έχετε τα περισσότερα «Μου αρέσει»."
+  "theWay.task.readerFixes.description": "Όταν εντοπίσετε ένα τυπογραφικό λάθος σε ένα κεφάλαιο, προτείνετε μια διόρθωση. Μετράει μόλις ο συγγραφέας την εφαρμόσει."
 }

@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Czytane opowieści",
   "theWay.readerLevel.stats.days": "Dni z czytaniem",
   "theWay.readerLevel.stats.library": "Utwory w Twojej biblioteczce",
-  "theWay.readerLevel.stats.comments": "Napisane komentarze",
-  "theWay.readerLevel.stats.likes": "Polubienia w jednej grupie lub fanklubie",
+  "theWay.readerLevel.stats.participation": "Komentarze i posty",
   "theWay.readerLevel.stats.finished": "Ukończone opowieści",
   "theWay.readerLevel.stats.finishedMonth": "Opowieści ukończone w tym miesiącu",
   "theWay.readerLevel.stats.genres": "Poznane gatunki",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Zapisuj utwory w biblioteczce",
   "theWay.task.readerLibrary.progress": "Utwory w Twojej biblioteczce: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Dodawaj opowieści, komiksy i uniwersa do biblioteczki, aby łatwo do nich wrócić.",
-  "theWay.task.readerComments.title": "Pisz komentarze",
-  "theWay.task.readerComments.progress": "Napisane komentarze: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Powiedz autorowi, co myślisz o jego rozdziale. Komentarze pod własnymi rozdziałami się nie liczą.",
+  "theWay.task.readerParticipation.title": "Udzielaj się",
+  "theWay.task.readerParticipation.progress": "Komentarze i posty: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Liczą się wszystkie Twoje komentarze, wątki i odpowiedzi na forum oraz posty w strumieniu. Komentarze pod własnymi rozdziałami się nie liczą.",
   "theWay.task.readerFinished.title": "Czytaj opowieści do końca",
   "theWay.task.readerFinished.progress": "Ukończone opowieści: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Opowieść liczy się, gdy doczytasz do końca jej ostatni opublikowany rozdział.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Cały czas spędzony na słuchaniu audiobooków się sumuje.",
   "theWay.task.readerFixes.title": "Proponuj poprawki literówek",
   "theWay.task.readerFixes.progress": "Zastosowane poprawki literówek: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Gdy zauważysz literówkę w rozdziale, zaproponuj poprawkę. Liczy się, gdy autor ją zastosuje.",
-  "theWay.task.readerLikes.title": "Zdobywaj polubienia",
-  "theWay.task.readerLikes.progress": "Polubienia w jednej grupie lub fanklubie: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Liczą się polubienia od innych członków pod Twoimi postami, komentarzami i odpowiedziami na forum w grupie lub fanklubie. Jeśli należysz do kilku, liczą się polubienia stamtąd, gdzie masz ich najwięcej."
+  "theWay.task.readerFixes.description": "Gdy zauważysz literówkę w rozdziale, zaproponuj poprawkę. Liczy się, gdy autor ją zastosuje."
 }

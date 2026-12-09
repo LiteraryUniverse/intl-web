@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Gelezen verhalen",
   "theWay.readerLevel.stats.days": "Leesdagen",
   "theWay.readerLevel.stats.library": "Werken in je bibliotheek",
-  "theWay.readerLevel.stats.comments": "Geschreven reacties",
-  "theWay.readerLevel.stats.likes": "Likes in één groep of fanclub",
+  "theWay.readerLevel.stats.participation": "Reacties en posts",
   "theWay.readerLevel.stats.finished": "Uitgelezen verhalen",
   "theWay.readerLevel.stats.finishedMonth": "Uitgelezen verhalen deze maand",
   "theWay.readerLevel.stats.genres": "Verkende genres",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Sla werken op in je bibliotheek",
   "theWay.task.readerLibrary.progress": "Werken in je bibliotheek: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Voeg verhalen, strips en universums toe aan je bibliotheek, zodat je ze makkelijk terugvindt.",
-  "theWay.task.readerComments.title": "Schrijf reacties",
-  "theWay.task.readerComments.progress": "Geschreven reacties: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Laat een auteur weten wat je van het hoofdstuk vond. Reacties onder je eigen hoofdstukken tellen niet mee.",
+  "theWay.task.readerParticipation.title": "Doe mee",
+  "theWay.task.readerParticipation.progress": "Reacties en posts: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Alle reacties, forumthreads, forumantwoorden en feedposts die je schrijft, tellen mee. Reacties onder je eigen hoofdstukken tellen niet mee.",
   "theWay.task.readerFinished.title": "Lees verhalen uit",
   "theWay.task.readerFinished.progress": "Uitgelezen verhalen: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Een verhaal telt zodra je het laatst gepubliceerde hoofdstuk tot het einde hebt gelezen.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Alle tijd die je naar luisterboeken luistert, wordt bij elkaar opgeteld.",
   "theWay.task.readerFixes.title": "Stel verbeteringen van typfouten voor",
   "theWay.task.readerFixes.progress": "Toegepaste verbeteringen van typfouten: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Als je een typfout in een hoofdstuk ziet, stel dan een verbetering voor. Die telt zodra de auteur de verbetering toepast.",
-  "theWay.task.readerLikes.title": "Verdien likes",
-  "theWay.task.readerLikes.progress": "Likes in één groep of fanclub: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Likes van andere leden op je posts, reacties en forumantwoorden in een groep of fanclub tellen mee. Zit je in meerdere, dan telt die waar je de meeste likes hebt."
+  "theWay.task.readerFixes.description": "Als je een typfout in een hoofdstuk ziet, stel dan een verbetering voor. Die telt zodra de auteur de verbetering toepast."
 }

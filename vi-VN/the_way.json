@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Số câu chuyện đã đọc",
   "theWay.readerLevel.stats.days": "Số ngày có đọc",
   "theWay.readerLevel.stats.library": "Số tác phẩm trong thư viện của bạn",
-  "theWay.readerLevel.stats.comments": "Số bình luận đã viết",
-  "theWay.readerLevel.stats.likes": "Số lượt thích trong một nhóm hoặc câu lạc bộ người hâm mộ",
+  "theWay.readerLevel.stats.participation": "Số bình luận và bài đăng",
   "theWay.readerLevel.stats.finished": "Số câu chuyện đã đọc xong",
   "theWay.readerLevel.stats.finishedMonth": "Số câu chuyện đã đọc xong trong tháng này",
   "theWay.readerLevel.stats.genres": "Số thể loại đã khám phá",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Lưu tác phẩm vào thư viện của bạn",
   "theWay.task.readerLibrary.progress": "Số tác phẩm trong thư viện của bạn: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Thêm các câu chuyện, truyện tranh và vũ trụ vào thư viện để dễ dàng tìm lại.",
-  "theWay.task.readerComments.title": "Viết bình luận",
-  "theWay.task.readerComments.progress": "Số bình luận đã viết: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Hãy cho tác giả biết bạn nghĩ gì về chương của họ. Bình luận dưới các chương của chính bạn không được tính.",
+  "theWay.task.readerParticipation.title": "Tham gia",
+  "theWay.task.readerParticipation.progress": "Số bình luận và bài đăng: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Bình luận, chủ đề và phản hồi trên diễn đàn, cùng bài đăng trên bảng tin mà bạn viết đều được tính. Bình luận dưới các chương của chính bạn không được tính.",
   "theWay.task.readerFinished.title": "Đọc xong các câu chuyện",
   "theWay.task.readerFinished.progress": "Số câu chuyện đã đọc xong: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Một câu chuyện được tính khi bạn đọc đến hết chương cuối cùng đã xuất bản của nó.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Toàn bộ thời gian bạn nghe sách nói đều được cộng dồn.",
   "theWay.task.readerFixes.title": "Đề xuất sửa lỗi chính tả",
   "theWay.task.readerFixes.progress": "Số đề xuất sửa lỗi chính tả đã được áp dụng: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Khi thấy lỗi chính tả trong một chương, hãy đề xuất sửa. Đề xuất được tính khi tác giả áp dụng.",
-  "theWay.task.readerLikes.title": "Nhận lượt thích",
-  "theWay.task.readerLikes.progress": "Số lượt thích trong một nhóm hoặc câu lạc bộ người hâm mộ: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Lượt thích từ các thành viên khác cho bài đăng, bình luận và phản hồi trên diễn đàn của bạn trong một nhóm hoặc câu lạc bộ người hâm mộ sẽ được tính. Nếu bạn tham gia nhiều nơi, nơi bạn có nhiều lượt thích nhất sẽ được tính."
+  "theWay.task.readerFixes.description": "Khi thấy lỗi chính tả trong một chương, hãy đề xuất sửa. Đề xuất được tính khi tác giả áp dụng."
 }

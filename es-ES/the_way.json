@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Historias leídas",
   "theWay.readerLevel.stats.days": "Días con lectura",
   "theWay.readerLevel.stats.library": "Obras en tu biblioteca",
-  "theWay.readerLevel.stats.comments": "Comentarios escritos",
-  "theWay.readerLevel.stats.likes": "Me gusta en un solo grupo o club de fans",
+  "theWay.readerLevel.stats.participation": "Comentarios y publicaciones",
   "theWay.readerLevel.stats.finished": "Historias terminadas",
   "theWay.readerLevel.stats.finishedMonth": "Historias terminadas este mes",
   "theWay.readerLevel.stats.genres": "Géneros explorados",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Guarda obras en tu biblioteca",
   "theWay.task.readerLibrary.progress": "Obras en tu biblioteca: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Añade historias, cómics y universos a tu biblioteca para volver a encontrarlos.",
-  "theWay.task.readerComments.title": "Escribe comentarios",
-  "theWay.task.readerComments.progress": "Comentarios escritos: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Cuéntale a un autor qué te ha parecido su capítulo. Los comentarios en tus propios capítulos no cuentan.",
+  "theWay.task.readerParticipation.title": "Participa",
+  "theWay.task.readerParticipation.progress": "Comentarios y publicaciones: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Cuentan todos los comentarios, hilos y respuestas del foro y publicaciones del feed que escribes. Los comentarios en tus propios capítulos no cuentan.",
   "theWay.task.readerFinished.title": "Termina historias",
   "theWay.task.readerFinished.progress": "Historias terminadas: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Una historia cuenta cuando has leído hasta el final de su último capítulo publicado.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Todo el tiempo que pasas escuchando audiolibros se suma.",
   "theWay.task.readerFixes.title": "Sugiere correcciones de erratas",
   "theWay.task.readerFixes.progress": "Correcciones de erratas aplicadas: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Cuando veas una errata en un capítulo, sugiere una corrección. Cuenta cuando el autor la aplica.",
-  "theWay.task.readerLikes.title": "Consigue me gusta",
-  "theWay.task.readerLikes.progress": "Me gusta en un solo grupo o club de fans: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Cuentan los me gusta de otros miembros en tus publicaciones, comentarios y respuestas del foro en un grupo o club de fans. Si estás en varios, cuenta aquel en el que tienes más me gusta."
+  "theWay.task.readerFixes.description": "Cuando veas una errata en un capítulo, sugiere una corrección. Cuenta cuando el autor la aplica."
 }

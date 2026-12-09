@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "વાંચેલી વાર્તાઓ",
   "theWay.readerLevel.stats.days": "વાંચનના દિવસો",
   "theWay.readerLevel.stats.library": "તમારી લાઇબ્રેરીમાં કૃતિઓ",
-  "theWay.readerLevel.stats.comments": "લખેલી ટિપ્પણીઓ",
-  "theWay.readerLevel.stats.likes": "એક જૂથ કે ફેન ક્લબમાં મળેલા લાઇક",
+  "theWay.readerLevel.stats.participation": "ટિપ્પણીઓ અને પોસ્ટ",
   "theWay.readerLevel.stats.finished": "પૂરી કરેલી વાર્તાઓ",
   "theWay.readerLevel.stats.finishedMonth": "આ મહિને પૂરી કરેલી વાર્તાઓ",
   "theWay.readerLevel.stats.genres": "અજમાવેલી શૈલીઓ",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "કૃતિઓ તમારી લાઇબ્રેરીમાં સાચવો",
   "theWay.task.readerLibrary.progress": "તમારી લાઇબ્રેરીમાં કૃતિઓ: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "વાર્તાઓ, કોમિક્સ અને બ્રહ્માંડો તમારી લાઇબ્રેરીમાં ઉમેરો જેથી તમે તેમને ફરીથી શોધી શકો.",
-  "theWay.task.readerComments.title": "ટિપ્પણીઓ લખો",
-  "theWay.task.readerComments.progress": "લખેલી ટિપ્પણીઓ: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "લેખકને જણાવો કે તેમનો અધ્યાય તમને કેવો લાગ્યો. તમારા પોતાના અધ્યાયો નીચેની ટિપ્પણીઓ ગણાતી નથી.",
+  "theWay.task.readerParticipation.title": "ભાગ લો",
+  "theWay.task.readerParticipation.progress": "ટિપ્પણીઓ અને પોસ્ટ: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "તમે લખેલી ટિપ્પણીઓ, ફોરમ થ્રેડ અને જવાબો, અને ફીડ પોસ્ટ એ બધું ગણાય છે. તમારા પોતાના અધ્યાયો નીચેની ટિપ્પણીઓ ગણાતી નથી.",
   "theWay.task.readerFinished.title": "વાર્તાઓ પૂરી કરો",
   "theWay.task.readerFinished.progress": "પૂરી કરેલી વાર્તાઓ: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "તમે વાર્તાના છેલ્લા પ્રકાશિત અધ્યાયના અંત સુધી વાંચો એટલે તે વાર્તા ગણાય છે.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "તમે ઑડિયોબુક સાંભળવામાં વિતાવેલો બધો સમય ઉમેરાતો જાય છે.",
   "theWay.task.readerFixes.title": "જોડણી સુધારા સૂચવો",
   "theWay.task.readerFixes.progress": "લાગુ કરાયેલા જોડણી સુધારા: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "અધ્યાયમાં જોડણીની ભૂલ દેખાય ત્યારે સુધારો સૂચવો. લેખક તેને લાગુ કરે એટલે તે ગણાય છે.",
-  "theWay.task.readerLikes.title": "લાઇક મેળવો",
-  "theWay.task.readerLikes.progress": "એક જૂથ કે ફેન ક્લબમાં મળેલા લાઇક: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "જૂથ કે ફેન ક્લબમાં તમારી પોસ્ટ, ટિપ્પણીઓ અને ફોરમ જવાબો પર બીજા સભ્યોએ આપેલા લાઇક ગણાય છે. તમે એકથી વધુમાં હો, તો જ્યાં તમારા સૌથી વધુ લાઇક છે તે ગણાય છે."
+  "theWay.task.readerFixes.description": "અધ્યાયમાં જોડણીની ભૂલ દેખાય ત્યારે સુધારો સૂચવો. લેખક તેને લાગુ કરે એટલે તે ગણાય છે."
 }

@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Loetud lugusid",
   "theWay.readerLevel.stats.days": "Lugemispäevi",
   "theWay.readerLevel.stats.library": "Teoseid teie raamatukogus",
-  "theWay.readerLevel.stats.comments": "Kirjutatud kommentaare",
-  "theWay.readerLevel.stats.likes": "Meeldimisi ühes grupis või fänniklubis",
+  "theWay.readerLevel.stats.participation": "Kommentaare ja postitusi",
   "theWay.readerLevel.stats.finished": "Lõpuni loetud lugusid",
   "theWay.readerLevel.stats.finishedMonth": "Sel kuul lõpuni loetud lugusid",
   "theWay.readerLevel.stats.genres": "Avastatud žanre",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Salvestage teoseid oma raamatukokku",
   "theWay.task.readerLibrary.progress": "Teoseid teie raamatukogus: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Lisage lugusid, koomikseid ja universumeid oma raamatukokku, et need hiljem uuesti üles leida.",
-  "theWay.task.readerComments.title": "Kirjutage kommentaare",
-  "theWay.task.readerComments.progress": "Kirjutatud kommentaare: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Öelge autorile, mida te tema peatükist arvasite. Kommentaarid teie enda peatükkide all ei lähe arvesse.",
+  "theWay.task.readerParticipation.title": "Lööge kaasa",
+  "theWay.task.readerParticipation.progress": "Kommentaare ja postitusi: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Arvesse lähevad kõik teie kirjutatud kommentaarid, foorumiteemad ja -vastused ning voo postitused. Kommentaarid teie enda peatükkide all ei lähe arvesse.",
   "theWay.task.readerFinished.title": "Lugege lugusid lõpuni",
   "theWay.task.readerFinished.progress": "Lõpuni loetud lugusid: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "Lugu läheb arvesse, kui olete lugenud selle viimase avaldatud peatüki lõpuni.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Kogu aeg, mille veedate audioraamatuid kuulates, liidetakse kokku.",
   "theWay.task.readerFixes.title": "Pakkuge trükivigade parandusi",
   "theWay.task.readerFixes.progress": "Rakendatud trükivigade parandusi: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Kui märkate peatükis trükiviga, pakkuge parandus. See läheb arvesse, kui autor selle rakendab.",
-  "theWay.task.readerLikes.title": "Koguge meeldimisi",
-  "theWay.task.readerLikes.progress": "Meeldimisi ühes grupis või fänniklubis: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Arvesse lähevad teiste liikmete meeldimised teie postitustele, kommentaaridele ja foorumivastustele grupis või fänniklubis. Kui olete mitmes, läheb arvesse see, kus teil on kõige rohkem meeldimisi."
+  "theWay.task.readerFixes.description": "Kui märkate peatükis trükiviga, pakkuge parandus. See läheb arvesse, kui autor selle rakendab."
 }

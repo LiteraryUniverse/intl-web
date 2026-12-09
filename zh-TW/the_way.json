@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "已讀故事",
   "theWay.readerLevel.stats.days": "閱讀天數",
   "theWay.readerLevel.stats.library": "書庫中的作品",
-  "theWay.readerLevel.stats.comments": "已寫評論",
-  "theWay.readerLevel.stats.likes": "在單一群組或粉絲俱樂部獲得的喜歡",
+  "theWay.readerLevel.stats.participation": "評論與貼文",
   "theWay.readerLevel.stats.finished": "已讀完故事",
   "theWay.readerLevel.stats.finishedMonth": "本月已讀完故事",
   "theWay.readerLevel.stats.genres": "已探索類型",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "將作品存入書庫",
   "theWay.task.readerLibrary.progress": "書庫中的作品：{currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "將故事、漫畫和宇宙加入書庫，方便日後再找到。",
-  "theWay.task.readerComments.title": "撰寫評論",
-  "theWay.task.readerComments.progress": "已寫評論：{currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "告訴作者您對其章節的看法。在您自己章節下的評論不會計入。",
+  "theWay.task.readerParticipation.title": "參與互動",
+  "theWay.task.readerParticipation.progress": "評論與貼文：{currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "您撰寫的評論、論壇主題與回覆，以及動態貼文都會計入。在您自己章節下的評論不會計入。",
   "theWay.task.readerFinished.title": "讀完故事",
   "theWay.task.readerFinished.progress": "已讀完故事：{currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "讀到故事最後一個已發布章節的結尾，該故事就會計入。",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "您收聽有聲書的所有時間都會累計。",
   "theWay.task.readerFixes.title": "建議錯字修正",
   "theWay.task.readerFixes.progress": "已套用的錯字修正：{currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "在章節中發現錯字時，請建議修正。作者套用後就會計入。",
-  "theWay.task.readerLikes.title": "獲得喜歡",
-  "theWay.task.readerLikes.progress": "在單一群組或粉絲俱樂部獲得的喜歡：{currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "其他成員對您在群組或粉絲俱樂部中的貼文、留言和論壇回覆給予的喜歡會計入。如果您加入了多個，則以您獲得最多喜歡的那一個為準。"
+  "theWay.task.readerFixes.description": "在章節中發現錯字時，請建議修正。作者套用後就會計入。"
 }

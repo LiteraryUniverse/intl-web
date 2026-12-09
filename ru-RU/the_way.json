@@ -121,8 +121,7 @@
   "theWay.readerLevel.stats.stories": "Прочитано историй",
   "theWay.readerLevel.stats.days": "Дней с чтением",
   "theWay.readerLevel.stats.library": "Произведений в библиотеке",
-  "theWay.readerLevel.stats.comments": "Написано комментариев",
-  "theWay.readerLevel.stats.likes": "Лайков в одной группе или фан-клубе",
+  "theWay.readerLevel.stats.participation": "Комментариев и публикаций",
   "theWay.readerLevel.stats.finished": "Дочитано историй",
   "theWay.readerLevel.stats.finishedMonth": "Дочитано историй в этом месяце",
   "theWay.readerLevel.stats.genres": "Открыто жанров",
@@ -148,9 +147,9 @@
   "theWay.task.readerLibrary.title": "Сохраняйте произведения в библиотеку",
   "theWay.task.readerLibrary.progress": "Произведений в библиотеке: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerLibrary.description": "Добавляйте истории, комиксы и вселенные в библиотеку, чтобы потом легко их найти.",
-  "theWay.task.readerComments.title": "Пишите комментарии",
-  "theWay.task.readerComments.progress": "Написано комментариев: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerComments.description": "Расскажите автору, что Вы думаете о его главе. Комментарии под Вашими собственными главами не засчитываются.",
+  "theWay.task.readerParticipation.title": "Участвуйте",
+  "theWay.task.readerParticipation.progress": "Комментариев и публикаций: {currentValue, number}/{targetValue, number}",
+  "theWay.task.readerParticipation.description": "Засчитываются все Ваши комментарии, темы и ответы на форуме и публикации в ленте. Комментарии под Вашими собственными главами не засчитываются.",
   "theWay.task.readerFinished.title": "Дочитывайте истории",
   "theWay.task.readerFinished.progress": "Дочитано историй: {currentValue, number}/{targetValue, number}",
   "theWay.task.readerFinished.description": "История засчитывается, когда Вы дочитаете до конца её последнюю опубликованную главу.",
@@ -162,8 +161,5 @@
   "theWay.task.readerListening.description": "Всё время, которое Вы слушаете аудиокниги, суммируется.",
   "theWay.task.readerFixes.title": "Предлагайте исправления опечаток",
   "theWay.task.readerFixes.progress": "Применено исправлений опечаток: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerFixes.description": "Если Вы заметили опечатку в главе, предложите исправление. Оно засчитывается, когда автор его применит.",
-  "theWay.task.readerLikes.title": "Получайте лайки",
-  "theWay.task.readerLikes.progress": "Лайков в одной группе или фан-клубе: {currentValue, number}/{targetValue, number}",
-  "theWay.task.readerLikes.description": "Засчитываются лайки других участников за Ваши публикации, комментарии и ответы на форуме в группе или фан-клубе. Если Вы состоите в нескольких, засчитываются лайки оттуда, где их у Вас больше всего."
+  "theWay.task.readerFixes.description": "Если Вы заметили опечатку в главе, предложите исправление. Оно засчитывается, когда автор его применит."
 }
