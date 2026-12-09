@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Has arribat al nivell de lector {level, number}",
   "notification.readerLevelUp.body": "La lectura t'ha fet pujar un nivell. Mira què demana el següent.",
   "notification.readerLevelUp.action": "Mira el teu nivell de lector",
-  "notifications.workflow.theWayReaderLevelUp": "Nivell de lector"
+  "notifications.workflow.theWayReaderLevelUp": "Nivell de lector",
+  "notification.gift.received": "{sender} t'ha enviat un regal: {months, plural, one {# mes} other {# mesos}} de membresia {tier}.",
+  "notification.gift.reminder": "Encara t'espera un regal que t'ha enviat {sender}: {months, plural, one {# mes} other {# mesos}} de membresia {tier}.",
+  "notification.gift.claimed": "{recipient} ha acceptat el teu regal de membresia {tier}.",
+  "notification.gift.declined": "{recipient} ha rebutjat el teu regal. Rebràs el reemborsament íntegre.",
+  "notification.gift.expired": "El teu regal per a {recipient} no s'ha acceptat a temps. Rebràs el reemborsament íntegre.",
+  "notifications.workflow.gift": "Regals"
 }

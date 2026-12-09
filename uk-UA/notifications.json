@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Ви досягли рівня читача {level, number}",
   "notification.readerLevelUp.body": "Завдяки читанню ваш рівень зріс. Подивіться, що потрібно для наступного.",
   "notification.readerLevelUp.action": "Переглянути рівень читача",
-  "notifications.workflow.theWayReaderLevelUp": "Рівень читача"
+  "notifications.workflow.theWayReaderLevelUp": "Рівень читача",
+  "notification.gift.received": "{sender} дарує вам подарунок: {tier} на {months, plural, one {# місяць} few {# місяці} many {# місяців} other {# місяця}}.",
+  "notification.gift.reminder": "На вас досі чекає подарунок, який дарує {sender}: {tier} на {months, plural, one {# місяць} few {# місяці} many {# місяців} other {# місяця}}.",
+  "notification.gift.claimed": "{recipient} приймає ваш подарунок: {tier}.",
+  "notification.gift.declined": "{recipient} відхиляє ваш подарунок. Вам повернуть усю суму.",
+  "notification.gift.expired": "Ваш подарунок не прийнято вчасно (отримувач: {recipient}). Вам повернуть усю суму.",
+  "notifications.workflow.gift": "Подарунки"
 }

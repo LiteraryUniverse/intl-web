@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Masz nowy poziom czytelnika: {level, number}",
   "notification.readerLevelUp.body": "Dzięki czytaniu masz wyższy poziom. Zobacz, czego wymaga następny.",
   "notification.readerLevelUp.action": "Zobacz swój poziom czytelnika",
-  "notifications.workflow.theWayReaderLevelUp": "Poziom czytelnika"
+  "notifications.workflow.theWayReaderLevelUp": "Poziom czytelnika",
+  "notification.gift.received": "{sender} przesyła Ci prezent: {tier} na {months, plural, one {# miesiąc} few {# miesiące} many {# miesięcy} other {# miesiąca}}.",
+  "notification.gift.reminder": "Prezent, który przesyła Ci {sender}, wciąż na Ciebie czeka: {tier} na {months, plural, one {# miesiąc} few {# miesiące} many {# miesięcy} other {# miesiąca}}.",
+  "notification.gift.claimed": "{recipient} odbiera Twój prezent: {tier}.",
+  "notification.gift.declined": "{recipient} odrzuca Twój prezent. Otrzymasz pełny zwrot.",
+  "notification.gift.expired": "Twój prezent nie został odebrany na czas (osoba obdarowana: {recipient}). Otrzymasz pełny zwrot.",
+  "notifications.workflow.gift": "Prezenty"
 }

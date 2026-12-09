@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Jy het leservlak {level, number} bereik",
   "notification.readerLevelUp.body": "Jou leeswerk het jou 'n vlak hoër geneem. Kyk wat die volgende een vra.",
   "notification.readerLevelUp.action": "Bekyk jou leservlak",
-  "notifications.workflow.theWayReaderLevelUp": "Leservlak"
+  "notifications.workflow.theWayReaderLevelUp": "Leservlak",
+  "notification.gift.received": "{sender} het vir jou 'n geskenk gestuur: {months, plural, one {# maand} other {# maande}} van {tier}.",
+  "notification.gift.reminder": "'n Geskenk van {sender} wag nog vir jou: {months, plural, one {# maand} other {# maande}} van {tier}.",
+  "notification.gift.claimed": "{recipient} het jou geskenk van {tier} aanvaar.",
+  "notification.gift.declined": "{recipient} het jou geskenk afgewys. Jy word ten volle terugbetaal.",
+  "notification.gift.expired": "Jou geskenk aan {recipient} is nie betyds aanvaar nie. Jy word ten volle terugbetaal.",
+  "notifications.workflow.gift": "Geskenke"
 }

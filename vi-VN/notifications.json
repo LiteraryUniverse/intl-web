@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Bạn đã đạt cấp độ độc giả {level, number}",
   "notification.readerLevelUp.body": "Việc đọc đã giúp bạn lên một cấp. Hãy xem cấp tiếp theo yêu cầu gì.",
   "notification.readerLevelUp.action": "Xem cấp độ độc giả của bạn",
-  "notifications.workflow.theWayReaderLevelUp": "Cấp độ độc giả"
+  "notifications.workflow.theWayReaderLevelUp": "Cấp độ độc giả",
+  "notification.gift.received": "{sender} đã gửi cho bạn một món quà: {months, plural, other {# tháng}} gói {tier}.",
+  "notification.gift.reminder": "Một món quà từ {sender} vẫn đang chờ bạn: {months, plural, other {# tháng}} gói {tier}.",
+  "notification.gift.claimed": "{recipient} đã nhận món quà {tier} của bạn.",
+  "notification.gift.declined": "{recipient} đã từ chối quà của bạn. Bạn sẽ được hoàn tiền toàn bộ.",
+  "notification.gift.expired": "Món quà bạn gửi cho {recipient} không được nhận kịp thời hạn. Bạn sẽ được hoàn tiền toàn bộ.",
+  "notifications.workflow.gift": "Quà tặng"
 }

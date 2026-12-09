@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "თქვენ მიაღწიეთ მკითხველის დონეს: {level, number}",
   "notification.readerLevelUp.body": "კითხვამ ერთი დონით აგამაღლათ. ნახეთ, რას მოითხოვს შემდეგი დონე.",
   "notification.readerLevelUp.action": "ნახეთ თქვენი მკითხველის დონე",
-  "notifications.workflow.theWayReaderLevelUp": "მკითხველის დონე"
+  "notifications.workflow.theWayReaderLevelUp": "მკითხველის დონე",
+  "notification.gift.received": "{sender} გიგზავნით საჩუქარს: {months, plural, one {# თვის} other {# თვის}} {tier} წევრობა.",
+  "notification.gift.reminder": "თქვენ კვლავ გელოდებათ საჩუქარი: {months, plural, one {# თვის} other {# თვის}} {tier} წევრობა. გამომგზავნი: {sender}.",
+  "notification.gift.claimed": "მომხმარებელმა {recipient} გაააქტიურა თქვენი საჩუქარი: {tier} წევრობა.",
+  "notification.gift.declined": "მომხმარებელმა {recipient} უარყო თქვენი საჩუქარი. თანხა სრულად დაგიბრუნდებათ.",
+  "notification.gift.expired": "თქვენი საჩუქარი დროულად არ გააქტიურებულა (მიმღები: {recipient}). თანხა სრულად დაგიბრუნდებათ.",
+  "notifications.workflow.gift": "საჩუქრები"
 }

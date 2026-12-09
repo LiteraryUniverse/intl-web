@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "คุณมาถึงระดับผู้อ่าน {level, number} แล้ว",
   "notification.readerLevelUp.body": "การอ่านของคุณพาคุณขึ้นมาอีกหนึ่งระดับ ดูว่าระดับถัดไปต้องทำอะไรบ้าง",
   "notification.readerLevelUp.action": "ดูระดับผู้อ่านของคุณ",
-  "notifications.workflow.theWayReaderLevelUp": "ระดับผู้อ่าน"
+  "notifications.workflow.theWayReaderLevelUp": "ระดับผู้อ่าน",
+  "notification.gift.received": "{sender} ส่งของขวัญให้คุณ: {tier} {months, plural, other {# เดือน}}",
+  "notification.gift.reminder": "ของขวัญจาก {sender} ยังรอคุณอยู่: {tier} {months, plural, other {# เดือน}}",
+  "notification.gift.claimed": "{recipient} รับของขวัญ {tier} ของคุณแล้ว",
+  "notification.gift.declined": "{recipient} ปฏิเสธของขวัญของคุณ คุณจะได้รับเงินคืนเต็มจำนวน",
+  "notification.gift.expired": "ของขวัญที่คุณส่งให้ {recipient} ไม่ได้ถูกรับภายในเวลาที่กำหนด คุณจะได้รับเงินคืนเต็มจำนวน",
+  "notifications.workflow.gift": "ของขวัญ"
 }

@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "הגעתם לרמת קורא {level, number}",
   "notification.readerLevelUp.body": "הקריאה שלכם העלתה אתכם רמה. בדקו מה נדרש לרמה הבאה.",
   "notification.readerLevelUp.action": "צפו ברמת הקורא שלכם",
-  "notifications.workflow.theWayReaderLevelUp": "רמת קורא"
+  "notifications.workflow.theWayReaderLevelUp": "רמת קורא",
+  "notification.gift.received": "קיבלתם מתנה מאת {sender}: {months, plural, one {חודש אחד} two {חודשיים} other {# חודשים}} של {tier}.",
+  "notification.gift.reminder": "מתנה מאת {sender} עדיין מחכה לכם: {months, plural, one {חודש אחד} two {חודשיים} other {# חודשים}} של {tier}.",
+  "notification.gift.claimed": "המתנה ששלחתם אל {recipient}, חברות {tier}, מומשה.",
+  "notification.gift.declined": "המתנה ששלחתם אל {recipient} נדחתה. תקבלו החזר מלא.",
+  "notification.gift.expired": "המתנה ששלחתם אל {recipient} לא מומשה בזמן. תקבלו החזר מלא.",
+  "notifications.workflow.gift": "מתנות"
 }

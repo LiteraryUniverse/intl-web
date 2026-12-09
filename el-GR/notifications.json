@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Φτάσατε στο επίπεδο αναγνώστη {level, number}",
   "notification.readerLevelUp.body": "Το διάβασμά σας σάς ανέβασε ένα επίπεδο. Δείτε τι ζητά το επόμενο.",
   "notification.readerLevelUp.action": "Δείτε το επίπεδο αναγνώστη σας",
-  "notifications.workflow.theWayReaderLevelUp": "Επίπεδο αναγνώστη"
+  "notifications.workflow.theWayReaderLevelUp": "Επίπεδο αναγνώστη",
+  "notification.gift.received": "{sender} σας έστειλε ένα δώρο: {months, plural, one {# μήνας} other {# μήνες}} συνδρομής {tier}.",
+  "notification.gift.reminder": "Ένα δώρο από {sender} σας περιμένει ακόμη: {months, plural, one {# μήνας} other {# μήνες}} συνδρομής {tier}.",
+  "notification.gift.claimed": "{recipient} εξαργύρωσε το δώρο σας: συνδρομή {tier}.",
+  "notification.gift.declined": "{recipient} απέρριψε το δώρο σας. Σας επιστρέφεται ολόκληρο το ποσό.",
+  "notification.gift.expired": "Το δώρο σας προς {recipient} δεν εξαργυρώθηκε εγκαίρως. Σας επιστρέφεται ολόκληρο το ποσό.",
+  "notifications.workflow.gift": "Δώρα"
 }

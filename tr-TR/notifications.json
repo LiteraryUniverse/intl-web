@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "{level, number}. okuyucu seviyesine ulaştınız",
   "notification.readerLevelUp.body": "Okumalarınız sizi bir seviye yukarı taşıdı. Bir sonraki seviyenin ne istediğine bakın.",
   "notification.readerLevelUp.action": "Okuyucu seviyenizi görün",
-  "notifications.workflow.theWayReaderLevelUp": "Okuyucu seviyesi"
+  "notifications.workflow.theWayReaderLevelUp": "Okuyucu seviyesi",
+  "notification.gift.received": "{sender} size bir hediye gönderdi: {months, plural, one {# aylık} other {# aylık}} {tier} üyeliği.",
+  "notification.gift.reminder": "{sender} tarafından gönderilen bir hediye hâlâ sizi bekliyor: {months, plural, one {# aylık} other {# aylık}} {tier} üyeliği.",
+  "notification.gift.claimed": "{recipient}, hediye ettiğiniz {tier} üyeliğini kabul etti.",
+  "notification.gift.declined": "{recipient} hediyenizi reddetti. Ödemenizin tamamı iade edilecek.",
+  "notification.gift.expired": "{recipient} hediyenizi zamanında kabul etmedi. Ödemenizin tamamı iade edilecek.",
+  "notifications.workflow.gift": "Hediyeler"
 }

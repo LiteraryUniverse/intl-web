@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "អ្នកបានឡើងដល់កម្រិតអ្នកអាន {level, number}",
   "notification.readerLevelUp.body": "ការអានរបស់អ្នកបាននាំអ្នកឡើងមួយកម្រិត។ មើលថាកម្រិតបន្ទាប់ទាមទារអ្វីខ្លះ។",
   "notification.readerLevelUp.action": "មើលកម្រិតអ្នកអានរបស់អ្នក",
-  "notifications.workflow.theWayReaderLevelUp": "កម្រិតអ្នកអាន"
+  "notifications.workflow.theWayReaderLevelUp": "កម្រិតអ្នកអាន",
+  "notification.gift.received": "{sender} sent you a gift: {months, plural, one {# month} other {# months}} of {tier}.",
+  "notification.gift.reminder": "A gift from {sender} is still waiting for you: {months, plural, one {# month} other {# months}} of {tier}.",
+  "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
+  "notification.gift.declined": "{recipient} declined your gift. You are refunded in full.",
+  "notification.gift.expired": "Your gift to {recipient} was not claimed in time. You are refunded in full.",
+  "notifications.workflow.gift": "Gifts"
 }

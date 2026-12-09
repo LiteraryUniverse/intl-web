@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Pasiekėte {level, number} skaitytojo lygį",
   "notification.readerLevelUp.body": "Skaitydami pakilote lygiu aukščiau. Pažiūrėkite, ko reikia kitam lygiui.",
   "notification.readerLevelUp.action": "Peržiūrėkite savo skaitytojo lygį",
-  "notifications.workflow.theWayReaderLevelUp": "Skaitytojo lygis"
+  "notifications.workflow.theWayReaderLevelUp": "Skaitytojo lygis",
+  "notification.gift.received": "{sender} atsiuntė jums dovaną: {months, plural, one {# mėnesio} few {# mėnesių} many {# mėnesio} other {# mėnesių}} „{tier}“ narystę.",
+  "notification.gift.reminder": "Jūsų vis dar laukia dovana, kurią atsiuntė {sender}: {months, plural, one {# mėnesio} few {# mėnesių} many {# mėnesio} other {# mėnesių}} „{tier}“ narystė.",
+  "notification.gift.claimed": "{recipient} priėmė jūsų dovaną: „{tier}“ narystę.",
+  "notification.gift.declined": "{recipient} atsisakė jūsų dovanos. Jums grąžinama visa suma.",
+  "notification.gift.expired": "Jūsų dovana nebuvo priimta laiku (gavėjas: {recipient}). Jums grąžinama visa suma.",
+  "notifications.workflow.gift": "Dovanos"
 }

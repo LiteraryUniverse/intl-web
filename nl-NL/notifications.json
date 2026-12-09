@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Je hebt lezersniveau {level, number} bereikt",
   "notification.readerLevelUp.body": "Door te lezen ben je een niveau gestegen. Bekijk wat je voor het volgende nodig hebt.",
   "notification.readerLevelUp.action": "Bekijk je lezersniveau",
-  "notifications.workflow.theWayReaderLevelUp": "Lezersniveau"
+  "notifications.workflow.theWayReaderLevelUp": "Lezersniveau",
+  "notification.gift.received": "{sender} heeft je een cadeau gestuurd: {months, plural, one {# maand} other {# maanden}} {tier}.",
+  "notification.gift.reminder": "Er wacht nog een cadeau van {sender} op je: {months, plural, one {# maand} other {# maanden}} {tier}.",
+  "notification.gift.claimed": "{recipient} heeft je cadeau ({tier}) verzilverd.",
+  "notification.gift.declined": "{recipient} heeft je cadeau geweigerd. Je krijgt het volledige bedrag terug.",
+  "notification.gift.expired": "Je cadeau aan {recipient} is niet op tijd verzilverd. Je krijgt het volledige bedrag terug.",
+  "notifications.workflow.gift": "Cadeaus"
 }

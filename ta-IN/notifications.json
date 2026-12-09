@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "நீங்கள் வாசகர் நிலை {level, number}-ஐ அடைந்துவிட்டீர்கள்",
   "notification.readerLevelUp.body": "உங்கள் வாசிப்பு உங்களை ஒரு நிலை மேலே உயர்த்தியுள்ளது. அடுத்த நிலைக்கு என்ன தேவை என்று பாருங்கள்.",
   "notification.readerLevelUp.action": "உங்கள் வாசகர் நிலையைப் பாருங்கள்",
-  "notifications.workflow.theWayReaderLevelUp": "வாசகர் நிலை"
+  "notifications.workflow.theWayReaderLevelUp": "வாசகர் நிலை",
+  "notification.gift.received": "{sender} உங்களுக்கு ஒரு பரிசு அனுப்பியுள்ளார்: {months, plural, one {# மாத} other {# மாத}} {tier} உறுப்பினர் தகுதி.",
+  "notification.gift.reminder": "{sender} அனுப்பிய பரிசு இன்னும் உங்களுக்காகக் காத்திருக்கிறது: {months, plural, one {# மாத} other {# மாத}} {tier} உறுப்பினர் தகுதி.",
+  "notification.gift.claimed": "{recipient} உங்கள் {tier} பரிசை ஏற்றுக்கொண்டார்.",
+  "notification.gift.declined": "{recipient} உங்கள் பரிசை நிராகரித்தார். முழுத் தொகையும் உங்களுக்குத் திருப்பி அளிக்கப்படும்.",
+  "notification.gift.expired": "நீங்கள் அனுப்பிய பரிசை {recipient} உரிய நேரத்தில் ஏற்கவில்லை. முழுத் தொகையும் உங்களுக்குத் திருப்பி அளிக்கப்படும்.",
+  "notifications.workflow.gift": "பரிசுகள்"
 }

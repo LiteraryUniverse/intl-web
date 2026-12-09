@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Anda mencapai tahap pembaca {level, number}",
   "notification.readerLevelUp.body": "Pembacaan anda menaikkan anda satu tahap. Lihat apa yang diperlukan untuk tahap seterusnya.",
   "notification.readerLevelUp.action": "Lihat tahap pembaca anda",
-  "notifications.workflow.theWayReaderLevelUp": "Tahap pembaca"
+  "notifications.workflow.theWayReaderLevelUp": "Tahap pembaca",
+  "notification.gift.received": "{sender} menghantar hadiah kepada anda: {months, plural, other {# bulan}} keahlian {tier}.",
+  "notification.gift.reminder": "Hadiah daripada {sender} masih menunggu anda: {months, plural, other {# bulan}} keahlian {tier}.",
+  "notification.gift.claimed": "{recipient} telah menuntut hadiah keahlian {tier} daripada anda.",
+  "notification.gift.declined": "{recipient} menolak hadiah anda. Anda menerima bayaran balik penuh.",
+  "notification.gift.expired": "Hadiah anda kepada {recipient} tidak dituntut tepat pada masanya. Anda menerima bayaran balik penuh.",
+  "notifications.workflow.gift": "Hadiah"
 }

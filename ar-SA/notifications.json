@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "وصلت إلى مستوى القارئ {level, number}",
   "notification.readerLevelUp.body": "قراءتك رفعتك مستوى. اطّلع على ما يتطلبه المستوى التالي.",
   "notification.readerLevelUp.action": "عرض مستوى القارئ الخاص بك",
-  "notifications.workflow.theWayReaderLevelUp": "مستوى القارئ"
+  "notifications.workflow.theWayReaderLevelUp": "مستوى القارئ",
+  "notification.gift.received": "وصلتك هدية من {sender}: عضوية {tier} لمدة {months, plural, zero {# شهر} one {شهر واحد} two {شهرين} few {# أشهر} many {# شهرًا} other {# شهر}}.",
+  "notification.gift.reminder": "هدية من {sender} ما زالت بانتظارك: عضوية {tier} لمدة {months, plural, zero {# شهر} one {شهر واحد} two {شهرين} few {# أشهر} many {# شهرًا} other {# شهر}}.",
+  "notification.gift.claimed": "تم استلام هديتك إلى {recipient}: عضوية {tier}.",
+  "notification.gift.declined": "رُفضت هديتك إلى {recipient}. يُرد إليك المبلغ كاملًا.",
+  "notification.gift.expired": "هديتك إلى {recipient} لم تُستلم في الوقت المحدد. يُرد إليك المبلغ كاملًا.",
+  "notifications.workflow.gift": "الهدايا"
 }

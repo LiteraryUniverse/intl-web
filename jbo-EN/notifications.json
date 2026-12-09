@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "do ba'o cpacu lo {level, number} moi tcidu senta",
   "notification.readerLevelUp.body": "le do tcidu senta cu zenba ki'u lo nu do tcidu .i ko catlu lo sarcu be lo bavla'i senta",
   "notification.readerLevelUp.action": "catlu le do tcidu senta",
-  "notifications.workflow.theWayReaderLevelUp": "tcidu senta"
+  "notifications.workflow.theWayReaderLevelUp": "tcidu senta",
+  "notification.gift.received": "{sender} sent you a gift: {months, plural, one {# month} other {# months}} of {tier}.",
+  "notification.gift.reminder": "A gift from {sender} is still waiting for you: {months, plural, one {# month} other {# months}} of {tier}.",
+  "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
+  "notification.gift.declined": "{recipient} declined your gift. You are refunded in full.",
+  "notification.gift.expired": "Your gift to {recipient} was not claimed in time. You are refunded in full.",
+  "notifications.workflow.gift": "Gifts"
 }

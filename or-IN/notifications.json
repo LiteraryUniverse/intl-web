@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "ଆପଣ ପାଠକ ସ୍ତର {level, number} ରେ ପହଞ୍ଚିଛନ୍ତି",
   "notification.readerLevelUp.body": "ଆପଣଙ୍କ ପଢ଼ା ଆପଣଙ୍କୁ ଗୋଟିଏ ସ୍ତର ଉପରକୁ ନେଇଛି। ପରବର୍ତ୍ତୀ ସ୍ତର ପାଇଁ କ'ଣ ଦରକାର ଦେଖନ୍ତୁ।",
   "notification.readerLevelUp.action": "ଆପଣଙ୍କ ପାଠକ ସ୍ତର ଦେଖନ୍ତୁ",
-  "notifications.workflow.theWayReaderLevelUp": "ପାଠକ ସ୍ତର"
+  "notifications.workflow.theWayReaderLevelUp": "ପାଠକ ସ୍ତର",
+  "notification.gift.received": "{sender} sent you a gift: {months, plural, one {# month} other {# months}} of {tier}.",
+  "notification.gift.reminder": "A gift from {sender} is still waiting for you: {months, plural, one {# month} other {# months}} of {tier}.",
+  "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
+  "notification.gift.declined": "{recipient} declined your gift. You are refunded in full.",
+  "notification.gift.expired": "Your gift to {recipient} was not claimed in time. You are refunded in full.",
+  "notifications.workflow.gift": "Gifts"
 }

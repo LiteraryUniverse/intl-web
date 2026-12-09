@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "আপনি পাঠক স্তর {level, number}-এ পৌঁছেছেন",
   "notification.readerLevelUp.body": "আপনার পড়া আপনাকে এক স্তর উপরে নিয়ে গেছে। পরের স্তরের জন্য কী লাগবে দেখে নিন।",
   "notification.readerLevelUp.action": "আপনার পাঠক স্তর দেখুন",
-  "notifications.workflow.theWayReaderLevelUp": "পাঠক স্তর"
+  "notifications.workflow.theWayReaderLevelUp": "পাঠক স্তর",
+  "notification.gift.received": "{sender} আপনাকে একটি উপহার পাঠিয়েছেন: {months, plural, one {# মাসের} other {# মাসের}} {tier}।",
+  "notification.gift.reminder": "{sender}-এর পাঠানো একটি উপহার এখনো আপনার অপেক্ষায় আছে: {months, plural, one {# মাসের} other {# মাসের}} {tier}।",
+  "notification.gift.claimed": "{recipient} আপনার {tier} উপহারটি গ্রহণ করেছেন।",
+  "notification.gift.declined": "{recipient} আপনার উপহারটি প্রত্যাখ্যান করেছেন। আপনি পুরো টাকা ফেরত পাবেন।",
+  "notification.gift.expired": "{recipient}-কে পাঠানো আপনার উপহারটি সময়মতো গ্রহণ করা হয়নি। আপনি পুরো টাকা ফেরত পাবেন।",
+  "notifications.workflow.gift": "উপহার"
 }

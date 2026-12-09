@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Dosáhli jste čtenářské úrovně {level, number}",
   "notification.readerLevelUp.body": "Čtením jste postoupili o úroveň výš. Podívejte se, co vyžaduje ta další.",
   "notification.readerLevelUp.action": "Zobrazit čtenářskou úroveň",
-  "notifications.workflow.theWayReaderLevelUp": "Čtenářská úroveň"
+  "notifications.workflow.theWayReaderLevelUp": "Čtenářská úroveň",
+  "notification.gift.received": "{sender} vám posílá dárek: {tier} na {months, plural, one {# měsíc} few {# měsíce} many {# měsíce} other {# měsíců}}.",
+  "notification.gift.reminder": "Stále na vás čeká dárek, který vám posílá {sender}: {tier} na {months, plural, one {# měsíc} few {# měsíce} many {# měsíce} other {# měsíců}}.",
+  "notification.gift.claimed": "{recipient} přijímá váš dárek: {tier}.",
+  "notification.gift.declined": "{recipient} odmítá váš dárek. Vrátíme vám celou částku.",
+  "notification.gift.expired": "Váš dárek nebyl včas přijat (příjemce: {recipient}). Vrátíme vám celou částku.",
+  "notifications.workflow.gift": "Dárky"
 }

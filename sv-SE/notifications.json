@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Du har nått läsarnivå {level, number}",
   "notification.readerLevelUp.body": "Din läsning tog dig upp en nivå. Se vad nästa kräver.",
   "notification.readerLevelUp.action": "Se din läsarnivå",
-  "notifications.workflow.theWayReaderLevelUp": "Läsarnivå"
+  "notifications.workflow.theWayReaderLevelUp": "Läsarnivå",
+  "notification.gift.received": "{sender} har skickat en gåva till dig: {months, plural, one {# månad} other {# månader}} med {tier}.",
+  "notification.gift.reminder": "En gåva från {sender} väntar fortfarande på dig: {months, plural, one {# månad} other {# månader}} med {tier}.",
+  "notification.gift.claimed": "{recipient} har löst in din gåva ({tier}).",
+  "notification.gift.declined": "{recipient} har avböjt din gåva. Du får hela beloppet tillbaka.",
+  "notification.gift.expired": "Din gåva till {recipient} löstes inte in i tid. Du får hela beloppet tillbaka.",
+  "notifications.workflow.gift": "Gåvor"
 }

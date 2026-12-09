@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "మీరు పాఠక స్థాయి {level, number}కి చేరుకున్నారు",
   "notification.readerLevelUp.body": "మీ పఠనం మిమ్మల్ని ఒక స్థాయి పైకి తీసుకెళ్లింది. తదుపరి స్థాయికి ఏమి కావాలో చూడండి.",
   "notification.readerLevelUp.action": "మీ పాఠక స్థాయిని చూడండి",
-  "notifications.workflow.theWayReaderLevelUp": "పాఠక స్థాయి"
+  "notifications.workflow.theWayReaderLevelUp": "పాఠక స్థాయి",
+  "notification.gift.received": "{sender} మీకు ఒక బహుమతి పంపారు: {months, plural, one {# నెల} other {# నెలల}} {tier} సభ్యత్వం.",
+  "notification.gift.reminder": "{sender} పంపిన బహుమతి ఇంకా మీ కోసం వేచి ఉంది: {months, plural, one {# నెల} other {# నెలల}} {tier} సభ్యత్వం.",
+  "notification.gift.claimed": "{recipient} మీ {tier} బహుమతిని స్వీకరించారు.",
+  "notification.gift.declined": "{recipient} మీ బహుమతిని తిరస్కరించారు. మీకు పూర్తి మొత్తం వాపసు చేయబడుతుంది.",
+  "notification.gift.expired": "మీరు పంపిన బహుమతిని {recipient} సకాలంలో స్వీకరించలేదు. మీకు పూర్తి మొత్తం వాపసు చేయబడుతుంది.",
+  "notifications.workflow.gift": "బహుమతులు"
 }

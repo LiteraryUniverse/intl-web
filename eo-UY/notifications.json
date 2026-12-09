@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Vi atingis legantan nivelon {level, number}",
   "notification.readerLevelUp.body": "Via legado levis vin je unu nivelo. Vidu, kion postulas la sekva.",
   "notification.readerLevelUp.action": "Vidu vian legantan nivelon",
-  "notifications.workflow.theWayReaderLevelUp": "Leganta nivelo"
+  "notifications.workflow.theWayReaderLevelUp": "Leganta nivelo",
+  "notification.gift.received": "{sender} sendis al vi donacon: {months, plural, one {# monato} other {# monatoj}} da membreco {tier}.",
+  "notification.gift.reminder": "Donaco de {sender} ankoraŭ atendas vin: {months, plural, one {# monato} other {# monatoj}} da membreco {tier}.",
+  "notification.gift.claimed": "{recipient} akceptis vian donacon: membreco {tier}.",
+  "notification.gift.declined": "{recipient} rifuzis vian donacon. Vi ricevos plenan repagon.",
+  "notification.gift.expired": "Via donaco al {recipient} ne estis akceptita ĝustatempe. Vi ricevos plenan repagon.",
+  "notifications.workflow.gift": "Donacoj"
 }

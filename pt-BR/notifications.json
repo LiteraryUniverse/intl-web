@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Você chegou ao nível de leitor {level, number}",
   "notification.readerLevelUp.body": "Sua leitura fez você subir de nível. Veja o que o próximo pede.",
   "notification.readerLevelUp.action": "Ver seu nível de leitor",
-  "notifications.workflow.theWayReaderLevelUp": "Nível de leitor"
+  "notifications.workflow.theWayReaderLevelUp": "Nível de leitor",
+  "notification.gift.received": "{sender} enviou um presente para você: {months, plural, one {# mês} other {# meses}} de associação {tier}.",
+  "notification.gift.reminder": "Um presente de {sender} ainda está esperando por você: {months, plural, one {# mês} other {# meses}} de associação {tier}.",
+  "notification.gift.claimed": "{recipient} resgatou seu presente de associação {tier}.",
+  "notification.gift.declined": "{recipient} recusou seu presente. Você recebe o reembolso integral.",
+  "notification.gift.expired": "Seu presente para {recipient} não foi resgatado a tempo. Você recebe o reembolso integral.",
+  "notifications.workflow.gift": "Presentes"
 }

@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "तुम्ही वाचक स्तर {level, number} गाठला",
   "notification.readerLevelUp.body": "तुमच्या वाचनाने तुम्हाला एक स्तर वर नेले. पुढच्या स्तरासाठी काय लागते ते पाहा.",
   "notification.readerLevelUp.action": "तुमचा वाचक स्तर पाहा",
-  "notifications.workflow.theWayReaderLevelUp": "वाचक स्तर"
+  "notifications.workflow.theWayReaderLevelUp": "वाचक स्तर",
+  "notification.gift.received": "{sender} ने तुम्हाला एक भेट पाठवली आहे: {months, plural, one {# महिन्याचे} other {# महिन्यांचे}} {tier} सदस्यत्व.",
+  "notification.gift.reminder": "{sender} कडून आलेली एक भेट अजूनही तुमची वाट पाहत आहे: {months, plural, one {# महिन्याचे} other {# महिन्यांचे}} {tier} सदस्यत्व.",
+  "notification.gift.claimed": "{recipient} ने तुमची {tier} ची भेट स्वीकारली.",
+  "notification.gift.declined": "{recipient} ने तुमची भेट नाकारली. तुम्हाला पूर्ण परतावा मिळेल.",
+  "notification.gift.expired": "{recipient} ला पाठवलेली तुमची भेट वेळेत स्वीकारली गेली नाही. तुम्हाला पूर्ण परतावा मिळेल.",
+  "notifications.workflow.gift": "भेटी"
 }

@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "ਤੁਸੀਂ ਪਾਠਕ ਪੱਧਰ {level, number} 'ਤੇ ਪਹੁੰਚ ਗਏ ਹੋ",
   "notification.readerLevelUp.body": "ਤੁਹਾਡੀ ਪੜ੍ਹਾਈ ਨੇ ਤੁਹਾਨੂੰ ਇੱਕ ਪੱਧਰ ਉੱਪਰ ਪਹੁੰਚਾ ਦਿੱਤਾ ਹੈ। ਦੇਖੋ ਕਿ ਅਗਲੇ ਪੱਧਰ ਲਈ ਕੀ ਚਾਹੀਦਾ ਹੈ।",
   "notification.readerLevelUp.action": "ਆਪਣਾ ਪਾਠਕ ਪੱਧਰ ਦੇਖੋ",
-  "notifications.workflow.theWayReaderLevelUp": "ਪਾਠਕ ਪੱਧਰ"
+  "notifications.workflow.theWayReaderLevelUp": "ਪਾਠਕ ਪੱਧਰ",
+  "notification.gift.received": "{sender} ਨੇ ਤੁਹਾਨੂੰ ਤੋਹਫ਼ਾ ਭੇਜਿਆ ਹੈ: {months, plural, one {# ਮਹੀਨੇ} other {# ਮਹੀਨਿਆਂ}} ਲਈ {tier}।",
+  "notification.gift.reminder": "{sender} ਵੱਲੋਂ ਇੱਕ ਤੋਹਫ਼ਾ ਅਜੇ ਵੀ ਤੁਹਾਡੀ ਉਡੀਕ ਕਰ ਰਿਹਾ ਹੈ: {months, plural, one {# ਮਹੀਨੇ} other {# ਮਹੀਨਿਆਂ}} ਲਈ {tier}।",
+  "notification.gift.claimed": "{recipient} ਨੇ ਤੁਹਾਡਾ {tier} ਦਾ ਤੋਹਫ਼ਾ ਸਵੀਕਾਰ ਕਰ ਲਿਆ।",
+  "notification.gift.declined": "{recipient} ਨੇ ਤੁਹਾਡੇ ਤੋਹਫ਼ੇ ਤੋਂ ਇਨਕਾਰ ਕਰ ਦਿੱਤਾ। ਤੁਹਾਨੂੰ ਪੂਰਾ ਰਿਫੰਡ ਮਿਲੇਗਾ।",
+  "notification.gift.expired": "{recipient} ਲਈ ਤੁਹਾਡਾ ਤੋਹਫ਼ਾ ਸਮੇਂ ਸਿਰ ਸਵੀਕਾਰ ਨਹੀਂ ਕੀਤਾ ਗਿਆ। ਤੁਹਾਨੂੰ ਪੂਰਾ ਰਿਫੰਡ ਮਿਲੇਗਾ।",
+  "notifications.workflow.gift": "ਤੋਹਫ਼ੇ"
 }

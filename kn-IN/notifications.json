@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "ನೀವು ಓದುಗ ಹಂತ {level, number} ತಲುಪಿದ್ದೀರಿ",
   "notification.readerLevelUp.body": "ನಿಮ್ಮ ಓದು ನಿಮ್ಮನ್ನು ಒಂದು ಹಂತ ಮೇಲಕ್ಕೆ ಏರಿಸಿದೆ. ಮುಂದಿನ ಹಂತಕ್ಕೆ ಏನು ಬೇಕು ಎಂದು ನೋಡಿ.",
   "notification.readerLevelUp.action": "ನಿಮ್ಮ ಓದುಗ ಹಂತವನ್ನು ನೋಡಿ",
-  "notifications.workflow.theWayReaderLevelUp": "ಓದುಗ ಹಂತ"
+  "notifications.workflow.theWayReaderLevelUp": "ಓದುಗ ಹಂತ",
+  "notification.gift.received": "{sender} sent you a gift: {months, plural, one {# month} other {# months}} of {tier}.",
+  "notification.gift.reminder": "A gift from {sender} is still waiting for you: {months, plural, one {# month} other {# months}} of {tier}.",
+  "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
+  "notification.gift.declined": "{recipient} declined your gift. You are refunded in full.",
+  "notification.gift.expired": "Your gift to {recipient} was not claimed in time. You are refunded in full.",
+  "notifications.workflow.gift": "Gifts"
 }

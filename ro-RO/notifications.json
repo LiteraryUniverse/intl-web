@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Ai ajuns la nivelul de cititor {level, number}",
   "notification.readerLevelUp.body": "Lectura te-a urcat un nivel. Vezi ce cere următorul.",
   "notification.readerLevelUp.action": "Vezi nivelul tău de cititor",
-  "notifications.workflow.theWayReaderLevelUp": "Nivel de cititor"
+  "notifications.workflow.theWayReaderLevelUp": "Nivel de cititor",
+  "notification.gift.received": "{sender} ți-a trimis un cadou: {months, plural, one {# lună} few {# luni} other {# de luni}} de {tier}.",
+  "notification.gift.reminder": "Un cadou de la {sender} încă te așteaptă: {months, plural, one {# lună} few {# luni} other {# de luni}} de {tier}.",
+  "notification.gift.claimed": "{recipient} a acceptat cadoul tău: abonamentul {tier}.",
+  "notification.gift.declined": "{recipient} a refuzat cadoul tău. Primești toți banii înapoi.",
+  "notification.gift.expired": "Cadoul tău pentru {recipient} nu a fost acceptat la timp. Primești toți banii înapoi.",
+  "notifications.workflow.gift": "Cadouri"
 }

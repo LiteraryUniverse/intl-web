@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Jõudsite lugejatasemele {level, number}",
   "notification.readerLevelUp.body": "Lugemine viis teid taseme võrra kõrgemale. Vaadake, mida järgmine tase nõuab.",
   "notification.readerLevelUp.action": "Vaadake oma lugejataset",
-  "notifications.workflow.theWayReaderLevelUp": "Lugejatase"
+  "notifications.workflow.theWayReaderLevelUp": "Lugejatase",
+  "notification.gift.received": "{sender} saatis teile kingituse: {tier} liikmesus {months, plural, one {# kuuks} other {# kuuks}}.",
+  "notification.gift.reminder": "Kingitus, mille saatis {sender}, ootab teid endiselt: {tier} liikmesus {months, plural, one {# kuuks} other {# kuuks}}.",
+  "notification.gift.claimed": "{recipient} võttis teie kingituse vastu: {tier}.",
+  "notification.gift.declined": "{recipient} keeldus teie kingitusest. Teile makstakse kogu summa tagasi.",
+  "notification.gift.expired": "Teie kingitust ei võetud õigel ajal vastu (saaja: {recipient}). Teile makstakse kogu summa tagasi.",
+  "notifications.workflow.gift": "Kingitused"
 }

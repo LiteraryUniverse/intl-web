@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "読者レベル {level, number} に到達しました",
   "notification.readerLevelUp.body": "読書を重ねてレベルが上がりました。次のレベルの条件を確認しましょう。",
   "notification.readerLevelUp.action": "読者レベルを見る",
-  "notifications.workflow.theWayReaderLevelUp": "読者レベル"
+  "notifications.workflow.theWayReaderLevelUp": "読者レベル",
+  "notification.gift.received": "{sender}さんから{tier}の{months, plural, other {#か月}}分のギフトが届きました。",
+  "notification.gift.reminder": "{sender}さんからのギフト（{tier}の{months, plural, other {#か月}}分）が、まだ受け取りを待っています。",
+  "notification.gift.claimed": "{recipient}さんが{tier}のギフトを受け取りました。",
+  "notification.gift.declined": "{recipient}さんがギフトを辞退しました。全額返金されます。",
+  "notification.gift.expired": "{recipient}さんへのギフトは期限内に受け取られませんでした。全額返金されます。",
+  "notifications.workflow.gift": "ギフト"
 }

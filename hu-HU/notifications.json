@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Új olvasói szintet értél el: {level, number}",
   "notification.readerLevelUp.body": "Az olvasással egy szinttel feljebb léptél. Nézd meg, mit kér a következő.",
   "notification.readerLevelUp.action": "Olvasói szinted megtekintése",
-  "notifications.workflow.theWayReaderLevelUp": "Olvasói szint"
+  "notifications.workflow.theWayReaderLevelUp": "Olvasói szint",
+  "notification.gift.received": "{sender} ajándékot küldött neked: {months, plural, one {# hónapnyi} other {# hónapnyi}} {tier} tagság.",
+  "notification.gift.reminder": "{sender} ajándéka még mindig rád vár: {months, plural, one {# hónapnyi} other {# hónapnyi}} {tier} tagság.",
+  "notification.gift.claimed": "{recipient} átvette az ajándékba küldött {tier} tagságot.",
+  "notification.gift.declined": "{recipient} elutasította az ajándékodat. Visszakapod a teljes összeget.",
+  "notification.gift.expired": "{recipient} nem vette át időben az ajándékodat. Visszakapod a teljes összeget.",
+  "notifications.workflow.gift": "Ajándékok"
 }

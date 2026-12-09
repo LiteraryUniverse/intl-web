@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "您已達到讀者等級 {level, number}",
   "notification.readerLevelUp.body": "您的閱讀讓您升了一級。看看下一級需要什麼。",
   "notification.readerLevelUp.action": "查看您的讀者等級",
-  "notifications.workflow.theWayReaderLevelUp": "讀者等級"
+  "notifications.workflow.theWayReaderLevelUp": "讀者等級",
+  "notification.gift.received": "{sender} 送了您一份禮物：{months, plural, other {# 個月}}的 {tier}。",
+  "notification.gift.reminder": "{sender} 送的禮物還在等您領取：{months, plural, other {# 個月}}的 {tier}。",
+  "notification.gift.claimed": "{recipient} 已領取您送的 {tier} 禮物。",
+  "notification.gift.declined": "{recipient} 婉拒了您的禮物。您會獲得全額退款。",
+  "notification.gift.expired": "您送給 {recipient} 的禮物未在期限內領取。您會獲得全額退款。",
+  "notifications.workflow.gift": "禮物"
 }

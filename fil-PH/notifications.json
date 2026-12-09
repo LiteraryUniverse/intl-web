@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Naabot mo ang antas ng mambabasa {level, number}",
   "notification.readerLevelUp.body": "Umangat ka ng isang antas dahil sa iyong pagbabasa. Tingnan kung ano ang kailangan sa susunod.",
   "notification.readerLevelUp.action": "Tingnan ang iyong antas bilang mambabasa",
-  "notifications.workflow.theWayReaderLevelUp": "Antas ng mambabasa"
+  "notifications.workflow.theWayReaderLevelUp": "Antas ng mambabasa",
+  "notification.gift.received": "Pinadalhan ka ni {sender} ng regalo: {months, plural, one {# buwan} other {# buwan}} ng {tier}.",
+  "notification.gift.reminder": "Naghihintay pa rin sa iyo ang regalo mula kay {sender}: {months, plural, one {# buwan} other {# buwan}} ng {tier}.",
+  "notification.gift.claimed": "Na-claim ni {recipient} ang regalo mong {tier}.",
+  "notification.gift.declined": "Tinanggihan ni {recipient} ang regalo mo. Ire-refund sa iyo ang buong halaga.",
+  "notification.gift.expired": "Hindi na-claim sa takdang oras ang regalo mo kay {recipient}. Ire-refund sa iyo ang buong halaga.",
+  "notifications.workflow.gift": "Mga regalo"
 }

@@ -256,5 +256,11 @@
   "notification.readerLevelUp.subject": "Saavutit lukijatason {level, number}",
   "notification.readerLevelUp.body": "Lukemisesi nosti sinut tasoa ylemmäs. Katso, mitä seuraava taso vaatii.",
   "notification.readerLevelUp.action": "Katso lukijatasosi",
-  "notifications.workflow.theWayReaderLevelUp": "Lukijataso"
+  "notifications.workflow.theWayReaderLevelUp": "Lukijataso",
+  "notification.gift.received": "{sender} lähetti sinulle lahjan: {months, plural, one {# kuukausi} other {# kuukautta}} {tier}-jäsenyyttä.",
+  "notification.gift.reminder": "{sender} lähetti sinulle lahjan, joka odottaa sinua yhä: {months, plural, one {# kuukausi} other {# kuukautta}} {tier}-jäsenyyttä.",
+  "notification.gift.claimed": "{recipient} lunasti lahjoittamasi {tier}-jäsenyyden.",
+  "notification.gift.declined": "{recipient} hylkäsi lahjasi. Saat koko summan takaisin.",
+  "notification.gift.expired": "{recipient} ei lunastanut lahjaasi ajoissa. Saat koko summan takaisin.",
+  "notifications.workflow.gift": "Lahjat"
 }
