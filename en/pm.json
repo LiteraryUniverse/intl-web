@@ -14,5 +14,10 @@
   "pm.form.minimumParticipants": "You need to choose a recipient.",
   "pm.form.maxParticipants": "You can have maximum of {maxPeople, plural,\n    one {one person}\n    other {# people}\n  } in a conversation.",
   "pm.new.aria": "New conversation",
-  "pm.new.buttonTitle": "Start a new conversation"
+  "pm.new.buttonTitle": "Start a new conversation",
+  "pm.preview.you": "You: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "Unread",
+  "pm.select": "Select a conversation to read it.",
+  "pm.typing": "{count, plural, one {{name} is typing…} other {{name} are typing…}}"
 }

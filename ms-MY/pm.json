@@ -14,5 +14,10 @@
   "pm.form.minimumParticipants": "Anda perlu memilih penerima.",
   "pm.form.maxParticipants": "Anda boleh mempunyai maksimum {maxPeople, plural,\n    one {seorang}\n    other {# orang}\n  } dalam satu perbualan.",
   "pm.new.aria": "Perbualan baru",
-  "pm.new.buttonTitle": "Mula perbualan baru"
+  "pm.new.buttonTitle": "Mula perbualan baru",
+  "pm.preview.you": "Anda: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "Belum dibaca",
+  "pm.select": "Pilih perbualan untuk membacanya.",
+  "pm.typing": "{count, plural, one {{name} sedang menaip…} other {{name} sedang menaip…}}"
 }

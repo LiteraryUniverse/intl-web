@@ -14,5 +14,10 @@
   "pm.form.minimumParticipants": "Du må velge en mottaker.",
   "pm.form.maxParticipants": "Du kan ha maksimalt {maxPeople, plural,\n    one {én person}\n    other {# personer}\n  } i en samtale.",
   "pm.new.aria": "Ny samtale",
-  "pm.new.buttonTitle": "Start en ny samtale"
+  "pm.new.buttonTitle": "Start en ny samtale",
+  "pm.preview.you": "Du: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "Ulest",
+  "pm.select": "Velg en samtale for å lese den.",
+  "pm.typing": "{count, plural, one {{name} skriver…} other {{name} skriver…}}"
 }

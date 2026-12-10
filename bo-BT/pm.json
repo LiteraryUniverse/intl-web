@@ -14,5 +14,10 @@
   "pm.form.minimumParticipants": "ཁྱེད་ཀྱིས་གང་རུང་འབྲེལ་བ་གསརཔ་དང་མིང་གསུམ་པ་ཡིན་ནི་ཡོད།",
   "pm.form.maxParticipants": "གླེང་མོལ་ཞིག་ཏུ་མང་མཐར་ {maxPeople, plural,\n    other {མི་ #}\n  } ཡོད་ཆོག",
   "pm.new.aria": "འཕྲིན་ལས་གསར་བསྡུ་བསྐྱེད།",
-  "pm.new.buttonTitle": "འཕྲིན་ལས་འདི་ལས་འཕྲིན་བཀོད་པ།"
+  "pm.new.buttonTitle": "འཕྲིན་ལས་འདི་ལས་འཕྲིན་བཀོད་པ།",
+  "pm.preview.you": "ཁྱེད་རང་: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "མ་ཀློག་པ།",
+  "pm.select": "ཀློག་ཆེད་གླེང་མོལ་ཞིག་འདེམས་རོགས།",
+  "pm.typing": "{count, plural, one {{name} ཡི་གེ་འབྲི་བཞིན་པ…} other {{name} ཡི་གེ་འབྲི་བཞིན་པ…}}"
 }

@@ -14,5 +14,10 @@
   "pm.form.minimumParticipants": "עליך לבחור נמען.",
   "pm.form.maxParticipants": "ניתן לקיים מקסימום של {maxPeople, plural,\n    one {אדם אחד}\n    other {# אנשים}\n  } בשיחה.",
   "pm.new.aria": "שיחה חדשה",
-  "pm.new.buttonTitle": "התחל שיחה חדשה"
+  "pm.new.buttonTitle": "התחל שיחה חדשה",
+  "pm.preview.you": "אתה: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "לא נקרא",
+  "pm.select": "בחר שיחה כדי לקרוא אותה.",
+  "pm.typing": "{count, plural, one {{name} מקליד…} other {{name} מקלידים…}}"
 }

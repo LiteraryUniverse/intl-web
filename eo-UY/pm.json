@@ -14,5 +14,10 @@
   "pm.form.minimumParticipants": "Vi devas elekti ricevanton.",
   "pm.form.maxParticipants": "Vi povas havi maksimume {maxPeople, plural,\n    one {unu persono}\n    other {# personoj}\n  } en konversacio.",
   "pm.new.aria": "Nova konversacio",
-  "pm.new.buttonTitle": "Komenci novan konversacion"
+  "pm.new.buttonTitle": "Komenci novan konversacion",
+  "pm.preview.you": "Vi: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "Nelegita",
+  "pm.select": "Elektu konversacion por legi ĝin.",
+  "pm.typing": "{count, plural, one {{name} tajpas…} other {{name} tajpas…}}"
 }

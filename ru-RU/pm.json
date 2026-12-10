@@ -14,5 +14,10 @@
   "pm.form.minimumParticipants": "Вам необходимо выбрать получателя.",
   "pm.form.maxParticipants": "В беседе могут участвовать не более {maxPeople, plural,\n    one {одного человека}\n    few {# людей}\n    many {# людей}\n    other {# людей}\n  }.",
   "pm.new.aria": "Новая беседа",
-  "pm.new.buttonTitle": "Начать новую беседу"
+  "pm.new.buttonTitle": "Начать новую беседу",
+  "pm.preview.you": "Вы: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "Не прочитано",
+  "pm.select": "Выберите беседу, чтобы прочитать её.",
+  "pm.typing": "{count, plural, one {{name} печатает…} other {{name} печатают…}}"
 }
