@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} moet een valide URL zijn",
   "simpleschema.regEx.9": "{label} moet een valide alfanumeriek ID zijn",
   "form.tags.remove": "{tag} verwijderen",
-  "form.tags.limit": "Je hebt {max} tags, het maximum. Verwijder er een om een andere toe te voegen.",
-  "form.tags.count": "{count} van {max} tags"
+  "form.tags.limit": "De limiet is {max}. Verwijder er een om een andere toe te voegen.",
+  "form.tags.count": "{count} van {max}"
 }

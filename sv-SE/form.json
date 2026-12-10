@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} måste vara en godkänd URL",
   "simpleschema.regEx.9": "{label} måste vara ett godkänt alfanumerisk ID",
   "form.tags.remove": "Ta bort {tag}",
-  "form.tags.limit": "Du har {max} taggar, det högsta antalet. Ta bort en för att lägga till en ny.",
-  "form.tags.count": "{count} av {max} taggar"
+  "form.tags.limit": "Gränsen är {max}. Ta bort en för att lägga till en ny.",
+  "form.tags.count": "{count} av {max}"
 }

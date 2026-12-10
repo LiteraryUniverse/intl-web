@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} უნდა იყოს მართალი URL",
   "simpleschema.regEx.9": "{label} უნდა იყოს მართალი ალფანუმერიკული ID",
   "form.tags.remove": "{tag}-ის წაშლა",
-  "form.tags.limit": "გაქვთ {max} ჭდე, ეს მაქსიმუმია. ახლის დასამატებლად წაშალეთ ერთი.",
-  "form.tags.count": "{count} / {max} ჭდიდან"
+  "form.tags.limit": "ლიმიტი არის {max}. ახლის დასამატებლად წაშალეთ ერთი.",
+  "form.tags.count": "{count} / {max}"
 }

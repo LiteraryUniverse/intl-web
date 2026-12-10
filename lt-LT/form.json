@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} turi būti galiojantis URL",
   "simpleschema.regEx.9": "{label} turi būti galiojantis alfanumerinis ID",
   "form.tags.remove": "Pašalinti {tag}",
-  "form.tags.limit": "Turite {max} žymių – daugiau negalima. Norėdami pridėti kitą, vieną pašalinkite.",
-  "form.tags.count": "{count} iš {max} žymių"
+  "form.tags.limit": "Riba – {max}. Norėdami pridėti kitą, vieną pašalinkite.",
+  "form.tags.count": "{count} iš {max}"
 }

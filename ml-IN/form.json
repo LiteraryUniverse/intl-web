@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} ഒരു സാധുവായ URL ആയിരിക്കണം",
   "simpleschema.regEx.9": "{label} ഒരു സാധുവായ അക്ഷരസംഖ്യാപരമായ ഐഡി ആയിരിക്കണം",
   "form.tags.remove": "{tag} നീക്കുക",
-  "form.tags.limit": "നിങ്ങൾക്ക് {max} ടാഗുകളുണ്ട്, ഇതാണ് പരമാവധി. മറ്റൊന്ന് ചേർക്കാൻ ഒന്ന് നീക്കുക.",
-  "form.tags.count": "{max}-ൽ {count} ടാഗുകൾ"
+  "form.tags.limit": "പരിധി {max} ആണ്. മറ്റൊന്ന് ചേർക്കാൻ ഒന്ന് നീക്കുക.",
+  "form.tags.count": "{max}-ൽ {count}"
 }

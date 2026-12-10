@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} musí být validní URL",
   "simpleschema.regEx.9": "{label} musí být validní alphanumerické ID",
   "form.tags.remove": "Odebrat {tag}",
-  "form.tags.limit": "Máte {max} štítků, víc jich mít nelze. Chcete-li přidat další, jeden odeberte.",
-  "form.tags.count": "{count} z {max} štítků"
+  "form.tags.limit": "Limit je {max}. Chcete-li přidat další položku, jednu odeberte.",
+  "form.tags.count": "{count} z {max}"
 }

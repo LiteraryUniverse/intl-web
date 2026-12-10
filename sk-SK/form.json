@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} musí byť validná URL adresa",
   "simpleschema.regEx.9": "{label} musí byť validné alfanumerické ID",
   "form.tags.remove": "Odstrániť {tag}",
-  "form.tags.limit": "Máte {max} štítkov, viac sa nedá. Ak chcete pridať ďalší, jeden odstráňte.",
-  "form.tags.count": "{count} z {max} štítkov"
+  "form.tags.limit": "Limit je {max}. Ak chcete pridať ďalšiu položku, jednu odstráňte.",
+  "form.tags.count": "{count} z {max}"
 }

@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} harus berupa URL yang valid",
   "simpleschema.regEx.9": "{label} harus berupa ID alfanumerik yang valid",
   "form.tags.remove": "Hapus {tag}",
-  "form.tags.limit": "Anda memiliki {max} tag, jumlah maksimum. Hapus satu untuk menambahkan yang lain.",
-  "form.tags.count": "{count} dari {max} tag"
+  "form.tags.limit": "Batasnya {max}. Hapus satu untuk menambahkan yang lain.",
+  "form.tags.count": "{count} dari {max}"
 }

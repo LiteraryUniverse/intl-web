@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} trebuie să fie un URL valid",
   "simpleschema.regEx.9": "{label} trebuie să fie un ID alfanumeric valid",
   "form.tags.remove": "Elimină {tag}",
-  "form.tags.limit": "Ai {max} etichete, numărul maxim. Elimină una ca să adaugi alta.",
-  "form.tags.count": "{count} din {max} etichete"
+  "form.tags.limit": "Limita este {max}. Elimină un element ca să adaugi altul.",
+  "form.tags.count": "{count} din {max}"
 }

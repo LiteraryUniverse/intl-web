@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} ei ole korrektne URL",
   "simpleschema.regEx.9": "{label} peab koosnema tähtedest ja numbritest",
   "form.tags.remove": "Eemalda {tag}",
-  "form.tags.limit": "Sul on {max} silti, rohkem ei saa. Uue lisamiseks eemalda üks.",
-  "form.tags.count": "{count}/{max} silti"
+  "form.tags.limit": "Piirang on {max}. Uue lisamiseks eemalda üks.",
+  "form.tags.count": "{count}/{max}"
 }

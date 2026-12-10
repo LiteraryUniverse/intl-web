@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} માન્ય URL હોવું જોઈએ",
   "simpleschema.regEx.9": "{label} માન્ય અક્ષરમાલામાંથી આઈડી હોવી જોઈએ",
   "form.tags.remove": "{tag} દૂર કરો",
-  "form.tags.limit": "તમારી પાસે {max} ટૅગ છે, જે મહત્તમ છે. બીજો ઉમેરવા માટે એક દૂર કરો.",
-  "form.tags.count": "{max}માંથી {count} ટૅગ"
+  "form.tags.limit": "મર્યાદા {max} છે. બીજો ઉમેરવા માટે એક દૂર કરો.",
+  "form.tags.count": "{max}માંથી {count}"
 }

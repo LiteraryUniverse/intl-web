@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} täytyy olla validi URL-osoite",
   "simpleschema.regEx.9": "{label} täytyy olla validi aakkosnumeerinen tunniste",
   "form.tags.remove": "Poista {tag}",
-  "form.tags.limit": "Sinulla on {max} tunnistetta, mikä on enimmäismäärä. Poista yksi lisätäksesi uuden.",
-  "form.tags.count": "{count}/{max} tunnistetta"
+  "form.tags.limit": "Enimmäismäärä on {max}. Poista yksi lisätäksesi uuden.",
+  "form.tags.count": "{count}/{max}"
 }

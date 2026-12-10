@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} dapat maging wastong URL",
   "simpleschema.regEx.9": "{label} dapat maging wastong alfanumerikong ID",
   "form.tags.remove": "Alisin ang {tag}",
-  "form.tags.limit": "Mayroon kang {max} tag, ang pinakamarami. Mag-alis ng isa para makapagdagdag ng iba.",
-  "form.tags.count": "{count} sa {max} tag"
+  "form.tags.limit": "Ang limitasyon ay {max}. Mag-alis ng isa para makapagdagdag ng iba.",
+  "form.tags.count": "{count} sa {max}"
 }
