@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} mesti menjadi alamat IPv4 yang sah",
   "simpleschema.regEx.7": "{label} mesti menjadi alamat IPv6 yang sah",
   "simpleschema.regEx.8": "{label} mesti menjadi URL yang sah",
-  "simpleschema.regEx.9": "{label} mesti menjadi ID alfanumerik yang sah"
+  "simpleschema.regEx.9": "{label} mesti menjadi ID alfanumerik yang sah",
+  "form.tags.remove": "Alih keluar {tag}",
+  "form.tags.limit": "Anda mempunyai {max} tag, jumlah maksimum. Alih keluar satu untuk menambah yang lain.",
+  "form.tags.count": "{count} daripada {max} tag"
 }

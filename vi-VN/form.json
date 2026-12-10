@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} phải là một địa chỉ IPv4 hợp lệ",
   "simpleschema.regEx.7": "{label} phải là một địa chỉ IPv6 hợp lệ",
   "simpleschema.regEx.8": "{label} phải là một URL hợp lệ",
-  "simpleschema.regEx.9": "{label} phải là một ID chữ số và chữ cái hợp lệ"
+  "simpleschema.regEx.9": "{label} phải là một ID chữ số và chữ cái hợp lệ",
+  "form.tags.remove": "Xóa {tag}",
+  "form.tags.limit": "Bạn có {max} thẻ, mức tối đa. Hãy xóa một thẻ để thêm thẻ khác.",
+  "form.tags.count": "{count}/{max} thẻ"
 }

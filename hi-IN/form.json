@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} एक मान्य IPv4 पता होना चाहिए",
   "simpleschema.regEx.7": "{label} एक मान्य IPv6 पता होना चाहिए",
   "simpleschema.regEx.8": "{label} एक मान्य URL होना चाहिए",
-  "simpleschema.regEx.9": "{label} एक मान्य अल्फान्यूमेरिक आईडी होना चाहिए"
+  "simpleschema.regEx.9": "{label} एक मान्य अल्फान्यूमेरिक आईडी होना चाहिए",
+  "form.tags.remove": "{tag} हटाएँ",
+  "form.tags.limit": "आपके पास {max} टैग हैं, जो अधिकतम है। दूसरा जोड़ने के लिए एक हटाएँ।",
+  "form.tags.count": "{max} में से {count} टैग"
 }

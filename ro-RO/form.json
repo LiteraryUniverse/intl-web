@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} trebuie să fie o adresă IPv4 validă",
   "simpleschema.regEx.7": "{label} trebuie să fie o adresă IPv6 validă",
   "simpleschema.regEx.8": "{label} trebuie să fie un URL valid",
-  "simpleschema.regEx.9": "{label} trebuie să fie un ID alfanumeric valid"
+  "simpleschema.regEx.9": "{label} trebuie să fie un ID alfanumeric valid",
+  "form.tags.remove": "Elimină {tag}",
+  "form.tags.limit": "Ai {max} etichete, numărul maxim. Elimină una ca să adaugi alta.",
+  "form.tags.count": "{count} din {max} etichete"
 }

@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} ఒక మాన్యత పొందిన IPv4 చిరునామా అయింది",
   "simpleschema.regEx.7": "{label} ఒక మాన్యత పొందిన IPv6 చిరునామా అయింది",
   "simpleschema.regEx.8": "{label} ఒక మాన్యత పొందిన URL అయింది",
-  "simpleschema.regEx.9": "{label} ఒక మాన్యత పొందిన అక్షరసమంఖ్య ఐడి అయింది"
+  "simpleschema.regEx.9": "{label} ఒక మాన్యత పొందిన అక్షరసమంఖ్య ఐడి అయింది",
+  "form.tags.remove": "{tag} తొలగించు",
+  "form.tags.limit": "మీకు {max} ట్యాగ్‌లు ఉన్నాయి, ఇదే గరిష్ఠం. మరొకటి జోడించడానికి ఒకదాన్ని తొలగించండి.",
+  "form.tags.count": "{max}లో {count} ట్యాగ్‌లు"
 }

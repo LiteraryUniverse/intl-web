@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} একটি বৈধ IPv4 ঠিকানা হতে হবে",
   "simpleschema.regEx.7": "{label} একটি বৈধ IPv6 ঠিকানা হতে হবে",
   "simpleschema.regEx.8": "{label} একটি বৈধ URL হতে হবে",
-  "simpleschema.regEx.9": "{label} একটি বৈধ আলফানিউমেরিক আইডি হতে হবে"
+  "simpleschema.regEx.9": "{label} একটি বৈধ আলফানিউমেরিক আইডি হতে হবে",
+  "form.tags.remove": "{tag} আঁতৰাওক",
+  "form.tags.limit": "আপোনাৰ {max}টা টেগ আছে, এয়াই সৰ্বাধিক। আন এটা যোগ কৰিবলৈ এটা আঁতৰাওক।",
+  "form.tags.count": "{max}ৰ ভিতৰত {count}টা টেগ"
 }

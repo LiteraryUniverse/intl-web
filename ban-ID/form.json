@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} patut alamat IPv4 sané valid",
   "simpleschema.regEx.7": "{label} patut alamat IPv6 sané valid",
   "simpleschema.regEx.8": "{label} patut URL sané valid",
-  "simpleschema.regEx.9": "{label} patut ID alfanumerik sané valid"
+  "simpleschema.regEx.9": "{label} patut ID alfanumerik sané valid",
+  "form.tags.remove": "Icalang {tag}",
+  "form.tags.limit": "Ragané madué {max} tag, akéhné sané kaon. Icalang asiki anggén nambahin sané anyar.",
+  "form.tags.count": "{count} saking {max} tag"
 }

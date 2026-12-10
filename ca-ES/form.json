@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} ha de ser una adreça de IPv4 vàlida",
   "simpleschema.regEx.7": "{label} ha de ser una adreça de IPv6 vàlida",
   "simpleschema.regEx.8": "{label} ha de ser un URL vàlid",
-  "simpleschema.regEx.9": "{label} ha de ser un ID alfanumèric"
+  "simpleschema.regEx.9": "{label} ha de ser un ID alfanumèric",
+  "form.tags.remove": "Treu {tag}",
+  "form.tags.limit": "Tens {max} etiquetes, el màxim que pots tenir. Treu-ne una per afegir-ne una altra.",
+  "form.tags.count": "{count} de {max} etiquetes"
 }

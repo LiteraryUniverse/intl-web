@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} må være en gyldig IPv4-adresse",
   "simpleschema.regEx.7": "{label} må være en gyldig IPv6-adresse",
   "simpleschema.regEx.8": "{label} må være en gyldig URL",
-  "simpleschema.regEx.9": "{label} må være en gyldig alfanumerisk ID"
+  "simpleschema.regEx.9": "{label} må være en gyldig alfanumerisk ID",
+  "form.tags.remove": "Fjern {tag}",
+  "form.tags.limit": "Du har {max} tagger, som er maksimum. Fjern én for å legge til en ny.",
+  "form.tags.count": "{count} av {max} tagger"
 }

@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} måste vara i ett godkänt IPv4 format",
   "simpleschema.regEx.7": "{label} måste vara i ett godkänt IPv6 format",
   "simpleschema.regEx.8": "{label} måste vara en godkänd URL",
-  "simpleschema.regEx.9": "{label} måste vara ett godkänt alfanumerisk ID"
+  "simpleschema.regEx.9": "{label} måste vara ett godkänt alfanumerisk ID",
+  "form.tags.remove": "Ta bort {tag}",
+  "form.tags.limit": "Du har {max} taggar, det högsta antalet. Ta bort en för att lägga till en ny.",
+  "form.tags.count": "{count} av {max} taggar"
 }

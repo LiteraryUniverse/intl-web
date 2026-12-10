@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "Το πεδίο {label} πρέπει να είναι μια έγκυρη διεύθυνση IPv4",
   "simpleschema.regEx.7": "Το πεδίο {label} πρέπει να είναι μια έγκυρη διεύθυνση IPv6",
   "simpleschema.regEx.8": "Το πεδίο {label} πρέπει να είναι μια έγκυρη διεύθυνση URL",
-  "simpleschema.regEx.9": "Το πεδίο {label} πρέπει να είναι ένα έγκυρο ID"
+  "simpleschema.regEx.9": "Το πεδίο {label} πρέπει να είναι ένα έγκυρο ID",
+  "form.tags.remove": "Αφαίρεση {tag}",
+  "form.tags.limit": "Έχετε {max} ετικέτες, το μέγιστο επιτρεπτό. Αφαιρέστε μία για να προσθέσετε άλλη.",
+  "form.tags.count": "{count} από {max} ετικέτες"
 }

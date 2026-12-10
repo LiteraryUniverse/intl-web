@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} musí byť validná IPv4 adresa",
   "simpleschema.regEx.7": "{label} musí byť validná IPv6 adresa",
   "simpleschema.regEx.8": "{label} musí byť validná URL adresa",
-  "simpleschema.regEx.9": "{label} musí byť validné alfanumerické ID"
+  "simpleschema.regEx.9": "{label} musí byť validné alfanumerické ID",
+  "form.tags.remove": "Odstrániť {tag}",
+  "form.tags.limit": "Máte {max} štítkov, viac sa nedá. Ak chcete pridať ďalší, jeden odstráňte.",
+  "form.tags.count": "{count} z {max} štítkov"
 }

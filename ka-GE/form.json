@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} უნდა იყოს მართალი IPv4 მისამართი",
   "simpleschema.regEx.7": "{label} უნდა იყოს მართალი IPv6 მისამართი",
   "simpleschema.regEx.8": "{label} უნდა იყოს მართალი URL",
-  "simpleschema.regEx.9": "{label} უნდა იყოს მართალი ალფანუმერიკული ID"
+  "simpleschema.regEx.9": "{label} უნდა იყოს მართალი ალფანუმერიკული ID",
+  "form.tags.remove": "{tag}-ის წაშლა",
+  "form.tags.limit": "გაქვთ {max} ჭდე, ეს მაქსიმუმია. ახლის დასამატებლად წაშალეთ ერთი.",
+  "form.tags.count": "{count} / {max} ჭდიდან"
 }

@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} 必須是有效的IPv4地址",
   "simpleschema.regEx.7": "{label} 必須是有效的IPv6地址",
   "simpleschema.regEx.8": "{label} 必須是有效的URL",
-  "simpleschema.regEx.9": "{label} 必須是有效的字母數字ID"
+  "simpleschema.regEx.9": "{label} 必須是有效的字母數字ID",
+  "form.tags.remove": "移除{tag}",
+  "form.tags.limit": "你已有 {max} 個標籤，已達上限。請先移除一個再新增。",
+  "form.tags.count": "{count}/{max} 個標籤"
 }

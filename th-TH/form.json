@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} ต้องเป็นที่อยู่ IP รูปแบบ IPv4 ที่ถูกต้อง",
   "simpleschema.regEx.7": "{label} ต้องเป็นที่อยู่ IP รูปแบบ IPv6 ที่ถูกต้อง",
   "simpleschema.regEx.8": "{label} ต้องเป็น URL ที่ถูกต้อง",
-  "simpleschema.regEx.9": "{label} ต้องเป็น ID ที่มีตัวอักษรและตัวเลขเท่านั้น"
+  "simpleschema.regEx.9": "{label} ต้องเป็น ID ที่มีตัวอักษรและตัวเลขเท่านั้น",
+  "form.tags.remove": "นำ {tag} ออก",
+  "form.tags.limit": "คุณมีแท็ก {max} รายการ ซึ่งเป็นจำนวนสูงสุด นำออกหนึ่งรายการเพื่อเพิ่มรายการใหม่",
+  "form.tags.count": "แท็ก {count} จาก {max}"
 }

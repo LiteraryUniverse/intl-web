@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} मान्य IPv4 ठेगाना हुनुपर्छ",
   "simpleschema.regEx.7": "{label} मान्य IPv6 ठेगाना हुनुपर्छ",
   "simpleschema.regEx.8": "{label} मान्य URL हुनुपर्छ",
-  "simpleschema.regEx.9": "{label} मान्य अल्फान्यूमेरिक पहिचान हुनुपर्छ"
+  "simpleschema.regEx.9": "{label} मान्य अल्फान्यूमेरिक पहिचान हुनुपर्छ",
+  "form.tags.remove": "{tag} हटाउनुहोस्",
+  "form.tags.limit": "तपाईंसँग {max} ट्याग छन्, जुन अधिकतम हो। अर्को थप्न एउटा हटाउनुहोस्।",
+  "form.tags.count": "{max} मध्ये {count} ट्याग"
 }

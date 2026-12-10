@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} має бути коректною IPv4 адресою",
   "simpleschema.regEx.7": "{label} має бути коректною IPv6 адресою",
   "simpleschema.regEx.8": "{label} має бути коректним URL",
-  "simpleschema.regEx.9": "{label} має бути коректним ідентифікатором"
+  "simpleschema.regEx.9": "{label} має бути коректним ідентифікатором",
+  "form.tags.remove": "Видалити {tag}",
+  "form.tags.limit": "У вас {max} тегів — це максимум. Видаліть один, щоб додати інший.",
+  "form.tags.count": "{count} з {max} тегів"
 }

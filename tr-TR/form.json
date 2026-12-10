@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} geçerli bir IPv4 adresi olmalı",
   "simpleschema.regEx.7": "{label} geçerli bir IPv6 adresi olmalı",
   "simpleschema.regEx.8": "{label} geçerli bir URL olmalı",
-  "simpleschema.regEx.9": "{label} geçerli bir alfasayısal ID olmalı"
+  "simpleschema.regEx.9": "{label} geçerli bir alfasayısal ID olmalı",
+  "form.tags.remove": "{tag} etiketini kaldır",
+  "form.tags.limit": "{max} etiketiniz var, bu en fazla sayıdır. Başka bir tane eklemek için birini kaldırın.",
+  "form.tags.count": "{count}/{max} etiket"
 }

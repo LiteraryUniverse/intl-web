@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} érvényes IPv4 címnek kell lennie",
   "simpleschema.regEx.7": "{label} érvényes IPv6 címnek kell lennie",
   "simpleschema.regEx.8": "{label} érvényes URL címnek kell lennie",
-  "simpleschema.regEx.9": "{label} érvényes alfanumerikus azonosítónak kell lennie"
+  "simpleschema.regEx.9": "{label} érvényes alfanumerikus azonosítónak kell lennie",
+  "form.tags.remove": "{tag} eltávolítása",
+  "form.tags.limit": "{max} címkéd van, ennél több nem lehet. Újabb hozzáadásához távolíts el egyet.",
+  "form.tags.count": "{count}/{max} címke"
 }

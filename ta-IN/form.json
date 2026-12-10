@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} செல்லுபடியான IPv4 முகவரி இருக்க வேண்டும்",
   "simpleschema.regEx.7": "{label} செல்லுபடியான IPv6 முகவரி இருக்க வேண்டும்",
   "simpleschema.regEx.8": "{label} செல்லுபடியான URL இருக்க வேண்டும்",
-  "simpleschema.regEx.9": "{label} செல்லுபடியான எண்ணிக்கையற்ற ஐடி இருக்க வேண்டும்"
+  "simpleschema.regEx.9": "{label} செல்லுபடியான எண்ணிக்கையற்ற ஐடி இருக்க வேண்டும்",
+  "form.tags.remove": "{tag} நீக்கு",
+  "form.tags.limit": "உங்களிடம் {max} குறிச்சொற்கள் உள்ளன, இதுவே அதிகபட்சம். இன்னொன்றைச் சேர்க்க ஒன்றை நீக்கவும்.",
+  "form.tags.count": "{max} இல் {count} குறிச்சொற்கள்"
 }

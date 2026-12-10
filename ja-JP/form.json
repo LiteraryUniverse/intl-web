@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} は有効なIPv4アドレスを入力してください。",
   "simpleschema.regEx.7": "{label} は有効なIPv6アドレスで入力してください",
   "simpleschema.regEx.8": "{label} は有効なURLを入力してください",
-  "simpleschema.regEx.9": "{label} は英数字で入力してください"
+  "simpleschema.regEx.9": "{label} は英数字で入力してください",
+  "form.tags.remove": "{tag}を削除",
+  "form.tags.limit": "タグは{max}個までです。追加するには1つ削除してください。",
+  "form.tags.count": "{count}/{max}個のタグ"
 }

@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} täytyy olla validi IPv4-osoite",
   "simpleschema.regEx.7": "{label} täytyy olla validi IPv6-osoite",
   "simpleschema.regEx.8": "{label} täytyy olla validi URL-osoite",
-  "simpleschema.regEx.9": "{label} täytyy olla validi aakkosnumeerinen tunniste"
+  "simpleschema.regEx.9": "{label} täytyy olla validi aakkosnumeerinen tunniste",
+  "form.tags.remove": "Poista {tag}",
+  "form.tags.limit": "Sinulla on {max} tunnistetta, mikä on enimmäismäärä. Poista yksi lisätäksesi uuden.",
+  "form.tags.count": "{count}/{max} tunnistetta"
 }

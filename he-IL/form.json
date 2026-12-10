@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} חייב להיות כתובת IP תקינה (IPv4)",
   "simpleschema.regEx.7": "{label} חייב להיות כתובת IP תקינה (IPv6)",
   "simpleschema.regEx.8": "{label} חייב להיות כתובת URL תקינה",
-  "simpleschema.regEx.9": "{label} חייב להיות מזהה אלפאנומרי תקין"
+  "simpleschema.regEx.9": "{label} חייב להיות מזהה אלפאנומרי תקין",
+  "form.tags.remove": "הסרת {tag}",
+  "form.tags.limit": "יש לך {max} תגיות, המספר המרבי. יש להסיר תגית אחת כדי להוסיף אחרת.",
+  "form.tags.count": "{count} מתוך {max} תגיות"
 }

@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} moet 'n geldige IPv4-adres wees",
   "simpleschema.regEx.7": "{label} moet 'n geldige IPv6-adres wees",
   "simpleschema.regEx.8": "{label} moet 'n geldige URL wees",
-  "simpleschema.regEx.9": "{label} moet 'n geldige alfanumeriese ID wees"
+  "simpleschema.regEx.9": "{label} moet 'n geldige alfanumeriese ID wees",
+  "form.tags.remove": "Verwyder {tag}",
+  "form.tags.limit": "Jy het {max} etikette, die meeste wat jy kan hou. Verwyder een om nog een by te voeg.",
+  "form.tags.count": "{count} van {max} etikette"
 }

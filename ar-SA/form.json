@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} يجب أن يكون عنوان IP صالح (IPv4)",
   "simpleschema.regEx.7": "{label} يجب أن يكون عنوان IP صالح (IPv6)",
   "simpleschema.regEx.8": "{label} يجب أن يكون رابط صالح",
-  "simpleschema.regEx.9": "{label} يجب أن يكون معرف أبجدي رقمي صالح"
+  "simpleschema.regEx.9": "{label} يجب أن يكون معرف أبجدي رقمي صالح",
+  "form.tags.remove": "إزالة {tag}",
+  "form.tags.limit": "لديك {max} علامة، وهو الحد الأقصى. احذف واحدة لإضافة أخرى.",
+  "form.tags.count": "{count} من {max} علامة"
 }

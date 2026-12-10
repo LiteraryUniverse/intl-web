@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} dapat maging wastong IPv4 address",
   "simpleschema.regEx.7": "{label} dapat maging wastong IPv6 address",
   "simpleschema.regEx.8": "{label} dapat maging wastong URL",
-  "simpleschema.regEx.9": "{label} dapat maging wastong alfanumerikong ID"
+  "simpleschema.regEx.9": "{label} dapat maging wastong alfanumerikong ID",
+  "form.tags.remove": "Alisin ang {tag}",
+  "form.tags.limit": "Mayroon kang {max} tag, ang pinakamarami. Mag-alis ng isa para makapagdagdag ng iba.",
+  "form.tags.count": "{count} sa {max} tag"
 }

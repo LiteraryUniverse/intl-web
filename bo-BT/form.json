@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} ནོར་མེད་པའི་ IPv4 ཁ་བྱང་ཡིན་དགོས།",
   "simpleschema.regEx.7": "{label} ནོར་མེད་པའི་ IPv6 ཁ་བྱང་ཡིན་དགོས།",
   "simpleschema.regEx.8": "{label} ནོར་མེད་པའི་ URL ཡིན་དགོས།",
-  "simpleschema.regEx.9": "{label} ནོར་མེད་པའི་ཡི་གེ་དང་ཨང་གྲངས་ཀྱི་ ID ཡིན་དགོས།"
+  "simpleschema.regEx.9": "{label} ནོར་མེད་པའི་ཡི་གེ་དང་ཨང་གྲངས་ཀྱི་ ID ཡིན་དགོས།",
+  "form.tags.remove": "{tag} སུབ།",
+  "form.tags.limit": "ཁྱེད་ལ་རྟགས་ {max} ཡོད། དེ་ནི་མང་ཤོས་ཡིན། གསར་པ་ཞིག་སྣོན་པར་གཅིག་སུབ་རོགས།",
+  "form.tags.count": "རྟགས་ {max} ལས་ {count}"
 }

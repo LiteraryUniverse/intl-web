@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} devas esti valida IPv4 adreso",
   "simpleschema.regEx.7": "{label} devas esti valida IPv6 adreso",
   "simpleschema.regEx.8": "{label} devas esti valida URL",
-  "simpleschema.regEx.9": "{label} devas esti valida alfanumerika ID"
+  "simpleschema.regEx.9": "{label} devas esti valida alfanumerika ID",
+  "form.tags.remove": "Forigi {tag}",
+  "form.tags.limit": "Vi havas {max} etikedojn, la plej multajn eblajn. Forigu unu por aldoni alian.",
+  "form.tags.count": "{count} el {max} etikedoj"
 }

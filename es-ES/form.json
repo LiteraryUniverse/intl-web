@@ -53,5 +53,8 @@
   "simpleschema.regEx.6": "{label} tiene que ser una dirección de IPv4 válida",
   "simpleschema.regEx.7": "{label} tiene que ser una dirección de IPv6 válida",
   "simpleschema.regEx.8": "{label} tiene que ser una URL válida",
-  "simpleschema.regEx.9": "{label} tiene que ser un ID alfanumérico"
+  "simpleschema.regEx.9": "{label} tiene que ser un ID alfanumérico",
+  "form.tags.remove": "Quitar {tag}",
+  "form.tags.limit": "Tienes {max} etiquetas, el máximo permitido. Quita una para añadir otra.",
+  "form.tags.count": "{count} de {max} etiquetas"
 }
