@@ -116,7 +116,7 @@
   "theWay.readerLevel.pathStart": "1. Seviyeye ulaşmak için ilk bölümünüzü okuyun.",
   "theWay.readerLevel.getStarted": "Okuyacak bir hikaye bulun",
   "theWay.readerLevel.top": "En yüksek okuyucu seviyesine ulaştınız.",
-  "theWay.readerLevel.about": "Okuyucu seviyeniz siz okudukça, kütüphanenize eser kaydettikçe ve yorum yazdıkça yükselir. Ulaştığınız seviye sizde kalır ve onu yalnızca siz görebilirsiniz.",
+  "theWay.readerLevel.about": "Okuyucu seviyeniz siz okudukça, kütüphanenize eser kaydettikçe, yorum yazdıkça ve gönderi paylaştıkça yükselir. Ulaştığınız seviye sizde kalır ve onu yalnızca siz görebilirsiniz.",
   "theWay.readerLevel.stats.chapters": "Okunan bölümler",
   "theWay.readerLevel.stats.stories": "Okunan hikayeler",
   "theWay.readerLevel.stats.days": "Okuma yapılan günler",

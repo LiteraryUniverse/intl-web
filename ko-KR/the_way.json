@@ -116,7 +116,7 @@
   "theWay.readerLevel.pathStart": "첫 챕터를 읽고 레벨 1에 도달하세요.",
   "theWay.readerLevel.getStarted": "읽을 스토리 찾기",
   "theWay.readerLevel.top": "가장 높은 독자 레벨에 도달했습니다.",
-  "theWay.readerLevel.about": "독자 레벨은 작품을 읽고, 라이브러리에 저장하고, 댓글을 남길수록 올라갑니다. 한번 도달한 레벨은 계속 유지되며, 나만 볼 수 있습니다.",
+  "theWay.readerLevel.about": "독자 레벨은 작품을 읽고, 라이브러리에 저장하고, 댓글과 게시물을 쓸수록 올라갑니다. 한번 도달한 레벨은 계속 유지되며, 나만 볼 수 있습니다.",
   "theWay.readerLevel.stats.chapters": "읽은 챕터",
   "theWay.readerLevel.stats.stories": "읽은 스토리",
   "theWay.readerLevel.stats.days": "읽은 날",

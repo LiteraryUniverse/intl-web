@@ -116,7 +116,7 @@
   "theWay.readerLevel.pathStart": "最初の章を読んで、レベル 1 に到達しましょう。",
   "theWay.readerLevel.getStarted": "読む物語を探す",
   "theWay.readerLevel.top": "最高の読者レベルに到達しました。",
-  "theWay.readerLevel.about": "読者レベルは、作品を読んだり、ライブラリーに保存したり、コメントしたりすることで上がります。到達したレベルが下がることはなく、あなただけが確認できます。",
+  "theWay.readerLevel.about": "読者レベルは、作品を読んだり、ライブラリーに保存したり、コメントや投稿をしたりすることで上がります。到達したレベルが下がることはなく、あなただけが確認できます。",
   "theWay.readerLevel.stats.chapters": "読んだ章",
   "theWay.readerLevel.stats.stories": "読んだ物語",
   "theWay.readerLevel.stats.days": "読んだ日数",
