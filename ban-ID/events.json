@@ -62,6 +62,7 @@
   "events.notFound": "Acara puniki nénten wénten.",
   "events.translation.remove": "Kutang terjemahan",
   "events.translation.removeConfirm": "Kutang terjemahan puniki?",
+  "events.translation.removeExplain": "Wastan miwah deskripsi {language} acara puniki pacang kakutang. Sane asli miwah terjemahan sane lianan kantun.",
   "events.special.label": "Acara khusus",
   "events.special.notice": "Acara khusus: sami sané sampun check-in ngamolihang lencana ring profilnyané.",
   "events.checkIn.summary": "{checkedIn, number} saking {total, number} sampun check-in",

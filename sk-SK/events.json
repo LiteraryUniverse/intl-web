@@ -62,6 +62,7 @@
   "events.notFound": "Táto udalosť neexistuje.",
   "events.translation.remove": "Odstrániť preklad",
   "events.translation.removeConfirm": "Odstrániť tento preklad?",
+  "events.translation.removeExplain": "Názov a popis tejto udalosti v jazyku {language} sa odstránia. Originál a ostatné preklady zostanú.",
   "events.special.label": "Špeciálne podujatie",
   "events.special.notice": "Špeciálne podujatie: každý, kto je odbavený, ho získa ako odznak na svojom profile.",
   "events.checkIn.summary": "Odbavených: {checkedIn, number} z {total, number}",

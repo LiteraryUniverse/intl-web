@@ -62,6 +62,7 @@
   "events.notFound": "Sự kiện này không tồn tại.",
   "events.translation.remove": "Xóa bản dịch",
   "events.translation.removeConfirm": "Xóa bản dịch này?",
+  "events.translation.removeExplain": "Tên và mô tả bằng {language} của sự kiện này sẽ bị xóa. Bản gốc và các bản dịch khác vẫn được giữ.",
   "events.special.label": "Sự kiện đặc biệt",
   "events.special.notice": "Sự kiện đặc biệt: mọi người đã điểm danh sẽ nhận huy hiệu trên hồ sơ của mình.",
   "events.checkIn.summary": "Đã điểm danh {checkedIn, number}/{total, number} người",

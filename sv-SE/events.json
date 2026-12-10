@@ -62,6 +62,7 @@
   "events.notFound": "Det här evenemanget finns inte.",
   "events.translation.remove": "Ta bort översättning",
   "events.translation.removeConfirm": "Ta bort den här översättningen?",
+  "events.translation.removeExplain": "Evenemangets namn och beskrivning på {language} raderas. Originalet och de andra översättningarna finns kvar.",
   "events.special.label": "Speciellt evenemang",
   "events.special.notice": "Speciellt evenemang: alla som har checkat in får det som en badge på sin profil.",
   "events.checkIn.summary": "{checkedIn, number} av {total, number} har checkat in",

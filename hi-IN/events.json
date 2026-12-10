@@ -62,6 +62,7 @@
   "events.notFound": "यह इवेंट मौजूद नहीं है।",
   "events.translation.remove": "अनुवाद हटाएँ",
   "events.translation.removeConfirm": "इस अनुवाद को हटाएँ?",
+  "events.translation.removeExplain": "इस इवेंट का {language} नाम और विवरण हटा दिया जाएगा। मूल और बाकी अनुवाद बने रहेंगे।",
   "events.special.label": "विशेष इवेंट",
   "events.special.notice": "विशेष इवेंट: जिन लोगों ने चेक-इन किया है, उन्हें अपनी प्रोफ़ाइल पर इसका बैज मिलता है।",
   "events.checkIn.summary": "{total, number} में से {checkedIn, number} ने चेक-इन किया",

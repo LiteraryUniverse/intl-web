@@ -62,6 +62,7 @@
   "events.notFound": "هذا الحدث غير موجود.",
   "events.translation.remove": "إزالة الترجمة",
   "events.translation.removeConfirm": "إزالة هذه الترجمة؟",
+  "events.translation.removeExplain": "سيُحذف اسم هذه الفعالية ووصفها باللغة {language}. يبقى الأصل والترجمات الأخرى.",
   "events.special.label": "فعالية خاصة",
   "events.special.notice": "فعالية خاصة: يحصل كل من سُجّل حضوره على شارة في ملفه الشخصي.",
   "events.checkIn.summary": "تم تسجيل حضور {checkedIn, number} من {total, number}",

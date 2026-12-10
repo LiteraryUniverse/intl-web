@@ -62,6 +62,7 @@
   "events.notFound": "Tätä tapahtumaa ei ole olemassa.",
   "events.translation.remove": "Poista käännös",
   "events.translation.removeConfirm": "Poistetaanko tämä käännös?",
+  "events.translation.removeExplain": "Tämän tapahtuman nimi ja kuvaus kielellä {language} poistetaan. Alkuperäinen ja muut käännökset säilyvät.",
   "events.special.label": "Erikoistapahtuma",
   "events.special.notice": "Erikoistapahtuma: kaikki paikalle kirjautuneet saavat sen merkkinä profiiliinsa.",
   "events.checkIn.summary": "{checkedIn, number} / {total, number} kirjautunut paikalle",

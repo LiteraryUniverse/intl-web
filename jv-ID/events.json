@@ -62,6 +62,7 @@
   "events.notFound": "Acara iki ora ana.",
   "events.translation.remove": "Busak terjemahan",
   "events.translation.removeConfirm": "Busak terjemahan iki?",
+  "events.translation.removeExplain": "Jeneng lan katrangan {language} acara iki bakal dibusak. Sing asli lan terjemahan liyane tetep ana.",
   "events.special.label": "Acara khusus",
   "events.special.notice": "Acara khusus: saben wong sing wis check-in entuk lencana ing profil.",
   "events.checkIn.summary": "{checkedIn, number} saka {total, number} wis check-in",

@@ -62,6 +62,7 @@
   "events.notFound": "Acest eveniment nu există.",
   "events.translation.remove": "Elimină traducerea",
   "events.translation.removeConfirm": "Elimini această traducere?",
+  "events.translation.removeExplain": "Numele și descrierea în {language} ale acestui eveniment vor fi șterse. Originalul și celelalte traduceri rămân.",
   "events.special.label": "Eveniment special",
   "events.special.notice": "Eveniment special: toți cei care au făcut check-in primesc o insignă pe profil.",
   "events.checkIn.summary": "Check-in efectuat de {checkedIn, number} din {total, number}",
