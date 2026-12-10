@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "Uaslódáil comhad íomhá le do thoil",
   "common.upload.error.remove": "Níorbh fhéidir an íomhá a bhaint. Bain triail eile as.",
   "common.upload.error.tooLarge": "Ní mór don íomhá a bheith níos lú ná 5MB",
+  "common.upload.formatsAndSize": "JPG, PNG nó WebP, suas le {size} MB.",
   "common.upload.error.unsupportedType": "Uaslódáil cineál íomhá a dtacaítear leis le do thoil",
   "common.upload.recommendedSize": "Méid molta: {width}×{height} px ({ratio}) — oibríonn íomhánna níos mó leis an gcóimheas céanna freisin.",
   "common.upload.recommendedSizeLimit": "Méid molta: {width}×{height} px ({ratio}). Oibríonn íomhánna suas le {maxWidth}×{maxHeight} px freisin.",

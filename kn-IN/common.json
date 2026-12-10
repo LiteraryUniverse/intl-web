@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "ದಯವಿಟ್ಟು ಚಿತ್ರ ಫೈಲ್ ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
   "common.upload.error.remove": "ಚಿತ್ರ ತೆಗೆದುಹಾಕಲು ವಿಫಲವಾಗಿದೆ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
   "common.upload.error.tooLarge": "ಚಿತ್ರ 5MB ಗಿಂತ ಕಡಿಮೆ ಇರಬೇಕು",
+  "common.upload.formatsAndSize": "JPG, PNG ಅಥವಾ WebP, {size} MB ವರೆಗೆ.",
   "common.upload.error.unsupportedType": "ದಯವಿಟ್ಟು ಬೆಂಬಲಿತ ಚಿತ್ರ ಪ್ರಕಾರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
   "common.upload.recommendedSize": "ಶಿಫಾರಸು ಮಾಡಿದ ಗಾತ್ರ: {width}×{height} px ({ratio}) — ಅದೇ ಅನುಪಾತದ ದೊಡ್ಡ ಚಿತ್ರಗಳೂ ಕೆಲಸ ಮಾಡುತ್ತವೆ.",
   "common.upload.recommendedSizeLimit": "ಶಿಫಾರಸು ಮಾಡಿದ ಗಾತ್ರ: {width}×{height} px ({ratio}). {maxWidth}×{maxHeight} px ವರೆಗಿನ ಚಿತ್ರಗಳೂ ಕೆಲಸ ಮಾಡುತ್ತವೆ.",

@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "Palun laadige üles pildifail",
   "common.upload.error.remove": "Pildi eemaldamine ebaõnnestus. Palun proovige uuesti.",
   "common.upload.error.tooLarge": "Pilt peab olema väiksem kui 5 MB",
+  "common.upload.formatsAndSize": "JPG, PNG või WebP, kuni {size} MB.",
   "common.upload.error.unsupportedType": "Palun laadige üles toetatud pilditüüp",
   "common.upload.recommendedSize": "Soovitatav suurus: {width}×{height} px ({ratio}) — sama kuvasuhtega suuremad pildid sobivad samuti.",
   "common.upload.recommendedSizeLimit": "Soovitatav suurus: {width}×{height} px ({ratio}). Sobivad ka pildid kuni {maxWidth}×{maxHeight} px.",

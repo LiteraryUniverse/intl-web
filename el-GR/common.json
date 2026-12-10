@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "Παρακαλούμε μεταφορτώστε ένα αρχείο εικόνας",
   "common.upload.error.remove": "Αποτυχία αφαίρεσης της εικόνας. Παρακαλούμε δοκιμάστε ξανά.",
   "common.upload.error.tooLarge": "Η εικόνα πρέπει να είναι μικρότερη από 5MB",
+  "common.upload.formatsAndSize": "JPG, PNG ή WebP, έως {size} MB.",
   "common.upload.error.unsupportedType": "Παρακαλούμε μεταφορτώστε έναν υποστηριζόμενο τύπο εικόνας",
   "common.upload.recommendedSize": "Συνιστώμενο μέγεθος: {width}×{height} px ({ratio}) — μεγαλύτερες εικόνες με την ίδια αναλογία λειτουργούν επίσης.",
   "common.upload.recommendedSizeLimit": "Συνιστώμενο μέγεθος: {width}×{height} px ({ratio}). Λειτουργούν επίσης εικόνες έως {maxWidth}×{maxHeight} px.",

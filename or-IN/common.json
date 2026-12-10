@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "ଦୟାକରି ଏକ ଛବି ଫାଇଲ୍ ଅପଲୋଡ୍ କରନ୍ତୁ",
   "common.upload.error.remove": "ଛବି ହଟାଇବାରେ ବିଫଳ। ଦୟାକରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
   "common.upload.error.tooLarge": "ଛବି 5MBରୁ କମ୍ ହେବା ଆବଶ୍ୟକ",
+  "common.upload.formatsAndSize": "JPG, PNG କିମ୍ବା WebP, {size} MB ପର୍ଯ୍ୟନ୍ତ।",
   "common.upload.error.unsupportedType": "ଦୟାକରି ଏକ ସମର୍ଥିତ ଛବି ପ୍ରକାର ଅପଲୋଡ୍ କରନ୍ତୁ",
   "common.upload.recommendedSize": "ସୁପାରିଶ କରାଯାଇଥିବା ଆକାର: {width}×{height} px ({ratio}) — ସମାନ ଅନୁପାତର ବଡ଼ ଚିତ୍ର ମଧ୍ୟ ଚଳେ।",
   "common.upload.recommendedSizeLimit": "ସୁପାରିଶ କରାଯାଇଥିବା ଆକାର: {width}×{height} px ({ratio})। {maxWidth}×{maxHeight} px ପର୍ଯ୍ୟନ୍ତ ଚିତ୍ର ମଧ୍ୟ ଚଳେ।",

@@ -681,6 +681,7 @@
   "workshop.theWay.overallStats.genresDesc": "Жанри, у яких ви пишете",
   "workshop.image": "Зображення",
   "workshop.cover.change": "Змінити обкладинку",
+  "workshop.cover.uploadFromComputer": "Завантажити зображення з комп'ютера",
   "workshop.cover.add": "Додати обкладинку",
   "workshop.cover.preview": "Перегляд обкладинки",
   "workshop.story.alternateFormats.preview.title": "Переглянути файл",

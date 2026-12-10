@@ -681,6 +681,7 @@
   "workshop.theWay.overallStats.genresDesc": "Géneros en los que escribes",
   "workshop.image": "Imagen",
   "workshop.cover.change": "Cambiar portada",
+  "workshop.cover.uploadFromComputer": "Subir imagen desde el ordenador",
   "workshop.cover.add": "Añadir portada",
   "workshop.cover.preview": "Vista previa de la portada",
   "workshop.story.alternateFormats.preview.title": "Vista previa del archivo",

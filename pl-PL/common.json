@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "Prześlij plik graficzny",
   "common.upload.error.remove": "Nie udało się usunąć obrazu. Spróbuj ponownie.",
   "common.upload.error.tooLarge": "Obraz musi mieć mniej niż 5 MB",
+  "common.upload.formatsAndSize": "JPG, PNG lub WebP, do {size} MB.",
   "common.upload.error.unsupportedType": "Prześlij obsługiwany typ obrazu",
   "common.upload.recommendedSize": "Zalecany rozmiar: {width}×{height} px ({ratio}) — większe obrazy o tych samych proporcjach też działają.",
   "common.upload.recommendedSizeLimit": "Zalecany rozmiar: {width}×{height} px ({ratio}). Obrazy do {maxWidth}×{maxHeight} px też działają.",

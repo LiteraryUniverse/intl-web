@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "པར་རིས་ཡིག་ཆ་ཞིག་ཡར་འཇུག་གནང་རོགས།",
   "common.upload.error.remove": "པར་རིས་ཕྱིར་བཏོན་མ་ཐུབ། ཡང་བསྐྱར་ཚོད་ལྟ་གྱིས།",
   "common.upload.error.tooLarge": "པར་རིས 5MB ལས་ཆུང་དགོས།",
+  "common.upload.formatsAndSize": "JPG དང་ PNG ཡང་ན་ WebP། MB {size} བར།",
   "common.upload.error.unsupportedType": "རྒྱབ་སྐྱོར་ཡོད་པའི་པར་རིས་རིགས་ཤིག་ཡར་འཇུག་གནང་རོགས།",
   "common.upload.recommendedSize": "འོས་སྦྱོར་ཆེ་ཆུང་། {width}×{height} px ({ratio}) — བསྡུར་ཚད་གཅིག་པའི་པར་རིས་ཆེ་བ་ཡང་འགྲིག",
   "common.upload.recommendedSizeLimit": "འོས་སྦྱོར་བྱས་པའི་ཆེ་ཚད: {width}×{height} px ({ratio})། {maxWidth}×{maxHeight} px བར་གྱི་པར་རིས་ཀྱང་འགྲིག",

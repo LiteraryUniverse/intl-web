@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "Kérjük, képfájlt töltsön fel",
   "common.upload.error.remove": "A kép eltávolítása nem sikerült. Kérjük, próbálja újra.",
   "common.upload.error.tooLarge": "A kép mérete nem haladhatja meg az 5 MB-ot",
+  "common.upload.formatsAndSize": "JPG, PNG vagy WebP, legfeljebb {size} MB.",
   "common.upload.error.unsupportedType": "Kérjük, támogatott képtípust töltsön fel",
   "common.upload.recommendedSize": "Ajánlott méret: {width}×{height} px ({ratio}) — az azonos képarányú nagyobb képek is megfelelnek.",
   "common.upload.recommendedSizeLimit": "Ajánlott méret: {width}×{height} px ({ratio}). Legfeljebb {maxWidth}×{maxHeight} px méretű képek is megfelelnek.",

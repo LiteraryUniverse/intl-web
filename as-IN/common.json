@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "অনুগ্ৰহ কৰি এটা ছবি ফাইল আপল'ড কৰক",
   "common.upload.error.remove": "ছবি আঁতৰোৱাত বিফল হ'ল। অনুগ্ৰহ কৰি আকৌ চেষ্টা কৰক।",
   "common.upload.error.tooLarge": "ছবিখন 5MBতকৈ সৰু হ'ব লাগিব",
+  "common.upload.formatsAndSize": "JPG, PNG বা WebP, {size} MB লৈকে।",
   "common.upload.error.unsupportedType": "অনুগ্ৰহ কৰি এটা সমৰ্থিত প্ৰকাৰৰ ছবি আপল'ড কৰক",
   "common.upload.recommendedSize": "প্ৰস্তাৱিত আকাৰ: {width}×{height} px ({ratio}) — একেই অনুপাতৰ ডাঙৰ ছবিও চলে।",
   "common.upload.recommendedSizeLimit": "প্ৰস্তাৱিত আকাৰ: {width}×{height} px ({ratio})। {maxWidth}×{maxHeight} px লৈকে ছবিও চলে।",

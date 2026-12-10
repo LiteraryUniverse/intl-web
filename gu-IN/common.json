@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "કૃપા કરીને છબી ફાઇલ અપલોડ કરો",
   "common.upload.error.remove": "છબી દૂર કરવામાં નિષ્ફળ. કૃપા કરીને ફરી પ્રયાસ કરો.",
   "common.upload.error.tooLarge": "છબી 5MBથી ઓછી હોવી જોઈએ",
+  "common.upload.formatsAndSize": "JPG, PNG અથવા WebP, {size} MB સુધી.",
   "common.upload.error.unsupportedType": "કૃપા કરીને સમર્થિત પ્રકારની છબી અપલોડ કરો",
   "common.upload.recommendedSize": "ભલામણ કરેલ કદ: {width}×{height} px ({ratio}) — સમાન ગુણોત્તરવાળી મોટી છબીઓ પણ ચાલે છે.",
   "common.upload.recommendedSizeLimit": "ભલામણ કરેલ કદ: {width}×{height} px ({ratio}). {maxWidth}×{maxHeight} px સુધીની છબીઓ પણ ચાલે છે.",

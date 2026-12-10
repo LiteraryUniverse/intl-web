@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "कृपया तस्बिर फाइल अपलोड गर्नुहोस्",
   "common.upload.error.remove": "तस्बिर हटाउन असफल भयो। कृपया फेरि प्रयास गर्नुहोस्।",
   "common.upload.error.tooLarge": "तस्बिर 5MB भन्दा सानो हुनुपर्छ",
+  "common.upload.formatsAndSize": "JPG, PNG वा WebP, {size} MB सम्म।",
   "common.upload.error.unsupportedType": "कृपया समर्थित प्रकारको तस्बिर अपलोड गर्नुहोस्",
   "common.upload.recommendedSize": "सिफारिस गरिएको आकार: {width}×{height} px ({ratio}) — उही अनुपातका ठूला तस्बिरहरू पनि चल्छन्।",
   "common.upload.recommendedSizeLimit": "सिफारिस गरिएको आकार: {width}×{height} px ({ratio})। {maxWidth}×{maxHeight} px सम्मका तस्बिरहरू पनि चल्छन्।",

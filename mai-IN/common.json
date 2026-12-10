@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "कृपया चित्र फ़ाइल अपलोड करू",
   "common.upload.error.remove": "चित्र हटाबऽमे विफल। कृपया फेरसँ प्रयास करू।",
   "common.upload.error.tooLarge": "चित्र 5MB सँ छोट होयबाक चाही",
+  "common.upload.formatsAndSize": "JPG, PNG वा WebP, {size} MB धरि।",
   "common.upload.error.unsupportedType": "कृपया समर्थित प्रकारक चित्र अपलोड करू",
   "common.upload.recommendedSize": "अनुशंसित आकार: {width}×{height} px ({ratio}) — सएह अनुपातक पैघ चित्र सेहो चलैत अछि।",
   "common.upload.recommendedSizeLimit": "अनुशंसित आकार: {width}×{height} px ({ratio})। {maxWidth}×{maxHeight} px धरिक चित्र सेहो चलैत अछि।",

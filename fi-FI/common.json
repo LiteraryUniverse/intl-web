@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "Lataa kuvatiedosto",
   "common.upload.error.remove": "Kuvan poistaminen epäonnistui. Yritä uudelleen.",
   "common.upload.error.tooLarge": "Kuvan on oltava alle 5 Mt",
+  "common.upload.formatsAndSize": "JPG, PNG tai WebP, enintään {size} Mt.",
   "common.upload.error.unsupportedType": "Lataa tuettua kuvatyyppiä oleva tiedosto",
   "common.upload.recommendedSize": "Suositeltu koko: {width}×{height} px ({ratio}) — myös suuremmat kuvat samassa kuvasuhteessa toimivat.",
   "common.upload.recommendedSizeLimit": "Suositeltu koko: {width}×{height} px ({ratio}). Myös kuvat, joiden koko on enintään {maxWidth}×{maxHeight} px, toimivat.",

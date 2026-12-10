@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "ko samymri lo pixra datnyvei",
   "common.upload.error.remove": "lo nu vimcu lo pixra cu na snada .i ko za'u re'u troci.",
   "common.upload.error.tooLarge": ".ei lo pixra cu mleca lo 5MB",
+  "common.upload.formatsAndSize": "la'o gy. JPG .gy. a la'o gy. PNG .gy. a la'o gy. WebP .gy. noi na zmadu li {size} megbaite",
   "common.upload.error.unsupportedType": "ko samymri lo pixra klesi poi se sabji",
   "common.upload.recommendedSize": "lo se stidi ni barda: {width}×{height} px ({ratio}) — lo zmadu barda pixra poi dunli lo ka frinu ji'a mapti",
   "common.upload.recommendedSizeLimit": "lo se stidi ni barda: {width}×{height} px ({ratio}) .i lo pixra ra'u {maxWidth}×{maxHeight} px ji'a mapti",

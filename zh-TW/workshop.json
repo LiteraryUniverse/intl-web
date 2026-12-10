@@ -671,6 +671,7 @@
   "workshop.theWay.overallStats.genresDesc": "您寫作的類型",
   "workshop.image": "圖片",
   "workshop.cover.change": "變更封面",
+  "workshop.cover.uploadFromComputer": "從電腦上傳圖片",
   "workshop.cover.add": "新增封面",
   "workshop.cover.preview": "封面預覽",
   "workshop.story.alternateFormats.preview.title": "預覽檔案",

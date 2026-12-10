@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "Bitte laden Sie eine Bilddatei hoch",
   "common.upload.error.remove": "Bild konnte nicht entfernt werden. Bitte versuchen Sie es erneut.",
   "common.upload.error.tooLarge": "Das Bild muss kleiner als 5 MB sein",
+  "common.upload.formatsAndSize": "JPG, PNG oder WebP, bis zu {size} MB.",
   "common.upload.error.unsupportedType": "Bitte laden Sie einen unterstützten Bildtyp hoch",
   "common.upload.recommendedSize": "Empfohlene Größe: {width}×{height} px ({ratio}) — größere Bilder mit demselben Seitenverhältnis funktionieren ebenfalls.",
   "common.upload.recommendedSizeLimit": "Empfohlene Größe: {width}×{height} px ({ratio}). Bilder bis {maxWidth}×{maxHeight} px funktionieren ebenfalls.",

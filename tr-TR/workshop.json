@@ -681,6 +681,7 @@
   "workshop.theWay.overallStats.genresDesc": "Yazdığınız türler",
   "workshop.image": "Görsel",
   "workshop.cover.change": "Kapağı değiştir",
+  "workshop.cover.uploadFromComputer": "Bilgisayardan görsel yükle",
   "workshop.cover.add": "Kapak ekle",
   "workshop.cover.preview": "Kapak önizlemesi",
   "workshop.story.alternateFormats.preview.title": "Dosyayı önizle",

@@ -671,6 +671,7 @@
   "workshop.theWay.overallStats.genresDesc": "Gèneres en què escrius",
   "workshop.image": "Imatge",
   "workshop.cover.change": "Canvia la portada",
+  "workshop.cover.uploadFromComputer": "Puja una imatge de l'ordinador",
   "workshop.cover.add": "Afegeix una portada",
   "workshop.cover.preview": "Previsualització de la portada",
   "workshop.story.alternateFormats.preview.title": "Fitxer de previsualització",

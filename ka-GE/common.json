@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "ატვირთეთ სურათის ფაილი",
   "common.upload.error.remove": "სურათის წაშლა ვერ მოხერხდა. სცადეთ ხელახლა.",
   "common.upload.error.tooLarge": "სურათი 5MB-ზე ნაკლები უნდა იყოს",
+  "common.upload.formatsAndSize": "JPG, PNG ან WebP, მაქსიმუმ {size} MB.",
   "common.upload.error.unsupportedType": "ატვირთეთ მხარდაჭერილი ტიპის სურათი",
   "common.upload.recommendedSize": "რეკომენდებული ზომა: {width}×{height} px ({ratio}) — იმავე პროპორციის უფრო დიდი სურათებიც გამოდგება.",
   "common.upload.recommendedSizeLimit": "რეკომენდებული ზომა: {width}×{height} px ({ratio}). ასევე გამოდგება სურათები მაქსიმუმ {maxWidth}×{maxHeight} px ზომით.",

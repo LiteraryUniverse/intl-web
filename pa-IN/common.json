@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "ਕਿਰਪਾ ਕਰਕੇ ਇੱਕ ਚਿੱਤਰ ਫ਼ਾਈਲ ਅੱਪਲੋਡ ਕਰੋ",
   "common.upload.error.remove": "ਚਿੱਤਰ ਹਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
   "common.upload.error.tooLarge": "ਚਿੱਤਰ 5MB ਤੋਂ ਘੱਟ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ",
+  "common.upload.formatsAndSize": "JPG, PNG ਜਾਂ WebP, {size} MB ਤੱਕ।",
   "common.upload.error.unsupportedType": "ਕਿਰਪਾ ਕਰਕੇ ਸਮਰਥਿਤ ਕਿਸਮ ਦਾ ਚਿੱਤਰ ਅੱਪਲੋਡ ਕਰੋ",
   "common.upload.recommendedSize": "ਸਿਫ਼ਾਰਸ਼ ਕੀਤਾ ਆਕਾਰ: {width}×{height} px ({ratio}) — ਉਸੇ ਅਨੁਪਾਤ ਵਾਲੀਆਂ ਵੱਡੀਆਂ ਤਸਵੀਰਾਂ ਵੀ ਚੱਲਦੀਆਂ ਹਨ।",
   "common.upload.recommendedSizeLimit": "ਸਿਫ਼ਾਰਸ਼ ਕੀਤਾ ਆਕਾਰ: {width}×{height} px ({ratio})। {maxWidth}×{maxHeight} px ਤੱਕ ਦੀਆਂ ਤਸਵੀਰਾਂ ਵੀ ਚੱਲਦੀਆਂ ਹਨ।",

@@ -671,6 +671,7 @@
   "workshop.theWay.overallStats.genresDesc": "내가 쓰는 장르",
   "workshop.image": "이미지",
   "workshop.cover.change": "표지 변경",
+  "workshop.cover.uploadFromComputer": "컴퓨터에서 이미지 업로드",
   "workshop.cover.add": "표지 추가",
   "workshop.cover.preview": "표지 미리보기",
   "workshop.story.alternateFormats.preview.title": "파일 미리보기",

@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "Nahrajte prosím obrázkový soubor",
   "common.upload.error.remove": "Odstranění obrázku se nezdařilo. Zkuste to prosím znovu.",
   "common.upload.error.tooLarge": "Obrázek musí být menší než 5 MB",
+  "common.upload.formatsAndSize": "JPG, PNG nebo WebP, nejvýše {size} MB.",
   "common.upload.error.unsupportedType": "Nahrajte prosím podporovaný typ obrázku",
   "common.upload.recommendedSize": "Doporučená velikost: {width}×{height} px ({ratio}) — větší obrázky se stejným poměrem stran fungují také.",
   "common.upload.recommendedSizeLimit": "Doporučená velikost: {width}×{height} px ({ratio}). Fungují také obrázky do {maxWidth}×{maxHeight} px.",

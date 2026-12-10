@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "אנא העלו קובץ תמונה",
   "common.upload.error.remove": "הסרת התמונה נכשלה. אנא נסו שוב.",
   "common.upload.error.tooLarge": "התמונה חייבת להיות קטנה מ-5MB",
+  "common.upload.formatsAndSize": "JPG‏, PNG או WebP, עד {size} MB.",
   "common.upload.error.unsupportedType": "אנא העלו סוג תמונה נתמך",
   "common.upload.recommendedSize": "גודל מומלץ: {width}×{height} פיקסלים ({ratio}) — גם תמונות גדולות יותר באותו יחס מתאימות.",
   "common.upload.recommendedSizeLimit": "גודל מומלץ: {width}×{height} פיקסלים ({ratio}). גם תמונות בגודל של עד {maxWidth}×{maxHeight} פיקסלים מתאימות.",

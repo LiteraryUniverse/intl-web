@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "請上傳圖片檔案",
   "common.upload.error.remove": "無法移除圖片。請再試一次。",
   "common.upload.error.tooLarge": "圖片必須小於 5MB",
+  "common.upload.formatsAndSize": "JPG、PNG 或 WebP，最大 {size} MB。",
   "common.upload.error.unsupportedType": "請上傳支援的圖片類型",
   "common.upload.recommendedSize": "建議尺寸：{width}×{height} px（{ratio}）— 相同比例的較大圖片也可以。",
   "common.upload.recommendedSizeLimit": "建議尺寸：{width}×{height} px（{ratio}）。最大 {maxWidth}×{maxHeight} px 的圖片也可以。",

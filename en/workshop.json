@@ -687,6 +687,7 @@
   "workshop.theWay.overallStats.genresDesc": "Genres you write in",
   "workshop.image": "Image",
   "workshop.cover.change": "Change cover",
+  "workshop.cover.uploadFromComputer": "Upload picture from computer",
   "workshop.cover.add": "Add cover",
   "workshop.cover.preview": "Cover preview",
   "workshop.story.alternateFormats.preview.title": "Preview file",

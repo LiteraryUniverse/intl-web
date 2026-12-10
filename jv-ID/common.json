@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "Mangga unggah berkas gambar",
   "common.upload.error.remove": "Ora kasil mbusak gambar. Mangga coba maneh.",
   "common.upload.error.tooLarge": "Gambar kudu kurang saka 5MB",
+  "common.upload.formatsAndSize": "JPG, PNG utawa WebP, nganti {size} MB.",
   "common.upload.error.unsupportedType": "Mangga unggah jinis gambar sing didhukung",
   "common.upload.recommendedSize": "Ukuran sing disaranake: {width}×{height} px ({ratio}) — gambar sing luwih gedhe kanthi rasio sing padha uga bisa.",
   "common.upload.recommendedSizeLimit": "Ukuran sing disaranake: {width}×{height} px ({ratio}). Gambar nganti {maxWidth}×{maxHeight} px uga bisa.",

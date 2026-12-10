@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "कृपया एक छवि फ़ाइल अपलोड करें",
   "common.upload.error.remove": "छवि हटाने में विफल। कृपया पुनः प्रयास करें।",
   "common.upload.error.tooLarge": "छवि 5MB से कम होनी चाहिए",
+  "common.upload.formatsAndSize": "JPG, PNG या WebP, अधिकतम {size} MB।",
   "common.upload.error.unsupportedType": "कृपया समर्थित प्रकार की छवि अपलोड करें",
   "common.upload.recommendedSize": "अनुशंसित आकार: {width}×{height} px ({ratio}) — समान अनुपात वाली बड़ी छवियाँ भी काम करती हैं।",
   "common.upload.recommendedSizeLimit": "अनुशंसित आकार: {width}×{height} px ({ratio})। {maxWidth}×{maxHeight} px तक की छवियाँ भी काम करती हैं।",

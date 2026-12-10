@@ -671,6 +671,7 @@
   "workshop.theWay.overallStats.genresDesc": "ประเภทที่คุณเขียน",
   "workshop.image": "รูปภาพ",
   "workshop.cover.change": "เปลี่ยนปก",
+  "workshop.cover.uploadFromComputer": "อัปโหลดรูปภาพจากคอมพิวเตอร์",
   "workshop.cover.add": "เพิ่มปก",
   "workshop.cover.preview": "ตัวอย่างปก",
   "workshop.story.alternateFormats.preview.title": "ดูตัวอย่างไฟล์",

@@ -671,6 +671,7 @@
   "workshop.theWay.overallStats.genresDesc": "Genret, joissa kirjoitat",
   "workshop.image": "Kuva",
   "workshop.cover.change": "Vaihda kansi",
+  "workshop.cover.uploadFromComputer": "Lataa kuva tietokoneelta",
   "workshop.cover.add": "Lisää kansi",
   "workshop.cover.preview": "Kannen esikatselu",
   "workshop.story.alternateFormats.preview.title": "Esikatselutiedosto",

@@ -681,6 +681,7 @@
   "workshop.theWay.overallStats.genresDesc": "あなたが書いているジャンル",
   "workshop.image": "画像",
   "workshop.cover.change": "表紙を変更",
+  "workshop.cover.uploadFromComputer": "パソコンから画像をアップロード",
   "workshop.cover.add": "表紙を追加",
   "workshop.cover.preview": "表紙のプレビュー",
   "workshop.story.alternateFormats.preview.title": "ファイルをプレビュー",

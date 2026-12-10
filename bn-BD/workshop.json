@@ -681,6 +681,7 @@
   "workshop.theWay.overallStats.genresDesc": "আপনি যেসব জনরে লেখেন",
   "workshop.image": "ছবি",
   "workshop.cover.change": "কভার পরিবর্তন করুন",
+  "workshop.cover.uploadFromComputer": "কম্পিউটার থেকে ছবি আপলোড করুন",
   "workshop.cover.add": "কভার যোগ করুন",
   "workshop.cover.preview": "কভারের পূর্বরূপ",
   "workshop.story.alternateFormats.preview.title": "ফাইলের পূর্বরূপ",

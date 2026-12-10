@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "Ledang unggah berkas gambar",
   "common.upload.error.remove": "Nenten prasida ngaadang gambar. Ledang indayang malih.",
   "common.upload.error.tooLarge": "Gambar patut kirang saking 5MB",
+  "common.upload.formatsAndSize": "JPG, PNG utawi WebP, kantos {size} MB.",
   "common.upload.error.unsupportedType": "Durusang unggahang soroh gambar sané kadukung",
   "common.upload.recommendedSize": "Ukuran sané kasaranin: {width}×{height} px ({ratio}) — gambar sané agengan sareng rasio sané pateh taler dados.",
   "common.upload.recommendedSizeLimit": "Ukuran sané kasaranin: {width}×{height} px ({ratio}). Gambar kantos {maxWidth}×{maxHeight} px taler dados.",

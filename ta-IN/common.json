@@ -269,6 +269,7 @@
   "common.upload.error.notImage": "படக் கோப்பைப் பதிவேற்றவும்",
   "common.upload.error.remove": "படத்தை அகற்ற முடியவில்லை. மீண்டும் முயற்சிக்கவும்.",
   "common.upload.error.tooLarge": "படம் 5MB-க்குக் குறைவாக இருக்க வேண்டும்",
+  "common.upload.formatsAndSize": "JPG, PNG அல்லது WebP, {size} MB வரை.",
   "common.upload.error.unsupportedType": "ஆதரிக்கப்படும் பட வகையைப் பதிவேற்றவும்",
   "common.upload.recommendedSize": "பரிந்துரைக்கப்பட்ட அளவு: {width}×{height} px ({ratio}) — அதே விகிதத்தில் பெரிய படங்களும் பயன்படும்.",
   "common.upload.recommendedSizeLimit": "பரிந்துரைக்கப்பட்ட அளவு: {width}×{height} px ({ratio}). {maxWidth}×{maxHeight} px வரையிலான படங்களும் பயன்படும்.",

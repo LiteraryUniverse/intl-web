@@ -671,6 +671,7 @@
   "workshop.theWay.overallStats.genresDesc": "Genrer du skriver i",
   "workshop.image": "Bild",
   "workshop.cover.change": "Byt omslag",
+  "workshop.cover.uploadFromComputer": "Ladda upp bild från datorn",
   "workshop.cover.add": "Lägg till omslag",
   "workshop.cover.preview": "Förhandsvisning av omslag",
   "workshop.story.alternateFormats.preview.title": "Förhandsgranska fil",

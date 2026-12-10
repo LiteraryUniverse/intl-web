@@ -681,6 +681,7 @@
   "workshop.theWay.overallStats.genresDesc": "Genres, in denen Sie schreiben",
   "workshop.image": "Bild",
   "workshop.cover.change": "Titelbild ändern",
+  "workshop.cover.uploadFromComputer": "Bild vom Computer hochladen",
   "workshop.cover.add": "Titelbild hinzufügen",
   "workshop.cover.preview": "Titelbild-Vorschau",
   "workshop.story.alternateFormats.preview.title": "Vorschaudatei",

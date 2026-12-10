@@ -681,6 +681,7 @@
   "workshop.theWay.overallStats.genresDesc": "Žanrid, milles kirjutad",
   "workshop.image": "Pilt",
   "workshop.cover.change": "Vaheta kaanepilti",
+  "workshop.cover.uploadFromComputer": "Laadi pilt arvutist üles",
   "workshop.cover.add": "Lisa kaanepilt",
   "workshop.cover.preview": "Kaanepildi eelvaade",
   "workshop.story.alternateFormats.preview.title": "Faili eelvaade",
