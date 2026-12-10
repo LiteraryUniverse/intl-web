@@ -3188,6 +3188,7 @@
   "events.notFound": "This event does not exist.",
   "events.translation.remove": "Remove translation",
   "events.translation.removeConfirm": "Remove this translation?",
+  "events.translation.removeExplain": "The {language} name and description of this event will be deleted. The original and the other translations stay.",
   "events.special.label": "Special event",
   "events.special.notice": "Special event: everyone who is checked in gets it as a badge on their profile.",
   "events.checkIn.summary": "{checkedIn, number} of {total, number} checked in",

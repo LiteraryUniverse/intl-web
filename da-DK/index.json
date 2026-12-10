@@ -3188,6 +3188,7 @@
   "events.notFound": "Denne begivenhed findes ikke.",
   "events.translation.remove": "Fjern oversættelse",
   "events.translation.removeConfirm": "Fjern denne oversættelse?",
+  "events.translation.removeExplain": "Begivenhedens navn og beskrivelse på {language} bliver slettet. Originalen og de andre oversættelser bevares.",
   "events.special.label": "Særligt arrangement",
   "events.special.notice": "Særligt arrangement: alle, der er tjekket ind, får det som et badge på deres profil.",
   "events.checkIn.summary": "{checkedIn, number} af {total, number} er tjekket ind",

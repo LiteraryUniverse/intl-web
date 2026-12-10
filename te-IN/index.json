@@ -3188,6 +3188,7 @@
   "events.notFound": "ఈ ఈవెంట్ లేదు.",
   "events.translation.remove": "అనువాదాన్ని తొలగించండి",
   "events.translation.removeConfirm": "ఈ అనువాదాన్ని తొలగించాలా?",
+  "events.translation.removeExplain": "ఈ ఈవెంట్ యొక్క {language} పేరు మరియు వివరణ తొలగించబడతాయి. మూలం మరియు ఇతర అనువాదాలు అలాగే ఉంటాయి.",
   "events.special.label": "ప్రత్యేక ఈవెంట్",
   "events.special.notice": "ప్రత్యేక ఈవెంట్: చెక్ ఇన్ అయిన ప్రతి ఒక్కరికి ఇది వారి ప్రొఫైల్‌లో బ్యాడ్జ్‌గా లభిస్తుంది.",
   "events.checkIn.summary": "{total, number} మందిలో {checkedIn, number} మంది చెక్ ఇన్ అయ్యారు",

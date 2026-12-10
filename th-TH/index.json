@@ -3188,6 +3188,7 @@
   "events.notFound": "ไม่มีกิจกรรมนี้อยู่",
   "events.translation.remove": "ลบคำแปล",
   "events.translation.removeConfirm": "ลบคำแปลนี้หรือไม่",
+  "events.translation.removeExplain": "ชื่อและคำอธิบายภาษา{language}ของกิจกรรมนี้จะถูกลบ ต้นฉบับและคำแปลอื่น ๆ ยังคงอยู่",
   "events.special.label": "กิจกรรมพิเศษ",
   "events.special.notice": "กิจกรรมพิเศษ: ทุกคนที่เช็กอินจะได้รับเหรียญตราบนโปรไฟล์",
   "events.checkIn.summary": "เช็กอินแล้ว {checkedIn, number} จาก {total, number} คน",

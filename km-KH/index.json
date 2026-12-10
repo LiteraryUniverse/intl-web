@@ -3188,6 +3188,7 @@
   "events.notFound": "ព្រឹត្តិការណ៍នេះមិនមានទេ។",
   "events.translation.remove": "លុបការបកប្រែ",
   "events.translation.removeConfirm": "លុបការបកប្រែនេះ?",
+  "events.translation.removeExplain": "ឈ្មោះ និងការពិពណ៌នាជាភាសា{language} នៃព្រឹត្តិការណ៍នេះនឹងត្រូវលុប។ ច្បាប់ដើម និងការបកប្រែផ្សេងទៀតនៅដដែល។",
   "events.special.label": "ព្រឹត្តិការណ៍ពិសេស",
   "events.special.notice": "ព្រឹត្តិការណ៍ពិសេស៖ អ្នកគ្រប់គ្នាដែលបានចុះវត្តមាននឹងទទួលបានវាជាផ្លាកសញ្ញានៅលើប្រវត្តិរូបរបស់ពួកគេ។",
   "events.checkIn.summary": "បានចុះវត្តមាន {checkedIn, number} នាក់ក្នុងចំណោម {total, number} នាក់",

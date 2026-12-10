@@ -3188,6 +3188,7 @@
   "events.notFound": "Αυτή η εκδήλωση δεν υπάρχει.",
   "events.translation.remove": "Αφαίρεση μετάφρασης",
   "events.translation.removeConfirm": "Να αφαιρεθεί αυτή η μετάφραση;",
+  "events.translation.removeExplain": "Το όνομα και η περιγραφή αυτής της εκδήλωσης στα {language} θα διαγραφούν. Το πρωτότυπο και οι άλλες μεταφράσεις παραμένουν.",
   "events.special.label": "Ειδική εκδήλωση",
   "events.special.notice": "Ειδική εκδήλωση: όσοι έχουν καταγραφεί ως παρόντες λαμβάνουν ένα σήμα στο προφίλ τους.",
   "events.checkIn.summary": "Καταγράφηκε η παρουσία {checkedIn, number} από {total, number}",

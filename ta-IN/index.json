@@ -3188,6 +3188,7 @@
   "events.notFound": "இந்த நிகழ்வு இல்லை.",
   "events.translation.remove": "மொழிபெயர்ப்பை நீக்கு",
   "events.translation.removeConfirm": "இந்த மொழிபெயர்ப்பை நீக்கவா?",
+  "events.translation.removeExplain": "இந்த நிகழ்வின் {language} பெயரும் விளக்கமும் நீக்கப்படும். மூலமும் பிற மொழிபெயர்ப்புகளும் அப்படியே இருக்கும்.",
   "events.special.label": "சிறப்பு நிகழ்வு",
   "events.special.notice": "சிறப்பு நிகழ்வு: வருகைப் பதிவு செய்த அனைவருக்கும் இது அவர்களின் சுயவிவரத்தில் பேட்ஜாகக் கிடைக்கும்.",
   "events.checkIn.summary": "{total, number} பேரில் {checkedIn, number} பேர் வருகைப் பதிவு செய்தனர்",

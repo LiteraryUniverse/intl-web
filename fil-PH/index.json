@@ -3188,6 +3188,7 @@
   "events.notFound": "Hindi umiiral ang kaganapang ito.",
   "events.translation.remove": "Alisin ang salin",
   "events.translation.removeConfirm": "Alisin ang salin na ito?",
+  "events.translation.removeExplain": "Buburahin ang pangalan at paglalarawan sa {language} ng event na ito. Mananatili ang orihinal at ang iba pang salin.",
   "events.special.label": "Espesyal na event",
   "events.special.notice": "Espesyal na event: lahat ng na-check in ay makakakuha nito bilang badge sa kanilang profile.",
   "events.checkIn.summary": "{checkedIn, number} sa {total, number} ang na-check in",

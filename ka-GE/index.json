@@ -3188,6 +3188,7 @@
   "events.notFound": "ეს ღონისძიება არ არსებობს.",
   "events.translation.remove": "თარგმანის წაშლა",
   "events.translation.removeConfirm": "წაიშალოს ეს თარგმანი?",
+  "events.translation.removeExplain": "ამ ღონისძიების {language} სახელი და აღწერა წაიშლება. ორიგინალი და სხვა თარგმანები დარჩება.",
   "events.special.label": "განსაკუთრებული ღონისძიება",
   "events.special.notice": "განსაკუთრებული ღონისძიება: ყველა, ვინც დარეგისტრირდა შესვლისას, მას თავის პროფილზე ბეჯის სახით მიიღებს.",
   "events.checkIn.summary": "{checkedIn, number} {total, number}-დან დარეგისტრირდა",

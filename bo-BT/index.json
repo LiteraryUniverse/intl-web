@@ -3188,6 +3188,7 @@
   "events.notFound": "བྱ་འགུལ་འདི་མི་འདུག",
   "events.translation.remove": "ཡིག་སྒྱུར་བསུབ།",
   "events.translation.removeConfirm": "ཡིག་སྒྱུར་འདི་བསུབ་བམ",
+  "events.translation.removeExplain": "ལས་རིམ་འདིའི་{language}གྱི་མིང་དང་འགྲེལ་བཤད་བསུབ་རྒྱུ་ཡིན། མ་ཡིག་དང་ཡིག་སྒྱུར་གཞན་དག་ལུས་ཡོད།",
   "events.special.label": "དམིགས་བསལ་བྱ་འགུལ།",
   "events.special.notice": "དམིགས་བསལ་བྱ་འགུལ། ཞུགས་ཐོ་བཀོད་པ་ཚང་མས་རང་གི་སྒེར་ངོས་ཐོག་དེ་ལག་རྟགས་སུ་ཐོབ།",
   "events.checkIn.summary": "{total, number} ལས་ {checkedIn, number} ཞུགས་ཐོ་བཀོད་ཟིན།",

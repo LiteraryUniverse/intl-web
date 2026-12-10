@@ -3188,6 +3188,7 @@
   "events.notFound": "ഈ ഇവന്റ് നിലവിലില്ല.",
   "events.translation.remove": "വിവർത്തനം നീക്കം ചെയ്യുക",
   "events.translation.removeConfirm": "ഈ വിവർത്തനം നീക്കം ചെയ്യണോ?",
+  "events.translation.removeExplain": "ഈ ഇവന്റിന്റെ {language} പേരും വിവരണവും ഇല്ലാതാക്കും. മൂലവും മറ്റ് വിവർത്തനങ്ങളും നിലനിൽക്കും.",
   "events.special.label": "പ്രത്യേക ഇവന്റ്",
   "events.special.notice": "പ്രത്യേക ഇവന്റ്: ചെക്ക് ഇൻ ചെയ്ത എല്ലാവർക്കും ഇത് അവരുടെ പ്രൊഫൈലിൽ ബാഡ്ജായി ലഭിക്കും.",
   "events.checkIn.summary": "{total, number} പേരിൽ {checkedIn, number} പേർ ചെക്ക് ഇൻ ചെയ്തു",

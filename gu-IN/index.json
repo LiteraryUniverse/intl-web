@@ -3188,6 +3188,7 @@
   "events.notFound": "આ ઈવેન્ટ અસ્તિત્વમાં નથી.",
   "events.translation.remove": "અનુવાદ દૂર કરો",
   "events.translation.removeConfirm": "આ અનુવાદ દૂર કરવો છે?",
+  "events.translation.removeExplain": "આ ઇવેન્ટનું {language} નામ અને વર્ણન કાઢી નાખવામાં આવશે. મૂળ અને અન્ય અનુવાદો રહેશે.",
   "events.special.label": "ખાસ ઇવેન્ટ",
   "events.special.notice": "ખાસ ઇવેન્ટ: ચેક-ઇન કરેલા દરેકને તે તેમની પ્રોફાઇલ પર બેજ તરીકે મળે છે.",
   "events.checkIn.summary": "{total, number} માંથી {checkedIn, number} ચેક-ઇન થયા",

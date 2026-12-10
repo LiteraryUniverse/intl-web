@@ -3188,6 +3188,7 @@
   "events.notFound": "Ez az esemény nem létezik.",
   "events.translation.remove": "Fordítás eltávolítása",
   "events.translation.removeConfirm": "Eltávolítod ezt a fordítást?",
+  "events.translation.removeExplain": "Az esemény {language} nyelvű neve és leírása törlődik. Az eredeti és a többi fordítás megmarad.",
   "events.special.label": "Különleges esemény",
   "events.special.notice": "Különleges esemény: mindenki, aki bejelentkezett rá, jelvényként megkapja a profiljára.",
   "events.checkIn.summary": "{checkedIn, number} / {total, number} fő bejelentkezett",

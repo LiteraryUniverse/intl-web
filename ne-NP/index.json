@@ -3188,6 +3188,7 @@
   "events.notFound": "यो कार्यक्रम अवस्थित छैन।",
   "events.translation.remove": "अनुवाद हटाउनुहोस्",
   "events.translation.removeConfirm": "यो अनुवाद हटाउने?",
+  "events.translation.removeExplain": "यो कार्यक्रमको {language} नाम र विवरण मेटाइनेछ। मूल र अन्य अनुवादहरू रहिरहनेछन्।",
   "events.special.label": "विशेष कार्यक्रम",
   "events.special.notice": "विशेष कार्यक्रम: चेक इन गरेका सबैले यसलाई आफ्नो प्रोफाइलमा ब्याजका रूपमा पाउँछन्।",
   "events.checkIn.summary": "{total, number} मध्ये {checkedIn, number} जनाले चेक इन गरे",

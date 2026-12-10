@@ -3188,6 +3188,7 @@
   "events.notFound": "ಈ ಕಾರ್ಯಕ್ರಮ ಅಸ್ತಿತ್ವದಲ್ಲಿಲ್ಲ.",
   "events.translation.remove": "ಅನುವಾದ ತೆಗೆದುಹಾಕಿ",
   "events.translation.removeConfirm": "ಈ ಅನುವಾದವನ್ನು ತೆಗೆದುಹಾಕಬೇಕೇ?",
+  "events.translation.removeExplain": "ಈ ಕಾರ್ಯಕ್ರಮದ {language} ಹೆಸರು ಮತ್ತು ವಿವರಣೆಯನ್ನು ಅಳಿಸಲಾಗುತ್ತದೆ. ಮೂಲ ಮತ್ತು ಇತರ ಅನುವಾದಗಳು ಉಳಿಯುತ್ತವೆ.",
   "events.special.label": "ವಿಶೇಷ ಕಾರ್ಯಕ್ರಮ",
   "events.special.notice": "ವಿಶೇಷ ಕಾರ್ಯಕ್ರಮ: ಚೆಕ್ ಇನ್ ಆದ ಎಲ್ಲರೂ ಇದನ್ನು ತಮ್ಮ ಪ್ರೊಫೈಲ್‌ನಲ್ಲಿ ಬ್ಯಾಡ್ಜ್ ಆಗಿ ಪಡೆಯುತ್ತಾರೆ.",
   "events.checkIn.summary": "{total, number} ರಲ್ಲಿ {checkedIn, number} ಚೆಕ್ ಇನ್ ಆಗಿದ್ದಾರೆ",

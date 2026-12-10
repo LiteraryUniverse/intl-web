@@ -3188,6 +3188,7 @@
   "events.notFound": "Такої події не існує.",
   "events.translation.remove": "Вилучити переклад",
   "events.translation.removeConfirm": "Вилучити цей переклад?",
+  "events.translation.removeExplain": "Назву й опис цієї події мовою «{language}» буде видалено. Оригінал та інші переклади залишаться.",
   "events.special.label": "Особлива подія",
   "events.special.notice": "Особлива подія: усі, хто відмітився, отримують її як значок у своєму профілі.",
   "events.checkIn.summary": "Відмітилися {checkedIn, number} із {total, number}",

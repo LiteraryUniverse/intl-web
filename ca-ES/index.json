@@ -3188,6 +3188,7 @@
   "events.notFound": "Aquest esdeveniment no existeix.",
   "events.translation.remove": "Elimina la traducció",
   "events.translation.removeConfirm": "Vols eliminar aquesta traducció?",
+  "events.translation.removeExplain": "S'eliminaran el nom i la descripció en {language} d'aquest esdeveniment. L'original i les altres traduccions es mantenen.",
   "events.special.label": "Esdeveniment especial",
   "events.special.notice": "Esdeveniment especial: tothom qui hi hagi registrat l'arribada el rep com a insígnia al seu perfil.",
   "events.checkIn.summary": "{checkedIn, number} de {total, number} registrats",

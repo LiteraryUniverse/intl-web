@@ -3188,6 +3188,7 @@
   "events.notFound": "এই ইভেন্টটি নেই।",
   "events.translation.remove": "অনুবাদ মুছে ফেলুন",
   "events.translation.removeConfirm": "এই অনুবাদটি মুছে ফেলবেন?",
+  "events.translation.removeExplain": "এই ইভেন্টের {language} নাম ও বিবরণ মুছে ফেলা হবে। মূল এবং অন্যান্য অনুবাদ থেকে যাবে।",
   "events.special.label": "বিশেষ ইভেন্ট",
   "events.special.notice": "বিশেষ ইভেন্ট: যারা চেক-ইন করেছেন তাঁরা প্রত্যেকে এটি তাঁদের প্রোফাইলে ব্যাজ হিসেবে পাবেন।",
   "events.checkIn.summary": "{total, number} জনের মধ্যে {checkedIn, number} জন চেক-ইন করেছেন",

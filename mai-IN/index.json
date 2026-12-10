@@ -3188,6 +3188,7 @@
   "events.notFound": "ई कार्यक्रम अस्तित्वमे नहि अछि।",
   "events.translation.remove": "अनुवाद हटाउ",
   "events.translation.removeConfirm": "ई अनुवाद हटाउ?",
+  "events.translation.removeExplain": "एहि कार्यक्रमक {language} नाम आ विवरण मेटा देल जाएत। मूल आ आन अनुवाद रहत।",
   "events.special.label": "विशेष कार्यक्रम",
   "events.special.notice": "विशेष कार्यक्रम: चेक-इन कयल प्रत्येक व्यक्तिकेँ ई अपन प्रोफाइल पर बैजक रूपमे भेटैत अछि।",
   "events.checkIn.summary": "{total, number} मेसँ {checkedIn, number} चेक-इन भेल",

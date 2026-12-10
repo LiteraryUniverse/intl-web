@@ -3188,6 +3188,7 @@
   "events.notFound": "האירוע הזה לא קיים.",
   "events.translation.remove": "הסרת התרגום",
   "events.translation.removeConfirm": "להסיר את התרגום הזה?",
+  "events.translation.removeExplain": "השם והתיאור של האירוע הזה ב{language} יימחקו. המקור והתרגומים האחרים יישארו.",
   "events.special.label": "אירוע מיוחד",
   "events.special.notice": "אירוע מיוחד: כל מי שנרשם בכניסה מקבל אותו כתג בפרופיל.",
   "events.checkIn.summary": "{checkedIn, number} מתוך {total, number} נרשמו בכניסה",

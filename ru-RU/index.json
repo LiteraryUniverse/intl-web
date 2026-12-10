@@ -3188,6 +3188,7 @@
   "events.notFound": "Такого события не существует.",
   "events.translation.remove": "Удалить перевод",
   "events.translation.removeConfirm": "Удалить этот перевод?",
+  "events.translation.removeExplain": "Название и описание этого события на языке «{language}» будут удалены. Оригинал и другие переводы останутся.",
   "events.special.label": "Особое мероприятие",
   "events.special.notice": "Особое мероприятие: все отмеченные на нём получают его как значок в профиле.",
   "events.checkIn.summary": "Отмечено {checkedIn, number} из {total, number}",

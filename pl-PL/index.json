@@ -3188,6 +3188,7 @@
   "events.notFound": "To wydarzenie nie istnieje.",
   "events.translation.remove": "Usuń tłumaczenie",
   "events.translation.removeConfirm": "Usunąć to tłumaczenie?",
+  "events.translation.removeExplain": "Nazwa i opis tego wydarzenia w języku {language} zostaną usunięte. Oryginał i pozostałe tłumaczenia zostaną.",
   "events.special.label": "Wydarzenie specjalne",
   "events.special.notice": "Wydarzenie specjalne: każdy, komu zaznaczono obecność, dostaje odznakę na swoim profilu.",
   "events.checkIn.summary": "Obecność zaznaczono u {checkedIn, number} z {total, number} osób",

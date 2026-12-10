@@ -3188,6 +3188,7 @@
   "events.notFound": "Hierdie gebeurtenis bestaan nie.",
   "events.translation.remove": "Verwyder vertaling",
   "events.translation.removeConfirm": "Verwyder hierdie vertaling?",
+  "events.translation.removeExplain": "Die {language}-naam en -beskrywing van hierdie geleentheid sal geskrap word. Die oorspronklike en die ander vertalings bly.",
   "events.special.label": "Spesiale geleentheid",
   "events.special.notice": "Spesiale geleentheid: almal wat ingeteken is, kry dit as 'n kenteken op hul profiel.",
   "events.checkIn.summary": "{checkedIn, number} van {total, number} ingeteken",

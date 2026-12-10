@@ -3188,6 +3188,7 @@
   "events.notFound": "Acara ini tidak wujud.",
   "events.translation.remove": "Buang terjemahan",
   "events.translation.removeConfirm": "Buang terjemahan ini?",
+  "events.translation.removeExplain": "Nama dan keterangan {language} acara ini akan dipadam. Versi asal dan terjemahan lain kekal.",
   "events.special.label": "Acara istimewa",
   "events.special.notice": "Acara istimewa: semua yang telah daftar masuk mendapatnya sebagai lencana pada profil mereka.",
   "events.checkIn.summary": "{checkedIn, number} daripada {total, number} telah daftar masuk",

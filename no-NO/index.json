@@ -3188,6 +3188,7 @@
   "events.notFound": "Dette arrangementet finnes ikke.",
   "events.translation.remove": "Fjern oversettelse",
   "events.translation.removeConfirm": "Vil du fjerne denne oversettelsen?",
+  "events.translation.removeExplain": "Navnet og beskrivelsen på {language} for dette arrangementet blir slettet. Originalen og de andre oversettelsene beholdes.",
   "events.special.label": "Spesielt arrangement",
   "events.special.notice": "Spesielt arrangement: alle som er sjekket inn, får det som et merke på profilen sin.",
   "events.checkIn.summary": "{checkedIn, number} av {total, number} er sjekket inn",

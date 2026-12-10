@@ -3188,6 +3188,7 @@
   "events.notFound": "Este evento não existe.",
   "events.translation.remove": "Remover tradução",
   "events.translation.removeConfirm": "Remover esta tradução?",
+  "events.translation.removeExplain": "O nome e a descrição em {language} deste evento serão excluídos. O original e as outras traduções permanecem.",
   "events.special.label": "Evento especial",
   "events.special.notice": "Evento especial: todos que fizeram check-in recebem um selo no perfil.",
   "events.checkIn.summary": "{checkedIn, number} de {total, number} fizeram check-in",

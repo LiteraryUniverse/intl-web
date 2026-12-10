@@ -3188,6 +3188,7 @@
   "events.notFound": "Dit evenement bestaat niet.",
   "events.translation.remove": "Vertaling verwijderen",
   "events.translation.removeConfirm": "Deze vertaling verwijderen?",
+  "events.translation.removeExplain": "De {language} naam en beschrijving van dit evenement worden verwijderd. Het origineel en de andere vertalingen blijven.",
   "events.special.label": "Speciaal evenement",
   "events.special.notice": "Speciaal evenement: iedereen die is ingecheckt krijgt een badge op het eigen profiel.",
   "events.checkIn.summary": "{checkedIn, number} van {total, number} ingecheckt",

@@ -3188,6 +3188,7 @@
   "events.notFound": "Bu etkinlik mevcut değil.",
   "events.translation.remove": "Çeviriyi kaldır",
   "events.translation.removeConfirm": "Bu çeviri kaldırılsın mı?",
+  "events.translation.removeExplain": "Bu etkinliğin {language} adı ve açıklaması silinecek. Orijinal ve diğer çeviriler kalır.",
   "events.special.label": "Özel etkinlik",
   "events.special.notice": "Özel etkinlik: giriş yapan herkes bunu profilinde rozet olarak alır.",
   "events.checkIn.summary": "{total, number} kişiden {checkedIn, number} kişi giriş yaptı",

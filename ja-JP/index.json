@@ -3188,6 +3188,7 @@
   "events.notFound": "このイベントは存在しません。",
   "events.translation.remove": "翻訳を削除",
   "events.translation.removeConfirm": "この翻訳を削除しますか？",
+  "events.translation.removeExplain": "このイベントの{language}の名前と説明が削除されます。原文とほかの翻訳は残ります。",
   "events.special.label": "特別イベント",
   "events.special.notice": "特別イベント：チェックインした全員のプロフィールにバッジとして表示されます。",
   "events.checkIn.summary": "{total, number}人中{checkedIn, number}人がチェックイン済み",
