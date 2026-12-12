@@ -68,6 +68,7 @@
   "settings.age.title": "Ihr Alter",
   "settings.age.explicit": "Explizite Inhalte zeigen (Altersfreigabe 21+)",
   "settings.age.birthday": "Geburtsdatum",
+  "settings.age.correction": "Du kannst dein Geburtsdatum innerhalb von 72 Stunden nach der Registrierung einmal korrigieren.",
   "settings.age.usage": "Diese Informationen werden vertraulich behandelt. Wir sind gesetzlich verpflichtet, Ihr Alter zu erfragen. Wir verwenden diese Daten für die Plattformanalyse, die Anzeige von Inhalten auf Basis von Bewertungen und in anonymisierten Analysen an Ersteller, wenn Sie deren Geschichten lesen.",
   "settings.country.title": "Ihr Land",
   "settings.country.usage": "Wir sind gesetzlich verpflichtet, Ihr Land zu erfragen, um auf Regierungsanfragen reagieren zu können. Wir verwenden diese Daten für die Plattformanalyse und in anonymisierter Form für die Ersteller, wenn Sie deren Geschichten lesen. Wenn Sie möchten, können Sie diese Informationen in Ihrem Profil anzeigen.",

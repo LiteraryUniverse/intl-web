@@ -68,6 +68,7 @@
   "settings.age.title": "Vârsta ta",
   "settings.age.explicit": "Afișează conținut explicit (rating de vârstă 21+)",
   "settings.age.birthday": "Data nașterii",
+  "settings.age.correction": "Îți poți corecta data nașterii o singură dată în primele 72 de ore de la înregistrare.",
   "settings.age.usage": "Această informație va rămâne privată. Suntem obligați din punct de vedere legal să solicităm vârsta ta. Utilizăm aceste date pentru analizele platformei, afișarea conținutului în funcție de clasificări și în analize anonimizate pentru creatori atunci când citești poveștile lor.",
   "settings.country.title": "Țara ta",
   "settings.country.usage": "Suntem obligați din punct de vedere legal să solicităm țara ta pentru a răspunde la cererile guvernului. Utilizăm aceste date pentru analizele platformei și în analize anonimizate pentru creatori atunci când citești poveștile lor. Dacă dorești, poți afișa aceste informații pe profilul tău.",
