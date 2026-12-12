@@ -948,6 +948,8 @@
   "workshop.import.drop": "Перетащите сюда рукопись",
   "workshop.import.scrivener": "Пишете в Scrivener? Скомпилируйте (Compile) в Word (.docx) и для каждой главы выберите стиль «Заголовок 1».",
   "workshop.import.accepted": "Принимаются: DOCX, EPUB (без DRM), HTML, Markdown, TXT и Fountain.",
+  "workshop.import.zip": "Выберите один EPUB (до 10 МБ) из ZIP-архива с экспортированными данными (до 50 МБ). Архив останется на вашем устройстве.",
+  "workshop.import.zipError": "Не удалось прочитать ни один EPUB из этого ZIP-архива.",
   "workshop.import.choose": "Выбрать файл",
   "workshop.import.chooseAnother": "Выбрать другой файл",
   "workshop.import.reading": "Читаем ваш документ…",

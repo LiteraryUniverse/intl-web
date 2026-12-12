@@ -948,6 +948,8 @@
   "workshop.import.drop": "Slipp et manus her",
   "workshop.import.scrivener": "Skriver du i Scrivener? Bruk Compile til Word (.docx) med Overskrift 1 for hvert kapittel.",
   "workshop.import.accepted": "Støttes: DOCX, EPUB (DRM-fri), HTML, Markdown, TXT og Fountain.",
+  "workshop.import.zip": "Velg én EPUB (opptil 10 MB) fra en ZIP-eksport (opptil 50 MB). ZIP-filen blir på enheten din.",
+  "workshop.import.zipError": "Kunne ikke lese noen EPUB fra denne ZIP-filen.",
   "workshop.import.choose": "Velg fil",
   "workshop.import.chooseAnother": "Velg en annen fil",
   "workshop.import.reading": "Leser dokumentet ditt…",

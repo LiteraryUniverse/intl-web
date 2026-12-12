@@ -948,6 +948,8 @@
   "workshop.import.drop": "കയ്യെഴുത്തുപ്രതി ഇവിടെ ഇടുക",
   "workshop.import.scrivener": "Scrivener-ൽ എഴുതുകയാണോ? ഓരോ അദ്ധ്യായത്തിനും തലക്കെട്ട് 1 ഉപയോഗിച്ച് Word (.docx) ആയി Compile ചെയ്യുക.",
   "workshop.import.accepted": "സ്വീകരിക്കുന്നവ: DOCX, EPUB (DRM ഇല്ലാത്തത്), HTML, Markdown, TXT, Fountain.",
+  "workshop.import.zip": "എക്‌സ്‌പോർട്ട് ചെയ്‌ത ZIP ഫയലിൽ നിന്ന് (പരമാവധി 50 MB) ഒരു EPUB (പരമാവധി 10 MB) തിരഞ്ഞെടുക്കുക. ZIP ഫയൽ നിങ്ങളുടെ ഉപകരണത്തിൽത്തന്നെ തുടരും.",
+  "workshop.import.zipError": "ഈ ZIP ഫയലിൽ നിന്ന് EPUB വായിക്കാനായില്ല.",
   "workshop.import.choose": "ഫയൽ തിരഞ്ഞെടുക്കുക",
   "workshop.import.chooseAnother": "മറ്റൊരു ഫയൽ തിരഞ്ഞെടുക്കുക",
   "workshop.import.reading": "നിങ്ങളുടെ ഡോക്യുമെന്റ് വായിക്കുന്നു…",

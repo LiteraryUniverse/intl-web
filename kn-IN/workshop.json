@@ -948,6 +948,8 @@
   "workshop.import.drop": "ಹಸ್ತಪ್ರತಿಯನ್ನು ಇಲ್ಲಿ ಬಿಡಿ",
   "workshop.import.scrivener": "Scrivener ನಲ್ಲಿ ಬರೆಯುತ್ತಿದ್ದೀರಾ? ಪ್ರತಿ ಅಧ್ಯಾಯಕ್ಕೆ Heading 1 ಬಳಸಿ Word (.docx) ಗೆ ಕಂಪೈಲ್ ಮಾಡಿ.",
   "workshop.import.accepted": "ಸ್ವೀಕರಿಸಲಾಗುವವು: DOCX, EPUB (DRM-ರಹಿತ), HTML, Markdown, TXT ಮತ್ತು Fountain.",
+  "workshop.import.zip": "ರಫ್ತು ಮಾಡಿದ ZIP ಫೈಲ್‌ನಿಂದ (ಗರಿಷ್ಠ 50 MB) ಒಂದು EPUB (ಗರಿಷ್ಠ 10 MB) ಆಯ್ಕೆಮಾಡಿ. ZIP ನಿಮ್ಮ ಸಾಧನದಲ್ಲೇ ಉಳಿಯುತ್ತದೆ.",
+  "workshop.import.zipError": "ಈ ZIP ಫೈಲ್‌ನಿಂದ ಯಾವುದೇ EPUB ಓದಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.",
   "workshop.import.choose": "ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ",
   "workshop.import.chooseAnother": "ಇನ್ನೊಂದು ಫೈಲ್ ಆಯ್ಕೆಮಾಡಿ",
   "workshop.import.reading": "ನಿಮ್ಮ ದಾಖಲೆಯನ್ನು ಓದಲಾಗುತ್ತಿದೆ…",

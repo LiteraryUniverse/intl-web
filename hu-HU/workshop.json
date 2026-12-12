@@ -948,6 +948,8 @@
   "workshop.import.drop": "Húzd ide a kéziratot",
   "workshop.import.scrivener": "Scrivenerben írsz? A Compile funkcióval exportálj Wordbe (.docx), minden fejezetcímhez Címsor 1 stílust használva.",
   "workshop.import.accepted": "Elfogadott formátumok: DOCX, EPUB (DRM-mentes), HTML, Markdown, TXT és Fountain.",
+  "workshop.import.zip": "Válassz egy EPUB-fájlt (legfeljebb 10 MB) az exportált ZIP-ből (legfeljebb 50 MB). A ZIP az eszközödön marad.",
+  "workshop.import.zipError": "Nem sikerült EPUB-fájlt olvasni ebből a ZIP-ből.",
   "workshop.import.choose": "Fájl kiválasztása",
   "workshop.import.chooseAnother": "Másik fájl kiválasztása",
   "workshop.import.reading": "A dokumentumod beolvasása…",

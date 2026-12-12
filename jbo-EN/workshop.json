@@ -948,6 +948,8 @@
   "workshop.import.drop": "ko punji lo selci'a vi",
   "workshop.import.scrivener": ".i xu do ciska bu'u la'o zoi. Scrivener .zoi .i ko jmaji fi la'o zoi. Word (.docx) .zoi sepi'o la'o zoi. Heading 1 .zoi ro ckupau",
   "workshop.import.accepted": "se fitytu'i: la'o zoi. DOCX .zoi .e la'o zoi. EPUB .zoi (na se stela fi la'o zoi. DRM .zoi) .e la'o zoi. HTML .zoi .e la'o zoi. Markdown .zoi .e la'o zoi. TXT .zoi .e la'o zoi. Fountain .zoi",
+  "workshop.import.zip": "ko cuxna pa la'o zoi. EPUB .zoi (10 MB ja mleca) poi se vasru lo la'o zoi. ZIP .zoi (50 MB ja mleca) .i lo la'o zoi. ZIP .zoi cu stali lo do skami",
+  "workshop.import.zipError": "na kakne lo nu tcidu lo la'o zoi. EPUB .zoi poi se vasru le la'o zoi. ZIP .zoi",
   "workshop.import.choose": "ko cuxna lo datnyvei",
   "workshop.import.chooseAnother": "ko cuxna lo drata datnyvei",
   "workshop.import.reading": "ca'o tcidu lo do selci'a…",

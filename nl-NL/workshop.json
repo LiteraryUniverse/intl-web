@@ -948,6 +948,8 @@
   "workshop.import.drop": "Sleep een manuscript hierheen",
   "workshop.import.scrivener": "Schrijf je in Scrivener? Compile naar Word (.docx) met Kop 1 voor elk hoofdstuk.",
   "workshop.import.accepted": "Ondersteund: DOCX, EPUB (zonder DRM), HTML, Markdown, TXT en Fountain.",
+  "workshop.import.zip": "Kies één EPUB (maximaal 10 MB) uit een ZIP-export (maximaal 50 MB). Het ZIP-bestand blijft op je apparaat.",
+  "workshop.import.zipError": "Er kon geen EPUB uit dit ZIP-bestand worden gelezen.",
   "workshop.import.choose": "Bestand kiezen",
   "workshop.import.chooseAnother": "Ander bestand kiezen",
   "workshop.import.reading": "Je document wordt gelezen…",

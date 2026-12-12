@@ -948,6 +948,8 @@
   "workshop.import.drop": "བྲིས་མ་འདིར་འཇོག",
   "workshop.import.scrivener": "Scrivener ནང་འབྲི་བཞིན་ཡོད་དམ། ལེའུ་རེ་རེར་ Heading 1 བཀོད་ནས་ Word (.docx) ལ་བསྒྲིགས།",
   "workshop.import.accepted": "ལེན་ཆོག DOCX, EPUB (DRM མེད་པ), HTML, Markdown, TXT དང་ Fountain།",
+  "workshop.import.zip": "ཕྱིར་འདྲེན་བྱས་པའི་ ZIP (མང་ཤོས་ 50 MB) ནས་ EPUB གཅིག་ (མང་ཤོས་ 10 MB) འདེམས་རོགས། ZIP ཁྱེད་ཀྱི་སྒྲིག་ཆས་ནང་དུ་གནས་ཀྱི་རེད།",
+  "workshop.import.zipError": "ZIP འདི་ནས་ EPUB ཀློག་མ་ཐུབ།",
   "workshop.import.choose": "ཡིག་ཆ་འདེམས།",
   "workshop.import.chooseAnother": "ཡིག་ཆ་གཞན་འདེམས།",
   "workshop.import.reading": "ཁྱེད་ཀྱི་ཡིག་ཆ་ཀློག་བཞིན…",
