@@ -444,7 +444,7 @@
   "workshop.chapter.cover.originalFallback": "Până când adăugați aici o copertă, cititorii acestei traduceri văd coperta originalului.",
   "workshop.chapter.aiModel.custom.placeholder": "Introduceți numele modelului AI",
   "workshop.chapter.aiGenerated.locked": "Marcarea conținutului AI nu poate fi modificată deoarece a fost ajustată de echipa de moderare.",
-  "workshop.monetization.aiNotEligible": "Conținutul generat de AI nu este eligibil pentru monetizare.",
+  "workshop.monetization.aiSupport": "Poți oferi acces anticipat și postări exclusive pentru membrii fan clubului. Operele generate de IA nu pot fi vândute, oferite contra cost sau incluse într-un abonament la bibliotecă.",
   "workshop.timer.settings": "Setările cronometrului",
   "workshop.timer": "Cronometru",
   "workshop.timer.type": "Tip",

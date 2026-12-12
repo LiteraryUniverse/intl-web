@@ -444,7 +444,7 @@
   "workshop.chapter.cover.originalFallback": "Inntil du legger til et omslag her, ser lesere av denne oversettelsen originalens omslag.",
   "workshop.chapter.aiModel.custom.placeholder": "Skriv inn navnet på KI-modellen",
   "workshop.chapter.aiGenerated.locked": "Merkingen av KI-innhold kan ikke endres fordi den er justert av moderatorteamet.",
-  "workshop.monetization.aiNotEligible": "KI-generert innhold er ikke kvalifisert for inntektsgenerering.",
+  "workshop.monetization.aiSupport": "Du kan tilby tidlig tilgang og innlegg bare for medlemmer i fanklubben din. KI-genererte verk kan ikke selges, legges bak en betalingsmur eller inngå i et bibliotekabonnement.",
   "workshop.timer.settings": "Innstillinger for tidtaker",
   "workshop.timer": "Tidtaker",
   "workshop.timer.type": "Type",

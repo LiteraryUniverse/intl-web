@@ -444,7 +444,7 @@
   "workshop.chapter.cover.originalFallback": "Kol čia nepridėsite viršelio, šio vertimo skaitytojai mato originalo viršelį.",
   "workshop.chapter.aiModel.custom.placeholder": "Įveskite dirbtinio intelekto modelio pavadinimą",
   "workshop.chapter.aiGenerated.locked": "AI turinio žymėjimo negalima keisti, nes jį pakoregavo moderatorių komanda.",
-  "workshop.monetization.aiNotEligible": "Iš dirbtinio intelekto sukurto turinio negalima gauti pajamų.",
+  "workshop.monetization.aiSupport": "Gerbėjų klube galite siūlyti išankstinę prieigą ir įrašus tik nariams. DI sukurtų kūrinių negalima parduoti, apmokestinti prieigos prie jų ar įtraukti į bibliotekos prenumeratą.",
   "workshop.timer.settings": "Laikmačio nustatymai",
   "workshop.timer": "Laikmatis",
   "workshop.timer.type": "Tipas",

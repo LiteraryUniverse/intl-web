@@ -444,7 +444,7 @@
   "workshop.chapter.cover.originalFallback": "మీరు ఇక్కడ కవర్ జోడించే వరకు, ఈ అనువాదం పాఠకులకు మూల కవర్ కనిపిస్తుంది.",
   "workshop.chapter.aiModel.custom.placeholder": "AI మోడల్ పేరును నమోదు చేయండి",
   "workshop.chapter.aiGenerated.locked": "మోడరేషన్ బృందం సర్దుబాటు చేసినందున AI కంటెంట్ గుర్తింపును మార్చలేరు.",
-  "workshop.monetization.aiNotEligible": "AI-రూపొందించిన కంటెంట్ ఆదాయీకరణకు అర్హమైనది కాదు.",
+  "workshop.monetization.aiSupport": "మీ అభిమాన సంఘం ద్వారా ముందస్తు యాక్సెస్, సభ్యులకు మాత్రమే పోస్ట్‌లు అందించవచ్చు. AI సృష్టించిన రచనలను అమ్మడం, యాక్సెస్‌కు రుసుము వసూలు చేయడం లేదా లైబ్రరీ చందాలో చేర్చడం కుదరదు.",
   "workshop.timer.settings": "టైమర్ సెట్టింగ్‌లు",
   "workshop.timer": "టైమర్",
   "workshop.timer.type": "రకం",

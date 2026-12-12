@@ -444,7 +444,7 @@
   "workshop.chapter.cover.originalFallback": "ଆପଣ ଏଠାରେ କଭର୍ ନଯୋଡ଼ିବା ପର୍ଯ୍ୟନ୍ତ, ଏହି ଅନୁବାଦର ପାଠକ ମୂଳର କଭର୍ ଦେଖିବେ।",
   "workshop.chapter.aiModel.custom.placeholder": "AI ମଡେଲର ନାମ ଲେଖନ୍ତୁ",
   "workshop.chapter.aiGenerated.locked": "ମଡେରେସନ୍ ଟିମ୍ ଦ୍ୱାରା ବଦଳାଯାଇଥିବାରୁ AI ବିଷୟବସ୍ତୁ ଚିହ୍ନ ବଦଳାଯାଇପାରିବ ନାହିଁ।",
-  "workshop.monetization.aiNotEligible": "AI-ସୃଷ୍ଟ ବିଷୟବସ୍ତୁ ମୁଦ୍ରୀକରଣ ପାଇଁ ଯୋଗ୍ୟ ନୁହେଁ।",
+  "workshop.monetization.aiSupport": "ଆପଣ ନିଜ ଫ୍ୟାନ୍ କ୍ଲବ୍‌ରେ ଆଗୁଆ ପ୍ରବେଶ ଏବଂ କେବଳ ସଦସ୍ୟଙ୍କ ପାଇଁ ପୋଷ୍ଟ ଦେଇପାରିବେ। AI ତିଆରି କରିଥିବା କୃତି ବିକିବା, ପ୍ରବେଶ ପାଇଁ ଶୁଳ୍କ ନେବା କିମ୍ବା ପାଠାଗାର ସଦସ୍ୟତାରେ ସାମିଲ କରିବା ମନା।",
   "workshop.timer.settings": "ଟାଇମର୍ ସେଟିଂସ୍",
   "workshop.timer": "ଟାଇମର୍",
   "workshop.timer.type": "ପ୍ରକାର",

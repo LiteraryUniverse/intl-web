@@ -444,7 +444,7 @@
   "workshop.chapter.cover.originalFallback": "Indtil du tilføjer et omslag her, ser læsere af denne oversættelse originalens omslag.",
   "workshop.chapter.aiModel.custom.placeholder": "Indtast navnet på AI-modellen",
   "workshop.chapter.aiGenerated.locked": "AI-indholdsmærkning kan ikke ændres, fordi den er blevet justeret af moderationsteamet.",
-  "workshop.monetization.aiNotEligible": "AI-genereret indhold er ikke berettiget til indtægtsgenerering.",
+  "workshop.monetization.aiSupport": "Du kan tilbyde tidlig adgang og opslag kun for medlemmer i din fanklub. AI-genererede værker må ikke sælges, lægges bag en betalingsmur eller indgå i et biblioteksabonnement.",
   "workshop.timer.settings": "Timerindstillinger",
   "workshop.timer": "Timer",
   "workshop.timer.type": "Type",

@@ -444,7 +444,7 @@
   "workshop.chapter.cover.originalFallback": "עד שתוסיפו כאן כריכה, קוראי התרגום הזה רואים את הכריכה של המקור.",
   "workshop.chapter.aiModel.custom.placeholder": "הזינו את שם מודל הבינה המלאכותית",
   "workshop.chapter.aiGenerated.locked": "אי אפשר לשנות את סימון תוכן הבינה המלאכותית מפני שהוא עודכן על ידי צוות המודרציה.",
-  "workshop.monetization.aiNotEligible": "תוכן שנוצר בבינה מלאכותית אינו זכאי למונטיזציה.",
+  "workshop.monetization.aiSupport": "במועדון המעריצים אפשר להציע גישה מוקדמת ופוסטים לחברים בלבד. אסור למכור יצירות שנוצרו בבינה מלאכותית, לגבות תשלום עבור הגישה אליהן או לכלול אותן במינוי לספרייה.",
   "workshop.timer.settings": "הגדרות הטיימר",
   "workshop.timer": "טיימר",
   "workshop.timer.type": "סוג",

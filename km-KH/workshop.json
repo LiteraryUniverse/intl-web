@@ -444,7 +444,7 @@
   "workshop.chapter.cover.originalFallback": "រហូតដល់អ្នកបន្ថែមគម្របនៅទីនេះ អ្នកអាននៃការបកប្រែនេះឃើញគម្របរបស់ច្បាប់ដើម។",
   "workshop.chapter.aiModel.custom.placeholder": "បញ្ចូលឈ្មោះម៉ូដែល AI",
   "workshop.chapter.aiGenerated.locked": "ការសម្គាល់ខ្លឹមសារ AI មិនអាចផ្លាស់ប្តូរបានទេ ដោយសារវាត្រូវបានកែសម្រួលដោយក្រុមសម្របសម្រួល។",
-  "workshop.monetization.aiNotEligible": "ខ្លឹមសារដែលបង្កើតដោយ AI មិនមានសិទ្ធិសម្រាប់ការរកប្រាក់ទេ។",
+  "workshop.monetization.aiSupport": "អ្នកអាចផ្តល់សិទ្ធិចូលមើលមុន និងការបង្ហោះសម្រាប់តែសមាជិកតាមរយៈក្លឹបអ្នកគាំទ្រ។ មិនអាចលក់ស្នាដៃដែលបង្កើតដោយ AI ទារប្រាក់សម្រាប់ការចូលមើល ឬបញ្ចូលក្នុងគម្រោងជាវបណ្ណាល័យបានទេ។",
   "workshop.timer.settings": "ការកំណត់កម្មវិធីកំណត់ម៉ោង",
   "workshop.timer": "កម្មវិធីកំណត់ម៉ោង",
   "workshop.timer.type": "ប្រភេទ",

@@ -444,7 +444,7 @@
   "workshop.chapter.cover.originalFallback": "Go dtí go gcuireann tú clúdach anseo, feiceann léitheoirí an aistriúcháin seo clúdach an bhunleagain.",
   "workshop.chapter.aiModel.custom.placeholder": "Cuir isteach ainm an mhionsamhail IS",
   "workshop.chapter.aiGenerated.locked": "Ní féidir marcáil ábhair AI a athrú mar gur choigeartaigh an fhoireann mhodhnóireachta í.",
-  "workshop.monetization.aiNotEligible": "Níl ábhar ginte ag AI incháilithe le haghaidh tuillimh.",
+  "workshop.monetization.aiSupport": "Is féidir leat luathrochtain agus postálacha do bhaill amháin a thairiscint trí do chlub lucht leanúna. Ní féidir saothair a chruthaigh IS a dhíol, táille a ghearradh ar rochtain orthu ná iad a áireamh i síntiús leabharlainne.",
   "workshop.timer.settings": "Socruithe an Amadóra",
   "workshop.timer": "Amadóir",
   "workshop.timer.type": "Cineál",

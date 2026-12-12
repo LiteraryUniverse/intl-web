@@ -444,7 +444,7 @@
   "workshop.chapter.cover.originalFallback": "Dopóki nie zostanie tu dodana okładka, czytelnicy tego tłumaczenia widzą okładkę oryginału.",
   "workshop.chapter.aiModel.custom.placeholder": "Proszę wprowadzić nazwę modelu sztucznej inteligencji",
   "workshop.chapter.aiGenerated.locked": "Oznaczenie treści AI nie może zostać zmienione, ponieważ zostało dostosowane przez zespół moderatorów.",
-  "workshop.monetization.aiNotEligible": "Treści generowane przez sztuczną inteligencję nie kwalifikują się do monetyzacji.",
+  "workshop.monetization.aiSupport": "W fanklubie możesz oferować wcześniejszy dostęp i wpisy tylko dla członków. Utworów wygenerowanych przez AI nie można sprzedawać, udostępniać za opłatą ani włączać do abonamentu bibliotecznego.",
   "workshop.timer.settings": "Ustawienia timera",
   "workshop.timer": "Minutnik",
   "workshop.timer.type": "Typ",

@@ -444,7 +444,7 @@
   "workshop.chapter.cover.originalFallback": "Solange Sie hier kein Cover hinzufügen, sehen Leser dieser Übersetzung das Cover des Originals.",
   "workshop.chapter.aiModel.custom.placeholder": "Geben Sie den Namen des KI-Modells ein",
   "workshop.chapter.aiGenerated.locked": "Die Kennzeichnung von KI-Inhalten kann nicht geändert werden, da sie vom Moderationsteam angepasst wurde.",
-  "workshop.monetization.aiNotEligible": "KI-generierte Inhalte sind nicht für die Monetarisierung geeignet.",
+  "workshop.monetization.aiSupport": "In deinem Fanclub kannst du Vorabzugang und exklusive Beiträge für Mitglieder anbieten. KI-generierte Werke dürfen weder verkauft noch hinter eine Bezahlschranke gestellt oder in ein Bibliotheksabo aufgenommen werden.",
   "workshop.timer.settings": "Timer-Einstellungen",
   "workshop.timer": "Timer",
   "workshop.timer.type": "Typ",

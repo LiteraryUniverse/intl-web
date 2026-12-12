@@ -444,7 +444,7 @@
   "workshop.chapter.cover.originalFallback": "Sampai Anda menambahkan sampul di sini, pembaca terjemahan ini melihat sampul versi aslinya.",
   "workshop.chapter.aiModel.custom.placeholder": "Masukkan nama model AI",
   "workshop.chapter.aiGenerated.locked": "Penandaan konten AI tidak dapat diubah karena telah disesuaikan oleh tim moderasi.",
-  "workshop.monetization.aiNotEligible": "Konten yang dihasilkan oleh AI tidak memenuhi syarat untuk dimonetisasi.",
+  "workshop.monetization.aiSupport": "Anda bisa menawarkan akses awal dan postingan khusus anggota di klub penggemar. Karya buatan AI tidak boleh dijual, dibatasi dengan akses berbayar, atau disertakan dalam langganan perpustakaan.",
   "workshop.timer.settings": "Pengaturan Timer",
   "workshop.timer": "Pengatur waktu",
   "workshop.timer.type": "Jenis",

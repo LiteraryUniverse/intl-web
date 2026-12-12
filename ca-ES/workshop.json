@@ -444,7 +444,7 @@
   "workshop.chapter.cover.originalFallback": "Fins que no hi afegeixis una portada, els lectors d'aquesta traducció veuran la de l'original.",
   "workshop.chapter.aiModel.custom.placeholder": "Introdueix el nom del model d'IA",
   "workshop.chapter.aiGenerated.locked": "La marca de contingut d'IA no es pot canviar perquè l'ha ajustat l'equip de moderació.",
-  "workshop.monetization.aiNotEligible": "El contingut generat per IA no es pot monetitzar.",
+  "workshop.monetization.aiSupport": "Pots oferir accés anticipat i publicacions exclusives al teu club de fans. Les obres generades amb IA no es poden vendre, restringir amb un mur de pagament ni incloure en una subscripció de biblioteca.",
   "workshop.timer.settings": "Configuració del temporitzador",
   "workshop.timer": "Temporitzador",
   "workshop.timer.type": "Tipus",

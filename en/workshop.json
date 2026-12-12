@@ -450,7 +450,7 @@
   "workshop.chapter.cover.originalFallback": "Until you add a cover here, readers of this translation see the original's.",
   "workshop.chapter.aiModel.custom.placeholder": "Enter the name of the AI model",
   "workshop.chapter.aiGenerated.locked": "AI content marking cannot be changed because it has been adjusted by the moderation team.",
-  "workshop.monetization.aiNotEligible": "AI-generated content is not eligible for monetization.",
+  "workshop.monetization.aiSupport": "Your fan club can offer early access and members-only posts. AI-generated works cannot be sold, put behind a paywall or included in a library subscription.",
   "workshop.timer.settings": "Timer Settings",
   "workshop.timer": "Timer",
   "workshop.timer.type": "Type",

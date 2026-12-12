@@ -444,7 +444,7 @@
   "workshop.chapter.cover.originalFallback": "ನೀವು ಇಲ್ಲಿ ಮುಖಪುಟ ಸೇರಿಸುವವರೆಗೆ, ಈ ಅನುವಾದದ ಓದುಗರು ಮೂಲದ ಮುಖಪುಟವನ್ನು ನೋಡುತ್ತಾರೆ.",
   "workshop.chapter.aiModel.custom.placeholder": "AI ಮಾದರಿಯ ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
   "workshop.chapter.aiGenerated.locked": "ಮಾಡರೇಶನ್ ತಂಡವು ಹೊಂದಿಸಿರುವುದರಿಂದ AI ವಿಷಯದ ಗುರುತನ್ನು ಬದಲಾಯಿಸಲಾಗುವುದಿಲ್ಲ.",
-  "workshop.monetization.aiNotEligible": "AI-ರಚಿತ ವಿಷಯವು ಹಣಗಳಿಕೆಗೆ ಅರ್ಹವಲ್ಲ.",
+  "workshop.monetization.aiSupport": "ನಿಮ್ಮ ಅಭಿಮಾನಿ ಬಳಗದಲ್ಲಿ ಮುಂಚಿತ ಪ್ರವೇಶ ಮತ್ತು ಸದಸ್ಯರಿಗೆ ಮಾತ್ರ ಪೋಸ್ಟ್‌ಗಳನ್ನು ನೀಡಬಹುದು. AI ರಚಿಸಿದ ಕೃತಿಗಳನ್ನು ಮಾರುವಂತಿಲ್ಲ, ಪ್ರವೇಶಕ್ಕೆ ಶುಲ್ಕ ವಿಧಿಸುವಂತಿಲ್ಲ ಅಥವಾ ಗ್ರಂಥಾಲಯದ ಚಂದಾದಾರಿಕೆಯಲ್ಲಿ ಸೇರಿಸುವಂತಿಲ್ಲ.",
   "workshop.timer.settings": "ಟೈಮರ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
   "workshop.timer": "ಟೈಮರ್",
   "workshop.timer.type": "ಪ್ರಕಾರ",
