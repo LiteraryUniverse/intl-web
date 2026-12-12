@@ -6387,7 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "यह अनुवाद AI की मदद से बनाया गया था और लेखक या लाइसेंस प्राप्त अनुवादक ने इसे अभी तक समीक्षित चिह्नित नहीं किया है। कुछ अर्थ या साहित्यिक बारीकियाँ सटीक न हों, ऐसा हो सकता है।",
   "readingList.addItem.noOwnComics": "आपके पास अभी कोई मंगा या कॉमिक्स नहीं है",
   "readingList.title": "पढ़ने की सूची",
-  "readingList.cover.workCount": "{count, plural, one {# रचना} other {# रचनाएँ}}",
+  "readingList.cover.workCount": "{count, plural, =0 {0 रचनाएँ} one {# रचना} other {# रचनाएँ}}",
   "readingList.type.comics": "मंगा और कॉमिक्स",
   "readingList.type.label": "सूची प्रकार",
   "readingList.type.stories": "कहानियाँ",
