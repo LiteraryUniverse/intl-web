@@ -948,7 +948,7 @@
   "workshop.import.drop": "將稿件拖放到這裡",
   "workshop.import.scrivener": "使用 Scrivener 寫作嗎？請用 Compile 輸出成 Word（.docx），並讓每一章使用「標題 1」。",
   "workshop.import.accepted": "支援格式：DOCX、EPUB（無 DRM）、HTML、Markdown、TXT 與 Fountain。",
-  "workshop.import.zip": "從匯出的 ZIP 檔（最大 50 MB）中選擇一個 EPUB 檔（最大 10 MB）。ZIP 檔會留在你的裝置上。",
+  "workshop.import.zip": "從匯出的 ZIP 檔（最大 50 MB）中選擇一個 EPUB 檔（最大 10 MB）。ZIP 檔會留在您的裝置上。",
   "workshop.import.zipError": "無法從這個 ZIP 檔讀取任何 EPUB 檔。",
   "workshop.import.choose": "選擇檔案",
   "workshop.import.chooseAnother": "選擇其他檔案",
