@@ -439,7 +439,7 @@
   "workshop.chapter.cover.originalFallback": "તમે અહીં કવર ઉમેરો ત્યાં સુધી આ અનુવાદના વાચકો મૂળ કવર જુએ છે.",
   "workshop.chapter.aiModel.custom.placeholder": "AI મોડલનું નામ દાખલ કરો",
   "workshop.chapter.aiGenerated.locked": "AI સામગ્રીનું ચિહ્ન બદલી શકાતું નથી કારણ કે મોડરેશન ટીમે તેને સમાયોજિત કર્યું છે.",
-  "workshop.monetization.aiNotEligible": "AI દ્વારા બનાવેલી સામગ્રી મોનેટાઇઝેશન માટે પાત્ર નથી.",
+  "workshop.monetization.aiSupport": "તમે તમારા ફૅન ક્લબમાં વહેલો પ્રવેશ અને ફક્ત સભ્યો માટેની પોસ્ટ આપી શકો છો. AI દ્વારા બનાવેલી કૃતિઓ વેચી શકાતી નથી, તેના ઍક્સેસ માટે શુલ્ક લઈ શકાતું નથી કે તેને લાઇબ્રેરીના સબ્સ્ક્રિપ્શનમાં સામેલ કરી શકાતી નથી.",
   "workshop.timer.settings": "ટાઇમર સેટિંગ્સ",
   "workshop.timer": "ટાઇમર",
   "workshop.timer.type": "પ્રકાર",

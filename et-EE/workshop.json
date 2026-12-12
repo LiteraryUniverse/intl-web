@@ -439,7 +439,7 @@
   "workshop.chapter.cover.originalFallback": "Kuni te siia kaanepilti ei lisa, näevad selle tõlke lugejad originaali kaanepilti.",
   "workshop.chapter.aiModel.custom.placeholder": "Sisestage tehisintellekti mudeli nimi",
   "workshop.chapter.aiGenerated.locked": "AI sisu märgistust ei saa muuta, sest modereerimismeeskond on seda kohandanud.",
-  "workshop.monetization.aiNotEligible": "Tehisintellekti abil loodud sisu ei ole kõlblik rahaliseks kasutamiseks.",
+  "workshop.monetization.aiSupport": "Oma fänniklubis saad pakkuda varajast ligipääsu ja ainult liikmetele mõeldud postitusi. Tehisaru loodud teoseid ei tohi müüa, panna maksumüüri taha ega lisada raamatukogu tellimusse.",
   "workshop.timer.settings": "Taimeri seaded",
   "workshop.timer": "Taimer",
   "workshop.timer.type": "Tüüp",

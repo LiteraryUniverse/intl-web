@@ -439,7 +439,7 @@
   "workshop.chapter.cover.originalFallback": "আপনি এখানে কভার যোগ না করা পর্যন্ত এই অনুবাদের পাঠকেরা মূল কভারটি দেখবেন।",
   "workshop.chapter.aiModel.custom.placeholder": "AI মডেলের নাম লিখুন",
   "workshop.chapter.aiGenerated.locked": "AI কনটেন্টের চিহ্ন পরিবর্তন করা যাবে না, কারণ মডারেশন দল এটি সমন্বয় করেছে।",
-  "workshop.monetization.aiNotEligible": "AI দ্বারা তৈরি কনটেন্ট মোনেটাইজেশনের যোগ্য নয়।",
+  "workshop.monetization.aiSupport": "ফ্যান ক্লাবের সদস্যদের আগাম পড়ার সুযোগ ও একান্ত পোস্ট দিতে পারেন। এআই দিয়ে তৈরি কাজ বিক্রি করা, দেখার জন্য অর্থ নেওয়া বা লাইব্রেরির সাবস্ক্রিপশনে অন্তর্ভুক্ত করা যায় না।",
   "workshop.timer.settings": "টাইমার সেটিংস",
   "workshop.timer": "টাইমার",
   "workshop.timer.type": "ধরন",

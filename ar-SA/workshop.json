@@ -439,7 +439,7 @@
   "workshop.chapter.cover.originalFallback": "إلى أن تضيف غلافًا هنا، يرى قرّاء هذه الترجمة غلاف النص الأصلي.",
   "workshop.chapter.aiModel.custom.placeholder": "أدخل اسم نموذج الذكاء الاصطناعي",
   "workshop.chapter.aiGenerated.locked": "لا يمكن تغيير علامات محتوى الذكاء الاصطناعي لأنه تم تعديلها من قبل فريق الإشراف.",
-  "workshop.monetization.aiNotEligible": "المحتوى الذي ينشئه الذكاء الاصطناعي غير مؤهل لتحقيق الدخل.",
+  "workshop.monetization.aiSupport": "يمكن لنادي المعجبين تقديم وصول مبكر ومنشورات حصرية للأعضاء. لا يجوز بيع الأعمال المولّدة بالذكاء الاصطناعي أو فرض رسوم للوصول إليها أو تضمينها في اشتراك المكتبة.",
   "workshop.timer.settings": "إعدادات المؤقت",
   "workshop.timer": "المؤقت",
   "workshop.timer.type": "النوع",

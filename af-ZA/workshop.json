@@ -439,7 +439,7 @@
   "workshop.chapter.cover.originalFallback": "Totdat jy hier 'n omslag byvoeg, sien lesers van hierdie vertaling die oorspronklike s'n.",
   "workshop.chapter.aiModel.custom.placeholder": "Voer die naam van die KI-model in",
   "workshop.chapter.aiGenerated.locked": "Die merk van KI-inhoud kan nie verander word nie omdat dit deur die moderasiespan aangepas is.",
-  "workshop.monetization.aiNotEligible": "KI-gegenereerde inhoud kwalifiseer nie vir monetisering nie.",
+  "workshop.monetization.aiSupport": "Jou aanhangersklub kan vroeë toegang en plasings net vir lede bied. KI-werke mag nie verkoop, agter ’n betaalmuur geplaas of by ’n biblioteekintekening ingesluit word nie.",
   "workshop.timer.settings": "Tydhouer-instellings",
   "workshop.timer": "Tydhouer",
   "workshop.timer.type": "Tipe",

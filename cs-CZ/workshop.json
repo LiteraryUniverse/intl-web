@@ -439,7 +439,7 @@
   "workshop.chapter.cover.originalFallback": "Dokud sem nepřidáte obálku, čtenáři tohoto překladu uvidí obálku originálu.",
   "workshop.chapter.aiModel.custom.placeholder": "Zadejte název modelu AI",
   "workshop.chapter.aiGenerated.locked": "Označení obsahu AI nelze změnit, protože bylo upraveno moderátorským týmem.",
-  "workshop.monetization.aiNotEligible": "Obsah vytvořený umělou inteligencí není způsobilý pro zpeněžení.",
+  "workshop.monetization.aiSupport": "Ve fanklubu můžete nabídnout předběžný přístup a příspěvky jen pro členy. Díla vytvořená umělou inteligencí nelze prodávat, zpřístupnit za poplatek ani zahrnout do předplatného knihovny.",
   "workshop.timer.settings": "Nastavení časovače",
   "workshop.timer": "Časovač",
   "workshop.timer.type": "Typ",

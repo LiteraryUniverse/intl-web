@@ -439,7 +439,7 @@
   "workshop.chapter.cover.originalFallback": "Enquanto você não adicionar uma capa aqui, os leitores desta tradução veem a capa do original.",
   "workshop.chapter.aiModel.custom.placeholder": "Digite o nome do modelo de IA",
   "workshop.chapter.aiGenerated.locked": "A marcação de conteúdo de IA não pode ser alterada porque foi ajustada pela equipe de moderação.",
-  "workshop.monetization.aiNotEligible": "O conteúdo gerado por IA não é elegível para monetização.",
+  "workshop.monetization.aiSupport": "Você pode oferecer acesso antecipado e publicações exclusivas no seu fã-clube. Obras geradas por IA não podem ser vendidas, ter acesso pago nem fazer parte de uma assinatura de biblioteca.",
   "workshop.timer.settings": "Configurações do cronômetro",
   "workshop.timer": "Cronômetro",
   "workshop.timer.type": "Tipo",

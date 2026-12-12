@@ -439,7 +439,7 @@
   "workshop.chapter.cover.originalFallback": "จนกว่าคุณจะเพิ่มภาพปกที่นี่ ผู้อ่านฉบับแปลนี้จะเห็นภาพปกของต้นฉบับ",
   "workshop.chapter.aiModel.custom.placeholder": "ป้อนชื่อโมเดล AI",
   "workshop.chapter.aiGenerated.locked": "ไม่สามารถเปลี่ยนการทำเครื่องหมายเนื้อหา AI ได้ เพราะทีมผู้ดูแลเนื้อหาได้ปรับเปลี่ยนไว้แล้ว",
-  "workshop.monetization.aiNotEligible": "เนื้อหาที่สร้างโดย AI ไม่มีสิทธิ์สร้างรายได้",
+  "workshop.monetization.aiSupport": "คุณให้สมาชิกแฟนคลับเข้าถึงผลงานก่อนใครและอ่านโพสต์เฉพาะสมาชิกได้ ห้ามขายผลงานที่ AI สร้าง เรียกเก็บเงินเพื่อเข้าถึง หรือนำไปรวมในแพ็กเกจสมาชิกห้องสมุด",
   "workshop.timer.settings": "การตั้งค่าตัวจับเวลา",
   "workshop.timer": "ตัวจับเวลา",
   "workshop.timer.type": "ประเภท",

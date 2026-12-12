@@ -439,7 +439,7 @@
   "workshop.chapter.cover.originalFallback": "Ĝis vi aldonos kovrilon ĉi tie, legantoj de ĉi tiu traduko vidas tiun de la originalo.",
   "workshop.chapter.aiModel.custom.placeholder": "Enigu la nomon de la AI-modelo",
   "workshop.chapter.aiGenerated.locked": "La markado de AI-enhavo ne povas esti ŝanĝita, ĉar ĝi estis alĝustigita de la kontrola teamo.",
-  "workshop.monetization.aiNotEligible": "AI-generita enhavo ne rajtas esti monetigata.",
+  "workshop.monetization.aiSupport": "En via admirantoklubo vi povas oferti fruan aliron kaj afiŝojn nur por membroj. Oni ne rajtas vendi verkojn kreitajn de artefarita intelekto, postuli pagon por aliro aŭ inkluzivi ilin en biblioteka abono.",
   "workshop.timer.settings": "Agordoj de la tempomezurilo",
   "workshop.timer": "Tempomezurilo",
   "workshop.timer.type": "Tipo",

@@ -439,7 +439,7 @@
   "workshop.chapter.cover.originalFallback": "நீங்கள் இங்கே அட்டைப்படம் சேர்க்கும் வரை, இந்த மொழிபெயர்ப்பின் வாசகர்கள் மூலப் படைப்பின் அட்டைப்படத்தைப் பார்ப்பார்கள்.",
   "workshop.chapter.aiModel.custom.placeholder": "AI மாதிரியின் பெயரை உள்ளிடவும்",
   "workshop.chapter.aiGenerated.locked": "மதிப்பாய்வுக் குழு மாற்றியுள்ளதால் AI உள்ளடக்கக் குறியீட்டை மாற்ற முடியாது.",
-  "workshop.monetization.aiNotEligible": "AI உருவாக்கிய உள்ளடக்கம் பணமாக்கலுக்குத் தகுதியற்றது.",
+  "workshop.monetization.aiSupport": "உங்கள் ரசிகர் மன்றத்தில் முன்கூட்டிய அணுகலையும் உறுப்பினர்களுக்கு மட்டுமான பதிவுகளையும் வழங்கலாம். AI உருவாக்கிய படைப்புகளை விற்கவோ, அணுகக் கட்டணம் வசூலிக்கவோ, நூலகச் சந்தாவில் சேர்க்கவோ முடியாது.",
   "workshop.timer.settings": "டைமர் அமைப்புகள்",
   "workshop.timer": "டைமர்",
   "workshop.timer.type": "வகை",

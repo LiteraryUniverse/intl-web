@@ -439,7 +439,7 @@
   "workshop.chapter.cover.originalFallback": "Cho đến khi bạn thêm ảnh bìa ở đây, người đọc bản dịch này sẽ thấy ảnh bìa của bản gốc.",
   "workshop.chapter.aiModel.custom.placeholder": "Nhập tên mô hình AI",
   "workshop.chapter.aiGenerated.locked": "Không thể thay đổi việc đánh dấu nội dung AI vì nó đã được đội kiểm duyệt điều chỉnh.",
-  "workshop.monetization.aiNotEligible": "Nội dung do AI tạo ra không đủ điều kiện kiếm tiền.",
+  "workshop.monetization.aiSupport": "Bạn có thể cho thành viên câu lạc bộ người hâm mộ xem sớm và đọc bài đăng riêng. Không được bán tác phẩm do AI tạo, thu phí truy cập hoặc đưa vào gói đăng ký thư viện.",
   "workshop.timer.settings": "Cài đặt bộ hẹn giờ",
   "workshop.timer": "Bộ hẹn giờ",
   "workshop.timer.type": "Loại",

@@ -439,7 +439,7 @@
   "workshop.chapter.cover.originalFallback": "Kunnes lisäät tähän kansikuvan, tämän käännöksen lukijat näkevät alkuperäisen kansikuvan.",
   "workshop.chapter.aiModel.custom.placeholder": "Kirjoita tekoälymallin nimi",
   "workshop.chapter.aiGenerated.locked": "Tekoälyn sisältömerkintää ei voi muuttaa, koska moderointiryhmä on mukauttanut sen.",
-  "workshop.monetization.aiNotEligible": "Tekoälyn tuottamaa sisältöä ei voida hyödyntää rahana.",
+  "workshop.monetization.aiSupport": "Voit tarjota faniklubissasi ennakkopääsyn ja julkaisuja vain jäsenille. Tekoälyn luomia teoksia ei saa myydä, asettaa maksumuurin taakse eikä sisällyttää kirjastotilaukseen.",
   "workshop.timer.settings": "Ajastimen asetukset",
   "workshop.timer": "Ajastin",
   "workshop.timer.type": "Tyyppi",

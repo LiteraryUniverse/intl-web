@@ -439,7 +439,7 @@
   "workshop.chapter.cover.originalFallback": "Nganti sampeyan nambah sampul ing kene, pamaca terjemahan iki ndeleng sampul asli.",
   "workshop.chapter.aiModel.custom.placeholder": "Lebokake jeneng model AI",
   "workshop.chapter.aiGenerated.locked": "Tandha konten AI ora bisa diganti amarga wis diowahi dening tim moderasi.",
-  "workshop.monetization.aiNotEligible": "Konten gawean AI ora layak kanggo monetisasi.",
+  "workshop.monetization.aiSupport": "Sampeyan bisa nawakaké akses luwih dhisik lan kiriman mligi kanggo anggota ing klub penggemar. Karya gawéan AI ora kena didol, ditarik ragad kanggo ngakses, utawa dilebokaké ing langganan perpustakaan.",
   "workshop.timer.settings": "Setelan Timer",
   "workshop.timer": "Timer",
   "workshop.timer.type": "Jinis",
