@@ -8333,7 +8333,7 @@
   "workshop.chapter.cover.originalFallback": "আপুনি ইয়াত বেটুপাত যোগ নকৰালৈকে, এই অনুবাদৰ পাঠকে মূলৰ বেটুপাত দেখে।",
   "workshop.chapter.aiModel.custom.placeholder": "AI মডেলৰ নাম দিয়ক",
   "workshop.chapter.aiGenerated.locked": "AI সমলৰ চিহ্ন সলনি কৰিব নোৱাৰি কাৰণ মডাৰেচন দলে ইয়াক সাল-সলনি কৰিছে।",
-  "workshop.monetization.aiNotEligible": "AI-সৃষ্ট সমল মুদ্ৰীকৰণৰ বাবে যোগ্য নহয়।",
+  "workshop.monetization.aiSupport": "অনুৰাগী ক্লাবৰ সদস্যসকলক আগতীয়াকৈ পঢ়াৰ সুবিধা আৰু কেৱল তেওঁলোকৰ বাবে প’ষ্ট দিব পাৰে। কৃত্ৰিম বুদ্ধিমত্তাই সৃষ্টি কৰা ৰচনা বিক্ৰী কৰিব, পঢ়াৰ বাবে মাচুল ল’ব বা পুথিভঁৰালৰ সদস্যতাত অন্তৰ্ভুক্ত কৰিব নোৱাৰি।",
   "workshop.timer.settings": "টাইমাৰৰ ছেটিংছ",
   "workshop.timer": "টাইমাৰ",
   "workshop.timer.type": "প্ৰকাৰ",

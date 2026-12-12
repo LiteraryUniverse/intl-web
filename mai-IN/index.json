@@ -8333,7 +8333,7 @@
   "workshop.chapter.cover.originalFallback": "जाधरि अहाँ एतय कवर नहि जोड़ैत छी, एहि अनुवादक पाठक मूलक कवर देखैत छथि।",
   "workshop.chapter.aiModel.custom.placeholder": "AI मॉडलक नाम लिखू",
   "workshop.chapter.aiGenerated.locked": "AI सामग्री चिन्हांकन बदलल नहि जा सकैत अछि किएक तँ मॉडरेशन टीम एकरा समायोजित कयने अछि।",
-  "workshop.monetization.aiNotEligible": "AI-निर्मित सामग्री आयक लेल योग्य नहि अछि।",
+  "workshop.monetization.aiSupport": "अपन प्रशंसक क्लबमे सदस्यसभकेँ पहिनहि पहुँच आ केवल हुनका लेल पोस्ट दऽ सकैत छी। AI सँ बनाओल रचना बेचब, पहुँच लेल शुल्क लेब वा पुस्तकालयक सदस्यतामे शामिल करब मना अछि।",
   "workshop.timer.settings": "टाइमर सेटिंग",
   "workshop.timer": "टाइमर",
   "workshop.timer.type": "प्रकार",

@@ -8333,7 +8333,7 @@
   "workshop.chapter.cover.originalFallback": "Amíg nem ad hozzá itt borítót, a fordítás olvasói az eredeti borítóját látják.",
   "workshop.chapter.aiModel.custom.placeholder": "Adja meg a mesterséges intelligencia modell nevét",
   "workshop.chapter.aiGenerated.locked": "A mesterséges intelligencia tartalmi jelölés nem módosítható, mivel azt a moderációs csapat már módosította.",
-  "workshop.monetization.aiNotEligible": "A mesterséges intelligencia által generált tartalom nem jogosult a pénzzé tételre.",
+  "workshop.monetization.aiSupport": "A rajongói klubodban korai hozzáférést és csak tagoknak szóló bejegyzéseket kínálhatsz. Az MI által létrehozott művek nem értékesíthetők, nem köthetők fizetéshez, és nem kerülhetnek könyvtári előfizetésbe.",
   "workshop.timer.settings": "Időzítő beállításai",
   "workshop.timer": "Időzítő",
   "workshop.timer.type": "Típus",

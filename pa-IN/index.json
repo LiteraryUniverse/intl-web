@@ -8333,7 +8333,7 @@
   "workshop.chapter.cover.originalFallback": "ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਇੱਥੇ ਕਵਰ ਨਹੀਂ ਜੋੜਦੇ, ਇਸ ਅਨੁਵਾਦ ਦੇ ਪਾਠਕ ਮੂਲ ਕਵਰ ਦੇਖਦੇ ਹਨ।",
   "workshop.chapter.aiModel.custom.placeholder": "AI ਮਾਡਲ ਦਾ ਨਾਮ ਦਰਜ ਕਰੋ",
   "workshop.chapter.aiGenerated.locked": "AI ਸਮੱਗਰੀ ਨਿਸ਼ਾਨ ਬਦਲਿਆ ਨਹੀਂ ਜਾ ਸਕਦਾ ਕਿਉਂਕਿ ਸੰਚਾਲਨ ਟੀਮ ਨੇ ਇਸਨੂੰ ਬਦਲਿਆ ਹੈ।",
-  "workshop.monetization.aiNotEligible": "AI ਦੁਆਰਾ ਬਣਾਈ ਸਮੱਗਰੀ ਕਮਾਈ ਲਈ ਯੋਗ ਨਹੀਂ ਹੈ।",
+  "workshop.monetization.aiSupport": "ਤੁਸੀਂ ਆਪਣੇ ਫੈਨ ਕਲੱਬ ਵਿੱਚ ਮੈਂਬਰਾਂ ਨੂੰ ਅਗਾਊਂ ਪਹੁੰਚ ਅਤੇ ਸਿਰਫ਼ ਉਨ੍ਹਾਂ ਲਈ ਪੋਸਟਾਂ ਦੇ ਸਕਦੇ ਹੋ। AI ਨਾਲ ਬਣੀਆਂ ਰਚਨਾਵਾਂ ਵੇਚਣ, ਪਹੁੰਚ ਲਈ ਫੀਸ ਲੈਣ ਜਾਂ ਲਾਇਬ੍ਰੇਰੀ ਦੀ ਮੈਂਬਰਸ਼ਿਪ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰਨ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਹੈ।",
   "workshop.timer.settings": "ਟਾਈਮਰ ਸੈਟਿੰਗਾਂ",
   "workshop.timer": "ਟਾਈਮਰ",
   "workshop.timer.type": "ਕਿਸਮ",

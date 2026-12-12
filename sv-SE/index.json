@@ -8333,7 +8333,7 @@
   "workshop.chapter.cover.originalFallback": "Tills du lägger till ett omslag här ser läsare av den här översättningen originalets omslag.",
   "workshop.chapter.aiModel.custom.placeholder": "Ange namnet på AI-modellen",
   "workshop.chapter.aiGenerated.locked": "AI-märkning av innehåll kan inte ändras eftersom den har justerats av modereringsteamet.",
-  "workshop.monetization.aiNotEligible": "AI-genererat innehåll är inte berättigat till intäktsgenerering.",
+  "workshop.monetization.aiSupport": "Du kan erbjuda förhandsåtkomst och inlägg bara för medlemmar i din fanklubb. AI-genererade verk får inte säljas, läggas bakom en betalvägg eller ingå i en biblioteksprenumeration.",
   "workshop.timer.settings": "Timerinställningar",
   "workshop.timer": "Timer",
   "workshop.timer.type": "Typ",

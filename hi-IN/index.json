@@ -8333,7 +8333,7 @@
   "workshop.chapter.cover.originalFallback": "जब तक आप यहाँ कवर नहीं जोड़ते, इस अनुवाद के पाठक मूल कवर देखते हैं।",
   "workshop.chapter.aiModel.custom.placeholder": "AI मॉडल का नाम दर्ज करें",
   "workshop.chapter.aiGenerated.locked": "AI सामग्री का चिह्न बदला नहीं जा सकता क्योंकि इसे मॉडरेशन टीम ने समायोजित किया है।",
-  "workshop.monetization.aiNotEligible": "AI से तैयार सामग्री मुद्रीकरण के लिए पात्र नहीं है।",
+  "workshop.monetization.aiSupport": "अपने फ़ैन क्लब में आप सदस्यों को समय से पहले ऐक्सेस और खास पोस्ट दे सकते हैं। AI से बनी रचनाएँ बेचना, उन तक पहुँच के लिए शुल्क लेना या उन्हें लाइब्रेरी की सदस्यता में शामिल करना मना है।",
   "workshop.timer.settings": "टाइमर सेटिंग्स",
   "workshop.timer": "टाइमर",
   "workshop.timer.type": "प्रकार",

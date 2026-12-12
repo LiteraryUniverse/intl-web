@@ -8333,7 +8333,7 @@
   "workshop.chapter.cover.originalFallback": "Zolang u hier geen omslag toevoegt, zien lezers van deze vertaling de omslag van het origineel.",
   "workshop.chapter.aiModel.custom.placeholder": "Voer de naam van het AI-model in",
   "workshop.chapter.aiGenerated.locked": "AI-contentmarkering kan niet worden gewijzigd omdat deze is aangepast door het moderatieteam.",
-  "workshop.monetization.aiNotEligible": "AI-gegenereerde inhoud komt niet in aanmerking voor monetisatie.",
+  "workshop.monetization.aiSupport": "Via je fanclub kun je vroege toegang en berichten voor leden aanbieden. Je mag door AI gemaakte werken niet verkopen, achter een betaalmuur zetten of opnemen in een bibliotheekabonnement.",
   "workshop.timer.settings": "Timerinstellingen",
   "workshop.timer": "Timer",
   "workshop.timer.type": "Type",
