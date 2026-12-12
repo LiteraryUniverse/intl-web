@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "Αποθέστε εδώ ένα χειρόγραφο",
   "workshop.import.scrivener": "Γράφετε στο Scrivener; Κάντε Compile σε Word (.docx) με Επικεφαλίδα 1 για κάθε κεφάλαιο.",
   "workshop.import.accepted": "Δεκτά: DOCX, EPUB (χωρίς DRM), HTML, Markdown, TXT και Fountain.",
+  "workshop.import.zip": "Επίλεξε ένα EPUB (έως 10 MB) από μια εξαγωγή ZIP (έως 50 MB). Το ZIP παραμένει στη συσκευή σου.",
+  "workshop.import.zipError": "Δεν ήταν δυνατή η ανάγνωση EPUB από αυτό το ZIP.",
   "workshop.import.choose": "Επιλογή αρχείου",
   "workshop.import.chooseAnother": "Επιλογή άλλου αρχείου",
   "workshop.import.reading": "Ανάγνωση του εγγράφου σας…",

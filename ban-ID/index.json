@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "Ulungang naskah iriki",
   "workshop.import.scrivener": "Nyurat ring Scrivener? Kompilasi ka Word (.docx) sareng Heading 1 anggén saban bab.",
   "workshop.import.accepted": "Katampi: DOCX, EPUB (tanpa DRM), HTML, Markdown, TXT miwah Fountain.",
+  "workshop.import.zip": "Pilih asiki EPUB (maksimal 10 MB) saking ekspor ZIP (maksimal 50 MB). ZIP tetep ring piranti ragane.",
+  "workshop.import.zipError": "Nenten prasida maca EPUB saking ZIP puniki.",
   "workshop.import.choose": "Pilih berkas",
   "workshop.import.chooseAnother": "Pilih berkas tiosan",
   "workshop.import.reading": "Maca dokumén ragané…",

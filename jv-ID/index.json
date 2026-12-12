@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "Selehake naskah ing kene",
   "workshop.import.scrivener": "Nulis ing Scrivener? Compile menyang Word (.docx) nganggo Heading 1 kanggo saben bab.",
   "workshop.import.accepted": "Ditampa: DOCX, EPUB (tanpa DRM), HTML, Markdown, TXT lan Fountain.",
+  "workshop.import.zip": "Pilih siji EPUB (nganti 10 MB) saka ekspor ZIP (nganti 50 MB). ZIP tetep ana ing pirantimu.",
+  "workshop.import.zipError": "Ora bisa maca EPUB saka ZIP iki.",
   "workshop.import.choose": "Pilih berkas",
   "workshop.import.chooseAnother": "Pilih berkas liya",
   "workshop.import.reading": "Maca dokumen sampeyan…",

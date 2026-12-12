@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "I-drop dito ang manuskrito",
   "workshop.import.scrivener": "Nagsusulat sa Scrivener? I-Compile sa Word (.docx) gamit ang Heading 1 para sa bawat kabanata.",
   "workshop.import.accepted": "Tinatanggap: DOCX, EPUB (walang DRM), HTML, Markdown, TXT at Fountain.",
+  "workshop.import.zip": "Pumili ng isang EPUB (hanggang 10 MB) mula sa na-export na ZIP (hanggang 50 MB). Mananatili sa device mo ang ZIP.",
+  "workshop.import.zipError": "Walang mabasang EPUB mula sa ZIP na ito.",
   "workshop.import.choose": "Pumili ng file",
   "workshop.import.chooseAnother": "Pumili ng ibang file",
   "workshop.import.reading": "Binabasa ang iyong dokumento…",

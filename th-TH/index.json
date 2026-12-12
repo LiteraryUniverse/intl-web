@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "วางต้นฉบับที่นี่",
   "workshop.import.scrivener": "เขียนด้วย Scrivener อยู่ใช่ไหม ให้ Compile เป็น Word (.docx) โดยใช้ “หัวเรื่อง 1” สำหรับแต่ละบท",
   "workshop.import.accepted": "รองรับ DOCX, EPUB (ไม่มี DRM), HTML, Markdown, TXT และ Fountain",
+  "workshop.import.zip": "เลือก EPUB หนึ่งไฟล์ (ไม่เกิน 10 MB) จากไฟล์ ZIP ที่ส่งออกมา (ไม่เกิน 50 MB) ไฟล์ ZIP จะอยู่ในอุปกรณ์ของคุณ",
+  "workshop.import.zipError": "ไม่สามารถอ่าน EPUB จากไฟล์ ZIP นี้ได้",
   "workshop.import.choose": "เลือกไฟล์",
   "workshop.import.chooseAnother": "เลือกไฟล์อื่น",
   "workshop.import.reading": "กำลังอ่านเอกสารของคุณ…",

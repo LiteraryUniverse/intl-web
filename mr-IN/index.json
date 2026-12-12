@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "हस्तलिखित येथे ओढून सोडा",
   "workshop.import.scrivener": "Scrivener मध्ये लिहिता? प्रत्येक अध्यायासाठी शीर्षक 1 वापरून Word (.docx) मध्ये Compile करा.",
   "workshop.import.accepted": "समर्थित: DOCX, EPUB (DRM-मुक्त), HTML, Markdown, TXT आणि Fountain.",
+  "workshop.import.zip": "निर्यात केलेल्या ZIP फाइलमधून (कमाल 50 MB) एक EPUB (कमाल 10 MB) निवडा. ZIP फाइल तुमच्या डिव्हाइसवरच राहते.",
+  "workshop.import.zipError": "या ZIP फाइलमधून कोणतेही EPUB वाचता आले नाही.",
   "workshop.import.choose": "फाइल निवडा",
   "workshop.import.chooseAnother": "दुसरी फाइल निवडा",
   "workshop.import.reading": "तुमचा दस्तऐवज वाचला जात आहे…",

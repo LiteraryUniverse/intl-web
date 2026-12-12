@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "Trascina qui un manoscritto",
   "workshop.import.scrivener": "Scrivi con Scrivener? Compila in Word (.docx) con Titolo 1 per ogni capitolo.",
   "workshop.import.accepted": "Formati supportati: DOCX, EPUB (senza DRM), HTML, Markdown, TXT e Fountain.",
+  "workshop.import.zip": "Scegli un EPUB (fino a 10 MB) da un’esportazione ZIP (fino a 50 MB). Lo ZIP resta sul tuo dispositivo.",
+  "workshop.import.zipError": "Impossibile leggere un EPUB da questo ZIP.",
   "workshop.import.choose": "Scegli un file",
   "workshop.import.chooseAnother": "Scegli un altro file",
   "workshop.import.reading": "Lettura del documento…",

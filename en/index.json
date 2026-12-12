@@ -8841,6 +8841,8 @@
   "workshop.import.drop": "Drop a manuscript here",
   "workshop.import.scrivener": "Writing in Scrivener? Compile to Word (.docx) with Heading 1 for each chapter.",
   "workshop.import.accepted": "Accepted: DOCX, EPUB (DRM-free), HTML, Markdown, TXT and Fountain.",
+  "workshop.import.zip": "Choose one EPUB (up to 10 MB) from a ZIP export (up to 50 MB). The ZIP stays on your device.",
+  "workshop.import.zipError": "Could not read an EPUB from this ZIP.",
   "workshop.import.choose": "Choose file",
   "workshop.import.chooseAnother": "Choose another file",
   "workshop.import.reading": "Reading your document…",

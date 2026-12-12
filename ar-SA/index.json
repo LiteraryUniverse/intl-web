@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "أفلت مخطوطة هنا",
   "workshop.import.scrivener": "تكتب في Scrivener؟ استخدم Compile للتصدير إلى Word (.docx) مع عنوان 1 لكل فصل.",
   "workshop.import.accepted": "الصيغ المقبولة: DOCX وEPUB (بلا DRM) وHTML وMarkdown وTXT وFountain.",
+  "workshop.import.zip": "اختر ملف EPUB واحدًا (حتى 10 ميغابايت) من ملف التصدير ZIP (حتى 50 ميغابايت). يبقى ملف ZIP على جهازك.",
+  "workshop.import.zipError": "تعذّرت قراءة أي ملف EPUB من ملف ZIP هذا.",
   "workshop.import.choose": "اختر ملفًا",
   "workshop.import.chooseAnother": "اختر ملفًا آخر",
   "workshop.import.reading": "جارٍ قراءة مستندك…",

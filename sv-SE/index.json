@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "Släpp ett manus här",
   "workshop.import.scrivener": "Skriver du i Scrivener? Använd Compile och exportera till Word (.docx) med Rubrik 1 för varje kapitel.",
   "workshop.import.accepted": "Format som stöds: DOCX, EPUB (utan DRM), HTML, Markdown, TXT och Fountain.",
+  "workshop.import.zip": "Välj en EPUB (högst 10 MB) från en ZIP-export (högst 50 MB). ZIP-filen stannar på din enhet.",
+  "workshop.import.zipError": "Det gick inte att läsa någon EPUB från den här ZIP-filen.",
   "workshop.import.choose": "Välj fil",
   "workshop.import.chooseAnother": "Välj en annan fil",
   "workshop.import.reading": "Läser ditt dokument…",

@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "Pudota käsikirjoitus tähän",
   "workshop.import.scrivener": "Kirjoitatko Scrivenerillä? Käytä Compile-toimintoa ja vie Word-muotoon (.docx) niin, että jokaisen luvun otsikkona on Otsikko 1.",
   "workshop.import.accepted": "Tuetut muodot: DOCX, EPUB (DRM-vapaa), HTML, Markdown, TXT ja Fountain.",
+  "workshop.import.zip": "Valitse viedystä ZIP-tiedostosta (enintään 50 Mt) yksi EPUB (enintään 10 Mt). ZIP-tiedosto pysyy laitteellasi.",
+  "workshop.import.zipError": "Tästä ZIP-tiedostosta ei voitu lukea EPUB-tiedostoa.",
   "workshop.import.choose": "Valitse tiedosto",
   "workshop.import.chooseAnother": "Valitse toinen tiedosto",
   "workshop.import.reading": "Luetaan asiakirjaasi…",
