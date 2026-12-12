@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "दुनू संस्करणक समय एक्के अछि। चुनू जे कोन खोलब।",
+  "writer.recovery.local": "स्थानीय मसौदा खोलू",
+  "writer.recovery.server": "सर्वरक संस्करण खोलू",
   "writer.menu.optionsAria": "सम्पादक विकल्प मेनू",
   "writer.menu.saveOptionsAria": "विकल्प सहेजें",
   "writer.undo": "पूर्ववत करें",

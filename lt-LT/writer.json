@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Abi versijos turi tą pačią laiko žymą. Pasirinkite, kurią atverti.",
+  "writer.recovery.local": "Atverti vietinį juodraštį",
+  "writer.recovery.server": "Atverti versiją serveryje",
   "writer.menu.optionsAria": "Redaktoriaus parinktys meniu",
   "writer.menu.saveOptionsAria": "Įrašyti parinktys",
   "writer.undo": "Atšaukti",

@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "ଦୁଇଟି ସଂସ୍କରଣର ସମୟ ସମାନ। କେଉଁଟି ଖୋଲିବେ ବାଛନ୍ତୁ।",
+  "writer.recovery.local": "ସ୍ଥାନୀୟ ଚିଠା ଖୋଲନ୍ତୁ",
+  "writer.recovery.server": "ସର୍ଭରରେ ଥିବା ସଂସ୍କରଣ ଖୋଲନ୍ତୁ",
   "writer.menu.optionsAria": "ସମ୍ପାଦକ ଵିକଳ୍ପ ମେନୁ",
   "writer.menu.saveOptionsAria": "ସଞ୍ଚୟ ବିକଳ୍ପଗୁଡ଼ିକ",
   "writer.undo": "ପୂର୍ବବତ୍ତର କରନ୍ତୁ",

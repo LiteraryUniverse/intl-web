@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "As duas versões têm a mesma data e hora. Escolha qual abrir.",
+  "writer.recovery.local": "Abrir rascunho local",
+  "writer.recovery.server": "Abrir versão do servidor",
   "writer.menu.optionsAria": "Menu de opções do editor",
   "writer.menu.saveOptionsAria": "Salvar opções",
   "writer.undo": "Desfazer",

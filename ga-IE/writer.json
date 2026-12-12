@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Tá an stampa ama céanna ar an dá leagan. Roghnaigh an ceann le hoscailt.",
+  "writer.recovery.local": "Oscail an dréacht áitiúil",
+  "writer.recovery.server": "Oscail leagan an fhreastalaí",
   "writer.menu.optionsAria": "Roghchlár roghanna eagarthóra",
   "writer.menu.saveOptionsAria": "Roghanna a shábháil",
   "writer.undo": "Cealaigh",

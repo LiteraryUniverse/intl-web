@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Kedua-dua versi mempunyai cap masa yang sama. Pilih versi yang hendak dibuka.",
+  "writer.recovery.local": "Buka draf setempat",
+  "writer.recovery.server": "Buka versi pada pelayan",
   "writer.menu.optionsAria": "Menu pilihan editor",
   "writer.menu.saveOptionsAria": "Simpan pilihan",
   "writer.undo": "Buat asal",

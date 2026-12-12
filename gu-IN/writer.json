@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "બંને આવૃત્તિઓનો સમય એકસરખો છે. કઈ ખોલવી તે પસંદ કરો.",
+  "writer.recovery.local": "સ્થાનિક ડ્રાફ્ટ ખોલો",
+  "writer.recovery.server": "સર્વર પરની આવૃત્તિ ખોલો",
   "writer.menu.optionsAria": "સંપાદક વિકલ્પો મેન્યુ",
   "writer.menu.saveOptionsAria": "વિકલ્પો સાચવો",
   "writer.undo": "અનકરો",

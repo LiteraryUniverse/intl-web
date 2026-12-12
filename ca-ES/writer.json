@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Les dues versions tenen la mateixa marca de temps. Tria quina vols obrir.",
+  "writer.recovery.local": "Obre l’esborrany local",
+  "writer.recovery.server": "Obre la versió del servidor",
   "writer.menu.optionsAria": "Menú d'opcions de l'editor",
   "writer.menu.saveOptionsAria": "Guardar opcions",
   "writer.undo": "Desfer",

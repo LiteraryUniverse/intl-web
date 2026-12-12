@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Las dos versiones tienen la misma marca de tiempo. Elige cuál abrir.",
+  "writer.recovery.local": "Abrir borrador local",
+  "writer.recovery.server": "Abrir versión del servidor",
   "writer.menu.optionsAria": "Menú de opciones del editor",
   "writer.menu.saveOptionsAria": "Guardar opciones",
   "writer.undo": "Deshacer",

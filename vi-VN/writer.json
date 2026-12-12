@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Hai phiên bản có cùng dấu thời gian. Hãy chọn phiên bản cần mở.",
+  "writer.recovery.local": "Mở bản nháp trên thiết bị",
+  "writer.recovery.server": "Mở phiên bản trên máy chủ",
   "writer.menu.optionsAria": "Menu tùy chọn của biên tập viên",
   "writer.menu.saveOptionsAria": "Lưu tùy chọn",
   "writer.undo": "Hoàn tác",

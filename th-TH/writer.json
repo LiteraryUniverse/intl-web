@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "ทั้งสองเวอร์ชันมีเวลาบันทึกตรงกัน เลือกเวอร์ชันที่ต้องการเปิด",
+  "writer.recovery.local": "เปิดฉบับร่างในอุปกรณ์",
+  "writer.recovery.server": "เปิดเวอร์ชันบนเซิร์ฟเวอร์",
   "writer.menu.optionsAria": "เมนูตัวเลือกของตัวแก้ไข",
   "writer.menu.saveOptionsAria": "บันทึกตัวเลือก",
   "writer.undo": "เลิกทำ",

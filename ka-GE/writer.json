@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "ორივე ვერსიას ერთი და იგივე დროის ნიშნული აქვს. აირჩიეთ, რომელი გახსნათ.",
+  "writer.recovery.local": "ლოკალური მონახაზის გახსნა",
+  "writer.recovery.server": "სერვერის ვერსიის გახსნა",
   "writer.menu.optionsAria": "არჩევის მენიუ რედაქტორში",
   "writer.menu.saveOptionsAria": "ოფციების შენახვის მენიუ",
   "writer.undo": "გაუქმება",

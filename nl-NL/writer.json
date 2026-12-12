@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Beide versies hebben hetzelfde tijdstempel. Kies welke je wilt openen.",
+  "writer.recovery.local": "Lokaal concept openen",
+  "writer.recovery.server": "Serverversie openen",
   "writer.menu.optionsAria": "Opties menu van de editor",
   "writer.menu.saveOptionsAria": "Opslaan opties",
   "writer.undo": "Ongedaan maken",

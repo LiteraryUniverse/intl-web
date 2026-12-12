@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Οι δύο εκδόσεις έχουν την ίδια χρονική σήμανση. Επίλεξε ποια θέλεις να ανοίξεις.",
+  "writer.recovery.local": "Άνοιγμα τοπικού προσχεδίου",
+  "writer.recovery.server": "Άνοιγμα έκδοσης διακομιστή",
   "writer.menu.optionsAria": "Μενού επιλογών επεξεργαστή",
   "writer.menu.saveOptionsAria": "Επιλογές αποθήκευσης",
   "writer.undo": "Αναίρεση",

@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "দুয়োটা সংস্কৰণৰ সময় একে। কোনটো খুলিব বাছনি কৰক।",
+  "writer.recovery.local": "স্থানীয় খচৰা খোলক",
+  "writer.recovery.server": "ছাৰ্ভাৰৰ সংস্কৰণ খোলক",
   "writer.menu.optionsAria": "সম্পাদক বিকল্প মেনু",
   "writer.menu.saveOptionsAria": "বিকল্প সংরক্ষণ করুন",
   "writer.undo": "পূর্ববর্তী করুন",

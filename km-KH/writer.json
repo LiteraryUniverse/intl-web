@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "កំណែទាំងពីរមានពេលរក្សាទុកដូចគ្នា។ ជ្រើសរើសកំណែដែលត្រូវបើក។",
+  "writer.recovery.local": "បើកសេចក្ដីព្រាងក្នុងឧបករណ៍",
+  "writer.recovery.server": "បើកកំណែលើម៉ាស៊ីនមេ",
   "writer.menu.optionsAria": "ម៉ឺនុយ​ជម្រើស​ការកែប្រែ​អ្នកនិពន្ធ",
   "writer.menu.saveOptionsAria": "ជម្រើស​រក្សាទុក",
   "writer.undo": "មិន​ធ្វើ​វិញទេ",
