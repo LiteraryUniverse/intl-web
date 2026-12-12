@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Ambaŭ versioj havas la saman tempomarkon. Elektu kiun malfermi.",
+  "writer.recovery.local": "Malfermi lokan malneton",
+  "writer.recovery.server": "Malfermi servilan version",
   "writer.menu.optionsAria": "Menuo de opcioj de redaktoro",
   "writer.menu.saveOptionsAria": "Konservi opciojn",
   "writer.undo": "Malfari",

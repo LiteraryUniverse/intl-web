@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "ಎರಡೂ ಆವೃತ್ತಿಗಳ ಸಮಯ ಒಂದೇ ಆಗಿದೆ. ಯಾವುದನ್ನು ತೆರೆಯಬೇಕೆಂದು ಆಯ್ಕೆಮಾಡಿ.",
+  "writer.recovery.local": "ಸ್ಥಳೀಯ ಕರಡು ತೆರೆಯಿರಿ",
+  "writer.recovery.server": "ಸರ್ವರ್‌ನ ಆವೃತ್ತಿ ತೆರೆಯಿರಿ",
   "writer.menu.optionsAria": "ಸಂಪಾದಕ ಆಯ್ಕೆಗಳ ಮೆನು",
   "writer.menu.saveOptionsAria": "ಆಯ್ಕೆಗಳನ್ನು ಉಳಿಸಿ",
   "writer.undo": "ಹಿಂದಿನದನ್ನು ರದ್ದುಮಾಡಿ",

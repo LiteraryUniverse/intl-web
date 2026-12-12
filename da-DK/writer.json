@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Begge versioner har samme tidsstempel. Vælg, hvilken du vil åbne.",
+  "writer.recovery.local": "Åbn lokal kladde",
+  "writer.recovery.server": "Åbn serverversionen",
   "writer.menu.optionsAria": "Redigeringsindstillinger-menu",
   "writer.menu.saveOptionsAria": "Gem indstillinger",
   "writer.undo": "Fortryd",

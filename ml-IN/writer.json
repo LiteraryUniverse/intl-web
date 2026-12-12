@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "രണ്ട് പതിപ്പുകളുടെയും സമയമുദ്ര ഒന്നാണ്. ഏത് തുറക്കണമെന്ന് തിരഞ്ഞെടുക്കുക.",
+  "writer.recovery.local": "പ്രാദേശിക കരട് തുറക്കുക",
+  "writer.recovery.server": "സെർവറിലെ പതിപ്പ് തുറക്കുക",
   "writer.menu.optionsAria": "എഡിറ്റർ ഓപ്ഷനുകൾ മെനു",
   "writer.menu.saveOptionsAria": "ഓപ്ഷനുകൾ സംരക്ഷിക്കുക",
   "writer.undo": "അപൂർണ്ണമാക്കുക",

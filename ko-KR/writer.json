@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "두 버전의 저장 시간이 같습니다. 열 버전을 선택하세요.",
+  "writer.recovery.local": "기기의 초안 열기",
+  "writer.recovery.server": "서버 버전 열기",
   "writer.menu.optionsAria": "편집기 옵션 메뉴",
   "writer.menu.saveOptionsAria": "저장 옵션",
   "writer.undo": "실행 취소",

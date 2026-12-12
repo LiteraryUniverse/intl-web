@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "இரு பதிப்புகளும் ஒரே நேரத்தில் சேமிக்கப்பட்டுள்ளன. எதைத் திறப்பது எனத் தேர்ந்தெடுக்கவும்.",
+  "writer.recovery.local": "சாதனத்தில் உள்ள வரைவைத் திற",
+  "writer.recovery.server": "சேவையகத்தில் உள்ள பதிப்பைத் திற",
   "writer.menu.optionsAria": "தொகுப்பு விருப்பங்கள் பட்டியல்",
   "writer.menu.saveOptionsAria": "விருப்பங்களை சேமிக்க",
   "writer.undo": "முனையாக்கு",

@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Mõlemal versioonil on sama ajatempel. Vali, kumb avada.",
+  "writer.recovery.local": "Ava kohalik mustand",
+  "writer.recovery.server": "Ava serveri versioon",
   "writer.menu.optionsAria": "Redigeerija valikumenüü",
   "writer.menu.saveOptionsAria": "Salvesta valikud",
   "writer.undo": "Võta tagasi",

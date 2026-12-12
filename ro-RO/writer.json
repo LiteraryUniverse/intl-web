@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Ambele versiuni au aceeași marcă de timp. Alege ce versiune să deschizi.",
+  "writer.recovery.local": "Deschide ciorna locală",
+  "writer.recovery.server": "Deschide versiunea de pe server",
   "writer.menu.optionsAria": "Meniu opțiuni editor",
   "writer.menu.saveOptionsAria": "Opțiuni de salvare",
   "writer.undo": "Anulează",

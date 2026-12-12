@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "2つのバージョンの保存日時が同じです。開く方を選んでください。",
+  "writer.recovery.local": "端末の下書きを開く",
+  "writer.recovery.server": "サーバー上の版を開く",
   "writer.menu.optionsAria": "エディターのオプションメニュー",
   "writer.menu.saveOptionsAria": "保存オプション",
   "writer.undo": "取り消し",

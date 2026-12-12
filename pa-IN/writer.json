@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "ਦੋਵੇਂ ਸੰਸਕਰਣਾਂ ਦਾ ਸਮਾਂ ਇੱਕੋ ਹੈ। ਚੁਣੋ ਕਿ ਕਿਹੜਾ ਖੋਲ੍ਹਣਾ ਹੈ।",
+  "writer.recovery.local": "ਸਥਾਨਕ ਖਰੜਾ ਖੋਲ੍ਹੋ",
+  "writer.recovery.server": "ਸਰਵਰ ਵਾਲਾ ਸੰਸਕਰਣ ਖੋਲ੍ਹੋ",
   "writer.menu.optionsAria": "ਸੰਪਾਦਕ ਚੋਣ ਮੀਨੂ",
   "writer.menu.saveOptionsAria": "ਵਿਕਲਪ ਸੰਭਾਲੋ",
   "writer.undo": "ਵਾਪਸੀ",

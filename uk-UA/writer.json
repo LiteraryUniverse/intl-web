@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Обидві версії мають однаковий час збереження. Виберіть, яку відкрити.",
+  "writer.recovery.local": "Відкрити локальну чернетку",
+  "writer.recovery.server": "Відкрити версію із сервера",
   "writer.menu.optionsAria": "Меню параметрів редактора",
   "writer.menu.saveOptionsAria": "Параметри збереження",
   "writer.undo": "Скасувати",

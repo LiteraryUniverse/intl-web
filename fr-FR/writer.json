@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Les deux versions ont le même horodatage. Choisissez celle à ouvrir.",
+  "writer.recovery.local": "Ouvrir le brouillon local",
+  "writer.recovery.server": "Ouvrir la version du serveur",
   "writer.menu.optionsAria": "Menu d'options de l'éditeur",
   "writer.menu.saveOptionsAria": "Sauvegarder les options",
   "writer.undo": "Annuler",

@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "দুটি সংস্করণের সময় একই। কোনটি খুলবেন তা বেছে নিন।",
+  "writer.recovery.local": "স্থানীয় খসড়া খুলুন",
+  "writer.recovery.server": "সার্ভারের সংস্করণ খুলুন",
   "writer.menu.optionsAria": "সম্পাদক বিকল্প মেনু",
   "writer.menu.saveOptionsAria": "বিকল্প সংরক্ষণ করুন",
   "writer.undo": "আনডু",
