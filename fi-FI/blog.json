@@ -595,7 +595,6 @@
   "blog.admin.design.browseAll": "Selaa kaikkia ({count})",
   "blog.admin.design.palette": "Paletti",
   "blogs.hero.title": "Lue, mitä kirjoittajat ajattelevat.",
-  "blogs.hero.lead": "Esseitä, kulissien takaisia muistiinpanoja ja vastauksia kirjoittajilta, universumeilta ja organisaatioilta.",
   "blogs.hero.start": "Aloita oma blogi",
   "blog.admin.design.previewDraft": "Tätä sivua ei ole vielä julkaistu, joten lukijat eivät näe sitä.",
   "blog.admin.design.previewSection": "Tämä blogisi osa täyttyy omasta sisällöstäsi. Täällä ei ole vielä mitään näytettävää.",
