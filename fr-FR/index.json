@@ -875,7 +875,6 @@
   "blog.admin.design.browseAll": "Parcourir les {count}",
   "blog.admin.design.palette": "Palette",
   "blogs.hero.title": "Découvrez ce qui occupe l'esprit des auteurs.",
-  "blogs.hero.lead": "Essais, coulisses et réponses d'auteurs, d'univers et d'organisations.",
   "blogs.hero.start": "Créer votre propre blog",
   "blog.admin.design.previewDraft": "Cette page n'est pas encore publiée, les lecteurs ne peuvent donc pas la voir.",
   "blog.admin.design.previewSection": "Cette partie de votre blog se remplit avec votre propre contenu. Elle n'a encore rien à afficher ici.",
