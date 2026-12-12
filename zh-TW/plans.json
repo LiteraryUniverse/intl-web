@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "收到的（{count, number}）",
   "plans.gift.tab.sent": "送出的（{count, number}）",
   "plans.gift.theRecipient": "收禮人",
-  "plans.gift.title": "禮物"
+  "plans.gift.title": "禮物",
+  "fanClub.discord.serverId": "伺服器 ID",
+  "fanClub.discord.install": "新增機器人",
+  "fanClub.discord.setup": "請使用您擁有的伺服器。將粉絲身分組排在機器人下方，且不要授予任何伺服器權限。",
+  "fanClub.discord.check": "請檢查伺服器 ID 和機器人的存取權。",
+  "fanClub.discord.consent": "請先加入伺服器。您的身分組將隨會員資格變動。",
+  "fanClub.discord.sync": "同步身分組",
+  "fanClub.discord.stop": "停止同步"
 }

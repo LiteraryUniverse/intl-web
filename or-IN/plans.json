@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Received ({count, number})",
   "plans.gift.tab.sent": "Sent ({count, number})",
   "plans.gift.theRecipient": "the recipient",
-  "plans.gift.title": "Gifts"
+  "plans.gift.title": "Gifts",
+  "fanClub.discord.serverId": "ସର୍ଭର ଆଇଡି",
+  "fanClub.discord.install": "ବଟ୍ ଯୋଡ଼ନ୍ତୁ",
+  "fanClub.discord.setup": "ନିଜ ମାଲିକାନାର ସର୍ଭର ବ୍ୟବହାର କରନ୍ତୁ। ପ୍ରଶଂସକଙ୍କ ଭୂମିକା ବଟ୍ ତଳେ ରଖନ୍ତୁ ଏବଂ ସର୍ଭରର କୌଣସି ଅନୁମତି ଦିଅନ୍ତୁ ନାହିଁ।",
+  "fanClub.discord.check": "ସର୍ଭର ଆଇଡି ଓ ବଟ୍‌ର ପ୍ରବେଶ ଅନୁମତି ଯାଞ୍ଚ କରନ୍ତୁ।",
+  "fanClub.discord.consent": "ପ୍ରଥମେ ସର୍ଭରରେ ଯୋଗ ଦିଅନ୍ତୁ। ଆପଣଙ୍କ ସଦସ୍ୟତା ଅନୁସାରେ ଭୂମିକା ବଦଳିବ।",
+  "fanClub.discord.sync": "ଭୂମିକା ସିଙ୍କ୍ କରନ୍ତୁ",
+  "fanClub.discord.stop": "ସିଙ୍କ୍ ବନ୍ଦ କରନ୍ତୁ"
 }

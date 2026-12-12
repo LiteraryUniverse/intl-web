@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "受け取った（{count, number}）",
   "plans.gift.tab.sent": "送った（{count, number}）",
   "plans.gift.theRecipient": "贈り先の方",
-  "plans.gift.title": "ギフト"
+  "plans.gift.title": "ギフト",
+  "fanClub.discord.serverId": "サーバーID",
+  "fanClub.discord.install": "ボットを追加",
+  "fanClub.discord.setup": "自分が所有するサーバーを使ってください。ファンのロールはボットより下に置き、サーバー権限は付与しないでください。",
+  "fanClub.discord.check": "サーバーIDとボットのアクセス権を確認してください。",
+  "fanClub.discord.consent": "先にサーバーに参加してください。ロールは会員資格に応じて変わります。",
+  "fanClub.discord.sync": "ロールを同期",
+  "fanClub.discord.stop": "同期を停止"
 }

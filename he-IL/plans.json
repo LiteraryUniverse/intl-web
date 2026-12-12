@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "התקבלו ({count, number})",
   "plans.gift.tab.sent": "נשלחו ({count, number})",
   "plans.gift.theRecipient": "הצד המקבל",
-  "plans.gift.title": "מתנות"
+  "plans.gift.title": "מתנות",
+  "fanClub.discord.serverId": "מזהה השרת",
+  "fanClub.discord.install": "הוספת בוט",
+  "fanClub.discord.setup": "יש להשתמש בשרת שבבעלותך. יש למקם את תפקידי המעריצים מתחת לבוט ולא לתת להם הרשאות שרת.",
+  "fanClub.discord.check": "יש לבדוק את מזהה השרת ואת הגישה של הבוט.",
+  "fanClub.discord.consent": "קודם יש להצטרף לשרת. התפקידים שלך ישתנו בהתאם לחברות שלך.",
+  "fanClub.discord.sync": "סנכרון תפקידים",
+  "fanClub.discord.stop": "הפסקת הסנכרון"
 }

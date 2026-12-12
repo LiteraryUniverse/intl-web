@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Alınanlar ({count, number})",
   "plans.gift.tab.sent": "Gönderilenler ({count, number})",
   "plans.gift.theRecipient": "alıcı",
-  "plans.gift.title": "Hediyeler"
+  "plans.gift.title": "Hediyeler",
+  "fanClub.discord.serverId": "Sunucu kimliği",
+  "fanClub.discord.install": "Bot ekle",
+  "fanClub.discord.setup": "Sahibi olduğunuz bir sunucu kullanın. Hayran rollerini botun altına yerleştirin ve bu rollere sunucu izni vermeyin.",
+  "fanClub.discord.check": "Sunucu kimliğini ve botun erişimini kontrol edin.",
+  "fanClub.discord.consent": "Önce sunucuya katılın. Rolleriniz üyeliğinize göre değişir.",
+  "fanClub.discord.sync": "Rolleri eşitle",
+  "fanClub.discord.stop": "Eşitlemeyi durdur"
 }

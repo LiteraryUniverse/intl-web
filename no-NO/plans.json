@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Mottatte ({count, number})",
   "plans.gift.tab.sent": "Sendte ({count, number})",
   "plans.gift.theRecipient": "mottakeren",
-  "plans.gift.title": "Gaver"
+  "plans.gift.title": "Gaver",
+  "fanClub.discord.serverId": "Server-ID",
+  "fanClub.discord.install": "Legg til bot",
+  "fanClub.discord.setup": "Bruk en server du eier. Plasser fanrollene under boten og ikke gi dem noen servertillatelser.",
+  "fanClub.discord.check": "Sjekk server-ID-en og tilgangen til boten.",
+  "fanClub.discord.consent": "Bli med på serveren først. Rollene dine følger medlemskapet ditt.",
+  "fanClub.discord.sync": "Synkroniser roller",
+  "fanClub.discord.stop": "Stopp synkronisering"
 }

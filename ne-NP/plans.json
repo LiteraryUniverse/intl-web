@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "प्राप्त ({count, number})",
   "plans.gift.tab.sent": "पठाइएका ({count, number})",
   "plans.gift.theRecipient": "प्राप्तकर्ता",
-  "plans.gift.title": "उपहारहरू"
+  "plans.gift.title": "उपहारहरू",
+  "fanClub.discord.serverId": "सर्भर आईडी",
+  "fanClub.discord.install": "बट थप्नुहोस्",
+  "fanClub.discord.setup": "आफ्नै सर्भर प्रयोग गर्नुहोस्। प्रशंसकका भूमिकाहरू बटभन्दा तल राख्नुहोस् र तिनलाई सर्भरको कुनै अनुमति नदिनुहोस्।",
+  "fanClub.discord.check": "सर्भर आईडी र बटको पहुँच जाँच्नुहोस्।",
+  "fanClub.discord.consent": "पहिले सर्भरमा सामेल हुनुहोस्। तपाईंको सदस्यताअनुसार भूमिकाहरू बदलिनेछन्।",
+  "fanClub.discord.sync": "भूमिकाहरू सिङ्क गर्नुहोस्",
+  "fanClub.discord.stop": "सिङ्क रोक्नुहोस्"
 }

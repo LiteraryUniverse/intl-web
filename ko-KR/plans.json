@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "받은 선물 ({count, number})",
   "plans.gift.tab.sent": "보낸 선물 ({count, number})",
   "plans.gift.theRecipient": "받는 분",
-  "plans.gift.title": "선물"
+  "plans.gift.title": "선물",
+  "fanClub.discord.serverId": "서버 ID",
+  "fanClub.discord.install": "봇 추가",
+  "fanClub.discord.setup": "본인이 소유한 서버를 사용하세요. 팬 역할을 봇 아래에 배치하고 서버 권한을 부여하지 마세요.",
+  "fanClub.discord.check": "서버 ID와 봇의 접근 권한을 확인하세요.",
+  "fanClub.discord.consent": "먼저 서버에 참여하세요. 멤버십에 따라 역할이 바뀝니다.",
+  "fanClub.discord.sync": "역할 동기화",
+  "fanClub.discord.stop": "동기화 중지"
 }

@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Received ({count, number})",
   "plans.gift.tab.sent": "Sent ({count, number})",
   "plans.gift.theRecipient": "the recipient",
-  "plans.gift.title": "Gifts"
+  "plans.gift.title": "Gifts",
+  "fanClub.discord.serverId": "सर्वर आईडी",
+  "fanClub.discord.install": "बॉट जोड़ू",
+  "fanClub.discord.setup": "अपन सर्वरक उपयोग करू। प्रशंसकक भूमिका बॉटसँ नीचाँ राखू आ ओकरा सर्वरक कोनो अनुमति नहि दिअ।",
+  "fanClub.discord.check": "सर्वर आईडी आ बॉटक पहुँच जाँचू।",
+  "fanClub.discord.consent": "पहिने सर्वरसँ जुड़ू। अहाँक सदस्यताक अनुसार भूमिका बदलत।",
+  "fanClub.discord.sync": "भूमिका सिंक करू",
+  "fanClub.discord.stop": "सिंक करब रोकू"
 }

@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "প্রাপ্ত ({count, number})",
   "plans.gift.tab.sent": "প্রেরিত ({count, number})",
   "plans.gift.theRecipient": "গ্রহীতা",
-  "plans.gift.title": "উপহার"
+  "plans.gift.title": "উপহার",
+  "fanClub.discord.serverId": "সার্ভার আইডি",
+  "fanClub.discord.install": "বট যোগ করুন",
+  "fanClub.discord.setup": "নিজের সার্ভার ব্যবহার করুন। ভক্তদের রোল বটের নিচে রাখুন এবং সার্ভারের কোনো অনুমতি দেবেন না।",
+  "fanClub.discord.check": "সার্ভার আইডি ও বটের প্রবেশাধিকার যাচাই করুন।",
+  "fanClub.discord.consent": "আগে সার্ভারে যোগ দিন। আপনার সদস্যপদ অনুযায়ী রোল বদলাবে।",
+  "fanClub.discord.sync": "রোল সিঙ্ক করুন",
+  "fanClub.discord.stop": "সিঙ্ক বন্ধ করুন"
 }

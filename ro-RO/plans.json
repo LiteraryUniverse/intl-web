@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Primite ({count, number})",
   "plans.gift.tab.sent": "Trimise ({count, number})",
   "plans.gift.theRecipient": "destinatarul",
-  "plans.gift.title": "Cadouri"
+  "plans.gift.title": "Cadouri",
+  "fanClub.discord.serverId": "ID server",
+  "fanClub.discord.install": "Adaugă botul",
+  "fanClub.discord.setup": "Folosește un server pe care îl deții. Așază rolurile fanilor sub bot și nu le acorda permisiuni la nivel de server.",
+  "fanClub.discord.check": "Verifică ID-ul serverului și accesul botului.",
+  "fanClub.discord.consent": "Mai întâi intră pe server. Rolurile tale se vor schimba în funcție de abonament.",
+  "fanClub.discord.sync": "Sincronizează rolurile",
+  "fanClub.discord.stop": "Oprește sincronizarea"
 }

@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Đã nhận ({count, number})",
   "plans.gift.tab.sent": "Đã gửi ({count, number})",
   "plans.gift.theRecipient": "người nhận",
-  "plans.gift.title": "Quà tặng"
+  "plans.gift.title": "Quà tặng",
+  "fanClub.discord.serverId": "ID máy chủ",
+  "fanClub.discord.install": "Thêm bot",
+  "fanClub.discord.setup": "Dùng máy chủ do bạn sở hữu. Đặt các vai trò của người hâm mộ bên dưới bot và không cấp quyền máy chủ cho các vai trò này.",
+  "fanClub.discord.check": "Kiểm tra ID máy chủ và quyền truy cập của bot.",
+  "fanClub.discord.consent": "Hãy tham gia máy chủ trước. Vai trò của bạn sẽ thay đổi theo tư cách thành viên.",
+  "fanClub.discord.sync": "Đồng bộ vai trò",
+  "fanClub.discord.stop": "Dừng đồng bộ"
 }

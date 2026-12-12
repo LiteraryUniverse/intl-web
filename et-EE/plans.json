@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Saadud ({count, number})",
   "plans.gift.tab.sent": "Saadetud ({count, number})",
   "plans.gift.theRecipient": "saaja",
-  "plans.gift.title": "Kingitused"
+  "plans.gift.title": "Kingitused",
+  "fanClub.discord.serverId": "Serveri ID",
+  "fanClub.discord.install": "Lisa bot",
+  "fanClub.discord.setup": "Kasuta endale kuuluvat serverit. Paiguta fännide rollid botist allapoole ja ära anna neile serveriõigusi.",
+  "fanClub.discord.check": "Kontrolli serveri ID-d ja boti juurdepääsu.",
+  "fanClub.discord.consent": "Liitu esmalt serveriga. Sinu rollid muutuvad vastavalt liikmesusele.",
+  "fanClub.discord.sync": "Sünkrooni rollid",
+  "fanClub.discord.stop": "Lõpeta sünkroonimine"
 }
