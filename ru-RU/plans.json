@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Полученные ({count, number})",
   "plans.gift.tab.sent": "Отправленные ({count, number})",
   "plans.gift.theRecipient": "получатель",
-  "plans.gift.title": "Подарки"
+  "plans.gift.title": "Подарки",
+  "fanClub.discord.serverId": "ID сервера",
+  "fanClub.discord.install": "Добавить бота",
+  "fanClub.discord.setup": "Используйте сервер, которым вы владеете. Разместите роли поклонников ниже бота и не давайте им прав на уровне сервера.",
+  "fanClub.discord.check": "Проверьте ID сервера и доступ бота.",
+  "fanClub.discord.consent": "Сначала присоединитесь к серверу. Ваши роли будут меняться в зависимости от подписки.",
+  "fanClub.discord.sync": "Синхронизировать роли",
+  "fanClub.discord.stop": "Остановить синхронизацию"
 }

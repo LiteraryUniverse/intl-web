@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Diterima ({count, number})",
   "plans.gift.tab.sent": "Terkirim ({count, number})",
   "plans.gift.theRecipient": "penerima",
-  "plans.gift.title": "Hadiah"
+  "plans.gift.title": "Hadiah",
+  "fanClub.discord.serverId": "ID server",
+  "fanClub.discord.install": "Tambahkan bot",
+  "fanClub.discord.setup": "Gunakan server milik Anda. Tempatkan peran penggemar di bawah bot dan jangan berikan izin server apa pun.",
+  "fanClub.discord.check": "Periksa ID server dan akses bot.",
+  "fanClub.discord.consent": "Bergabunglah ke server terlebih dahulu. Peran Anda akan mengikuti keanggotaan Anda.",
+  "fanClub.discord.sync": "Sinkronkan peran",
+  "fanClub.discord.stop": "Hentikan sinkronisasi"
 }

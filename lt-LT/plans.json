@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Gautos ({count, number})",
   "plans.gift.tab.sent": "Išsiųstos ({count, number})",
   "plans.gift.theRecipient": "gavėjas",
-  "plans.gift.title": "Dovanos"
+  "plans.gift.title": "Dovanos",
+  "fanClub.discord.serverId": "Serverio ID",
+  "fanClub.discord.install": "Pridėti botą",
+  "fanClub.discord.setup": "Naudokite savo serverį. Gerbėjų vaidmenis išdėstykite žemiau boto ir nesuteikite jiems serverio teisių.",
+  "fanClub.discord.check": "Patikrinkite serverio ID ir boto prieigą.",
+  "fanClub.discord.consent": "Pirmiausia prisijunkite prie serverio. Vaidmenys keisis pagal jūsų narystę.",
+  "fanClub.discord.sync": "Sinchronizuoti vaidmenis",
+  "fanClub.discord.stop": "Stabdyti sinchronizavimą"
 }

@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "მიღებული ({count, number})",
   "plans.gift.tab.sent": "გაგზავნილი ({count, number})",
   "plans.gift.theRecipient": "მიმღები",
-  "plans.gift.title": "საჩუქრები"
+  "plans.gift.title": "საჩუქრები",
+  "fanClub.discord.serverId": "სერვერის ID",
+  "fanClub.discord.install": "ბოტის დამატება",
+  "fanClub.discord.setup": "გამოიყენეთ საკუთარი სერვერი. მოათავსეთ გულშემატკივრების როლები ბოტის ქვემოთ და არ მიანიჭოთ სერვერის უფლებები.",
+  "fanClub.discord.check": "შეამოწმეთ სერვერის ID და ბოტის წვდომა.",
+  "fanClub.discord.consent": "ჯერ შეუერთდით სერვერს. როლები თქვენი წევრობის მიხედვით შეიცვლება.",
+  "fanClub.discord.sync": "როლების სინქრონიზაცია",
+  "fanClub.discord.stop": "სინქრონიზაციის შეჩერება"
 }

@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "المستلمة ({count, number})",
   "plans.gift.tab.sent": "المرسلة ({count, number})",
   "plans.gift.theRecipient": "المستلم",
-  "plans.gift.title": "الهدايا"
+  "plans.gift.title": "الهدايا",
+  "fanClub.discord.serverId": "معرّف الخادم",
+  "fanClub.discord.install": "إضافة البوت",
+  "fanClub.discord.setup": "استخدم خادمًا تملكه. ضع أدوار المعجبين أسفل دور البوت ولا تمنحها أي أذونات على مستوى الخادم.",
+  "fanClub.discord.check": "تحقق من معرّف الخادم وإمكانية وصول البوت إليه.",
+  "fanClub.discord.consent": "انضم إلى الخادم أولًا. ستتغير أدوارك حسب عضويتك.",
+  "fanClub.discord.sync": "مزامنة الأدوار",
+  "fanClub.discord.stop": "إيقاف المزامنة"
 }

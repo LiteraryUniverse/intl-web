@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "મળેલી ({count, number})",
   "plans.gift.tab.sent": "મોકલેલી ({count, number})",
   "plans.gift.theRecipient": "પ્રાપ્તકર્તા",
-  "plans.gift.title": "ભેટો"
+  "plans.gift.title": "ભેટો",
+  "fanClub.discord.serverId": "સર્વર આઈડી",
+  "fanClub.discord.install": "બોટ ઉમેરો",
+  "fanClub.discord.setup": "તમારી માલિકીનું સર્વર વાપરો. ચાહકોની ભૂમિકાઓ બોટની નીચે રાખો અને તેમને સર્વરની કોઈ પરવાનગી આપશો નહીં.",
+  "fanClub.discord.check": "સર્વર આઈડી અને બોટની ઍક્સેસ તપાસો.",
+  "fanClub.discord.consent": "પહેલાં સર્વરમાં જોડાઓ. તમારી સભ્યતા મુજબ ભૂમિકાઓ બદલાશે.",
+  "fanClub.discord.sync": "ભૂમિકાઓ સિંક કરો",
+  "fanClub.discord.stop": "સિંક કરવાનું બંધ કરો"
 }

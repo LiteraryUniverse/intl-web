@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "ലഭിച്ചവ ({count, number})",
   "plans.gift.tab.sent": "അയച്ചവ ({count, number})",
   "plans.gift.theRecipient": "സ്വീകർത്താവ്",
-  "plans.gift.title": "സമ്മാനങ്ങൾ"
+  "plans.gift.title": "സമ്മാനങ്ങൾ",
+  "fanClub.discord.serverId": "സെർവർ ഐഡി",
+  "fanClub.discord.install": "ബോട്ട് ചേർക്കുക",
+  "fanClub.discord.setup": "സ്വന്തം സെർവർ ഉപയോഗിക്കുക. ആരാധകരുടെ റോളുകൾ ബോട്ടിന് താഴെ വയ്ക്കുക. അവയ്ക്ക് സെർവർ അനുമതികളൊന്നും നൽകരുത്.",
+  "fanClub.discord.check": "സെർവർ ഐഡിയും ബോട്ടിന്റെ പ്രവേശനാനുമതിയും പരിശോധിക്കുക.",
+  "fanClub.discord.consent": "ആദ്യം സെർവറിൽ ചേരുക. അംഗത്വത്തിനനുസരിച്ച് റോളുകൾ മാറും.",
+  "fanClub.discord.sync": "റോളുകൾ സമന്വയിപ്പിക്കുക",
+  "fanClub.discord.stop": "സമന്വയം നിർത്തുക"
 }

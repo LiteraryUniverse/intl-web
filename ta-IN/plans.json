@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "பெறப்பட்டவை ({count, number})",
   "plans.gift.tab.sent": "அனுப்பியவை ({count, number})",
   "plans.gift.theRecipient": "பெறுநர்",
-  "plans.gift.title": "பரிசுகள்"
+  "plans.gift.title": "பரிசுகள்",
+  "fanClub.discord.serverId": "சேவையக ஐடி",
+  "fanClub.discord.install": "பாட்டைச் சேர்",
+  "fanClub.discord.setup": "உங்களுக்குச் சொந்தமான சேவையகத்தைப் பயன்படுத்தவும். ரசிகர்களின் பங்குகளை பாட்டுக்குக் கீழே வைத்து, சேவையக அனுமதிகள் எதையும் வழங்க வேண்டாம்.",
+  "fanClub.discord.check": "சேவையக ஐடியையும் பாட்டின் அணுகலையும் சரிபார்க்கவும்.",
+  "fanClub.discord.consent": "முதலில் சேவையகத்தில் சேரவும். உங்கள் உறுப்பினர் நிலைக்கு ஏற்ப பங்குகள் மாறும்.",
+  "fanClub.discord.sync": "பங்குகளை ஒத்திசை",
+  "fanClub.discord.stop": "ஒத்திசைவை நிறுத்து"
 }

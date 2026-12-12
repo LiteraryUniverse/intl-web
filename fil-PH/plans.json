@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Natanggap ({count, number})",
   "plans.gift.tab.sent": "Naipadala ({count, number})",
   "plans.gift.theRecipient": "recipient",
-  "plans.gift.title": "Mga regalo"
+  "plans.gift.title": "Mga regalo",
+  "fanClub.discord.serverId": "ID ng server",
+  "fanClub.discord.install": "Magdagdag ng bot",
+  "fanClub.discord.setup": "Gumamit ng server na pagmamay-ari mo. Ilagay ang mga tungkulin ng tagahanga sa ibaba ng bot at huwag bigyan ng pahintulot sa server.",
+  "fanClub.discord.check": "Suriin ang ID ng server at ang access ng bot.",
+  "fanClub.discord.consent": "Sumali muna sa server. Susunod ang mga tungkulin mo sa iyong pagiging miyembro.",
+  "fanClub.discord.sync": "I-sync ang mga tungkulin",
+  "fanClub.discord.stop": "Ihinto ang pag-sync"
 }

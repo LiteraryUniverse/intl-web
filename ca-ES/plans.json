@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Rebuts ({count, number})",
   "plans.gift.tab.sent": "Enviats ({count, number})",
   "plans.gift.theRecipient": "la persona destinatària",
-  "plans.gift.title": "Regals"
+  "plans.gift.title": "Regals",
+  "fanClub.discord.serverId": "ID del servidor",
+  "fanClub.discord.install": "Afegeix el bot",
+  "fanClub.discord.setup": "Fes servir un servidor teu. Posa els rols dels fans sota el bot i no els donis permisos de servidor.",
+  "fanClub.discord.check": "Comprova l’ID del servidor i l’accés del bot.",
+  "fanClub.discord.consent": "Primer uneix-te al servidor. Els rols canviaran segons la teva subscripció.",
+  "fanClub.discord.sync": "Sincronitza els rols",
+  "fanClub.discord.stop": "Atura la sincronització"
 }
