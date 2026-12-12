@@ -948,6 +948,8 @@
   "workshop.import.drop": "Manuskript hier ablegen",
   "workshop.import.scrivener": "Schreiben Sie in Scrivener? Nutzen Sie Compile für Word (.docx) und weisen Sie jedem Kapitel Überschrift 1 zu.",
   "workshop.import.accepted": "Unterstützt: DOCX, EPUB (DRM-frei), HTML, Markdown, TXT und Fountain.",
+  "workshop.import.zip": "Wähle eine EPUB-Datei (bis zu 10 MB) aus einem ZIP-Export (bis zu 50 MB). Die ZIP-Datei bleibt auf deinem Gerät.",
+  "workshop.import.zipError": "Aus dieser ZIP-Datei konnte keine EPUB-Datei gelesen werden.",
   "workshop.import.choose": "Datei auswählen",
   "workshop.import.chooseAnother": "Andere Datei auswählen",
   "workshop.import.reading": "Ihr Dokument wird gelesen…",

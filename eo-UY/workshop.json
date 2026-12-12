@@ -948,6 +948,8 @@
   "workshop.import.drop": "Demetu manuskripton ĉi tie",
   "workshop.import.scrivener": "Ĉu vi verkas per Scrivener? Kompilu al Word (.docx) kun Titolo 1 por ĉiu ĉapitro.",
   "workshop.import.accepted": "Akceptataj: DOCX, EPUB (sen DRM), HTML, Markdown, TXT kaj Fountain.",
+  "workshop.import.zip": "Elektu unu EPUB-dosieron (ĝis 10 MB) el ZIP-eksporto (ĝis 50 MB). La ZIP-dosiero restas sur via aparato.",
+  "workshop.import.zipError": "Ne eblis legi EPUB-dosieron el ĉi tiu ZIP-dosiero.",
   "workshop.import.choose": "Elekti dosieron",
   "workshop.import.chooseAnother": "Elekti alian dosieron",
   "workshop.import.reading": "Legante vian dokumenton…",

@@ -948,6 +948,8 @@
   "workshop.import.drop": "Lohista käsikiri siia",
   "workshop.import.scrivener": "Kirjutad Scrivenerit kasutades? Kasuta Compile'i ja ekspordi Wordi (.docx) vormingusse, kus iga peatüki jaoks on stiil Pealkiri 1.",
   "workshop.import.accepted": "Toetatud vormingud: DOCX, EPUB (ilma DRM-ita), HTML, Markdown, TXT ja Fountain.",
+  "workshop.import.zip": "Vali eksporditud ZIP-failist (kuni 50 MB) üks EPUB (kuni 10 MB). ZIP-fail jääb sinu seadmesse.",
+  "workshop.import.zipError": "Sellest ZIP-failist ei õnnestunud EPUB-i lugeda.",
   "workshop.import.choose": "Vali fail",
   "workshop.import.chooseAnother": "Vali teine fail",
   "workshop.import.reading": "Loen sinu dokumenti…",
