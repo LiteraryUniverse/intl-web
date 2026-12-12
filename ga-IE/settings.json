@@ -68,6 +68,7 @@
   "settings.age.title": "D'aois",
   "settings.age.explicit": "Taispeáin ábhar follasach (rátáil aoise 21+)",
   "settings.age.birthday": "Dáta breithe",
+  "settings.age.correction": "Is féidir leat do dháta breithe a cheartú uair amháin laistigh de 72 uair an chloig tar éis clárú.",
   "settings.age.usage": "Fanfaidh an t-eolas seo príobháideach. Táimid dlite go dlíthiúil ceist a chur ort faoi do aois. Úsáidimid na sonraí seo do anailís an phlátafhoirm, ábhar a thaispeáint bunaithe ar rátálacha agus do anailís neamhainmnithe do chruthaitheoirí nuair a léann tú a scéalta.",
   "settings.country.title": "Do thír",
   "settings.country.usage": "Táimid dlite go dlíthiúil ceist a chur ort faoi do thír chun freagra a thabhairt ar fhiosrúcháin rialtais. Úsáidimid na sonraí seo do anailís an phlátafhoirm agus do anailís neamhainmnithe do chruthaitheoirí nuair a léann tú a scéalta. Má ba mhaith leat, is féidir leat an eolas seo a thaispeáint ar do phróifíl.",

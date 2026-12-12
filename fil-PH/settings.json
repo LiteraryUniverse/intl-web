@@ -68,6 +68,7 @@
   "settings.age.title": "Iyong edad",
   "settings.age.explicit": "Ipakita ang tahasang nilalaman (rating ng edad 21+)",
   "settings.age.birthday": "Petsa ng kapanganakan",
+  "settings.age.correction": "Maaari mong itama ang petsa ng kapanganakan mo nang isang beses sa loob ng 72 oras mula sa pagpaparehistro.",
   "settings.age.usage": "Ang impormasyong ito ay mananatiling pribado. May legal na obligasyon kami na magtanong tungkol sa iyong edad. Ginagamit namin ang data na ito para sa mga analytics ng platform, pagpapakita ng nilalaman batay sa mga rating, at sa mga anonymized analytics sa mga creators kapag binabasa mo ang kanilang mga kwento.",
   "settings.country.title": "Iyong bansa",
   "settings.country.usage": "May legal na obligasyon kami na magtanong tungkol sa iyong bansa upang tugunan ang mga katanungan ng pamahalaan. Ginagamit namin ang data na ito para sa mga analytics ng platform at sa mga anonymized analytics sa mga creators kapag binabasa mo ang kanilang mga kwento. Kung gusto mo, maaari mong ipakita ang impormasyong ito sa iyong profile.",

@@ -68,6 +68,7 @@
   "settings.age.title": "Votre âge",
   "settings.age.explicit": "Présenter un contenu explicite (classification par âge 21+)",
   "settings.age.birthday": "Date de naissance",
+  "settings.age.correction": "Vous pouvez corriger votre date de naissance une seule fois dans les 72 heures suivant votre inscription.",
   "settings.age.usage": "Ces informations resteront privées. Nous sommes légalement tenus de nous renseigner sur votre âge. Nous utilisons ces données pour l'analyse de la plateforme, l'affichage du contenu en fonction des évaluations et pour l'analyse anonyme des créateurs lorsque vous lisez leurs histoires.",
   "settings.country.title": "Votre pays",
   "settings.country.usage": "Nous utilisons ces données pour l'analyse de la plateforme et, sous forme anonyme, pour les créateurs lorsque vous lisez leurs articles. Si vous le souhaitez, vous pouvez afficher ces informations sur votre profil.",

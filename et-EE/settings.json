@@ -68,6 +68,7 @@
   "settings.age.title": "Sinu vanus",
   "settings.age.explicit": "Näita selget sisu (vanusepiirang 21+)",
   "settings.age.birthday": "Sünniaeg",
+  "settings.age.correction": "Saad oma sünnikuupäeva parandada ühe korra 72 tunni jooksul pärast registreerumist.",
   "settings.age.usage": "See teave jääb privaatseks. Oleme seaduslikult kohustatud küsima sinu vanust. Kasutame neid andmeid platvormi analüütikaks, sisu kuvamiseks hinnangute alusel ja anonüümsete analüütikate jaoks loojatele, kui loete nende lugusid.",
   "settings.country.title": "Sinu riik",
   "settings.country.usage": "Oleme seaduslikult kohustatud küsima sinu riiki, et vastata valitsuse päringutele. Kasutame neid andmeid platvormi analüütikaks ja anonüümsete analüütikate jaoks loojatele, kui loete nende lugusid. Kui soovid, saad seda teavet kuvada oma profiilil.",

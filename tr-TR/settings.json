@@ -68,6 +68,7 @@
   "settings.age.title": "Yaşınız",
   "settings.age.explicit": "Müstehcen içerik göster (yaş derecelendirmesi 21+)",
   "settings.age.birthday": "Doğum tarihi",
+  "settings.age.correction": "Kayıt olduktan sonraki 72 saat içinde doğum tarihinizi bir kez düzeltebilirsiniz.",
   "settings.age.usage": "Bu bilgi gizli kalacaktır. Yasal olarak yaşınızı sormakla yükümlüyüz. Bu verileri platform analitiği, derecelendirmelere dayalı içerik gösterimi ve yaratıcıların hikayelerini okuduğunuzda anonimleştirilmiş analitikler için kullanıyoruz.",
   "settings.country.title": "Ülkeniz",
   "settings.country.usage": "Hükümet soruşturmalarına yanıt vermek için yasal olarak ülkenizi sormakla yükümlüyüz. Bu verileri platform analitiği ve yaratıcıların hikayelerini okuduğunuzda anonimleştirilmiş analitikler için kullanıyoruz. İsterseniz bu bilgiyi profilinizde görüntüleyebilirsiniz.",

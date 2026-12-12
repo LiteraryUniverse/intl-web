@@ -68,6 +68,7 @@
   "settings.age.title": "Korod",
   "settings.age.explicit": "Kifejezett tartalom megjelenítése (21+ korhatár besorolás)",
   "settings.age.birthday": "Születési dátum",
+  "settings.age.correction": "A regisztrációt követő 72 órán belül egyszer javíthatod a születési dátumodat.",
   "settings.age.usage": "Ez az információ bizalmas marad. Jogilag kötelesek vagyunk megkérdezni a korodat. Ezt az adatot platformelemzéshez, a tartalmak megjelenítéséhez értékelések alapján és névtelen elemzésekhez használjuk, amikor elolvassák a történeteiket.",
   "settings.country.title": "Az országod",
   "settings.country.usage": "Jogilag kötelesek vagyunk megkérdezni az országodat a kormányi érdeklődésekkel való foglalkozáshoz. Ezt az adatot platformelemzéshez és névtelen elemzésekhez használjuk, amikor elolvassák a történeteiket. Ha szeretnéd, megjelenítheted ezt az információt a profilodon.",
