@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "མ་ཀློག་པ།",
   "pm.select": "ཀློག་ཆེད་གླེང་མོལ་ཞིག་འདེམས་རོགས།",
-  "pm.typing": "{count, plural, one {{name} ཡི་གེ་འབྲི་བཞིན་པ…} other {{name} ཡི་གེ་འབྲི་བཞིན་པ…}}"
+  "pm.typing": "{count, plural, one {{name} ཡི་གེ་འབྲི་བཞིན་པ…} other {{name} ཡི་གེ་འབྲི་བཞིན་པ…}}",
+  "pm.formerParticipant": "སྔོན་གྱི་ཞུགས་མི།"
 }

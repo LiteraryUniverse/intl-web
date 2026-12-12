@@ -6293,6 +6293,7 @@
   "pm.unread": "Lugemata",
   "pm.select": "Vali vestlus, et seda lugeda.",
   "pm.typing": "{count, plural, one {{name} kirjutab…} other {{name} kirjutavad…}}",
+  "pm.formerParticipant": "Endine osaleja",
   "rating.name": "Hinnang",
   "rating.all": "Kõigile vanustele",
   "rating.explained": "Vanusehinnang ja piirang.",

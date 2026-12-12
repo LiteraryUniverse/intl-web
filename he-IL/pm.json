@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "לא נקרא",
   "pm.select": "בחר שיחה כדי לקרוא אותה.",
-  "pm.typing": "{count, plural, one {{name} מקליד…} other {{name} מקלידים…}}"
+  "pm.typing": "{count, plural, one {{name} מקליד…} other {{name} מקלידים…}}",
+  "pm.formerParticipant": "משתתף לשעבר"
 }

@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "படிக்காதது",
   "pm.select": "படிக்க ஓர் உரையாடலைத் தேர்ந்தெடுக்கவும்.",
-  "pm.typing": "{count, plural, one {{name} தட்டச்சு செய்கிறார்…} other {{name} தட்டச்சு செய்கிறார்கள்…}}"
+  "pm.typing": "{count, plural, one {{name} தட்டச்சு செய்கிறார்…} other {{name} தட்டச்சு செய்கிறார்கள்…}}",
+  "pm.formerParticipant": "முன்னாள் பங்கேற்பாளர்"
 }

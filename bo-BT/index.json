@@ -6293,6 +6293,7 @@
   "pm.unread": "མ་ཀློག་པ།",
   "pm.select": "ཀློག་ཆེད་གླེང་མོལ་ཞིག་འདེམས་རོགས།",
   "pm.typing": "{count, plural, one {{name} ཡི་གེ་འབྲི་བཞིན་པ…} other {{name} ཡི་གེ་འབྲི་བཞིན་པ…}}",
+  "pm.formerParticipant": "སྔོན་གྱི་ཞུགས་མི།",
   "rating.name": "སྙན་ཞུའི་ཚད།",
   "rating.explained": "དུས་གསལ་འཇུག་པའི་ཚད་དང་སྒྲིག་འཇུག་པའི་འབྲེལ་བ།",
   "rating.all": "ཆེ་ཆུང་",

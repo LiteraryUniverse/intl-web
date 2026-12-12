@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "ਅਣਪੜ੍ਹਿਆ",
   "pm.select": "ਪੜ੍ਹਨ ਲਈ ਕੋਈ ਗੱਲਬਾਤ ਚੁਣੋ।",
-  "pm.typing": "{count, plural, one {{name} ਟਾਈਪ ਕਰ ਰਹੇ ਹਨ…} other {{name} ਟਾਈਪ ਕਰ ਰਹੇ ਹਨ…}}"
+  "pm.typing": "{count, plural, one {{name} ਟਾਈਪ ਕਰ ਰਹੇ ਹਨ…} other {{name} ਟਾਈਪ ਕਰ ਰਹੇ ਹਨ…}}",
+  "pm.formerParticipant": "ਸਾਬਕਾ ਭਾਗੀਦਾਰ"
 }

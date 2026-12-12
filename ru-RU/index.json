@@ -6293,6 +6293,7 @@
   "pm.unread": "Не прочитано",
   "pm.select": "Выберите беседу, чтобы прочитать её.",
   "pm.typing": "{count, plural, one {{name} печатает…} other {{name} печатают…}}",
+  "pm.formerParticipant": "Бывший участник",
   "rating.name": "Рейтинг",
   "rating.all": "Для всех возрастов",
   "rating.explained": "Возрастные рейтинги и ограничения.",

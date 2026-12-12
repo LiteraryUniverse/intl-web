@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "Μη αναγνωσμένη",
   "pm.select": "Επιλέξτε μια συνομιλία για να τη διαβάσετε.",
-  "pm.typing": "{count, plural, one {{name} πληκτρολογεί…} other {{name} πληκτρολογούν…}}"
+  "pm.typing": "{count, plural, one {{name} πληκτρολογεί…} other {{name} πληκτρολογούν…}}",
+  "pm.formerParticipant": "Πρώην συμμετέχων"
 }

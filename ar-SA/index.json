@@ -6293,6 +6293,7 @@
   "pm.unread": "غير مقروءة",
   "pm.select": "اختر محادثة لقراءتها.",
   "pm.typing": "{count, plural, one {{name} يكتب…} other {{name} يكتبون…}}",
+  "pm.formerParticipant": "مشارك سابق",
   "rating.name": "تصنيف",
   "rating.all": "جميع الأعمار",
   "rating.explained": "تصنيف العمر والقيود.",

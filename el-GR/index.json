@@ -6293,6 +6293,7 @@
   "pm.unread": "Μη αναγνωσμένη",
   "pm.select": "Επιλέξτε μια συνομιλία για να τη διαβάσετε.",
   "pm.typing": "{count, plural, one {{name} πληκτρολογεί…} other {{name} πληκτρολογούν…}}",
+  "pm.formerParticipant": "Πρώην συμμετέχων",
   "rating.name": "Αξιολόγηση",
   "rating.all": "Για όλες τις ηλικίες",
   "rating.explained": "Ηλικιακή διαβάθμιση και περιορισμός.",

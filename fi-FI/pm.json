@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "Lukematon",
   "pm.select": "Valitse keskustelu luettavaksi.",
-  "pm.typing": "{count, plural, one {{name} kirjoittaa…} other {{name} kirjoittavat…}}"
+  "pm.typing": "{count, plural, one {{name} kirjoittaa…} other {{name} kirjoittavat…}}",
+  "pm.formerParticipant": "Entinen osallistuja"
 }

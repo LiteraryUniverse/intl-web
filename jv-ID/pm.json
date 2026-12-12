@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "Durung diwaca",
   "pm.select": "Pilih obrolan kanggo diwaca.",
-  "pm.typing": "{count, plural, one {{name} lagi ngetik…} other {{name} lagi ngetik…}}"
+  "pm.typing": "{count, plural, one {{name} lagi ngetik…} other {{name} lagi ngetik…}}",
+  "pm.formerParticipant": "Tilas peserta"
 }

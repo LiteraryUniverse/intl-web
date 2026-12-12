@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "Gan léamh",
   "pm.select": "Roghnaigh comhrá chun é a léamh.",
-  "pm.typing": "{count, plural, one {Tá {name} ag clóscríobh…} other {Tá {name} ag clóscríobh…}}"
+  "pm.typing": "{count, plural, one {Tá {name} ag clóscríobh…} other {Tá {name} ag clóscríobh…}}",
+  "pm.formerParticipant": "Iarrannpháirtí"
 }

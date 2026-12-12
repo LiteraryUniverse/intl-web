@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}៖ {message}",
   "pm.unread": "មិនទាន់អាន",
   "pm.select": "ជ្រើសរើសការសន្ទនាមួយ ដើម្បីអាន។",
-  "pm.typing": "{count, plural, one {{name} កំពុងវាយ…} other {{name} កំពុងវាយ…}}"
+  "pm.typing": "{count, plural, one {{name} កំពុងវាយ…} other {{name} កំពុងវាយ…}}",
+  "pm.formerParticipant": "អ្នកចូលរួមពីមុន"
 }

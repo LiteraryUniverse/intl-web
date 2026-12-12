@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "Durung kawacen",
   "pm.select": "Pilih pabligbagan anggén ngwacén.",
-  "pm.typing": "{count, plural, one {{name} sedek ngetik…} other {{name} sedek ngetik…}}"
+  "pm.typing": "{count, plural, one {{name} sedek ngetik…} other {{name} sedek ngetik…}}",
+  "pm.formerParticipant": "Pamilet sané riin"
 }

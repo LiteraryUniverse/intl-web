@@ -6293,6 +6293,7 @@
   "pm.unread": "Gan léamh",
   "pm.select": "Roghnaigh comhrá chun é a léamh.",
   "pm.typing": "{count, plural, one {Tá {name} ag clóscríobh…} other {Tá {name} ag clóscríobh…}}",
+  "pm.formerParticipant": "Iarrannpháirtí",
   "rating.name": "Rátáil",
   "rating.all": "Gach aois",
   "rating.explained": "Rátáil aoise agus srianta.",

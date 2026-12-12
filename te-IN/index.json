@@ -6293,6 +6293,7 @@
   "pm.unread": "చదవనిది",
   "pm.select": "చదవడానికి ఒక సంభాషణను ఎంచుకోండి.",
   "pm.typing": "{count, plural, one {{name} టైప్ చేస్తున్నారు…} other {{name} టైప్ చేస్తున్నారు…}}",
+  "pm.formerParticipant": "మాజీ పాల్గొనేవారు",
   "rating.name": "రేటింగ్",
   "rating.explained": "వయోగ్రాన్ని మరియు పరిమితిని గమనించేందుకు.",
   "rating.all": "అన్ని",

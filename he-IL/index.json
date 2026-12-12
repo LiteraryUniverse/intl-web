@@ -6293,6 +6293,7 @@
   "pm.unread": "לא נקרא",
   "pm.select": "בחר שיחה כדי לקרוא אותה.",
   "pm.typing": "{count, plural, one {{name} מקליד…} other {{name} מקלידים…}}",
+  "pm.formerParticipant": "משתתף לשעבר",
   "rating.name": "דירוג",
   "rating.all": "כל הגילאים",
   "rating.explained": "דירוג גיל והגבלה.",

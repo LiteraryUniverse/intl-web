@@ -6293,6 +6293,7 @@
   "pm.unread": "Nelegita",
   "pm.select": "Elektu konversacion por legi ĝin.",
   "pm.typing": "{count, plural, one {{name} tajpas…} other {{name} tajpas…}}",
+  "pm.formerParticipant": "Iama partoprenanto",
   "rating.name": "Klasifiko",
   "rating.explained": "Aĝoklasifiko kaj limigoj.",
   "rating.all": "Ĉiuj",

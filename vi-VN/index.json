@@ -6293,6 +6293,7 @@
   "pm.unread": "Chưa đọc",
   "pm.select": "Chọn một cuộc trò chuyện để đọc.",
   "pm.typing": "{count, plural, one {{name} đang nhập…} other {{name} đang nhập…}}",
+  "pm.formerParticipant": "Người từng tham gia",
   "rating.name": "Đánh giá",
   "rating.all": "Mọi lứa tuổi",
   "rating.explained": "Đánh giá tuổi và hạn chế.",

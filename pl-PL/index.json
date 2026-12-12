@@ -6293,6 +6293,7 @@
   "pm.unread": "Nieprzeczytane",
   "pm.select": "Wybierz rozmowę, aby ją przeczytać.",
   "pm.typing": "{count, plural, one {{name} pisze…} other {{name} piszą…}}",
+  "pm.formerParticipant": "Były uczestnik",
   "rating.name": "Klasyfikacja",
   "rating.all": "Wszystkie grupy wiekowe",
   "rating.explained": "Klasyfikacja wiekowa i ograniczenia.",

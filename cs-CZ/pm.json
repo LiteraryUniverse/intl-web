@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "Nepřečteno",
   "pm.select": "Vyberte konverzaci, kterou si chcete přečíst.",
-  "pm.typing": "{count, plural, one {{name} píše…} other {{name} píšou…}}"
+  "pm.typing": "{count, plural, one {{name} píše…} other {{name} píšou…}}",
+  "pm.formerParticipant": "Bývalý účastník"
 }

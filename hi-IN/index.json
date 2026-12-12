@@ -6293,6 +6293,7 @@
   "pm.unread": "अपठित",
   "pm.select": "पढ़ने के लिए कोई बातचीत चुनें।",
   "pm.typing": "{count, plural, one {{name} टाइप कर रहे हैं…} other {{name} टाइप कर रहे हैं…}}",
+  "pm.formerParticipant": "पूर्व प्रतिभागी",
   "rating.name": "रेटिंग",
   "rating.all": "सभी उम्र",
   "rating.explained": "आयु रेटिंग और प्रतिबंध।",

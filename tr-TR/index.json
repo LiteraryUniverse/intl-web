@@ -6293,6 +6293,7 @@
   "pm.unread": "Okunmadı",
   "pm.select": "Okumak için bir konuşma seçin.",
   "pm.typing": "{count, plural, one {{name} yazıyor…} other {{name} yazıyor…}}",
+  "pm.formerParticipant": "Eski katılımcı",
   "rating.name": "Derecelendirme",
   "rating.all": "Tüm yaşlar",
   "rating.explained": "Yaş derecelendirmesi ve kısıtlama.",

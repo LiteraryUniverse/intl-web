@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "Ongelees",
   "pm.select": "Kies 'n gesprek om dit te lees.",
-  "pm.typing": "{count, plural, one {{name} tik…} other {{name} tik…}}"
+  "pm.typing": "{count, plural, one {{name} tik…} other {{name} tik…}}",
+  "pm.formerParticipant": "Voormalige deelnemer"
 }

@@ -6293,6 +6293,7 @@
   "pm.unread": "Непрочитане",
   "pm.select": "Виберіть розмову, щоб прочитати її.",
   "pm.typing": "{count, plural, one {{name} друкує…} other {{name} друкують…}}",
+  "pm.formerParticipant": "Колишній учасник",
   "rating.name": "Рейтинг",
   "rating.all": "Усі вікові категорії",
   "rating.explained": "Віковий ценз та обмеження.",

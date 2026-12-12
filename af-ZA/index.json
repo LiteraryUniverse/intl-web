@@ -6293,6 +6293,7 @@
   "pm.unread": "Ongelees",
   "pm.select": "Kies 'n gesprek om dit te lees.",
   "pm.typing": "{count, plural, one {{name} tik…} other {{name} tik…}}",
+  "pm.formerParticipant": "Voormalige deelnemer",
   "rating.name": "Gradering",
   "rating.explained": "Ouderdomsgradering en beperking.",
   "rating.all": "Almal",

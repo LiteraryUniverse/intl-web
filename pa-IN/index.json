@@ -6293,6 +6293,7 @@
   "pm.unread": "ਅਣਪੜ੍ਹਿਆ",
   "pm.select": "ਪੜ੍ਹਨ ਲਈ ਕੋਈ ਗੱਲਬਾਤ ਚੁਣੋ।",
   "pm.typing": "{count, plural, one {{name} ਟਾਈਪ ਕਰ ਰਹੇ ਹਨ…} other {{name} ਟਾਈਪ ਕਰ ਰਹੇ ਹਨ…}}",
+  "pm.formerParticipant": "ਸਾਬਕਾ ਭਾਗੀਦਾਰ",
   "rating.name": "ਰੇਟਿੰਗ",
   "rating.all": "ਸਭ ਉਮਰਾਂ",
   "rating.explained": "ਉਮਰ ਰੇਟਿੰਗ ਅਤੇ ਪਾਬੰਦੀ।",

@@ -6293,6 +6293,7 @@
   "pm.unread": "Neprečítané",
   "pm.select": "Vyberte konverzáciu, ktorú si chcete prečítať.",
   "pm.typing": "{count, plural, one {{name} píše…} other {{name} píšu…}}",
+  "pm.formerParticipant": "Bývalý účastník",
   "rating.name": "Vekové hodnotenie",
   "rating.all": "Všetky vekové kategórie",
   "rating.explained": "Veková kategória a obmedzenia.",

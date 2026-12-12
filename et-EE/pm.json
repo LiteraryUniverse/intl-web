@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "Lugemata",
   "pm.select": "Vali vestlus, et seda lugeda.",
-  "pm.typing": "{count, plural, one {{name} kirjutab…} other {{name} kirjutavad…}}"
+  "pm.typing": "{count, plural, one {{name} kirjutab…} other {{name} kirjutavad…}}",
+  "pm.formerParticipant": "Endine osaleja"
 }

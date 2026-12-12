@@ -6293,6 +6293,7 @@
   "pm.unread": "വായിക്കാത്തത്",
   "pm.select": "വായിക്കാൻ ഒരു സംഭാഷണം തിരഞ്ഞെടുക്കുക.",
   "pm.typing": "{count, plural, one {{name} ടൈപ്പ് ചെയ്യുന്നു…} other {{name} ടൈപ്പ് ചെയ്യുന്നു…}}",
+  "pm.formerParticipant": "മുൻ പങ്കാളി",
   "rating.name": "റേറ്റിംഗ്",
   "rating.explained": "പ്രായ റേറ്റിംഗും പരിധിയും",
   "rating.all": "എല്ലാം",

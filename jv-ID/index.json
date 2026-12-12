@@ -6293,6 +6293,7 @@
   "pm.unread": "Durung diwaca",
   "pm.select": "Pilih obrolan kanggo diwaca.",
   "pm.typing": "{count, plural, one {{name} lagi ngetik…} other {{name} lagi ngetik…}}",
+  "pm.formerParticipant": "Tilas peserta",
   "rating.name": "Rating",
   "rating.explained": "Rating lan watesan umur.",
   "rating.all": "All",

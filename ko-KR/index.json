@@ -6293,6 +6293,7 @@
   "pm.unread": "읽지 않음",
   "pm.select": "읽을 대화를 선택하세요.",
   "pm.typing": "{count, plural, one {{name} 님이 입력 중…} other {{name} 님이 입력 중…}}",
+  "pm.formerParticipant": "이전 참여자",
   "rating.name": "등급",
   "rating.all": "전체 이용가",
   "rating.explained": "연령 등급 및 제한.",

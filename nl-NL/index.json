@@ -6293,6 +6293,7 @@
   "pm.unread": "Ongelezen",
   "pm.select": "Kies een gesprek om het te lezen.",
   "pm.typing": "{count, plural, one {{name} is aan het typen…} other {{name} zijn aan het typen…}}",
+  "pm.formerParticipant": "Voormalige deelnemer",
   "rating.name": "Beoordeling",
   "rating.all": "Alle leeftijden",
   "rating.explained": "Leeftijdsclassificatie en beperking.",

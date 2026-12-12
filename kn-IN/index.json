@@ -6293,6 +6293,7 @@
   "pm.unread": "ಓದದ",
   "pm.select": "ಓದಲು ಒಂದು ಸಂಭಾಷಣೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
   "pm.typing": "{count, plural, one {{name} ಟೈಪ್ ಮಾಡುತ್ತಿದ್ದಾರೆ…} other {{name} ಟೈಪ್ ಮಾಡುತ್ತಿದ್ದಾರೆ…}}",
+  "pm.formerParticipant": "ಮಾಜಿ ಭಾಗವಹಿಸುವವರು",
   "rating.name": "ರೇಟಿಂಗ್",
   "rating.explained": "ವಯಸ್ಸಾಗಿ ಮತ್ತು ಪ್ರತಿಬಂಧಗಳು ರೇಟಿಂಗ್.",
   "rating.all": "ಎಲ್ಲಾ",

@@ -6293,6 +6293,7 @@
   "pm.unread": "Neskaityta",
   "pm.select": "Pasirinkite pokalbį, kad jį perskaitytumėte.",
   "pm.typing": "{count, plural, one {{name} rašo…} other {{name} rašo…}}",
+  "pm.formerParticipant": "Buvęs dalyvis",
   "rating.name": "Įvertinimas",
   "rating.all": "Visiems amžiams",
   "rating.explained": "Amžiaus įvertinimas ir apribojimai.",

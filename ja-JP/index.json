@@ -6293,6 +6293,7 @@
   "pm.unread": "未読",
   "pm.select": "読む会話を選択してください。",
   "pm.typing": "{count, plural, one {{name}さんが入力中…} other {{name}さんが入力中…}}",
+  "pm.formerParticipant": "退出したメンバー",
   "rating.name": "年齢格付け",
   "rating.all": "全年齢",
   "rating.explained": "年齢別で制限",

@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "ଅପଠିତ",
   "pm.select": "ପଢ଼ିବା ପାଇଁ ଏକ କଥାବାର୍ତ୍ତା ବାଛନ୍ତୁ।",
-  "pm.typing": "{count, plural, one {{name} ଟାଇପ୍ କରୁଛନ୍ତି…} other {{name} ଟାଇପ୍ କରୁଛନ୍ତି…}}"
+  "pm.typing": "{count, plural, one {{name} ଟାଇପ୍ କରୁଛନ୍ତି…} other {{name} ଟାଇପ୍ କରୁଛନ୍ତି…}}",
+  "pm.formerParticipant": "ପୂର୍ବତନ ଅଂଶଗ୍ରହଣକାରୀ"
 }

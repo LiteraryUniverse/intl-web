@@ -6293,6 +6293,7 @@
   "pm.unread": "Hindi pa nababasa",
   "pm.select": "Pumili ng usapan para basahin ito.",
   "pm.typing": "{count, plural, one {Nagta-type si {name}…} other {Nagta-type sina {name}…}}",
+  "pm.formerParticipant": "Dating kalahok",
   "rating.name": "Pangkat",
   "rating.all": "Lahat ng edad",
   "rating.explained": "Pangkat ng edad at pagbabawal.",

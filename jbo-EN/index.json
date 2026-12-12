@@ -6293,6 +6293,7 @@
   "pm.unread": "na se tcidu",
   "pm.select": "ko cuxna lo casnu lo nu do tcidu ri",
   "pm.typing": "{count, plural, one {{name} ca ciska…} other {{name} ca ciska…}}",
+  "pm.formerParticipant": "lo pu kansa",
   "rating.name": "Seltcita",
   "rating.explained": "Seltcita be lo se zmadu be lo nunmu'i",
   "rating.all": "Censa",

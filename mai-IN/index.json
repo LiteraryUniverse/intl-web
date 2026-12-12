@@ -6293,6 +6293,7 @@
   "pm.unread": "अपठित",
   "pm.select": "पढ़बाक लेल कोनो बातचीत चुनू।",
   "pm.typing": "{count, plural, one {{name} टाइप कऽ रहल छथि…} other {{name} टाइप कऽ रहल छथि…}}",
+  "pm.formerParticipant": "पूर्व प्रतिभागी",
   "rating.name": "रेटिंग",
   "rating.explained": "आयु रेटिंग र प्रतिबन्ध।",
   "rating.all": "सबै",

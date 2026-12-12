@@ -6293,6 +6293,7 @@
   "pm.unread": "წაუკითხავი",
   "pm.select": "აირჩიეთ საუბარი, რომ წაიკითხოთ.",
   "pm.typing": "{count, plural, one {{name} წერს…} other {{name} წერენ…}}",
+  "pm.formerParticipant": "ყოფილი მონაწილე",
   "rating.name": "რეიტინგი",
   "rating.all": "ყველა ასაკისთვის",
   "rating.explained": "ასაკობრივი შეფასება და შეზღუდვა.",

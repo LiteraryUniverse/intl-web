@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "Oläst",
   "pm.select": "Välj en konversation för att läsa den.",
-  "pm.typing": "{count, plural, one {{name} skriver…} other {{name} skriver…}}"
+  "pm.typing": "{count, plural, one {{name} skriver…} other {{name} skriver…}}",
+  "pm.formerParticipant": "Tidigare deltagare"
 }

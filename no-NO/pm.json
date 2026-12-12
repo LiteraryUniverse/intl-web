@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "Ulest",
   "pm.select": "Velg en samtale for å lese den.",
-  "pm.typing": "{count, plural, one {{name} skriver…} other {{name} skriver…}}"
+  "pm.typing": "{count, plural, one {{name} skriver…} other {{name} skriver…}}",
+  "pm.formerParticipant": "Tidligere deltaker"
 }

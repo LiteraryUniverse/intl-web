@@ -6293,6 +6293,7 @@
   "pm.unread": "Necitit",
   "pm.select": "Selectează o conversație pentru a o citi.",
   "pm.typing": "{count, plural, one {{name} scrie…} other {{name} scriu…}}",
+  "pm.formerParticipant": "Fost participant",
   "rating.name": "Clasificare",
   "rating.all": "Toate vârstele",
   "rating.explained": "Clasificare și restricții de vârstă.",

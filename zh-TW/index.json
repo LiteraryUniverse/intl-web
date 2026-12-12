@@ -6293,6 +6293,7 @@
   "pm.unread": "未讀",
   "pm.select": "選擇一個對話來閱讀。",
   "pm.typing": "{count, plural, one {{name} 正在輸入…} other {{name} 正在輸入…}}",
+  "pm.formerParticipant": "已離開的成員",
   "rating.name": "評分",
   "rating.all": "全年齡",
   "rating.explained": "年齡評分和限制。",

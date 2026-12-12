@@ -6293,6 +6293,7 @@
   "pm.unread": "Oläst",
   "pm.select": "Välj en konversation för att läsa den.",
   "pm.typing": "{count, plural, one {{name} skriver…} other {{name} skriver…}}",
+  "pm.formerParticipant": "Tidigare deltagare",
   "rating.name": "Betyg",
   "rating.all": "Alla åldrar",
   "rating.explained": "Åldersbetyg och begränsning.",

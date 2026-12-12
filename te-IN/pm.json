@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "చదవనిది",
   "pm.select": "చదవడానికి ఒక సంభాషణను ఎంచుకోండి.",
-  "pm.typing": "{count, plural, one {{name} టైప్ చేస్తున్నారు…} other {{name} టైప్ చేస్తున్నారు…}}"
+  "pm.typing": "{count, plural, one {{name} టైప్ చేస్తున్నారు…} other {{name} టైప్ చేస్తున్నారు…}}",
+  "pm.formerParticipant": "మాజీ పాల్గొనేవారు"
 }

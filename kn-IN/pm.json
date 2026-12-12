@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "ಓದದ",
   "pm.select": "ಓದಲು ಒಂದು ಸಂಭಾಷಣೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
-  "pm.typing": "{count, plural, one {{name} ಟೈಪ್ ಮಾಡುತ್ತಿದ್ದಾರೆ…} other {{name} ಟೈಪ್ ಮಾಡುತ್ತಿದ್ದಾರೆ…}}"
+  "pm.typing": "{count, plural, one {{name} ಟೈಪ್ ಮಾಡುತ್ತಿದ್ದಾರೆ…} other {{name} ಟೈಪ್ ಮಾಡುತ್ತಿದ್ದಾರೆ…}}",
+  "pm.formerParticipant": "ಮಾಜಿ ಭಾಗವಹಿಸುವವರು"
 }

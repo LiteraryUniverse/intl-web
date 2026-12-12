@@ -6293,6 +6293,7 @@
   "pm.unread": "Lukematon",
   "pm.select": "Valitse keskustelu luettavaksi.",
   "pm.typing": "{count, plural, one {{name} kirjoittaa…} other {{name} kirjoittavat…}}",
+  "pm.formerParticipant": "Entinen osallistuja",
   "rating.name": "Ikäluokitus",
   "rating.all": "Kaikenikäisille",
   "rating.explained": "Ikäluokitus ja rajoitus.",

@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "ยังไม่ได้อ่าน",
   "pm.select": "เลือกการสนทนาเพื่ออ่าน",
-  "pm.typing": "{count, plural, one {{name} กำลังพิมพ์…} other {{name} กำลังพิมพ์…}}"
+  "pm.typing": "{count, plural, one {{name} กำลังพิมพ์…} other {{name} กำลังพิมพ์…}}",
+  "pm.formerParticipant": "อดีตผู้เข้าร่วม"
 }

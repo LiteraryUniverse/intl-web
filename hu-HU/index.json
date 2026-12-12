@@ -6293,6 +6293,7 @@
   "pm.unread": "Olvasatlan",
   "pm.select": "Válassz egy beszélgetést, hogy elolvasd.",
   "pm.typing": "{count, plural, one {{name} éppen ír…} other {{name} éppen írnak…}}",
+  "pm.formerParticipant": "Korábbi résztvevő",
   "rating.name": "Értékelés",
   "rating.all": "Minden korosztály",
   "rating.explained": "Korhatár és korlátozás.",

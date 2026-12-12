@@ -6293,6 +6293,7 @@
   "pm.unread": "Ulest",
   "pm.select": "Velg en samtale for å lese den.",
   "pm.typing": "{count, plural, one {{name} skriver…} other {{name} skriver…}}",
+  "pm.formerParticipant": "Tidligere deltaker",
   "rating.name": "Vurdering",
   "rating.all": "Alle aldre",
   "rating.explained": "Aldersvurdering og begrensning.",

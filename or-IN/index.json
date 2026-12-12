@@ -6293,6 +6293,7 @@
   "pm.unread": "ଅପଠିତ",
   "pm.select": "ପଢ଼ିବା ପାଇଁ ଏକ କଥାବାର୍ତ୍ତା ବାଛନ୍ତୁ।",
   "pm.typing": "{count, plural, one {{name} ଟାଇପ୍ କରୁଛନ୍ତି…} other {{name} ଟାଇପ୍ କରୁଛନ୍ତି…}}",
+  "pm.formerParticipant": "ପୂର୍ବତନ ଅଂଶଗ୍ରହଣକାରୀ",
   "rating.name": "ରେଟିଂ",
   "rating.explained": "ବୟସ ରେଟିଂ ଏବଂ ପ୍ରତିବନ୍ଧନ।",
   "rating.all": "ସବୁ",

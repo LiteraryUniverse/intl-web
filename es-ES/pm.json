@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "Sin leer",
   "pm.select": "Elige una conversación para leerla.",
-  "pm.typing": "{count, plural, one {{name} está escribiendo…} other {{name} están escribiendo…}}"
+  "pm.typing": "{count, plural, one {{name} está escribiendo…} other {{name} están escribiendo…}}",
+  "pm.formerParticipant": "Participante anterior"
 }

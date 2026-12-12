@@ -6293,6 +6293,7 @@
   "pm.unread": "Sin leer",
   "pm.select": "Elige una conversación para leerla.",
   "pm.typing": "{count, plural, one {{name} está escribiendo…} other {{name} están escribiendo…}}",
+  "pm.formerParticipant": "Participante anterior",
   "rating.name": "Audiencia",
   "rating.all": "Todas las edades",
   "rating.explained": "Audiencia y restricción de edad.",

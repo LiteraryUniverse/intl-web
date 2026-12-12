@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "Okunmadı",
   "pm.select": "Okumak için bir konuşma seçin.",
-  "pm.typing": "{count, plural, one {{name} yazıyor…} other {{name} yazıyor…}}"
+  "pm.typing": "{count, plural, one {{name} yazıyor…} other {{name} yazıyor…}}",
+  "pm.formerParticipant": "Eski katılımcı"
 }

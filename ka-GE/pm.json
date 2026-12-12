@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "წაუკითხავი",
   "pm.select": "აირჩიეთ საუბარი, რომ წაიკითხოთ.",
-  "pm.typing": "{count, plural, one {{name} წერს…} other {{name} წერენ…}}"
+  "pm.typing": "{count, plural, one {{name} წერს…} other {{name} წერენ…}}",
+  "pm.formerParticipant": "ყოფილი მონაწილე"
 }

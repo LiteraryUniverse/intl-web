@@ -6293,6 +6293,7 @@
   "pm.unread": "មិនទាន់អាន",
   "pm.select": "ជ្រើសរើសការសន្ទនាមួយ ដើម្បីអាន។",
   "pm.typing": "{count, plural, one {{name} កំពុងវាយ…} other {{name} កំពុងវាយ…}}",
+  "pm.formerParticipant": "អ្នកចូលរួមពីមុន",
   "rating.name": "ការវាយតម្លៃ",
   "rating.explained": "ការវាយតម្លៃអាយុ និងការដាក់កូនស្រី។",
   "rating.all": "ទាំងអស់",

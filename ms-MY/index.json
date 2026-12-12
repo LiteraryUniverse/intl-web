@@ -6293,6 +6293,7 @@
   "pm.unread": "Belum dibaca",
   "pm.select": "Pilih perbualan untuk membacanya.",
   "pm.typing": "{count, plural, one {{name} sedang menaip…} other {{name} sedang menaip…}}",
+  "pm.formerParticipant": "Bekas peserta",
   "rating.name": "Penilaian",
   "rating.all": "Semua peringkat umur",
   "rating.explained": "Penilaian umur dan sekatan.",

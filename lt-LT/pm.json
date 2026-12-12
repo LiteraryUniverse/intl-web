@@ -19,5 +19,6 @@
   "pm.preview.sender": "{name}: {message}",
   "pm.unread": "Neskaityta",
   "pm.select": "Pasirinkite pokalbį, kad jį perskaitytumėte.",
-  "pm.typing": "{count, plural, one {{name} rašo…} other {{name} rašo…}}"
+  "pm.typing": "{count, plural, one {{name} rašo…} other {{name} rašo…}}",
+  "pm.formerParticipant": "Buvęs dalyvis"
 }

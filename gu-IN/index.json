@@ -6293,6 +6293,7 @@
   "pm.unread": "ન વાંચેલ",
   "pm.select": "વાંચવા માટે વાતચીત પસંદ કરો.",
   "pm.typing": "{count, plural, one {{name} લખી રહ્યા છે…} other {{name} લખી રહ્યા છે…}}",
+  "pm.formerParticipant": "ભૂતપૂર્વ સહભાગી",
   "rating.name": "રેટિંગ",
   "rating.explained": "ઉંમર રેટિંગ અને પ્રતિબંધ.",
   "rating.all": "બધા",

@@ -6293,6 +6293,7 @@
   "pm.unread": "Non letto",
   "pm.select": "Seleziona una conversazione per leggerla.",
   "pm.typing": "{count, plural, one {{name} sta scrivendo…} other {{name} stanno scrivendo…}}",
+  "pm.formerParticipant": "Ex partecipante",
   "rating.name": "Classificazione",
   "rating.all": "Tutte le età",
   "rating.explained": "Classificazione e restrizioni di età.",
