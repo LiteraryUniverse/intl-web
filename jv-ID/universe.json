@@ -36,5 +36,15 @@
   "universe.createdby": "Digawe dening",
   "universe.fanArt.picture": "Gambar seni penggemar",
   "universe.stories": "Crita",
-  "universe.stories.otherLanguages": "Ing basa liya"
+  "universe.stories.otherLanguages": "Ing basa liya",
+  "universe.maps": "Péta",
+  "universe.maps.new": "Péta anyar",
+  "universe.maps.empty": "Jagad iki durung duwé péta.",
+  "universe.maps.hex": "Segi enem",
+  "universe.maps.square": "Kothak",
+  "universe.maps.columns": "Cacahé sel saben larik",
+  "universe.maps.rights": "Kanthi ngunggah gambar iki, sampeyan netepaké yèn sampeyan duwé hak kanggo nggunakake.",
+  "universe.maps.place": "Selehake ing péta",
+  "universe.maps.extend": "Tambah sel",
+  "universe.maps.overlap": "Rong panggonan ana ing sel sing padha. Pilihen kothak sing luwih cilik."
 }

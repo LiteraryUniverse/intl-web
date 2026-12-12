@@ -36,5 +36,15 @@
   "universe.createdby": "შემქმნელი",
   "universe.fanArt.picture": "ფანარტის სურათი",
   "universe.stories": "ისტორიები",
-  "universe.stories.otherLanguages": "სხვა ენებზე"
+  "universe.stories.otherLanguages": "სხვა ენებზე",
+  "universe.maps": "რუკები",
+  "universe.maps.new": "ახალი რუკა",
+  "universe.maps.empty": "ამ სამყაროს ჯერ რუკები არ აქვს.",
+  "universe.maps.hex": "ექვსკუთხედები",
+  "universe.maps.square": "კვადრატები",
+  "universe.maps.columns": "უჯრები სიგანეზე",
+  "universe.maps.rights": "ამ სურათის ატვირთვით ადასტურებთ, რომ მისი გამოყენების უფლება გაქვთ.",
+  "universe.maps.place": "რუკაზე განთავსება",
+  "universe.maps.extend": "უჯრების დამატება",
+  "universe.maps.overlap": "ორი ადგილი ერთ უჯრაში ხვდება. აირჩიეთ უფრო წვრილი ბადე."
 }

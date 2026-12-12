@@ -36,5 +36,15 @@
   "universe.createdby": "สร้างโดย",
   "universe.fanArt.picture": "ภาพแฟนอาร์ต",
   "universe.stories": "เรื่องราว",
-  "universe.stories.otherLanguages": "ในภาษาอื่น"
+  "universe.stories.otherLanguages": "ในภาษาอื่น",
+  "universe.maps": "แผนที่",
+  "universe.maps.new": "แผนที่ใหม่",
+  "universe.maps.empty": "จักรวาลนี้ยังไม่มีแผนที่",
+  "universe.maps.hex": "หกเหลี่ยม",
+  "universe.maps.square": "สี่เหลี่ยมจัตุรัส",
+  "universe.maps.columns": "จำนวนช่องแนวนอน",
+  "universe.maps.rights": "การอัปโหลดภาพนี้เป็นการยืนยันว่าคุณมีสิทธิ์ใช้ภาพดังกล่าว",
+  "universe.maps.place": "วางบนแผนที่",
+  "universe.maps.extend": "เพิ่มช่อง",
+  "universe.maps.overlap": "สถานที่สองแห่งอยู่ในช่องเดียวกัน โปรดเลือกตารางที่ละเอียดขึ้น"
 }

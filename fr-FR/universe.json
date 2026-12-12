@@ -36,5 +36,15 @@
   "universe.createdby": "Créé par",
   "universe.fanArt.picture": "Image du fan art",
   "universe.stories": "Histoires",
-  "universe.stories.otherLanguages": "Dans d’autres langues"
+  "universe.stories.otherLanguages": "Dans d’autres langues",
+  "universe.maps": "Cartes",
+  "universe.maps.new": "Nouvelle carte",
+  "universe.maps.empty": "Cet univers n’a pas encore de carte.",
+  "universe.maps.hex": "Hexagones",
+  "universe.maps.square": "Carrés",
+  "universe.maps.columns": "Cases par ligne",
+  "universe.maps.rights": "En important cette image, vous confirmez avoir le droit de l’utiliser.",
+  "universe.maps.place": "Placer sur une carte",
+  "universe.maps.extend": "Ajouter des cases",
+  "universe.maps.overlap": "Deux lieux occupent la même case. Choisissez un maillage plus fin."
 }

@@ -36,5 +36,15 @@
   "universe.createdby": "ସୃଷ୍ଟିକର୍ତ୍ତା",
   "universe.fanArt.picture": "ଫ୍ୟାନ୍ ଆର୍ଟ ଛବି",
   "universe.stories": "କାହାଣୀ",
-  "universe.stories.otherLanguages": "ଅନ୍ୟ ଭାଷାରେ"
+  "universe.stories.otherLanguages": "ଅନ୍ୟ ଭାଷାରେ",
+  "universe.maps": "ମାନଚିତ୍ରଗୁଡ଼ିକ",
+  "universe.maps.new": "ନୂଆ ମାନଚିତ୍ର",
+  "universe.maps.empty": "ଏହି ବ୍ରହ୍ମାଣ୍ଡରେ ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ମାନଚିତ୍ର ନାହିଁ।",
+  "universe.maps.hex": "ଷଡ଼ଭୁଜ",
+  "universe.maps.square": "ବର୍ଗ",
+  "universe.maps.columns": "ପ୍ରତି ଧାଡ଼ିରେ ଘର ସଂଖ୍ୟା",
+  "universe.maps.rights": "ଏହି ଛବି ଅପଲୋଡ୍ କରି ଆପଣ ଏହା ବ୍ୟବହାର କରିବାର ଅଧିକାର ଥିବା ନିଶ୍ଚିତ କରୁଛନ୍ତି।",
+  "universe.maps.place": "ମାନଚିତ୍ରରେ ରଖନ୍ତୁ",
+  "universe.maps.extend": "ଘର ଯୋଡ଼ନ୍ତୁ",
+  "universe.maps.overlap": "ଦୁଇଟି ସ୍ଥାନ ଗୋଟିଏ ଘରେ ପଡ଼ୁଛି। ଛୋଟ ଘର ଥିବା ଗ୍ରିଡ୍ ବାଛନ୍ତୁ।"
 }
