@@ -36,5 +36,15 @@
   "universe.createdby": "བཟོ་མཁན།",
   "universe.fanArt.picture": "དད་ལྡན་རི་མོའི་པར་རིས།",
   "universe.stories": "སྒྲུང་།",
-  "universe.stories.otherLanguages": "སྐད་ཡིག་གཞན་ནང་།"
+  "universe.stories.otherLanguages": "སྐད་ཡིག་གཞན་ནང་།",
+  "universe.maps": "ས་ཁྲ།",
+  "universe.maps.new": "ས་ཁྲ་གསར་པ།",
+  "universe.maps.empty": "འཇིག་རྟེན་འདིར་ད་དུང་ས་ཁྲ་མེད།",
+  "universe.maps.hex": "ཟུར་དྲུག་མ།",
+  "universe.maps.square": "གྲུ་བཞི་མཉམ་པ།",
+  "universe.maps.columns": "འཕྲེད་ཀྱི་མིག་གྲངས།",
+  "universe.maps.rights": "པར་འདི་ཡར་འཇུག་བྱས་པས་ཁྱེད་ལ་དེ་བཀོལ་སྤྱོད་བྱེད་པའི་ཐོབ་ཐང་ཡོད་པ་གཏན་འཁེལ་བྱེད།",
+  "universe.maps.place": "ས་ཁྲར་འགོད།",
+  "universe.maps.extend": "མིག་སྣོན།",
+  "universe.maps.overlap": "ས་གནས་གཉིས་མིག་གཅིག་ཏུ་འཁེལ་བས་དྲ་མིག་ཞིབ་མོ་འདེམས་རོགས།"
 }

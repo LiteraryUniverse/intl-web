@@ -36,5 +36,15 @@
   "universe.createdby": "ರಚಿಸಿದವರು",
   "universe.fanArt.picture": "ಅಭಿಮಾನಿ ಕಲೆ ಚಿತ್ರ",
   "universe.stories": "ಕಥೆಗಳು",
-  "universe.stories.otherLanguages": "ಇತರ ಭಾಷೆಗಳಲ್ಲಿ"
+  "universe.stories.otherLanguages": "ಇತರ ಭಾಷೆಗಳಲ್ಲಿ",
+  "universe.maps": "ನಕ್ಷೆಗಳು",
+  "universe.maps.new": "ಹೊಸ ನಕ್ಷೆ",
+  "universe.maps.empty": "ಈ ವಿಶ್ವದಲ್ಲಿ ಇನ್ನೂ ನಕ್ಷೆಗಳಿಲ್ಲ.",
+  "universe.maps.hex": "ಷಡ್ಭುಜಗಳು",
+  "universe.maps.square": "ಚೌಕಗಳು",
+  "universe.maps.columns": "ಪ್ರತಿ ಸಾಲಿನ ಕೋಶಗಳು",
+  "universe.maps.rights": "ಈ ಚಿತ್ರವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡುವ ಮೂಲಕ ಅದನ್ನು ಬಳಸುವ ಹಕ್ಕು ನಿಮಗಿದೆ ಎಂದು ದೃಢೀಕರಿಸುತ್ತೀರಿ.",
+  "universe.maps.place": "ನಕ್ಷೆಯಲ್ಲಿ ಇರಿಸಿ",
+  "universe.maps.extend": "ಕೋಶಗಳನ್ನು ಸೇರಿಸಿ",
+  "universe.maps.overlap": "ಎರಡು ಸ್ಥಳಗಳು ಒಂದೇ ಕೋಶದಲ್ಲಿ ಬರುತ್ತವೆ. ಚಿಕ್ಕ ಕೋಶಗಳಿರುವ ಜಾಲವನ್ನು ಆಯ್ಕೆಮಾಡಿ."
 }

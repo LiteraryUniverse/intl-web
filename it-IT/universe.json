@@ -36,5 +36,15 @@
   "universe.createdby": "Creato da",
   "universe.fanArt.picture": "Immagine della fan art",
   "universe.stories": "Storie",
-  "universe.stories.otherLanguages": "In altre lingue"
+  "universe.stories.otherLanguages": "In altre lingue",
+  "universe.maps": "Mappe",
+  "universe.maps.new": "Nuova mappa",
+  "universe.maps.empty": "Questo universo non ha ancora mappe.",
+  "universe.maps.hex": "Esagoni",
+  "universe.maps.square": "Quadrati",
+  "universe.maps.columns": "Celle per riga",
+  "universe.maps.rights": "Caricando questa immagine, confermi di avere il diritto di usarla.",
+  "universe.maps.place": "Posiziona su una mappa",
+  "universe.maps.extend": "Aggiungi celle",
+  "universe.maps.overlap": "Due luoghi occupano la stessa cella. Scegli una griglia più fitta."
 }

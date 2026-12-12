@@ -36,5 +36,15 @@
   "universe.createdby": "Gemaakt door",
   "universe.fanArt.picture": "Fanart-afbeelding",
   "universe.stories": "Verhalen",
-  "universe.stories.otherLanguages": "In andere talen"
+  "universe.stories.otherLanguages": "In andere talen",
+  "universe.maps": "Kaarten",
+  "universe.maps.new": "Nieuwe kaart",
+  "universe.maps.empty": "Dit universum heeft nog geen kaarten.",
+  "universe.maps.hex": "Zeshoeken",
+  "universe.maps.square": "Vierkanten",
+  "universe.maps.columns": "Vakjes per rij",
+  "universe.maps.rights": "Door deze afbeelding te uploaden bevestig je dat je die mag gebruiken.",
+  "universe.maps.place": "Op een kaart zetten",
+  "universe.maps.extend": "Vakjes toevoegen",
+  "universe.maps.overlap": "Twee plaatsen vallen in hetzelfde vakje. Kies een fijner raster."
 }

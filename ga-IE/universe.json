@@ -36,5 +36,15 @@
   "universe.createdby": "Cruthaithe ag",
   "universe.fanArt.picture": "Íomhá ealaíne lucht leanúna",
   "universe.stories": "Scéalta",
-  "universe.stories.otherLanguages": "I dteangacha eile"
+  "universe.stories.otherLanguages": "I dteangacha eile",
+  "universe.maps": "Léarscáileanna",
+  "universe.maps.new": "Léarscáil nua",
+  "universe.maps.empty": "Níl aon léarscáil sa chruinne seo fós.",
+  "universe.maps.hex": "Heicseagáin",
+  "universe.maps.square": "Cearnóga",
+  "universe.maps.columns": "Cealla trasna",
+  "universe.maps.rights": "Tríd an íomhá seo a uaslódáil, deimhníonn tú go bhfuil sé de cheart agat í a úsáid.",
+  "universe.maps.place": "Cuir ar léarscáil",
+  "universe.maps.extend": "Cuir cealla leis",
+  "universe.maps.overlap": "Tá dhá áit sa chill chéanna. Roghnaigh greille níos míne."
 }

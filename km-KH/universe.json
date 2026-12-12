@@ -36,5 +36,15 @@
   "universe.createdby": "បង្កើតដោយ",
   "universe.fanArt.picture": "រូបភាពស្នាដៃអ្នកគាំទ្រ",
   "universe.stories": "រឿង",
-  "universe.stories.otherLanguages": "ជាភាសាផ្សេងទៀត"
+  "universe.stories.otherLanguages": "ជាភាសាផ្សេងទៀត",
+  "universe.maps": "ផែនទី",
+  "universe.maps.new": "ផែនទីថ្មី",
+  "universe.maps.empty": "ចក្រវាលនេះមិនទាន់មានផែនទីនៅឡើយទេ។",
+  "universe.maps.hex": "ឆកោណ",
+  "universe.maps.square": "ការ៉េ",
+  "universe.maps.columns": "ចំនួនក្រឡាតាមទទឹង",
+  "universe.maps.rights": "ការបង្ហោះរូបភាពនេះបញ្ជាក់ថាអ្នកមានសិទ្ធិប្រើវា។",
+  "universe.maps.place": "ដាក់លើផែនទី",
+  "universe.maps.extend": "បន្ថែមក្រឡា",
+  "universe.maps.overlap": "ទីកន្លែងពីរស្ថិតក្នុងក្រឡាតែមួយ។ សូមជ្រើសរើសក្រឡាតូចជាងនេះ។"
 }

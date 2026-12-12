@@ -36,5 +36,15 @@
   "universe.createdby": "निर्माते",
   "universe.fanArt.picture": "फॅन आर्ट प्रतिमा",
   "universe.stories": "कथा",
-  "universe.stories.otherLanguages": "इतर भाषांमध्ये"
+  "universe.stories.otherLanguages": "इतर भाषांमध्ये",
+  "universe.maps": "नकाशे",
+  "universe.maps.new": "नवीन नकाशा",
+  "universe.maps.empty": "या विश्वात अजून नकाशे नाहीत.",
+  "universe.maps.hex": "षट्कोन",
+  "universe.maps.square": "चौरस",
+  "universe.maps.columns": "प्रत्येक ओळीतील घरे",
+  "universe.maps.rights": "हे चित्र अपलोड करून तुम्ही ते वापरण्याचा अधिकार असल्याची पुष्टी करता.",
+  "universe.maps.place": "नकाशावर ठेवा",
+  "universe.maps.extend": "घरे जोडा",
+  "universe.maps.overlap": "दोन ठिकाणे एकाच घरात येतात. लहान घरांची जाळी निवडा."
 }

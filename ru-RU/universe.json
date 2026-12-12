@@ -36,5 +36,15 @@
   "universe.createdby": "Создано",
   "universe.fanArt.picture": "Изображение фан-арта",
   "universe.stories": "Истории",
-  "universe.stories.otherLanguages": "На других языках"
+  "universe.stories.otherLanguages": "На других языках",
+  "universe.maps": "Карты",
+  "universe.maps.new": "Новая карта",
+  "universe.maps.empty": "В этой вселенной пока нет карт.",
+  "universe.maps.hex": "Шестиугольники",
+  "universe.maps.square": "Квадраты",
+  "universe.maps.columns": "Ячеек по горизонтали",
+  "universe.maps.rights": "Загружая изображение, вы подтверждаете своё право его использовать.",
+  "universe.maps.place": "Отметить на карте",
+  "universe.maps.extend": "Добавить ячейки",
+  "universe.maps.overlap": "Два места попадают в одну ячейку. Выберите более мелкую сетку."
 }

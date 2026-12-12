@@ -36,5 +36,15 @@
   "universe.createdby": "만든 사람",
   "universe.fanArt.picture": "팬아트 이미지",
   "universe.stories": "이야기",
-  "universe.stories.otherLanguages": "다른 언어"
+  "universe.stories.otherLanguages": "다른 언어",
+  "universe.maps": "지도",
+  "universe.maps.new": "새 지도",
+  "universe.maps.empty": "이 세계관에는 아직 지도가 없습니다.",
+  "universe.maps.hex": "육각형",
+  "universe.maps.square": "정사각형",
+  "universe.maps.columns": "가로 칸 수",
+  "universe.maps.rights": "이 이미지를 업로드하면 해당 이미지를 사용할 권리가 있음을 확인하는 것입니다.",
+  "universe.maps.place": "지도에 배치",
+  "universe.maps.extend": "칸 추가",
+  "universe.maps.overlap": "두 장소가 같은 칸에 들어갑니다. 더 촘촘한 격자를 선택하세요."
 }

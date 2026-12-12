@@ -36,5 +36,15 @@
   "universe.createdby": "أنشأه",
   "universe.fanArt.picture": "صورة فن المعجبين",
   "universe.stories": "القصص",
-  "universe.stories.otherLanguages": "بلغات أخرى"
+  "universe.stories.otherLanguages": "بلغات أخرى",
+  "universe.maps": "الخرائط",
+  "universe.maps.new": "خريطة جديدة",
+  "universe.maps.empty": "لا توجد خرائط لهذا الكون بعد.",
+  "universe.maps.hex": "سداسيات",
+  "universe.maps.square": "مربعات",
+  "universe.maps.columns": "عدد الخلايا أفقيًا",
+  "universe.maps.rights": "برفع هذه الصورة، تؤكد أن لديك الحق في استخدامها.",
+  "universe.maps.place": "تحديد الموقع على خريطة",
+  "universe.maps.extend": "إضافة خلايا",
+  "universe.maps.overlap": "تضع هذه الشبكة مكانين في خلية واحدة. اختر شبكة أدق."
 }

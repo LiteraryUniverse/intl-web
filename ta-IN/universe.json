@@ -36,5 +36,15 @@
   "universe.createdby": "உருவாக்கியவர்",
   "universe.fanArt.picture": "ரசிகர் ஓவியப் படம்",
   "universe.stories": "கதைகள்",
-  "universe.stories.otherLanguages": "மற்ற மொழிகளில்"
+  "universe.stories.otherLanguages": "மற்ற மொழிகளில்",
+  "universe.maps": "வரைபடங்கள்",
+  "universe.maps.new": "புதிய வரைபடம்",
+  "universe.maps.empty": "இந்தப் பிரபஞ்சத்தில் இன்னும் வரைபடங்கள் இல்லை.",
+  "universe.maps.hex": "அறுகோணங்கள்",
+  "universe.maps.square": "சதுரங்கள்",
+  "universe.maps.columns": "ஒரு வரிசையில் உள்ள கட்டங்கள்",
+  "universe.maps.rights": "இந்தப் படத்தைப் பதிவேற்றுவதன் மூலம் இதைப் பயன்படுத்த உங்களுக்கு உரிமை இருப்பதை உறுதிப்படுத்துகிறீர்கள்.",
+  "universe.maps.place": "வரைபடத்தில் குறிக்கவும்",
+  "universe.maps.extend": "கட்டங்களைச் சேர்க்கவும்",
+  "universe.maps.overlap": "இரண்டு இடங்கள் ஒரே கட்டத்தில் வருகின்றன. சிறிய கட்டங்களைக் கொண்ட வலையைத் தேர்ந்தெடுக்கவும்."
 }
