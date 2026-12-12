@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Pridať na zoznam želaní",
+  "wishlist.saved": "Na vašom zozname želaní",
+  "wishlist.drops": "Pokles ceny",
+  "wishlist.finish": "Po dokončení príbehu",
   "discovery.row.finishedAt": "Dokončené {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {# príbeh} few {# príbehy} many {# príbehu} other {# príbehov}}",
   "discover.search.hasComicAdaptation": "Má adaptáciu ako manga alebo komiks",

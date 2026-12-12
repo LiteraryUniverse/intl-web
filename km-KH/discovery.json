@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "បន្ថែមទៅបញ្ជីចង់បាន",
+  "wishlist.saved": "នៅក្នុងបញ្ជីចង់បានរបស់អ្នក",
+  "wishlist.drops": "ការធ្លាក់ថ្លៃ",
+  "wishlist.finish": "នៅពេលរឿងបញ្ចប់",
   "discovery.row.finishedAt": "បានបញ្ចប់ {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {# រឿង} other {# រឿង}}",
   "discover.search.hasComicAdaptation": "មានការកែច្នៃជាម៉ាំងហ្គា ឬសៀវភៅរូបភាព",

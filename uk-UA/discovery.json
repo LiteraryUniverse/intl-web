@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Додати до списку бажань",
+  "wishlist.saved": "У вашому списку бажань",
+  "wishlist.drops": "Зниження ціни",
+  "wishlist.finish": "Коли історію буде завершено",
   "discovery.row.finishedAt": "Завершено {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {# історія} few {# історії} many {# історій} other {# історії}}",
   "discover.search.hasComicAdaptation": "Має адаптацію у вигляді манґи чи коміксу",

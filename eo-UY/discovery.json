@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Aldoni al dezirlisto",
+  "wishlist.saved": "En via dezirlisto",
+  "wishlist.drops": "Prezmalaltiĝoj",
+  "wishlist.finish": "Kiam la rakonto finiĝos",
   "discovery.row.finishedAt": "Finita je {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {# rakonto} other {# rakontoj}}",
   "discover.search.hasComicAdaptation": "Havas mangaan aŭ komiksan adapton",

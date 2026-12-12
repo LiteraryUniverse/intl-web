@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "ਇੱਛਾ ਸੂਚੀ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰੋ",
+  "wishlist.saved": "ਤੁਹਾਡੀ ਇੱਛਾ ਸੂਚੀ ਵਿੱਚ ਹੈ",
+  "wishlist.drops": "ਕੀਮਤ ਘਟਣ ’ਤੇ",
+  "wishlist.finish": "ਕਹਾਣੀ ਪੂਰੀ ਹੋਣ ’ਤੇ",
   "discovery.row.finishedAt": "{date, date, medium} ਨੂੰ ਪੂਰੀ ਹੋਈ",
   "discovery.row.storiesCount": "{num, plural, one {# ਕਹਾਣੀ} other {# ਕਹਾਣੀਆਂ}}",
   "discover.search.hasComicAdaptation": "ਮੰਗਾ ਜਾਂ ਕਾਮਿਕ ਰੂਪਾਂਤਰ ਹੈ",

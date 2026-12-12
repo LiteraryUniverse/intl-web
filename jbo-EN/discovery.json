@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "ko jmina fi lo djica liste",
+  "wishlist.saved": "zvati lo do djica liste",
+  "wishlist.drops": "lo nu lo jdima cu jdika",
+  "wishlist.finish": "ca lo nu lo lisri cu mulno",
   "discovery.row.finishedAt": "mulno ca {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {# lisri} other {# lisri}}",
   "discover.search.hasComicAdaptation": "se fukpi fi lo Manga ja pixra lisri",

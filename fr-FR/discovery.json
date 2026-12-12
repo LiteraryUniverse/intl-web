@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Ajouter à la liste de souhaits",
+  "wishlist.saved": "Dans votre liste de souhaits",
+  "wishlist.drops": "Baisses de prix",
+  "wishlist.finish": "Quand l’histoire est terminée",
   "discovery.row.finishedAt": "Terminée le {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {# histoire} many {# d’histoires} other {# histoires}}",
   "discover.search.hasComicAdaptation": "A une adaptation en manga ou BD",

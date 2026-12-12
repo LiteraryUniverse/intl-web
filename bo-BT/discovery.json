@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "འདོད་ཐོར་སྣོན།",
+  "wishlist.saved": "ཁྱེད་ཀྱི་འདོད་ཐོའི་ནང་ཡོད།",
+  "wishlist.drops": "རིན་གོང་ཆག་སྐབས།",
+  "wishlist.finish": "སྒྲུང་མཇུག་རྫོགས་སྐབས།",
   "discovery.row.finishedAt": "{date, date, medium} ལ་མཇུག་བསྒྲིལ།",
   "discovery.row.storiesCount": "{num, plural, other {སྒྲུང་ #}}",
   "discover.search.hasComicAdaptation": "Manga ཡང་ན་རི་མོ་སྒྲུང་གི་བསྒྱུར་བཟོ་ཡོད།",
