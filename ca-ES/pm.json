@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "Has de triar un destinatari.",
   "pm.form.maxParticipants": "Pots tenir un màxim de {maxPeople, plural,\n    one {una persona}\n    other {# persones}\n  } en una conversa.",
   "pm.new.aria": "Conversa nova",
-  "pm.new.buttonTitle": "Inicia una conversa nova"
+  "pm.new.buttonTitle": "Inicia una conversa nova",
+  "pm.preview.you": "Tu: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "Sense llegir",
+  "pm.select": "Selecciona una conversa per llegir-la.",
+  "pm.typing": "{count, plural, one {{name} està escrivint…} other {{name} estan escrivint…}}",
+  "pm.formerParticipant": "Antic participant"
 }

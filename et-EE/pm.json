@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "Peate valima saaja.",
   "pm.form.maxParticipants": "Ühes vestluses võib olla maksimaalselt {maxPeople, plural,\n    one {üks inimene}\n    other {# inimest}\n  } .",
   "pm.new.aria": "Uus vestlus",
-  "pm.new.buttonTitle": "Alusta uut vestlust"
+  "pm.new.buttonTitle": "Alusta uut vestlust",
+  "pm.preview.you": "Sina: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "Lugemata",
+  "pm.select": "Vali vestlus, et seda lugeda.",
+  "pm.typing": "{count, plural, one {{name} kirjutab…} other {{name} kirjutavad…}}",
+  "pm.formerParticipant": "Endine osaleja"
 }

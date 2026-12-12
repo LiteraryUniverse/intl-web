@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "È necessario scegliere un destinatario.",
   "pm.form.maxParticipants": "Puoi avere al massimo {maxPeople, plural,\n    one {una persona}\n    other {# persone}\n  } in una conversazione.",
   "pm.new.aria": "Nuova chat",
-  "pm.new.buttonTitle": "Avvia una nuova chat"
+  "pm.new.buttonTitle": "Avvia una nuova chat",
+  "pm.preview.you": "Tu: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "Non letto",
+  "pm.select": "Seleziona una conversazione per leggerla.",
+  "pm.typing": "{count, plural, one {{name} sta scrivendo…} other {{name} stanno scrivendo…}}",
+  "pm.formerParticipant": "Ex partecipante"
 }

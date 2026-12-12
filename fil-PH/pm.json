@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "Kailangan mong pumili ng tatanggap.",
   "pm.form.maxParticipants": "Maaari kang magkaroon ng maximum ng {maxPeople, plural,\n    one {isang tao}\n    other {# mga tao}\n  } sa isang pag-uusap.",
   "pm.new.aria": "Bagong usapan",
-  "pm.new.buttonTitle": "Simulan ang bagong usapan"
+  "pm.new.buttonTitle": "Simulan ang bagong usapan",
+  "pm.preview.you": "Ikaw: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "Hindi pa nababasa",
+  "pm.select": "Pumili ng usapan para basahin ito.",
+  "pm.typing": "{count, plural, one {Nagta-type si {name}…} other {Nagta-type sina {name}…}}",
+  "pm.formerParticipant": "Dating kalahok"
 }

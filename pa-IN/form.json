@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} ਇੱਕ ਵੈਧ URL ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ",
   "simpleschema.regEx.9": "{label} ਇੱਕ ਵੈਧ ਅੱਲਫਾਨਿਊਮੇਰਿਕ ਆਈਡੀ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ",
   "form.tags.remove": "{tag} ਹਟਾਓ",
-  "form.tags.limit": "ਤੁਹਾਡੇ ਕੋਲ {max} ਟੈਗ ਹਨ, ਜੋ ਵੱਧ ਤੋਂ ਵੱਧ ਹੈ। ਹੋਰ ਜੋੜਨ ਲਈ ਇੱਕ ਹਟਾਓ।",
-  "form.tags.count": "{max} ਵਿੱਚੋਂ {count} ਟੈਗ"
+  "form.tags.limit": "ਸੀਮਾ {max} ਹੈ। ਹੋਰ ਜੋੜਨ ਲਈ ਇੱਕ ਹਟਾਓ।",
+  "form.tags.count": "{max} ਵਿੱਚੋਂ {count}"
 }

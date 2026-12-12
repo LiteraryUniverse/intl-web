@@ -62,6 +62,7 @@
   "events.notFound": ".i lo vi nunsalci na zasti",
   "events.translation.remove": "ko vimcu lo fanva",
   "events.translation.removeConfirm": ".i xu do vimcu lo vi fanva",
+  "events.translation.removeExplain": ".i lo cmene .e lo velski be le nu fasnu bau la'o zoi {language} zoi ba se vimcu .i lo krasi .e lo drata fanva cu stali",
   "events.special.label": "lo traji nunsalci",
   "events.special.notice": "lo traji nunsalci: ro da poi se notci lo nu zvati cu cpacu ri ka sinxa bu'u lo ri prenu papri",
   "events.checkIn.summary": "{checkedIn, number} lo {total, number} cu se notci lo nu zvati",

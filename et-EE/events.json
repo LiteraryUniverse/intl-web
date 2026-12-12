@@ -62,6 +62,7 @@
   "events.notFound": "Seda sündmust pole olemas.",
   "events.translation.remove": "Eemalda tõlge",
   "events.translation.removeConfirm": "Kas eemaldada see tõlge?",
+  "events.translation.removeExplain": "Selle sündmuse {language} nimi ja kirjeldus kustutatakse. Originaal ja teised tõlked jäävad alles.",
   "events.special.label": "Eriüritus",
   "events.special.notice": "Eriüritus: kõik registreeritud osalejad saavad selle märgina oma profiilile.",
   "events.checkIn.summary": "Registreeritud: {checkedIn, number} / {total, number}",

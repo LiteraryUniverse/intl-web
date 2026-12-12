@@ -1,6 +1,7 @@
 {
   "readingList.addItem.noOwnComics": "Jy het nog geen manga of strokiesprente nie",
   "readingList.title": "Leeslys",
+  "readingList.cover.workCount": "{count, plural, one {# werk} other {# werke}}",
   "readingList.type.comics": "Manga & strokiesprente",
   "readingList.type.label": "Lys tipe",
   "readingList.type.stories": "Stories",

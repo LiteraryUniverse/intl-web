@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "Sie müssen einen Empfänger auswählen.",
   "pm.form.maxParticipants": "Sie können maximal {maxPeople, plural,\n    one {eine Person}\n    other {# Personen}\n  } an einer Unterhaltung teilnehmen.",
   "pm.new.aria": "Neues Gespräch",
-  "pm.new.buttonTitle": "Neues Gespräch beginnen"
+  "pm.new.buttonTitle": "Neues Gespräch beginnen",
+  "pm.preview.you": "Sie: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "Ungelesen",
+  "pm.select": "Wählen Sie eine Unterhaltung aus, um sie zu lesen.",
+  "pm.typing": "{count, plural, one {{name} schreibt…} other {{name} schreiben…}}",
+  "pm.formerParticipant": "Ehemaliges Mitglied"
 }

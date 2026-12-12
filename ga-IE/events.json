@@ -62,6 +62,7 @@
   "events.notFound": "Níl an t-imeacht seo ann.",
   "events.translation.remove": "Bain an t-aistriúchán",
   "events.translation.removeConfirm": "An t-aistriúchán seo a bhaint?",
+  "events.translation.removeExplain": "Scriosfar ainm agus cur síos na hócáide seo i {language}. Fanfaidh an bunleagan agus na haistriúcháin eile.",
   "events.special.label": "Imeacht speisialta",
   "events.special.notice": "Imeacht speisialta: faigheann gach duine atá cláraithe isteach é mar shuaitheantas ar a phróifíl.",
   "events.checkIn.summary": "{checkedIn, number} as {total, number} cláraithe isteach",

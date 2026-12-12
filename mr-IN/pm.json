@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "तुम्हाला एक प्राप्तकर्ता निवडायला आवश्यक आहे.",
   "pm.form.maxParticipants": "तुम्ही एक चर्चेत {maxPeople, plural,\n    one {अधिकतम एक व्यक्ती}\n    other {# लोक}\n  } असू शकता.",
   "pm.new.aria": "नवीन वादांवाद",
-  "pm.new.buttonTitle": "नवीन वादांवाद सुरू करा"
+  "pm.new.buttonTitle": "नवीन वादांवाद सुरू करा",
+  "pm.preview.you": "तुम्ही: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "न वाचलेले",
+  "pm.select": "वाचण्यासाठी एखादे संभाषण निवडा.",
+  "pm.typing": "{count, plural, one {{name} टाइप करत आहेत…} other {{name} टाइप करत आहेत…}}",
+  "pm.formerParticipant": "माजी सहभागी"
 }

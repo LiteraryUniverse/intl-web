@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "Sampeyan kudu milih panampa.",
   "pm.form.maxParticipants": "Sampeyan bisa duwe paling akeh {maxPeople, plural,\n    other {# wong}\n  } ing obrolan.",
   "pm.new.aria": "Obrolan anyar",
-  "pm.new.buttonTitle": "Wiwiti obrolan anyar"
+  "pm.new.buttonTitle": "Wiwiti obrolan anyar",
+  "pm.preview.you": "Panjenengan: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "Durung diwaca",
+  "pm.select": "Pilih obrolan kanggo diwaca.",
+  "pm.typing": "{count, plural, one {{name} lagi ngetik…} other {{name} lagi ngetik…}}",
+  "pm.formerParticipant": "Tilas peserta"
 }

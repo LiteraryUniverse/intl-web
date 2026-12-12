@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} ནོར་མེད་པའི་ URL ཡིན་དགོས།",
   "simpleschema.regEx.9": "{label} ནོར་མེད་པའི་ཡི་གེ་དང་ཨང་གྲངས་ཀྱི་ ID ཡིན་དགོས།",
   "form.tags.remove": "{tag} སུབ།",
-  "form.tags.limit": "ཁྱེད་ལ་རྟགས་ {max} ཡོད། དེ་ནི་མང་ཤོས་ཡིན། གསར་པ་ཞིག་སྣོན་པར་གཅིག་སུབ་རོགས།",
-  "form.tags.count": "རྟགས་ {max} ལས་ {count}"
+  "form.tags.limit": "ཚད་གཞི་ནི་ {max} ཡིན། གསར་པ་ཞིག་སྣོན་པར་གཅིག་སུབ་རོགས།",
+  "form.tags.count": "{max} ལས་ {count}"
 }

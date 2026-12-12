@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "པར་གཞི་གཉིས་ཀྱི་དུས་ཚོད་གཅིག་པ་རེད། གང་ཁ་འབྱེད་དགོས་པ་འདེམས་རོགས།",
+  "writer.recovery.local": "ས་གནས་ཀྱི་ཟིན་བྲིས་ཁ་ཕྱེ།",
+  "writer.recovery.server": "ཞབས་ཞུ་འཕྲུལ་ཆས་ཀྱི་པར་གཞི་ཁ་ཕྱེ།",
   "writer.menu.optionsAria": "རྩོམ་པ་གཟུགས་སྒྲིག་གོང་འགྲེལ།",
   "writer.menu.saveOptionsAria": "སྲུང་སྐྱེས་གཟུགས།",
   "writer.undo": "བསྐྱར་བཅོས།",

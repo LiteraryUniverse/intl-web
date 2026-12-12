@@ -62,6 +62,7 @@
   "events.notFound": "Cet événement n'existe pas.",
   "events.translation.remove": "Supprimer la traduction",
   "events.translation.removeConfirm": "Supprimer cette traduction ?",
+  "events.translation.removeExplain": "Le nom et la description de cet événement en {language} seront supprimés. L'original et les autres traductions sont conservés.",
   "events.special.label": "Événement spécial",
   "events.special.notice": "Événement spécial : toute personne enregistrée reçoit un badge sur son profil.",
   "events.checkIn.summary": "{checkedIn, number} sur {total, number} enregistrés",

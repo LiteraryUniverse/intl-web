@@ -62,6 +62,7 @@
   "events.notFound": "Diese Veranstaltung gibt es nicht.",
   "events.translation.remove": "Übersetzung entfernen",
   "events.translation.removeConfirm": "Diese Übersetzung entfernen?",
+  "events.translation.removeExplain": "Name und Beschreibung dieser Veranstaltung auf {language} werden gelöscht. Das Original und die anderen Übersetzungen bleiben erhalten.",
   "events.special.label": "Besondere Veranstaltung",
   "events.special.notice": "Besondere Veranstaltung: Alle, die eingecheckt sind, erhalten sie als Abzeichen in ihrem Profil.",
   "events.checkIn.summary": "{checkedIn, number} von {total, number} eingecheckt",

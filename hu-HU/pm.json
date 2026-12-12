@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "Ki kell választanod egy címzettet.",
   "pm.form.maxParticipants": "Egy beszélgetésben legfeljebb {maxPeople, plural,\n    one {egy személy lehet}\n    other {# ember}\n  } .",
   "pm.new.aria": "Új beszélgetés",
-  "pm.new.buttonTitle": "Új beszélgetés indítása"
+  "pm.new.buttonTitle": "Új beszélgetés indítása",
+  "pm.preview.you": "Te: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "Olvasatlan",
+  "pm.select": "Válassz egy beszélgetést, hogy elolvasd.",
+  "pm.typing": "{count, plural, one {{name} éppen ír…} other {{name} éppen írnak…}}",
+  "pm.formerParticipant": "Korábbi résztvevő"
 }

@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "दोन्ही आवृत्त्यांची वेळ एकच आहे. कोणती उघडायची ते निवडा.",
+  "writer.recovery.local": "स्थानिक मसुदा उघडा",
+  "writer.recovery.server": "सर्व्हरवरील आवृत्ती उघडा",
   "writer.menu.optionsAria": "संपादक पर्याय मेनू",
   "writer.menu.saveOptionsAria": "सुरक्षित करा पर्याय",
   "writer.undo": "पूर्ववत करा",

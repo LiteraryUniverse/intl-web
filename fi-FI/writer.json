@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Molemmilla versioilla on sama aikaleima. Valitse, kumman haluat avata.",
+  "writer.recovery.local": "Avaa paikallinen luonnos",
+  "writer.recovery.server": "Avaa palvelimella oleva versio",
   "writer.menu.optionsAria": "Muokkausvalikko",
   "writer.menu.saveOptionsAria": "Tallenna asetukset",
   "writer.undo": "Kumoa",

@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} ត្រូវតែជាអាសយដ្ឋាន URL ត្រឹមត្រូវ",
   "simpleschema.regEx.9": "{label} ត្រូវតែជាលេខសម្គាល់អក្សរត្រឹមត្រូវ",
   "form.tags.remove": "ដក {tag} ចេញ",
-  "form.tags.limit": "អ្នកមានស្លាក {max} ដែលជាចំនួនអតិបរមា។ ដកមួយចេញដើម្បីបន្ថែមថ្មី។",
-  "form.tags.count": "{count} ក្នុងចំណោម {max} ស្លាក"
+  "form.tags.limit": "ដែនកំណត់គឺ {max}។ ដកមួយចេញដើម្បីបន្ថែមថ្មី។",
+  "form.tags.count": "{count} ក្នុងចំណោម {max}"
 }

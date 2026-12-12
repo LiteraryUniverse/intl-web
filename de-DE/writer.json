@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Beide Versionen haben denselben Zeitstempel. Wähle aus, welche du öffnen möchtest.",
+  "writer.recovery.local": "Lokalen Entwurf öffnen",
+  "writer.recovery.server": "Serverversion öffnen",
   "writer.menu.optionsAria": "Menü Editor-Optionen",
   "writer.menu.saveOptionsAria": "Optionen speichern",
   "writer.undo": "Rückgängig machen",

@@ -62,6 +62,7 @@
   "events.notFound": "ਇਹ ਸਮਾਗਮ ਮੌਜੂਦ ਨਹੀਂ ਹੈ।",
   "events.translation.remove": "ਅਨੁਵਾਦ ਹਟਾਓ",
   "events.translation.removeConfirm": "ਕੀ ਇਹ ਅਨੁਵਾਦ ਹਟਾਉਣਾ ਹੈ?",
+  "events.translation.removeExplain": "ਇਸ ਇਵੈਂਟ ਦਾ {language} ਨਾਮ ਅਤੇ ਵੇਰਵਾ ਮਿਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ। ਮੂਲ ਅਤੇ ਹੋਰ ਅਨੁਵਾਦ ਬਣੇ ਰਹਿਣਗੇ।",
   "events.special.label": "ਖ਼ਾਸ ਸਮਾਗਮ",
   "events.special.notice": "ਖ਼ਾਸ ਸਮਾਗਮ: ਚੈੱਕ-ਇਨ ਕੀਤੇ ਸਾਰੇ ਲੋਕਾਂ ਨੂੰ ਇਹ ਉਨ੍ਹਾਂ ਦੀ ਪ੍ਰੋਫਾਈਲ ਉੱਤੇ ਬੈਜ ਵਜੋਂ ਮਿਲਦਾ ਹੈ।",
   "events.checkIn.summary": "{total, number} ਵਿੱਚੋਂ {checkedIn, number} ਨੇ ਚੈੱਕ-ਇਨ ਕੀਤਾ",

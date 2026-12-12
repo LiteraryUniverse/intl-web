@@ -1,6 +1,7 @@
 {
   "readingList.addItem.noOwnComics": "ਤੁਹਾਡੇ ਕੋਲ ਹਾਲੇ ਕੋਈ ਮੰਗਾ ਜਾਂ ਕਾਮਿਕਸ ਨਹੀਂ",
   "readingList.title": "ਪੜ੍ਹਨ ਲਿਸਟ",
+  "readingList.cover.workCount": "{count, plural, =0 {0 ਰਚਨਾਵਾਂ} one {# ਰਚਨਾ} other {# ਰਚਨਾਵਾਂ}}",
   "readingList.type.comics": "ਮੰਗਾ ਅਤੇ ਕਾਮਿਕਸ",
   "readingList.type.label": "ਸੂਚੀ ਦੀ ਕਿਸਮ",
   "readingList.type.stories": "ਕਹਾਣੀਆਂ",

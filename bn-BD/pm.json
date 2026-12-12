@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "আপনাকে প্রাপক নির্বাচন করতে হবে।",
   "pm.form.maxParticipants": "আপনি একটি কথোপকথনে সর্বাধিক {maxPeople, plural,\n    one {একজন ব্যক্তি রাখতে পারেন}\n    other {# ব্যক্তি}\n  } ।",
   "pm.new.aria": "নতুন কথোপকথন",
-  "pm.new.buttonTitle": "নতুন কথোপকথন শুরু করুন"
+  "pm.new.buttonTitle": "নতুন কথোপকথন শুরু করুন",
+  "pm.preview.you": "আপনি: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "অপঠিত",
+  "pm.select": "পড়তে একটি কথোপকথন বেছে নিন।",
+  "pm.typing": "{count, plural, one {{name} লিখছেন…} other {{name} লিখছেন…}}",
+  "pm.formerParticipant": "প্রাক্তন অংশগ্রহণকারী"
 }

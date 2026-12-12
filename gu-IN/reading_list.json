@@ -1,6 +1,7 @@
 {
   "readingList.addItem.noOwnComics": "તમારી પાસે હજી કોઈ મંગા કે કોમિક્સ નથી",
   "readingList.title": "યાદદાન સૂચી",
+  "readingList.cover.workCount": "{count, plural, =0 {0 કૃતિઓ} one {# કૃતિ} other {# કૃતિઓ}}",
   "readingList.type.comics": "મંગા અને કોમિક્સ",
   "readingList.type.label": "યાદદાન પ્રકાર",
   "readingList.type.stories": "વાર્તાઓ",

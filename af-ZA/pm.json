@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "Jy moet 'n ontvanger kies.",
   "pm.form.maxParticipants": "Jy kan 'n maksimum van {maxPeople, plural,\n    one {een persoon}\n    other {# mense}\n  } hê in 'n gesprek.",
   "pm.new.aria": "Nuwe gesprek",
-  "pm.new.buttonTitle": "Begin 'n nuwe gesprek"
+  "pm.new.buttonTitle": "Begin 'n nuwe gesprek",
+  "pm.preview.you": "Jy: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "Ongelees",
+  "pm.select": "Kies 'n gesprek om dit te lees.",
+  "pm.typing": "{count, plural, one {{name} tik…} other {{name} tik…}}",
+  "pm.formerParticipant": "Voormalige deelnemer"
 }

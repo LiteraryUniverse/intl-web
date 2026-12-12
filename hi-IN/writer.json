@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "दोनों संस्करणों का समय एक ही है। चुनें कि कौन सा खोलना है।",
+  "writer.recovery.local": "स्थानीय ड्राफ़्ट खोलें",
+  "writer.recovery.server": "सर्वर वाला संस्करण खोलें",
   "writer.menu.optionsAria": "एडिटर विकल्प मेनू",
   "writer.menu.saveOptionsAria": "विकल्प सहेजें",
   "writer.undo": "पूर्ववत करें",

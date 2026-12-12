@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} একটি বৈধ URL হতে হবে",
   "simpleschema.regEx.9": "{label} একটি বৈধ আলফানিউমেরিক আইডি হতে হবে",
   "form.tags.remove": "{tag} আঁতৰাওক",
-  "form.tags.limit": "আপোনাৰ {max}টা টেগ আছে, এয়াই সৰ্বাধিক। আন এটা যোগ কৰিবলৈ এটা আঁতৰাওক।",
-  "form.tags.count": "{max}ৰ ভিতৰত {count}টা টেগ"
+  "form.tags.limit": "সৰ্বাধিক সীমা {max}। আন এটা যোগ কৰিবলৈ এটা আঁতৰাওক।",
+  "form.tags.count": "{max}ৰ ভিতৰত {count}"
 }

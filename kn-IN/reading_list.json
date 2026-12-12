@@ -1,6 +1,7 @@
 {
   "readingList.addItem.noOwnComics": "ನಿಮ್ಮ ಬಳಿ ಇನ್ನೂ ಮಂಗಾ ಅಥವಾ ಕಾಮಿಕ್ಸ್ ಇಲ್ಲ",
   "readingList.title": "ಓದುಗರ ಪಟ್ಟಿ",
+  "readingList.cover.workCount": "{count, plural, =0 {0 ಕೃತಿಗಳು} one {# ಕೃತಿ} other {# ಕೃತಿಗಳು}}",
   "readingList.type.comics": "ಮಂಗಾ ಮತ್ತು ಕಾಮಿಕ್ಸ್",
   "readingList.type.label": "ಪಟ್ಟಿ ಪ್ರಕಾರ",
   "readingList.type.stories": "ಕಥೆಗಳು",

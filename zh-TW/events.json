@@ -62,6 +62,7 @@
   "events.notFound": "這個活動不存在。",
   "events.translation.remove": "移除翻譯",
   "events.translation.removeConfirm": "要移除這個翻譯嗎？",
+  "events.translation.removeExplain": "此活動的{language}名稱與說明將被刪除。原文和其他翻譯會保留。",
   "events.special.label": "特別活動",
   "events.special.notice": "特別活動：所有完成報到的人，個人檔案上都會獲得此活動的徽章。",
   "events.checkIn.summary": "{total, number} 人中已有 {checkedIn, number} 人報到",

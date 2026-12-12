@@ -62,6 +62,7 @@
   "events.notFound": "Tokio renginio nėra.",
   "events.translation.remove": "Pašalinti vertimą",
   "events.translation.removeConfirm": "Pašalinti šį vertimą?",
+  "events.translation.removeExplain": "Šio renginio pavadinimas ir aprašymas kalba {language} bus ištrinti. Originalas ir kiti vertimai liks.",
   "events.special.label": "Ypatingas renginys",
   "events.special.notice": "Ypatingas renginys: visi užsiregistravę atvykę gauna jį kaip ženklelį savo profilyje.",
   "events.checkIn.summary": "Atvykimą patvirtino {checkedIn, number} iš {total, number}",

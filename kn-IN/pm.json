@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "ನೀವು ಒಂದು ಪ್ರಾಪ್ತಿಯನ್ನು ಆಯ್ಕೆ ಮಾಡಬೇಕು.",
   "pm.form.maxParticipants": "ನೀವು ಸಂಭಾಷಣೆಯಲ್ಲಿ ಗಣನೀಯವಾಗಿ ಅತ್ಯಂತ ಹೆಚ್ಚುವರಿ ಮಧ್ಯವರ್ತಿಗಳನ್ನು ಹೊಂದಬಹುದು: {maxPeople, plural,\n    one {ಒಬ್ಬ ವ್ಯಕ್ತಿ}\n    other {# ಜನರು}\n  }.",
   "pm.new.aria": "ಹೊಸ ಸಂಭಾಷಣೆ",
-  "pm.new.buttonTitle": "ಹೊಸ ಸಂಭಾಷಣೆ ಪ್ರಾರಂಭಿಸಿ"
+  "pm.new.buttonTitle": "ಹೊಸ ಸಂಭಾಷಣೆ ಪ್ರಾರಂಭಿಸಿ",
+  "pm.preview.you": "ನೀವು: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "ಓದದ",
+  "pm.select": "ಓದಲು ಒಂದು ಸಂಭಾಷಣೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ.",
+  "pm.typing": "{count, plural, one {{name} ಟೈಪ್ ಮಾಡುತ್ತಿದ್ದಾರೆ…} other {{name} ಟೈಪ್ ಮಾಡುತ್ತಿದ್ದಾರೆ…}}",
+  "pm.formerParticipant": "ಮಾಜಿ ಭಾಗವಹಿಸುವವರು"
 }

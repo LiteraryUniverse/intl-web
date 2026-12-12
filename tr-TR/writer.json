@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "İki sürümün zaman damgası aynı. Hangisini açacağınızı seçin.",
+  "writer.recovery.local": "Yerel taslağı aç",
+  "writer.recovery.server": "Sunucudaki sürümü aç",
   "writer.menu.optionsAria": "Düzenleyici seçenekleri menüsü",
   "writer.menu.saveOptionsAria": "Kaydetme seçenekleri",
   "writer.undo": "Geri al",

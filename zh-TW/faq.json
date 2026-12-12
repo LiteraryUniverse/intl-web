@@ -131,8 +131,8 @@
   "faq.question.encyclopedia.troubleshooting": "如果我找不到或無法編輯條目，該怎麼辦？",
   "faq.answer.encyclopedia.troubleshooting": "嘗試刷新頁面。如果問題仍然存在，請檢查您的權限或聯絡支援。",
   "faq.section.organization": "組織",
-  "faq.section.comicArtApps": "從繪圖 App 發布漫畫",
-  "faq.question.comicApps.workflow": "如何把漫畫頁面放到 Literary Universe？",
+  "faq.section.comics": "漫畫",
+  "faq.question.comicApps.workflow": "如何從繪圖 App 發布漫畫？",
   "faq.answer.comicApps.workflow": "從繪圖 App 將頁面匯出為有編號的 PNG 或 JPEG 檔，然後把整個資料夾（或所選檔案）拖到漫畫章節編輯器的頁面放置區。檔案會依檔名排序並理解數字——page2 會排在 page10 之前——因此有編號的匯出會以正確頁序上傳。上傳時頁面會自動轉成 WebP，以節省空間與頻寬。",
   "faq.question.comicApps.clipStudio": "如何從 Clip Studio Paint 匯出？",
   "faq.answer.comicApps.clipStudio": "<strong>條漫（Webtoon）：</strong>前往 檔案 → 匯出 webtoon，選擇 PNG 並啟用「垂直分割」——高度約 2,000 px 的切片效果最好。Clip Studio 會為匯出檔案編號。<br /><br /><strong>漫畫與分頁漫畫（EX）：</strong>前往 檔案 → 匯出多頁 → 批次匯出，以網頁解析度匯出為 PNG 或 JPEG（不要用 PSD、TIFF 或 PDF）——頁面高度約 1,600–2,200 px。",
@@ -150,6 +150,8 @@
   "faq.answer.comicApps.unsupportedFiles": ".clip、.psd、.tif、.pdf、.mdp 或 .procreate 等專案檔無法由瀏覽器顯示，因此上傳器會略過它們。請在繪圖 App 將頁面匯出為 PNG 或 JPEG 再上傳。",
   "faq.question.comicApps.pageSize": "為什麼頁面因過大被拒絕？",
   "faq.answer.comicApps.pageSize": "每頁最多 15 MB。若被拒絕，請以較低解析度匯出，或將極高的條漫長條切成高度約 2,000 px 的切片——多數 App 可自動完成（Clip Studio Paint 在 webtoon 匯出使用「垂直分割」）。",
+  "faq.question.workshop.aiMonetization": "我可以透過 AI 生成的作品賺取收入嗎？",
+  "faq.answer.workshop.aiMonetization": "您可以透過粉絲俱樂部提供搶先閱讀和會員專屬貼文。AI 生成的作品不得販售、設定付費門檻或納入圖書館訂閱方案。",
   "faq.question.workshop.explicitMonetization": "我可以販售分級為露骨（21+）的故事、漫畫或有聲書嗎？",
   "faq.answer.workshop.explicitMonetization": "<p><strong>不可以。</strong>分級為露骨（21+）的作品可以依分級制度發布與閱讀，但不得販售、設為付費內容、作為粉絲俱樂部福利、納入付費書庫訂閱，或賺取書庫閱讀時間回饋。Literary Universe 也不顯示廣告，因此沒有廣告收入這個替代方案。</p><p><strong>原因：</strong>這是付款處理商的規定，而非編輯方針。我們的付款處理商 Stripe 將「為滿足性慾而設計的色情及其他成人內容（包括文學、圖像及其他媒體）」列入其<a href=\"https://stripe.com/legal/restricted-businesses\" target=\"_blank\" rel=\"noopener\">禁止的業務</a>，而卡片組織（Visa、Mastercard）對所有接受刷卡付款的平台執行同一條界線。販售露骨作品會讓平台上每一位作者的付款管道陷入風險。</p><p><strong>其他平台發生過的事：</strong></p><ul><li>2020 年——Visa、Mastercard 與 Discover <a href=\"https://edition.cnn.com/2020/12/14/business/mastercard-visa-discover-pornhub\" target=\"_blank\" rel=\"noopener\">切斷了 Pornhub 的刷卡付款</a>。</li><li>2021 年——OnlyFans「為配合我們的銀行合作夥伴與撥款服務商的要求」，<a href=\"https://www.euronews.com/2021/08/20/onlyfans-website-to-ban-sexually-explicit-content\" target=\"_blank\" rel=\"noopener\">宣布禁止性露骨內容</a>（之後在取得新的保證後暫緩實施）。</li><li>2024 年——Gumroad 援引其付款合作夥伴 Stripe 與 PayPal 的政策，<a href=\"https://techcrunch.com/2024/03/15/gumroad-no-longer-allows-most-nsfw-art-leaving-its-adult-creators-panicked/\" target=\"_blank\" rel=\"noopener\">禁止了幾乎所有 NSFW 藝術與文字作品</a>。</li><li>2024 年——在日本，DLsite 在卡片品牌提出要求後<a href=\"https://automaton-media.com/en/news/dlsite-disables-visa-mastercard-payment-after-attempt-to-outsmart-credit-card-companies/\" target=\"_blank\" rel=\"noopener\">失去了 Visa 與 Mastercard</a>，pixivFANBOX 的 R-18 創作者無法再使用 PayPal，pixiv 則<a href=\"https://www.animenewsnetwork.com/news/2024-04-28/pixiv-japanese-art-platform-blocks-adult-content-in-u.s-u.k/.210285\" target=\"_blank\" rel=\"noopener\">對美國／英國使用者封鎖成人內容</a>。</li><li>2024 年——赤松健的絕版漫畫典藏 Manga Library Z（マンガ図書館Z）因露骨作品遭付款處理商終止合約，<a href=\"https://www.animenewsnetwork.com/news/2024-11-05/manga-library-z-digital-manga-service-shuts-down-on-november-26/.217539\" target=\"_blank\" rel=\"noopener\">於 11 月 26 日關閉</a>（<a href=\"https://automaton-media.com/en/nongaming-news/japan-is-losing-an-archive-of-out-of-print-manga-because-of-international-credit-card-companies/\" target=\"_blank\" rel=\"noopener\">背景</a>）——即使它已經移除了卡片品牌反對的作品。</li><li>2025 年——在一場針對 Visa、Mastercard、PayPal 與 Stripe 的施壓行動之後，Steam 與 itch.io <a href=\"https://aftermath.site/steam-itch-porn-censorship-collective-shout-visa-mastercard-paypal/\" target=\"_blank\" rel=\"noopener\">下架了數百款成人遊戲</a>。</li></ul><p><strong>這對您的意義：</strong>請誠實分級。如果作品已在販售或已納入付費方案，您必須先移除其定價與付費方案納入設定，才能將分級提高為露骨；如果作品為露骨分級，營利設定會保持關閉，讀者可免費閱讀。成熟（18+）作品不受影響。</p>"
 }

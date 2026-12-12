@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "你需要選擇收件者。",
   "pm.form.maxParticipants": "您在一個對話中最多只能有 {maxPeople, plural,\n    one {一個人}\n    other {# 人}\n  }。",
   "pm.new.aria": "新對話",
-  "pm.new.buttonTitle": "開始新對話"
+  "pm.new.buttonTitle": "開始新對話",
+  "pm.preview.you": "你：{message}",
+  "pm.preview.sender": "{name}：{message}",
+  "pm.unread": "未讀",
+  "pm.select": "選擇一個對話來閱讀。",
+  "pm.typing": "{count, plural, one {{name} 正在輸入…} other {{name} 正在輸入…}}",
+  "pm.formerParticipant": "已離開的成員"
 }

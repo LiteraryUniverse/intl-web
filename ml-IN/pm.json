@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "നിങ്ങൾക്ക് ഒരു സ്വീകരിച്ചവരെ തിരഞ്ഞെടുക്കേണ്ടതുണ്ട്.",
   "pm.form.maxParticipants": "നിങ്ങൾക്ക് ഒരു സംഭാഷണത്തിൽ പരമാവധി {maxPeople, plural,\n    one {ഒരു ആളുണ്ടാക്കാൻ കഴിയും}\n    other {# ആളുകൾ}\n  }",
   "pm.new.aria": "പുതിയ സംഭാഷണം",
-  "pm.new.buttonTitle": "പുതിയ സംഭാഷണം ആരംഭിക്കുക"
+  "pm.new.buttonTitle": "പുതിയ സംഭാഷണം ആരംഭിക്കുക",
+  "pm.preview.you": "നിങ്ങൾ: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "വായിക്കാത്തത്",
+  "pm.select": "വായിക്കാൻ ഒരു സംഭാഷണം തിരഞ്ഞെടുക്കുക.",
+  "pm.typing": "{count, plural, one {{name} ടൈപ്പ് ചെയ്യുന്നു…} other {{name} ടൈപ്പ് ചെയ്യുന്നു…}}",
+  "pm.formerParticipant": "മുൻ പങ്കാളി"
 }

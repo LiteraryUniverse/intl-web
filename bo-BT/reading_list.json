@@ -1,6 +1,7 @@
 {
   "readingList.addItem.noOwnComics": "ཁྱེད་ལ་ Manga ཡང་ན་རི་མོ་སྒྲུང་མེད།",
   "readingList.title": "ཀློག་ཐོ།",
+  "readingList.cover.workCount": "{count, plural, other {རྩོམ་ཡིག་ #}}",
   "readingList.type.comics": "Manga དང་རི་མོ་སྒྲུང་།",
   "readingList.type.label": "ཐོའི་རིགས།",
   "readingList.type.stories": "སྒྲུང་།",

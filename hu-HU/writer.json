@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "A két változat időbélyege megegyezik. Válaszd ki, melyiket szeretnéd megnyitni.",
+  "writer.recovery.local": "Helyi piszkozat megnyitása",
+  "writer.recovery.server": "Kiszolgálón lévő változat megnyitása",
   "writer.menu.optionsAria": "Szerkesztő beállítások menü",
   "writer.menu.saveOptionsAria": "Mentés beállítások",
   "writer.undo": "Visszavonás",

@@ -62,6 +62,7 @@
   "events.notFound": "ଏହି ଇଭେଣ୍ଟ ବିଦ୍ୟମାନ ନାହିଁ।",
   "events.translation.remove": "ଅନୁବାଦ ହଟାନ୍ତୁ",
   "events.translation.removeConfirm": "ଏହି ଅନୁବାଦ ହଟାଇବେ କି?",
+  "events.translation.removeExplain": "ଏହି ଇଭେଣ୍ଟର {language} ନାମ ଓ ବିବରଣୀ ବିଲୋପ ହେବ। ମୂଳ ଓ ଅନ୍ୟ ଅନୁବାଦଗୁଡ଼ିକ ରହିବ।",
   "events.special.label": "ବିଶେଷ ଇଭେଣ୍ଟ",
   "events.special.notice": "ବିଶେଷ ଇଭେଣ୍ଟ: ଚେକ୍-ଇନ୍ କରିଥିବା ସମସ୍ତେ ଏହାକୁ ସେମାନଙ୍କ ପ୍ରୋଫାଇଲରେ ଏକ ବ୍ୟାଜ୍ ଭାବେ ପାଆନ୍ତି।",
   "events.checkIn.summary": "{total, number} ମଧ୍ୟରୁ {checkedIn, number} ଚେକ୍-ଇନ୍ କରିଛନ୍ତି",

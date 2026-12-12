@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Obe verzie majú rovnaký čas uloženia. Vyberte, ktorú chcete otvoriť.",
+  "writer.recovery.local": "Otvoriť miestny koncept",
+  "writer.recovery.server": "Otvoriť verziu zo servera",
   "writer.menu.optionsAria": "Menu možností editora",
   "writer.menu.saveOptionsAria": "Možnosti ukladania",
   "writer.undo": "Odvolať",

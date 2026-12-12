@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Le due versioni hanno la stessa data e ora. Scegli quale aprire.",
+  "writer.recovery.local": "Apri bozza locale",
+  "writer.recovery.server": "Apri versione sul server",
   "writer.menu.optionsAria": "Menu delle opzioni dell'editor",
   "writer.menu.saveOptionsAria": "Opzioni di salvataggio",
   "writer.undo": "Annulla",

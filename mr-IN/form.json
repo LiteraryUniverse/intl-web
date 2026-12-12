@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} एक वैध URL असणे आवश्यक आहे",
   "simpleschema.regEx.9": "{label} एक वैध अक्षरांमधील ID असणे आवश्यक आहे",
   "form.tags.remove": "{tag} काढा",
-  "form.tags.limit": "तुमच्याकडे {max} टॅग आहेत, ही कमाल मर्यादा आहे. दुसरा जोडण्यासाठी एक काढा.",
-  "form.tags.count": "{max} पैकी {count} टॅग"
+  "form.tags.limit": "कमाल मर्यादा {max} आहे. दुसरा जोडण्यासाठी एक काढा.",
+  "form.tags.count": "{max} पैकी {count}"
 }

@@ -1,6 +1,7 @@
 {
   "readingList.addItem.noOwnComics": "Nu ai încă manga sau benzi desenate",
   "readingList.title": "Lista de lectură",
+  "readingList.cover.workCount": "{count, plural, one {# lucrare} few {# lucrări} other {# de lucrări}}",
   "readingList.type.comics": "Manga și benzi desenate",
   "readingList.type.label": "Tipul listei",
   "readingList.type.stories": "Povești",

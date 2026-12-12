@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Obie wersje mają ten sam znacznik czasu. Wybierz, którą otworzyć.",
+  "writer.recovery.local": "Otwórz lokalny szkic",
+  "writer.recovery.server": "Otwórz wersję z serwera",
   "writer.menu.optionsAria": "Menu opcji edytora",
   "writer.menu.saveOptionsAria": "Zapisz opcje",
   "writer.undo": "Cofnij",

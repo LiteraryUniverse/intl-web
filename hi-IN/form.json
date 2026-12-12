@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} एक मान्य URL होना चाहिए",
   "simpleschema.regEx.9": "{label} एक मान्य अल्फान्यूमेरिक आईडी होना चाहिए",
   "form.tags.remove": "{tag} हटाएँ",
-  "form.tags.limit": "आपके पास {max} टैग हैं, जो अधिकतम है। दूसरा जोड़ने के लिए एक हटाएँ।",
-  "form.tags.count": "{max} में से {count} टैग"
+  "form.tags.limit": "सीमा {max} है। दूसरा जोड़ने के लिए एक हटाएँ।",
+  "form.tags.count": "{max} में से {count}"
 }

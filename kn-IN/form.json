@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} ಮಾನ್ಯ URL ಆಗಿರಬೇಕು",
   "simpleschema.regEx.9": "{label} ಮಾನ್ಯ ಅಕ್ಷರಸಂಖ್ಯೆಯ ಐಡಿ ಆಗಿರಬೇಕು",
   "form.tags.remove": "{tag} ತೆಗೆದುಹಾಕಿ",
-  "form.tags.limit": "ನಿಮ್ಮ ಬಳಿ {max} ಟ್ಯಾಗ್‌ಗಳಿವೆ, ಇದು ಗರಿಷ್ಠ. ಇನ್ನೊಂದನ್ನು ಸೇರಿಸಲು ಒಂದನ್ನು ತೆಗೆದುಹಾಕಿ.",
-  "form.tags.count": "{max} ರಲ್ಲಿ {count} ಟ್ಯಾಗ್‌ಗಳು"
+  "form.tags.limit": "ಮಿತಿ {max}. ಇನ್ನೊಂದನ್ನು ಸೇರಿಸಲು ಒಂದನ್ನು ತೆಗೆದುಹಾಕಿ.",
+  "form.tags.count": "{max} ರಲ್ಲಿ {count}"
 }

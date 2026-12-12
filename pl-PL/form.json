@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} musi być prawidłowym adresem URL",
   "simpleschema.regEx.9": "{label} musi być prawidłowym alfanumerycznym ID",
   "form.tags.remove": "Usuń {tag}",
-  "form.tags.limit": "Masz {max} tagów, czyli maksimum. Usuń jeden, aby dodać inny.",
-  "form.tags.count": "{count} z {max} tagów"
+  "form.tags.limit": "Limit to {max}. Usuń jedną pozycję, aby dodać inną.",
+  "form.tags.count": "{count} z {max}"
 }

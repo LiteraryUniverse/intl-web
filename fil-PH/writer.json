@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Magkapareho ang oras ng pag-save ng dalawang bersyon. Piliin kung alin ang bubuksan.",
+  "writer.recovery.local": "Buksan ang lokal na draft",
+  "writer.recovery.server": "Buksan ang bersyon sa server",
   "writer.menu.optionsAria": "Menu ng mga Opsyon ng Editor",
   "writer.menu.saveOptionsAria": "I-save ang mga Opsyon",
   "writer.undo": "I-undo",

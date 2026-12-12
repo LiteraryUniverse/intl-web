@@ -1,6 +1,7 @@
 {
   "readingList.addItem.noOwnComics": "Níl aon manga ná greannáin agat fós",
   "readingList.title": "Liosta léitheoireachta",
+  "readingList.cover.workCount": "{count, plural, one {# saothar} two {# shaothar} few {# shaothar} many {# saothar} other {# saothar}}",
   "readingList.type.comics": "Manga & greannáin",
   "readingList.type.label": "Cineál liosta",
   "readingList.type.stories": "Scéalta",

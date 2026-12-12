@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} caithfidh a bheith URL bailí",
   "simpleschema.regEx.9": "{label} caithfidh a bheith ID alfa-uimhriúil bailí",
   "form.tags.remove": "Bain {tag}",
-  "form.tags.limit": "Tá {max} clib agat, an líon is mó is féidir. Bain ceann acu chun ceann eile a chur leis.",
-  "form.tags.count": "{count} as {max} clib"
+  "form.tags.limit": "Is é {max} an teorainn. Bain ceann amháin chun ceann eile a chur leis.",
+  "form.tags.count": "{count} as {max}"
 }

@@ -62,6 +62,7 @@
   "events.notFound": "Tato událost neexistuje.",
   "events.translation.remove": "Odebrat překlad",
   "events.translation.removeConfirm": "Odebrat tento překlad?",
+  "events.translation.removeExplain": "Název a popis této události v jazyce {language} budou smazány. Originál a ostatní překlady zůstanou.",
   "events.special.label": "Speciální událost",
   "events.special.notice": "Speciální událost: každý, komu je zapsána přítomnost, získá odznak na svém profilu.",
   "events.checkIn.summary": "Přítomno {checkedIn, number} z {total, number}",

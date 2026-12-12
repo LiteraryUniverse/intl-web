@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} должно быть корректным URL",
   "simpleschema.regEx.9": "{label} должно быть корректным ID",
   "form.tags.remove": "Удалить {tag}",
-  "form.tags.limit": "У вас {max} тегов — это максимум. Удалите один, чтобы добавить другой.",
-  "form.tags.count": "{count} из {max} тегов"
+  "form.tags.limit": "Предел — {max}. Удалите один элемент, чтобы добавить другой.",
+  "form.tags.count": "{count} из {max}"
 }

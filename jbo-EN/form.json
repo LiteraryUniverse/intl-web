@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": ".i {label} sarcu lo ka drani la'o zoi. URL .zoi",
   "simpleschema.regEx.9": ".i {label} sarcu lo ka drani sinxa poi vasru lo lerfu .e lo namcu po'o",
   "form.tags.remove": "vimcu la {tag}",
-  "form.tags.limit": "do ponse {max} tcita noi traji. ko vimcu pa lo nu jmina lo drata",
-  "form.tags.count": "{count} lo {max} tcita"
+  "form.tags.limit": "li {max} traji .i ko vimcu pa lo nu jmina lo drata",
+  "form.tags.count": "{count} lo {max}"
 }

@@ -62,6 +62,7 @@
   "events.notFound": "এই অনুষ্ঠানৰ অস্তিত্ব নাই।",
   "events.translation.remove": "অনুবাদ আঁতৰাওক",
   "events.translation.removeConfirm": "এই অনুবাদ আঁতৰাবনে?",
+  "events.translation.removeExplain": "এই অনুষ্ঠানৰ {language} নাম আৰু বিৱৰণ মচি পেলোৱা হ'ব। মূল আৰু আন অনুবাদসমূহ থাকিব।",
   "events.special.label": "বিশেষ অনুষ্ঠান",
   "events.special.notice": "বিশেষ অনুষ্ঠান: চেক ইন কৰা সকলোৱে ইয়াক নিজৰ প্ৰ'ফাইলত বেজ হিচাপে পায়।",
   "events.checkIn.summary": "{total, number} জনৰ ভিতৰত {checkedIn, number} জনে চেক ইন কৰিছে",

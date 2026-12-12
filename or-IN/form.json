@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} ଏକ ବୈଧ URL ହୋଇପାରିବନାହିଁ",
   "simpleschema.regEx.9": "{label} ଏକ ବୈଧ ଅକ୍ଷରାଙ୍କମାନ ପ୍ରମାଣିତ ID ହୋଇପାରିବନାହିଁ",
   "form.tags.remove": "{tag} ହଟାନ୍ତୁ",
-  "form.tags.limit": "ଆପଣଙ୍କ ପାଖରେ {max}ଟି ଟ୍ୟାଗ୍ ଅଛି, ଯାହା ସର୍ବାଧିକ। ଅନ୍ୟଟିଏ ଯୋଗ କରିବାକୁ ଗୋଟିଏ ହଟାନ୍ତୁ।",
-  "form.tags.count": "{max}ରୁ {count}ଟି ଟ୍ୟାଗ୍"
+  "form.tags.limit": "ସୀମା {max}। ଅନ୍ୟଟିଏ ଯୋଗ କରିବାକୁ ଗୋଟିଏ ହଟାନ୍ତୁ।",
+  "form.tags.count": "{max}ରୁ {count}"
 }

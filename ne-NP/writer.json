@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "दुवै संस्करणको समय एउटै छ। कुन खोल्ने भनेर छान्नुहोस्।",
+  "writer.recovery.local": "स्थानीय मस्यौदा खोल्नुहोस्",
+  "writer.recovery.server": "सर्भरको संस्करण खोल्नुहोस्",
   "writer.menu.optionsAria": "मेनु विकल्पहरू",
   "writer.menu.saveOptionsAria": "विकल्पहरू सुरक्षित गर्नुहोस्",
   "writer.undo": "पूर्ववत कार्य रद्द गर्नुहोस्",

@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "Вам потрібно вибрати одержувача.",
   "pm.form.maxParticipants": "У розмові може брати участь максимум {maxPeople, plural,\n    one {1 людина}\n    other {# людей}\n  }.",
   "pm.new.aria": "Нове листування",
-  "pm.new.buttonTitle": "Почати нове листування"
+  "pm.new.buttonTitle": "Почати нове листування",
+  "pm.preview.you": "Ви: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "Непрочитане",
+  "pm.select": "Виберіть розмову, щоб прочитати її.",
+  "pm.typing": "{count, plural, one {{name} друкує…} other {{name} друкують…}}",
+  "pm.formerParticipant": "Колишній учасник"
 }

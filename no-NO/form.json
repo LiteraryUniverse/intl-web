@@ -55,6 +55,6 @@
   "simpleschema.regEx.8": "{label} må være en gyldig URL",
   "simpleschema.regEx.9": "{label} må være en gyldig alfanumerisk ID",
   "form.tags.remove": "Fjern {tag}",
-  "form.tags.limit": "Du har {max} tagger, som er maksimum. Fjern én for å legge til en ny.",
-  "form.tags.count": "{count} av {max} tagger"
+  "form.tags.limit": "Grensen er {max}. Fjern én for å legge til en ny.",
+  "form.tags.count": "{count} av {max}"
 }

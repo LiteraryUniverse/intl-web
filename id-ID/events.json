@@ -62,6 +62,7 @@
   "events.notFound": "Acara ini tidak ada.",
   "events.translation.remove": "Hapus terjemahan",
   "events.translation.removeConfirm": "Hapus terjemahan ini?",
+  "events.translation.removeExplain": "Nama dan deskripsi {language} acara ini akan dihapus. Versi asli dan terjemahan lainnya tetap ada.",
   "events.special.label": "Acara spesial",
   "events.special.notice": "Acara spesial: semua yang sudah check-in mendapatkannya sebagai lencana di profil mereka.",
   "events.checkIn.summary": "{checkedIn, number} dari {total, number} sudah check-in",

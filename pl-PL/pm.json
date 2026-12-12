@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "Należy wybrać odbiorcę.",
   "pm.form.maxParticipants": "Możesz mieć maksymalnie {maxPeople, plural,\n    one {jedną osobę}\n    other {# osób}\n  } w rozmowie.",
   "pm.new.aria": "Nowa rozmowa",
-  "pm.new.buttonTitle": "Rozpocznij nową rozmowę"
+  "pm.new.buttonTitle": "Rozpocznij nową rozmowę",
+  "pm.preview.you": "Ty: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "Nieprzeczytane",
+  "pm.select": "Wybierz rozmowę, aby ją przeczytać.",
+  "pm.typing": "{count, plural, one {{name} pisze…} other {{name} piszą…}}",
+  "pm.formerParticipant": "Były uczestnik"
 }

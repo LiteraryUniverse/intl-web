@@ -1,6 +1,7 @@
 {
   "readingList.addItem.noOwnComics": "Non hai ancora manga o fumetti",
   "readingList.title": "Lista di lettura",
+  "readingList.cover.workCount": "{count, plural, one {# opera} other {# opere}}",
   "readingList.type.comics": "Manga e fumetti",
   "readingList.type.label": "Tipo di lista",
   "readingList.type.stories": "Storie",

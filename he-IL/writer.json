@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "לשתי הגרסאות אותה חותמת זמן. יש לבחור איזו מהן לפתוח.",
+  "writer.recovery.local": "פתיחת הטיוטה המקומית",
+  "writer.recovery.server": "פתיחת הגרסה שבשרת",
   "writer.menu.optionsAria": "תפריט אפשרויות העורך",
   "writer.menu.saveOptionsAria": "שמירת אפשרויות",
   "writer.undo": "ביטול",

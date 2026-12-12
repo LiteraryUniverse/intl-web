@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "У обеих версий одинаковое время сохранения. Выберите, какую открыть.",
+  "writer.recovery.local": "Открыть локальный черновик",
+  "writer.recovery.server": "Открыть версию с сервера",
   "writer.menu.optionsAria": "Меню настроек редактора",
   "writer.menu.saveOptionsAria": "Сохранить настройки",
   "writer.undo": "Отменить",

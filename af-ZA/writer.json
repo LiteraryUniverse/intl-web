@@ -1,4 +1,7 @@
 {
+  "writer.recovery.choose": "Albei weergawes het dieselfde tydstempel. Kies watter een om oop te maak.",
+  "writer.recovery.local": "Maak plaaslike konsep oop",
+  "writer.recovery.server": "Maak bedienerweergawe oop",
   "writer.menu.optionsAria": "Keuse-opsies-meny van redakteur",
   "writer.menu.saveOptionsAria": "Stoor-opsies",
   "writer.undo": "Ongedaan maak",

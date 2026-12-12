@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "受信者を選択してください。",
   "pm.form.maxParticipants": "1つの会話に最大{maxPeople, plural,\n    other {#}\n  }人まで参加できます。",
   "pm.new.aria": "新しい会話",
-  "pm.new.buttonTitle": "新しい会話を始める"
+  "pm.new.buttonTitle": "新しい会話を始める",
+  "pm.preview.you": "あなた：{message}",
+  "pm.preview.sender": "{name}：{message}",
+  "pm.unread": "未読",
+  "pm.select": "読む会話を選択してください。",
+  "pm.typing": "{count, plural, one {{name}さんが入力中…} other {{name}さんが入力中…}}",
+  "pm.formerParticipant": "退出したメンバー"
 }

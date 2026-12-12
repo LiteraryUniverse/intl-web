@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "អ្នកត្រូវតែជ្រើសអ្នកទទួលបាន។",
   "pm.form.maxParticipants": "អ្នកអាចមានអត្តបទអតិបរមា {maxPeople, plural,\n    one {មួយនាក់}\n    other {# មនុស្ស}\n  } ក្នុងការសន្ទនា។",
   "pm.new.aria": "ការសន្ទនាថ្មី",
-  "pm.new.buttonTitle": "ចាប់ផ្ដើមការសន្ទនាថ្មី"
+  "pm.new.buttonTitle": "ចាប់ផ្ដើមការសន្ទនាថ្មី",
+  "pm.preview.you": "អ្នក៖ {message}",
+  "pm.preview.sender": "{name}៖ {message}",
+  "pm.unread": "មិនទាន់អាន",
+  "pm.select": "ជ្រើសរើសការសន្ទនាមួយ ដើម្បីអាន។",
+  "pm.typing": "{count, plural, one {{name} កំពុងវាយ…} other {{name} កំពុងវាយ…}}",
+  "pm.formerParticipant": "អ្នកចូលរួមពីមុន"
 }

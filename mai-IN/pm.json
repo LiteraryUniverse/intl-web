@@ -14,5 +14,11 @@
   "pm.form.minimumParticipants": "तपाईंले प्राप्तकर्ता छनौट गर्नुपर्छ।",
   "pm.form.maxParticipants": "तुम्हारे पास एक वार्तालाप में अधिकतम {maxPeople, plural,\n    one {एक व्यक्ति}\n    other {# लोग}\n  } हो सकते हैं।",
   "pm.new.aria": "नयाँ वार्तालाप",
-  "pm.new.buttonTitle": "नयाँ वार्तालाप सुरु गर्नुहोस्"
+  "pm.new.buttonTitle": "नयाँ वार्तालाप सुरु गर्नुहोस्",
+  "pm.preview.you": "अहाँ: {message}",
+  "pm.preview.sender": "{name}: {message}",
+  "pm.unread": "अपठित",
+  "pm.select": "पढ़बाक लेल कोनो बातचीत चुनू।",
+  "pm.typing": "{count, plural, one {{name} टाइप कऽ रहल छथि…} other {{name} टाइप कऽ रहल छथि…}}",
+  "pm.formerParticipant": "पूर्व प्रतिभागी"
 }
