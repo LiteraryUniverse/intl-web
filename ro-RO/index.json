@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "Trage aici un manuscris",
   "workshop.import.scrivener": "Scrii în Scrivener? Compilează în Word (.docx), cu Titlu 1 pentru fiecare capitol.",
   "workshop.import.accepted": "Formate acceptate: DOCX, EPUB (fără DRM), HTML, Markdown, TXT și Fountain.",
+  "workshop.import.zip": "Alege un EPUB (până la 10 MB) dintr-un export ZIP (până la 50 MB). Arhiva ZIP rămâne pe dispozitivul tău.",
+  "workshop.import.zipError": "Nu s-a putut citi niciun EPUB din această arhivă ZIP.",
   "workshop.import.choose": "Alege un fișier",
   "workshop.import.chooseAnother": "Alege alt fișier",
   "workshop.import.reading": "Se citește documentul tău…",

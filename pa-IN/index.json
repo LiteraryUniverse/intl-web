@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "ਆਪਣਾ ਖਰੜਾ ਇੱਥੇ ਛੱਡੋ",
   "workshop.import.scrivener": "Scrivener ਵਿੱਚ ਲਿਖ ਰਹੇ ਹੋ? ਹਰ ਅਧਿਆਇ ਲਈ ਸਿਰਲੇਖ 1 ਨਾਲ Word (.docx) ਵਿੱਚ Compile ਕਰੋ।",
   "workshop.import.accepted": "ਸਵੀਕਾਰ ਕੀਤੇ ਜਾਂਦੇ ਹਨ: DOCX, EPUB (DRM-ਮੁਕਤ), HTML, Markdown, TXT ਅਤੇ Fountain।",
+  "workshop.import.zip": "ਨਿਰਯਾਤ ਕੀਤੀ ZIP ਫ਼ਾਈਲ (ਵੱਧ ਤੋਂ ਵੱਧ 50 MB) ਵਿੱਚੋਂ ਇੱਕ EPUB (ਵੱਧ ਤੋਂ ਵੱਧ 10 MB) ਚੁਣੋ। ZIP ਫ਼ਾਈਲ ਤੁਹਾਡੇ ਡੀਵਾਈਸ ਉੱਤੇ ਹੀ ਰਹਿੰਦੀ ਹੈ।",
+  "workshop.import.zipError": "ਇਸ ZIP ਫ਼ਾਈਲ ਵਿੱਚੋਂ ਕੋਈ EPUB ਪੜ੍ਹਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।",
   "workshop.import.choose": "ਫ਼ਾਈਲ ਚੁਣੋ",
   "workshop.import.chooseAnother": "ਕੋਈ ਹੋਰ ਫ਼ਾਈਲ ਚੁਣੋ",
   "workshop.import.reading": "ਤੁਹਾਡਾ ਦਸਤਾਵੇਜ਼ ਪੜ੍ਹਿਆ ਜਾ ਰਿਹਾ ਹੈ…",

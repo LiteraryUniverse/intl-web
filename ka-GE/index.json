@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "გადმოათრიეთ ხელნაწერი აქ",
   "workshop.import.scrivener": "წერთ Scrivener-ში? გააკეთეთ Compile Word-ში (.docx) და თითოეული თავისთვის გამოიყენეთ სათაური 1.",
   "workshop.import.accepted": "მხარდაჭერილია: DOCX, EPUB (DRM-ის გარეშე), HTML, Markdown, TXT და Fountain.",
+  "workshop.import.zip": "აირჩიეთ ერთი EPUB (10 მბ-მდე) ექსპორტირებული ZIP ფაილიდან (50 მბ-მდე). ZIP თქვენს მოწყობილობაზე რჩება.",
+  "workshop.import.zipError": "ამ ZIP ფაილიდან EPUB-ის წაკითხვა ვერ მოხერხდა.",
   "workshop.import.choose": "აირჩიეთ ფაილი",
   "workshop.import.chooseAnother": "აირჩიეთ სხვა ფაილი",
   "workshop.import.reading": "თქვენი დოკუმენტი იკითხება…",

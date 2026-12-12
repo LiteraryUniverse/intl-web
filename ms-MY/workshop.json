@@ -948,6 +948,8 @@
   "workshop.import.drop": "Lepaskan manuskrip di sini",
   "workshop.import.scrivener": "Menulis dalam Scrivener? Compile ke Word (.docx) dengan Tajuk 1 untuk setiap bab.",
   "workshop.import.accepted": "Diterima: DOCX, EPUB (tanpa DRM), HTML, Markdown, TXT dan Fountain.",
+  "workshop.import.zip": "Pilih satu EPUB (sehingga 10 MB) daripada fail ZIP yang dieksport (sehingga 50 MB). Fail ZIP kekal pada peranti anda.",
+  "workshop.import.zipError": "Tiada EPUB yang dapat dibaca daripada fail ZIP ini.",
   "workshop.import.choose": "Pilih fail",
   "workshop.import.chooseAnother": "Pilih fail lain",
   "workshop.import.reading": "Membaca dokumen anda…",

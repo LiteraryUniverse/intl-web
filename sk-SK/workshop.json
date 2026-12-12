@@ -948,6 +948,8 @@
   "workshop.import.drop": "Presuňte sem rukopis",
   "workshop.import.scrivener": "Píšete v Scriveneri? Cez Compile vytvorte súbor Word (.docx) a pre každú kapitolu použite Nadpis 1.",
   "workshop.import.accepted": "Podporované formáty: DOCX, EPUB (bez DRM), HTML, Markdown, TXT a Fountain.",
+  "workshop.import.zip": "Vyberte jeden EPUB (do 10 MB) z exportu ZIP (do 50 MB). ZIP zostane vo vašom zariadení.",
+  "workshop.import.zipError": "Z tohto ZIP súboru sa nepodarilo prečítať žiadny EPUB.",
   "workshop.import.choose": "Vybrať súbor",
   "workshop.import.chooseAnother": "Vybrať iný súbor",
   "workshop.import.reading": "Čítame váš dokument…",

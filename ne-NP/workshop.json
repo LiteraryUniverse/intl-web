@@ -948,6 +948,8 @@
   "workshop.import.drop": "यहाँ पाण्डुलिपि तानेर छोड्नुहोस्",
   "workshop.import.scrivener": "Scrivener मा लेख्नुहुन्छ? हरेक अध्यायका लागि शीर्षक 1 राखेर Word (.docx) मा Compile गर्नुहोस्।",
   "workshop.import.accepted": "समर्थित: DOCX, EPUB (DRM-मुक्त), HTML, Markdown, TXT र Fountain।",
+  "workshop.import.zip": "निर्यात गरिएको ZIP फाइल (बढीमा 50 MB) बाट एउटा EPUB (बढीमा 10 MB) छान्नुहोस्। ZIP फाइल तपाईंको यन्त्रमै रहन्छ।",
+  "workshop.import.zipError": "यो ZIP फाइलबाट कुनै EPUB पढ्न सकिएन।",
   "workshop.import.choose": "फाइल छान्नुहोस्",
   "workshop.import.chooseAnother": "अर्को फाइल छान्नुहोस्",
   "workshop.import.reading": "तपाईंको कागजात पढिँदै छ…",

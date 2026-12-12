@@ -948,6 +948,8 @@
   "workshop.import.drop": "ここに原稿をドロップ",
   "workshop.import.scrivener": "Scrivener で執筆していますか？章ごとに「見出し 1」を使って、Word（.docx）にコンパイルしてください。",
   "workshop.import.accepted": "対応形式：DOCX、EPUB（DRMなし）、HTML、Markdown、TXT、Fountain。",
+  "workshop.import.zip": "エクスポートした ZIP（最大 50 MB）から EPUB（最大 10 MB）を 1 つ選んでください。ZIP は端末内に残ります。",
+  "workshop.import.zipError": "この ZIP から EPUB を読み取れませんでした。",
   "workshop.import.choose": "ファイルを選択",
   "workshop.import.chooseAnother": "別のファイルを選択",
   "workshop.import.reading": "文書を読み込んでいます…",

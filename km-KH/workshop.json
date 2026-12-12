@@ -948,6 +948,8 @@
   "workshop.import.drop": "ទម្លាក់សាត្រាស្លឹករឹតនៅទីនេះ",
   "workshop.import.scrivener": "សរសេរក្នុង Scrivener មែនទេ? ចងក្រងទៅ Word (.docx) ដោយប្រើ Heading 1 សម្រាប់ជំពូកនីមួយៗ។",
   "workshop.import.accepted": "ទទួលយក៖ DOCX, EPUB (គ្មាន DRM), HTML, Markdown, TXT និង Fountain។",
+  "workshop.import.zip": "ជ្រើសរើស EPUB មួយ (រហូតដល់ 10 MB) ពីឯកសារ ZIP ដែលបាននាំចេញ (រហូតដល់ 50 MB)។ ឯកសារ ZIP នៅតែលើឧបករណ៍របស់អ្នក។",
+  "workshop.import.zipError": "មិនអាចអាន EPUB ពីឯកសារ ZIP នេះបានទេ។",
   "workshop.import.choose": "ជ្រើសរើសឯកសារ",
   "workshop.import.chooseAnother": "ជ្រើសរើសឯកសារផ្សេង",
   "workshop.import.reading": "កំពុងអានឯកសាររបស់អ្នក…",

@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "Scaoil lámhscríbhinn anseo",
   "workshop.import.scrivener": "Ag scríobh in Scrivener? Tiomsaigh go Word (.docx) le Ceannteideal 1 do gach caibidil.",
   "workshop.import.accepted": "Glactar le: DOCX, EPUB (gan DRM), HTML, Markdown, TXT agus Fountain.",
+  "workshop.import.zip": "Roghnaigh EPUB amháin (suas le 10 MB) ó easpórtáil ZIP (suas le 50 MB). Fanann an ZIP ar do ghléas.",
+  "workshop.import.zipError": "Níorbh fhéidir EPUB a léamh ón ZIP seo.",
   "workshop.import.choose": "Roghnaigh comhad",
   "workshop.import.chooseAnother": "Roghnaigh comhad eile",
   "workshop.import.reading": "Do cháipéis á léamh…",

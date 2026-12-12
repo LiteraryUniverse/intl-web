@@ -948,6 +948,8 @@
   "workshop.import.drop": "גררו לכאן כתב יד",
   "workshop.import.scrivener": "כותבים ב-Scrivener? בצעו Compile ל-Word (.docx) עם כותרת 1 לכל פרק.",
   "workshop.import.accepted": "נתמכים: DOCX, EPUB (ללא DRM), HTML, Markdown, TXT ו-Fountain.",
+  "workshop.import.zip": "בחרו קובץ EPUB אחד (עד 10 MB) מתוך קובץ ייצוא ZIP (עד 50 MB). קובץ ה־ZIP נשאר במכשיר שלכם.",
+  "workshop.import.zipError": "לא ניתן לקרוא קובץ EPUB מתוך קובץ ה־ZIP הזה.",
   "workshop.import.choose": "בחירת קובץ",
   "workshop.import.chooseAnother": "בחירת קובץ אחר",
   "workshop.import.reading": "קורא את המסמך שלכם…",

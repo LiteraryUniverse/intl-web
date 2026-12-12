@@ -948,6 +948,8 @@
   "workshop.import.drop": "మాన్యుస్క్రిప్ట్‌ను ఇక్కడ వదలండి",
   "workshop.import.scrivener": "Scrivener‌లో రాస్తున్నారా? ప్రతి అధ్యాయానికి శీర్షిక 1తో Word (.docx)కి Compile చేయండి.",
   "workshop.import.accepted": "ఆమోదించేవి: DOCX, EPUB (DRM లేనిది), HTML, Markdown, TXT మరియు Fountain.",
+  "workshop.import.zip": "ఎగుమతి చేసిన ZIP ఫైల్ (గరిష్ఠంగా 50 MB) నుంచి ఒక EPUB (గరిష్ఠంగా 10 MB) ఎంచుకోండి. ZIP ఫైల్ మీ పరికరంలోనే ఉంటుంది.",
+  "workshop.import.zipError": "ఈ ZIP ఫైల్ నుంచి ఏ EPUB చదవలేకపోయాము.",
   "workshop.import.choose": "ఫైల్‌ను ఎంచుకోండి",
   "workshop.import.chooseAnother": "మరో ఫైల్‌ను ఎంచుకోండి",
   "workshop.import.reading": "మీ డాక్యుమెంట్‌ను చదువుతోంది…",

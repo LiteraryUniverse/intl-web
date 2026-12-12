@@ -948,6 +948,8 @@
   "workshop.import.drop": "Deixa anar un manuscrit aquí",
   "workshop.import.scrivener": "Escrius amb Scrivener? Compila a Word (.docx) amb Títol 1 per a cada capítol.",
   "workshop.import.accepted": "Formats admesos: DOCX, EPUB (sense DRM), HTML, Markdown, TXT i Fountain.",
+  "workshop.import.zip": "Tria un EPUB (fins a 10 MB) d’una exportació ZIP (fins a 50 MB). El ZIP es queda al teu dispositiu.",
+  "workshop.import.zipError": "No s’ha pogut llegir cap EPUB d’aquest ZIP.",
   "workshop.import.choose": "Tria un fitxer",
   "workshop.import.chooseAnother": "Tria un altre fitxer",
   "workshop.import.reading": "S'està llegint el teu document…",

@@ -948,6 +948,8 @@
   "workshop.import.drop": "Largue aqui um manuscrito",
   "workshop.import.scrivener": "Se escreve no Scrivener, compile para Word (.docx) com Título 1 em cada capítulo.",
   "workshop.import.accepted": "Aceites: DOCX, EPUB (sem DRM), HTML, Markdown, TXT e Fountain.",
+  "workshop.import.zip": "Escolha um EPUB (até 10 MB) de uma exportação ZIP (até 50 MB). O ZIP permanece no seu dispositivo.",
+  "workshop.import.zipError": "Não foi possível ler nenhum EPUB deste ZIP.",
   "workshop.import.choose": "Escolher ficheiro",
   "workshop.import.chooseAnother": "Escolher outro ficheiro",
   "workshop.import.reading": "A ler o seu documento…",

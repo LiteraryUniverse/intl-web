@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "ଏଠାରେ ଏକ ପାଣ୍ଡୁଲିପି ପକାନ୍ତୁ",
   "workshop.import.scrivener": "Scrivenerରେ ଲେଖୁଛନ୍ତି? ପ୍ରତ୍ୟେକ ଅଧ୍ୟାୟ ପାଇଁ Heading 1 ସହ Word (.docx)ରେ କମ୍ପାଇଲ୍ କରନ୍ତୁ।",
   "workshop.import.accepted": "ଗ୍ରହଣୀୟ: DOCX, EPUB (DRM-ମୁକ୍ତ), HTML, Markdown, TXT ଓ Fountain।",
+  "workshop.import.zip": "ରପ୍ତାନି ହୋଇଥିବା ZIP ଫାଇଲରୁ (ସର୍ବାଧିକ 50 MB) ଗୋଟିଏ EPUB (ସର୍ବାଧିକ 10 MB) ବାଛନ୍ତୁ। ZIP ଫାଇଲଟି ଆପଣଙ୍କ ଡିଭାଇସରେ ହିଁ ରହେ।",
+  "workshop.import.zipError": "ଏହି ZIP ଫାଇଲରୁ କୌଣସି EPUB ପଢ଼ି ହେଲା ନାହିଁ।",
   "workshop.import.choose": "ଫାଇଲ୍ ବାଛନ୍ତୁ",
   "workshop.import.chooseAnother": "ଅନ୍ୟ ଫାଇଲ୍ ବାଛନ୍ତୁ",
   "workshop.import.reading": "ଆପଣଙ୍କ ଡକ୍ୟୁମେଣ୍ଟ ପଢ଼ୁଛି…",

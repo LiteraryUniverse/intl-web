@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "Przeciągnij tutaj rękopis",
   "workshop.import.scrivener": "Piszesz w Scrivenerze? Użyj Compile, aby utworzyć plik Word (.docx), i dla każdego rozdziału wybierz styl Nagłówek 1.",
   "workshop.import.accepted": "Obsługiwane formaty: DOCX, EPUB (bez DRM), HTML, Markdown, TXT i Fountain.",
+  "workshop.import.zip": "Wybierz jeden plik EPUB (do 10 MB) z wyeksportowanego archiwum ZIP (do 50 MB). Archiwum pozostaje na Twoim urządzeniu.",
+  "workshop.import.zipError": "Nie udało się odczytać żadnego pliku EPUB z tego archiwum ZIP.",
   "workshop.import.choose": "Wybierz plik",
   "workshop.import.chooseAnother": "Wybierz inny plik",
   "workshop.import.reading": "Odczytujemy Twój dokument…",

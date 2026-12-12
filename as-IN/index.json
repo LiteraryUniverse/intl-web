@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "ইয়াত এটা পাণ্ডুলিপি এৰি দিয়ক",
   "workshop.import.scrivener": "Scrivener ত লিখি আছে নেকি? প্ৰতিটো অধ্যায়ৰ বাবে Heading 1 ৰ সৈতে Word (.docx) লৈ কম্পাইল কৰক।",
   "workshop.import.accepted": "গ্ৰহণযোগ্য: DOCX, EPUB (DRM-মুক্ত), HTML, Markdown, TXT আৰু Fountain।",
+  "workshop.import.zip": "ৰপ্তানি কৰা ZIP ফাইলৰ (সৰ্বাধিক 50 MB) পৰা এটা EPUB (সৰ্বাধিক 10 MB) বাছক। ZIP ফাইলটো আপোনাৰ ডিভাইচতেই থাকে।",
+  "workshop.import.zipError": "এই ZIP ফাইলৰ পৰা কোনো EPUB পঢ়িব পৰা নগ’ল।",
   "workshop.import.choose": "ফাইল বাছক",
   "workshop.import.chooseAnother": "আন এটা ফাইল বাছক",
   "workshop.import.reading": "আপোনাৰ নথি পঢ়ি আছে…",

@@ -948,6 +948,8 @@
   "workshop.import.drop": "Thả bản thảo vào đây",
   "workshop.import.scrivener": "Bạn viết bằng Scrivener? Hãy Compile sang Word (.docx) với “Đầu đề 1” cho mỗi chương.",
   "workshop.import.accepted": "Hỗ trợ: DOCX, EPUB (không có DRM), HTML, Markdown, TXT và Fountain.",
+  "workshop.import.zip": "Chọn một tệp EPUB (tối đa 10 MB) từ tệp ZIP đã xuất (tối đa 50 MB). Tệp ZIP vẫn ở trên thiết bị của bạn.",
+  "workshop.import.zipError": "Không thể đọc tệp EPUB nào từ tệp ZIP này.",
   "workshop.import.choose": "Chọn tệp",
   "workshop.import.chooseAnother": "Chọn tệp khác",
   "workshop.import.reading": "Đang đọc tài liệu của bạn…",

@@ -948,6 +948,8 @@
   "workshop.import.drop": "Nuvilkite rankraštį čia",
   "workshop.import.scrivener": "Rašote programoje Scrivener? Naudokite Compile ir eksportuokite į Word (.docx), kiekvieno skyriaus pavadinimui pritaikydami stilių Antraštė 1.",
   "workshop.import.accepted": "Priimami formatai: DOCX, EPUB (be DRM), HTML, Markdown, TXT ir Fountain.",
+  "workshop.import.zip": "Pasirinkite vieną EPUB (iki 10 MB) iš eksportuoto ZIP failo (iki 50 MB). ZIP failas lieka jūsų įrenginyje.",
+  "workshop.import.zipError": "Nepavyko perskaityti EPUB iš šio ZIP failo.",
   "workshop.import.choose": "Pasirinkti failą",
   "workshop.import.chooseAnother": "Pasirinkti kitą failą",
   "workshop.import.reading": "Skaitomas Jūsų dokumentas…",

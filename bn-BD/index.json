@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "পাণ্ডুলিপি এখানে টেনে এনে ছাড়ুন",
   "workshop.import.scrivener": "Scrivener-এ লেখেন? প্রতিটি অধ্যায়ের জন্য শিরোনাম 1 রেখে Word (.docx)-এ Compile করুন।",
   "workshop.import.accepted": "সমর্থিত: DOCX, EPUB (DRM-মুক্ত), HTML, Markdown, TXT ও Fountain।",
+  "workshop.import.zip": "রপ্তানি করা ZIP ফাইল (সর্বোচ্চ 50 MB) থেকে একটি EPUB (সর্বোচ্চ 10 MB) বেছে নিন। ZIP ফাইলটি আপনার ডিভাইসেই থাকবে।",
+  "workshop.import.zipError": "এই ZIP ফাইল থেকে কোনো EPUB পড়া যায়নি।",
   "workshop.import.choose": "ফাইল বেছে নিন",
   "workshop.import.chooseAnother": "অন্য ফাইল বেছে নিন",
   "workshop.import.reading": "আপনার ডকুমেন্ট পড়া হচ্ছে…",

@@ -948,6 +948,8 @@
   "workshop.import.drop": "கையெழுத்துப் பிரதியை இங்கே விடுங்கள்",
   "workshop.import.scrivener": "Scrivener-இல் எழுதுகிறீர்களா? ஒவ்வொரு அத்தியாயத்துக்கும் தலைப்பு 1 உடன் Word (.docx) ஆக Compile செய்யுங்கள்.",
   "workshop.import.accepted": "ஏற்கப்படுபவை: DOCX, EPUB (DRM இல்லாதது), HTML, Markdown, TXT மற்றும் Fountain.",
+  "workshop.import.zip": "ஏற்றுமதி செய்த ZIP கோப்பிலிருந்து (அதிகபட்சம் 50 MB) ஒரு EPUB கோப்பைத் (அதிகபட்சம் 10 MB) தேர்ந்தெடுக்கவும். ZIP கோப்பு உங்கள் சாதனத்திலேயே இருக்கும்.",
+  "workshop.import.zipError": "இந்த ZIP கோப்பிலிருந்து எந்த EPUB கோப்பையும் படிக்க முடியவில்லை.",
   "workshop.import.choose": "கோப்பைத் தேர்ந்தெடு",
   "workshop.import.chooseAnother": "மற்றொரு கோப்பைத் தேர்ந்தெடு",
   "workshop.import.reading": "உங்கள் ஆவணத்தைப் படிக்கிறது…",

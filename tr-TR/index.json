@@ -8837,6 +8837,8 @@
   "workshop.import.drop": "Müsveddeyi buraya bırakın",
   "workshop.import.scrivener": "Scrivener'da mı yazıyorsunuz? Compile ile Word'e (.docx) aktarın ve her bölüme Başlık 1 verin.",
   "workshop.import.accepted": "Kabul edilenler: DOCX, EPUB (DRM'siz), HTML, Markdown, TXT ve Fountain.",
+  "workshop.import.zip": "Dışa aktarılan ZIP dosyasından (en fazla 50 MB) bir EPUB (en fazla 10 MB) seçin. ZIP dosyası cihazınızda kalır.",
+  "workshop.import.zipError": "Bu ZIP dosyasından EPUB okunamadı.",
   "workshop.import.choose": "Dosya seç",
   "workshop.import.chooseAnother": "Başka bir dosya seç",
   "workshop.import.reading": "Belgeniz okunuyor…",
