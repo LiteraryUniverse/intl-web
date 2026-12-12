@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "এই অনুবাদ AI ব্যবহার করে তৈরি করা হয়েছে এবং লেখক বা কোনো লাইসেন্সপ্রাপ্ত অনুবাদক এখনও এটি পর্যালোচিত হিসেবে চিহ্নিত করেননি। কিছু অর্থ বা সাহিত্যিক সূক্ষ্মতা ভুল হতে পারে।",
   "readingList.addItem.noOwnComics": "আপনার কোনো মাঙ্গা বা কমিকস নেই",
   "readingList.title": "পড়ার তালিকা",
+  "readingList.cover.workCount": "{count, plural, one {# টি রচনা} other {# টি রচনা}}",
   "readingList.type.comics": "মাঙ্গা ও কমিকস",
   "readingList.type.label": "তালিকা প্রকার",
   "readingList.type.stories": "গল্প",

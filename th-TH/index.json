@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "คำแปลนี้สร้างโดย AI และผู้เขียนหรือนักแปลที่ได้รับอนุญาตยังไม่ได้ทำเครื่องหมายว่าตรวจทานแล้ว ความหมายหรือน้ำเสียงทางวรรณกรรมบางส่วนอาจไม่ถูกต้อง",
   "readingList.addItem.noOwnComics": "คุณยังไม่มีมังงะหรือการ์ตูน",
   "readingList.title": "รายการอ่าน",
+  "readingList.cover.workCount": "{count, plural, other {# ผลงาน}}",
   "readingList.type.comics": "มังงะและการ์ตูน",
   "readingList.type.label": "ประเภทรายการ",
   "readingList.type.stories": "เรื่องราว",

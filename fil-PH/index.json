@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Binuo gamit ang AI ang saling ito at hindi pa ito minamarkahang nasuri ng may-akda o ng isang lisensyadong tagasalin. Maaaring may ilang kahulugan o banayad na bahaging pampanitikan na hindi tumpak.",
   "readingList.addItem.noOwnComics": "Wala ka pang manga o komiks",
   "readingList.title": "Listahan ng Pagbabasa",
+  "readingList.cover.workCount": "{count, plural, one {# akda} other {# akda}}",
   "readingList.type.comics": "Manga at komiks",
   "readingList.type.label": "Uri ng Listahan",
   "readingList.type.stories": "Mga Kuwento",

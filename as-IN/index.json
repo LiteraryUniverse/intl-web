@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "এই অনুবাদ AI ব্যৱহাৰ কৰি প্ৰস্তুত কৰা হৈছিল আৰু লেখক বা এজন অনুমোদিত অনুবাদকে এতিয়ালৈকে পৰ্যালোচিত বুলি চিহ্নিত কৰা নাই। কিছু অৰ্থ বা সাহিত্যিক সূক্ষ্মতা ভুল হ'ব পাৰে।",
   "readingList.addItem.noOwnComics": "আপোনাৰ কোনো মাংগা বা কমিক নাই",
   "readingList.title": "পড়ার তালিকা",
+  "readingList.cover.workCount": "{count, plural, one {# টা ৰচনা} other {# টা ৰচনা}}",
   "readingList.type.comics": "মাংগা আৰু কমিক",
   "readingList.type.label": "তালিকা প্রকার",
   "readingList.type.stories": "গল্পসমূহ",

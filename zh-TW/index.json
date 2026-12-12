@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "這份翻譯由 AI 生成，尚未由作者或有授權的譯者標示為已審閱。部分意義或文學細節可能不準確。",
   "readingList.addItem.noOwnComics": "你還沒有任何漫畫",
   "readingList.title": "閱讀清單",
+  "readingList.cover.workCount": "{count, plural, other {# 部作品}}",
   "readingList.type.comics": "漫畫",
   "readingList.type.label": "清單類型",
   "readingList.type.stories": "故事",

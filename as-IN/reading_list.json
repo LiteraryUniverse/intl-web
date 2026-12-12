@@ -1,6 +1,7 @@
 {
   "readingList.addItem.noOwnComics": "আপোনাৰ কোনো মাংগা বা কমিক নাই",
   "readingList.title": "পড়ার তালিকা",
+  "readingList.cover.workCount": "{count, plural, one {# টা ৰচনা} other {# টা ৰচনা}}",
   "readingList.type.comics": "মাংগা আৰু কমিক",
   "readingList.type.label": "তালিকা প্রকার",
   "readingList.type.stories": "গল্পসমূহ",

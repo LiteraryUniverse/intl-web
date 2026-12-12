@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Šis vertimas sukurtas naudojant AI, o autorius ar licencijuotas vertėjas dar nepažymėjo jo kaip peržiūrėto. Kai kurios reikšmės ar literatūriniai niuansai gali būti netikslūs.",
   "readingList.addItem.noOwnComics": "Dar neturite mangos ar komiksų",
   "readingList.title": "Skaitymo sąrašas",
+  "readingList.cover.workCount": "{count, plural, one {# kūrinys} few {# kūriniai} many {# kūrinio} other {# kūrinių}}",
   "readingList.type.comics": "Manga ir komiksai",
   "readingList.type.label": "Sąrašo tipas",
   "readingList.type.stories": "Istorijos",

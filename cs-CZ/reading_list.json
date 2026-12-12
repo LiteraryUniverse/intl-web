@@ -1,6 +1,7 @@
 {
   "readingList.addItem.noOwnComics": "Zatím nemáte žádnou mangu ani komiks",
   "readingList.title": "Seznamy četby",
+  "readingList.cover.workCount": "{count, plural, one {# dílo} few {# díla} many {# díla} other {# děl}}",
   "readingList.type.comics": "Manga a komiksy",
   "readingList.type.label": "Typ seznamu",
   "readingList.type.stories": "Příběhy",

@@ -1,6 +1,7 @@
 {
   "readingList.addItem.noOwnComics": "Ragané durung madué manga utawi komik",
   "readingList.title": "Daftar wacén",
+  "readingList.cover.workCount": "{count, plural, other {# karya}}",
   "readingList.type.comics": "Manga & Komik",
   "readingList.type.label": "Soroh daftar",
   "readingList.type.stories": "Satua",

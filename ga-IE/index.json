@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Gineadh an t-aistriúchán seo le AI agus níor mharcáil an t-údar ná aistritheoir ceadúnaithe mar athbhreithnithe é go fóill. D'fhéadfadh roinnt brí nó mionbhrí liteartha a bheith míchruinn.",
   "readingList.addItem.noOwnComics": "Níl aon manga ná greannáin agat fós",
   "readingList.title": "Liosta léitheoireachta",
+  "readingList.cover.workCount": "{count, plural, one {# saothar} two {# shaothar} few {# shaothar} many {# saothar} other {# saothar}}",
   "readingList.type.comics": "Manga & greannáin",
   "readingList.type.label": "Cineál liosta",
   "readingList.type.stories": "Scéalta",

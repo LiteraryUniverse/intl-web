@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Esta tradução foi gerada por IA e ainda não foi marcada como revista pelo autor ou por um tradutor licenciado. Algum sentido ou nuance literária pode estar incorreto.",
   "readingList.addItem.noOwnComics": "Ainda não tem manga nem banda desenhada",
   "readingList.title": "Lista de leitura",
+  "readingList.cover.workCount": "{count, plural, one {# obra} other {# obras}}",
   "readingList.type.comics": "Manga e banda desenhada",
   "readingList.type.label": "Tipo de lista",
   "readingList.type.stories": "Histórias",

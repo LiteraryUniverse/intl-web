@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "ఈ అనువాదం AIతో రూపొందించబడింది, రచయిత లేదా లైసెన్స్ పొందిన అనువాదకుడు ఇంకా సమీక్షించినట్లు గుర్తించలేదు. కొన్ని అర్థాలు లేదా సాహిత్య సూక్ష్మతలు సరికాకపోవచ్చు.",
   "readingList.addItem.noOwnComics": "మీ వద్ద ఇంకా మాంగా లేదా కామిక్స్ లేవు",
   "readingList.title": "చదువుకు జాబితా",
+  "readingList.cover.workCount": "{count, plural, one {# రచన} other {# రచనలు}}",
   "readingList.type.comics": "మాంగా మరియు కామిక్స్",
   "readingList.type.label": "జాబితా రకం",
   "readingList.type.stories": "కథలు",

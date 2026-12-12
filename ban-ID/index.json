@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Terjemahan puniki kakaryanin nganggen AI tur durung kaaptiang sampun kapariksa olih pangaryan utawi juru terjemah sane madue lisensi. Sawatara arti utawi nuansa sastra prasida nenten tepat.",
   "readingList.addItem.noOwnComics": "Ragané durung madué manga utawi komik",
   "readingList.title": "Daftar wacén",
+  "readingList.cover.workCount": "{count, plural, other {# karya}}",
   "readingList.type.comics": "Manga & Komik",
   "readingList.type.label": "Soroh daftar",
   "readingList.type.stories": "Satua",

@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": ".i lo vi fanva pu se zbasu lo rutni menli gi'e na ca se sinxa lo ka se jarco lo finti ja lo se curmi fanva .i lo du'u smuni ja lo cinri ke lisri ckaji ka'e na drani",
   "readingList.addItem.noOwnComics": "do na ponse lo Manga ja pixra lisri",
   "readingList.title": "Le lisri",
+  "readingList.cover.workCount": "{count, plural, other {# lo se finti}}",
   "readingList.type.comics": "Manga .e pixra lisri",
   "readingList.type.label": "lojban",
   "readingList.type.stories": "lisri",

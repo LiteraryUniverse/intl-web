@@ -1,6 +1,7 @@
 {
   "readingList.addItem.noOwnComics": "У вас ще немає манґи чи коміксів",
   "readingList.title": "Список для читання",
+  "readingList.cover.workCount": "{count, plural, one {# твір} few {# твори} many {# творів} other {# твору}}",
   "readingList.type.comics": "Манґа та комікси",
   "readingList.type.label": "Тип списку",
   "readingList.type.stories": "Iсторії",

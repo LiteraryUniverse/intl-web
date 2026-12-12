@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Deze vertaling is met AI gegenereerd en nog niet als beoordeeld gemarkeerd door de auteur of een erkende vertaler. Sommige betekenis of literaire nuance kan onjuist zijn.",
   "readingList.addItem.noOwnComics": "Je hebt nog geen manga of strips",
   "readingList.title": "Leeslijst",
+  "readingList.cover.workCount": "{count, plural, one {# werk} other {# werken}}",
   "readingList.type.comics": "Manga & strips",
   "readingList.type.label": "Lijsttype",
   "readingList.type.stories": "Verhalen",

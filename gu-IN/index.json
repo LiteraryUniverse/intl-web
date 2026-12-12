@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "આ અનુવાદ AI વડે બનાવવામાં આવ્યો હતો અને લેખક અથવા લાઇસન્સ ધરાવતા અનુવાદકે હજી તેને સમીક્ષા થયેલ તરીકે ચિહ્નિત કર્યો નથી. કેટલાક અર્થ અથવા સાહિત્યિક સૂક્ષ્મતા અચોક્કસ હોઈ શકે છે.",
   "readingList.addItem.noOwnComics": "તમારી પાસે હજી કોઈ મંગા કે કોમિક્સ નથી",
   "readingList.title": "યાદદાન સૂચી",
+  "readingList.cover.workCount": "{count, plural, one {# કૃતિ} other {# કૃતિઓ}}",
   "readingList.type.comics": "મંગા અને કોમિક્સ",
   "readingList.type.label": "યાદદાન પ્રકાર",
   "readingList.type.stories": "વાર્તાઓ",

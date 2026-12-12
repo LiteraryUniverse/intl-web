@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "ការបកប្រែនេះត្រូវបានបង្កើតដោយប្រើ AI ហើយអ្នកនិពន្ធ ឬអ្នកបកប្រែមានអាជ្ញាប័ណ្ណមិនទាន់សម្គាល់ថាបានត្រួតពិនិត្យនៅឡើយទេ។ អត្ថន័យ ឬភាពស្រពិចស្រពិលអក្សរសាស្ត្រមួយចំនួនអាចមិនត្រឹមត្រូវ។",
   "readingList.addItem.noOwnComics": "អ្នកមិនទាន់មានម៉ាំងហ្គា ឬសៀវភៅរូបភាពទេ",
   "readingList.title": "បញ្ជី​អាន",
+  "readingList.cover.workCount": "{count, plural, other {ស្នាដៃ #}}",
   "readingList.type.comics": "ម៉ាំងហ្គា និងសៀវភៅរូបភាព",
   "readingList.type.label": "ប្រភេទ​បញ្ជី",
   "readingList.type.stories": "រឿងថ្មីៗ",

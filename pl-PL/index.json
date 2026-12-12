@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "To tłumaczenie zostało wygenerowane przez AI i nie zostało jeszcze oznaczone jako sprawdzone przez autora ani licencjonowanego tłumacza. Część znaczeń lub literackich niuansów może być niedokładna.",
   "readingList.addItem.noOwnComics": "Nie masz jeszcze żadnej mangi ani komiksów",
   "readingList.title": "Lista czytelnicza",
+  "readingList.cover.workCount": "{count, plural, one {# utwór} few {# utwory} many {# utworów} other {# utworu}}",
   "readingList.type.comics": "Manga i komiksy",
   "readingList.type.label": "Typ listy",
   "readingList.type.stories": "Opowieści",

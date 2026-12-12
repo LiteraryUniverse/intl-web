@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Bản dịch này được tạo bằng AI và chưa được tác giả hoặc dịch giả được cấp phép đánh dấu là đã duyệt. Một số ý nghĩa hoặc sắc thái văn chương có thể chưa chính xác.",
   "readingList.addItem.noOwnComics": "Bạn chưa có manga hoặc truyện tranh nào",
   "readingList.title": "Danh sách đọc",
+  "readingList.cover.workCount": "{count, plural, other {# tác phẩm}}",
   "readingList.type.comics": "Manga & truyện tranh",
   "readingList.type.label": "Loại danh sách",
   "readingList.type.stories": "Câu chuyện",

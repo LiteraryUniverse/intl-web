@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Цей переклад створено за допомогою ШІ, і автор чи ліцензований перекладач ще не позначили його як перевірений. Деякі значення або літературні нюанси можуть бути неточними.",
   "readingList.addItem.noOwnComics": "У вас ще немає манґи чи коміксів",
   "readingList.title": "Список для читання",
+  "readingList.cover.workCount": "{count, plural, one {# твір} few {# твори} many {# творів} other {# твору}}",
   "readingList.type.comics": "Манґа та комікси",
   "readingList.type.label": "Тип списку",
   "readingList.type.stories": "Iсторії",

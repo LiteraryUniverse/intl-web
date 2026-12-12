@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "ეს თარგმანი შეიქმნა AI-ის გამოყენებით და ავტორს ან ლიცენზირებულ მთარგმნელს ჯერ არ მიუჩნევია გადამოწმებულად. ზოგი მნიშვნელობა ან ლიტერატურული ნიუანსი შეიძლება არასწორი იყოს.",
   "readingList.addItem.noOwnComics": "ჯერ არ გაქვთ მანგა ან კომიქსი",
   "readingList.title": "სიახლის სია",
+  "readingList.cover.workCount": "{count, plural, one {# ნაწარმოები} other {# ნაწარმოები}}",
   "readingList.type.comics": "მანგა და კომიქსები",
   "readingList.type.label": "სიახლის ტიპი",
   "readingList.type.stories": "მოთხოვნები",

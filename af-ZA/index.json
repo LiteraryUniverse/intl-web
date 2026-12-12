@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Hierdie vertaling is met KI gegenereer en is nog nie deur die skrywer of 'n gelisensieerde vertaler as hersien gemerk nie. Sommige betekenis of literêre nuanse kan onakkuraat wees.",
   "readingList.addItem.noOwnComics": "Jy het nog geen manga of strokiesprente nie",
   "readingList.title": "Leeslys",
+  "readingList.cover.workCount": "{count, plural, one {# werk} other {# werke}}",
   "readingList.type.comics": "Manga & strokiesprente",
   "readingList.type.label": "Lys tipe",
   "readingList.type.stories": "Stories",

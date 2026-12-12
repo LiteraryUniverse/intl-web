@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Tento překlad byl vytvořen pomocí AI a autor ani licencovaný překladatel jej zatím neoznačil jako zkontrolovaný. Některé významy nebo literární nuance mohou být nepřesné.",
   "readingList.addItem.noOwnComics": "Zatím nemáte žádnou mangu ani komiks",
   "readingList.title": "Seznamy četby",
+  "readingList.cover.workCount": "{count, plural, one {# dílo} few {# díla} many {# díla} other {# děl}}",
   "readingList.type.comics": "Manga a komiksy",
   "readingList.type.label": "Typ seznamu",
   "readingList.type.stories": "Příběhy",

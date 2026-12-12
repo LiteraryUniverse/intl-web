@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Этот перевод создан с помощью ИИ и ещё не отмечен как проверенный автором или лицензированным переводчиком. Некоторые смыслы или литературные нюансы могут быть переданы неточно.",
   "readingList.addItem.noOwnComics": "У вас пока нет манги или комиксов",
   "readingList.title": "Список литературы",
+  "readingList.cover.workCount": "{count, plural, one {# произведение} few {# произведения} many {# произведений} other {# произведения}}",
   "readingList.type.comics": "Манга и комиксы",
   "readingList.type.label": "Тип списка",
   "readingList.type.stories": "Истории",

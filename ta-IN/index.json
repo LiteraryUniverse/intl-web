@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "இந்த மொழிபெயர்ப்பு AI மூலம் உருவாக்கப்பட்டது; ஆசிரியர் அல்லது உரிமம் பெற்ற மொழிபெயர்ப்பாளர் இன்னும் இதை மதிப்பாய்வு செய்ததாகக் குறிக்கவில்லை. சில பொருள்களும் இலக்கிய நுணுக்கங்களும் துல்லியமாக இல்லாமல் இருக்கலாம்.",
   "readingList.addItem.noOwnComics": "உங்களிடம் இன்னும் மாங்கா அல்லது காமிக்ஸ் இல்லை",
   "readingList.title": "பட்டியல்",
+  "readingList.cover.workCount": "{count, plural, one {# படைப்பு} other {# படைப்புகள்}}",
   "readingList.type.comics": "மாங்கா மற்றும் காமிக்ஸ்",
   "readingList.type.label": "பட்டியல் வகை",
   "readingList.type.stories": "கதைகள்",

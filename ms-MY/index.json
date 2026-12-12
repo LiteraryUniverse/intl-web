@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Terjemahan ini dijana menggunakan AI dan belum ditandakan sebagai telah disemak oleh penulis atau penterjemah berlesen. Sesetengah makna atau nuansa sastera mungkin tidak tepat.",
   "readingList.addItem.noOwnComics": "Anda belum mempunyai manga atau komik",
   "readingList.title": "Senarai bacaan",
+  "readingList.cover.workCount": "{count, plural, other {# karya}}",
   "readingList.type.comics": "Manga & komik",
   "readingList.type.label": "Jenis senarai",
   "readingList.type.stories": "Cerita",

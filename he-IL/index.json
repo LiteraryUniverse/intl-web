@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "התרגום הזה נוצר באמצעות AI ועדיין לא סומן כנבדק על ידי המחבר או מתרגם מורשה. ייתכן שחלק מהמשמעות או מהניואנסים הספרותיים אינם מדויקים.",
   "readingList.addItem.noOwnComics": "אין לכם עדיין מנגה או קומיקס",
   "readingList.title": "רשימת קריאה",
+  "readingList.cover.workCount": "{count, plural, one {יצירה אחת} two {שתי יצירות} other {# יצירות}}",
   "readingList.type.comics": "מנגה וקומיקס",
   "readingList.type.label": "סוג רשימה",
   "readingList.type.stories": "סיפורים",

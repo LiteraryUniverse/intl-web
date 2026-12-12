@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Ezt a fordítást MI segítségével készítették, és a szerző vagy engedéllyel rendelkező fordító még nem jelölte átnézettnek. Előfordulhat, hogy egyes jelentések vagy irodalmi árnyalatok pontatlanok.",
   "readingList.addItem.noOwnComics": "Még nincs mangád vagy képregényed",
   "readingList.title": "Olvasási lista",
+  "readingList.cover.workCount": "{count, plural, one {# mű} other {# mű}}",
   "readingList.type.comics": "Manga és képregények",
   "readingList.type.label": "Lista típus",
   "readingList.type.stories": "Történetek",

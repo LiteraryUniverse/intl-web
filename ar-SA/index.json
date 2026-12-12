@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "أُنشئت هذه الترجمة باستخدام الذكاء الاصطناعي ولم يضع عليها المؤلف أو مترجم مرخَّص علامة المراجعة بعد. قد يكون بعض المعنى أو الفروق الأدبية غير دقيق.",
   "readingList.addItem.noOwnComics": "ليس لديك أي مانغا أو قصص مصورة بعد",
   "readingList.title": "قائمة القراءة",
+  "readingList.cover.workCount": "{count, plural, zero {لا أعمال} one {عمل واحد} two {عملان} few {# أعمال} many {# عملًا} other {# عمل}}",
   "readingList.type.comics": "المانغا والقصص المصورة",
   "readingList.type.label": "نوع القائمة",
   "readingList.type.stories": "قصص",

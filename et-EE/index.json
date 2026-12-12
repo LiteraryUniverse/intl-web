@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "See tõlge loodi AI abil ning autor või litsentsitud tõlkija pole seda veel üle vaadatuks märkinud. Mõni tähendus või kirjanduslik nüanss võib olla ebatäpne.",
   "readingList.addItem.noOwnComics": "Sul pole veel ühtegi mangat ega koomiksit",
   "readingList.title": "Lugemisnimekiri",
+  "readingList.cover.workCount": "{count, plural, one {# teos} other {# teost}}",
   "readingList.type.comics": "Manga ja koomiksid",
   "readingList.type.label": "Loendi tüüp",
   "readingList.type.stories": "Lood",

@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Denne oversættelse er genereret med AI og er endnu ikke markeret som gennemgået af forfatteren eller en autoriseret oversætter. Noget af betydningen eller de litterære nuancer kan være upræcise.",
   "readingList.addItem.noOwnComics": "Du har endnu ingen manga eller tegneserier",
   "readingList.title": "Læseliste",
+  "readingList.cover.workCount": "{count, plural, one {# værk} other {# værker}}",
   "readingList.type.comics": "Manga & tegneserier",
   "readingList.type.label": "Listetype",
   "readingList.type.stories": "Historier",

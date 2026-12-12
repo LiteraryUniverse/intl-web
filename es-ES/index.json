@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Esta traducción se generó con IA y el autor o un traductor con licencia aún no la ha marcado como revisada. Es posible que algunos significados o matices literarios sean inexactos.",
   "readingList.addItem.noOwnComics": "Todavía no tienes ningún manga ni cómic",
   "readingList.title": "Lista de lectura",
+  "readingList.cover.workCount": "{count, plural, one {# obra} other {# obras}}",
   "readingList.type.comics": "Manga y cómics",
   "readingList.type.label": "Tipo de lista",
   "readingList.type.stories": "Historias",

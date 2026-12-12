@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Diese Übersetzung wurde mit KI erstellt und noch nicht vom Autor oder einem lizenzierten Übersetzer als geprüft markiert. Manche Bedeutungen oder literarischen Nuancen können ungenau sein.",
   "readingList.addItem.noOwnComics": "Du hast noch keine Manga oder Comics",
   "readingList.title": "Leseliste",
+  "readingList.cover.workCount": "{count, plural, one {# Werk} other {# Werke}}",
   "readingList.type.comics": "Manga & Comics",
   "readingList.type.label": "Listentyp",
   "readingList.type.stories": "Geschichten",

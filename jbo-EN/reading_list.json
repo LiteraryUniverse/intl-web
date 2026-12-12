@@ -1,6 +1,7 @@
 {
   "readingList.addItem.noOwnComics": "do na ponse lo Manga ja pixra lisri",
   "readingList.title": "Le lisri",
+  "readingList.cover.workCount": "{count, plural, other {# lo se finti}}",
   "readingList.type.comics": "Manga .e pixra lisri",
   "readingList.type.label": "lojban",
   "readingList.type.stories": "lisri",

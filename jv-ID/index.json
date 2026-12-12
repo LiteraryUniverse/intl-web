@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Terjemahan iki digawe nganggo AI lan durung ditandhani wis dipriksa dening panulis utawa penerjemah sing duwe lisensi. Sawetara makna utawa nuansa sastra bisa uga ora akurat.",
   "readingList.addItem.noOwnComics": "Sampeyan durung duwe manga utawa komik",
   "readingList.title": "Dhaptar wacan",
+  "readingList.cover.workCount": "{count, plural, other {# karya}}",
   "readingList.type.comics": "Manga & komik",
   "readingList.type.label": "Jinis dhaptar",
   "readingList.type.stories": "Crita",

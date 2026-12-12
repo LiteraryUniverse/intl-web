@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "ई अनुवाद AI सँ बनाओल गेल छल आ लेखक वा लाइसेंस प्राप्त अनुवादक एकरा एखन धरि समीक्षित चिह्नित नहि कएने छथि। किछु अर्थ वा साहित्यिक बारीकी सटीक नहि भऽ सकैत अछि।",
   "readingList.addItem.noOwnComics": "अहाँ लग एखनो कोनो मंगा वा कॉमिक्स नहि अछि",
   "readingList.title": "पढ़ने की सूची",
+  "readingList.cover.workCount": "{count, plural, one {# रचना} other {# रचना}}",
   "readingList.type.comics": "मंगा आ कॉमिक्स",
   "readingList.type.label": "सूची प्रकार",
   "readingList.type.stories": "कथाएँ",

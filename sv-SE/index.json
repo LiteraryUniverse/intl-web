@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Den här översättningen har skapats med AI och har ännu inte markerats som granskad av författaren eller en licensierad översättare. Viss betydelse eller litterär nyans kan vara felaktig.",
   "readingList.addItem.noOwnComics": "Du har inga manga eller serier ännu",
   "readingList.title": "Läslista",
+  "readingList.cover.workCount": "{count, plural, one {# verk} other {# verk}}",
   "readingList.type.comics": "Manga & serier",
   "readingList.type.label": "Listtyp",
   "readingList.type.stories": "Berättelser",

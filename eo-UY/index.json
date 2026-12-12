@@ -6387,6 +6387,7 @@
   "reader.aiTranslation.notReviewed.body": "Ĉi tiu traduko estis generita per AI kaj ankoraŭ ne estis markita kiel reviziita de la aŭtoro aŭ rajtigita tradukisto. Iuj sencoj aŭ literaturaj nuancoj eble estas malprecizaj.",
   "readingList.addItem.noOwnComics": "Vi ankoraŭ ne havas mangaojn aŭ komiksojn",
   "readingList.title": "Legolisto",
+  "readingList.cover.workCount": "{count, plural, one {# verko} other {# verkoj}}",
   "readingList.type.comics": "Mangaoj kaj komiksoj",
   "readingList.type.label": "Listo de tipo",
   "readingList.type.stories": "Rakontoj",
