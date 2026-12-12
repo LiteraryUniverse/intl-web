@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Tambah menyang dhaptar pepénginan",
+  "wishlist.saved": "Ing dhaptar pepénginanmu",
+  "wishlist.drops": "Rega mudhun",
+  "wishlist.finish": "Nalika crita rampung",
   "discovery.row.finishedAt": "Rampung {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, other {# crita}}",
   "discover.search.hasComicAdaptation": "Duwe adaptasi manga utawa komik",

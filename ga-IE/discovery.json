@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Cuir leis an liosta mianta",
+  "wishlist.saved": "Ar do liosta mianta",
+  "wishlist.drops": "Laghduithe praghais",
+  "wishlist.finish": "Nuair a bheidh an scéal críochnaithe",
   "discovery.row.finishedAt": "Críochnaithe {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, other {# scéal}}",
   "discover.search.hasComicAdaptation": "Tá oiriúnú manga nó greannáin aige",

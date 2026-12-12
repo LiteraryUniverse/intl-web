@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Føj til ønskelisten",
+  "wishlist.saved": "På din ønskeliste",
+  "wishlist.drops": "Prisfald",
+  "wishlist.finish": "Når historien er færdig",
   "discovery.row.finishedAt": "Afsluttet den {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {# historie} other {# historier}}",
   "discover.search.hasComicAdaptation": "Har en manga- eller tegneserieadaption",

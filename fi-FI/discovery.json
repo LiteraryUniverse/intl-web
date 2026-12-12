@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Lisää toivelistalle",
+  "wishlist.saved": "Toivelistallasi",
+  "wishlist.drops": "Hinnanalennukset",
+  "wishlist.finish": "Kun tarina valmistuu",
   "discovery.row.finishedAt": "Valmistui {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {# tarina} other {# tarinaa}}",
   "discover.search.hasComicAdaptation": "Sillä on manga- tai sarjakuvasovitus",

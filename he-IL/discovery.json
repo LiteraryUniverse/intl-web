@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "הוספה לרשימת המשאלות",
+  "wishlist.saved": "ברשימת המשאלות שלך",
+  "wishlist.drops": "ירידות מחיר",
+  "wishlist.finish": "כשהסיפור יושלם",
   "discovery.row.finishedAt": "הסתיים ב־{date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {סיפור אחד} two {שני סיפורים} other {# סיפורים}}",
   "discover.search.hasComicAdaptation": "יש עיבוד מנגה או קומיקס",

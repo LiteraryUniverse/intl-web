@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "ಬಯಕೆಯ ಪಟ್ಟಿಗೆ ಸೇರಿಸಿ",
+  "wishlist.saved": "ನಿಮ್ಮ ಬಯಕೆಯ ಪಟ್ಟಿಯಲ್ಲಿದೆ",
+  "wishlist.drops": "ಬೆಲೆ ಇಳಿಕೆ",
+  "wishlist.finish": "ಕಥೆ ಪೂರ್ಣಗೊಂಡಾಗ",
   "discovery.row.finishedAt": "{date, date, medium} ರಂದು ಮುಗಿದಿದೆ",
   "discovery.row.storiesCount": "{num, plural, one {# ಕಥೆ} other {# ಕಥೆಗಳು}}",
   "discover.search.hasComicAdaptation": "ಮಂಗಾ ಅಥವಾ ಕಾಮಿಕ್ ರೂಪಾಂತರವಿದೆ",

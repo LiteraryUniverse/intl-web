@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "ইচ্ছা তালিকাত যোগ কৰক",
+  "wishlist.saved": "আপোনাৰ ইচ্ছা তালিকাত আছে",
+  "wishlist.drops": "মূল্য হ্ৰাস",
+  "wishlist.finish": "কাহিনী শেষ হ’লে",
   "discovery.row.finishedAt": "{date, date, medium} ত সমাপ্ত",
   "discovery.row.storiesCount": "{num, plural, one {# টা কাহিনী} other {# টা কাহিনী}}",
   "discover.search.hasComicAdaptation": "মাংগা বা কমিক ৰূপান্তৰ আছে",

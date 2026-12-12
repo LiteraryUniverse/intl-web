@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Wewehin ka daftar pikayunan",
+  "wishlist.saved": "Ring daftar pikayunan Ragane",
+  "wishlist.drops": "Rega tuun",
+  "wishlist.finish": "Yening satua sampun puput",
   "discovery.row.finishedAt": "Puput {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, other {# satua}}",
   "discover.search.hasComicAdaptation": "Madué adaptasi manga utawi komik",

@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Lägg till i önskelistan",
+  "wishlist.saved": "På din önskelista",
+  "wishlist.drops": "Prissänkningar",
+  "wishlist.finish": "När berättelsen är färdig",
   "discovery.row.finishedAt": "Avslutad den {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {# berättelse} other {# berättelser}}",
   "discover.search.hasComicAdaptation": "Har en manga- eller serieadaption",

@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Προσθήκη στη λίστα επιθυμιών",
+  "wishlist.saved": "Στη λίστα επιθυμιών σου",
+  "wishlist.drops": "Πτώσεις τιμής",
+  "wishlist.finish": "Όταν ολοκληρωθεί η ιστορία",
   "discovery.row.finishedAt": "Ολοκληρώθηκε στις {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {# ιστορία} other {# ιστορίες}}",
   "discover.search.hasComicAdaptation": "Έχει διασκευή manga ή κόμικ",

@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "เพิ่มในรายการที่อยากได้",
+  "wishlist.saved": "อยู่ในรายการที่อยากได้ของคุณ",
+  "wishlist.drops": "ราคาลดลง",
+  "wishlist.finish": "เมื่อเรื่องจบ",
   "discovery.row.finishedAt": "จบเมื่อ {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, other {# เรื่อง}}",
   "discover.search.hasComicAdaptation": "มีฉบับดัดแปลงเป็นมังงะหรือการ์ตูน",

@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Idagdag sa listahan ng mga gusto",
+  "wishlist.saved": "Nasa listahan mo ng mga gusto",
+  "wishlist.drops": "Pagbaba ng presyo",
+  "wishlist.finish": "Kapag natapos ang kuwento",
   "discovery.row.finishedAt": "Natapos noong {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {# kwento} other {# kwento}}",
   "discover.search.hasComicAdaptation": "May adaptasyong manga o komiks",

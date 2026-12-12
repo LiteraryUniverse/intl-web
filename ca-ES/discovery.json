@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Afegeix a la llista de desitjos",
+  "wishlist.saved": "A la teva llista de desitjos",
+  "wishlist.drops": "Baixades de preu",
+  "wishlist.finish": "Quan s’acabi la història",
   "discovery.row.finishedAt": "Finalitzada el {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {# història} many {# d’històries} other {# històries}}",
   "discover.search.hasComicAdaptation": "Té una adaptació de manga o còmic",
