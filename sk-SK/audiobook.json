@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Podobnosť",
   "audiobook.narration.changed": "Text sa zmenil",
   "audiobook.narration.existing": "Existujúca nahrávka",
-  "audiobook.narration.cost": "Pri vytváraní aj opakovaní sa text posiela do ElevenLabs a môžu sa čerpať kredity."
+  "audiobook.narration.cost": "Pri vytváraní aj opakovaní sa text posiela do ElevenLabs a môžu sa čerpať kredity.",
+  "audiobook.narration.limit": "Kapitola je príliš dlhá",
+  "audiobook.narration.credits": "Minuli sa kredity ElevenLabs",
+  "audiobook.narration.rate": "Príliš veľa požiadaviek. Skúste to neskôr.",
+  "audiobook.narration.unconfirmed": "Vytvorenie zvuku nebolo potvrdené. ElevenLabs vám už mohol odpočítať kredity."
 }

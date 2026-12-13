@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Pagkakatulad",
   "audiobook.narration.changed": "Nagbago ang teksto",
   "audiobook.narration.existing": "Kasalukuyang audio",
-  "audiobook.narration.cost": "Ang paggawa at muling pagsubok ay nagpapadala ng teksto sa ElevenLabs at maaaring gumamit ng mga kredito."
+  "audiobook.narration.cost": "Ang paggawa at muling pagsubok ay nagpapadala ng teksto sa ElevenLabs at maaaring gumamit ng mga kredito.",
+  "audiobook.narration.limit": "Masyadong mahaba ang kabanata",
+  "audiobook.narration.credits": "Ubos na ang mga credit sa ElevenLabs",
+  "audiobook.narration.rate": "Napakaraming kahilingan. Subukan ulit mamaya.",
+  "audiobook.narration.unconfirmed": "Hindi nakumpirma ang audio. Maaaring siningil ka na ng ElevenLabs."
 }

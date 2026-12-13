@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Podobnost",
   "audiobook.narration.changed": "Text se změnil",
   "audiobook.narration.existing": "Stávající nahrávka",
-  "audiobook.narration.cost": "Při vytváření i opakování se text odesílá do ElevenLabs a mohou se čerpat kredity."
+  "audiobook.narration.cost": "Při vytváření i opakování se text odesílá do ElevenLabs a mohou se čerpat kredity.",
+  "audiobook.narration.limit": "Kapitola je příliš dlouhá",
+  "audiobook.narration.credits": "Došly kredity ElevenLabs",
+  "audiobook.narration.rate": "Příliš mnoho požadavků. Zkuste to později.",
+  "audiobook.narration.unconfirmed": "Vytvoření audia nebylo potvrzeno. ElevenLabs už vám mohlo odečíst kredity."
 }

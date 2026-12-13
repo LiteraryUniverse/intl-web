@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "דמיון",
   "audiobook.narration.changed": "הטקסט השתנה",
   "audiobook.narration.existing": "שמע קיים",
-  "audiobook.narration.cost": "יצירה וניסיונות חוזרים שולחים טקסט ל־ElevenLabs ועשויים לצרוך קרדיטים."
+  "audiobook.narration.cost": "יצירה וניסיונות חוזרים שולחים טקסט ל־ElevenLabs ועשויים לצרוך קרדיטים.",
+  "audiobook.narration.limit": "הפרק ארוך מדי",
+  "audiobook.narration.credits": "נגמרו הקרדיטים ב־ElevenLabs",
+  "audiobook.narration.rate": "יותר מדי בקשות. נסו שוב מאוחר יותר.",
+  "audiobook.narration.unconfirmed": "יצירת השמע לא אושרה. ייתכן שכבר חויבתם על ידי ElevenLabs."
 }

@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Kemiripan",
   "audiobook.narration.changed": "Teks berubah",
   "audiobook.narration.existing": "Audio yang ada",
-  "audiobook.narration.cost": "Pembuatan dan percobaan ulang mengirim teks ke ElevenLabs dan dapat menggunakan kredit."
+  "audiobook.narration.cost": "Pembuatan dan percobaan ulang mengirim teks ke ElevenLabs dan dapat menggunakan kredit.",
+  "audiobook.narration.limit": "Bab terlalu panjang",
+  "audiobook.narration.credits": "Kredit ElevenLabs habis",
+  "audiobook.narration.rate": "Terlalu banyak permintaan. Coba lagi nanti.",
+  "audiobook.narration.unconfirmed": "Audio belum dikonfirmasi. ElevenLabs mungkin sudah menagih Anda."
 }

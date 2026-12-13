@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Similitud",
   "audiobook.narration.changed": "Text modificat",
   "audiobook.narration.existing": "Àudio existent",
-  "audiobook.narration.cost": "La generació i els reintents envien text a ElevenLabs i poden consumir crèdits."
+  "audiobook.narration.cost": "La generació i els reintents envien text a ElevenLabs i poden consumir crèdits.",
+  "audiobook.narration.limit": "Capítol massa llarg",
+  "audiobook.narration.credits": "No queden crèdits d’ElevenLabs",
+  "audiobook.narration.rate": "Massa sol·licituds. Torna-ho a provar més tard.",
+  "audiobook.narration.unconfirmed": "Àudio sense confirmar. És possible que ElevenLabs t’hagi cobrat."
 }

@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Lighed",
   "audiobook.narration.changed": "Teksten er ændret",
   "audiobook.narration.existing": "Eksisterende lyd",
-  "audiobook.narration.cost": "Generering og nye forsøg sender tekst til ElevenLabs og kan bruge kreditter."
+  "audiobook.narration.cost": "Generering og nye forsøg sender tekst til ElevenLabs og kan bruge kreditter.",
+  "audiobook.narration.limit": "Kapitlet er for langt",
+  "audiobook.narration.credits": "Ingen ElevenLabs-kreditter tilbage",
+  "audiobook.narration.rate": "For mange anmodninger. Prøv igen senere.",
+  "audiobook.narration.unconfirmed": "Lyden er ikke bekræftet. ElevenLabs kan have trukket betaling."
 }

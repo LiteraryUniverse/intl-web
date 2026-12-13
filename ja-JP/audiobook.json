@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "類似度",
   "audiobook.narration.changed": "本文に変更あり",
   "audiobook.narration.existing": "既存の音声",
-  "audiobook.narration.cost": "生成時や再試行時には文章がElevenLabsに送信され、クレジットが消費される場合があります。"
+  "audiobook.narration.cost": "生成時や再試行時には文章がElevenLabsに送信され、クレジットが消費される場合があります。",
+  "audiobook.narration.limit": "章が長すぎます",
+  "audiobook.narration.credits": "ElevenLabs のクレジットが残っていません",
+  "audiobook.narration.rate": "リクエストが多すぎます。しばらくしてから再試行してください。",
+  "audiobook.narration.unconfirmed": "音声の生成を確認できません。ElevenLabs で課金された可能性があります。"
 }

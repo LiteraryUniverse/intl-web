@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Similarity",
   "audiobook.narration.changed": "Text changed",
   "audiobook.narration.existing": "Existing audio",
-  "audiobook.narration.cost": "Generation and retries send text to ElevenLabs and may use credits."
+  "audiobook.narration.cost": "Generation and retries send text to ElevenLabs and may use credits.",
+  "audiobook.narration.limit": "Chapter too long",
+  "audiobook.narration.credits": "No ElevenLabs credits left",
+  "audiobook.narration.rate": "Too many requests. Try again later.",
+  "audiobook.narration.unconfirmed": "Audio unconfirmed. ElevenLabs may have charged you."
 }

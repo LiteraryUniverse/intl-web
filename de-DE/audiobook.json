@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Ähnlichkeit",
   "audiobook.narration.changed": "Text geändert",
   "audiobook.narration.existing": "Vorhandene Aufnahme",
-  "audiobook.narration.cost": "Beim Erstellen und bei erneuten Versuchen wird Text an ElevenLabs gesendet. Dabei können Credits verbraucht werden."
+  "audiobook.narration.cost": "Beim Erstellen und bei erneuten Versuchen wird Text an ElevenLabs gesendet. Dabei können Credits verbraucht werden.",
+  "audiobook.narration.limit": "Kapitel zu lang",
+  "audiobook.narration.credits": "Kein ElevenLabs-Guthaben mehr",
+  "audiobook.narration.rate": "Zu viele Anfragen. Versuche es später erneut.",
+  "audiobook.narration.unconfirmed": "Audio nicht bestätigt. ElevenLabs hat eventuell schon Guthaben abgezogen."
 }

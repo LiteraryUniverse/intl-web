@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Panašumas",
   "audiobook.narration.changed": "Tekstas pakeistas",
   "audiobook.narration.existing": "Esamas įrašas",
-  "audiobook.narration.cost": "Kuriant ir kartojant bandymą tekstas siunčiamas į „ElevenLabs“ ir gali būti naudojami kreditai."
+  "audiobook.narration.cost": "Kuriant ir kartojant bandymą tekstas siunčiamas į „ElevenLabs“ ir gali būti naudojami kreditai.",
+  "audiobook.narration.limit": "Skyrius per ilgas",
+  "audiobook.narration.credits": "Nebėra „ElevenLabs“ kreditų",
+  "audiobook.narration.rate": "Per daug užklausų. Bandykite vėliau.",
+  "audiobook.narration.unconfirmed": "Garsas nepatvirtintas. „ElevenLabs“ jau galėjo nuskaičiuoti mokestį."
 }

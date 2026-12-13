@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Сходство",
   "audiobook.narration.changed": "Текст изменён",
   "audiobook.narration.existing": "Текущая запись",
-  "audiobook.narration.cost": "При создании и повторных попытках текст отправляется в ElevenLabs и могут списываться кредиты."
+  "audiobook.narration.cost": "При создании и повторных попытках текст отправляется в ElevenLabs и могут списываться кредиты.",
+  "audiobook.narration.limit": "Глава слишком длинная",
+  "audiobook.narration.credits": "Кредиты ElevenLabs закончились",
+  "audiobook.narration.rate": "Слишком много запросов. Повторите попытку позже.",
+  "audiobook.narration.unconfirmed": "Создание аудио не подтверждено. ElevenLabs мог списать средства."
 }

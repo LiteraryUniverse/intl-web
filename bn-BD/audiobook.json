@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "সাদৃশ্য",
   "audiobook.narration.changed": "লেখা বদলেছে",
   "audiobook.narration.existing": "বিদ্যমান অডিও",
-  "audiobook.narration.cost": "তৈরি বা পুনরায় চেষ্টা করলে লেখা ElevenLabs-এ পাঠানো হয় এবং ক্রেডিট খরচ হতে পারে।"
+  "audiobook.narration.cost": "তৈরি বা পুনরায় চেষ্টা করলে লেখা ElevenLabs-এ পাঠানো হয় এবং ক্রেডিট খরচ হতে পারে।",
+  "audiobook.narration.limit": "অধ্যায়টি খুব বড়",
+  "audiobook.narration.credits": "ElevenLabs ক্রেডিট শেষ",
+  "audiobook.narration.rate": "অনেক বেশি অনুরোধ। পরে আবার চেষ্টা করুন।",
+  "audiobook.narration.unconfirmed": "অডিও নিশ্চিত হয়নি। ElevenLabs খরচ কেটে থাকতে পারে।"
 }

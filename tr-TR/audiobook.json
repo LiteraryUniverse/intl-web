@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Benzerlik",
   "audiobook.narration.changed": "Metin değişti",
   "audiobook.narration.existing": "Mevcut ses",
-  "audiobook.narration.cost": "Oluşturma ve yeniden deneme sırasında metin ElevenLabs’e gönderilir ve kredi harcanabilir."
+  "audiobook.narration.cost": "Oluşturma ve yeniden deneme sırasında metin ElevenLabs’e gönderilir ve kredi harcanabilir.",
+  "audiobook.narration.limit": "Bölüm çok uzun",
+  "audiobook.narration.credits": "ElevenLabs kredisi kalmadı",
+  "audiobook.narration.rate": "Çok fazla istek. Daha sonra tekrar deneyin.",
+  "audiobook.narration.unconfirmed": "Ses oluşturma doğrulanmadı. ElevenLabs ücret almış olabilir."
 }

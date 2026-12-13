@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "ความคล้ายคลึง",
   "audiobook.narration.changed": "ข้อความมีการเปลี่ยนแปลง",
   "audiobook.narration.existing": "เสียงที่มีอยู่",
-  "audiobook.narration.cost": "การสร้างและการลองใหม่จะส่งข้อความไปยัง ElevenLabs และอาจใช้เครดิต"
+  "audiobook.narration.cost": "การสร้างและการลองใหม่จะส่งข้อความไปยัง ElevenLabs และอาจใช้เครดิต",
+  "audiobook.narration.limit": "บทยาวเกินไป",
+  "audiobook.narration.credits": "เครดิต ElevenLabs หมดแล้ว",
+  "audiobook.narration.rate": "มีคำขอมากเกินไป โปรดลองอีกครั้งภายหลัง",
+  "audiobook.narration.unconfirmed": "ยังไม่ยืนยันการสร้างเสียง ElevenLabs อาจเรียกเก็บเงินแล้ว"
 }

@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Gelijkenis",
   "audiobook.narration.changed": "Tekst gewijzigd",
   "audiobook.narration.existing": "Bestaande audio",
-  "audiobook.narration.cost": "Bij het genereren en opnieuw proberen wordt tekst naar ElevenLabs gestuurd. Dit kan credits kosten."
+  "audiobook.narration.cost": "Bij het genereren en opnieuw proberen wordt tekst naar ElevenLabs gestuurd. Dit kan credits kosten.",
+  "audiobook.narration.limit": "Hoofdstuk te lang",
+  "audiobook.narration.credits": "Geen ElevenLabs-tegoed meer",
+  "audiobook.narration.rate": "Te veel verzoeken. Probeer het later opnieuw.",
+  "audiobook.narration.unconfirmed": "Audio niet bevestigd. ElevenLabs heeft mogelijk al kosten in rekening gebracht."
 }

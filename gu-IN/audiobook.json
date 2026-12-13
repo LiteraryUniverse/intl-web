@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "સમાનતા",
   "audiobook.narration.changed": "લખાણ બદલાયું",
   "audiobook.narration.existing": "હાલનો ઑડિયો",
-  "audiobook.narration.cost": "બનાવતી વખતે અને ફરી પ્રયાસ કરતી વખતે લખાણ ElevenLabs ને મોકલાય છે અને ક્રેડિટ વપરાઈ શકે છે."
+  "audiobook.narration.cost": "બનાવતી વખતે અને ફરી પ્રયાસ કરતી વખતે લખાણ ElevenLabs ને મોકલાય છે અને ક્રેડિટ વપરાઈ શકે છે.",
+  "audiobook.narration.limit": "પ્રકરણ ખૂબ લાંબું છે",
+  "audiobook.narration.credits": "ElevenLabs ક્રેડિટ ખૂટી ગઈ છે",
+  "audiobook.narration.rate": "ઘણી બધી વિનંતીઓ. પછીથી ફરી પ્રયાસ કરો.",
+  "audiobook.narration.unconfirmed": "ઑડિયોની પુષ્ટિ થઈ નથી. ElevenLabs એ શુલ્ક લીધું હોઈ શકે છે."
 }

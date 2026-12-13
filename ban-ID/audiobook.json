@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Kamiripan",
   "audiobook.narration.changed": "Teks sampun mauah",
   "audiobook.narration.existing": "Audio sane sampun wenten",
-  "audiobook.narration.cost": "Ngaryanin miwah nyoba malih ngirim teks ka ElevenLabs tur prasida nganggén krédit."
+  "audiobook.narration.cost": "Ngaryanin miwah nyoba malih ngirim teks ka ElevenLabs tur prasida nganggén krédit.",
+  "audiobook.narration.limit": "Bab kalintang lantang",
+  "audiobook.narration.credits": "Kredit ElevenLabs sampun telas",
+  "audiobook.narration.rate": "Pangidih kalintang akéh. Cobi malih nyanan.",
+  "audiobook.narration.unconfirmed": "Audio durung pasti. ElevenLabs minab sampun ngambil biaya."
 }

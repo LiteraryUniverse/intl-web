@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "相似度",
   "audiobook.narration.changed": "文字已變更",
   "audiobook.narration.existing": "現有音訊",
-  "audiobook.narration.cost": "產生和重試時會將文字傳送至 ElevenLabs，並可能消耗點數。"
+  "audiobook.narration.cost": "產生和重試時會將文字傳送至 ElevenLabs，並可能消耗點數。",
+  "audiobook.narration.limit": "章節過長",
+  "audiobook.narration.credits": "ElevenLabs 點數已用完",
+  "audiobook.narration.rate": "請求過多，請稍後再試。",
+  "audiobook.narration.unconfirmed": "尚未確認音訊是否產生。ElevenLabs 可能已扣款。"
 }

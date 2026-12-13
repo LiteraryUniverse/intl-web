@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Similarité",
   "audiobook.narration.changed": "Texte modifié",
   "audiobook.narration.existing": "Audio existant",
-  "audiobook.narration.cost": "La génération et les nouvelles tentatives envoient le texte à ElevenLabs et peuvent consommer des crédits."
+  "audiobook.narration.cost": "La génération et les nouvelles tentatives envoient le texte à ElevenLabs et peuvent consommer des crédits.",
+  "audiobook.narration.limit": "Chapitre trop long",
+  "audiobook.narration.credits": "Plus de crédits ElevenLabs",
+  "audiobook.narration.rate": "Trop de requêtes. Réessayez plus tard.",
+  "audiobook.narration.unconfirmed": "Audio non confirmé. ElevenLabs a peut-être déjà débité votre compte."
 }

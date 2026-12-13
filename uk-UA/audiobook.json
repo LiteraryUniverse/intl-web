@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Подібність",
   "audiobook.narration.changed": "Текст змінився",
   "audiobook.narration.existing": "Наявний запис",
-  "audiobook.narration.cost": "Під час створення та повторних спроб текст надсилається до ElevenLabs і можуть витрачатися кредити."
+  "audiobook.narration.cost": "Під час створення та повторних спроб текст надсилається до ElevenLabs і можуть витрачатися кредити.",
+  "audiobook.narration.limit": "Розділ задовгий",
+  "audiobook.narration.credits": "Кредити ElevenLabs закінчилися",
+  "audiobook.narration.rate": "Забагато запитів. Спробуйте пізніше.",
+  "audiobook.narration.unconfirmed": "Створення аудіо не підтверджено. ElevenLabs міг списати кошти."
 }

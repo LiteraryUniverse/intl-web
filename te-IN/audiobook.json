@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "పోలిక",
   "audiobook.narration.changed": "పాఠం మారింది",
   "audiobook.narration.existing": "ప్రస్తుత ఆడియో",
-  "audiobook.narration.cost": "రూపొందించినప్పుడు, మళ్లీ ప్రయత్నించినప్పుడు పాఠం ElevenLabsకి పంపబడుతుంది. క్రెడిట్‌లు ఖర్చు కావచ్చు."
+  "audiobook.narration.cost": "రూపొందించినప్పుడు, మళ్లీ ప్రయత్నించినప్పుడు పాఠం ElevenLabsకి పంపబడుతుంది. క్రెడిట్‌లు ఖర్చు కావచ్చు.",
+  "audiobook.narration.limit": "అధ్యాయం చాలా పొడవుగా ఉంది",
+  "audiobook.narration.credits": "ElevenLabs క్రెడిట్‌లు అయిపోయాయి",
+  "audiobook.narration.rate": "చాలా అభ్యర్థనలు. తర్వాత మళ్లీ ప్రయత్నించండి.",
+  "audiobook.narration.unconfirmed": "ఆడియో నిర్ధారణ కాలేదు. ElevenLabs రుసుము వసూలు చేసి ఉండవచ్చు."
 }

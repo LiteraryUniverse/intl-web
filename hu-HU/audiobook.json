@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Hasonlóság",
   "audiobook.narration.changed": "A szöveg módosult",
   "audiobook.narration.existing": "Meglévő hang",
-  "audiobook.narration.cost": "A létrehozás és az újrapróbálkozás szöveget küld az ElevenLabsnak, és krediteket használhat fel."
+  "audiobook.narration.cost": "A létrehozás és az újrapróbálkozás szöveget küld az ElevenLabsnak, és krediteket használhat fel.",
+  "audiobook.narration.limit": "Túl hosszú fejezet",
+  "audiobook.narration.credits": "Elfogytak az ElevenLabs-kreditek",
+  "audiobook.narration.rate": "Túl sok kérés. Próbáld újra később.",
+  "audiobook.narration.unconfirmed": "A hang elkészítése nincs megerősítve. Az ElevenLabs már levonhatta a díjat."
 }

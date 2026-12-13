@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Ooreenkoms",
   "audiobook.narration.changed": "Teks verander",
   "audiobook.narration.existing": "Bestaande klank",
-  "audiobook.narration.cost": "Skep en herprobeer stuur teks na ElevenLabs en kan krediete gebruik."
+  "audiobook.narration.cost": "Skep en herprobeer stuur teks na ElevenLabs en kan krediete gebruik.",
+  "audiobook.narration.limit": "Hoofstuk te lank",
+  "audiobook.narration.credits": "Geen ElevenLabs-krediete oor nie",
+  "audiobook.narration.rate": "Te veel versoeke. Probeer later weer.",
+  "audiobook.narration.unconfirmed": "Oudio onbevestig. ElevenLabs het jou dalk gehef."
 }

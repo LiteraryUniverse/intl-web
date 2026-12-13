@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "समानता",
   "audiobook.narration.changed": "पाठ बदलियो",
   "audiobook.narration.existing": "हालको अडियो",
-  "audiobook.narration.cost": "बनाउँदा र फेरि प्रयास गर्दा पाठ ElevenLabs मा पठाइन्छ र क्रेडिट खर्च हुन सक्छ।"
+  "audiobook.narration.cost": "बनाउँदा र फेरि प्रयास गर्दा पाठ ElevenLabs मा पठाइन्छ र क्रेडिट खर्च हुन सक्छ।",
+  "audiobook.narration.limit": "अध्याय धेरै लामो छ",
+  "audiobook.narration.credits": "ElevenLabs क्रेडिट सकियो",
+  "audiobook.narration.rate": "धेरै अनुरोधहरू। पछि फेरि प्रयास गर्नुहोस्।",
+  "audiobook.narration.unconfirmed": "अडियो पुष्टि भएको छैन। ElevenLabs ले शुल्क लिएको हुन सक्छ।"
 }

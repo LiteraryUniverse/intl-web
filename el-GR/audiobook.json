@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Ομοιότητα",
   "audiobook.narration.changed": "Το κείμενο άλλαξε",
   "audiobook.narration.existing": "Υπάρχων ήχος",
-  "audiobook.narration.cost": "Η δημιουργία και οι επαναλήψεις στέλνουν κείμενο στο ElevenLabs και μπορεί να καταναλώσουν μονάδες."
+  "audiobook.narration.cost": "Η δημιουργία και οι επαναλήψεις στέλνουν κείμενο στο ElevenLabs και μπορεί να καταναλώσουν μονάδες.",
+  "audiobook.narration.limit": "Το κεφάλαιο είναι πολύ μεγάλο",
+  "audiobook.narration.credits": "Τελείωσαν οι μονάδες ElevenLabs",
+  "audiobook.narration.rate": "Πάρα πολλά αιτήματα. Δοκιμάστε αργότερα.",
+  "audiobook.narration.unconfirmed": "Ο ήχος δεν επιβεβαιώθηκε. Η ElevenLabs ενδέχεται να σας έχει χρεώσει."
 }

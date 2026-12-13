@@ -125,5 +125,9 @@
   "audiobook.narration.similarity": "Samankaltaisuus",
   "audiobook.narration.changed": "Tekstiä on muutettu",
   "audiobook.narration.existing": "Nykyinen äänite",
-  "audiobook.narration.cost": "Luonti ja uudet yritykset lähettävät tekstiä ElevenLabsille ja voivat kuluttaa krediittejä."
+  "audiobook.narration.cost": "Luonti ja uudet yritykset lähettävät tekstiä ElevenLabsille ja voivat kuluttaa krediittejä.",
+  "audiobook.narration.limit": "Luku on liian pitkä",
+  "audiobook.narration.credits": "ElevenLabs-krediitit ovat lopussa",
+  "audiobook.narration.rate": "Liikaa pyyntöjä. Yritä myöhemmin uudelleen.",
+  "audiobook.narration.unconfirmed": "Ääntä ei ole vahvistettu. ElevenLabs on saattanut veloittaa sinua."
 }
