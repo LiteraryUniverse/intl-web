@@ -115,5 +115,15 @@
   "audiobook.whereToListen": "Где послушать",
   "audiobook.team.members": "Участники команды",
   "audiobook.team.noMembers": "В команде пока никого нет.",
-  "audiobook.orgFeatureDisabled": "Аудиокниги не включены для этой организации."
+  "audiobook.orgFeatureDisabled": "Аудиокниги не включены для этой организации.",
+  "audiobook.narration.what": "Что озвучить",
+  "audiobook.narration.voices": "Голоса",
+  "audiobook.narration.generate": "Создать озвучку",
+  "audiobook.narration.rights": "У меня есть право озвучить этот текст голосами ИИ.",
+  "audiobook.narration.attach": "Прикрепить аудио",
+  "audiobook.narration.stability": "Стабильность",
+  "audiobook.narration.similarity": "Сходство",
+  "audiobook.narration.changed": "Текст изменён",
+  "audiobook.narration.existing": "Текущая запись",
+  "audiobook.narration.cost": "При создании и повторных попытках текст отправляется в ElevenLabs и могут списываться кредиты."
 }

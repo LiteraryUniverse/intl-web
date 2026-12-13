@@ -115,5 +115,15 @@
   "audiobook.whereToListen": "Nơi để nghe",
   "audiobook.team.members": "Thành viên nhóm",
   "audiobook.team.noMembers": "Chưa có thành viên nào trong nhóm.",
-  "audiobook.orgFeatureDisabled": "Sách nói chưa được bật cho tổ chức này."
+  "audiobook.orgFeatureDisabled": "Sách nói chưa được bật cho tổ chức này.",
+  "audiobook.narration.what": "Nội dung cần đọc",
+  "audiobook.narration.voices": "Giọng đọc",
+  "audiobook.narration.generate": "Tạo lời đọc",
+  "audiobook.narration.rights": "Tôi có quyền dùng giọng AI để đọc văn bản này.",
+  "audiobook.narration.attach": "Đính kèm âm thanh",
+  "audiobook.narration.stability": "Độ ổn định",
+  "audiobook.narration.similarity": "Độ tương đồng",
+  "audiobook.narration.changed": "Văn bản đã thay đổi",
+  "audiobook.narration.existing": "Âm thanh hiện có",
+  "audiobook.narration.cost": "Việc tạo và thử lại sẽ gửi văn bản tới ElevenLabs và có thể tiêu tốn tín dụng."
 }

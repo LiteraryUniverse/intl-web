@@ -115,5 +115,15 @@
   "audiobook.whereToListen": "Kur klausytis",
   "audiobook.team.members": "Komandos nariai",
   "audiobook.team.noMembers": "Komandoje dar nėra narių.",
-  "audiobook.orgFeatureDisabled": "Šiai organizacijai audioknygos neįjungtos."
+  "audiobook.orgFeatureDisabled": "Šiai organizacijai audioknygos neįjungtos.",
+  "audiobook.narration.what": "Ką įgarsinti",
+  "audiobook.narration.voices": "Balsai",
+  "audiobook.narration.generate": "Kurti įrašą",
+  "audiobook.narration.rights": "Turiu teisę įgarsinti šį tekstą DI balsais.",
+  "audiobook.narration.attach": "Pridėti garsą",
+  "audiobook.narration.stability": "Stabilumas",
+  "audiobook.narration.similarity": "Panašumas",
+  "audiobook.narration.changed": "Tekstas pakeistas",
+  "audiobook.narration.existing": "Esamas įrašas",
+  "audiobook.narration.cost": "Kuriant ir kartojant bandymą tekstas siunčiamas į „ElevenLabs“ ir gali būti naudojami kreditai."
 }

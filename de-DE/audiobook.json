@@ -115,5 +115,15 @@
   "audiobook.whereToListen": "Wo anhören",
   "audiobook.team.members": "Teammitglieder",
   "audiobook.team.noMembers": "Noch keine Teammitglieder.",
-  "audiobook.orgFeatureDisabled": "Hörbücher sind für diese Organisation nicht aktiviert."
+  "audiobook.orgFeatureDisabled": "Hörbücher sind für diese Organisation nicht aktiviert.",
+  "audiobook.narration.what": "Was soll vorgelesen werden?",
+  "audiobook.narration.voices": "Stimmen",
+  "audiobook.narration.generate": "Vertonung erstellen",
+  "audiobook.narration.rights": "Ich darf diesen Text mit KI-Stimmen vertonen lassen.",
+  "audiobook.narration.attach": "Audio hinzufügen",
+  "audiobook.narration.stability": "Stabilität",
+  "audiobook.narration.similarity": "Ähnlichkeit",
+  "audiobook.narration.changed": "Text geändert",
+  "audiobook.narration.existing": "Vorhandene Aufnahme",
+  "audiobook.narration.cost": "Beim Erstellen und bei erneuten Versuchen wird Text an ElevenLabs gesendet. Dabei können Credits verbraucht werden."
 }

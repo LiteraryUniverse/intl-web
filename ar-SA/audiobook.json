@@ -115,5 +115,15 @@
   "audiobook.whereToListen": "أين تستمع",
   "audiobook.team.members": "أعضاء الفريق",
   "audiobook.team.noMembers": "لا يوجد أعضاء في الفريق بعد.",
-  "audiobook.orgFeatureDisabled": "الكتب الصوتية غير مفعّلة لهذه المنظمة."
+  "audiobook.orgFeatureDisabled": "الكتب الصوتية غير مفعّلة لهذه المنظمة.",
+  "audiobook.narration.what": "ما الذي تريد سرده؟",
+  "audiobook.narration.voices": "الأصوات",
+  "audiobook.narration.generate": "إنشاء السرد",
+  "audiobook.narration.rights": "لدي الحق في سرد هذا النص بأصوات الذكاء الاصطناعي.",
+  "audiobook.narration.attach": "إرفاق الصوت",
+  "audiobook.narration.stability": "الثبات",
+  "audiobook.narration.similarity": "التشابه",
+  "audiobook.narration.changed": "تغيّر النص",
+  "audiobook.narration.existing": "صوت موجود",
+  "audiobook.narration.cost": "يُرسل النص إلى ElevenLabs عند الإنشاء وإعادة المحاولة وقد يُخصم من الرصيد."
 }

@@ -115,5 +115,15 @@
   "audiobook.whereToListen": "lo tirna stuzi",
   "audiobook.team.members": "lo cmima be lo kansa girzu",
   "audiobook.team.noMembers": ".i no cmima be lo kansa girzu ca zvati",
-  "audiobook.orgFeatureDisabled": ".i lo tirna cukta na se curmi lo vi girzu"
+  "audiobook.orgFeatureDisabled": ".i lo tirna cukta na se curmi lo vi girzu",
+  "audiobook.narration.what": "lo se bacru",
+  "audiobook.narration.voices": "lo voksa",
+  "audiobook.narration.generate": "zbasu lo se bacru",
+  "audiobook.narration.rights": "mi se curmi lo nu pilno lo runji voksa lo nu bacru lo se ciska",
+  "audiobook.narration.attach": "jmina lo sance",
+  "audiobook.narration.stability": "lo ka stodi",
+  "audiobook.narration.similarity": "lo ka simsa",
+  "audiobook.narration.changed": "lo se ciska cu cenba",
+  "audiobook.narration.existing": "lo ca sance",
+  "audiobook.narration.cost": "lo nu zbasu ja rapli cu rinka lo nu benji lo se ciska la .elevenlabs. gi'e cumki fa lo nu jdini pilno"
 }

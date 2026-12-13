@@ -115,5 +115,15 @@
   "audiobook.team.you": "you",
   "audiobook.whereToListen": "Where to listen",
   "audiobook.team.members": "Team members",
-  "audiobook.team.noMembers": "No team members yet."
+  "audiobook.team.noMembers": "No team members yet.",
+  "audiobook.narration.what": "What to narrate",
+  "audiobook.narration.voices": "Voices",
+  "audiobook.narration.generate": "Generate narration",
+  "audiobook.narration.rights": "I have the rights to narrate this text with AI voices.",
+  "audiobook.narration.attach": "Attach audio",
+  "audiobook.narration.stability": "Stability",
+  "audiobook.narration.similarity": "Similarity",
+  "audiobook.narration.changed": "Text changed",
+  "audiobook.narration.existing": "Existing audio",
+  "audiobook.narration.cost": "Generation and retries send text to ElevenLabs and may use credits."
 }

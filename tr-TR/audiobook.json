@@ -115,5 +115,15 @@
   "audiobook.whereToListen": "Nereden dinlenir",
   "audiobook.team.members": "Ekip üyeleri",
   "audiobook.team.noMembers": "Henüz ekip üyesi yok.",
-  "audiobook.orgFeatureDisabled": "Sesli kitaplar bu kuruluş için etkin değil."
+  "audiobook.orgFeatureDisabled": "Sesli kitaplar bu kuruluş için etkin değil.",
+  "audiobook.narration.what": "Seslendirilecek metin",
+  "audiobook.narration.voices": "Sesler",
+  "audiobook.narration.generate": "Seslendirme oluştur",
+  "audiobook.narration.rights": "Bu metni yapay zekâ sesleriyle seslendirme hakkına sahibim.",
+  "audiobook.narration.attach": "Ses ekle",
+  "audiobook.narration.stability": "Kararlılık",
+  "audiobook.narration.similarity": "Benzerlik",
+  "audiobook.narration.changed": "Metin değişti",
+  "audiobook.narration.existing": "Mevcut ses",
+  "audiobook.narration.cost": "Oluşturma ve yeniden deneme sırasında metin ElevenLabs’e gönderilir ve kredi harcanabilir."
 }

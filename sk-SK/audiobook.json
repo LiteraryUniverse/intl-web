@@ -115,5 +115,15 @@
   "audiobook.whereToListen": "Kde počúvať",
   "audiobook.team.members": "Členovia tímu",
   "audiobook.team.noMembers": "Zatiaľ žiadni členovia tímu.",
-  "audiobook.orgFeatureDisabled": "Audioknihy nie sú pre túto organizáciu povolené."
+  "audiobook.orgFeatureDisabled": "Audioknihy nie sú pre túto organizáciu povolené.",
+  "audiobook.narration.what": "Čo načítať",
+  "audiobook.narration.voices": "Hlasy",
+  "audiobook.narration.generate": "Vytvoriť nahrávku",
+  "audiobook.narration.rights": "Mám právo nechať tento text načítať hlasmi umelej inteligencie.",
+  "audiobook.narration.attach": "Pripojiť zvuk",
+  "audiobook.narration.stability": "Stabilita",
+  "audiobook.narration.similarity": "Podobnosť",
+  "audiobook.narration.changed": "Text sa zmenil",
+  "audiobook.narration.existing": "Existujúca nahrávka",
+  "audiobook.narration.cost": "Pri vytváraní aj opakovaní sa text posiela do ElevenLabs a môžu sa čerpať kredity."
 }

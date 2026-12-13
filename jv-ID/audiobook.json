@@ -115,5 +115,15 @@
   "audiobook.whereToListen": "Ngendi bisa ngrungokake",
   "audiobook.team.members": "Anggota tim",
   "audiobook.team.noMembers": "Durung ana anggota tim.",
-  "audiobook.orgFeatureDisabled": "Buku audio ora diaktifake kanggo organisasi iki."
+  "audiobook.orgFeatureDisabled": "Buku audio ora diaktifake kanggo organisasi iki.",
+  "audiobook.narration.what": "Sing arep diwaca",
+  "audiobook.narration.voices": "Swara",
+  "audiobook.narration.generate": "Gawe narasi",
+  "audiobook.narration.rights": "Aku nduwé hak macakaké tèks iki nganggo swara AI.",
+  "audiobook.narration.attach": "Lampiraké audio",
+  "audiobook.narration.stability": "Kestabilan",
+  "audiobook.narration.similarity": "Kemiripan",
+  "audiobook.narration.changed": "Tèks wis owah",
+  "audiobook.narration.existing": "Audio sing ana",
+  "audiobook.narration.cost": "Nalika gawé utawa nyoba manèh, tèks dikirim menyang ElevenLabs lan bisa nganggo krédit."
 }

@@ -115,5 +115,15 @@
   "audiobook.whereToListen": "Kus kuulata",
   "audiobook.team.members": "Meeskonna liikmed",
   "audiobook.team.noMembers": "Meeskonnas pole veel liikmeid.",
-  "audiobook.orgFeatureDisabled": "Audioraamatud ei ole selle organisatsiooni jaoks lubatud."
+  "audiobook.orgFeatureDisabled": "Audioraamatud ei ole selle organisatsiooni jaoks lubatud.",
+  "audiobook.narration.what": "Mida ette lugeda",
+  "audiobook.narration.voices": "Hääled",
+  "audiobook.narration.generate": "Loo ettelugemine",
+  "audiobook.narration.rights": "Mul on õigus lasta seda teksti tehisaru häältega ette lugeda.",
+  "audiobook.narration.attach": "Lisa heli",
+  "audiobook.narration.stability": "Stabiilsus",
+  "audiobook.narration.similarity": "Sarnasus",
+  "audiobook.narration.changed": "Tekst on muutunud",
+  "audiobook.narration.existing": "Olemasolev heli",
+  "audiobook.narration.cost": "Loomisel ja uuesti proovimisel saadetakse tekst ElevenLabsile ning võidakse kulutada krediiti."
 }

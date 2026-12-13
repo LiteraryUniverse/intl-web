@@ -115,5 +115,15 @@
   "audiobook.whereToListen": "Tempat mendengarkan",
   "audiobook.team.members": "Anggota tim",
   "audiobook.team.noMembers": "Belum ada anggota tim.",
-  "audiobook.orgFeatureDisabled": "Buku audio tidak diaktifkan untuk organisasi ini."
+  "audiobook.orgFeatureDisabled": "Buku audio tidak diaktifkan untuk organisasi ini.",
+  "audiobook.narration.what": "Teks yang dibacakan",
+  "audiobook.narration.voices": "Suara",
+  "audiobook.narration.generate": "Buat narasi",
+  "audiobook.narration.rights": "Saya berhak menarasikan teks ini dengan suara AI.",
+  "audiobook.narration.attach": "Lampirkan audio",
+  "audiobook.narration.stability": "Stabilitas",
+  "audiobook.narration.similarity": "Kemiripan",
+  "audiobook.narration.changed": "Teks berubah",
+  "audiobook.narration.existing": "Audio yang ada",
+  "audiobook.narration.cost": "Pembuatan dan percobaan ulang mengirim teks ke ElevenLabs dan dapat menggunakan kredit."
 }
