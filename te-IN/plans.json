@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "అందినవి ({count, number})",
   "plans.gift.tab.sent": "పంపినవి ({count, number})",
   "plans.gift.theRecipient": "గ్రహీత",
-  "plans.gift.title": "బహుమతులు"
+  "plans.gift.title": "బహుమతులు",
+  "fanClub.discord.serverId": "సర్వర్ ఐడీ",
+  "fanClub.discord.install": "బాట్‌ను జోడించండి",
+  "fanClub.discord.setup": "మీ స్వంత సర్వర్‌ను ఉపయోగించండి. అభిమానుల పాత్రలను బాట్ కింద ఉంచి, వాటికి సర్వర్ అనుమతులేవీ ఇవ్వవద్దు.",
+  "fanClub.discord.check": "సర్వర్ ఐడీని, బాట్ యాక్సెస్‌ను తనిఖీ చేయండి.",
+  "fanClub.discord.consent": "ముందుగా సర్వర్‌లో చేరండి. మీ సభ్యత్వాన్ని బట్టి పాత్రలు మారతాయి.",
+  "fanClub.discord.sync": "పాత్రలను సింక్ చేయండి",
+  "fanClub.discord.stop": "సింక్ ఆపండి"
 }

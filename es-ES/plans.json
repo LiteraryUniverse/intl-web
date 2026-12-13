@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Recibidos ({count, number})",
   "plans.gift.tab.sent": "Enviados ({count, number})",
   "plans.gift.theRecipient": "la persona destinataria",
-  "plans.gift.title": "Regalos"
+  "plans.gift.title": "Regalos",
+  "fanClub.discord.serverId": "ID del servidor",
+  "fanClub.discord.install": "Añadir bot",
+  "fanClub.discord.setup": "Usa un servidor de tu propiedad. Coloca los roles de los fans debajo del bot y no les des permisos de servidor.",
+  "fanClub.discord.check": "Comprueba el ID del servidor y el acceso del bot.",
+  "fanClub.discord.consent": "Primero únete al servidor. Tus roles cambiarán según tu suscripción.",
+  "fanClub.discord.sync": "Sincronizar roles",
+  "fanClub.discord.stop": "Detener sincronización"
 }

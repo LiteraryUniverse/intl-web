@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Otrzymane ({count, number})",
   "plans.gift.tab.sent": "Wysłane ({count, number})",
   "plans.gift.theRecipient": "osoba obdarowana",
-  "plans.gift.title": "Prezenty"
+  "plans.gift.title": "Prezenty",
+  "fanClub.discord.serverId": "ID serwera",
+  "fanClub.discord.install": "Dodaj bota",
+  "fanClub.discord.setup": "Użyj własnego serwera. Umieść role fanów poniżej bota i nie nadawaj im żadnych uprawnień na poziomie serwera.",
+  "fanClub.discord.check": "Sprawdź ID serwera i dostęp bota.",
+  "fanClub.discord.consent": "Najpierw dołącz do serwera. Twoje role będą się zmieniać wraz z członkostwem.",
+  "fanClub.discord.sync": "Synchronizuj role",
+  "fanClub.discord.stop": "Zatrzymaj synchronizację"
 }

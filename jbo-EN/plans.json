@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Received ({count, number})",
   "plans.gift.tab.sent": "Sent ({count, number})",
   "plans.gift.theRecipient": "the recipient",
-  "plans.gift.title": "Gifts"
+  "plans.gift.title": "Gifts",
+  "fanClub.discord.serverId": "lo judri be lo samse'u",
+  "fanClub.discord.install": "jmina lo sampre",
+  "fanClub.discord.setup": "ko pilno lo samse'u poi do ponse .i ko punji lo se jibri be lo nelci cu'i lo sampre ni'a .i ko na curmi lo nu lo nelci cu jitro lo samse'u",
+  "fanClub.discord.check": "ko cipra lo judri be lo samse'u .e lo ka lo sampre cu kakne lo nu nerkla",
+  "fanClub.discord.consent": "ko pa moi lo nu cmima lo samse'u .i lo do se jibri cu se jalge lo do ka cmima",
+  "fanClub.discord.sync": "samsarxe lo se jibri",
+  "fanClub.discord.stop": "sisti lo nu samsarxe"
 }

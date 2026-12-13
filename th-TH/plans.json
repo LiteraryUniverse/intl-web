@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "ที่ได้รับ ({count, number})",
   "plans.gift.tab.sent": "ที่ส่ง ({count, number})",
   "plans.gift.theRecipient": "ผู้รับ",
-  "plans.gift.title": "ของขวัญ"
+  "plans.gift.title": "ของขวัญ",
+  "fanClub.discord.serverId": "รหัสเซิร์ฟเวอร์",
+  "fanClub.discord.install": "เพิ่มบอต",
+  "fanClub.discord.setup": "ใช้เซิร์ฟเวอร์ที่คุณเป็นเจ้าของ วางยศแฟนคลับไว้ใต้บอตและอย่าให้สิทธิ์ระดับเซิร์ฟเวอร์แก่ยศเหล่านี้",
+  "fanClub.discord.check": "ตรวจสอบรหัสเซิร์ฟเวอร์และสิทธิ์เข้าถึงของบอต",
+  "fanClub.discord.consent": "เข้าร่วมเซิร์ฟเวอร์ก่อน ยศของคุณจะเปลี่ยนตามสถานะสมาชิก",
+  "fanClub.discord.sync": "ซิงค์ยศ",
+  "fanClub.discord.stop": "หยุดซิงค์"
 }

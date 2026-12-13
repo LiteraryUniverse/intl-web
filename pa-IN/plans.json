@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "ਮਿਲੇ ({count, number})",
   "plans.gift.tab.sent": "ਭੇਜੇ ({count, number})",
   "plans.gift.theRecipient": "ਪ੍ਰਾਪਤਕਰਤਾ",
-  "plans.gift.title": "ਤੋਹਫ਼ੇ"
+  "plans.gift.title": "ਤੋਹਫ਼ੇ",
+  "fanClub.discord.serverId": "ਸਰਵਰ ਆਈਡੀ",
+  "fanClub.discord.install": "ਬੋਟ ਸ਼ਾਮਲ ਕਰੋ",
+  "fanClub.discord.setup": "ਆਪਣੀ ਮਲਕੀਅਤ ਵਾਲਾ ਸਰਵਰ ਵਰਤੋ। ਪ੍ਰਸ਼ੰਸਕਾਂ ਦੀਆਂ ਭੂਮਿਕਾਵਾਂ ਬੋਟ ਤੋਂ ਹੇਠਾਂ ਰੱਖੋ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਸਰਵਰ ਦੀ ਕੋਈ ਇਜਾਜ਼ਤ ਨਾ ਦਿਓ।",
+  "fanClub.discord.check": "ਸਰਵਰ ਆਈਡੀ ਅਤੇ ਬੋਟ ਦੀ ਪਹੁੰਚ ਜਾਂਚੋ।",
+  "fanClub.discord.consent": "ਪਹਿਲਾਂ ਸਰਵਰ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਵੋ। ਤੁਹਾਡੀ ਮੈਂਬਰਸ਼ਿਪ ਅਨੁਸਾਰ ਭੂਮਿਕਾਵਾਂ ਬਦਲਣਗੀਆਂ।",
+  "fanClub.discord.sync": "ਭੂਮਿਕਾਵਾਂ ਸਿੰਕ ਕਰੋ",
+  "fanClub.discord.stop": "ਸਿੰਕ ਕਰਨਾ ਰੋਕੋ"
 }

@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Recebidos ({count, number})",
   "plans.gift.tab.sent": "Enviados ({count, number})",
   "plans.gift.theRecipient": "a pessoa presenteada",
-  "plans.gift.title": "Presentes"
+  "plans.gift.title": "Presentes",
+  "fanClub.discord.serverId": "ID do servidor",
+  "fanClub.discord.install": "Adicionar bot",
+  "fanClub.discord.setup": "Use um servidor seu. Coloque os cargos dos fãs abaixo do bot e não conceda a eles permissões de servidor.",
+  "fanClub.discord.check": "Verifique o ID do servidor e o acesso do bot.",
+  "fanClub.discord.consent": "Entre no servidor primeiro. Seus cargos vão acompanhar sua assinatura.",
+  "fanClub.discord.sync": "Sincronizar cargos",
+  "fanClub.discord.stop": "Parar sincronização"
 }

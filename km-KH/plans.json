@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Received ({count, number})",
   "plans.gift.tab.sent": "Sent ({count, number})",
   "plans.gift.theRecipient": "the recipient",
-  "plans.gift.title": "Gifts"
+  "plans.gift.title": "Gifts",
+  "fanClub.discord.serverId": "លេខសម្គាល់ម៉ាស៊ីនមេ",
+  "fanClub.discord.install": "បន្ថែមបូត",
+  "fanClub.discord.setup": "ប្រើម៉ាស៊ីនមេរបស់អ្នក។ ដាក់តួនាទីអ្នកគាំទ្រនៅក្រោមបូត ហើយកុំផ្តល់សិទ្ធិលើម៉ាស៊ីនមេដល់ពួកគេ។",
+  "fanClub.discord.check": "ពិនិត្យលេខសម្គាល់ម៉ាស៊ីនមេ និងសិទ្ធិចូលរបស់បូត។",
+  "fanClub.discord.consent": "ចូលរួមម៉ាស៊ីនមេជាមុនសិន។ តួនាទីរបស់អ្នកនឹងផ្លាស់ប្តូរតាមសមាជិកភាព។",
+  "fanClub.discord.sync": "ធ្វើសមកាលកម្មតួនាទី",
+  "fanClub.discord.stop": "បញ្ឈប់សមកាលកម្ម"
 }

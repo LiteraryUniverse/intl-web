@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Doručené ({count, number})",
   "plans.gift.tab.sent": "Odoslané ({count, number})",
   "plans.gift.theRecipient": "príjemca",
-  "plans.gift.title": "Darčeky"
+  "plans.gift.title": "Darčeky",
+  "fanClub.discord.serverId": "ID servera",
+  "fanClub.discord.install": "Pridať bota",
+  "fanClub.discord.setup": "Použite server, ktorý vlastníte. Roly fanúšikov umiestnite pod rolu bota a nedávajte im žiadne oprávnenia na úrovni servera.",
+  "fanClub.discord.check": "Skontrolujte ID servera a prístup bota.",
+  "fanClub.discord.consent": "Najprv sa pripojte k serveru. Vaše roly sa budú meniť podľa členstva.",
+  "fanClub.discord.sync": "Synchronizovať roly",
+  "fanClub.discord.stop": "Zastaviť synchronizáciu"
 }

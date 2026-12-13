@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Ricevitaj ({count, number})",
   "plans.gift.tab.sent": "Senditaj ({count, number})",
   "plans.gift.theRecipient": "la ricevanto",
-  "plans.gift.title": "Donacoj"
+  "plans.gift.title": "Donacoj",
+  "fanClub.discord.serverId": "Identigilo de servilo",
+  "fanClub.discord.install": "Aldoni roboton",
+  "fanClub.discord.setup": "Uzu servilon, kiun vi posedas. Metu la rolojn de ŝatantoj sub la roboton kaj ne donu al ili servilajn permesojn.",
+  "fanClub.discord.check": "Kontrolu la identigilon de la servilo kaj la aliron de la roboto.",
+  "fanClub.discord.consent": "Unue aliĝu al la servilo. Viaj roloj ŝanĝiĝos laŭ via membreco.",
+  "fanClub.discord.sync": "Sinkronigi rolojn",
+  "fanClub.discord.stop": "Ĉesigi sinkronigon"
 }

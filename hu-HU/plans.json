@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Kapott ({count, number})",
   "plans.gift.tab.sent": "Küldött ({count, number})",
   "plans.gift.theRecipient": "a címzett",
-  "plans.gift.title": "Ajándékok"
+  "plans.gift.title": "Ajándékok",
+  "fanClub.discord.serverId": "Szerverazonosító",
+  "fanClub.discord.install": "Bot hozzáadása",
+  "fanClub.discord.setup": "Saját szervert használj. A rajongói szerepköröket helyezd a bot alá, és ne adj nekik szerverjogosultságokat.",
+  "fanClub.discord.check": "Ellenőrizd a szerver azonosítóját és a bot hozzáférését.",
+  "fanClub.discord.consent": "Először csatlakozz a szerverhez. A szerepköreid a tagságod szerint változnak.",
+  "fanClub.discord.sync": "Szerepkörök szinkronizálása",
+  "fanClub.discord.stop": "Szinkronizálás leállítása"
 }

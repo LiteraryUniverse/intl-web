@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Received ({count, number})",
   "plans.gift.tab.sent": "Sent ({count, number})",
   "plans.gift.theRecipient": "the recipient",
-  "plans.gift.title": "Gifts"
+  "plans.gift.title": "Gifts",
+  "fanClub.discord.serverId": "ছাৰ্ভাৰৰ আইডি",
+  "fanClub.discord.install": "বট যোগ কৰক",
+  "fanClub.discord.setup": "নিজৰ ছাৰ্ভাৰ ব্যৱহাৰ কৰক। অনুৰাগীৰ ভূমিকাবোৰ বটৰ তলত ৰাখক আৰু ছাৰ্ভাৰৰ কোনো অনুমতি নিদিব।",
+  "fanClub.discord.check": "ছাৰ্ভাৰৰ আইডি আৰু বটৰ প্ৰৱেশাধিকাৰ পৰীক্ষা কৰক।",
+  "fanClub.discord.consent": "প্ৰথমে ছাৰ্ভাৰত যোগ দিয়ক। আপোনাৰ সদস্যপদ অনুসৰি ভূমিকা সলনি হ’ব।",
+  "fanClub.discord.sync": "ভূমিকা ছিংক কৰক",
+  "fanClub.discord.stop": "ছিংক কৰা বন্ধ কৰক"
 }

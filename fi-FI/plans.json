@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Vastaanotetut ({count, number})",
   "plans.gift.tab.sent": "Lähetetyt ({count, number})",
   "plans.gift.theRecipient": "saaja",
-  "plans.gift.title": "Lahjat"
+  "plans.gift.title": "Lahjat",
+  "fanClub.discord.serverId": "Palvelimen tunnus",
+  "fanClub.discord.install": "Lisää botti",
+  "fanClub.discord.setup": "Käytä omistamaasi palvelinta. Aseta fanien roolit botin alapuolelle äläkä anna niille palvelintason oikeuksia.",
+  "fanClub.discord.check": "Tarkista palvelimen tunnus ja botin pääsy palvelimelle.",
+  "fanClub.discord.consent": "Liity ensin palvelimelle. Roolisi muuttuvat jäsenyytesi mukaan.",
+  "fanClub.discord.sync": "Synkronoi roolit",
+  "fanClub.discord.stop": "Lopeta synkronointi"
 }

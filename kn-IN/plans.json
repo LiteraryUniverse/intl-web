@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Received ({count, number})",
   "plans.gift.tab.sent": "Sent ({count, number})",
   "plans.gift.theRecipient": "the recipient",
-  "plans.gift.title": "Gifts"
+  "plans.gift.title": "Gifts",
+  "fanClub.discord.serverId": "ಸರ್ವರ್ ಐಡಿ",
+  "fanClub.discord.install": "ಬಾಟ್ ಸೇರಿಸಿ",
+  "fanClub.discord.setup": "ನಿಮ್ಮ ಸ್ವಂತ ಸರ್ವರ್ ಬಳಸಿ. ಅಭಿಮಾನಿಗಳ ಪಾತ್ರಗಳನ್ನು ಬಾಟ್ ಕೆಳಗೆ ಇರಿಸಿ ಮತ್ತು ಸರ್ವರ್‌ನ ಯಾವುದೇ ಅನುಮತಿಗಳನ್ನು ನೀಡಬೇಡಿ.",
+  "fanClub.discord.check": "ಸರ್ವರ್ ಐಡಿ ಮತ್ತು ಬಾಟ್ ಪ್ರವೇಶವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+  "fanClub.discord.consent": "ಮೊದಲು ಸರ್ವರ್ ಸೇರಿ. ನಿಮ್ಮ ಸದಸ್ಯತ್ವಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಪಾತ್ರಗಳು ಬದಲಾಗುತ್ತವೆ.",
+  "fanClub.discord.sync": "ಪಾತ್ರಗಳನ್ನು ಸಿಂಕ್ ಮಾಡಿ",
+  "fanClub.discord.stop": "ಸಿಂಕ್ ನಿಲ್ಲಿಸಿ"
 }

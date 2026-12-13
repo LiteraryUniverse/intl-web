@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Received ({count, number})",
   "plans.gift.tab.sent": "Sent ({count, number})",
   "plans.gift.theRecipient": "the recipient",
-  "plans.gift.title": "Gifts"
+  "plans.gift.title": "Gifts",
+  "fanClub.discord.serverId": "སར་བར་གྱི་ངོ་རྟགས།",
+  "fanClub.discord.install": "བྷོཊ་སྣོན།",
+  "fanClub.discord.setup": "རང་གི་སར་བར་སྤྱོད། དགའ་མོས་ཅན་གྱི་ལས་འགན་བྷོཊ་ཀྱི་འོག་ཏུ་ཞོག་ལ་སར་བར་གྱི་དབང་ཆ་མ་སྤྲོད།",
+  "fanClub.discord.check": "སར་བར་གྱི་ངོ་རྟགས་དང་བྷོཊ་ཀྱི་འཛུལ་དབང་ཞིབ་བཤེར་བྱོས།",
+  "fanClub.discord.consent": "ཐོག་མར་སར་བར་ལ་ཞུགས། ཁྱེད་ཀྱི་ལས་འགན་ནི་ཚོགས་མིའི་གནས་བབ་ལྟར་འགྱུར།",
+  "fanClub.discord.sync": "ལས་འགན་མཉམ་སྦྲེལ་བྱོས།",
+  "fanClub.discord.stop": "མཉམ་སྦྲེལ་མཚམས་འཇོག"
 }

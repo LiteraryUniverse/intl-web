@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Ληφθέντα ({count, number})",
   "plans.gift.tab.sent": "Απεσταλμένα ({count, number})",
   "plans.gift.theRecipient": "ο παραλήπτης",
-  "plans.gift.title": "Δώρα"
+  "plans.gift.title": "Δώρα",
+  "fanClub.discord.serverId": "Αναγνωριστικό διακομιστή",
+  "fanClub.discord.install": "Προσθήκη bot",
+  "fanClub.discord.setup": "Χρησιμοποίησε δικό σου διακομιστή. Τοποθέτησε τους ρόλους των θαυμαστών κάτω από το bot χωρίς δικαιώματα διακομιστή.",
+  "fanClub.discord.check": "Έλεγξε το αναγνωριστικό του διακομιστή και την πρόσβαση του bot.",
+  "fanClub.discord.consent": "Μπες πρώτα στον διακομιστή. Οι ρόλοι σου θα αλλάζουν ανάλογα με τη συνδρομή σου.",
+  "fanClub.discord.sync": "Συγχρονισμός ρόλων",
+  "fanClub.discord.stop": "Διακοπή συγχρονισμού"
 }

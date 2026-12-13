@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Ontvang ({count, number})",
   "plans.gift.tab.sent": "Gestuur ({count, number})",
   "plans.gift.theRecipient": "die ontvanger",
-  "plans.gift.title": "Geskenke"
+  "plans.gift.title": "Geskenke",
+  "fanClub.discord.serverId": "Bediener-ID",
+  "fanClub.discord.install": "Voeg bot by",
+  "fanClub.discord.setup": "Gebruik jou eie bediener. Plaas aanhangerrolle onder die bot en gee hulle geen bedienertoestemmings nie.",
+  "fanClub.discord.check": "Kontroleer die bediener-ID en die bot se toegang.",
+  "fanClub.discord.consent": "Sluit eers by die bediener aan. Jou rolle pas by jou lidmaatskap aan.",
+  "fanClub.discord.sync": "Sinkroniseer rolle",
+  "fanClub.discord.stop": "Staak sinkronisering"
 }
