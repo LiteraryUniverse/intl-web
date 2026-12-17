@@ -623,7 +623,7 @@
   "plans.gift.active.plain": "สมาชิกภาพนี้เป็นของขวัญ",
   "plans.gift.active.startsLater": "เริ่มวันที่ {start} และสิ้นสุดวันที่ {end}",
   "plans.gift.alreadyMember.higher": "หากถึงตอนนั้นผู้รับมีสมาชิกภาพระดับสูงกว่าอยู่แล้ว ผู้รับสามารถปฏิเสธของขวัญได้ และคุณจะได้รับเงินคืน",
-  "plans.gift.alreadyMember.pause": "หากผู้รับจ่ายค่าสมาชิกภาพระดับเดียวกันหรือต่ำกว่าอยู่ การชำระเงินของผู้รับเองจะหยุดพักระหว่างที่ของขวัญของคุณมีผล และจะเริ่มใหม่หลังจากนั้น",
+  "plans.gift.alreadyMember.pause": "หากผู้รับจ่ายค่าสมาชิกภาพระดับเดียวกันหรือต่ำกว่าอยู่ การชำระเงินครั้งถัดไปของผู้รับจะเลื่อนออกไปเท่ากับระยะเวลาของของขวัญของคุณ",
   "plans.gift.alreadyMember.starts": "ระยะเวลาของของขวัญเริ่มนับเมื่อผู้รับกดรับของขวัญ ไม่ใช่เมื่อคุณชำระเงิน",
   "plans.gift.alreadyMember.title": "ถ้าผู้รับมีสมาชิกภาพอยู่แล้วล่ะ?",
   "plans.gift.claim.accept": "รับของขวัญ",
@@ -640,7 +640,7 @@
   "plans.gift.claim.effect.keeps": "แผนปัจจุบันของคุณ ({current}) จะไม่เปลี่ยนแปลง",
   "plans.gift.claim.effect.later": "{plan} จะเริ่มวันที่ {start} เมื่อของขวัญที่คุณมีอยู่สิ้นสุดลง และใช้ได้ถึงวันที่ {end}",
   "plans.gift.claim.effect.now": "{plan} เริ่มวันนี้และใช้ได้ถึงวันที่ {end}",
-  "plans.gift.claim.effect.pause": "การชำระเงินสำหรับแผนของคุณเองจะหยุดพักระหว่างที่ของขวัญมีผล และจะเริ่มใหม่เมื่อของขวัญสิ้นสุด",
+  "plans.gift.claim.effect.pause": "การชำระเงินครั้งถัดไปสำหรับแผนของคุณเองจะเลื่อนออกไปเท่ากับระยะเวลาของของขวัญ",
   "plans.gift.claim.length": "สมาชิกภาพ {months, plural, other {# เดือน}}",
   "plans.gift.claim.other": "ของขวัญนี้ถูกส่งไปยังบัญชีอื่น โปรดเข้าสู่ระบบด้วยบัญชีที่ได้รับของขวัญ",
   "plans.gift.claim.register.submit": "สร้างบัญชีและรับของขวัญ",
@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "ที่ได้รับ ({count, number})",
   "plans.gift.tab.sent": "ที่ส่ง ({count, number})",
   "plans.gift.theRecipient": "ผู้รับ",
-  "plans.gift.title": "ของขวัญ"
+  "plans.gift.title": "ของขวัญ",
+  "fanClub.discord.serverId": "รหัสเซิร์ฟเวอร์",
+  "fanClub.discord.install": "เพิ่มบอต",
+  "fanClub.discord.setup": "ใช้เซิร์ฟเวอร์ที่คุณเป็นเจ้าของ วางยศแฟนคลับไว้ใต้บอตและอย่าให้สิทธิ์ระดับเซิร์ฟเวอร์แก่ยศเหล่านี้",
+  "fanClub.discord.check": "ตรวจสอบรหัสเซิร์ฟเวอร์และสิทธิ์เข้าถึงของบอต",
+  "fanClub.discord.consent": "เข้าร่วมเซิร์ฟเวอร์ก่อน ยศของคุณจะเปลี่ยนตามสถานะสมาชิก",
+  "fanClub.discord.sync": "ซิงค์ยศ",
+  "fanClub.discord.stop": "หยุดซิงค์"
 }

@@ -623,7 +623,7 @@
   "plans.gift.active.plain": "Dit lidmaatschap is een cadeau.",
   "plans.gift.active.startsLater": "Het begint op {start} en eindigt op {end}.",
   "plans.gift.alreadyMember.higher": "Heeft de ontvanger tegen die tijd een hoger lidmaatschap, dan kan die het cadeau weigeren en krijg jij je geld terug.",
-  "plans.gift.alreadyMember.pause": "Betaalt de ontvanger voor hetzelfde of een lager lidmaatschap, dan stoppen de eigen betalingen zolang jouw cadeau loopt en gaan ze daarna weer verder.",
+  "plans.gift.alreadyMember.pause": "Betaalt de ontvanger voor hetzelfde of een lager lidmaatschap, dan schuift de volgende betaling op met de duur van jouw cadeau.",
   "plans.gift.alreadyMember.starts": "De cadeauperiode begint wanneer het cadeau wordt verzilverd, niet wanneer je betaalt.",
   "plans.gift.alreadyMember.title": "Wat als de ontvanger al een lidmaatschap heeft?",
   "plans.gift.claim.accept": "Cadeau verzilveren",
@@ -640,7 +640,7 @@
   "plans.gift.claim.effect.keeps": "Je huidige abonnement, {current}, verandert niet.",
   "plans.gift.claim.effect.later": "{plan} begint op {start}, wanneer het cadeau dat je al hebt afloopt, en loopt tot {end}.",
   "plans.gift.claim.effect.now": "{plan} begint vandaag en loopt tot {end}.",
-  "plans.gift.claim.effect.pause": "De betalingen voor je eigen abonnement stoppen zolang het cadeau loopt en gaan weer verder wanneer het afloopt.",
+  "plans.gift.claim.effect.pause": "De volgende betaling voor je eigen abonnement schuift op met de duur van het cadeau.",
   "plans.gift.claim.length": "{months, plural, one {# maand} other {# maanden}} lidmaatschap",
   "plans.gift.claim.other": "Dit cadeau is naar een ander account gestuurd. Log in met het account waarnaar het is gestuurd.",
   "plans.gift.claim.register.submit": "Account aanmaken & cadeau verzilveren",
@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Ontvangen ({count, number})",
   "plans.gift.tab.sent": "Verzonden ({count, number})",
   "plans.gift.theRecipient": "de ontvanger",
-  "plans.gift.title": "Cadeaus"
+  "plans.gift.title": "Cadeaus",
+  "fanClub.discord.serverId": "Server-ID",
+  "fanClub.discord.install": "Bot toevoegen",
+  "fanClub.discord.setup": "Gebruik een server waarvan je eigenaar bent. Plaats de fanrollen onder de bot en geef ze geen serverrechten.",
+  "fanClub.discord.check": "Controleer het server-ID en de toegang van de bot.",
+  "fanClub.discord.consent": "Word eerst lid van de server. Je rollen veranderen mee met je lidmaatschap.",
+  "fanClub.discord.sync": "Rollen synchroniseren",
+  "fanClub.discord.stop": "Synchronisatie stoppen"
 }

@@ -623,7 +623,7 @@
   "plans.gift.active.plain": "Toto členství je dárek.",
   "plans.gift.active.startsLater": "Začne {start} a skončí {end}.",
   "plans.gift.alreadyMember.higher": "Pokud v té době už bude mít vyšší členství, může dárek odmítnout a peníze se vám vrátí.",
-  "plans.gift.alreadyMember.pause": "Pokud si platí stejné nebo nižší členství, vlastní platby se po dobu vašeho dárku pozastaví a potom se zase obnoví.",
+  "plans.gift.alreadyMember.pause": "Pokud si platí stejné nebo nižší členství, další platba za toto členství se posune o délku vašeho dárku.",
   "plans.gift.alreadyMember.starts": "Darovaná doba začíná běžet přijetím dárku, ne zaplacením.",
   "plans.gift.alreadyMember.title": "Co když už členství má?",
   "plans.gift.claim.accept": "Přijmout dárek",
@@ -640,7 +640,7 @@
   "plans.gift.claim.effect.keeps": "Váš současný plán {current} se nemění.",
   "plans.gift.claim.effect.later": "{plan} začne {start}, až skončí dárek, který už máte, a potrvá do {end}.",
   "plans.gift.claim.effect.now": "{plan} začíná dnes a potrvá do {end}.",
-  "plans.gift.claim.effect.pause": "Platby za váš vlastní plán se po dobu dárku pozastaví a po jeho skončení se obnoví.",
+  "plans.gift.claim.effect.pause": "Další platba za váš vlastní plán se posune o délku dárku.",
   "plans.gift.claim.length": "{months, plural, one {# měsíc} few {# měsíce} many {# měsíce} other {# měsíců}} členství",
   "plans.gift.claim.other": "Tento dárek byl odeslán na jiný účet. Přihlaste se účtem, na který byl odeslán.",
   "plans.gift.claim.register.submit": "Vytvořit účet a přijmout dárek",
@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Obdržené ({count, number})",
   "plans.gift.tab.sent": "Odeslané ({count, number})",
   "plans.gift.theRecipient": "příjemce",
-  "plans.gift.title": "Dárky"
+  "plans.gift.title": "Dárky",
+  "fanClub.discord.serverId": "ID serveru",
+  "fanClub.discord.install": "Přidat bota",
+  "fanClub.discord.setup": "Použijte server, který vlastníte. Role fanoušků umístěte pod roli bota a nedávejte jim žádná oprávnění na úrovni serveru.",
+  "fanClub.discord.check": "Zkontrolujte ID serveru a přístup bota.",
+  "fanClub.discord.consent": "Nejprve se připojte k serveru. Vaše role se budou měnit podle členství.",
+  "fanClub.discord.sync": "Synchronizovat role",
+  "fanClub.discord.stop": "Zastavit synchronizaci"
 }

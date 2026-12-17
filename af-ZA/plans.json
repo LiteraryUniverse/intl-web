@@ -623,7 +623,7 @@
   "plans.gift.active.plain": "Hierdie lidmaatskap is 'n geskenk.",
   "plans.gift.active.startsLater": "Dit begin op {start} en eindig op {end}.",
   "plans.gift.alreadyMember.higher": "As die ontvanger teen daardie tyd 'n hoër lidmaatskap het, kan die ontvanger die geskenk afwys, en jy kry jou geld terug.",
-  "plans.gift.alreadyMember.pause": "As die ontvanger vir dieselfde of 'n laer lidmaatskap betaal, stop die ontvanger se eie betalings terwyl jou geskenk loop en begin dit daarna weer.",
+  "plans.gift.alreadyMember.pause": "As die ontvanger vir dieselfde of 'n laer lidmaatskap betaal, skuif die ontvanger se volgende betaling later met die duur van jou geskenk.",
   "plans.gift.alreadyMember.starts": "Die geskenktyd begin wanneer die geskenk aanvaar word, nie wanneer jy betaal nie.",
   "plans.gift.alreadyMember.title": "Wat as die ontvanger reeds 'n lidmaatskap het?",
   "plans.gift.claim.accept": "Aanvaar geskenk",
@@ -640,7 +640,7 @@
   "plans.gift.claim.effect.keeps": "Jou huidige plan, {current}, verander nie.",
   "plans.gift.claim.effect.later": "{plan} begin op {start}, wanneer die geskenk wat jy reeds het, eindig, en loop tot {end}.",
   "plans.gift.claim.effect.now": "{plan} begin vandag en loop tot {end}.",
-  "plans.gift.claim.effect.pause": "Betalings vir jou eie plan stop terwyl die geskenk loop, en begin weer wanneer dit eindig.",
+  "plans.gift.claim.effect.pause": "Die volgende betaling vir jou eie plan skuif later met die duur van die geskenk.",
   "plans.gift.claim.length": "{months, plural, one {# maand} other {# maande}} se lidmaatskap",
   "plans.gift.claim.other": "Hierdie geskenk is na 'n ander rekening gestuur. Meld aan met die rekening waarheen dit gestuur is.",
   "plans.gift.claim.register.submit": "Skep rekening en aanvaar geskenk",
@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Ontvang ({count, number})",
   "plans.gift.tab.sent": "Gestuur ({count, number})",
   "plans.gift.theRecipient": "die ontvanger",
-  "plans.gift.title": "Geskenke"
+  "plans.gift.title": "Geskenke",
+  "fanClub.discord.serverId": "Bediener-ID",
+  "fanClub.discord.install": "Voeg bot by",
+  "fanClub.discord.setup": "Gebruik jou eie bediener. Plaas aanhangerrolle onder die bot en gee hulle geen bedienertoestemmings nie.",
+  "fanClub.discord.check": "Kontroleer die bediener-ID en die bot se toegang.",
+  "fanClub.discord.consent": "Sluit eers by die bediener aan. Jou rolle pas by jou lidmaatskap aan.",
+  "fanClub.discord.sync": "Sinkroniseer rolle",
+  "fanClub.discord.stop": "Staak sinkronisering"
 }

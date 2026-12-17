@@ -623,7 +623,7 @@
   "plans.gift.active.plain": "Це членство — подарунок.",
   "plans.gift.active.startsLater": "Почнеться {start} і закінчиться {end}.",
   "plans.gift.alreadyMember.higher": "Якщо на той час ця людина матиме вище членство, подарунок можна відхилити, і гроші повернуться вам.",
-  "plans.gift.alreadyMember.pause": "Якщо ця людина платить за таке саме або нижче членство, власні платежі призупиняться на час вашого подарунка, а потім відновляться.",
+  "plans.gift.alreadyMember.pause": "Якщо ця людина платить за таке саме або нижче членство, наступний платіж за це членство зсунеться на строк вашого подарунка.",
   "plans.gift.alreadyMember.starts": "Подарований час починається тоді, коли подарунок прийнято, а не коли ви платите.",
   "plans.gift.alreadyMember.title": "А якщо людина вже має членство?",
   "plans.gift.claim.accept": "Прийняти подарунок",
@@ -640,7 +640,7 @@
   "plans.gift.claim.effect.keeps": "Ваш поточний план, {current}, не змінюється.",
   "plans.gift.claim.effect.later": "{plan} почнеться {start}, коли закінчиться подарунок, який ви вже маєте, і триватиме до {end}.",
   "plans.gift.claim.effect.now": "{plan} починається сьогодні й триватиме до {end}.",
-  "plans.gift.claim.effect.pause": "Платежі за ваш власний план призупиняться на час подарунка й відновляться, коли він закінчиться.",
+  "plans.gift.claim.effect.pause": "Наступний платіж за ваш власний план зсунеться на строк подарунка.",
   "plans.gift.claim.length": "{months, plural, one {# місяць} few {# місяці} many {# місяців} other {# місяця}} членства",
   "plans.gift.claim.other": "Цей подарунок надіслано на інший обліковий запис. Увійдіть в обліковий запис, на який його надіслано.",
   "plans.gift.claim.register.submit": "Створити обліковий запис і прийняти подарунок",
@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Отримані ({count, number})",
   "plans.gift.tab.sent": "Надіслані ({count, number})",
   "plans.gift.theRecipient": "отримувач",
-  "plans.gift.title": "Подарунки"
+  "plans.gift.title": "Подарунки",
+  "fanClub.discord.serverId": "ID сервера",
+  "fanClub.discord.install": "Додати бота",
+  "fanClub.discord.setup": "Використовуйте власний сервер. Розмістіть ролі шанувальників нижче бота й не надавайте їм дозволів на рівні сервера.",
+  "fanClub.discord.check": "Перевірте ID сервера та доступ бота.",
+  "fanClub.discord.consent": "Спершу приєднайтеся до сервера. Ваші ролі змінюватимуться відповідно до підписки.",
+  "fanClub.discord.sync": "Синхронізувати ролі",
+  "fanClub.discord.stop": "Зупинити синхронізацію"
 }

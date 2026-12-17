@@ -623,7 +623,7 @@
   "plans.gift.active.plain": "ეს წევრობა საჩუქარია.",
   "plans.gift.active.startsLater": "იწყება: {start}, მთავრდება: {end}.",
   "plans.gift.alreadyMember.higher": "თუ იმ დროისთვის მას უფრო მაღალი წევრობა ექნება, შეუძლია საჩუქარი უარყოს და თანხა დაგიბრუნდებათ.",
-  "plans.gift.alreadyMember.pause": "თუ ის იმავე ან უფრო დაბალ წევრობაში იხდის, მისი გადახდები შეჩერდება, სანამ თქვენი საჩუქარი მოქმედებს, და შემდეგ განახლდება.",
+  "plans.gift.alreadyMember.pause": "თუ ის იმავე ან უფრო დაბალ წევრობაში იხდის, მისი შემდეგი გადახდა თქვენი საჩუქრის ხანგრძლივობით გადაიწევს.",
   "plans.gift.alreadyMember.starts": "ნაჩუქარი დრო აითვლება საჩუქრის გააქტიურებიდან და არა გადახდის მომენტიდან.",
   "plans.gift.alreadyMember.title": "რა ხდება, თუ მას უკვე აქვს წევრობა?",
   "plans.gift.claim.accept": "საჩუქრის გააქტიურება",
@@ -640,7 +640,7 @@
   "plans.gift.claim.effect.keeps": "თქვენი მიმდინარე გეგმა, {current}, არ იცვლება.",
   "plans.gift.claim.effect.later": "{plan} — დაწყება: {start} (როცა თქვენი არსებული საჩუქარი დასრულდება), დასრულება: {end}.",
   "plans.gift.claim.effect.now": "{plan} დღეს იწყება. დასრულება: {end}.",
-  "plans.gift.claim.effect.pause": "თქვენი საკუთარი გეგმის გადახდები შეჩერდება, სანამ საჩუქარი მოქმედებს, და განახლდება მისი დასრულებისას.",
+  "plans.gift.claim.effect.pause": "თქვენი საკუთარი გეგმის შემდეგი გადახდა საჩუქრის ხანგრძლივობით გადაიწევს.",
   "plans.gift.claim.length": "{months, plural, one {# თვის} other {# თვის}} წევრობა",
   "plans.gift.claim.other": "ეს საჩუქარი სხვა ანგარიშზე გაიგზავნა. შედით იმ ანგარიშით, რომელზეც ის გაიგზავნა.",
   "plans.gift.claim.register.submit": "ანგარიშის შექმნა და საჩუქრის გააქტიურება",
@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "მიღებული ({count, number})",
   "plans.gift.tab.sent": "გაგზავნილი ({count, number})",
   "plans.gift.theRecipient": "მიმღები",
-  "plans.gift.title": "საჩუქრები"
+  "plans.gift.title": "საჩუქრები",
+  "fanClub.discord.serverId": "სერვერის ID",
+  "fanClub.discord.install": "ბოტის დამატება",
+  "fanClub.discord.setup": "გამოიყენეთ საკუთარი სერვერი. მოათავსეთ გულშემატკივრების როლები ბოტის ქვემოთ და არ მიანიჭოთ სერვერის უფლებები.",
+  "fanClub.discord.check": "შეამოწმეთ სერვერის ID და ბოტის წვდომა.",
+  "fanClub.discord.consent": "ჯერ შეუერთდით სერვერს. როლები თქვენი წევრობის მიხედვით შეიცვლება.",
+  "fanClub.discord.sync": "როლების სინქრონიზაცია",
+  "fanClub.discord.stop": "სინქრონიზაციის შეჩერება"
 }

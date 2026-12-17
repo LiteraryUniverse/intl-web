@@ -623,7 +623,7 @@
   "plans.gift.active.plain": "Esta associação é um presente.",
   "plans.gift.active.startsLater": "Ela começa em {start} e termina em {end}.",
   "plans.gift.alreadyMember.higher": "Se até lá essa pessoa já tiver uma associação superior, ela pode recusar o presente e você recebe seu dinheiro de volta.",
-  "plans.gift.alreadyMember.pause": "Se essa pessoa paga pela mesma associação ou por uma inferior, os pagamentos dela são interrompidos enquanto seu presente durar e recomeçam depois.",
+  "plans.gift.alreadyMember.pause": "Se essa pessoa paga pela mesma associação ou por uma inferior, o próximo pagamento dela é adiado pelo tempo que durar o seu presente.",
   "plans.gift.alreadyMember.starts": "O tempo presenteado começa quando o presente é resgatado, não quando você paga.",
   "plans.gift.alreadyMember.title": "E se a pessoa já tiver uma associação?",
   "plans.gift.claim.accept": "Resgatar presente",
@@ -640,7 +640,7 @@
   "plans.gift.claim.effect.keeps": "Seu plano atual, {current}, não muda.",
   "plans.gift.claim.effect.later": "{plan} começa em {start}, quando terminar o presente que você já tem, e vai até {end}.",
   "plans.gift.claim.effect.now": "{plan} começa hoje e vai até {end}.",
-  "plans.gift.claim.effect.pause": "Os pagamentos do seu próprio plano são interrompidos enquanto o presente durar e recomeçam quando ele terminar.",
+  "plans.gift.claim.effect.pause": "O próximo pagamento do seu próprio plano é adiado pelo tempo que durar o presente.",
   "plans.gift.claim.length": "{months, plural, one {# mês} other {# meses}} de associação",
   "plans.gift.claim.other": "Este presente foi enviado para outra conta. Entre com a conta para a qual ele foi enviado.",
   "plans.gift.claim.register.submit": "Criar conta e resgatar presente",
@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Recebidos ({count, number})",
   "plans.gift.tab.sent": "Enviados ({count, number})",
   "plans.gift.theRecipient": "a pessoa presenteada",
-  "plans.gift.title": "Presentes"
+  "plans.gift.title": "Presentes",
+  "fanClub.discord.serverId": "ID do servidor",
+  "fanClub.discord.install": "Adicionar bot",
+  "fanClub.discord.setup": "Use um servidor seu. Coloque os cargos dos fãs abaixo do bot e não conceda a eles permissões de servidor.",
+  "fanClub.discord.check": "Verifique o ID do servidor e o acesso do bot.",
+  "fanClub.discord.consent": "Entre no servidor primeiro. Seus cargos vão acompanhar sua assinatura.",
+  "fanClub.discord.sync": "Sincronizar cargos",
+  "fanClub.discord.stop": "Parar sincronização"
 }
