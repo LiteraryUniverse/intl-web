@@ -68,6 +68,7 @@
   "settings.age.title": "Edad",
   "settings.age.explicit": "Mostrar contenido explícito (clasificación por edades +21)",
   "settings.age.birthday": "Fecha de nacimiento",
+  "settings.age.correction": "Puedes corregir tu fecha de nacimiento una sola vez durante las 72 horas posteriores al registro.",
   "settings.age.usage": "Esta información seguirá siendo privada. Tenemos el imperativo legal de saber tu edad. Utilizamos esta información en análisis de plataforma para mostrar contenido según audiencia y en análisis anónimos para creadores cuando leas sus historias.",
   "settings.country.title": "País",
   "settings.country.usage": "Tenemos el imperativo legal de saber tu país para responder a solicitudes gubernamentales. Utilizamos esta información en análisis de plataforma y anónimos para creadores cuando leas sus historias. Si lo deseas, puedes mostrar esta información en tu perfil.",
