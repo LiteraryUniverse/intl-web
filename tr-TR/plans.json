@@ -139,6 +139,7 @@
   "plans.cancel.restoreFailed": "Özür dileriz, aboneliği şu anda geri yükleyemiyoruz. Lütfen daha sonra tekrar deneyin.",
   "plans.change.button": "Aboneliği değiştir",
   "plans.change.explanation": "Yükseltmek veya düşürmek istediğiniz planı seçin. Aradaki fiyat farkı hemen faturalandırılacak veya orantılanacaktır.",
+  "plans.change.explanationMoved": "Geçmek istediğiniz planı seçin. Şimdi hiçbir şey ödemezsiniz. Ödemesi yapılmış süre, değeri üzerinden yeni plana aktarılır; bu nedenle bir sonraki ödemeniz daha yüksek bir planda daha erken, daha düşük bir planda daha geç gelir.",
   "plans.change.failed": "Özür dileriz, planınızı şu anda değiştiremiyoruz. Lütfen daha sonra tekrar deneyin.",
   "plans.change.upgrade": "Yükselt",
   "payments.disclaimer": "Ödeme bilgileri ve işleme işlemi Stripe üzerinden yapılır. Kredi kartı veya banka hesabı bilgilerini sunucularımızda saklamıyoruz.",

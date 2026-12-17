@@ -139,6 +139,7 @@
   "plans.cancel.restoreFailed": "Przepraszamy, ale w tej chwili nie możemy przywrócić subskrypcji. Prosimy spróbować ponownie później.",
   "plans.change.button": "Zmiana subskrypcji",
   "plans.change.explanation": "Proszę wybrać plan, do którego chcą Państwo przejść na wyższy lub niższy poziom. Różnica w cenie zostanie natychmiast naliczona lub rozliczona proporcjonalnie.",
+  "plans.change.explanationMoved": "Wybierz plan, na który chcesz przejść. Teraz nic nie płacisz. Opłacony już czas przechodzi na nowy plan według swojej wartości, więc następna płatność przypadnie wcześniej w wyższym planie, a później w niższym.",
   "plans.change.failed": "Przepraszamy, w tej chwili nie możemy zmienić Twojego planu. Prosimy spróbować ponownie później.",
   "plans.change.upgrade": "Aktualizuj",
   "payments.disclaimer": "Informacje o płatnościach i ich przetwarzanie odbywa się za pośrednictwem Stripe. Nie przechowujemy żadnych informacji o kartach kredytowych ani kontach bankowych na naszych serwerach.",

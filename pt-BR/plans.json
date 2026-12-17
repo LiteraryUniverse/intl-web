@@ -139,6 +139,7 @@
   "plans.cancel.restoreFailed": "Desculpe, não foi possível restaurar a assinatura neste momento. Por favor, tente novamente mais tarde.",
   "plans.change.button": "Alterar assinatura",
   "plans.change.explanation": "Selecione o plano para o qual o senhor deseja fazer upgrade ou downgrade. A diferença de preço será cobrada ou rateada imediatamente.",
+  "plans.change.explanationMoved": "Selecione o plano para o qual você quer mudar. Você não paga nada agora. O tempo já pago passa para o novo plano pelo seu valor, então seu próximo pagamento chega mais cedo em um plano superior e mais tarde em um inferior.",
   "plans.change.failed": "Desculpe, não foi possível alterar seu plano neste momento. Por favor, tente novamente mais tarde.",
   "plans.change.upgrade": "Fazer upgrade",
   "payments.disclaimer": "As informações de pagamento e processamento são feitas através do Stripe. Não armazenamos nenhuma informação de cartão de crédito ou conta bancária em nossos servidores.",

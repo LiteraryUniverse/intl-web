@@ -5657,6 +5657,7 @@
   "plans.cancel.restoreFailed": "Ampura, iraga nénten prasida ngwaliang langganan mangkin. Durus cobi malih wusan.",
   "plans.change.button": "Gentos langganan",
   "plans.change.explanation": "Select the plan you want to upgrade or downgrade to. You will be billed the difference in price immediately.",
+  "plans.change.explanationMoved": "Pilih paket sane jagi kagentosin. Mangkin ragane nenten mayah napi-napi. Galah sane sampun kabayar kagingsirang ka paket sane anyar manut ajinnyane, punika mawinan pamayaran selanturnyane rauh gelisan ring paket sane tegehan miwah suenan ring paket sane endepan.",
   "plans.change.failed": "Ampura, iraga nénten prasida ngentos paket ragané mangkin. Durus cobi malih wusan.",
   "plans.change.upgrade": "Tincapang",
   "payments.disclaimer": "Informasi miwah pangolahan pambayaran kalaksanayang antuk Stripe. Iraga nénten nyimpen informasi kartu krédit utawi rekening bank napi ja ring server iraga.",

@@ -5657,6 +5657,7 @@
   "plans.cancel.restoreFailed": "Verskoning, ons kon nie die intekening op hierdie oomblik herstel nie. Probeer asseblief later weer.",
   "plans.change.button": "Verander intekening",
   "plans.change.explanation": "Kies die plan waarna jy wil opgradeer of afgradeer. Die prysverskil sal onmiddellik aan jou gefaktureer of pro rata verreken word.",
+  "plans.change.explanationMoved": "Kies die plan waarna jy wil oorskakel. Jy betaal nou niks nie. Die tyd waarvoor reeds betaal is, word teen sy waarde na die nuwe plan oorgedra, dus kom jou volgende betaling vroeër by 'n hoër plan en later by 'n laer een.",
   "plans.change.failed": "Verskoning, ons kon nie jou plan op hierdie oomblik verander nie. Probeer asseblief later weer.",
   "plans.change.upgrade": "Opgradeer",
   "payments.disclaimer": "Betalingsinligting en verwerking word gedoen deur Stripe. Ons hou geen kredietkaart- of bankrekeninginligting op ons bedieners nie.",

@@ -5657,6 +5657,7 @@
   "plans.cancel.restoreFailed": "Onze excuses, we konden het abonnement op dit moment niet herstellen. Probeer het later opnieuw.",
   "plans.change.button": "Abonnement wijzigen",
   "plans.change.explanation": "Selecteer het plan waarnaar u wilt upgraden of downgraden. Het prijsverschil wordt u onmiddellijk in rekening gebracht.",
+  "plans.change.explanationMoved": "Kies het abonnement waarnaar u wilt overstappen. U betaalt nu niets. De tijd waarvoor al is betaald, gaat tegen zijn waarde over naar het nieuwe abonnement, zodat uw volgende betaling eerder komt bij een hoger abonnement en later bij een lager.",
   "plans.change.failed": "Onze excuses, we konden uw plan op dit moment niet wijzigen. Probeer het later opnieuw.",
   "plans.change.upgrade": "Upgraden",
   "payments.disclaimer": "Betalingsinformatie en verwerking worden gedaan via Stripe. We bewaren geen creditcard- of bankrekeninginformatie op onze servers.",

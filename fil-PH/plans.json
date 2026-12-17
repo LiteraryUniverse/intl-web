@@ -139,6 +139,7 @@
   "plans.cancel.restoreFailed": "Paumanhin, hindi namin magawang ibalik ang subscription sa ngayon. Subukan muli mamaya.",
   "plans.change.button": "Baguhin ang subscription",
   "plans.change.explanation": "Piliin ang planong gusto mong pag-upgrade-an o pag-downgrade-an. Agad kang sisingilin o bibigyan ng prorated na halaga para sa pagkakaiba sa presyo.",
+  "plans.change.explanationMoved": "Piliin ang planong gusto mong lipatan. Wala kang babayaran ngayon. Ang panahong nabayaran na ay malilipat sa bagong plano ayon sa halaga nito, kaya mas maaga ang susunod mong bayad sa mas mataas na plano at mas huli sa mas mababa.",
   "plans.change.failed": "Paumanhin, hindi namin magawang baguhin ang iyong plano sa ngayon. Subukan muli mamaya.",
   "plans.change.upgrade": "Mag-upgrade",
   "payments.disclaimer": "Ang impormasyon at pagproseso ng pagbabayad ay ginagawa sa pamamagitan ng Stripe. Hindi namin iniimbak ang anumang impormasyon ng credit card o bank account sa aming mga server.",

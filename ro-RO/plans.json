@@ -139,6 +139,7 @@
   "plans.cancel.restoreFailed": "Ne pare rău, nu am putut restaura abonamentul în acest moment. Te rugăm să încerci din nou mai târziu.",
   "plans.change.button": "Schimbă abonamentul",
   "plans.change.explanation": "Selectați planul la care doriți să faceți upgrade sau downgrade. Diferența de preț vă va fi facturată sau calculată proporțional imediat.",
+  "plans.change.explanationMoved": "Selectați planul la care doriți să treceți. Acum nu plătiți nimic. Timpul deja plătit se transferă la noul plan la valoarea sa, astfel că următoarea plată vine mai devreme la un plan superior și mai târziu la unul inferior.",
   "plans.change.failed": "Ne pare rău, nu am putut schimba planul tău în acest moment. Te rugăm să încerci din nou mai târziu.",
   "plans.change.upgrade": "Trecere la un plan superior",
   "payments.disclaimer": "Informațiile și procesarea plăților sunt realizate prin intermediul Stripe. Nu păstrăm nicio informație despre cardurile de credit sau conturile bancare pe serverele noastre.",

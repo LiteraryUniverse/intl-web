@@ -5657,6 +5657,7 @@
   "plans.cancel.restoreFailed": "Omlouváme se, momentálně jsme nebyli schopni obnovit předplatné. Zkuste to prosím znovu později.",
   "plans.change.button": "Změnit předplatné",
   "plans.change.explanation": "Vyberte tarif, na který chcete přejít. Neprodleně vám bude účtován rozdíl v ceně.",
+  "plans.change.explanationMoved": "Vyberte tarif, na který chcete přejít. Nyní nic neplatíte. Již zaplacený čas se převede na nový tarif ve své hodnotě, takže další platba přijde u vyššího tarifu dříve a u nižšího později.",
   "plans.change.failed": "Omlouváme se, v tuto chvíli jsme nebyli schopni změnit váš plán. Zkuste to prosím za chvíli.",
   "plans.change.upgrade": "Upgradovat",
   "payments.disclaimer": "Platební informace a zpracování jsou prováděny přes Stripe. Na našich serverech neuchováváme žádné informace o kreditní kartě ani bankovním účtu.",

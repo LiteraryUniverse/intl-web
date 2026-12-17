@@ -139,6 +139,7 @@
   "plans.cancel.restoreFailed": "Nous sommes désolés, mais nous n'avons pas été en mesure de restaurer l'abonnement pour le moment. Veuillez réessayer plus tard.",
   "plans.change.button": "Modifier l'abonnement",
   "plans.change.explanation": "Sélectionnez le plan vers lequel vous souhaitez passer à un niveau supérieur ou inférieur. La différence de prix vous sera immédiatement facturée ou calculée au prorata.",
+  "plans.change.explanationMoved": "Sélectionnez la formule vers laquelle vous souhaitez passer. Vous ne payez rien maintenant. Le temps déjà payé est reporté sur la nouvelle formule à sa valeur : votre prochain paiement arrive donc plus tôt avec une formule supérieure et plus tard avec une formule inférieure.",
   "plans.change.failed": "Nous sommes désolés, mais nous n'avons pas pu modifier votre plan pour le moment. Veuillez réessayer plus tard.",
   "plans.change.upgrade": "Mise à niveau",
   "payments.disclaimer": "Les informations et le traitement des paiements sont effectués via Stripe. Nous ne conservons aucune information sur les cartes de crédit ou les comptes bancaires sur nos serveurs.",

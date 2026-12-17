@@ -5657,6 +5657,7 @@
   "plans.cancel.restoreFailed": "Apologies, we were unable to restore the subscription at this moment. Please try again later.",
   "plans.change.button": "Change subscription",
   "plans.change.explanation": "Select the plan you want to upgrade or downgrade to. You will be billed or prorated the difference in price immediately.",
+  "plans.change.explanationMoved": "Select the plan you want to change to. You pay nothing now. The time already paid for carries over to the new plan at its value, so your next payment comes sooner on a higher plan and later on a lower one.",
   "plans.change.failed": "Apologies, we were unable to change your plan at this moment. Please try again later.",
   "plans.change.upgrade": "Upgrade",
   "payments.disclaimer": "Payment information and processing is done via Stripe. We do not keep any credit card or bank account information on our servers.",

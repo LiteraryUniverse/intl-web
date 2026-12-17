@@ -139,6 +139,7 @@
   "plans.cancel.restoreFailed": "Maaf, kami tidak dapat memulihkan langganan pada masa ini. Sila cuba lagi kemudian.",
   "plans.change.button": "Tukar langganan",
   "plans.change.explanation": "Pilih pelan yang anda mahu naik taraf atau turun taraf. Anda akan dibilkan atau dikira secara prorata bagi perbezaan harga serta-merta.",
+  "plans.change.explanationMoved": "Pilih pelan yang anda mahu tukar. Anda tidak membayar apa-apa sekarang. Tempoh yang telah dibayar dipindahkan ke pelan baharu mengikut nilainya, jadi bayaran anda yang seterusnya tiba lebih awal pada pelan yang lebih tinggi dan lebih lewat pada pelan yang lebih rendah.",
   "plans.change.failed": "Maaf, kami tidak dapat menukar rancangan anda pada masa ini. Sila cuba lagi kemudian.",
   "plans.change.upgrade": "Naik taraf",
   "payments.disclaimer": "Maklumat pembayaran dan pemprosesan dilakukan melalui Stripe. Kami tidak menyimpan sebarang maklumat kad kredit atau akaun bank di pelayan kami.",

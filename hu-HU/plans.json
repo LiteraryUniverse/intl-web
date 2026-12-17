@@ -139,6 +139,7 @@
   "plans.cancel.restoreFailed": "Elnézést, nem sikerült helyreállítani az előfizetést jelenleg. Kérlek, próbáld újra később.",
   "plans.change.button": "Előfizetés megváltoztatása",
   "plans.change.explanation": "Válassza ki a frissíteni vagy visszaminősíteni kívánt csomagot. Az árkülönbözetet azonnal kiszámlázzuk vagy arányosítjuk.",
+  "plans.change.explanationMoved": "Válassza ki a csomagot, amelyre váltani szeretne. Most nem fizet semmit. A már kifizetett idő az értékén kerül át az új csomagra, így a következő fizetés magasabb csomagnál hamarabb, alacsonyabbnál később esedékes.",
   "plans.change.failed": "Elnézést, nem sikerült megváltoztatni a terved jelenleg. Kérlek, próbáld újra később.",
   "plans.change.upgrade": "Fejlesztés",
   "payments.disclaimer": "A fizetési információk és feldolgozás a Stripe-on keresztül történik. Nem tárolunk hitelkártya vagy bankszámla információt a szervereinken.",

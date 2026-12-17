@@ -139,6 +139,7 @@
   "plans.cancel.restoreFailed": "Gabh ár leithscéal, níorbh fhéidir linn an síntiús a athchóiriú faoi láthair. Déan iarracht arís níos déanaí, le do thoil.",
   "plans.change.button": "Athraigh síntiús",
   "plans.change.explanation": "Roghnaigh an plean ar mhaith leat uasghrádú nó íslaghrádú a dhéanamh chuige. Gearrfar an difríocht sa phraghas ort láithreach, nó déanfar í a chionroinnt go cuí.",
+  "plans.change.explanationMoved": "Roghnaigh an plean ar mian leat athrú chuige. Ní íocann tú aon rud anois. Aistrítear an t-am atá íoctha cheana chuig an bplean nua de réir a luacha, mar sin tagann do chéad íocaíocht eile níos luaithe ar phlean níos airde agus níos déanaí ar phlean níos ísle.",
   "plans.change.failed": "Gabh ár leithscéal, níorbh fhéidir linn do phlean a athrú faoi láthair. Déan iarracht arís níos déanaí, le do thoil.",
   "plans.change.upgrade": "Uasghrádú",
   "payments.disclaimer": "Déantar eolas íocaíochta agus próiseáil trí Stripe. Ní choimeádaimid aon eolas cárta creidmheasa nó aon eolas cuntas bainc ar ár bhfreastalaithe.",

@@ -139,6 +139,7 @@
   "plans.cancel.restoreFailed": "Nyuwun pangapunten, saiki kita ora bisa mbalekake langganan. Mangga coba maneh mengko.",
   "plans.change.button": "Ganti langganan",
   "plans.change.explanation": "Select the plan you want to upgrade or downgrade to. You will be billed the difference in price immediately.",
+  "plans.change.explanationMoved": "Pilih paket sing arep sampeyan tuju. Saiki sampeyan ora mbayar apa-apa. Wektu sing wis dibayar dipindhah menyang paket anyar miturut regane, mula pambayaran sampeyan sabanjure teka luwih cepet ing paket sing luwih dhuwur lan luwih suwe ing paket sing luwih murah.",
   "plans.change.failed": "Nyuwun pangapunten, saiki kita ora bisa ngganti paket sampeyan. Mangga coba maneh mengko.",
   "plans.change.upgrade": "Undhakake",
   "payments.disclaimer": "Informasi lan pangolahan pambayaran ditindakake liwat Stripe. Kita ora nyimpen informasi kertu kredit utawa rekening bank ing server kita.",

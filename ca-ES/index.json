@@ -5657,6 +5657,7 @@
   "plans.cancel.restoreFailed": "Ho sentim, no hem pogut restaurar la subscripció en aquest moment. Si us plau, torneu-ho a provar més tard.",
   "plans.change.button": "Canvia la subscripció",
   "plans.change.explanation": "Selecciona el pla al qual vols pujar o baixar. Se't cobrarà o se't prorratejarà la diferència de preu immediatament.",
+  "plans.change.explanationMoved": "Seleccioneu el pla al qual voleu canviar. Ara no pagueu res. El temps que ja s'ha pagat es trasllada al pla nou pel seu valor, de manera que el pagament següent arriba abans en un pla superior i més tard en un d'inferior.",
   "plans.change.failed": "Ho sentim, no hem pogut canviar el vostre pla en aquest moment. Si us plau, torneu-ho a provar més tard.",
   "plans.change.upgrade": "Millora",
   "payments.disclaimer": "La informació de pagament i el processament es realitzen mitjançant Stripe. No guardem cap informació de targeta de crèdit o compte bancari als nostres servidors.",

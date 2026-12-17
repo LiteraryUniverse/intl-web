@@ -5657,6 +5657,7 @@
   "plans.cancel.restoreFailed": "Tyvärr kunde vi inte återställa prenumerationen just nu. Försök igen senare.",
   "plans.change.button": "Ändra prenumeration",
   "plans.change.explanation": "Välj den plan som du vill uppgradera eller nedgradera till. Du kommer att faktureras eller proportionellt betala prisskillnaden omedelbart.",
+  "plans.change.explanationMoved": "Välj den plan du vill byta till. Du betalar ingenting nu. Den tid som redan är betald förs över till den nya planen efter sitt värde, så din nästa betalning kommer tidigare på en högre plan och senare på en lägre.",
   "plans.change.failed": "Tyvärr kunde vi inte ändra din plan just nu. Försök igen senare.",
   "plans.change.upgrade": "Uppgradera",
   "payments.disclaimer": "Betalningsinformation och bearbetning görs via Stripe. Vi sparar inte någon kreditkorts- eller bankkontoinformation på våra servrar.",

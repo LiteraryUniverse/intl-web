@@ -5657,6 +5657,7 @@
   "plans.cancel.restoreFailed": "Pardonu, ni ne povis restarigi la abonon ĉe ĉi tiu momento. Bonvolu reprovi poste.",
   "plans.change.button": "Ŝanĝi abonon",
   "plans.change.explanation": "Elektu la planon, al kiu vi volas plialtigi aŭ malaltigi. La prezdiferenco estos tuj fakturita aŭ proporcie kalkulita.",
+  "plans.change.explanationMoved": "Elektu la planon, al kiu vi volas ŝanĝi. Vi nun pagas nenion. La jam pagita tempo transiras al la nova plano laŭ sia valoro, do via sekva pago venas pli frue ĉe pli alta plano kaj pli malfrue ĉe pli malalta.",
   "plans.change.failed": "Pardonu, ni ne povis ŝanĝi vian planon ĉe ĉi tiu momento. Bonvolu reprovi poste.",
   "plans.change.upgrade": "Plibonigi",
   "payments.disclaimer": "Paga informo kaj prilaborado estas farata per Stripe. Ni ne konservas iajn kreditkartajn aŭ bankajn kontinformojn sur niaj serviloj.",

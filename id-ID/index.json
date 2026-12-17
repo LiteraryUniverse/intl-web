@@ -5657,6 +5657,7 @@
   "plans.cancel.restoreFailed": "Maaf, kami tidak dapat memulihkan langganan saat ini. Silakan coba lagi nanti.",
   "plans.change.button": "Ubah langganan",
   "plans.change.explanation": "Pilih paket yang ingin Anda tingkatkan atau turunkan. Anda akan ditagih atau diprorata selisih harganya dengan segera.",
+  "plans.change.explanationMoved": "Pilih paket yang ingin Anda tuju. Anda tidak membayar apa pun sekarang. Waktu yang sudah dibayar dialihkan ke paket baru sesuai nilainya, sehingga pembayaran Anda berikutnya datang lebih cepat pada paket yang lebih tinggi dan lebih lambat pada paket yang lebih rendah.",
   "plans.change.failed": "Maaf, kami tidak dapat mengubah rencana Anda saat ini. Silakan coba lagi nanti.",
   "plans.change.upgrade": "Tingkatkan",
   "payments.disclaimer": "Informasi pembayaran dan pemrosesan dilakukan melalui Stripe. Kami tidak menyimpan informasi kartu kredit atau rekening bank di server kami.",

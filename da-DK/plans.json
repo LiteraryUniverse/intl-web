@@ -139,6 +139,7 @@
   "plans.cancel.restoreFailed": "Beklager, vi kunne ikke gendanne abonnementet på nuværende tidspunkt. Prøv igen senere.",
   "plans.change.button": "Skift abonnement",
   "plans.change.explanation": "Vælg den plan, du vil opgradere eller nedgradere til. Du vil straks blive faktureret for prisforskellen.",
+  "plans.change.explanationMoved": "Vælg det abonnement, du vil skifte til. Du betaler intet nu. Den tid, der allerede er betalt for, overføres til det nye abonnement efter sin værdi, så din næste betaling kommer tidligere på et højere abonnement og senere på et lavere.",
   "plans.change.failed": "Beklager, vi kunne ikke ændre din plan på nuværende tidspunkt. Prøv igen senere.",
   "plans.change.upgrade": "Opgradér",
   "payments.disclaimer": "Betalingsoplysninger og -behandling udføres via Stripe. Vi gemmer ikke nogen kreditkort- eller bankkontoinformation på vores servere.",

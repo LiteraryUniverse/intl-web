@@ -5657,6 +5657,7 @@
   "plans.cancel.restoreFailed": "Vabandust, me ei saanud tellimust hetkel taastada. Palun proovige hiljem uuesti.",
   "plans.change.button": "Muuda tellimust",
   "plans.change.explanation": "Valige pakett, mida soovite uuendada või alandada. Teile esitatakse kohe arve või hinnavahe.",
+  "plans.change.explanationMoved": "Valige pakett, millele soovite üle minna. Praegu ei maksa te midagi. Juba makstud aeg kandub uuele paketile üle oma väärtuses, seega saabub teie järgmine makse kõrgema paketi puhul varem ja madalama puhul hiljem.",
   "plans.change.failed": "Vabandust, me ei saanud teie plaani hetkel muuta. Palun proovige hiljem uuesti.",
   "plans.change.upgrade": "Uuenda",
   "payments.disclaimer": "Makseteave ja töötlus toimub läbi Stripe'i. Me ei säilita mingit krediitkaardi ega pangakonto infot meie serverites.",

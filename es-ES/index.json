@@ -5657,6 +5657,7 @@
   "plans.cancel.restoreFailed": "Lo sentimos, no hemos podido recuperar tu suscripción en este momento. Inténtalo más tarde.",
   "plans.change.button": "Cambiar suscripción",
   "plans.change.explanation": "Seleccione el plan al que desea subir o bajar de categoría. Se le facturará o prorrateará la diferencia de precio inmediatamente.",
+  "plans.change.explanationMoved": "Selecciona el plan al que quieres cambiar. Ahora no pagas nada. El tiempo que ya está pagado pasa al nuevo plan por su valor, así que tu próximo pago llega antes en un plan superior y más tarde en uno inferior.",
   "plans.change.failed": "Lo sentimos, no hemos podido cambiar tu plan en este momento. Inténtalo más tarde.",
   "plans.change.upgrade": "Mejorar suscripción",
   "payments.disclaimer": "La información y el procesamiento del pago se hará por Stripe. No guardamos ninguna información bancaria ni de tu tarjeta de crédito en nuestros servidores.",

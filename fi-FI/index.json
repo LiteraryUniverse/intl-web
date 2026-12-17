@@ -5657,6 +5657,7 @@
   "plans.cancel.restoreFailed": "Pahoittelut, emme voineet palauttaa tilausta tällä hetkellä. Yritä myöhemmin uudelleen.",
   "plans.change.button": "Vaihda tilausta",
   "plans.change.explanation": "Valitse suunnitelma, johon haluat päivittää tai alentaa. Hintojen välinen erotus laskutetaan tai suhteutetaan sinulle välittömästi.",
+  "plans.change.explanationMoved": "Valitse tilaus, johon haluat vaihtaa. Et maksa nyt mitään. Jo maksettu aika siirtyy uuteen tilaukseen arvonsa mukaisena, joten seuraava maksusi tulee kalliimmassa tilauksessa aiemmin ja edullisemmassa myöhemmin.",
   "plans.change.failed": "Pahoittelut, emme voineet vaihtaa suunnitelmaasi tällä hetkellä. Yritä myöhemmin uudelleen.",
   "plans.change.upgrade": "Päivitä",
   "payments.disclaimer": "Maksutiedot ja käsittely hoidetaan Stripen kautta. Emme säilytä mitään luottokortti- tai pankkitilitietoja palvelimillamme.",

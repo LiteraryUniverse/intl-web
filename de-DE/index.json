@@ -5657,6 +5657,7 @@
   "plans.cancel.restoreFailed": "Entschuldigung, wir konnten das Abonnement in diesem Moment nicht wiederherstellen. Bitte versuchen Sie es später noch einmal.",
   "plans.change.button": "Abonnement ändern",
   "plans.change.explanation": "Wählen Sie den Tarif, auf den Sie up- oder downgraden möchten. Die Preisdifferenz wird Ihnen sofort in Rechnung gestellt oder anteilig berechnet.",
+  "plans.change.explanationMoved": "Wählen Sie den Tarif, zu dem Sie wechseln möchten. Sie zahlen jetzt nichts. Die bereits bezahlte Zeit wird mit ihrem Wert auf den neuen Tarif übertragen, sodass Ihre nächste Zahlung bei einem höheren Tarif früher und bei einem niedrigeren später fällig wird.",
   "plans.change.failed": "Entschuldigung, wir konnten Ihren Plan in diesem Moment nicht ändern. Bitte versuchen Sie es später noch einmal.",
   "plans.change.upgrade": "Upgraden",
   "payments.disclaimer": "Zahlungsinformationen und -abwicklung werden über Stripe abgewickelt. Wir speichern keine Kreditkarten- oder Bankkontoinformationen auf unseren Servern.",
