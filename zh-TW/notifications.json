@@ -143,6 +143,8 @@
   "notifications.filter.default": "未讀與已讀",
   "notification.newMessage": "{count, plural, other {{sender} 傳送了 # 則訊息給您。}}",
   "notification.org.invited": "{inviter} 邀請您以 {role} 身分加入 {organization}。",
+  "notifications.workflow.wishlistPriceDrop": "願望清單 · 降價時",
+  "notifications.workflow.wishlistFinish": "願望清單 · 故事完結時",
   "notifications.workflow.storyFinished": "已完結的故事",
   "notifications.workflow.organizationInvitation": "組織邀請",
   "notifications.workflow.friendRequest": "好友邀請",

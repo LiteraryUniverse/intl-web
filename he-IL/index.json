@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "נקראו ולא נקראו",
   "notification.newMessage": "{count, plural, one {{sender} שלח לך הודעה.} two {{sender} שלח לך שתי הודעות.} other {{sender} שלח לך # הודעות.}}",
   "notification.org.invited": "{inviter} הזמין אותך להצטרף אל {organization} בתפקיד {role}.",
+  "notifications.workflow.wishlistPriceDrop": "רשימת השאלות · ירידות מחיר",
+  "notifications.workflow.wishlistFinish": "רשימת השאלות · כשהסיפור יושלם",
   "notifications.workflow.storyFinished": "סיפורים שהסתיימו",
   "notifications.workflow.organizationInvitation": "הזמנות לארגונים",
   "notifications.workflow.friendRequest": "בקשות חברות",

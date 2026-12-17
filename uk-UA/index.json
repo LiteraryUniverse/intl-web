@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "Непрочитані й прочитані",
   "notification.newMessage": "{count, plural, one {Вам надійшло # повідомлення від {sender}.} few {Вам надійшло # повідомлення від {sender}.} many {Вам надійшло # повідомлень від {sender}.} other {Вам надійшло # повідомлення від {sender}.}}",
   "notification.org.invited": "{inviter} запрошує вас приєднатися до {organization} в ролі «{role}».",
+  "notifications.workflow.wishlistPriceDrop": "Список бажань · Зниження ціни",
+  "notifications.workflow.wishlistFinish": "Список бажань · Коли історію буде завершено",
   "notifications.workflow.storyFinished": "Завершені історії",
   "notifications.workflow.organizationInvitation": "Запрошення до організацій",
   "notifications.workflow.friendRequest": "Запити на дружбу",

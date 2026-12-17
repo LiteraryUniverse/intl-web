@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "Necitite și citite",
   "notification.newMessage": "{count, plural, one {{sender} ți-a trimis un mesaj.} few {{sender} ți-a trimis # mesaje.} other {{sender} ți-a trimis # de mesaje.}}",
   "notification.org.invited": "{inviter} te-a invitat să te alături {organization} ca {role}.",
+  "notifications.workflow.wishlistPriceDrop": "Lista de dorințe · Scăderi de preț",
+  "notifications.workflow.wishlistFinish": "Lista de dorințe · Când povestea este terminată",
   "notifications.workflow.storyFinished": "Povești finalizate",
   "notifications.workflow.organizationInvitation": "Invitații în organizații",
   "notifications.workflow.friendRequest": "Cereri de prietenie",

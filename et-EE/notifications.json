@@ -143,6 +143,8 @@
   "notifications.filter.default": "Lugemata ja loetud",
   "notification.newMessage": "{count, plural, one {{sender} saatis teile sõnumi.} other {{sender} saatis teile # sõnumit.}}",
   "notification.org.invited": "{inviter} kutsus teid liituma organisatsiooniga {organization} rollis {role}.",
+  "notifications.workflow.wishlistPriceDrop": "Soovinimekiri · Hinnalangused",
+  "notifications.workflow.wishlistFinish": "Soovinimekiri · Kui lugu on valmis",
   "notifications.workflow.storyFinished": "Lõpetatud lood",
   "notifications.workflow.organizationInvitation": "Organisatsiooni kutsed",
   "notifications.workflow.friendRequest": "Sõbrakutsed",

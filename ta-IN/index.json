@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "படிக்காதவை & படித்தவை",
   "notification.newMessage": "{count, plural, one {{sender} உங்களுக்கு ஒரு செய்தி அனுப்பினார்.} other {{sender} உங்களுக்கு # செய்திகள் அனுப்பினார்.}}",
   "notification.org.invited": "{inviter} உங்களை {role} ஆக {organization}-இல் சேர அழைத்துள்ளார்.",
+  "notifications.workflow.wishlistPriceDrop": "விருப்பப் பட்டியல் · விலை குறையும்போது",
+  "notifications.workflow.wishlistFinish": "விருப்பப் பட்டியல் · கதை முடிவடையும்போது",
   "notifications.workflow.storyFinished": "நிறைவடைந்த கதைகள்",
   "notifications.workflow.organizationInvitation": "நிறுவன அழைப்புகள்",
   "notifications.workflow.friendRequest": "நட்புக் கோரிக்கைகள்",

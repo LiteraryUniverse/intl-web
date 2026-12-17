@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "Nabasa at hindi pa nababasa",
   "notification.newMessage": "{count, plural, one {Nagpadala sa iyo si {sender} ng mensahe.} other {Nagpadala sa iyo si {sender} ng # na mensahe.}}",
   "notification.org.invited": "Inimbitahan ka ni {inviter} na sumali sa {organization} bilang {role}.",
+  "notifications.workflow.wishlistPriceDrop": "Wishlist · Pagbaba ng presyo",
+  "notifications.workflow.wishlistFinish": "Wishlist · Kapag natapos ang kuwento",
   "notifications.workflow.storyFinished": "Mga natapos na kuwento",
   "notifications.workflow.organizationInvitation": "Mga imbitasyon sa organisasyon",
   "notifications.workflow.friendRequest": "Mga friend request",

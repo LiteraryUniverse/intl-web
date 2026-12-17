@@ -143,6 +143,8 @@
   "notifications.filter.default": "Nieprzeczytane i przeczytane",
   "notification.newMessage": "{count, plural, one {{sender} wysyła Ci wiadomość.} few {{sender} wysyła Ci # wiadomości.} many {{sender} wysyła Ci # wiadomości.} other {{sender} wysyła Ci # wiadomości.}}",
   "notification.org.invited": "{inviter} zaprasza Cię do organizacji {organization} w roli: {role}.",
+  "notifications.workflow.wishlistPriceDrop": "Lista życzeń · Obniżki cen",
+  "notifications.workflow.wishlistFinish": "Lista życzeń · Po ukończeniu historii",
   "notifications.workflow.storyFinished": "Ukończone opowieści",
   "notifications.workflow.organizationInvitation": "Zaproszenia do organizacji",
   "notifications.workflow.friendRequest": "Zaproszenia do znajomych",

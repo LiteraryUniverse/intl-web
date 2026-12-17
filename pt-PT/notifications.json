@@ -143,6 +143,8 @@
   "notifications.filter.default": "Não lidas e lidas",
   "notification.newMessage": "{count, plural, one {{sender} enviou-lhe uma mensagem.} other {{sender} enviou-lhe # mensagens.}}",
   "notification.org.invited": "{inviter} convidou-o para se juntar a {organization} como {role}.",
+  "notifications.workflow.wishlistPriceDrop": "Lista de desejos · Descidas de preço",
+  "notifications.workflow.wishlistFinish": "Lista de desejos · Quando a história estiver concluída",
   "notifications.workflow.storyFinished": "Histórias concluídas",
   "notifications.workflow.organizationInvitation": "Convites de organizações",
   "notifications.workflow.friendRequest": "Pedidos de amizade",

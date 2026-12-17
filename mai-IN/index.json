@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "अपठित आ पठित",
   "notification.newMessage": "{count, plural, one {{sender} अहाँकेँ एकटा संदेश पठौलनि।} other {{sender} अहाँकेँ # संदेश पठौलनि।}}",
   "notification.org.invited": "{inviter} अहाँकेँ {role} क रूपमे {organization} मे जुड़बाक निमंत्रण देलनि।",
+  "notifications.workflow.wishlistPriceDrop": "इच्छा-सूची · दाम घटला पर",
+  "notifications.workflow.wishlistFinish": "इच्छा-सूची · कथा पूरा भेला पर",
   "notifications.workflow.storyFinished": "पूर्ण कथा",
   "notifications.workflow.organizationInvitation": "संगठनक निमंत्रण",
   "notifications.workflow.friendRequest": "मित्रता अनुरोध",

@@ -143,6 +143,8 @@
   "notifications.filter.default": "ยังไม่ได้อ่านและอ่านแล้ว",
   "notification.newMessage": "{count, plural, other {{sender} ส่งข้อความถึงคุณ # ข้อความ}}",
   "notification.org.invited": "{inviter} เชิญคุณเข้าร่วม {organization} ในฐานะ {role}",
+  "notifications.workflow.wishlistPriceDrop": "รายการสิ่งที่ต้องการ · ราคาลดลง",
+  "notifications.workflow.wishlistFinish": "รายการสิ่งที่ต้องการ · เมื่อเรื่องจบ",
   "notifications.workflow.storyFinished": "เรื่องราวที่จบแล้ว",
   "notifications.workflow.organizationInvitation": "คำเชิญจากองค์กร",
   "notifications.workflow.friendRequest": "คำขอเป็นเพื่อน",

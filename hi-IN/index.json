@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "अपठित और पठित",
   "notification.newMessage": "{count, plural, one {{sender} ने आपको एक संदेश भेजा।} other {{sender} ने आपको # संदेश भेजे।}}",
   "notification.org.invited": "{inviter} ने आपको {role} के रूप में {organization} से जुड़ने के लिए आमंत्रित किया।",
+  "notifications.workflow.wishlistPriceDrop": "इच्छा-सूची · कीमत में गिरावट",
+  "notifications.workflow.wishlistFinish": "इच्छा-सूची · कहानी पूरी होने पर",
   "notifications.workflow.storyFinished": "पूरी हुई कहानियाँ",
   "notifications.workflow.organizationInvitation": "संगठन के निमंत्रण",
   "notifications.workflow.friendRequest": "मित्र अनुरोध",

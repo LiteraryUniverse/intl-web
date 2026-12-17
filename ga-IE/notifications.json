@@ -143,6 +143,8 @@
   "notifications.filter.default": "Gan léamh agus léite",
   "notification.newMessage": "{count, plural, one {Sheol {sender} teachtaireacht chugat.} two {Sheol {sender} # theachtaireacht chugat.} few {Sheol {sender} # theachtaireacht chugat.} many {Sheol {sender} # dteachtaireacht chugat.} other {Sheol {sender} # teachtaireacht chugat.}}",
   "notification.org.invited": "Thug {inviter} cuireadh duit dul le {organization} mar {role}.",
+  "notifications.workflow.wishlistPriceDrop": "Liosta mianta · Laghduithe praghais",
+  "notifications.workflow.wishlistFinish": "Liosta mianta · Nuair a bheidh an scéal críochnaithe",
   "notifications.workflow.storyFinished": "Scéalta críochnaithe",
   "notifications.workflow.organizationInvitation": "Cuirí eagraíochta",
   "notifications.workflow.friendRequest": "Iarratais chairdis",

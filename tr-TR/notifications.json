@@ -143,6 +143,8 @@
   "notifications.filter.default": "Okunmamış ve okunmuş",
   "notification.newMessage": "{count, plural, one {{sender} size bir mesaj gönderdi.} other {{sender} size # mesaj gönderdi.}}",
   "notification.org.invited": "{inviter} sizi {role} olarak {organization} kuruluşuna katılmaya davet etti.",
+  "notifications.workflow.wishlistPriceDrop": "Dilek Listesi · Fiyat düşüşleri",
+  "notifications.workflow.wishlistFinish": "Dilek Listesi · Hikâye tamamlandığında",
   "notifications.workflow.storyFinished": "Tamamlanan hikayeler",
   "notifications.workflow.organizationInvitation": "Kuruluş davetleri",
   "notifications.workflow.friendRequest": "Arkadaşlık istekleri",

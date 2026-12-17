@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "ଅପଠିତ ଓ ପଠିତ",
   "notification.newMessage": "{count, plural, one {{sender} ଆପଣଙ୍କୁ ଏକ ବାର୍ତ୍ତା ପଠାଇଛନ୍ତି।} other {{sender} ଆପଣଙ୍କୁ #ଟି ବାର୍ତ୍ତା ପଠାଇଛନ୍ତି।}}",
   "notification.org.invited": "{inviter} ଆପଣଙ୍କୁ {role} ଭାବେ {organization}ରେ ଯୋଗ ଦେବାକୁ ନିମନ୍ତ୍ରଣ କରିଛନ୍ତି।",
+  "notifications.workflow.wishlistPriceDrop": "ଇଚ୍ଛା ତାଲିକା · ମୂଲ୍ୟ କମିଲେ",
+  "notifications.workflow.wishlistFinish": "ଇଚ୍ଛା ତାଲିକା · କାହାଣୀ ସମ୍ପୂର୍ଣ୍ଣ ହେଲେ",
   "notifications.workflow.storyFinished": "ସମାପ୍ତ କାହାଣୀ",
   "notifications.workflow.organizationInvitation": "ସଂସ୍ଥା ନିମନ୍ତ୍ରଣ",
   "notifications.workflow.friendRequest": "ବନ୍ଧୁ ଅନୁରୋଧ",

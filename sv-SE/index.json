@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "Olästa och lästa",
   "notification.newMessage": "{count, plural, one {{sender} skickade ett meddelande till dig.} other {{sender} skickade # meddelanden till dig.}}",
   "notification.org.invited": "{inviter} bjöd in dig att gå med i {organization} som {role}.",
+  "notifications.workflow.wishlistPriceDrop": "Önskelista · Prissänkningar",
+  "notifications.workflow.wishlistFinish": "Önskelista · När berättelsen är färdig",
   "notifications.workflow.storyFinished": "Avslutade berättelser",
   "notifications.workflow.organizationInvitation": "Organisationsinbjudningar",
   "notifications.workflow.friendRequest": "Vänförfrågningar",

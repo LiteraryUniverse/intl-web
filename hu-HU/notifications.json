@@ -143,6 +143,8 @@
   "notifications.filter.default": "Olvasatlan és olvasott",
   "notification.newMessage": "{count, plural, one {{sender} üzenetet küldött neked.} other {{sender} # üzenetet küldött neked.}}",
   "notification.org.invited": "{inviter} meghívott, hogy csatlakozz a(z) {organization} szervezethez a következő szerepben: {role}.",
+  "notifications.workflow.wishlistPriceDrop": "Kívánságlista · Árcsökkenések",
+  "notifications.workflow.wishlistFinish": "Kívánságlista · Amikor a történet elkészül",
   "notifications.workflow.storyFinished": "Befejezett történetek",
   "notifications.workflow.organizationInvitation": "Szervezeti meghívók",
   "notifications.workflow.friendRequest": "Barátkérések",

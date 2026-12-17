@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "წაუკითხავი და წაკითხული",
   "notification.newMessage": "{count, plural, one {{sender}-მა გამოგიგზავნათ შეტყობინება.} other {{sender}-მა გამოგიგზავნათ # შეტყობინება.}}",
   "notification.org.invited": "{inviter}-მა მოგიწვიათ ორგანიზაციაში {organization} როლით: {role}.",
+  "notifications.workflow.wishlistPriceDrop": "სასურველი სია · ფასის კლება",
+  "notifications.workflow.wishlistFinish": "სასურველი სია · როცა ამბავი დასრულდება",
   "notifications.workflow.storyFinished": "დასრულებული ისტორიები",
   "notifications.workflow.organizationInvitation": "მოწვევები ორგანიზაციებში",
   "notifications.workflow.friendRequest": "მეგობრობის მოთხოვნები",

@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "Chưa đọc và đã đọc",
   "notification.newMessage": "{count, plural, other {{sender} đã gửi cho bạn # tin nhắn.}}",
   "notification.org.invited": "{inviter} đã mời bạn tham gia {organization} với vai trò {role}.",
+  "notifications.workflow.wishlistPriceDrop": "Danh sách mong muốn · Giảm giá",
+  "notifications.workflow.wishlistFinish": "Danh sách mong muốn · Khi truyện hoàn thành",
   "notifications.workflow.storyFinished": "Câu chuyện đã hoàn thành",
   "notifications.workflow.organizationInvitation": "Lời mời tham gia tổ chức",
   "notifications.workflow.friendRequest": "Lời mời kết bạn",

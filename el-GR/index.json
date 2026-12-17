@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "Μη αναγνωσμένες και αναγνωσμένες",
   "notification.newMessage": "{count, plural, one {Ο χρήστης {sender} σάς έστειλε ένα μήνυμα.} other {Ο χρήστης {sender} σάς έστειλε # μηνύματα.}}",
   "notification.org.invited": "Ο χρήστης {inviter} σάς προσκάλεσε στον οργανισμό {organization} με ρόλο {role}.",
+  "notifications.workflow.wishlistPriceDrop": "Λίστα Επιθυμιών · Πτώσεις τιμής",
+  "notifications.workflow.wishlistFinish": "Λίστα Επιθυμιών · Όταν ολοκληρωθεί η ιστορία",
   "notifications.workflow.storyFinished": "Ολοκληρωμένες ιστορίες",
   "notifications.workflow.organizationInvitation": "Προσκλήσεις οργανισμών",
   "notifications.workflow.friendRequest": "Αιτήματα φιλίας",

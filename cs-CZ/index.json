@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "Nepřečtené i přečtené",
   "notification.newMessage": "{count, plural, one {{sender} Vám posílá zprávu.} few {{sender} Vám posílá # zprávy.} many {{sender} Vám posílá # zprávy.} other {{sender} Vám posílá # zpráv.}}",
   "notification.org.invited": "{inviter} Vás zve do organizace {organization} (role: {role}).",
+  "notifications.workflow.wishlistPriceDrop": "Seznam přání · Pokles ceny",
+  "notifications.workflow.wishlistFinish": "Seznam přání · Po dokončení příběhu",
   "notifications.workflow.storyFinished": "Dokončené příběhy",
   "notifications.workflow.organizationInvitation": "Pozvánky do organizací",
   "notifications.workflow.friendRequest": "Žádosti o přátelství",

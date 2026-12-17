@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "មិនទាន់អាន និងបានអាន",
   "notification.newMessage": "{count, plural, one {{sender} បានផ្ញើសារមួយមកអ្នក។} other {{sender} បានផ្ញើសារ # មកអ្នក។}}",
   "notification.org.invited": "{inviter} បានអញ្ជើញអ្នកឱ្យចូលរួម {organization} ជា {role}។",
+  "notifications.workflow.wishlistPriceDrop": "បញ្ជីចង់ទិញ · ការធ្លាក់ថ្លៃ",
+  "notifications.workflow.wishlistFinish": "បញ្ជីចង់ទិញ · នៅពេលរឿងបញ្ចប់",
   "notifications.workflow.storyFinished": "រឿងដែលបានបញ្ចប់",
   "notifications.workflow.organizationInvitation": "ការអញ្ជើញអង្គភាព",
   "notifications.workflow.friendRequest": "សំណើមិត្តភាព",

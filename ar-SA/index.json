@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "غير مقروءة ومقروءة",
   "notification.newMessage": "{count, plural, zero {لم يرسل إليك {sender} أي رسالة.} one {أرسل إليك {sender} رسالة.} two {أرسل إليك {sender} رسالتين.} few {أرسل إليك {sender} # رسائل.} many {أرسل إليك {sender} # رسالة.} other {أرسل إليك {sender} # رسالة.}}",
   "notification.org.invited": "دعاك {inviter} للانضمام إلى {organization} بدور {role}.",
+  "notifications.workflow.wishlistPriceDrop": "قائمة الرغبات · انخفاض السعر",
+  "notifications.workflow.wishlistFinish": "قائمة الرغبات · عند اكتمال القصة",
   "notifications.workflow.storyFinished": "القصص المكتملة",
   "notifications.workflow.organizationInvitation": "دعوات المنظمات",
   "notifications.workflow.friendRequest": "طلبات الصداقة",

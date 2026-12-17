@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "མ་ཀློག་པ་དང་ཀློག་ཟིན་པ།",
   "notification.newMessage": "{count, plural, =1 {{sender} ཡིས་ཁྱེད་ལ་འཕྲིན་ཞིག་བཏང་།} other {{sender} ཡིས་ཁྱེད་ལ་འཕྲིན་ # བཏང་།}}",
   "notification.org.invited": "{inviter} ཡིས་ཁྱེད་ {role} ཡི་ཐོག་ནས་ {organization} ལ་ཞུགས་པར་མགྲོན་འབོད་བྱས།",
+  "notifications.workflow.wishlistPriceDrop": "དགའ་གདམས་ · རིན་གོང་ཆག་སྐབས།",
+  "notifications.workflow.wishlistFinish": "དགའ་གདམས་ · སྒྲུང་མཇུག་རྫོགས་སྐབས།",
   "notifications.workflow.storyFinished": "མཇུག་རྫོགས་པའི་སྒྲུང་།",
   "notifications.workflow.organizationInvitation": "ཚོགས་པའི་མགྲོན་འབོད།",
   "notifications.workflow.friendRequest": "གྲོགས་པོའི་རེ་ཞུ།",

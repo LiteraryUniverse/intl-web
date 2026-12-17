@@ -143,6 +143,8 @@
   "notifications.filter.default": "ਨਾ-ਪੜ੍ਹੀਆਂ ਅਤੇ ਪੜ੍ਹੀਆਂ",
   "notification.newMessage": "{count, plural, one {{sender} ਨੇ ਤੁਹਾਨੂੰ ਇੱਕ ਸੁਨੇਹਾ ਭੇਜਿਆ।} other {{sender} ਨੇ ਤੁਹਾਨੂੰ # ਸੁਨੇਹੇ ਭੇਜੇ।}}",
   "notification.org.invited": "{inviter} ਨੇ ਤੁਹਾਨੂੰ {organization} ਵਿੱਚ {role} ਵਜੋਂ ਸ਼ਾਮਲ ਹੋਣ ਦਾ ਸੱਦਾ ਦਿੱਤਾ।",
+  "notifications.workflow.wishlistPriceDrop": "ਇੱਛ-ਸੂਚੀ · ਕੀਮਤ ਘਟਣ ’ਤੇ",
+  "notifications.workflow.wishlistFinish": "ਇੱਛ-ਸੂਚੀ · ਕਹਾਣੀ ਪੂਰੀ ਹੋਣ ’ਤੇ",
   "notifications.workflow.storyFinished": "ਪੂਰੀਆਂ ਹੋਈਆਂ ਕਹਾਣੀਆਂ",
   "notifications.workflow.organizationInvitation": "ਸੰਗਠਨ ਸੱਦੇ",
   "notifications.workflow.friendRequest": "ਦੋਸਤੀ ਬੇਨਤੀਆਂ",

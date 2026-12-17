@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "Lukemattomat ja luetut",
   "notification.newMessage": "{count, plural, one {{sender} lähetti sinulle viestin.} other {{sender} lähetti sinulle # viestiä.}}",
   "notification.org.invited": "{inviter} kutsui sinut liittymään organisaatioon {organization} roolissa {role}.",
+  "notifications.workflow.wishlistPriceDrop": "Toivelista · Hinnanalennukset",
+  "notifications.workflow.wishlistFinish": "Toivelista · Kun tarina valmistuu",
   "notifications.workflow.storyFinished": "Valmistuneet tarinat",
   "notifications.workflow.organizationInvitation": "Kutsut organisaatioihin",
   "notifications.workflow.friendRequest": "Kaveripyynnöt",

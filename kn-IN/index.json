@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "ಓದದವು ಮತ್ತು ಓದಿದವು",
   "notification.newMessage": "{count, plural, one {{sender} ನಿಮಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿದ್ದಾರೆ.} other {{sender} ನಿಮಗೆ # ಸಂದೇಶಗಳನ್ನು ಕಳುಹಿಸಿದ್ದಾರೆ.}}",
   "notification.org.invited": "{inviter} ನಿಮ್ಮನ್ನು {organization} ಗೆ {role} ಆಗಿ ಸೇರಲು ಆಹ್ವಾನಿಸಿದ್ದಾರೆ.",
+  "notifications.workflow.wishlistPriceDrop": "ಇಚ್ಛಾಪಟ್ಟಿ · ಬೆಲೆ ಇಳಿಕೆ",
+  "notifications.workflow.wishlistFinish": "ಇಚ್ಛಾಪಟ್ಟಿ · ಕಥೆ ಪೂರ್ಣಗೊಂಡಾಗ",
   "notifications.workflow.storyFinished": "ಮುಗಿದ ಕಥೆಗಳು",
   "notifications.workflow.organizationInvitation": "ಸಂಸ್ಥೆಯ ಆಹ್ವಾನಗಳು",
   "notifications.workflow.friendRequest": "ಸ್ನೇಹ ವಿನಂತಿಗಳು",

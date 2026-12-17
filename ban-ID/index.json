@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "Durung & sampun kawacén",
   "notification.newMessage": "{count, plural, other {{sender} ngirimang ragané # pesan.}}",
   "notification.org.invited": "{inviter} ngundang ragané nyarengin {organization} dados {role}.",
+  "notifications.workflow.wishlistPriceDrop": "Daftar kaaptiang · Rega tuun",
+  "notifications.workflow.wishlistFinish": "Daftar kaaptiang · Yening satua sampun puput",
   "notifications.workflow.storyFinished": "Satua sané sampun puput",
   "notifications.workflow.organizationInvitation": "Undangan organisasi",
   "notifications.workflow.friendRequest": "Panunasan masawitra",

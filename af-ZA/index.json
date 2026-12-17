@@ -4670,6 +4670,8 @@
   "notifications.filter.default": "Ongelees en gelees",
   "notification.newMessage": "{count, plural, one {{sender} het vir jou 'n boodskap gestuur.} other {{sender} het vir jou # boodskappe gestuur.}}",
   "notification.org.invited": "{inviter} het jou genooi om as {role} by {organization} aan te sluit.",
+  "notifications.workflow.wishlistPriceDrop": "Wenslys · Prysdalings",
+  "notifications.workflow.wishlistFinish": "Wenslys · Wanneer die storie klaar is",
   "notifications.workflow.storyFinished": "Voltooide stories",
   "notifications.workflow.organizationInvitation": "Organisasie-uitnodigings",
   "notifications.workflow.friendRequest": "Vriendversoeke",
