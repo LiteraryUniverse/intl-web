@@ -623,7 +623,7 @@
   "plans.gift.active.plain": "Dette medlemskapet er en gave.",
   "plans.gift.active.startsLater": "Det starter {start} og slutter {end}.",
   "plans.gift.alreadyMember.higher": "Hvis mottakeren har et høyere medlemskap innen den tid, kan mottakeren avslå gaven, og du får pengene tilbake.",
-  "plans.gift.alreadyMember.pause": "Hvis mottakeren betaler for det samme eller et lavere medlemskap, stopper mottakerens egne betalinger mens gaven din løper, og starter igjen etterpå.",
+  "plans.gift.alreadyMember.pause": "Hvis mottakeren betaler for det samme eller et lavere medlemskap, utsettes mottakerens neste betaling med lengden på gaven din.",
   "plans.gift.alreadyMember.starts": "Gavetiden starter når gaven løses inn, ikke når du betaler.",
   "plans.gift.alreadyMember.title": "Hva om mottakeren allerede har et medlemskap?",
   "plans.gift.claim.accept": "Løs inn gaven",
@@ -640,7 +640,7 @@
   "plans.gift.claim.effect.keeps": "Den nåværende planen din, {current}, endres ikke.",
   "plans.gift.claim.effect.later": "{plan} starter {start}, når gaven du allerede har, slutter, og varer til {end}.",
   "plans.gift.claim.effect.now": "{plan} starter i dag og varer til {end}.",
-  "plans.gift.claim.effect.pause": "Betalingene for din egen plan stopper mens gaven løper, og starter igjen når den slutter.",
+  "plans.gift.claim.effect.pause": "Neste betaling for din egen plan utsettes med lengden på gaven.",
   "plans.gift.claim.length": "{months, plural, one {# måneds} other {# måneders}} medlemskap",
   "plans.gift.claim.other": "Denne gaven ble sendt til en annen konto. Logg inn med kontoen den ble sendt til.",
   "plans.gift.claim.register.submit": "Opprett konto og løs inn gaven",
@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Mottatte ({count, number})",
   "plans.gift.tab.sent": "Sendte ({count, number})",
   "plans.gift.theRecipient": "mottakeren",
-  "plans.gift.title": "Gaver"
+  "plans.gift.title": "Gaver",
+  "fanClub.discord.serverId": "Server-ID",
+  "fanClub.discord.install": "Legg til bot",
+  "fanClub.discord.setup": "Bruk en server du eier. Plasser fanrollene under boten og ikke gi dem noen servertillatelser.",
+  "fanClub.discord.check": "Sjekk server-ID-en og tilgangen til boten.",
+  "fanClub.discord.consent": "Bli med på serveren først. Rollene dine følger medlemskapet ditt.",
+  "fanClub.discord.sync": "Synkroniser roller",
+  "fanClub.discord.stop": "Stopp synkronisering"
 }

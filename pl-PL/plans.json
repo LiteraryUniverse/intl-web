@@ -623,7 +623,7 @@
   "plans.gift.active.plain": "To członkostwo jest prezentem.",
   "plans.gift.active.startsLater": "Zaczyna się {start} i kończy {end}.",
   "plans.gift.alreadyMember.higher": "Jeśli do tego czasu ta osoba będzie mieć wyższe członkostwo, może odrzucić prezent, a Ty odzyskasz pieniądze.",
-  "plans.gift.alreadyMember.pause": "Jeśli ta osoba płaci za takie samo lub niższe członkostwo, jej własne płatności zostaną wstrzymane na czas Twojego prezentu, a potem wznowione.",
+  "plans.gift.alreadyMember.pause": "Jeśli ta osoba płaci za takie samo lub niższe członkostwo, jej następna płatność przesunie się o czas trwania Twojego prezentu.",
   "plans.gift.alreadyMember.starts": "Podarowany czas zaczyna biec w chwili odebrania prezentu, a nie w chwili zapłaty.",
   "plans.gift.alreadyMember.title": "A jeśli ta osoba ma już członkostwo?",
   "plans.gift.claim.accept": "Odbierz prezent",
@@ -640,7 +640,7 @@
   "plans.gift.claim.effect.keeps": "Twój obecny plan, {current}, się nie zmienia.",
   "plans.gift.claim.effect.later": "{plan} zaczyna się {start}, gdy skończy się prezent, który już masz, i trwa do {end}.",
   "plans.gift.claim.effect.now": "{plan} zaczyna się dziś i trwa do {end}.",
-  "plans.gift.claim.effect.pause": "Płatności za Twój własny plan zostaną wstrzymane na czas prezentu i wznowione po jego zakończeniu.",
+  "plans.gift.claim.effect.pause": "Następna płatność za Twój własny plan przesunie się o czas trwania prezentu.",
   "plans.gift.claim.length": "{months, plural, one {# miesiąc} few {# miesiące} many {# miesięcy} other {# miesiąca}} członkostwa",
   "plans.gift.claim.other": "Ten prezent został wysłany na inne konto. Zaloguj się na konto, na które został wysłany.",
   "plans.gift.claim.register.submit": "Utwórz konto i odbierz prezent",
@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Otrzymane ({count, number})",
   "plans.gift.tab.sent": "Wysłane ({count, number})",
   "plans.gift.theRecipient": "osoba obdarowana",
-  "plans.gift.title": "Prezenty"
+  "plans.gift.title": "Prezenty",
+  "fanClub.discord.serverId": "ID serwera",
+  "fanClub.discord.install": "Dodaj bota",
+  "fanClub.discord.setup": "Użyj własnego serwera. Umieść role fanów poniżej bota i nie nadawaj im żadnych uprawnień na poziomie serwera.",
+  "fanClub.discord.check": "Sprawdź ID serwera i dostęp bota.",
+  "fanClub.discord.consent": "Najpierw dołącz do serwera. Twoje role będą się zmieniać wraz z członkostwem.",
+  "fanClub.discord.sync": "Synchronizuj role",
+  "fanClub.discord.stop": "Zatrzymaj synchronizację"
 }

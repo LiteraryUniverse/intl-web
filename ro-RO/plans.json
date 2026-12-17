@@ -623,7 +623,7 @@
   "plans.gift.active.plain": "Acest abonament este un cadou.",
   "plans.gift.active.startsLater": "Începe pe {start} și se încheie pe {end}.",
   "plans.gift.alreadyMember.higher": "Dacă până atunci are un abonament superior, poate refuza cadoul, iar tu îți primești banii înapoi.",
-  "plans.gift.alreadyMember.pause": "Dacă plătește pentru același abonament sau pentru unul inferior, plățile sale se opresc cât timp este activ cadoul tău și se reiau după aceea.",
+  "plans.gift.alreadyMember.pause": "Dacă plătește pentru același abonament sau pentru unul inferior, următoarea sa plată se amână cu durata cadoului tău.",
   "plans.gift.alreadyMember.starts": "Perioada dăruită începe când cadoul este acceptat, nu când plătești.",
   "plans.gift.alreadyMember.title": "Ce se întâmplă dacă are deja un abonament?",
   "plans.gift.claim.accept": "Acceptă cadoul",
@@ -640,7 +640,7 @@
   "plans.gift.claim.effect.keeps": "Planul tău actual, {current}, rămâne neschimbat.",
   "plans.gift.claim.effect.later": "{plan} începe pe {start}, când se încheie cadoul pe care îl ai deja, și durează până pe {end}.",
   "plans.gift.claim.effect.now": "{plan} începe astăzi și durează până pe {end}.",
-  "plans.gift.claim.effect.pause": "Plățile pentru propriul tău plan se opresc cât timp este activ cadoul și se reiau când acesta se încheie.",
+  "plans.gift.claim.effect.pause": "Următoarea plată pentru propriul tău plan se amână cu durata cadoului.",
   "plans.gift.claim.length": "{months, plural, one {# lună} few {# luni} other {# de luni}} de abonament",
   "plans.gift.claim.other": "Acest cadou a fost trimis către alt cont. Autentifică-te cu contul către care a fost trimis.",
   "plans.gift.claim.register.submit": "Creează contul și acceptă cadoul",
@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Primite ({count, number})",
   "plans.gift.tab.sent": "Trimise ({count, number})",
   "plans.gift.theRecipient": "destinatarul",
-  "plans.gift.title": "Cadouri"
+  "plans.gift.title": "Cadouri",
+  "fanClub.discord.serverId": "ID server",
+  "fanClub.discord.install": "Adaugă botul",
+  "fanClub.discord.setup": "Folosește un server pe care îl deții. Așază rolurile fanilor sub bot și nu le acorda permisiuni la nivel de server.",
+  "fanClub.discord.check": "Verifică ID-ul serverului și accesul botului.",
+  "fanClub.discord.consent": "Mai întâi intră pe server. Rolurile tale se vor schimba în funcție de abonament.",
+  "fanClub.discord.sync": "Sincronizează rolurile",
+  "fanClub.discord.stop": "Oprește sincronizarea"
 }

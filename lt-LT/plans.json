@@ -623,7 +623,7 @@
   "plans.gift.active.plain": "Ši narystė yra dovana.",
   "plans.gift.active.startsLater": "Prasideda {start} ir baigiasi {end}.",
   "plans.gift.alreadyMember.higher": "Jei iki tol šis žmogus turės aukštesnę narystę, dovanos galės atsisakyti, o jūs atgausite pinigus.",
-  "plans.gift.alreadyMember.pause": "Jei šis žmogus moka už tokią pačią ar žemesnę narystę, nuosavi mokėjimai sustabdomi, kol galioja jūsų dovana, o vėliau vėl atnaujinami.",
+  "plans.gift.alreadyMember.pause": "Jei šis žmogus moka už tokią pačią ar žemesnę narystę, kitas šio žmogaus mokėjimas nukeliamas tiek, kiek trunka jūsų dovana.",
   "plans.gift.alreadyMember.starts": "Dovanotas laikas pradedamas skaičiuoti tada, kai dovana priimama, o ne tada, kai sumokate.",
   "plans.gift.alreadyMember.title": "O jei šis žmogus jau turi narystę?",
   "plans.gift.claim.accept": "Priimti dovaną",
@@ -640,7 +640,7 @@
   "plans.gift.claim.effect.keeps": "Jūsų dabartinis planas „{current}“ nesikeičia.",
   "plans.gift.claim.effect.later": "„{plan}“ prasidės {start}, kai baigsis jau turima dovana, ir galios iki {end}.",
   "plans.gift.claim.effect.now": "„{plan}“ prasideda šiandien ir galioja iki {end}.",
-  "plans.gift.claim.effect.pause": "Mokėjimai už jūsų planą sustabdomi, kol galioja dovana, ir vėl atnaujinami jai pasibaigus.",
+  "plans.gift.claim.effect.pause": "Kitas mokėjimas už jūsų planą nukeliamas tiek, kiek trunka dovana.",
   "plans.gift.claim.length": "{months, plural, one {# mėnesio} few {# mėnesių} many {# mėnesio} other {# mėnesių}} narystė",
   "plans.gift.claim.other": "Ši dovana išsiųsta į kitą paskyrą. Prisijunkite su paskyra, į kurią ji išsiųsta.",
   "plans.gift.claim.register.submit": "Sukurti paskyrą ir priimti dovaną",
@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Gautos ({count, number})",
   "plans.gift.tab.sent": "Išsiųstos ({count, number})",
   "plans.gift.theRecipient": "gavėjas",
-  "plans.gift.title": "Dovanos"
+  "plans.gift.title": "Dovanos",
+  "fanClub.discord.serverId": "Serverio ID",
+  "fanClub.discord.install": "Pridėti botą",
+  "fanClub.discord.setup": "Naudokite savo serverį. Gerbėjų vaidmenis išdėstykite žemiau boto ir nesuteikite jiems serverio teisių.",
+  "fanClub.discord.check": "Patikrinkite serverio ID ir boto prieigą.",
+  "fanClub.discord.consent": "Pirmiausia prisijunkite prie serverio. Vaidmenys keisis pagal jūsų narystę.",
+  "fanClub.discord.sync": "Sinchronizuoti vaidmenis",
+  "fanClub.discord.stop": "Stabdyti sinchronizavimą"
 }

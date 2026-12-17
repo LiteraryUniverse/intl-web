@@ -623,7 +623,7 @@
   "plans.gift.active.plain": "This membership is a gift.",
   "plans.gift.active.startsLater": "It starts on {start} and ends on {end}.",
   "plans.gift.alreadyMember.higher": "If they hold a higher membership by then, they can decline the gift and you get your money back.",
-  "plans.gift.alreadyMember.pause": "If they pay for the same or a lower membership, their own payments stop while your gift runs and start again afterwards.",
+  "plans.gift.alreadyMember.pause": "If they pay for the same or a lower membership, their next payment moves later by the length of your gift.",
   "plans.gift.alreadyMember.starts": "The gifted time starts when the gift is claimed, not when you pay.",
   "plans.gift.alreadyMember.title": "What if they already have a membership?",
   "plans.gift.claim.accept": "Claim gift",
@@ -640,7 +640,7 @@
   "plans.gift.claim.effect.keeps": "Your current plan, {current}, is not changed.",
   "plans.gift.claim.effect.later": "{plan} starts on {start}, when the gift you already have ends, and runs until {end}.",
   "plans.gift.claim.effect.now": "{plan} starts today and runs until {end}.",
-  "plans.gift.claim.effect.pause": "Payments for your own plan stop while the gift runs, and start again when it ends.",
+  "plans.gift.claim.effect.pause": "The next payment for your own plan moves later by the length of the gift.",
   "plans.gift.claim.length": "{months, plural, one {# month} other {# months}} of membership",
   "plans.gift.claim.other": "This gift was sent to a different account. Sign in with the account it was sent to.",
   "plans.gift.claim.register.submit": "Create account & claim gift",
@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Received ({count, number})",
   "plans.gift.tab.sent": "Sent ({count, number})",
   "plans.gift.theRecipient": "the recipient",
-  "plans.gift.title": "Gifts"
+  "plans.gift.title": "Gifts",
+  "fanClub.discord.serverId": "ସର୍ଭର ଆଇଡି",
+  "fanClub.discord.install": "ବଟ୍ ଯୋଡ଼ନ୍ତୁ",
+  "fanClub.discord.setup": "ନିଜ ମାଲିକାନାର ସର୍ଭର ବ୍ୟବହାର କରନ୍ତୁ। ପ୍ରଶଂସକଙ୍କ ଭୂମିକା ବଟ୍ ତଳେ ରଖନ୍ତୁ ଏବଂ ସର୍ଭରର କୌଣସି ଅନୁମତି ଦିଅନ୍ତୁ ନାହିଁ।",
+  "fanClub.discord.check": "ସର୍ଭର ଆଇଡି ଓ ବଟ୍‌ର ପ୍ରବେଶ ଅନୁମତି ଯାଞ୍ଚ କରନ୍ତୁ।",
+  "fanClub.discord.consent": "ପ୍ରଥମେ ସର୍ଭରରେ ଯୋଗ ଦିଅନ୍ତୁ। ଆପଣଙ୍କ ସଦସ୍ୟତା ଅନୁସାରେ ଭୂମିକା ବଦଳିବ।",
+  "fanClub.discord.sync": "ଭୂମିକା ସିଙ୍କ୍ କରନ୍ତୁ",
+  "fanClub.discord.stop": "ସିଙ୍କ୍ ବନ୍ଦ କରନ୍ତୁ"
 }

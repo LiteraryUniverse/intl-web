@@ -623,7 +623,7 @@
   "plans.gift.active.plain": "Это членство — подарок.",
   "plans.gift.active.startsLater": "Начнётся {start} и закончится {end}.",
   "plans.gift.alreadyMember.higher": "Если к тому времени у этого человека будет более высокое членство, подарок можно отклонить, и деньги вернутся вам.",
-  "plans.gift.alreadyMember.pause": "Если этот человек платит за такое же или более низкое членство, собственные платежи приостановятся на время вашего подарка, а потом возобновятся.",
+  "plans.gift.alreadyMember.pause": "Если этот человек платит за такое же или более низкое членство, следующий платёж за это членство сдвинется на срок вашего подарка.",
   "plans.gift.alreadyMember.starts": "Подаренное время начинается, когда подарок принят, а не когда вы платите.",
   "plans.gift.alreadyMember.title": "А если у человека уже есть членство?",
   "plans.gift.claim.accept": "Принять подарок",
@@ -640,7 +640,7 @@
   "plans.gift.claim.effect.keeps": "Ваш текущий план, {current}, не меняется.",
   "plans.gift.claim.effect.later": "{plan} начнётся {start}, когда закончится подарок, который у вас уже есть, и продлится до {end}.",
   "plans.gift.claim.effect.now": "{plan} начинается сегодня и продлится до {end}.",
-  "plans.gift.claim.effect.pause": "Платежи за ваш собственный план приостановятся на время подарка и возобновятся, когда он закончится.",
+  "plans.gift.claim.effect.pause": "Следующий платёж за ваш собственный план сдвинется на срок подарка.",
   "plans.gift.claim.length": "{months, plural, one {# месяц} few {# месяца} many {# месяцев} other {# месяца}} членства",
   "plans.gift.claim.other": "Этот подарок отправлен на другую учётную запись. Войдите в ту учётную запись, на которую он отправлен.",
   "plans.gift.claim.register.submit": "Создать учётную запись и принять подарок",
@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Полученные ({count, number})",
   "plans.gift.tab.sent": "Отправленные ({count, number})",
   "plans.gift.theRecipient": "получатель",
-  "plans.gift.title": "Подарки"
+  "plans.gift.title": "Подарки",
+  "fanClub.discord.serverId": "ID сервера",
+  "fanClub.discord.install": "Добавить бота",
+  "fanClub.discord.setup": "Используйте сервер, которым вы владеете. Разместите роли поклонников ниже бота и не давайте им прав на уровне сервера.",
+  "fanClub.discord.check": "Проверьте ID сервера и доступ бота.",
+  "fanClub.discord.consent": "Сначала присоединитесь к серверу. Ваши роли будут меняться в зависимости от подписки.",
+  "fanClub.discord.sync": "Синхронизировать роли",
+  "fanClub.discord.stop": "Остановить синхронизацию"
 }

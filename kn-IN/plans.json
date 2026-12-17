@@ -623,7 +623,7 @@
   "plans.gift.active.plain": "This membership is a gift.",
   "plans.gift.active.startsLater": "It starts on {start} and ends on {end}.",
   "plans.gift.alreadyMember.higher": "If they hold a higher membership by then, they can decline the gift and you get your money back.",
-  "plans.gift.alreadyMember.pause": "If they pay for the same or a lower membership, their own payments stop while your gift runs and start again afterwards.",
+  "plans.gift.alreadyMember.pause": "If they pay for the same or a lower membership, their next payment moves later by the length of your gift.",
   "plans.gift.alreadyMember.starts": "The gifted time starts when the gift is claimed, not when you pay.",
   "plans.gift.alreadyMember.title": "What if they already have a membership?",
   "plans.gift.claim.accept": "Claim gift",
@@ -640,7 +640,7 @@
   "plans.gift.claim.effect.keeps": "Your current plan, {current}, is not changed.",
   "plans.gift.claim.effect.later": "{plan} starts on {start}, when the gift you already have ends, and runs until {end}.",
   "plans.gift.claim.effect.now": "{plan} starts today and runs until {end}.",
-  "plans.gift.claim.effect.pause": "Payments for your own plan stop while the gift runs, and start again when it ends.",
+  "plans.gift.claim.effect.pause": "The next payment for your own plan moves later by the length of the gift.",
   "plans.gift.claim.length": "{months, plural, one {# month} other {# months}} of membership",
   "plans.gift.claim.other": "This gift was sent to a different account. Sign in with the account it was sent to.",
   "plans.gift.claim.register.submit": "Create account & claim gift",
@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Received ({count, number})",
   "plans.gift.tab.sent": "Sent ({count, number})",
   "plans.gift.theRecipient": "the recipient",
-  "plans.gift.title": "Gifts"
+  "plans.gift.title": "Gifts",
+  "fanClub.discord.serverId": "ಸರ್ವರ್ ಐಡಿ",
+  "fanClub.discord.install": "ಬಾಟ್ ಸೇರಿಸಿ",
+  "fanClub.discord.setup": "ನಿಮ್ಮ ಸ್ವಂತ ಸರ್ವರ್ ಬಳಸಿ. ಅಭಿಮಾನಿಗಳ ಪಾತ್ರಗಳನ್ನು ಬಾಟ್ ಕೆಳಗೆ ಇರಿಸಿ ಮತ್ತು ಸರ್ವರ್‌ನ ಯಾವುದೇ ಅನುಮತಿಗಳನ್ನು ನೀಡಬೇಡಿ.",
+  "fanClub.discord.check": "ಸರ್ವರ್ ಐಡಿ ಮತ್ತು ಬಾಟ್ ಪ್ರವೇಶವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+  "fanClub.discord.consent": "ಮೊದಲು ಸರ್ವರ್ ಸೇರಿ. ನಿಮ್ಮ ಸದಸ್ಯತ್ವಕ್ಕೆ ಅನುಗುಣವಾಗಿ ಪಾತ್ರಗಳು ಬದಲಾಗುತ್ತವೆ.",
+  "fanClub.discord.sync": "ಪಾತ್ರಗಳನ್ನು ಸಿಂಕ್ ಮಾಡಿ",
+  "fanClub.discord.stop": "ಸಿಂಕ್ ನಿಲ್ಲಿಸಿ"
 }

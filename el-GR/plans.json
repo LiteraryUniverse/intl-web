@@ -623,7 +623,7 @@
   "plans.gift.active.plain": "Αυτή η συνδρομή είναι δώρο.",
   "plans.gift.active.startsLater": "Έναρξη: {start}. Λήξη: {end}.",
   "plans.gift.alreadyMember.higher": "Αν μέχρι τότε έχει ανώτερη συνδρομή, μπορεί να απορρίψει το δώρο και εσείς παίρνετε τα χρήματά σας πίσω.",
-  "plans.gift.alreadyMember.pause": "Αν πληρώνει για την ίδια ή για χαμηλότερη συνδρομή, οι πληρωμές αυτές σταματούν όσο διαρκεί το δώρο σας και ξαναρχίζουν μετά.",
+  "plans.gift.alreadyMember.pause": "Αν πληρώνει για την ίδια ή για χαμηλότερη συνδρομή, η επόμενη πληρωμή μετατίθεται τόσο αργότερα όσο διαρκεί το δώρο σας.",
   "plans.gift.alreadyMember.starts": "Ο χρόνος του δώρου ξεκινά όταν το δώρο εξαργυρωθεί, όχι όταν πληρώσετε.",
   "plans.gift.alreadyMember.title": "Τι γίνεται αν υπάρχει ήδη συνδρομή;",
   "plans.gift.claim.accept": "Εξαργύρωση δώρου",
@@ -640,7 +640,7 @@
   "plans.gift.claim.effect.keeps": "Το τρέχον πλάνο σας, {current}, δεν αλλάζει.",
   "plans.gift.claim.effect.later": "Έναρξη συνδρομής {plan}: {start}, όταν λήξει το δώρο που έχετε ήδη. Λήξη: {end}.",
   "plans.gift.claim.effect.now": "Η συνδρομή {plan} ξεκινά σήμερα. Λήξη: {end}.",
-  "plans.gift.claim.effect.pause": "Οι πληρωμές για το δικό σας πλάνο σταματούν όσο διαρκεί το δώρο και ξαναρχίζουν όταν λήξει.",
+  "plans.gift.claim.effect.pause": "Η επόμενη πληρωμή για το δικό σας πλάνο μετατίθεται τόσο αργότερα όσο διαρκεί το δώρο.",
   "plans.gift.claim.length": "{months, plural, one {# μήνας} other {# μήνες}} συνδρομής",
   "plans.gift.claim.other": "Αυτό το δώρο στάλθηκε σε άλλον λογαριασμό. Συνδεθείτε με τον λογαριασμό στον οποίο στάλθηκε.",
   "plans.gift.claim.register.submit": "Δημιουργία λογαριασμού & εξαργύρωση",
@@ -754,5 +754,12 @@
   "plans.gift.tab.received": "Ληφθέντα ({count, number})",
   "plans.gift.tab.sent": "Απεσταλμένα ({count, number})",
   "plans.gift.theRecipient": "ο παραλήπτης",
-  "plans.gift.title": "Δώρα"
+  "plans.gift.title": "Δώρα",
+  "fanClub.discord.serverId": "Αναγνωριστικό διακομιστή",
+  "fanClub.discord.install": "Προσθήκη bot",
+  "fanClub.discord.setup": "Χρησιμοποίησε δικό σου διακομιστή. Τοποθέτησε τους ρόλους των θαυμαστών κάτω από το bot χωρίς δικαιώματα διακομιστή.",
+  "fanClub.discord.check": "Έλεγξε το αναγνωριστικό του διακομιστή και την πρόσβαση του bot.",
+  "fanClub.discord.consent": "Μπες πρώτα στον διακομιστή. Οι ρόλοι σου θα αλλάζουν ανάλογα με τη συνδρομή σου.",
+  "fanClub.discord.sync": "Συγχρονισμός ρόλων",
+  "fanClub.discord.stop": "Διακοπή συγχρονισμού"
 }
