@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "משהו השתבש. נסו שוב.",
   "plans.gift.error.notClaimable": "המתנה הזו כבר לא ממתינה למימוש.",
   "plans.gift.error.notFound": "המתנה הזו לא קיימת.",
-  "plans.gift.error.notRefundable": "כבר אי אפשר לבטל את המתנה הזו. לקבלת החזר כספי יש לפנות לתמיכה.",
+  "plans.gift.error.notRefundable": "כבר אי אפשר לקחת את המתנה הזו בחזרה.",
   "plans.gift.error.notYours": "המתנה הזו נשלחה לחשבון אחר.",
   "plans.gift.error.noticeTooSoon": "הודעה נשלחה לאחרונה. נסו שוב מחר.",
   "plans.gift.error.recipientUnavailable": "אי אפשר לשלוח מתנה לחשבון הזה.",

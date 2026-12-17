@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
   "plans.gift.error.notClaimable": "Bu hediye artık kabul edilmeyi beklemiyor.",
   "plans.gift.error.notFound": "Böyle bir hediye yok.",
-  "plans.gift.error.notRefundable": "Bu hediye artık geri alınamaz. İade için destek ekibiyle iletişime geçin.",
+  "plans.gift.error.notRefundable": "Bu hediye artık geri alınamaz.",
   "plans.gift.error.notYours": "Bu hediye farklı bir hesaba gönderildi.",
   "plans.gift.error.noticeTooSoon": "Kısa süre önce bir bildirim gönderildi. Yarın tekrar deneyin.",
   "plans.gift.error.recipientUnavailable": "Bu üyeye hediye gönderilemiyor.",

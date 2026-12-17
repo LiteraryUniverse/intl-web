@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "發生錯誤，請再試一次。",
   "plans.gift.error.notClaimable": "這份禮物已不在等待領取的狀態。",
   "plans.gift.error.notFound": "這份禮物不存在。",
-  "plans.gift.error.notRefundable": "這份禮物已無法收回。如需退款，請聯絡客服。",
+  "plans.gift.error.notRefundable": "這份禮物已無法收回。",
   "plans.gift.error.notYours": "這份禮物是送給另一個帳戶的。",
   "plans.gift.error.noticeTooSoon": "最近才剛寄出過通知，請明天再試。",
   "plans.gift.error.recipientUnavailable": "無法送禮物給這位會員。",

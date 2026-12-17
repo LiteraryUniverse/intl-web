@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "Terjadi kesalahan. Silakan coba lagi.",
   "plans.gift.error.notClaimable": "Hadiah ini sudah tidak menunggu untuk diklaim.",
   "plans.gift.error.notFound": "Hadiah ini tidak ada.",
-  "plans.gift.error.notRefundable": "Hadiah ini sudah tidak dapat ditarik kembali. Hubungi dukungan untuk pengembalian dana.",
+  "plans.gift.error.notRefundable": "Hadiah ini tidak dapat ditarik kembali.",
   "plans.gift.error.notYours": "Hadiah ini dikirim ke akun lain.",
   "plans.gift.error.noticeTooSoon": "Pemberitahuan baru saja dikirim. Coba lagi besok.",
   "plans.gift.error.recipientUnavailable": "Hadiah tidak dapat dikirim ke anggota ini.",

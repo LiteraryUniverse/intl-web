@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "Valami hiba történt. Kérjük, próbáld újra.",
   "plans.gift.error.notClaimable": "Ez az ajándék már nem vár átvételre.",
   "plans.gift.error.notFound": "Ez az ajándék nem létezik.",
-  "plans.gift.error.notRefundable": "Ezt az ajándékot már nem lehet visszavonni. A visszatérítés ügyében fordulj az ügyfélszolgálathoz.",
+  "plans.gift.error.notRefundable": "Ez az ajándék már nem vonható vissza.",
   "plans.gift.error.notYours": "Ezt az ajándékot egy másik fióknak küldték.",
   "plans.gift.error.noticeTooSoon": "Nemrég már ment ki értesítés. Próbáld újra holnap.",
   "plans.gift.error.recipientUnavailable": "Ennek a tagnak nem küldhető ajándék.",

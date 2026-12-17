@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "เกิดข้อผิดพลาดบางอย่าง โปรดลองอีกครั้ง",
   "plans.gift.error.notClaimable": "ของขวัญนี้ไม่ได้อยู่ในสถานะรอรับแล้ว",
   "plans.gift.error.notFound": "ไม่พบของขวัญนี้",
-  "plans.gift.error.notRefundable": "ไม่สามารถเรียกคืนของขวัญนี้ได้แล้ว โปรดติดต่อฝ่ายสนับสนุนเรื่องการคืนเงิน",
+  "plans.gift.error.notRefundable": "ไม่สามารถเรียกคืนของขวัญนี้ได้อีก",
   "plans.gift.error.notYours": "ของขวัญนี้ถูกส่งไปยังบัญชีอื่น",
   "plans.gift.error.noticeTooSoon": "เพิ่งส่งการแจ้งเตือนไปเมื่อไม่นานนี้ โปรดลองอีกครั้งพรุ่งนี้",
   "plans.gift.error.recipientUnavailable": "ไม่สามารถส่งของขวัญให้สมาชิกรายนี้ได้",

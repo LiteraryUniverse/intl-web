@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "Alguna cosa ha anat malament. Torna-ho a provar.",
   "plans.gift.error.notClaimable": "Aquest regal ja no està pendent d'acceptació.",
   "plans.gift.error.notFound": "Aquest regal no existeix.",
-  "plans.gift.error.notRefundable": "Aquest regal ja no es pot retirar. Contacta amb el suport per demanar un reemborsament.",
+  "plans.gift.error.notRefundable": "Ja no pots recuperar aquest regal.",
   "plans.gift.error.notYours": "Aquest regal es va enviar a un altre compte.",
   "plans.gift.error.noticeTooSoon": "Fa poc que s'ha enviat un avís. Torna-ho a provar demà.",
   "plans.gift.error.recipientUnavailable": "No es pot enviar un regal a aquest membre.",

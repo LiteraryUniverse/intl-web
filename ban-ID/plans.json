@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "Something went wrong. Please try again.",
   "plans.gift.error.notClaimable": "This gift is no longer waiting to be claimed.",
   "plans.gift.error.notFound": "This gift does not exist.",
-  "plans.gift.error.notRefundable": "This gift can no longer be taken back. Contact support about a refund.",
+  "plans.gift.error.notRefundable": "Paica puniki sampun nénten prasida kaambil malih.",
   "plans.gift.error.notYours": "This gift was sent to a different account.",
   "plans.gift.error.noticeTooSoon": "A notice was sent recently. Try again tomorrow.",
   "plans.gift.error.recipientUnavailable": "A gift cannot be sent to this member.",

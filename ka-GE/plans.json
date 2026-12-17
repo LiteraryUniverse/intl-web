@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "რაღაც შეცდომა მოხდა. გთხოვთ, სცადოთ ხელახლა.",
   "plans.gift.error.notClaimable": "ეს საჩუქარი გააქტიურებას აღარ ელოდება.",
   "plans.gift.error.notFound": "ეს საჩუქარი არ არსებობს.",
-  "plans.gift.error.notRefundable": "ამ საჩუქრის გამოთხოვა აღარ შეიძლება. თანხის დასაბრუნებლად დაუკავშირდით მხარდაჭერას.",
+  "plans.gift.error.notRefundable": "ამ საჩუქრის უკან დაბრუნება აღარ შეიძლება.",
   "plans.gift.error.notYours": "ეს საჩუქარი სხვა ანგარიშზე გაიგზავნა.",
   "plans.gift.error.noticeTooSoon": "შეტყობინება ცოტა ხნის წინ გაიგზავნა. სცადეთ ხვალ.",
   "plans.gift.error.recipientUnavailable": "ამ წევრისთვის საჩუქრის გაგზავნა შეუძლებელია.",

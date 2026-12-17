@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "ஏதோ தவறு நடந்துவிட்டது. மீண்டும் முயற்சிக்கவும்.",
   "plans.gift.error.notClaimable": "இந்தப் பரிசு இனி ஏற்கப்படக் காத்திருக்கவில்லை.",
   "plans.gift.error.notFound": "இந்தப் பரிசு இல்லை.",
-  "plans.gift.error.notRefundable": "இந்தப் பரிசை இனி திரும்பப் பெற முடியாது. பணத்தைத் திரும்பப் பெறுவது குறித்து ஆதரவைத் தொடர்பு கொள்ளுங்கள்.",
+  "plans.gift.error.notRefundable": "இந்தப் பரிசை இனி திரும்பப் பெற முடியாது.",
   "plans.gift.error.notYours": "இந்தப் பரிசு வேறொரு கணக்கிற்கு அனுப்பப்பட்டது.",
   "plans.gift.error.noticeTooSoon": "சமீபத்தில்தான் ஓர் அறிவிப்பு அனுப்பப்பட்டது. நாளை மீண்டும் முயற்சிக்கவும்.",
   "plans.gift.error.recipientUnavailable": "இந்த உறுப்பினருக்குப் பரிசு அனுப்ப முடியாது.",

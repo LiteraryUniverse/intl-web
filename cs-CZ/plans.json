@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "Něco se pokazilo. Zkuste to prosím znovu.",
   "plans.gift.error.notClaimable": "Tento dárek už na přijetí nečeká.",
   "plans.gift.error.notFound": "Tento dárek neexistuje.",
-  "plans.gift.error.notRefundable": "Tento dárek už nelze vzít zpět. Ohledně vrácení peněz kontaktujte podporu.",
+  "plans.gift.error.notRefundable": "Tento dárek už nelze vzít zpět.",
   "plans.gift.error.notYours": "Tento dárek byl odeslán na jiný účet.",
   "plans.gift.error.noticeTooSoon": "Oznámení bylo odesláno nedávno. Zkuste to znovu zítra.",
   "plans.gift.error.recipientUnavailable": "Tomuto členovi nelze dárek poslat.",

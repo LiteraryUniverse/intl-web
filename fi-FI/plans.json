@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "Jokin meni pieleen. Yritä uudelleen.",
   "plans.gift.error.notClaimable": "Tämä lahja ei enää odota lunastusta.",
   "plans.gift.error.notFound": "Tätä lahjaa ei ole olemassa.",
-  "plans.gift.error.notRefundable": "Tätä lahjaa ei voi enää perua. Ota yhteyttä tukeen hyvityksen saamiseksi.",
+  "plans.gift.error.notRefundable": "Tätä lahjaa ei voi enää perua.",
   "plans.gift.error.notYours": "Tämä lahja lähetettiin toiselle tilille.",
   "plans.gift.error.noticeTooSoon": "Ilmoitus lähetettiin hiljattain. Yritä huomenna uudelleen.",
   "plans.gift.error.recipientUnavailable": "Tälle jäsenelle ei voi lähettää lahjaa.",

@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "Ocorreu um erro. Tente novamente.",
   "plans.gift.error.notClaimable": "Esta prenda já não está a aguardar aceitação.",
   "plans.gift.error.notFound": "Esta prenda não existe.",
-  "plans.gift.error.notRefundable": "Esta prenda já não pode ser retirada. Contacte a assistência para pedir um reembolso.",
+  "plans.gift.error.notRefundable": "Já não é possível cancelar este presente.",
   "plans.gift.error.notYours": "Esta prenda foi enviada para outra conta.",
   "plans.gift.error.noticeTooSoon": "Foi enviado um aviso há pouco tempo. Tente novamente amanhã.",
   "plans.gift.error.recipientUnavailable": "Não é possível enviar uma prenda a este membro.",

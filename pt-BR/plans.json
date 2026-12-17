@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "Algo deu errado. Tente novamente.",
   "plans.gift.error.notClaimable": "Este presente não está mais aguardando resgate.",
   "plans.gift.error.notFound": "Este presente não existe.",
-  "plans.gift.error.notRefundable": "Este presente não pode mais ser cancelado. Entre em contato com o suporte para pedir um reembolso.",
+  "plans.gift.error.notRefundable": "Não é mais possível cancelar este presente.",
   "plans.gift.error.notYours": "Este presente foi enviado para outra conta.",
   "plans.gift.error.noticeTooSoon": "Um aviso foi enviado há pouco tempo. Tente novamente amanhã.",
   "plans.gift.error.recipientUnavailable": "Não é possível enviar um presente para este membro.",
