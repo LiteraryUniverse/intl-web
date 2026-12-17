@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "कुछ गड़बड़ हो गई। कृपया पुनः प्रयास करें।",
   "plans.gift.error.notClaimable": "यह उपहार अब स्वीकार किए जाने की प्रतीक्षा में नहीं है।",
   "plans.gift.error.notFound": "यह उपहार मौजूद नहीं है।",
-  "plans.gift.error.notRefundable": "यह उपहार अब वापस नहीं लिया जा सकता। रिफ़ंड के लिए सहायता से संपर्क करें।",
+  "plans.gift.error.notRefundable": "यह उपहार अब वापस नहीं लिया जा सकता।",
   "plans.gift.error.notYours": "यह उपहार किसी दूसरे खाते को भेजा गया था।",
   "plans.gift.error.noticeTooSoon": "सूचना हाल ही में भेजी गई थी। कल पुनः प्रयास करें।",
   "plans.gift.error.recipientUnavailable": "इस सदस्य को उपहार नहीं भेजा जा सकता।",

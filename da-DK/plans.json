@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "Noget gik galt. Prøv igen.",
   "plans.gift.error.notClaimable": "Denne gave venter ikke længere på at blive indløst.",
   "plans.gift.error.notFound": "Denne gave findes ikke.",
-  "plans.gift.error.notRefundable": "Denne gave kan ikke længere trækkes tilbage. Kontakt support om en refusion.",
+  "plans.gift.error.notRefundable": "Denne gave kan ikke længere trækkes tilbage.",
   "plans.gift.error.notYours": "Denne gave blev sendt til en anden konto.",
   "plans.gift.error.noticeTooSoon": "Der er for nylig sendt en besked. Prøv igen i morgen.",
   "plans.gift.error.recipientUnavailable": "Der kan ikke sendes en gave til dette medlem.",

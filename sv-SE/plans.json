@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "Något gick fel. Försök igen.",
   "plans.gift.error.notClaimable": "Den här gåvan väntar inte längre på att lösas in.",
   "plans.gift.error.notFound": "Den här gåvan finns inte.",
-  "plans.gift.error.notRefundable": "Den här gåvan kan inte längre tas tillbaka. Kontakta supporten om en återbetalning.",
+  "plans.gift.error.notRefundable": "Den här gåvan kan inte längre tas tillbaka.",
   "plans.gift.error.notYours": "Den här gåvan skickades till ett annat konto.",
   "plans.gift.error.noticeTooSoon": "En avisering skickades nyligen. Försök igen i morgon.",
   "plans.gift.error.recipientUnavailable": "Det går inte att skicka en gåva till den här medlemmen.",

@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "Une erreur s'est produite. Veuillez réessayer.",
   "plans.gift.error.notClaimable": "Ce cadeau n'est plus en attente d'acceptation.",
   "plans.gift.error.notFound": "Ce cadeau n'existe pas.",
-  "plans.gift.error.notRefundable": "Ce cadeau ne peut plus être repris. Contactez l'assistance pour un remboursement.",
+  "plans.gift.error.notRefundable": "Vous ne pouvez plus reprendre ce cadeau.",
   "plans.gift.error.notYours": "Ce cadeau a été envoyé à un autre compte.",
   "plans.gift.error.noticeTooSoon": "Un avis a été envoyé récemment. Réessayez demain.",
   "plans.gift.error.recipientUnavailable": "Impossible d'envoyer un cadeau à ce membre.",

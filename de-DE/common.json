@@ -151,6 +151,7 @@
   "common.legal.privacy.short": "Datenschutz",
   "common.legal.organizationTerms": "Organisationsbedingungen",
   "common.legal.organizationPublishingAgreement": "Veröffentlichungsvereinbarung für Organisationen",
+  "common.legal.refunds": "Erstattungen",
   "common.legal.tos": "Nutzungsbedingungen",
   "common.legal.tos.short": "Begriffe",
   "common.legal.versionDisplay": "{type, select,\n    tos {Nutzungsbedingungen}\n    community {Community-Richtlinien}\n    privacy {Datenschutz}\n    copyright {Urheberrechtsvereinbarung}\n    publishingAgreement {Veröffentlichungsvereinbarung}\n    cookies {Über Cookies}\n    organizationTerms {Organization Terms}\n    organizationPublishingAgreement {Organization Publishing Agreement}\n    other {Vereinbarung}\n  } Version {version} - {date, date}",

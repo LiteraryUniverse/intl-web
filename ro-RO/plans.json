@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "Ceva nu a mers bine. Te rugăm să încerci din nou.",
   "plans.gift.error.notClaimable": "Acest cadou nu mai așteaptă să fie acceptat.",
   "plans.gift.error.notFound": "Acest cadou nu există.",
-  "plans.gift.error.notRefundable": "Acest cadou nu mai poate fi retras. Contactează asistența pentru o rambursare.",
+  "plans.gift.error.notRefundable": "Acest cadou nu mai poate fi retras.",
   "plans.gift.error.notYours": "Acest cadou a fost trimis către alt cont.",
   "plans.gift.error.noticeTooSoon": "O notificare a fost trimisă recent. Încearcă din nou mâine.",
   "plans.gift.error.recipientUnavailable": "Nu se poate trimite un cadou acestui membru.",

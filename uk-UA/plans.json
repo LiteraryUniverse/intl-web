@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "Щось пішло не так. Спробуйте ще раз.",
   "plans.gift.error.notClaimable": "Цей подарунок більше не очікує прийняття.",
   "plans.gift.error.notFound": "Такого подарунка не існує.",
-  "plans.gift.error.notRefundable": "Цей подарунок уже не можна відкликати. Зверніться до служби підтримки щодо повернення коштів.",
+  "plans.gift.error.notRefundable": "Цей подарунок більше не можна відкликати.",
   "plans.gift.error.notYours": "Цей подарунок надіслано на інший обліковий запис.",
   "plans.gift.error.noticeTooSoon": "Сповіщення нещодавно вже надсилалося. Спробуйте завтра.",
   "plans.gift.error.recipientUnavailable": "Цьому учаснику не можна надіслати подарунок.",

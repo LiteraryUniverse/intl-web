@@ -151,6 +151,7 @@
   "common.legal.privacy.short": "गोपनीयता",
   "common.legal.organizationTerms": "संगठन की शर्तें",
   "common.legal.organizationPublishingAgreement": "संगठन प्रकाशन अनुबंध",
+  "common.legal.refunds": "धनवापसी",
   "common.legal.tos": "सेवा की शर्तें",
   "common.legal.tos.short": "शर्तें",
   "common.legal.versionDisplay": "{type, select,\n    tos {सेवा की शर्तें}\n    community {सामुदायिक दिशानिर्देश}\n    privacy {गोपनीयता नीति}\n    copyright {कॉपीराइट अनुबंध}\n    publishingAgreement {प्रकाशन अनुबंध}\n    cookies {कुकीज़ के बारे में}\n    organizationTerms {Organization Terms}\n    organizationPublishingAgreement {Organization Publishing Agreement}\n    other {अनुबंध}\n  } संस्करण {version} - {date, date}",

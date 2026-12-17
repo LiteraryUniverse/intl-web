@@ -151,6 +151,7 @@
   "common.legal.privacy.short": "സ്വകാര്യത",
   "common.legal.organizationTerms": "സ്ഥാപന നിബന്ധനകൾ",
   "common.legal.organizationPublishingAgreement": "സ്ഥാപന പ്രസിദ്ധീകരണ കരാർ",
+  "common.legal.refunds": "പണം തിരികെ നൽകൽ",
   "common.legal.tos": "സേവന നിബന്ധനകൾ",
   "common.legal.tos.short": "നിബന്ധനകൾ",
   "common.legal.versionDisplay": "{type, select,\n    tos {സേവന നിബന്ധനകൾ}\n    community {കമ്മ്യൂണിറ്റി മാർഗ്ഗനിർദ്ദേശങ്ങൾ}\n    privacy {സ്വകാര്യതാ നയം}\n    copyright {പകർപ്പവകാശ കരാർ}\n    publishingAgreement {പ്രസിദ്ധീകരണ കരാർ}\n    cookies {കുക്കികളെക്കുറിച്ച്}\n    organizationTerms {സ്ഥാപന നിബന്ധനകൾ}\n    organizationPublishingAgreement {സ്ഥാപന പ്രസിദ്ധീകരണ കരാർ}\n    other {കരാർ}\n  } പതിപ്പ് {version} - {date, date}",

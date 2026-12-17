@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "問題が発生しました。もう一度お試しください。",
   "plans.gift.error.notClaimable": "このギフトは、もう受け取り待ちではありません。",
   "plans.gift.error.notFound": "このギフトは存在しません。",
-  "plans.gift.error.notRefundable": "このギフトはもう取り消せません。返金についてはサポートにお問い合わせください。",
+  "plans.gift.error.notRefundable": "このギフトはもう取り消せません。",
   "plans.gift.error.notYours": "このギフトは別のアカウントに送られたものです。",
   "plans.gift.error.noticeTooSoon": "お知らせは最近送信されました。明日もう一度お試しください。",
   "plans.gift.error.recipientUnavailable": "このメンバーにはギフトを送れません。",

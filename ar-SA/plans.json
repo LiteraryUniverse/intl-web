@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "حدث خطأ ما. يرجى المحاولة مرة أخرى.",
   "plans.gift.error.notClaimable": "هذه الهدية لم تعد بانتظار الاستلام.",
   "plans.gift.error.notFound": "هذه الهدية غير موجودة.",
-  "plans.gift.error.notRefundable": "لم يعد من الممكن سحب هذه الهدية. تواصل مع الدعم بخصوص استرداد المبلغ.",
+  "plans.gift.error.notRefundable": "لم يعد بالإمكان استرجاع هذه الهدية.",
   "plans.gift.error.notYours": "أُرسلت هذه الهدية إلى حساب آخر.",
   "plans.gift.error.noticeTooSoon": "أُرسل إشعار مؤخرًا. حاول مرة أخرى غدًا.",
   "plans.gift.error.recipientUnavailable": "لا يمكن إرسال هدية إلى هذا العضو.",

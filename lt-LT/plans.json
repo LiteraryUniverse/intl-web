@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "Kažkas nutiko negerai. Bandykite dar kartą.",
   "plans.gift.error.notClaimable": "Ši dovana nebelaukia priėmimo.",
   "plans.gift.error.notFound": "Tokios dovanos nėra.",
-  "plans.gift.error.notRefundable": "Šios dovanos atšaukti nebegalima. Dėl pinigų grąžinimo kreipkitės į palaikymo tarnybą.",
+  "plans.gift.error.notRefundable": "Šios dovanos atsiimti nebegalima.",
   "plans.gift.error.notYours": "Ši dovana išsiųsta į kitą paskyrą.",
   "plans.gift.error.noticeTooSoon": "Pranešimas neseniai išsiųstas. Bandykite rytoj.",
   "plans.gift.error.recipientUnavailable": "Šiam nariui dovanos išsiųsti negalima.",

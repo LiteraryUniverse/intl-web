@@ -151,6 +151,7 @@
   "common.legal.privacy.short": "Gizlilik",
   "common.legal.organizationTerms": "Kuruluş Şartları",
   "common.legal.organizationPublishingAgreement": "Kuruluş Yayın Sözleşmesi",
+  "common.legal.refunds": "Para iadeleri",
   "common.legal.tos": "Hizmet Şartları",
   "common.legal.tos.short": "Şartlar",
   "common.legal.versionDisplay": "{type, select,\n    tos {Hizmet Şartları}\n    community {Topluluk Kuralları}\n    privacy {Gizlilik Politikası}\n    copyright {Telif Hakkı Sözleşmesi}\n    publishingAgreement {Yayıncılık Sözleşmesi}\n    cookies {Çerezler Hakkında}\n    organizationTerms {Organization Terms}\n    organizationPublishingAgreement {Organization Publishing Agreement}\n    other {Sözleşme}\n  } Sürüm {version} - {date, date}",

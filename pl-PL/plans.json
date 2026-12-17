@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "Coś poszło nie tak. Spróbuj ponownie.",
   "plans.gift.error.notClaimable": "Ten prezent nie czeka już na odbiór.",
   "plans.gift.error.notFound": "Ten prezent nie istnieje.",
-  "plans.gift.error.notRefundable": "Tego prezentu nie można już wycofać. W sprawie zwrotu skontaktuj się z pomocą techniczną.",
+  "plans.gift.error.notRefundable": "Tego prezentu nie można już wycofać.",
   "plans.gift.error.notYours": "Ten prezent został wysłany na inne konto.",
   "plans.gift.error.noticeTooSoon": "Powiadomienie zostało niedawno wysłane. Spróbuj ponownie jutro.",
   "plans.gift.error.recipientUnavailable": "Tej osobie nie można wysłać prezentu.",

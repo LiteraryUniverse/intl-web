@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "काहीतरी चूक झाली. कृपया पुन्हा प्रयत्न करा.",
   "plans.gift.error.notClaimable": "ही भेट आता स्वीकारली जाण्याच्या प्रतीक्षेत नाही.",
   "plans.gift.error.notFound": "ही भेट अस्तित्वात नाही.",
-  "plans.gift.error.notRefundable": "ही भेट आता परत घेता येणार नाही. परताव्यासाठी सपोर्टशी संपर्क साधा.",
+  "plans.gift.error.notRefundable": "ही भेट आता परत घेता येणार नाही.",
   "plans.gift.error.notYours": "ही भेट दुसऱ्या खात्यावर पाठवली होती.",
   "plans.gift.error.noticeTooSoon": "सूचना नुकतीच पाठवली आहे. उद्या पुन्हा प्रयत्न करा.",
   "plans.gift.error.recipientUnavailable": "या सदस्याला भेट पाठवता येत नाही.",

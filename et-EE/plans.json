@@ -665,7 +665,7 @@
   "plans.gift.error.generic": "Midagi läks valesti. Palun proovige uuesti.",
   "plans.gift.error.notClaimable": "See kingitus ei oota enam vastuvõtmist.",
   "plans.gift.error.notFound": "Seda kingitust ei ole olemas.",
-  "plans.gift.error.notRefundable": "Seda kingitust ei saa enam tagasi võtta. Tagasimakse asjus võtke ühendust klienditoega.",
+  "plans.gift.error.notRefundable": "Seda kingitust ei saa enam tagasi võtta.",
   "plans.gift.error.notYours": "See kingitus saadeti teisele kontole.",
   "plans.gift.error.noticeTooSoon": "Teade saadeti hiljuti. Proovige homme uuesti.",
   "plans.gift.error.recipientUnavailable": "Sellele liikmele ei saa kingitust saata.",
