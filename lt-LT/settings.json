@@ -68,6 +68,7 @@
   "settings.age.title": "Jūsų amžius",
   "settings.age.explicit": "Rodyti atvirą turinį (amžiaus cenzas 21+)",
   "settings.age.birthday": "Gimimo data",
+  "settings.age.correction": "Gimimo datą galite pataisyti vieną kartą per 72 valandas nuo registracijos.",
   "settings.age.usage": "Ši informacija liks privati. Mes esame teisiškai įpareigoti paklausti apie jūsų amžių. Mes naudojame šiuos duomenis platformos analitikai, rodyti turinį pagal reitingus ir anonimizuotai analizei kūrėjams, kai jūs skaitote jų pasakojimus.",
   "settings.country.title": "Jūsų šalis",
   "settings.country.usage": "Mes esame teisiškai įpareigoti paklausti apie jūsų šalį, kad galėtume atsakyti į vyriausybės užklausas. Mes naudojame šiuos duomenis platformos analitikai ir anonimizuotai analizei kūrėjams, kai jūs skaitote jų pasakojimus. Jei norite, galite rodyti šią informaciją savo profilyje.",
