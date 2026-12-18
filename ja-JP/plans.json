@@ -761,5 +761,11 @@
   "fanClub.discord.check": "サーバーIDとボットのアクセス権を確認してください。",
   "fanClub.discord.consent": "先にサーバーに参加してください。ロールは会員資格に応じて変わります。",
   "fanClub.discord.sync": "ロールを同期",
-  "fanClub.discord.stop": "同期を停止"
+  "fanClub.discord.stop": "同期を停止",
+  "way.rewards": "レベルアップ報酬",
+  "way.keep": "未受取の報酬に有効期限はありません。",
+  "way.floor": "Explorer 永久会員",
+  "way.exchanged": "交換済み",
+  "way.private": "非公開の物語",
+  "way.saved": "あとで使うために保存済み"
 }

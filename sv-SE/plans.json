@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Kontrollera server-ID och bottens åtkomst.",
   "fanClub.discord.consent": "Gå med i servern först. Dina roller ändras med ditt medlemskap.",
   "fanClub.discord.sync": "Synkronisera roller",
-  "fanClub.discord.stop": "Stoppa synkronisering"
+  "fanClub.discord.stop": "Stoppa synkronisering",
+  "way.rewards": "Nivåbelöningar",
+  "way.keep": "Belöningar som inte hämtats ut går aldrig ut.",
+  "way.floor": "Livslång Explorer",
+  "way.exchanged": "Inbytt",
+  "way.private": "Privata berättelser",
+  "way.saved": "Sparad till senare"
 }

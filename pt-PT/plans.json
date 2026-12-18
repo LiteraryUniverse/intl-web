@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Verifique o ID do servidor e o acesso do bot.",
   "fanClub.discord.consent": "Entre primeiro no servidor. Os seus cargos serão ajustados à sua subscrição.",
   "fanClub.discord.sync": "Sincronizar cargos",
-  "fanClub.discord.stop": "Parar sincronização"
+  "fanClub.discord.stop": "Parar sincronização",
+  "way.rewards": "Recompensas de nível",
+  "way.keep": "As recompensas por reclamar nunca expiram.",
+  "way.floor": "Explorer vitalício",
+  "way.exchanged": "Trocada",
+  "way.private": "Histórias privadas",
+  "way.saved": "Guardado para mais tarde"
 }

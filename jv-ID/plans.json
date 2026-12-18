@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Priksa ID server lan aksès bot.",
   "fanClub.discord.consent": "Mlebua ing server dhisik. Peranmu bakal manut status keanggotaanmu.",
   "fanClub.discord.sync": "Selarasaké peran",
-  "fanClub.discord.stop": "Mandhegaké panyelarasan"
+  "fanClub.discord.stop": "Mandhegaké panyelarasan",
+  "way.rewards": "Bebungah tingkat",
+  "way.keep": "Bebungah sing durung dijupuk ora bakal kadaluwarsa.",
+  "way.floor": "Explorer salawasé",
+  "way.exchanged": "Wis diijolaké",
+  "way.private": "Crita pribadi",
+  "way.saved": "Disimpen kanggo mengko"
 }

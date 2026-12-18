@@ -761,5 +761,11 @@
   "fanClub.discord.check": "შეამოწმეთ სერვერის ID და ბოტის წვდომა.",
   "fanClub.discord.consent": "ჯერ შეუერთდით სერვერს. როლები თქვენი წევრობის მიხედვით შეიცვლება.",
   "fanClub.discord.sync": "როლების სინქრონიზაცია",
-  "fanClub.discord.stop": "სინქრონიზაციის შეჩერება"
+  "fanClub.discord.stop": "სინქრონიზაციის შეჩერება",
+  "way.rewards": "დონის ჯილდოები",
+  "way.keep": "აუღებელ ჯილდოებს ვადა არ ეწურება.",
+  "way.floor": "მუდმივი Explorer",
+  "way.exchanged": "გაცვლილია",
+  "way.private": "პირადი ისტორიები",
+  "way.saved": "შენახულია მოგვიანებით გამოსაყენებლად"
 }

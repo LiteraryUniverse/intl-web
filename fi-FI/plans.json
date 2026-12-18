@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Tarkista palvelimen tunnus ja botin pääsy palvelimelle.",
   "fanClub.discord.consent": "Liity ensin palvelimelle. Roolisi muuttuvat jäsenyytesi mukaan.",
   "fanClub.discord.sync": "Synkronoi roolit",
-  "fanClub.discord.stop": "Lopeta synkronointi"
+  "fanClub.discord.stop": "Lopeta synkronointi",
+  "way.rewards": "Tasopalkinnot",
+  "way.keep": "Lunastamattomat palkinnot eivät vanhene koskaan.",
+  "way.floor": "Pysyvä Explorer",
+  "way.exchanged": "Vaihdettu",
+  "way.private": "Yksityiset tarinat",
+  "way.saved": "Tallennettu myöhemmäksi"
 }

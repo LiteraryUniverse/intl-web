@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Suriin ang ID ng server at ang access ng bot.",
   "fanClub.discord.consent": "Sumali muna sa server. Susunod ang mga tungkulin mo sa iyong pagiging miyembro.",
   "fanClub.discord.sync": "I-sync ang mga tungkulin",
-  "fanClub.discord.stop": "Ihinto ang pag-sync"
+  "fanClub.discord.stop": "Ihinto ang pag-sync",
+  "way.rewards": "Mga gantimpala sa antas",
+  "way.keep": "Hindi napapaso ang mga gantimpalang hindi pa nakukuha.",
+  "way.floor": "Panghabambuhay na Explorer",
+  "way.exchanged": "Naipagpalit",
+  "way.private": "Mga pribadong kuwento",
+  "way.saved": "Naka-save para sa ibang pagkakataon"
 }

@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Semak ID pelayan dan akses bot.",
   "fanClub.discord.consent": "Sertai pelayan dahulu. Peranan anda akan berubah mengikut keahlian anda.",
   "fanClub.discord.sync": "Segerakkan peranan",
-  "fanClub.discord.stop": "Hentikan penyegerakan"
+  "fanClub.discord.stop": "Hentikan penyegerakan",
+  "way.rewards": "Ganjaran tahap",
+  "way.keep": "Ganjaran yang belum dituntut tidak akan luput.",
+  "way.floor": "Explorer seumur hidup",
+  "way.exchanged": "Ditukar",
+  "way.private": "Cerita peribadi",
+  "way.saved": "Disimpan untuk kemudian"
 }

@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Sunucu kimliğini ve botun erişimini kontrol edin.",
   "fanClub.discord.consent": "Önce sunucuya katılın. Rolleriniz üyeliğinize göre değişir.",
   "fanClub.discord.sync": "Rolleri eşitle",
-  "fanClub.discord.stop": "Eşitlemeyi durdur"
+  "fanClub.discord.stop": "Eşitlemeyi durdur",
+  "way.rewards": "Seviye ödülleri",
+  "way.keep": "Alınmayan ödüllerin süresi asla dolmaz.",
+  "way.floor": "Ömür boyu Explorer",
+  "way.exchanged": "Dönüştürüldü",
+  "way.private": "Özel hikâyeler",
+  "way.saved": "Daha sonrası için saklandı"
 }

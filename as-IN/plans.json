@@ -761,5 +761,11 @@
   "fanClub.discord.check": "ছাৰ্ভাৰৰ আইডি আৰু বটৰ প্ৰৱেশাধিকাৰ পৰীক্ষা কৰক।",
   "fanClub.discord.consent": "প্ৰথমে ছাৰ্ভাৰত যোগ দিয়ক। আপোনাৰ সদস্যপদ অনুসৰি ভূমিকা সলনি হ’ব।",
   "fanClub.discord.sync": "ভূমিকা ছিংক কৰক",
-  "fanClub.discord.stop": "ছিংক কৰা বন্ধ কৰক"
+  "fanClub.discord.stop": "ছিংক কৰা বন্ধ কৰক",
+  "way.rewards": "স্তৰৰ পুৰস্কাৰ",
+  "way.keep": "নোলোৱা পুৰস্কাৰৰ ম্যাদ কেতিয়াও শেষ নহয়।",
+  "way.floor": "স্থায়ী Explorer",
+  "way.exchanged": "বিনিময় কৰা হৈছে",
+  "way.private": "ব্যক্তিগত কাহিনী",
+  "way.saved": "পিছৰ বাবে সাঁচি থোৱা হৈছে"
 }

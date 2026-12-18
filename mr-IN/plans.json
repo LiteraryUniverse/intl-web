@@ -761,5 +761,11 @@
   "fanClub.discord.check": "सर्व्हर आयडी आणि बॉटचा प्रवेश तपासा.",
   "fanClub.discord.consent": "आधी सर्व्हरमध्ये सामील व्हा. तुमच्या सदस्यत्वानुसार भूमिका बदलतील.",
   "fanClub.discord.sync": "भूमिका सिंक करा",
-  "fanClub.discord.stop": "सिंक करणे थांबवा"
+  "fanClub.discord.stop": "सिंक करणे थांबवा",
+  "way.rewards": "स्तराची बक्षिसे",
+  "way.keep": "न घेतलेल्या बक्षिसांची मुदत कधीच संपत नाही.",
+  "way.floor": "कायमस्वरूपी Explorer",
+  "way.exchanged": "बदलले",
+  "way.private": "खाजगी कथा",
+  "way.saved": "नंतरसाठी जतन केले"
 }

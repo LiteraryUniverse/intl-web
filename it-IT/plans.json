@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Controlla l’ID del server e l’accesso del bot.",
   "fanClub.discord.consent": "Prima entra nel server. I tuoi ruoli cambieranno in base all’abbonamento.",
   "fanClub.discord.sync": "Sincronizza ruoli",
-  "fanClub.discord.stop": "Interrompi sincronizzazione"
+  "fanClub.discord.stop": "Interrompi sincronizzazione",
+  "way.rewards": "Ricompense di livello",
+  "way.keep": "Le ricompense non riscattate non scadono mai.",
+  "way.floor": "Explorer a vita",
+  "way.exchanged": "Convertita",
+  "way.private": "Storie private",
+  "way.saved": "Conservato per dopo"
 }

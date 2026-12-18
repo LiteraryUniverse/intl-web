@@ -761,5 +761,11 @@
   "fanClub.discord.check": "સર્વર આઈડી અને બોટની ઍક્સેસ તપાસો.",
   "fanClub.discord.consent": "પહેલાં સર્વરમાં જોડાઓ. તમારી સભ્યતા મુજબ ભૂમિકાઓ બદલાશે.",
   "fanClub.discord.sync": "ભૂમિકાઓ સિંક કરો",
-  "fanClub.discord.stop": "સિંક કરવાનું બંધ કરો"
+  "fanClub.discord.stop": "સિંક કરવાનું બંધ કરો",
+  "way.rewards": "સ્તરનાં ઇનામો",
+  "way.keep": "ન લીધેલાં ઇનામોની મુદત ક્યારેય પૂરી થતી નથી.",
+  "way.floor": "કાયમી Explorer",
+  "way.exchanged": "વિનિમય થયો",
+  "way.private": "ખાનગી વાર્તાઓ",
+  "way.saved": "પછી માટે સાચવ્યું"
 }

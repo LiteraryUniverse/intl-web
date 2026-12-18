@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Kontrolli serveri ID-d ja boti juurdepääsu.",
   "fanClub.discord.consent": "Liitu esmalt serveriga. Sinu rollid muutuvad vastavalt liikmesusele.",
   "fanClub.discord.sync": "Sünkrooni rollid",
-  "fanClub.discord.stop": "Lõpeta sünkroonimine"
+  "fanClub.discord.stop": "Lõpeta sünkroonimine",
+  "way.rewards": "Tasemeauhinnad",
+  "way.keep": "Välja võtmata auhinnad ei aegu kunagi.",
+  "way.floor": "Püsiv Explorer",
+  "way.exchanged": "Vahetatud",
+  "way.private": "Privaatsed lood",
+  "way.saved": "Salvestatud hilisemaks"
 }

@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Sjekk server-ID-en og tilgangen til boten.",
   "fanClub.discord.consent": "Bli med på serveren først. Rollene dine følger medlemskapet ditt.",
   "fanClub.discord.sync": "Synkroniser roller",
-  "fanClub.discord.stop": "Stopp synkronisering"
+  "fanClub.discord.stop": "Stopp synkronisering",
+  "way.rewards": "Nivåbelønninger",
+  "way.keep": "Belønninger du ikke har hentet, utløper aldri.",
+  "way.floor": "Livsvarig Explorer",
+  "way.exchanged": "Byttet",
+  "way.private": "Private historier",
+  "way.saved": "Lagret til senere"
 }

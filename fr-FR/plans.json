@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Vérifiez l’identifiant du serveur et l’accès du bot.",
   "fanClub.discord.consent": "Rejoignez d’abord le serveur. Vos rôles évolueront selon votre abonnement.",
   "fanClub.discord.sync": "Synchroniser les rôles",
-  "fanClub.discord.stop": "Arrêter la synchronisation"
+  "fanClub.discord.stop": "Arrêter la synchronisation",
+  "way.rewards": "Récompenses de niveau",
+  "way.keep": "Les récompenses non réclamées n’expirent jamais.",
+  "way.floor": "Explorer à vie",
+  "way.exchanged": "Échangée",
+  "way.private": "Histoires privées",
+  "way.saved": "Conservée pour plus tard"
 }

@@ -761,5 +761,11 @@
   "fanClub.discord.check": "ko cipra lo judri be lo samse'u .e lo ka lo sampre cu kakne lo nu nerkla",
   "fanClub.discord.consent": "ko pa moi lo nu cmima lo samse'u .i lo do se jibri cu se jalge lo do ka cmima",
   "fanClub.discord.sync": "samsarxe lo se jibri",
-  "fanClub.discord.stop": "sisti lo nu samsarxe"
+  "fanClub.discord.stop": "sisti lo nu samsarxe",
+  "way.rewards": "lo nilji'a se cneme",
+  "way.keep": "lo na'e se lebna be lo se cneme cu na'e temci se fanmo",
+  "way.floor": "lo vitno Explorer",
+  "way.exchanged": "ba'o se canja",
+  "way.private": "lo sivni lisri",
+  "way.saved": "pu se sorcu te zu pilno"
 }
