@@ -1588,7 +1588,7 @@
   "workshop.inspiration.panel.title": "找到一個問題來寫",
   "workshop.inspiration.panel.sub": "您寫答案,AI 永遠不會寫或改變您的故事。",
   "workshop.inspiration.nudge.weekly": "請參閱本週的提示",
-  "workshop.inspiration.ask.resume.rule": "我們提供這樣的服務 {months} 幾個月沒有變化,從來沒有完成或取消的故事。",
+  "workshop.inspiration.ask.resume.rule": "作品連續 {months} 個月未修改時，我們會顯示這項建議。已完結或已取消的故事一律不會顯示這項建議。",
   "workshop.inspiration.ask.platform": "我們會使用 {model} 將請求傳送給 {provider}。付費模型會消耗您的 AI 點數。",
   "workshop.inspiration.ask.cancelNotice": "我們將盡力阻止此請求,但仍可能會向您收費。",
   "workshop.inspiration.ask.share": "允許編輯和翻譯人員就他們有權編輯的內容向 AI 提問",
