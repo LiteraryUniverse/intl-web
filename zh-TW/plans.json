@@ -761,5 +761,11 @@
   "fanClub.discord.check": "請檢查伺服器 ID 和機器人的存取權。",
   "fanClub.discord.consent": "請先加入伺服器。您的身分組將隨會員資格變動。",
   "fanClub.discord.sync": "同步身分組",
-  "fanClub.discord.stop": "停止同步"
+  "fanClub.discord.stop": "停止同步",
+  "way.rewards": "等級獎勵",
+  "way.keep": "未領取的獎勵永不過期。",
+  "way.floor": "永久 Explorer 會員",
+  "way.exchanged": "已兌換",
+  "way.private": "私人故事",
+  "way.saved": "已保留供日後使用"
 }

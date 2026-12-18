@@ -761,5 +761,11 @@
   "fanClub.discord.check": "सर्वर आईडी आ बॉटक पहुँच जाँचू।",
   "fanClub.discord.consent": "पहिने सर्वरसँ जुड़ू। अहाँक सदस्यताक अनुसार भूमिका बदलत।",
   "fanClub.discord.sync": "भूमिका सिंक करू",
-  "fanClub.discord.stop": "सिंक करब रोकू"
+  "fanClub.discord.stop": "सिंक करब रोकू",
+  "way.rewards": "स्तरक पुरस्कार",
+  "way.keep": "जे पुरस्कार नहि लेल गेल अछि तकर अवधि कहियो समाप्त नहि होइत अछि।",
+  "way.floor": "स्थायी Explorer",
+  "way.exchanged": "बदलल गेल",
+  "way.private": "निजी कथा",
+  "way.saved": "बादक लेल सहेजल गेल"
 }

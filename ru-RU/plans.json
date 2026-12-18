@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Проверьте ID сервера и доступ бота.",
   "fanClub.discord.consent": "Сначала присоединитесь к серверу. Ваши роли будут меняться в зависимости от подписки.",
   "fanClub.discord.sync": "Синхронизировать роли",
-  "fanClub.discord.stop": "Остановить синхронизацию"
+  "fanClub.discord.stop": "Остановить синхронизацию",
+  "way.rewards": "Награды за уровни",
+  "way.keep": "Невостребованные награды не сгорают.",
+  "way.floor": "Explorer навсегда",
+  "way.exchanged": "Обменено",
+  "way.private": "Личные истории",
+  "way.saved": "Сохранено на потом"
 }

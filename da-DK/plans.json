@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Tjek server-id og bottens adgang.",
   "fanClub.discord.consent": "Bliv først medlem af serveren. Dine roller følger dit medlemskab.",
   "fanClub.discord.sync": "Synkroniser roller",
-  "fanClub.discord.stop": "Stop synkronisering"
+  "fanClub.discord.stop": "Stop synkronisering",
+  "way.rewards": "Niveaubelønninger",
+  "way.keep": "Uafhentede belønninger udløber aldrig.",
+  "way.floor": "Permanent Explorer",
+  "way.exchanged": "Ombyttet",
+  "way.private": "Private historier",
+  "way.saved": "Gemt til senere"
 }

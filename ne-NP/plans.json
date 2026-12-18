@@ -761,5 +761,11 @@
   "fanClub.discord.check": "सर्भर आईडी र बटको पहुँच जाँच्नुहोस्।",
   "fanClub.discord.consent": "पहिले सर्भरमा सामेल हुनुहोस्। तपाईंको सदस्यताअनुसार भूमिकाहरू बदलिनेछन्।",
   "fanClub.discord.sync": "भूमिकाहरू सिङ्क गर्नुहोस्",
-  "fanClub.discord.stop": "सिङ्क रोक्नुहोस्"
+  "fanClub.discord.stop": "सिङ्क रोक्नुहोस्",
+  "way.rewards": "स्तरका पुरस्कारहरू",
+  "way.keep": "नलिएका पुरस्कारहरूको म्याद कहिल्यै सकिँदैन।",
+  "way.floor": "स्थायी Explorer",
+  "way.exchanged": "साटिएको",
+  "way.private": "निजी कथाहरू",
+  "way.saved": "पछिका लागि सुरक्षित"
 }

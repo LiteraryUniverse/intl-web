@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Kiểm tra ID máy chủ và quyền truy cập của bot.",
   "fanClub.discord.consent": "Hãy tham gia máy chủ trước. Vai trò của bạn sẽ thay đổi theo tư cách thành viên.",
   "fanClub.discord.sync": "Đồng bộ vai trò",
-  "fanClub.discord.stop": "Dừng đồng bộ"
+  "fanClub.discord.stop": "Dừng đồng bộ",
+  "way.rewards": "Phần thưởng cấp độ",
+  "way.keep": "Phần thưởng chưa nhận không bao giờ hết hạn.",
+  "way.floor": "Explorer trọn đời",
+  "way.exchanged": "Đã đổi",
+  "way.private": "Truyện riêng tư",
+  "way.saved": "Đã lưu để dùng sau"
 }

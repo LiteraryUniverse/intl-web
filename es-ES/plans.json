@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Comprueba el ID del servidor y el acceso del bot.",
   "fanClub.discord.consent": "Primero únete al servidor. Tus roles cambiarán según tu suscripción.",
   "fanClub.discord.sync": "Sincronizar roles",
-  "fanClub.discord.stop": "Detener sincronización"
+  "fanClub.discord.stop": "Detener sincronización",
+  "way.rewards": "Recompensas de nivel",
+  "way.keep": "Las recompensas sin reclamar nunca caducan.",
+  "way.floor": "Explorer de por vida",
+  "way.exchanged": "Canjeada",
+  "way.private": "Historias privadas",
+  "way.saved": "Guardado para más tarde"
 }

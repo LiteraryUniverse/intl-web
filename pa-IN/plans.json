@@ -761,5 +761,11 @@
   "fanClub.discord.check": "ਸਰਵਰ ਆਈਡੀ ਅਤੇ ਬੋਟ ਦੀ ਪਹੁੰਚ ਜਾਂਚੋ।",
   "fanClub.discord.consent": "ਪਹਿਲਾਂ ਸਰਵਰ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਵੋ। ਤੁਹਾਡੀ ਮੈਂਬਰਸ਼ਿਪ ਅਨੁਸਾਰ ਭੂਮਿਕਾਵਾਂ ਬਦਲਣਗੀਆਂ।",
   "fanClub.discord.sync": "ਭੂਮਿਕਾਵਾਂ ਸਿੰਕ ਕਰੋ",
-  "fanClub.discord.stop": "ਸਿੰਕ ਕਰਨਾ ਰੋਕੋ"
+  "fanClub.discord.stop": "ਸਿੰਕ ਕਰਨਾ ਰੋਕੋ",
+  "way.rewards": "ਪੱਧਰ ਦੇ ਇਨਾਮ",
+  "way.keep": "ਨਾ ਲਏ ਇਨਾਮਾਂ ਦੀ ਮਿਆਦ ਕਦੇ ਖ਼ਤਮ ਨਹੀਂ ਹੁੰਦੀ।",
+  "way.floor": "ਸਥਾਈ Explorer",
+  "way.exchanged": "ਬਦਲਿਆ ਗਿਆ",
+  "way.private": "ਨਿੱਜੀ ਕਹਾਣੀਆਂ",
+  "way.saved": "ਬਾਅਦ ਲਈ ਰੱਖਿਆ"
 }

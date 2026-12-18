@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Priksa ID server miwah aksés bot.",
   "fanClub.discord.consent": "Gabung dumun ring server. Peran ragane manut kaanggotaan ragane.",
   "fanClub.discord.sync": "Sinkronang peran",
-  "fanClub.discord.stop": "Puputang sinkronisasi"
+  "fanClub.discord.stop": "Puputang sinkronisasi",
+  "way.rewards": "Hadiah tingkatan",
+  "way.keep": "Hadiah sane durung kaambil nénten wénten wates waktosnyané.",
+  "way.floor": "Explorer salaminipun",
+  "way.exchanged": "Sampun katuker",
+  "way.private": "Satua pribadi",
+  "way.saved": "Kasimpen anggén nyanan"
 }

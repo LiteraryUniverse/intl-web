@@ -761,5 +761,11 @@
   "fanClub.discord.check": "ସର୍ଭର ଆଇଡି ଓ ବଟ୍‌ର ପ୍ରବେଶ ଅନୁମତି ଯାଞ୍ଚ କରନ୍ତୁ।",
   "fanClub.discord.consent": "ପ୍ରଥମେ ସର୍ଭରରେ ଯୋଗ ଦିଅନ୍ତୁ। ଆପଣଙ୍କ ସଦସ୍ୟତା ଅନୁସାରେ ଭୂମିକା ବଦଳିବ।",
   "fanClub.discord.sync": "ଭୂମିକା ସିଙ୍କ୍ କରନ୍ତୁ",
-  "fanClub.discord.stop": "ସିଙ୍କ୍ ବନ୍ଦ କରନ୍ତୁ"
+  "fanClub.discord.stop": "ସିଙ୍କ୍ ବନ୍ଦ କରନ୍ତୁ",
+  "way.rewards": "ସ୍ତରର ପୁରସ୍କାର",
+  "way.keep": "ଗ୍ରହଣ କରିନଥିବା ପୁରସ୍କାରର ଅବଧି କେବେ ଶେଷ ହୁଏ ନାହିଁ।",
+  "way.floor": "ସ୍ଥାୟୀ Explorer",
+  "way.exchanged": "ବଦଳାଯାଇଛି",
+  "way.private": "ବ୍ୟକ୍ତିଗତ କାହାଣୀ",
+  "way.saved": "ପରେ ବ୍ୟବହାର ପାଇଁ ରଖାଯାଇଛି"
 }

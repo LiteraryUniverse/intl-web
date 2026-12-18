@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Skontrolujte ID servera a prístup bota.",
   "fanClub.discord.consent": "Najprv sa pripojte k serveru. Vaše roly sa budú meniť podľa členstva.",
   "fanClub.discord.sync": "Synchronizovať roly",
-  "fanClub.discord.stop": "Zastaviť synchronizáciu"
+  "fanClub.discord.stop": "Zastaviť synchronizáciu",
+  "way.rewards": "Odmeny za úrovne",
+  "way.keep": "Nevyzdvihnuté odmeny nikdy neprepadnú.",
+  "way.floor": "Explorer natrvalo",
+  "way.exchanged": "Vymenené",
+  "way.private": "Súkromné príbehy",
+  "way.saved": "Uložené na neskôr"
 }

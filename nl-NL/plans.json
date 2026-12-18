@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Controleer het server-ID en de toegang van de bot.",
   "fanClub.discord.consent": "Word eerst lid van de server. Je rollen veranderen mee met je lidmaatschap.",
   "fanClub.discord.sync": "Rollen synchroniseren",
-  "fanClub.discord.stop": "Synchronisatie stoppen"
+  "fanClub.discord.stop": "Synchronisatie stoppen",
+  "way.rewards": "Niveaubeloningen",
+  "way.keep": "Niet opgehaalde beloningen verlopen nooit.",
+  "way.floor": "Levenslang Explorer",
+  "way.exchanged": "Ingewisseld",
+  "way.private": "Privéverhalen",
+  "way.saved": "Bewaard voor later"
 }

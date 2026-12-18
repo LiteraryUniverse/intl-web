@@ -761,5 +761,11 @@
   "fanClub.discord.check": "సర్వర్ ఐడీని, బాట్ యాక్సెస్‌ను తనిఖీ చేయండి.",
   "fanClub.discord.consent": "ముందుగా సర్వర్‌లో చేరండి. మీ సభ్యత్వాన్ని బట్టి పాత్రలు మారతాయి.",
   "fanClub.discord.sync": "పాత్రలను సింక్ చేయండి",
-  "fanClub.discord.stop": "సింక్ ఆపండి"
+  "fanClub.discord.stop": "సింక్ ఆపండి",
+  "way.rewards": "స్థాయి బహుమతులు",
+  "way.keep": "తీసుకోని బహుమతులకు గడువు లేదు.",
+  "way.floor": "శాశ్వత Explorer",
+  "way.exchanged": "మార్చబడింది",
+  "way.private": "ప్రైవేట్ కథలు",
+  "way.saved": "తర్వాత కోసం భద్రపరచబడింది"
 }

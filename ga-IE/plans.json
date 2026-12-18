@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Seiceáil aitheantas an fhreastalaí agus rochtain an bhota.",
   "fanClub.discord.consent": "Glac páirt sa fhreastalaí ar dtús. Athróidh do róil de réir do bhallraíochta.",
   "fanClub.discord.sync": "Sioncronaigh róil",
-  "fanClub.discord.stop": "Stop an sioncronú"
+  "fanClub.discord.stop": "Stop an sioncronú",
+  "way.rewards": "Luaíochtaí leibhéil",
+  "way.keep": "Ní théann luaíochtaí nár éilíodh in éag riamh.",
+  "way.floor": "Explorer buan",
+  "way.exchanged": "Malartaithe",
+  "way.private": "Scéalta príobháideacha",
+  "way.saved": "Sábháilte don am atá romhainn"
 }

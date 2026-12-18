@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Check the server ID and bot access.",
   "fanClub.discord.consent": "Join the server first. Your roles will follow your membership.",
   "fanClub.discord.sync": "Sync roles",
-  "fanClub.discord.stop": "Stop syncing"
+  "fanClub.discord.stop": "Stop syncing",
+  "way.rewards": "Level rewards",
+  "way.keep": "Unclaimed rewards never expire.",
+  "way.floor": "Permanent Explorer",
+  "way.exchanged": "Exchanged",
+  "way.private": "Private stories",
+  "way.saved": "Saved for later"
 }

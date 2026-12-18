@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Перевірте ID сервера та доступ бота.",
   "fanClub.discord.consent": "Спершу приєднайтеся до сервера. Ваші ролі змінюватимуться відповідно до підписки.",
   "fanClub.discord.sync": "Синхронізувати ролі",
-  "fanClub.discord.stop": "Зупинити синхронізацію"
+  "fanClub.discord.stop": "Зупинити синхронізацію",
+  "way.rewards": "Нагороди за рівні",
+  "way.keep": "Неотримані нагороди ніколи не згорають.",
+  "way.floor": "Explorer назавжди",
+  "way.exchanged": "Обміняно",
+  "way.private": "Приватні історії",
+  "way.saved": "Збережено на потім"
 }

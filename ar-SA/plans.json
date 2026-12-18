@@ -761,5 +761,11 @@
   "fanClub.discord.check": "تحقق من معرّف الخادم وإمكانية وصول البوت إليه.",
   "fanClub.discord.consent": "انضم إلى الخادم أولًا. ستتغير أدوارك حسب عضويتك.",
   "fanClub.discord.sync": "مزامنة الأدوار",
-  "fanClub.discord.stop": "إيقاف المزامنة"
+  "fanClub.discord.stop": "إيقاف المزامنة",
+  "way.rewards": "مكافآت المستويات",
+  "way.keep": "المكافآت التي لم تطالب بها لا تنتهي صلاحيتها.",
+  "way.floor": "عضوية Explorer دائمة",
+  "way.exchanged": "تم الاستبدال",
+  "way.private": "قصص خاصة",
+  "way.saved": "محفوظة لوقت لاحق"
 }

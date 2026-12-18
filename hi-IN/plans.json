@@ -761,5 +761,11 @@
   "fanClub.discord.check": "सर्वर आईडी और बॉट की पहुँच जाँचें।",
   "fanClub.discord.consent": "पहले सर्वर से जुड़ें। आपकी सदस्यता के अनुसार भूमिकाएँ बदलेंगी।",
   "fanClub.discord.sync": "भूमिकाएँ सिंक करें",
-  "fanClub.discord.stop": "सिंक करना बंद करें"
+  "fanClub.discord.stop": "सिंक करना बंद करें",
+  "way.rewards": "स्तर के पुरस्कार",
+  "way.keep": "जिन पुरस्कारों को आपने नहीं लिया है, उनकी अवधि कभी खत्म नहीं होती।",
+  "way.floor": "स्थायी Explorer",
+  "way.exchanged": "बदला गया",
+  "way.private": "निजी कहानियाँ",
+  "way.saved": "बाद के लिए सहेजा गया"
 }

@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Patikrinkite serverio ID ir boto prieigą.",
   "fanClub.discord.consent": "Pirmiausia prisijunkite prie serverio. Vaidmenys keisis pagal jūsų narystę.",
   "fanClub.discord.sync": "Sinchronizuoti vaidmenis",
-  "fanClub.discord.stop": "Stabdyti sinchronizavimą"
+  "fanClub.discord.stop": "Stabdyti sinchronizavimą",
+  "way.rewards": "Lygio apdovanojimai",
+  "way.keep": "Neatsiimtų apdovanojimų galiojimas niekada nesibaigia.",
+  "way.floor": "Nuolatinė Explorer narystė",
+  "way.exchanged": "Iškeista",
+  "way.private": "Privačios istorijos",
+  "way.saved": "Išsaugota vėlesniam laikui"
 }

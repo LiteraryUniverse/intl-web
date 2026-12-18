@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Kontrolu la identigilon de la servilo kaj la aliron de la roboto.",
   "fanClub.discord.consent": "Unue aliĝu al la servilo. Viaj roloj ŝanĝiĝos laŭ via membreco.",
   "fanClub.discord.sync": "Sinkronigi rolojn",
-  "fanClub.discord.stop": "Ĉesigi sinkronigon"
+  "fanClub.discord.stop": "Ĉesigi sinkronigon",
+  "way.rewards": "Nivelaj rekompencoj",
+  "way.keep": "Neprenitaj rekompencoj neniam eksvalidiĝas.",
+  "way.floor": "Konstanta Explorer",
+  "way.exchanged": "Interŝanĝita",
+  "way.private": "Privataj rakontoj",
+  "way.saved": "Konservita por poste"
 }

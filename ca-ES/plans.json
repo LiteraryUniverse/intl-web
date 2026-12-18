@@ -761,5 +761,11 @@
   "fanClub.discord.check": "Comprova l’ID del servidor i l’accés del bot.",
   "fanClub.discord.consent": "Primer uneix-te al servidor. Els rols canviaran segons la teva subscripció.",
   "fanClub.discord.sync": "Sincronitza els rols",
-  "fanClub.discord.stop": "Atura la sincronització"
+  "fanClub.discord.stop": "Atura la sincronització",
+  "way.rewards": "Recompenses de nivell",
+  "way.keep": "Les recompenses pendents no caduquen mai.",
+  "way.floor": "Explorer permanent",
+  "way.exchanged": "Bescanviada",
+  "way.private": "Històries privades",
+  "way.saved": "Desat per a més tard"
 }
