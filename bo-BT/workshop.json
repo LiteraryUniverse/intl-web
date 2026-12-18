@@ -1589,7 +1589,7 @@
   "workshop.inspiration.panel.sub": "ལན་འདི་ཁྱོད་རང་བྲིས་། བཅོས་མའི་བློ་རིག་གིས་ ཁྱོད་ཀྱིས་བཤད་པའི་ལོ་རྒྱུས་དེ་མ་བྲི་བར་ ཡང་ན་ བསྒྱུར་བ་ཡང་མི་འབད།",
   "workshop.inspiration.nudge.weekly": "འདི་བདུན་ཕྲག་གི་བརྡ་འཕྲིན་དེ་བལྟ།",
   "workshop.inspiration.ask.resume.rule": "ང་ཚོས་འདི་གོང་དུ་བཀོད་མི་དེ་ {months} months without changes, and never for finished or cancelled stories.",
-  "workshop.inspiration.ask.platform": "རྒྱང་བསྒྲགས་ {provider} ལ་ {model} ལག་ལེན་འཐབ་ཏེ་ བཏང་ཡོདཔ་ཨིན། དངུལ་ཁང་བཙུགས་པའི་མོ་ཁྲལ་མི་ཚུ་གིས་ ཁྱེད་ཀྱི་ AI གི་དངུལ་འབོར་བེད་སྤྱོད་འབད་དོ་ཡོདཔ་ཨིན།",
+  "workshop.inspiration.ask.platform": "ཞུ་བ་འདི་ {model} ལག་ལེན་འཐབ་སྟེ་ {provider} ལུ་གཏངམ་ཨིན། གླ་ཆ་སྤྲོད་དགོ་པའི་དཔེ་གཞི་ཚུ་གིས་ཁྱོད་ཀྱི་ AI ཀྲེ་ཌིཊ་ལག་ལེན་འཐབ་ཨིན།",
   "workshop.inspiration.ask.cancelNotice": "ང་བཅས་ཀྱིས་ཞུ་དྲི་འདི་བཀག་ཐབས་འབད་ནིའི་དཔའ་བཅམ་དོ་ཡོདཔ་ཨིན། ཁྱོད་ཀྱིས་ད་ལྟ་ཡང་དངུལ་འབབ་བཏོན་འོང་།",
   "workshop.inspiration.ask.share": "རྩོམ་སྒྲིག་པ་དང་སྐད་སྒྱུར་པ་ཚུ་ལུ་ བཅོས་མའི་བློ་རིག་ལ་ ཁོང་ཆ་ཁྱབ་ཀྱིས་བསྒྱུར་བཅོས་འབད་ཚུགས་པའི་ཆ་ཤས་ཚུ་དང་འབྲེལ་བའི་དྲི་བ་དྲི་བར་འབྱིན་",
   "workshop.inspiration.ask.active": "སྐོར་ལ་དྲི་བ་དྲིས་",

@@ -1545,7 +1545,7 @@
   "workshop.inspiration.ai.entry": "Oppføring eller felt",
   "workshop.inspiration.ask.idea": "Få en idé",
   "workshop.inspiration.ask.question": "Få et spørsmål",
-  "workshop.inspiration.ask.provider": "Sendt til {provider} Bruk din egen nøkkel ({model}), så {provider} Du kan bli belastet.",
+  "workshop.inspiration.ask.provider": "Forespørselen sendes til {provider} med din egen nøkkel ({model}). {provider} kan kreve betaling fra deg.",
   "workshop.inspiration.ask.needModel": "Velg en modell først.",
   "workshop.inspiration.ai.model.change": "Endre",
   "workshop.inspiration.ask.result.resume": "Fra slutten av {chapter}",

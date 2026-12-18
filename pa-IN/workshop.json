@@ -1539,7 +1539,7 @@
   "workshop.inspiration.ask.noKey.title": "AI ਸਵਾਲਾਂ ਲਈ ਕਿਵੇਂ ਭੁਗਤਾਨ ਕਰਨਾ ਹੈ ਚੁਣੋ",
   "workshop.inspiration.ai.noKey.link": "ਆਪਣੀ ਕੁੰਜੀ ਸ਼ਾਮਲ",
   "workshop.inspiration.ask.noKey": "AI ਕ੍ਰੈਡਿਟ ਵਰਤੋਂ ਜਾਂ ਸੈਟਿੰਗ ਵਿੱਚ ਆਪਣੀ ਆਪਣਾ ਪਰੋਵਾਈਡਰ ਕੁੰਜੀ ਸ਼ਾਮਲ ਕਰੋ ।",
-  "workshop.inspiration.ask.scope.resume": "ਅਸੀਂ ਰੇਟਿੰਗ ਭੇਜਦੇ ਹਾਂ ਅਤੇ {limit} ਇਸ ਦੇ ਅੰਤ ਤੋਂ ਅੱਖਰ {chapter}.",
+  "workshop.inspiration.ask.scope.resume": "ਅਸੀਂ ਰੇਟਿੰਗ ਅਤੇ {chapter} ਦੇ ਅੰਤ ਤੋਂ ਵੱਧ ਤੋਂ ਵੱਧ {limit} ਅੱਖਰ ਭੇਜਦੇ ਹਾਂ।",
   "workshop.inspiration.ask.scope.wip": "ਅਸੀਂ ਰੇਟਿੰਗ ਅਤੇ ਇਹਨਾਂ ਨਾਂਵਾਂ ਨੂੰ ਹੀ ਭੇਜਦੇ ਹਾਂ: {entry}।",
   "workshop.inspiration.ask.scope.general": "ਅਸੀਂ ਤੁਹਾਡੀ ਲਿਖਤ ਨਹੀਂ ਪੜ੍ਹਦੇ।",
   "workshop.inspiration.ai.entry": "ਐਂਟਰੀ ਜਾਂ ਖੇਤਰ",

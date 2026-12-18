@@ -1589,7 +1589,7 @@
   "workshop.inspiration.panel.sub": "Isulat mo ang sagot. AI hindi kailanman magsusulat o baguhin ang iyong kuwento.",
   "workshop.inspiration.nudge.weekly": "Tingnan ang prompt ng linggo na ito sa halip",
   "workshop.inspiration.ask.resume.rule": "Nag-aalok kami ng ito pagkatapos {months} buwan nang walang pagbabago, at hindi kailanman para sa natapos o canceled mga kuwento.",
-  "workshop.inspiration.ask.platform": "Ipinadala sa {provider} gamit ang {model}. Pinag-uusapan modelo gamitin ang iyong AI credits.",
+  "workshop.inspiration.ask.platform": "Ipapadala sa {provider} gamit ang {model}. Gumagamit ng iyong mga AI credit ang mga modelong may bayad.",
   "workshop.inspiration.ask.cancelNotice": "Subukan naming ihinto ang kahilingan. Maaari pa ring ma-charge ka.",
   "workshop.inspiration.ask.share": "Payagan editor at tagasalin upang hilingin AI tungkol sa mga bahagi na maaari nilang i-edit",
   "workshop.inspiration.ask.active": "Magtanong tungkol sa isang kabanata",

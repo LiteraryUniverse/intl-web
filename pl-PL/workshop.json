@@ -1589,7 +1589,7 @@
   "workshop.inspiration.panel.sub": "Ty piszesz odpowiedź. AI nigdy nie pisze ani nie zmienia twojej historii.",
   "workshop.inspiration.nudge.weekly": "Zobacz zamiast tego prośbę z tego tygodnia",
   "workshop.inspiration.ask.resume.rule": "Proponujemy to po upływie {months} miesięcy bez zmian, z wyjątkiem zakończonych lub anulowanych opowieści.",
-  "workshop.inspiration.ask.platform": "Wysłane do {provider} przez {model}. Płatne modelki używają twoich kredytów AI.",
+  "workshop.inspiration.ask.platform": "Zapytanie trafia do {provider} z użyciem modelu {model}. Płatne modele zużywają Twoje kredyty AI.",
   "workshop.inspiration.ask.cancelNotice": "Postaramy się zatrzymać żądanie, ale nadal możesz zostać obciążony opłatą.",
   "workshop.inspiration.ask.share": "Pozwól redaktorom i tłumaczom pytać AI o części, które mogą edytować",
   "workshop.inspiration.ask.active": "Zapytaj o rozdział",

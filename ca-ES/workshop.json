@@ -1591,7 +1591,7 @@
   "workshop.inspiration.ask.resume.rule": "Oferim això després de {months} mesos sense canvis, i mai per a històries acabades o cancel·lades.",
   "workshop.inspiration.ask.platform": "Enviat a {provider} usant {model}. Els models pagats usen els vostres crèdits d' IA.",
   "workshop.inspiration.ask.cancelNotice": "Intentarem aturar la petició. Encara us poden cobrar.",
-  "workshop.inspiration.ask.share": "Permet als editors i traductors preguntar a l' IA quines parts poden editar",
+  "workshop.inspiration.ask.share": "Permet que els editors i traductors facin preguntes a la IA sobre les parts que poden editar",
   "workshop.inspiration.ask.active": "Pregunta sobre un capítol",
   "workshop.inspiration.ask.chapter": "Capítol",
   "workshop.inspiration.ask.language": "Idioma d' escriptura",

@@ -1545,7 +1545,7 @@
   "workshop.inspiration.ai.entry": "Masukan atau medan",
   "workshop.inspiration.ask.idea": "Dapatkan idea",
   "workshop.inspiration.ask.question": "Dapatkan soalan",
-  "workshop.inspiration.ask.provider": "Dihantar ke {provider} dengan kunci anda sendiri ({model}), jadi {provider} boleh membayar anda.",
+  "workshop.inspiration.ask.provider": "Permintaan dihantar kepada {provider} menggunakan kunci anda sendiri ({model}). {provider} mungkin mengenakan caj kepada anda.",
   "workshop.inspiration.ask.needModel": "Pilih model dulu.",
   "workshop.inspiration.ai.model.change": "Ubah",
   "workshop.inspiration.ask.result.resume": "Dari akhir {chapter}",

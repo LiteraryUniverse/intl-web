@@ -1591,7 +1591,7 @@
   "workshop.inspiration.ask.resume.rule": "Tarjoamme tämän jälkeen {months} Muutoksia ei voi tehdä kuukausien ajan, eikä koskaan valmiille tai peruutetuille tarinoille.",
   "workshop.inspiration.ask.platform": "Lähetetty {provider} käyttäen {model}. Maksulliset mallit käyttävät AI-krediittejäsi.",
   "workshop.inspiration.ask.cancelNotice": "Yritämme estää pyynnön, mutta sinua saatetaan silti veloittaa.",
-  "workshop.inspiration.ask.share": "Salli toimittajien ja kääntäjien kysyä tekoälyä siitä, mitä osia he voivat muokata",
+  "workshop.inspiration.ask.share": "Salli toimittajien ja kääntäjien kysyä tekoälyltä niistä osista, joita he saavat muokata",
   "workshop.inspiration.ask.active": "Kysy lukukokoelmasta",
   "workshop.inspiration.ask.chapter": "Luku",
   "workshop.inspiration.ask.language": "Kirjoituskieli",

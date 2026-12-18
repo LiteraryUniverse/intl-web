@@ -1539,7 +1539,7 @@
   "workshop.inspiration.ask.noKey.title": "AI ಪ್ರಶ್ನೆಗಳಿಗೆ ಹೇಗೆ ಪಾವತಿಸಬೇಕು ಎಂದು ಆಯ್ಕೆಮಾಡಿ",
   "workshop.inspiration.ai.noKey.link": "ನಿಮ್ಮದೇ ಆದ ಕೀಲಿಕೈಯನ್ನು ಸೇರಿಸು",
   "workshop.inspiration.ask.noKey": "AI ಕ್ರೆಡಿಟ್ ಅನ್ನು ಬಳಸಿ ಅಥವಾ ಸಂಯೋಜನೆಗಳಲ್ಲಿರುವ ನಿಮ್ಮದೇ ಆದ ಪೂರೈಕೆದಾರ ಕೀಲಿಕೈಯನ್ನು ಸೇರಿಸಿ.",
-  "workshop.inspiration.ask.scope.resume": "ನಾವು {chapter} ನ ಕೊನೆಯಲ್ಲಿ ರೇಟಿಂಗ್‌ ಮತ್ತು {limit} ಅಕ್ಷರಗಳವರೆಗೆ ಕಳುಹಿಸಿದ್ದೇವೆ.",
+  "workshop.inspiration.ask.scope.resume": "ನಾವು ವಯಸ್ಸಿನ ವರ್ಗೀಕರಣ ಮತ್ತು {chapter} ಅಧ್ಯಾಯದ ಕೊನೆಯಿಂದ ಗರಿಷ್ಠ {limit} ಅಕ್ಷರಗಳನ್ನು ಕಳುಹಿಸುತ್ತೇವೆ.",
   "workshop.inspiration.ask.scope.wip": "ನಾವು ರೇಟಿಂಗ್‌ ಮತ್ತು ಈ ಹೆಸರುಗಳನ್ನು ಮಾತ್ರ ಕಳುಹಿಸುತ್ತಿದ್ದೇವೆ: {entry}.",
   "workshop.inspiration.ask.scope.general": "ನಾವು ನಿಮ್ಮ ಬರಹಗಳನ್ನು ಓದುವುದಿಲ್ಲ.",
   "workshop.inspiration.ai.entry": "ನಮೂದು ಅಥವ ಕ್ಷೇತ್ರ",

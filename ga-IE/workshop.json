@@ -1541,7 +1541,7 @@
   "workshop.inspiration.ask.noKey": "Bain úsáid as creidmheasanna AI nó cuir d'eochair soláthraí féin i Socruithe.",
   "workshop.inspiration.ask.scope.resume": "Seolfaimid an rátáil agus suas le {limit} carachtair ó dheireadh {chapter}.",
   "workshop.inspiration.ask.scope.wip": "Seolfaimid an rátáil agus na hainmneacha seo amháin: {entry}.",
-  "workshop.inspiration.ask.scope.general": "Leabaigh an Tweet Ag tabhairt freagra ar writing.",
+  "workshop.inspiration.ask.scope.general": "Ní léimid do chuid scríbhneoireachta.",
   "workshop.inspiration.ai.entry": "Iontráil nó réimse",
   "workshop.inspiration.ask.idea": "Faigh smaoineamh",
   "workshop.inspiration.ask.question": "Faigh ceist",
