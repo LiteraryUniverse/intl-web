@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} lunasti lähettämäsi {tier}-jäsenyyden. Hänen {months, plural, one {# kuukauden} other {# kuukauden}} jäsenyytensä alkoi tänään.",
   "email.gift.declined.subject": "{recipient} hylkäsi lahjasi",
   "email.gift.declined.title": "Lahjasi hylättiin",
-  "email.gift.declined.details": "{recipient} hylkäsi lähettämäsi {tier}-jäsenyyden. Saat koko summan takaisin; rahat palautuvat yleensä muutamassa päivässä.",
+  "email.gift.declined.details": "{recipient} hylkäsi lähettämäsi {tier}-jäsenyyden. Lahja on taas sinun: lähetä se jollekulle toiselle tai käytä se itse.",
   "email.gift.expired.subject": "{recipient} ei lunastanut lahjaasi",
   "email.gift.expired.title": "Lahjaasi ei lunastettu ajoissa",
-  "email.gift.expired.details": "{recipient} ei lunastanut lähettämääsi {tier}-jäsenyyttä. Saat koko summan takaisin; rahat palautuvat yleensä muutamassa päivässä.",
+  "email.gift.expired.details": "{recipient} ei lunastanut lähettämääsi {tier}-jäsenyyttä. Lahja on taas sinun: lähetä se jollekulle toiselle tai käytä se itse.",
   "email.gift.sender.cta": "Näytä lahjani"
 }

@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "חברות {tier} ששלחתם אל {recipient} מומשה. תקופת החברות, {months, plural, one {חודש אחד} two {חודשיים} other {# חודשים}}, התחילה היום.",
   "email.gift.declined.subject": "המתנה ששלחתם אל {recipient} נדחתה",
   "email.gift.declined.title": "המתנה שלכם נדחתה",
-  "email.gift.declined.details": "חברות {tier} ששלחתם אל {recipient} נדחתה. תקבלו החזר מלא; הכסף חוזר בדרך כלל בתוך כמה ימים.",
+  "email.gift.declined.details": "חברות {tier} ששלחתם אל {recipient} נדחתה. המתנה שוב שלכם: שלחו אותה למישהו אחר או השתמשו בה בעצמכם.",
   "email.gift.expired.subject": "המתנה ששלחתם אל {recipient} לא מומשה",
   "email.gift.expired.title": "המתנה שלכם לא מומשה בזמן",
-  "email.gift.expired.details": "חברות {tier} ששלחתם אל {recipient} לא מומשה. תקבלו החזר מלא; הכסף חוזר בדרך כלל בתוך כמה ימים.",
+  "email.gift.expired.details": "חברות {tier} ששלחתם אל {recipient} לא מומשה. המתנה שוב שלכם: שלחו אותה למישהו אחר או השתמשו בה בעצמכם.",
   "email.gift.sender.cta": "לצפייה במתנות שלי"
 }

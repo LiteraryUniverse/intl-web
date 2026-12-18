@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "మీరు పంపిన {tier} సభ్యత్వాన్ని {recipient} స్వీకరించారు. వారి {months, plural, one {# నెల} other {# నెలల}} వ్యవధి ఈ రోజు ప్రారంభమైంది.",
   "email.gift.declined.subject": "{recipient} మీ బహుమతిని తిరస్కరించారు",
   "email.gift.declined.title": "మీ బహుమతి తిరస్కరించబడింది",
-  "email.gift.declined.details": "మీరు పంపిన {tier} సభ్యత్వాన్ని {recipient} తిరస్కరించారు. మీకు పూర్తి మొత్తం వాపసు చేయబడుతుంది; డబ్బు సాధారణంగా కొన్ని రోజుల్లో తిరిగి వస్తుంది.",
+  "email.gift.declined.details": "మీరు పంపిన {tier} సభ్యత్వాన్ని {recipient} తిరస్కరించారు. బహుమతి మళ్ళీ మీదే: దాన్ని మరొకరికి పంపండి లేదా మీరే ఉపయోగించుకోండి.",
   "email.gift.expired.subject": "మీరు పంపిన బహుమతిని {recipient} స్వీకరించలేదు",
   "email.gift.expired.title": "మీ బహుమతి సకాలంలో స్వీకరించబడలేదు",
-  "email.gift.expired.details": "మీరు పంపిన {tier} సభ్యత్వాన్ని {recipient} స్వీకరించలేదు. మీకు పూర్తి మొత్తం వాపసు చేయబడుతుంది; డబ్బు సాధారణంగా కొన్ని రోజుల్లో తిరిగి వస్తుంది.",
+  "email.gift.expired.details": "మీరు పంపిన {tier} సభ్యత్వాన్ని {recipient} స్వీకరించలేదు. బహుమతి మళ్ళీ మీదే: దాన్ని మరొకరికి పంపండి లేదా మీరే ఉపయోగించుకోండి.",
   "email.gift.sender.cta": "నా బహుమతులను చూడండి"
 }

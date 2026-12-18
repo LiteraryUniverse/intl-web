@@ -260,7 +260,7 @@
   "notification.gift.received": "{sender} vám posiela darček: {tier} na {months, plural, one {# mesiac} few {# mesiace} many {# mesiaca} other {# mesiacov}}.",
   "notification.gift.reminder": "Stále na vás čaká darček, ktorý vám posiela {sender}: {tier} na {months, plural, one {# mesiac} few {# mesiace} many {# mesiaca} other {# mesiacov}}.",
   "notification.gift.claimed": "{recipient} prijíma váš darček: {tier}.",
-  "notification.gift.declined": "{recipient} odmieta váš darček. Vrátime vám celú sumu.",
-  "notification.gift.expired": "Váš darček nebol včas prijatý (príjemca: {recipient}). Vrátime vám celú sumu.",
+  "notification.gift.declined": "{recipient} odmieta váš darček. Môžete ho poslať niekomu inému alebo ho využiť pre seba.",
+  "notification.gift.expired": "Váš darček nebol včas prijatý (príjemca: {recipient}). Môžete ho poslať niekomu inému alebo ho využiť pre seba.",
   "notifications.workflow.gift": "Darčeky"
 }

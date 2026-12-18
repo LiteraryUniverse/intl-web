@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} har indløst det {tier}-medlemskab, du sendte. {months, plural, one {Den # måned} other {De # måneder}} begyndte i dag.",
   "email.gift.declined.subject": "{recipient} har afvist din gave",
   "email.gift.declined.title": "Din gave blev afvist",
-  "email.gift.declined.details": "{recipient} har afvist det {tier}-medlemskab, du sendte. Du får hele beløbet refunderet; pengene er som regel tilbage inden for få dage.",
+  "email.gift.declined.details": "{recipient} har afvist det {tier}-medlemskab, du sendte. Gaven er din igen: send den til en anden, eller brug den selv.",
   "email.gift.expired.subject": "Din gave til {recipient} blev ikke indløst",
   "email.gift.expired.title": "Din gave blev ikke indløst i tide",
-  "email.gift.expired.details": "{recipient} indløste ikke det {tier}-medlemskab, du sendte. Du får hele beløbet refunderet; pengene er som regel tilbage inden for få dage.",
+  "email.gift.expired.details": "{recipient} indløste ikke det {tier}-medlemskab, du sendte. Gaven er din igen: send den til en anden, eller brug den selv.",
   "email.gift.sender.cta": "Se mine gaver"
 }

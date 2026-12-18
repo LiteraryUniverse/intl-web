@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} hat die {tier}-Mitgliedschaft eingelöst, die Sie geschickt haben. {months, plural, one {Der # Monat hat} other {Die # Monate haben}} heute begonnen.",
   "email.gift.declined.subject": "{recipient} hat Ihr Geschenk abgelehnt",
   "email.gift.declined.title": "Ihr Geschenk wurde abgelehnt",
-  "email.gift.declined.details": "{recipient} hat die {tier}-Mitgliedschaft abgelehnt, die Sie geschickt haben. Sie erhalten den vollen Betrag zurück; das Geld ist in der Regel innerhalb weniger Tage wieder bei Ihnen.",
+  "email.gift.declined.details": "{recipient} hat die {tier}-Mitgliedschaft abgelehnt, die Sie geschickt haben. Das Geschenk gehört wieder Ihnen: Schicken Sie es jemand anderem oder nutzen Sie es selbst.",
   "email.gift.expired.subject": "Ihr Geschenk an {recipient} wurde nicht eingelöst",
   "email.gift.expired.title": "Ihr Geschenk wurde nicht rechtzeitig eingelöst",
-  "email.gift.expired.details": "{recipient} hat die {tier}-Mitgliedschaft, die Sie geschickt haben, nicht eingelöst. Sie erhalten den vollen Betrag zurück; das Geld ist in der Regel innerhalb weniger Tage wieder bei Ihnen.",
+  "email.gift.expired.details": "{recipient} hat die {tier}-Mitgliedschaft, die Sie geschickt haben, nicht eingelöst. Das Geschenk gehört wieder Ihnen: Schicken Sie es jemand anderem oder nutzen Sie es selbst.",
   "email.gift.sender.cta": "Meine Geschenke ansehen"
 }

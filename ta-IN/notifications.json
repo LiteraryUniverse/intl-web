@@ -260,7 +260,7 @@
   "notification.gift.received": "{sender} உங்களுக்கு ஒரு பரிசு அனுப்பியுள்ளார்: {months, plural, one {# மாத} other {# மாத}} {tier} உறுப்பினர் தகுதி.",
   "notification.gift.reminder": "{sender} அனுப்பிய பரிசு இன்னும் உங்களுக்காகக் காத்திருக்கிறது: {months, plural, one {# மாத} other {# மாத}} {tier} உறுப்பினர் தகுதி.",
   "notification.gift.claimed": "{recipient} உங்கள் {tier} பரிசை ஏற்றுக்கொண்டார்.",
-  "notification.gift.declined": "{recipient} உங்கள் பரிசை நிராகரித்தார். முழுத் தொகையும் உங்களுக்குத் திருப்பி அளிக்கப்படும்.",
-  "notification.gift.expired": "நீங்கள் அனுப்பிய பரிசை {recipient} உரிய நேரத்தில் ஏற்கவில்லை. முழுத் தொகையும் உங்களுக்குத் திருப்பி அளிக்கப்படும்.",
+  "notification.gift.declined": "{recipient} உங்கள் பரிசை நிராகரித்தார். நீங்கள் அதை வேறொருவருக்கு அனுப்பலாம் அல்லது நீங்களே பயன்படுத்தலாம்.",
+  "notification.gift.expired": "நீங்கள் அனுப்பிய பரிசை {recipient} உரிய நேரத்தில் ஏற்கவில்லை. நீங்கள் அதை வேறொருவருக்கு அனுப்பலாம் அல்லது நீங்களே பயன்படுத்தலாம்.",
   "notifications.workflow.gift": "பரிசுகள்"
 }

@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} ने तुम्ही पाठवलेले {tier} सदस्यत्व स्वीकारले. त्यांचे {months, plural, one {# महिन्याचे} other {# महिन्यांचे}} सदस्यत्व आज सुरू झाले.",
   "email.gift.declined.subject": "{recipient} ने तुमची भेट नाकारली",
   "email.gift.declined.title": "तुमची भेट नाकारली गेली",
-  "email.gift.declined.details": "{recipient} ने तुम्ही पाठवलेले {tier} सदस्यत्व नाकारले. तुम्हाला पूर्ण परतावा मिळेल; पैसे सहसा काही दिवसांत परत येतात.",
+  "email.gift.declined.details": "{recipient} ने तुम्ही पाठवलेले {tier} सदस्यत्व नाकारले. भेट पुन्हा तुमची आहे: ती दुसऱ्या कोणाला पाठवा किंवा स्वतः वापरा.",
   "email.gift.expired.subject": "{recipient} ला पाठवलेली तुमची भेट स्वीकारली गेली नाही",
   "email.gift.expired.title": "तुमची भेट वेळेत स्वीकारली गेली नाही",
-  "email.gift.expired.details": "{recipient} ने तुम्ही पाठवलेले {tier} सदस्यत्व स्वीकारले नाही. तुम्हाला पूर्ण परतावा मिळेल; पैसे सहसा काही दिवसांत परत येतात.",
+  "email.gift.expired.details": "{recipient} ने तुम्ही पाठवलेले {tier} सदस्यत्व स्वीकारले नाही. भेट पुन्हा तुमची आहे: ती दुसऱ्या कोणाला पाठवा किंवा स्वतः वापरा.",
   "email.gift.sender.cta": "माझ्या भेटी पाहा"
 }

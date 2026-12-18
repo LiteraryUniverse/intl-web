@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} prijíma členstvo {tier} od vás. Darovaný čas ({months, plural, one {# mesiac} few {# mesiace} many {# mesiaca} other {# mesiacov}}) sa začal dnes.",
   "email.gift.declined.subject": "{recipient} odmieta váš darček",
   "email.gift.declined.title": "Váš darček bol odmietnutý",
-  "email.gift.declined.details": "{recipient} odmieta členstvo {tier} od vás. Vrátime vám celú sumu; peniaze zvyčajne dorazia do niekoľkých dní.",
+  "email.gift.declined.details": "{recipient} odmieta členstvo {tier} od vás. Darček je opäť váš: pošlite ho niekomu inému alebo ho využite pre seba.",
   "email.gift.expired.subject": "Váš darček nebol prijatý (príjemca: {recipient})",
   "email.gift.expired.title": "Váš darček nebol včas prijatý",
-  "email.gift.expired.details": "Členstvo {tier} od vás nebolo včas prijaté (príjemca: {recipient}). Vrátime vám celú sumu; peniaze zvyčajne dorazia do niekoľkých dní.",
+  "email.gift.expired.details": "Členstvo {tier} od vás nebolo včas prijaté (príjemca: {recipient}). Darček je opäť váš: pošlite ho niekomu inému alebo ho využite pre seba.",
   "email.gift.sender.cta": "Zobraziť moje darčeky"
 }

@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} het die {tier}-lidmaatskap aanvaar wat jy gestuur het. Die {months, plural, one {# maand} other {# maande}} het vandag begin.",
   "email.gift.declined.subject": "{recipient} het jou geskenk afgewys",
   "email.gift.declined.title": "Jou geskenk is afgewys",
-  "email.gift.declined.details": "{recipient} het die {tier}-lidmaatskap afgewys wat jy gestuur het. Jy word ten volle terugbetaal; die geld is gewoonlik binne 'n paar dae terug.",
+  "email.gift.declined.details": "{recipient} het die {tier}-lidmaatskap afgewys wat jy gestuur het. Die geskenk is weer joune: stuur dit vir iemand anders of gebruik dit self.",
   "email.gift.expired.subject": "Jou geskenk aan {recipient} is nie aanvaar nie",
   "email.gift.expired.title": "Jou geskenk is nie betyds aanvaar nie",
-  "email.gift.expired.details": "{recipient} het nie die {tier}-lidmaatskap aanvaar wat jy gestuur het nie. Jy word ten volle terugbetaal; die geld is gewoonlik binne 'n paar dae terug.",
+  "email.gift.expired.details": "{recipient} het nie die {tier}-lidmaatskap aanvaar wat jy gestuur het nie. Die geskenk is weer joune: stuur dit vir iemand anders of gebruik dit self.",
   "email.gift.sender.cta": "Bekyk my geskenke"
 }

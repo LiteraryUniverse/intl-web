@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "あなたが送った{tier}メンバーシップを{recipient}さんが受け取りました。{months, plural, other {#か月}}の期間が本日から始まりました。",
   "email.gift.declined.subject": "{recipient}さんがギフトを辞退しました",
   "email.gift.declined.title": "ギフトが辞退されました",
-  "email.gift.declined.details": "あなたが送った{tier}メンバーシップを{recipient}さんが辞退しました。全額返金されます。通常、数日以内にお手元に戻ります。",
+  "email.gift.declined.details": "あなたが送った{tier}メンバーシップを{recipient}さんが辞退しました。ギフトはあなたの手元に戻りました。ほかの人に送ることも、自分で使うこともできます。",
   "email.gift.expired.subject": "{recipient}さんへのギフトは受け取られませんでした",
   "email.gift.expired.title": "ギフトは期限内に受け取られませんでした",
-  "email.gift.expired.details": "あなたが送った{tier}メンバーシップを{recipient}さんは受け取りませんでした。全額返金されます。通常、数日以内にお手元に戻ります。",
+  "email.gift.expired.details": "あなたが送った{tier}メンバーシップを{recipient}さんは受け取りませんでした。ギフトはあなたの手元に戻りました。ほかの人に送ることも、自分で使うこともできます。",
   "email.gift.sender.cta": "ギフト一覧を見る"
 }

@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} resgatou a associação {tier} que você enviou. O período de {months, plural, one {# mês} other {# meses}} começou hoje.",
   "email.gift.declined.subject": "{recipient} recusou seu presente",
   "email.gift.declined.title": "Seu presente foi recusado",
-  "email.gift.declined.details": "{recipient} recusou a associação {tier} que você enviou. Você recebe o reembolso integral; o dinheiro costuma voltar em poucos dias.",
+  "email.gift.declined.details": "{recipient} recusou a associação {tier} que você enviou. O presente é seu de novo: envie para outra pessoa ou use na sua conta.",
   "email.gift.expired.subject": "Seu presente para {recipient} não foi resgatado",
   "email.gift.expired.title": "Seu presente não foi resgatado a tempo",
-  "email.gift.expired.details": "{recipient} não resgatou a associação {tier} que você enviou. Você recebe o reembolso integral; o dinheiro costuma voltar em poucos dias.",
+  "email.gift.expired.details": "{recipient} não resgatou a associação {tier} que você enviou. O presente é seu de novo: envie para outra pessoa ou use na sua conta.",
   "email.gift.sender.cta": "Ver meus presentes"
 }

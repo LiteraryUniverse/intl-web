@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} ने आपकी भेजी हुई {tier} सदस्यता स्वीकार कर ली है। उनकी {months, plural, one {# महीने} other {# महीने}} की सदस्यता आज से शुरू हो गई है।",
   "email.gift.declined.subject": "{recipient} ने आपका उपहार अस्वीकार कर दिया",
   "email.gift.declined.title": "आपका उपहार अस्वीकार कर दिया गया",
-  "email.gift.declined.details": "{recipient} ने आपकी भेजी हुई {tier} सदस्यता अस्वीकार कर दी है। आपको पूरा रिफ़ंड मिलेगा; पैसे आम तौर पर कुछ ही दिनों में वापस आ जाते हैं।",
+  "email.gift.declined.details": "{recipient} ने आपकी भेजी हुई {tier} सदस्यता अस्वीकार कर दी है। उपहार फिर से आपका है: इसे किसी और को भेजें या ख़ुद इस्तेमाल करें।",
   "email.gift.expired.subject": "{recipient} को भेजा गया आपका उपहार स्वीकार नहीं किया गया",
   "email.gift.expired.title": "आपका उपहार समय पर स्वीकार नहीं किया गया",
-  "email.gift.expired.details": "{recipient} ने आपकी भेजी हुई {tier} सदस्यता स्वीकार नहीं की। आपको पूरा रिफ़ंड मिलेगा; पैसे आम तौर पर कुछ ही दिनों में वापस आ जाते हैं।",
+  "email.gift.expired.details": "{recipient} ने आपकी भेजी हुई {tier} सदस्यता स्वीकार नहीं की। उपहार फिर से आपका है: इसे किसी और को भेजें या ख़ुद इस्तेमाल करें।",
   "email.gift.sender.cta": "मेरे उपहार देखें"
 }

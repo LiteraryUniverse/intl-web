@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} claimed the {tier} membership you sent. Their {months, plural, one {# month} other {# months}} started today.",
   "email.gift.declined.subject": "{recipient} declined your gift",
   "email.gift.declined.title": "Your gift was declined",
-  "email.gift.declined.details": "{recipient} declined the {tier} membership you sent. You are refunded in full; the money is usually back within a few days.",
+  "email.gift.declined.details": "{recipient}-এ আপুনি পঠোৱা {tier} সদস্যপদ প্ৰত্যাখ্যান কৰিছে। উপহাৰটো আকৌ আপোনাৰ: আন কাৰোবাক পঠিয়াওক বা নিজে ব্যৱহাৰ কৰক।",
   "email.gift.expired.subject": "Your gift to {recipient} was not claimed",
   "email.gift.expired.title": "Your gift was not claimed in time",
-  "email.gift.expired.details": "{recipient} did not claim the {tier} membership you sent. You are refunded in full; the money is usually back within a few days.",
+  "email.gift.expired.details": "{recipient}-এ আপুনি পঠোৱা {tier} সদস্যপদ গ্ৰহণ কৰা নাই। উপহাৰটো আকৌ আপোনাৰ: আন কাৰোবাক পঠিয়াওক বা নিজে ব্যৱহাৰ কৰক।",
   "email.gift.sender.cta": "View my gifts"
 }
