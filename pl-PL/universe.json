@@ -36,5 +36,15 @@
   "universe.createdby": "Utworzone przez",
   "universe.fanArt.picture": "Obraz fan artu",
   "universe.stories": "Opowiadania",
-  "universe.stories.otherLanguages": "W innych językach"
+  "universe.stories.otherLanguages": "W innych językach",
+  "universe.maps": "Mapy",
+  "universe.maps.new": "Nowa mapa",
+  "universe.maps.empty": "Ten wszechświat nie ma jeszcze map.",
+  "universe.maps.hex": "Sześciokąty",
+  "universe.maps.square": "Kwadraty",
+  "universe.maps.columns": "Liczba pól w rzędzie",
+  "universe.maps.rights": "Przesyłając obraz, potwierdzasz, że masz prawo go użyć.",
+  "universe.maps.place": "Umieść na mapie",
+  "universe.maps.extend": "Dodaj pola",
+  "universe.maps.overlap": "Dwa miejsca trafiają na to samo pole. Wybierz gęstszą siatkę."
 }

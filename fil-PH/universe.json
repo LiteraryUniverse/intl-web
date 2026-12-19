@@ -36,5 +36,15 @@
   "universe.createdby": "Ginawa ni",
   "universe.fanArt.picture": "Larawan ng fan art",
   "universe.stories": "Mga kuwento",
-  "universe.stories.otherLanguages": "Sa ibang mga wika"
+  "universe.stories.otherLanguages": "Sa ibang mga wika",
+  "universe.maps": "Mga mapa",
+  "universe.maps.new": "Bagong mapa",
+  "universe.maps.empty": "Wala pang mapa ang unibersong ito.",
+  "universe.maps.hex": "Mga heksagono",
+  "universe.maps.square": "Mga parisukat",
+  "universe.maps.columns": "Mga selda bawat hanay pahalang",
+  "universe.maps.rights": "Sa pag-upload ng larawang ito, kinukumpirma mong may karapatan kang gamitin ito.",
+  "universe.maps.place": "Ilagay sa mapa",
+  "universe.maps.extend": "Magdagdag ng mga selda",
+  "universe.maps.overlap": "Dalawang lugar ang nasa iisang selda. Pumili ng grid na mas maliliit ang mga selda."
 }

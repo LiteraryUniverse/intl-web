@@ -36,5 +36,15 @@
   "universe.createdby": "Erstellt von",
   "universe.fanArt.picture": "Fan-Art-Bild",
   "universe.stories": "Geschichten",
-  "universe.stories.otherLanguages": "In anderen Sprachen"
+  "universe.stories.otherLanguages": "In anderen Sprachen",
+  "universe.maps": "Karten",
+  "universe.maps.new": "Neue Karte",
+  "universe.maps.empty": "Dieses Universum hat noch keine Karten.",
+  "universe.maps.hex": "Sechsecke",
+  "universe.maps.square": "Quadrate",
+  "universe.maps.columns": "Felder pro Reihe",
+  "universe.maps.rights": "Mit dem Hochladen bestätigst du, dass du dieses Bild verwenden darfst.",
+  "universe.maps.place": "Auf einer Karte platzieren",
+  "universe.maps.extend": "Felder hinzufügen",
+  "universe.maps.overlap": "Zwei Orte liegen im selben Feld. Wähle ein feineres Raster."
 }

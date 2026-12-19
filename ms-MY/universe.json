@@ -36,5 +36,15 @@
   "universe.createdby": "Dicipta oleh",
   "universe.fanArt.picture": "Imej seni peminat",
   "universe.stories": "Cerita",
-  "universe.stories.otherLanguages": "Dalam bahasa lain"
+  "universe.stories.otherLanguages": "Dalam bahasa lain",
+  "universe.maps": "Peta",
+  "universe.maps.new": "Peta baharu",
+  "universe.maps.empty": "Alam ini belum mempunyai peta.",
+  "universe.maps.hex": "Heksagon",
+  "universe.maps.square": "Segi empat sama",
+  "universe.maps.columns": "Sel setiap baris",
+  "universe.maps.rights": "Dengan memuat naik imej ini, anda mengesahkan bahawa anda berhak menggunakannya.",
+  "universe.maps.place": "Letakkan pada peta",
+  "universe.maps.extend": "Tambah sel",
+  "universe.maps.overlap": "Dua tempat berada dalam sel yang sama. Pilih grid yang lebih halus."
 }

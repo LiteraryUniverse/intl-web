@@ -36,5 +36,15 @@
   "universe.createdby": "Kakaryanin olih",
   "universe.fanArt.picture": "Gambar fan art",
   "universe.stories": "Satua",
-  "universe.stories.otherLanguages": "Ring basa tiosan"
+  "universe.stories.otherLanguages": "Ring basa tiosan",
+  "universe.maps": "Peta",
+  "universe.maps.new": "Peta anyar",
+  "universe.maps.empty": "Jagat puniki durung madue peta.",
+  "universe.maps.hex": "Segi nenem",
+  "universe.maps.square": "Segi pat sami",
+  "universe.maps.columns": "Akéh sel malintang",
+  "universe.maps.rights": "Antuk ngunggahang gambar puniki, Ragane mastikayang yéning Ragane madue hak nganggén gambar puniki.",
+  "universe.maps.place": "Genahang ring peta",
+  "universe.maps.extend": "Wewehin sel",
+  "universe.maps.overlap": "Kalih genah magenah ring sel sané pateh. Pilih jaring sané langkung alus."
 }

@@ -36,5 +36,15 @@
   "universe.createdby": "Opprettet av",
   "universe.fanArt.picture": "Fankunstbilde",
   "universe.stories": "Historier",
-  "universe.stories.otherLanguages": "På andre språk"
+  "universe.stories.otherLanguages": "På andre språk",
+  "universe.maps": "Kart",
+  "universe.maps.new": "Nytt kart",
+  "universe.maps.empty": "Dette universet har ingen kart ennå.",
+  "universe.maps.hex": "Sekskanter",
+  "universe.maps.square": "Kvadrater",
+  "universe.maps.columns": "Ruter i bredden",
+  "universe.maps.rights": "Når du laster opp bildet, bekrefter du at du har rett til å bruke det.",
+  "universe.maps.place": "Plasser på et kart",
+  "universe.maps.extend": "Legg til ruter",
+  "universe.maps.overlap": "To steder havner i samme rute. Velg et finere rutenett."
 }

@@ -36,5 +36,15 @@
   "universe.createdby": "Vytvoril",
   "universe.fanArt.picture": "Obrázok fanúšikovského diela",
   "universe.stories": "Príbehy",
-  "universe.stories.otherLanguages": "V iných jazykoch"
+  "universe.stories.otherLanguages": "V iných jazykoch",
+  "universe.maps": "Mapy",
+  "universe.maps.new": "Nová mapa",
+  "universe.maps.empty": "Tento vesmír zatiaľ nemá žiadne mapy.",
+  "universe.maps.hex": "Šesťuholníky",
+  "universe.maps.square": "Štvorce",
+  "universe.maps.columns": "Počet polí na šírku",
+  "universe.maps.rights": "Nahraním obrázka potvrdzujete, že máte právo ho použiť.",
+  "universe.maps.place": "Umiestniť na mapu",
+  "universe.maps.extend": "Pridať polia",
+  "universe.maps.overlap": "Dve miesta pripadnú na rovnaké pole. Vyberte jemnejšiu mriežku."
 }

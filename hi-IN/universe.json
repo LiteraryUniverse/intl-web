@@ -36,5 +36,15 @@
   "universe.createdby": "निर्माता",
   "universe.fanArt.picture": "फ़ैन आर्ट चित्र",
   "universe.stories": "कहानियाँ",
-  "universe.stories.otherLanguages": "अन्य भाषाओं में"
+  "universe.stories.otherLanguages": "अन्य भाषाओं में",
+  "universe.maps": "नक्शे",
+  "universe.maps.new": "नया नक्शा",
+  "universe.maps.empty": "इस ब्रह्मांड में अभी कोई नक्शा नहीं है।",
+  "universe.maps.hex": "षट्भुज",
+  "universe.maps.square": "वर्ग",
+  "universe.maps.columns": "प्रति पंक्ति खानों की संख्या",
+  "universe.maps.rights": "इस चित्र को अपलोड करके आप पुष्टि करते हैं कि आपको इसका उपयोग करने का अधिकार है।",
+  "universe.maps.place": "नक्शे पर रखें",
+  "universe.maps.extend": "खाने जोड़ें",
+  "universe.maps.overlap": "दो जगहें एक ही खाने में आ रही हैं। छोटे खानों वाली ग्रिड चुनें।"
 }

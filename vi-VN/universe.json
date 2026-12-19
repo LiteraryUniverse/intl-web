@@ -36,5 +36,15 @@
   "universe.createdby": "Tạo bởi",
   "universe.fanArt.picture": "Hình ảnh fan art",
   "universe.stories": "Câu chuyện",
-  "universe.stories.otherLanguages": "Bằng các ngôn ngữ khác"
+  "universe.stories.otherLanguages": "Bằng các ngôn ngữ khác",
+  "universe.maps": "Bản đồ",
+  "universe.maps.new": "Bản đồ mới",
+  "universe.maps.empty": "Vũ trụ này chưa có bản đồ.",
+  "universe.maps.hex": "Hình lục giác",
+  "universe.maps.square": "Hình vuông",
+  "universe.maps.columns": "Số ô theo chiều ngang",
+  "universe.maps.rights": "Khi tải ảnh này lên, bạn xác nhận mình có quyền sử dụng ảnh.",
+  "universe.maps.place": "Đặt trên bản đồ",
+  "universe.maps.extend": "Thêm ô",
+  "universe.maps.overlap": "Hai địa điểm nằm trong cùng một ô. Hãy chọn lưới có ô nhỏ hơn."
 }

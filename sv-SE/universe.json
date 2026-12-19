@@ -36,5 +36,15 @@
   "universe.createdby": "Skapad av",
   "universe.fanArt.picture": "Fan art-bild",
   "universe.stories": "Berättelser",
-  "universe.stories.otherLanguages": "På andra språk"
+  "universe.stories.otherLanguages": "På andra språk",
+  "universe.maps": "Kartor",
+  "universe.maps.new": "Ny karta",
+  "universe.maps.empty": "Det här universumet har inga kartor ännu.",
+  "universe.maps.hex": "Sexhörningar",
+  "universe.maps.square": "Kvadrater",
+  "universe.maps.columns": "Rutor på bredden",
+  "universe.maps.rights": "När du laddar upp bilden bekräftar du att du har rätt att använda den.",
+  "universe.maps.place": "Placera på en karta",
+  "universe.maps.extend": "Lägg till rutor",
+  "universe.maps.overlap": "Två platser hamnar i samma ruta. Välj ett finare rutnät."
 }

@@ -36,5 +36,15 @@
   "universe.createdby": "દ્વારા બનાવ્યું",
   "universe.fanArt.picture": "ફેન આર્ટ છબી",
   "universe.stories": "વાર્તાઓ",
-  "universe.stories.otherLanguages": "અન્ય ભાષાઓમાં"
+  "universe.stories.otherLanguages": "અન્ય ભાષાઓમાં",
+  "universe.maps": "નકશા",
+  "universe.maps.new": "નવો નકશો",
+  "universe.maps.empty": "આ બ્રહ્માંડમાં હજી કોઈ નકશા નથી.",
+  "universe.maps.hex": "ષટ્કોણ",
+  "universe.maps.square": "ચોરસ",
+  "universe.maps.columns": "દરેક હરોળમાં ખાનાં",
+  "universe.maps.rights": "આ છબી અપલોડ કરીને તમે પુષ્ટિ કરો છો કે તમને તેનો ઉપયોગ કરવાનો અધિકાર છે.",
+  "universe.maps.place": "નકશા પર મૂકો",
+  "universe.maps.extend": "ખાનાં ઉમેરો",
+  "universe.maps.overlap": "બે સ્થળો એક જ ખાનામાં આવે છે. નાનાં ખાનાંવાળી ગ્રીડ પસંદ કરો."
 }

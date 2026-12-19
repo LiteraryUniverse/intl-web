@@ -36,5 +36,15 @@
   "universe.createdby": "Creat per",
   "universe.fanArt.picture": "Imatge de fan art",
   "universe.stories": "Històries",
-  "universe.stories.otherLanguages": "En altres idiomes"
+  "universe.stories.otherLanguages": "En altres idiomes",
+  "universe.maps": "Mapes",
+  "universe.maps.new": "Mapa nou",
+  "universe.maps.empty": "Aquest univers encara no té cap mapa.",
+  "universe.maps.hex": "Hexàgons",
+  "universe.maps.square": "Quadrats",
+  "universe.maps.columns": "Cel·les per fila",
+  "universe.maps.rights": "En pujar aquesta imatge, confirmes que tens dret a utilitzar-la.",
+  "universe.maps.place": "Situa al mapa",
+  "universe.maps.extend": "Afegeix cel·les",
+  "universe.maps.overlap": "Dos llocs coincideixen en una cel·la. Tria una quadrícula més fina."
 }

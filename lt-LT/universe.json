@@ -36,5 +36,15 @@
   "universe.createdby": "Sukūrė",
   "universe.fanArt.picture": "Gerbėjų kūrinio paveikslėlis",
   "universe.stories": "Istorijos",
-  "universe.stories.otherLanguages": "Kitomis kalbomis"
+  "universe.stories.otherLanguages": "Kitomis kalbomis",
+  "universe.maps": "Žemėlapiai",
+  "universe.maps.new": "Naujas žemėlapis",
+  "universe.maps.empty": "Ši visata dar neturi žemėlapių.",
+  "universe.maps.hex": "Šešiakampiai",
+  "universe.maps.square": "Kvadratai",
+  "universe.maps.columns": "Langelių eilutėje",
+  "universe.maps.rights": "Įkeldami šį vaizdą patvirtinate, kad turite teisę jį naudoti.",
+  "universe.maps.place": "Pažymėti žemėlapyje",
+  "universe.maps.extend": "Pridėti langelių",
+  "universe.maps.overlap": "Dvi vietos patenka į tą patį langelį. Pasirinkite tankesnį tinklelį."
 }

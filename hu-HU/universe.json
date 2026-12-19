@@ -36,5 +36,15 @@
   "universe.createdby": "Készítette",
   "universe.fanArt.picture": "Rajongói művészeti kép",
   "universe.stories": "Történetek",
-  "universe.stories.otherLanguages": "Más nyelveken"
+  "universe.stories.otherLanguages": "Más nyelveken",
+  "universe.maps": "Térképek",
+  "universe.maps.new": "Új térkép",
+  "universe.maps.empty": "Ehhez az univerzumhoz még nincs térkép.",
+  "universe.maps.hex": "Hatszögek",
+  "universe.maps.square": "Négyzetek",
+  "universe.maps.columns": "Mezők száma soronként",
+  "universe.maps.rights": "A kép feltöltésével megerősíted, hogy jogosult vagy a használatára.",
+  "universe.maps.place": "Elhelyezés térképen",
+  "universe.maps.extend": "Mezők hozzáadása",
+  "universe.maps.overlap": "Két hely ugyanabba a mezőbe esik. Válassz sűrűbb rácsot."
 }

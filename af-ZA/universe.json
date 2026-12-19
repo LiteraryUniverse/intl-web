@@ -36,5 +36,15 @@
   "universe.createdby": "Geskep deur",
   "universe.fanArt.picture": "Aanhangerkunsprent",
   "universe.stories": "Stories",
-  "universe.stories.otherLanguages": "In ander tale"
+  "universe.stories.otherLanguages": "In ander tale",
+  "universe.maps": "Kaarte",
+  "universe.maps.new": "Nuwe kaart",
+  "universe.maps.empty": "Hierdie heelal het nog geen kaarte nie.",
+  "universe.maps.hex": "Seshoeke",
+  "universe.maps.square": "Vierkante",
+  "universe.maps.columns": "Selle in die breedte",
+  "universe.maps.rights": "Deur hierdie prent op te laai, bevestig jy dat jy die reg het om dit te gebruik.",
+  "universe.maps.place": "Plaas op ’n kaart",
+  "universe.maps.extend": "Voeg selle by",
+  "universe.maps.overlap": "Twee plekke val in dieselfde sel. Kies ’n fyner rooster."
 }

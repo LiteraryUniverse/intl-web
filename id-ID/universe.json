@@ -36,5 +36,15 @@
   "universe.createdby": "Dibuat oleh",
   "universe.fanArt.picture": "Gambar seni penggemar",
   "universe.stories": "Cerita",
-  "universe.stories.otherLanguages": "Dalam bahasa lain"
+  "universe.stories.otherLanguages": "Dalam bahasa lain",
+  "universe.maps": "Peta",
+  "universe.maps.new": "Peta baru",
+  "universe.maps.empty": "Semesta ini belum memiliki peta.",
+  "universe.maps.hex": "Segi enam",
+  "universe.maps.square": "Persegi",
+  "universe.maps.columns": "Sel per baris",
+  "universe.maps.rights": "Dengan mengunggah gambar ini, Anda menyatakan bahwa Anda berhak menggunakannya.",
+  "universe.maps.place": "Tempatkan di peta",
+  "universe.maps.extend": "Tambahkan sel",
+  "universe.maps.overlap": "Dua tempat berada dalam sel yang sama. Pilih kisi yang lebih rapat."
 }

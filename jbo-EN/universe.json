@@ -36,5 +36,15 @@
   "universe.createdby": "se zbasu fi'o finti",
   "universe.fanArt.picture": "lo fanza pixra",
   "universe.stories": "lo lisri",
-  "universe.stories.otherLanguages": "bu'u lo drata bangu"
+  "universe.stories.otherLanguages": "bu'u lo drata bangu",
+  "universe.maps": "lo tumcartu",
+  "universe.maps.new": "lo cnino tumcartu",
+  "universe.maps.empty": "no da tumcartu lo vi munje",
+  "universe.maps.hex": "lo se korbi be xa da",
+  "universe.maps.square": "lo kurfa",
+  "universe.maps.columns": "lo se zilkancu be lo pinta girzu be lo selci",
+  "universe.maps.rights": "lo nu do benji lo vi pixra cu jarco lo du'u do se curmi lo nu pilno ri",
+  "universe.maps.place": "punji fi lo tumcartu",
+  "universe.maps.extend": "jmina lo selci",
+  "universe.maps.overlap": "re stuzi cu nenri lo mintu selci .i ko cuxna lo cmalu selci"
 }

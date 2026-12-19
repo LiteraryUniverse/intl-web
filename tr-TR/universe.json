@@ -36,5 +36,15 @@
   "universe.createdby": "Oluşturan",
   "universe.fanArt.picture": "Hayran sanatı görseli",
   "universe.stories": "Hikayeler",
-  "universe.stories.otherLanguages": "Diğer dillerde"
+  "universe.stories.otherLanguages": "Diğer dillerde",
+  "universe.maps": "Haritalar",
+  "universe.maps.new": "Yeni harita",
+  "universe.maps.empty": "Bu evrende henüz harita yok.",
+  "universe.maps.hex": "Altıgenler",
+  "universe.maps.square": "Kareler",
+  "universe.maps.columns": "Satır başına hücre",
+  "universe.maps.rights": "Bu görseli yükleyerek onu kullanma hakkınız olduğunu onaylıyorsunuz.",
+  "universe.maps.place": "Haritaya yerleştir",
+  "universe.maps.extend": "Hücre ekle",
+  "universe.maps.overlap": "İki yer aynı hücreye denk geliyor. Daha sık bir ızgara seçin."
 }

@@ -36,5 +36,15 @@
   "universe.createdby": "作成者",
   "universe.fanArt.picture": "ファンアート画像",
   "universe.stories": "物語",
-  "universe.stories.otherLanguages": "他の言語"
+  "universe.stories.otherLanguages": "他の言語",
+  "universe.maps": "地図",
+  "universe.maps.new": "新しい地図",
+  "universe.maps.empty": "このユニバースにはまだ地図がありません。",
+  "universe.maps.hex": "六角形",
+  "universe.maps.square": "正方形",
+  "universe.maps.columns": "横方向のマス数",
+  "universe.maps.rights": "画像をアップロードすることで、この画像を使用する権利があることを確認したものとします。",
+  "universe.maps.place": "地図に配置",
+  "universe.maps.extend": "マスを追加",
+  "universe.maps.overlap": "2 か所が同じマスに重なります。グリッドを細かくしてください。"
 }
