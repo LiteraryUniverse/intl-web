@@ -705,7 +705,7 @@
   "plans.gift.review.message": "Vaše zpráva",
   "plans.gift.review.pay": "Zaplatit přes Stripe",
   "plans.gift.review.returns": "Pokud bude dárek odmítnut nebo nebude včas přijat, vrátí se k vám. Pak ho můžete poslat někomu jinému, nebo ho využít pro sebe.",
-  "plans.gift.review.tax": "Případná daň se připočte při placení.",
+  "plans.gift.review.tax": "Podle měny je daň zahrnuta v ceně, nebo se připočte při placení.",
   "plans.gift.review.terms": "Rozumím, že jde o jednorázovou platbu za členství někoho jiného, a přijímám <tos>Podmínky užívání</tos>.",
   "plans.gift.review.title": "Kontrola a platba",
   "plans.gift.sent.body": "Členství {plan} na {months, plural, one {# měsíc} few {# měsíce} many {# měsíce} other {# měsíců}} začne, až {name} dárek přijme.",

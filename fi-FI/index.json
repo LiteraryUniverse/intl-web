@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "Viestisi",
   "plans.gift.review.pay": "Maksa Stripellä",
   "plans.gift.review.returns": "Jos lahja hylätään tai sitä ei lunasteta ajoissa, se palaa sinulle. Voit sitten lähettää sen jollekulle toiselle tai käyttää sen itse.",
-  "plans.gift.review.tax": "Mahdollinen vero lisätään kassalla.",
+  "plans.gift.review.tax": "Valuutasta riippuen vero sisältyy hintaan tai lisätään kassalla.",
   "plans.gift.review.terms": "Ymmärrän, että tämä on kertamaksu toisen henkilön jäsenyydestä, ja hyväksyn <tos>käyttöehdot</tos>.",
   "plans.gift.review.title": "Tarkista ja maksa",
   "plans.gift.sent.body": "{months, plural, one {# kuukauden} other {# kuukauden}} {plan}-jäsenyys alkaa, kun {name} lunastaa lahjan.",

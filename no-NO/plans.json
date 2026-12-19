@@ -705,7 +705,7 @@
   "plans.gift.review.message": "Meldingen din",
   "plans.gift.review.pay": "Betal med Stripe",
   "plans.gift.review.returns": "Hvis gaven avslås eller ikke løses inn i tide, kommer den tilbake til deg. Da kan du sende den til noen andre eller bruke den selv.",
-  "plans.gift.review.tax": "Eventuelle skatter og avgifter legges til i kassen.",
+  "plans.gift.review.tax": "Avhengig av valutaen er skatter og avgifter inkludert i prisen eller legges til i kassen.",
   "plans.gift.review.terms": "Jeg forstår at dette er en engangsbetaling for en annens medlemskap, og jeg godtar <tos>vilkårene for bruk</tos>.",
   "plans.gift.review.title": "Se over og betal",
   "plans.gift.sent.body": "{months, plural, one {# måned} other {# måneder}} med {plan} starter når {name} løser inn gaven.",

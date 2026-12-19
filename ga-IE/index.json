@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "Your message",
   "plans.gift.review.pay": "Pay with Stripe",
   "plans.gift.review.returns": "Má dhiúltaítear don bhronntanas nó mura n-éilítear in am é, tagann sé ar ais chugat. Is féidir leat é a sheoladh chuig duine eile ansin nó úsáid a bhaint as tú féin.",
-  "plans.gift.review.tax": "Tax, where it applies, is added at checkout.",
+  "plans.gift.review.tax": "Depending on the currency, tax is included in the price or added at checkout.",
   "plans.gift.review.terms": "I understand this is a one-time payment for someone else's membership, and I accept the <tos>Terms of Service</tos>.",
   "plans.gift.review.title": "Review and pay",
   "plans.gift.sent.body": "{months, plural, one {# month} other {# months}} of {plan} start when {name} claims the gift.",

@@ -705,7 +705,7 @@
   "plans.gift.review.message": "Je bericht",
   "plans.gift.review.pay": "Betalen met Stripe",
   "plans.gift.review.returns": "Als het cadeau wordt geweigerd of niet op tijd wordt verzilverd, komt het bij jou terug. Je kunt het dan naar iemand anders sturen of het zelf gebruiken.",
-  "plans.gift.review.tax": "Eventuele belasting wordt bij het afrekenen toegevoegd.",
+  "plans.gift.review.tax": "Afhankelijk van de valuta is belasting bij de prijs inbegrepen of wordt die bij het afrekenen toegevoegd.",
   "plans.gift.review.terms": "Ik begrijp dat dit een eenmalige betaling is voor het lidmaatschap van iemand anders, en ik ga akkoord met de <tos>Servicevoorwaarden</tos>.",
   "plans.gift.review.title": "Controleren en betalen",
   "plans.gift.sent.body": "Zodra {name} het cadeau verzilvert, {months, plural, one {begint # maand} other {beginnen # maanden}} {plan}.",

@@ -705,7 +705,7 @@
   "plans.gift.review.message": "رسالتك",
   "plans.gift.review.pay": "الدفع عبر Stripe",
   "plans.gift.review.returns": "إذا رُفضت الهدية أو لم تُستلم في الوقت المحدد، تعود إليك. يمكنك عندها إرسالها إلى شخص آخر أو استخدامها لنفسك.",
-  "plans.gift.review.tax": "تُضاف الضريبة، إن وُجدت، عند إتمام الدفع.",
+  "plans.gift.review.tax": "حسب العملة، تكون الضريبة مشمولة في السعر أو تُضاف عند إتمام الدفع.",
   "plans.gift.review.terms": "أدرك أن هذه دفعة لمرة واحدة مقابل عضوية شخص آخر، وأوافق على <tos>شروط الخدمة</tos>.",
   "plans.gift.review.title": "المراجعة والدفع",
   "plans.gift.sent.body": "تبدأ عضوية {plan} لمدة {months, plural, zero {# شهر} one {شهر واحد} two {شهرين} few {# أشهر} many {# شهرًا} other {# شهر}} عند استلام {name} للهدية.",

@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "Teie sõnum",
   "plans.gift.review.pay": "Makske Stripe'iga",
   "plans.gift.review.returns": "Kui kingitusest keeldutakse või seda ei võeta õigel ajal vastu, tuleb see teile tagasi. Siis saate selle saata kellelegi teisele või kasutada seda ise.",
-  "plans.gift.review.tax": "Maks lisandub maksmisel, kui see kohaldub.",
+  "plans.gift.review.tax": "Olenevalt valuutast sisaldub maks hinnas või lisandub maksmisel.",
   "plans.gift.review.terms": "Mõistan, et see on ühekordne makse kellegi teise liikmesuse eest, ja nõustun <tos>teenuse tingimustega</tos>.",
   "plans.gift.review.title": "Kontrollige ja makske",
   "plans.gift.sent.body": "{plan} liikmesus {months, plural, one {# kuuks} other {# kuuks}} algab siis, kui {name} kingituse vastu võtab.",

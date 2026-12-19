@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "あなたのメッセージ",
   "plans.gift.review.pay": "Stripeで支払う",
   "plans.gift.review.returns": "ギフトが辞退された場合や期限内に受け取られなかった場合は、あなたの手元に戻ります。その後、ほかの人に送ることも、自分で使うこともできます。",
-  "plans.gift.review.tax": "税金がかかる場合は、お支払い手続きの際に加算されます。",
+  "plans.gift.review.tax": "通貨によって、税金は価格に含まれているか、お支払い手続きの際に加算されます。",
   "plans.gift.review.terms": "これは他の方のメンバーシップのための1回限りの支払いであることを理解し、<tos>利用規約</tos>に同意します。",
   "plans.gift.review.title": "確認して支払う",
   "plans.gift.sent.body": "{name}さんがギフトを受け取ると、{plan}の{months, plural, other {#か月}}が始まります。",

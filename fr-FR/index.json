@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "Votre message",
   "plans.gift.review.pay": "Payer avec Stripe",
   "plans.gift.review.returns": "Si le cadeau est refusé ou n'est pas accepté à temps, il vous revient. Vous pouvez alors l'envoyer à quelqu'un d'autre ou l'utiliser vous-même.",
-  "plans.gift.review.tax": "Les taxes éventuelles sont ajoutées au moment du paiement.",
+  "plans.gift.review.tax": "Selon la devise, les taxes sont incluses dans le prix ou ajoutées au moment du paiement.",
   "plans.gift.review.terms": "Je comprends qu'il s'agit d'un paiement unique pour l'adhésion d'une autre personne, et j'accepte les <tos>Conditions d'utilisation</tos>.",
   "plans.gift.review.title": "Vérifier et payer",
   "plans.gift.sent.body": "L'adhésion {plan} de {months, plural, one {# mois} other {# mois}} commence quand {name} accepte le cadeau.",

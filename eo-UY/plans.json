@@ -705,7 +705,7 @@
   "plans.gift.review.message": "Via mesaĝo",
   "plans.gift.review.pay": "Pagi per Stripe",
   "plans.gift.review.returns": "Se la donaco estos rifuzita aŭ ne akceptita ĝustatempe, ĝi revenos al vi. Tiam vi povos sendi ĝin al iu alia aŭ uzi ĝin mem.",
-  "plans.gift.review.tax": "Imposto, kie ĝi aplikiĝas, estas aldonata ĉe la pago.",
+  "plans.gift.review.tax": "Depende de la valuto, imposto estas inkluzivita en la prezo aŭ aldonata ĉe la pago.",
   "plans.gift.review.terms": "Mi komprenas, ke ĉi tio estas unufoja pago por la membreco de alia persono, kaj mi akceptas la <tos>Kondiĉojn de Servado</tos>.",
   "plans.gift.review.title": "Kontroli kaj pagi",
   "plans.gift.sent.body": "La membreco {plan} por {months, plural, one {# monato} other {# monatoj}} komenciĝos, kiam {name} akceptos la donacon.",

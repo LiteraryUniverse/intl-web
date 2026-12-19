@@ -705,7 +705,7 @@
   "plans.gift.review.message": "Jūsų žinutė",
   "plans.gift.review.pay": "Mokėti per „Stripe“",
   "plans.gift.review.returns": "Jei dovanos atsisakoma arba ji laiku nepriimama, ji grįžta pas jus. Tada galite ją nusiųsti kam nors kitam arba panaudoti sau.",
-  "plans.gift.review.tax": "Mokesčiai, jei jie taikomi, pridedami apmokant.",
+  "plans.gift.review.tax": "Priklausomai nuo valiutos, mokesčiai yra įskaičiuoti į kainą arba pridedami apmokant.",
   "plans.gift.review.terms": "Suprantu, kad tai vienkartinis mokėjimas už kito žmogaus narystę, ir sutinku su <tos>Paslaugų teikimo sąlygomis</tos>.",
   "plans.gift.review.title": "Peržiūra ir mokėjimas",
   "plans.gift.sent.body": "{months, plural, one {# mėnesio} few {# mėnesių} many {# mėnesio} other {# mėnesių}} „{plan}“ narystė prasidės, kai {name} priims dovaną.",

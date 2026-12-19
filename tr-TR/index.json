@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "Mesajınız",
   "plans.gift.review.pay": "Stripe ile öde",
   "plans.gift.review.returns": "Hediye reddedilirse veya zamanında kabul edilmezse size geri döner. Ardından başka birine gönderebilir ya da kendiniz kullanabilirsiniz.",
-  "plans.gift.review.tax": "Geçerli olduğu durumlarda vergi, ödeme adımında eklenir.",
+  "plans.gift.review.tax": "Para birimine göre vergi fiyata dahildir veya ödeme adımında eklenir.",
   "plans.gift.review.terms": "Bunun, başka birinin üyeliği için tek seferlik bir ödeme olduğunu anlıyorum ve <tos>Hizmet Şartlarını</tos> kabul ediyorum.",
   "plans.gift.review.title": "İncele ve öde",
   "plans.gift.sent.body": "{months, plural, one {# aylık} other {# aylık}} {plan} üyeliği, {name} hediyeyi kabul ettiğinde başlar.",
