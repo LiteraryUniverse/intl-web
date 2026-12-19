@@ -104,7 +104,7 @@
     "title": "le do sevzi Ckursro",
     "continueReading": {
       "title": "ranji lo nu tcidu",
-      "content": ".i fi'i do bu'u le do sevzi Ckursro .i ti do viska lo lisri .e lo kensa poi do jmina lo nu jundi le do nu tcidu .i le pagbu be lo nu ranji lo nu tcidu cu jarco lo se tcidu poi do puzi pilno .i do sampu ranji ti'u le se tcidu"
+      "content": ".i ko xruti do lo tcidu sinxa be lo cfika ja pixra cfika poi do pu zi tcidu"
     },
     "all": {
       "title": "le mulno be le do Ckursro",
@@ -197,8 +197,8 @@
       "content": ".i ti le jatna kumfa be le do lisri noi do jitro ro le pagbu be le do skicu bu'u ke'a .i ti do ciska lo ckupau .e ganzu le stura be le do lisri .e kansa gunka lo drata .e jundi le do nu farvi .i mi'o ca facki le vajni se pilno"
     },
     "addChapter": {
-      "title": "jmina lo cnino ckupau",
-      "content": ".i ti do jmina lo cnino ckupau le do lisri .i ko catke le batke po'u \"lo cnino ckupau\" lo nu zbasu pa cnino ckupau .i le do lisri cu zmiku porgau lo ckupau .i do ji'a ka'e jmina lo ckupau ti'a le liste be lo ckupau"
+      "title": "lo cnino ckupau",
+      "content": ".i ko jmina lo spisa be lo cfika gi'e kargau ri tezu'e lo nu cfari lo nu ciska"
     },
     "statistics": {
       "title": "jundi le do nu farvi",
@@ -288,12 +288,12 @@
       "content": ".i ko pilno lo mulno vidni tarmi lo nu zmadu le do kumfa be lo nu ciska gi'e vimcu lo nu cinri drata .i ri mapti lo jundi nu ciska"
     },
     "saveButton": {
-      "title": "rejgau le do gunka",
-      "content": ".i le do cfari ciska cu zmiku se rejgau .i le do gunka cu se rejgau ca lo nu do ciska .i ku'i do ka'e rejgau ri ca ro lo temci"
+      "title": "Rejgau",
+      "content": ".i lo nu rejgau lo cipra se ciska na nu gubgau ri"
     },
     "publishMenu": {
-      "title": "te cuxna be lo nu gubni",
-      "content": ".i ca lo nu do mulno le do cfari ciska kei do zbasu pa basti .i do ka'e zbasu pa basti lo pamoi tcidu .a lo gubni .i ca lo nu do cuxna lo nu gubni kei do jitro lo du'u le ckupau cu gubni ca ma kau"
+      "title": "lo zmadu te cuxna be lo nu rejgau",
+      "content": ".i ko cuxna lu lo cfari tcidu li'u tezu'e lo nu jarco le se ciska le cipra tcidu .ija ko cuxna lu ko gubni li'u tezu'e lo nu gubgau ri"
     },
     "chapterTitle": {
       "title": "cmene be le ckupau",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "ralju lisri se ciska",
-      "content": ".i ti le do ralju kumfa be lo nu ciska noi le do lisri cu jmive bu'u ke'a .i ko ciska le se vasru be le do ckupau ti sepi'o lo mulno tutci be lo nu stika lo lerpoi"
+      "content": ".i ko cfari fi lo jufra be lo nu casnu .i le do crida cu djica ma"
     },
     "asidePanel": {
       "title": "tutci tanxe be le stuzi pagbu",
@@ -347,12 +347,12 @@
       "content": ".i mi'o sutra catlu .i ko pilno le ti kumfa lo nu fanva le krasi se ciska ca lo nu lo se sitna cu jibni do"
     },
     "originalColumn": {
-      "title": "krasi se ciska zunle",
-      "content": ".i le zunle cu jarco le krasi ckupau .e lo notci be le finti .i ko kalri ri ca lo nu do gunka"
+      "title": "lo krasi",
+      "content": ".i ko karbi lo lerfu be lo cmene lo krasi"
     },
     "translationColumn": {
-      "title": "fanva pritu",
-      "content": ".i ko ciska le do se fanva pritu .i ro lo se rejgau be do ti cu binxo le ve lisri poi lo tcidu be le ti bangu cu viska"
+      "title": "fanva",
+      "content": ".i lo nu rejgau lo cipra se ciska na nu gubgau ri"
     },
     "encyclopedia": {
       "title": "pilno le ciksi vreji be le kensa",
@@ -378,8 +378,8 @@
       "content": ".i ko pilno le sisku tutci lo nu sutra facki ro lo se ciska ne'i le do ciksi vreji .i ko sisku fi lo cmene .a lo se vasru .a lo tcita lo nu zi facki lo datni"
     },
     "add": {
-      "title": "zbasu lo cnino se ciska",
-      "content": ".i ko jmina lo cnino se ciska le do ciksi vreji .i ro lo klesi cu ponse lo sevzi morna be lo nu cfari .i ku'i do ka'e galfi ri ca lo nu do djica"
+      "title": "Ku'i lo nu tadni fi la'o zoi encyclopedia.add zoi",
+      "content": ".i le do crida cu penmi simxu ma pa re'u .i ko finti lo vreji be le stuzi"
     },
     "settings": {
       "title": "galfi le do ciksi vreji",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "gidva be lo pamoi tcidu",
     "welcome": {
-      "title": "fi'i do bu'u lo nu pamoi tcidu",
-      "content": ".i do pamoi tcidu .i do vajni sidju lo finti lo nu xagmygau le ri lisri .i le do se jinvi cu sidju lo nu facki lo nabmi .e xagmygau lo ka klina .e gasnu lo nu le lisri cu zmadu lo ka se gleki .i le ti gidva cu jarco lo du'u do pilno le kumfa be lo nu pamoi tcidu gi'e dunda lo xamgu se jinvi kei ma kau"
+      "title": "gidva be lo pamoi tcidu",
+      "content": ".i ko sitna lo jufra gi'e jungau le finti le se cinmo be do"
     },
     "comments": {
       "title": "le do ralju tutci be lo nu tavla",

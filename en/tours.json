@@ -104,7 +104,7 @@
     "title": "Your Personal Library",
     "continueReading": {
       "title": "Continue Reading",
-      "content": "Welcome to your personal library! Here you can see the stories and universes you've added to track your reading progress. The Continue Reading section shows your most recently accessed content so you can easily pick up where you left off."
+      "content": "Return to your bookmark in a recent story or comic."
     },
     "all": {
       "title": "Your Complete Library",
@@ -197,8 +197,8 @@
       "content": "This is your story's command center where you manage all aspects of your narrative. Here you can write chapters, organize your story structure, collaborate with others, and track your progress. Let's explore the key features."
     },
     "addChapter": {
-      "title": "Adding New Chapters",
-      "content": "This is where you add new chapters to your story. Click the \"New chapter\" button to create a new chapter. Your story will automatically organize chapters in the correct order. You can also add chapters from the bottom of the chapter list."
+      "title": "New chapter",
+      "content": "Add a chapter, then open it to start writing."
     },
     "statistics": {
       "title": "Track Your Progress",
@@ -288,12 +288,12 @@
       "content": "Enter fullscreen mode to maximize your writing space and eliminate distractions. Perfect for focused writing sessions."
     },
     "saveButton": {
-      "title": "Save Your Work",
-      "content": "Save your draft automatically. Your work is saved as you type, but you can also manually save at any time."
+      "title": "Save",
+      "content": "Saving a draft doesn’t publish it."
     },
     "publishMenu": {
-      "title": "Publishing Options",
-      "content": "Once you are done with your draft it is time to create a revision. You can create a revision for beta readers or for the public. Once you decide to publish you get control of when the chapter goes live."
+      "title": "More save options",
+      "content": "Choose Beta to share a revision with beta readers or Publish to release it to readers."
     },
     "chapterTitle": {
       "title": "Chapter Title",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Main Story Text",
-      "content": "This is your main writing area where your story comes to life. Write your chapter content here with full rich text editing capabilities."
+      "content": "Start with a line of dialogue. What does your character want?"
     },
     "asidePanel": {
       "title": "Sidebar Toolbox",
@@ -347,12 +347,12 @@
       "content": "Let’s take a quick look around. Use this workspace to translate the original text while keeping reference material at your fingertips."
     },
     "originalColumn": {
-      "title": "Original Text on the Left",
-      "content": "The left side shows the original chapter and author notes. Keep it open as your reference while you work."
+      "title": "Original",
+      "content": "Check the spelling of names against the original."
     },
     "translationColumn": {
-      "title": "Translate on the Right",
-      "content": "Write your translation on the right. Everything you save here becomes the version that readers of this language will see."
+      "title": "Translation",
+      "content": "Saving a draft doesn’t publish it."
     },
     "encyclopedia": {
       "title": "Universe Encyclopedia Access",
@@ -378,8 +378,8 @@
       "content": "Use the search to quickly find any entry in your encyclopedia. Search by name, content, or tags to locate information instantly."
     },
     "add": {
-      "title": "Create New Entries",
-      "content": "Add new entries to your encyclopedia. Each category has its own form template to get you started, but you can adjust them as you wish."
+      "title": "Add a new entry",
+      "content": "Where did your characters first meet? Create an entry for that place."
     },
     "settings": {
       "title": "Customize Your Encyclopedia",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Beta Reader Guide",
     "welcome": {
-      "title": "Welcome to Beta Reading!",
-      "content": "As a beta reader, you play a crucial role in helping authors improve their stories. Your feedback helps catch issues, improve clarity, and make stories more enjoyable for readers. This guide will show you how to navigate the beta reading interface and provide effective feedback."
+      "title": "Beta Reader Guide",
+      "content": "Quote a line and tell the author how it made you feel."
     },
     "comments": {
       "title": "Your Primary Communication Tool",

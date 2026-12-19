@@ -104,7 +104,7 @@
     "title": "Biblioteca ta personală",
     "continueReading": {
       "title": "Continuă lectura",
-      "content": "Bun venit în biblioteca ta personală! Aici vezi poveștile și universurile pe care le-ai adăugat ca să-ți urmărești progresul la lectură. Secțiunea Continuă lectura îți arată conținutul accesat cel mai recent, ca să poți relua ușor de unde ai rămas."
+      "content": "Revino la semnul de carte dintr-o poveste sau o bandă desenată citită recent."
     },
     "all": {
       "title": "Biblioteca ta completă",
@@ -197,8 +197,8 @@
       "content": "Acesta este centrul de comandă al poveștii tale, de unde gestionezi toate aspectele narațiunii. Aici poți scrie capitole, organiza structura poveștii, colabora cu alții și urmări progresul. Hai să vedem funcțiile principale."
     },
     "addChapter": {
-      "title": "Adăugarea de capitole noi",
-      "content": "De aici adaugi capitole noi în poveste. Dă clic pe butonul „Capitol nou” pentru a crea un capitol. Povestea își va așeza automat capitolele în ordinea corectă. Poți adăuga capitole și din partea de jos a listei de capitole."
+      "title": "Capitol nou",
+      "content": "Adaugă un capitol și deschide-l pentru a începe să scrii."
     },
     "statistics": {
       "title": "Urmărește-ți progresul",
@@ -288,12 +288,12 @@
       "content": "Intră în modul ecran complet ca să-ți mărești spațiul de scris și să elimini distragerile. Ideal pentru sesiuni de scris concentrate."
     },
     "saveButton": {
-      "title": "Salvează-ți munca",
-      "content": "Ciorna se salvează automat. Munca ta este salvată pe măsură ce scrii, dar poți salva și manual oricând."
+      "title": "Salvare",
+      "content": "Salvarea unei ciorne nu o publică."
     },
     "publishMenu": {
-      "title": "Opțiuni de publicare",
-      "content": "Când ai terminat ciorna, e momentul să creezi o revizie. Poți crea o revizie pentru cititorii beta sau pentru public. Odată ce te hotărăști să publici, tu decizi când devine capitolul vizibil."
+      "title": "Mai multe opțiuni de salvare",
+      "content": "Alege „Beta” pentru a trimite o versiune cititorilor beta sau „Publică” pentru a o publica pentru cititori."
     },
     "chapterTitle": {
       "title": "Titlul capitolului",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Textul principal al poveștii",
-      "content": "Aceasta este zona principală de scris, unde povestea ta prinde viață. Scrie aici conținutul capitolului, cu toate opțiunile de formatare a textului."
+      "content": "Începe cu o replică. Ce își dorește personajul tău?"
     },
     "asidePanel": {
       "title": "Trusa de instrumente din bara laterală",
@@ -347,12 +347,12 @@
       "content": "Hai să aruncăm o privire rapidă. Folosește acest spațiu de lucru pentru a traduce textul original, cu materialele de referință mereu la îndemână."
     },
     "originalColumn": {
-      "title": "Textul original, în stânga",
-      "content": "În partea stângă apar capitolul original și notele autorului. Ține-le deschise ca reper în timp ce lucrezi."
+      "title": "Original",
+      "content": "Verifică în original cum se scriu numele."
     },
     "translationColumn": {
-      "title": "Traducerea, în dreapta",
-      "content": "Scrie-ți traducerea în dreapta. Tot ce salvezi aici devine versiunea pe care o vor vedea cititorii în această limbă."
+      "title": "Traducere",
+      "content": "Salvarea unei ciorne nu o publică."
     },
     "encyclopedia": {
       "title": "Acces la enciclopedia universului",
@@ -378,8 +378,8 @@
       "content": "Folosește căutarea pentru a găsi rapid orice articol din enciclopedie. Caută după nume, conținut sau etichete și ajungi imediat la informație."
     },
     "add": {
-      "title": "Creează articole noi",
-      "content": "Adaugă articole noi în enciclopedie. Fiecare categorie are propriul șablon de formular cu care poți porni, dar îl poți ajusta după cum dorești."
+      "title": "Adăugați o nouă intrare",
+      "content": "Unde s-au întâlnit prima oară personajele tale? Creează o intrare pentru acel loc."
     },
     "settings": {
       "title": "Personalizează-ți enciclopedia",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Ghidul cititorului beta",
     "welcome": {
-      "title": "Bun venit la lectura beta!",
-      "content": "Ca cititor beta, ai un rol esențial în a-i ajuta pe autori să-și îmbunătățească poveștile. Feedbackul tău ajută la depistarea problemelor, la un text mai limpede și la povești mai plăcute pentru cititori. Acest ghid îți arată cum să te descurci în interfața de lectură beta și cum să oferi feedback util."
+      "title": "Ghidul cititorului beta",
+      "content": "Citează un rând și spune-i autorului ce ai simțit citindu-l."
     },
     "comments": {
       "title": "Principalul tău instrument de comunicare",

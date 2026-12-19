@@ -104,7 +104,7 @@
     "title": "Kişisel kütüphaneniz",
     "continueReading": {
       "title": "Okumaya devam et",
-      "content": "Kişisel kütüphanenize hoş geldiniz! Okuma ilerlemenizi takip etmek için eklediğiniz hikayeleri ve evrenleri burada görürsünüz. Okumaya devam et bölümü en son açtığınız içerikleri gösterir; böylece kaldığınız yerden kolayca devam edebilirsiniz."
+      "content": "Yakın zamanda okuduğunuz bir öykü veya çizgi romandaki yer iminize dönün."
     },
     "all": {
       "title": "Kütüphanenizin tamamı",
@@ -197,8 +197,8 @@
       "content": "Burası, anlatınızın her yönünü yönettiğiniz hikaye komuta merkeziniz. Burada bölümler yazabilir, hikayenizin yapısını düzenleyebilir, başkalarıyla iş birliği yapabilir ve ilerlemenizi takip edebilirsiniz. Temel özelliklere birlikte bakalım."
     },
     "addChapter": {
-      "title": "Yeni bölüm ekleme",
-      "content": "Hikayenize yeni bölümleri buradan eklersiniz. Yeni bir bölüm oluşturmak için “Yeni bölüm” düğmesine tıklayın. Hikayeniz bölümleri otomatik olarak doğru sıraya dizer. Bölüm listesinin altından da bölüm ekleyebilirsiniz."
+      "title": "Yeni bölüm",
+      "content": "Bir bölüm ekleyin ve yazmaya başlamak için açın."
     },
     "statistics": {
       "title": "İlerlemenizi takip edin",
@@ -288,12 +288,12 @@
       "content": "Yazma alanınızı büyütmek ve dikkat dağıtan unsurları ortadan kaldırmak için tam ekran moduna geçin. Odaklanmış yazma seansları için idealdir."
     },
     "saveButton": {
-      "title": "Çalışmanızı kaydedin",
-      "content": "Taslağınız otomatik olarak kaydedilir. Çalışmanız siz yazdıkça kaydedilir, ancak dilediğiniz zaman elle de kaydedebilirsiniz."
+      "title": "Kaydet",
+      "content": "Taslağı kaydetmek onu yayımlamaz."
     },
     "publishMenu": {
-      "title": "Yayınlama seçenekleri",
-      "content": "Taslağınızı bitirdiğinizde bir düzeltme oluşturma zamanı gelmiştir. Beta okuyucular için veya herkese açık bir düzeltme oluşturabilirsiniz. Yayınlamaya karar verdiğinizde bölümün ne zaman yayına gireceğini siz belirlersiniz."
+      "title": "Diğer kaydetme seçenekleri",
+      "content": "Bir sürümü beta okurlarla paylaşmak için “Beta”, okurlara yayımlamak için “Yayımla” seçeneğini seçin."
     },
     "chapterTitle": {
       "title": "Bölüm başlığı",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Ana hikaye metni",
-      "content": "Burası, hikayenizin hayat bulduğu ana yazma alanınız. Bölümünüzün içeriğini zengin metin düzenleme olanaklarının tümüyle buraya yazın."
+      "content": "Bir replikle başlayın. Karakteriniz ne istiyor?"
     },
     "asidePanel": {
       "title": "Kenar çubuğu araç kutusu",
@@ -347,12 +347,12 @@
       "content": "Etrafa kısaca bir göz atalım. Bu çalışma alanını, başvuru kaynakları elinizin altındayken özgün metni çevirmek için kullanın."
     },
     "originalColumn": {
-      "title": "Özgün metin solda",
-      "content": "Sol tarafta özgün bölüm ve yazarın notları görünür. Çalışırken başvurmak için açık tutun."
+      "title": "Orijinal",
+      "content": "Adların yazımını özgün metinle karşılaştırın."
     },
     "translationColumn": {
-      "title": "Çeviri sağda",
-      "content": "Çevirinizi sağ tarafa yazın. Buraya kaydettiğiniz her şey, bu dilin okuyucularının göreceği sürüm olur."
+      "title": "Çeviri",
+      "content": "Taslağı kaydetmek onu yayımlamaz."
     },
     "encyclopedia": {
       "title": "Evren ansiklopedisine erişim",
@@ -378,8 +378,8 @@
       "content": "Ansiklopedinizdeki herhangi bir maddeyi hızla bulmak için aramayı kullanın. Bilgiye anında ulaşmak için ada, içeriğe veya etiketlere göre arayın."
     },
     "add": {
-      "title": "Yeni maddeler oluşturun",
-      "content": "Ansiklopedinize yeni maddeler ekleyin. Her kategorinin başlamanızı kolaylaştıran kendi form şablonu vardır, ancak bunları dilediğiniz gibi değiştirebilirsiniz."
+      "title": "Yeni bir giriş ekle",
+      "content": "Karakterleriniz ilk kez nerede tanıştı? O yer için bir madde oluşturun."
     },
     "settings": {
       "title": "Ansiklopedinizi özelleştirin",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Beta okuyucu rehberi",
     "welcome": {
-      "title": "Beta okumaya hoş geldiniz!",
-      "content": "Bir beta okuyucu olarak, yazarların hikayelerini geliştirmesine yardımcı olmakta çok önemli bir rol oynarsınız. Geri bildiriminiz sorunların yakalanmasına, anlatımın netleşmesine ve hikayelerin okuyucular için daha keyifli olmasına yardımcı olur. Bu rehber, beta okuma arayüzünde nasıl gezineceğinizi ve nasıl etkili geri bildirim vereceğinizi gösterir."
+      "title": "Beta okuyucu rehberi",
+      "content": "Bir satırı alıntılayıp yazara neler hissettiğinizi anlatın."
     },
     "comments": {
       "title": "Başlıca iletişim aracınız",

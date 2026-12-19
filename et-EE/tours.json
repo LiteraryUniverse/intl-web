@@ -104,7 +104,7 @@
     "title": "Sinu isiklik raamatukogu",
     "continueReading": {
       "title": "Jätka lugemist",
-      "content": "Tere tulemast oma isiklikku raamatukokku! Siin näed lugusid ja universumeid, mille oled lisanud, et oma lugemisjärge jälgida. Jaotis „Jätka lugemist“ näitab viimati avatud sisu, nii et saad hõlpsasti jätkata sealt, kus pooleli jäid."
+      "content": "Naase hiljuti loetud loo või koomiksi järjehoidja juurde."
     },
     "all": {
       "title": "Kogu sinu raamatukogu",
@@ -197,8 +197,8 @@
       "content": "See on sinu loo juhtimiskeskus, kus haldad oma jutustuse kõiki külgi. Siin saad kirjutada peatükke, korrastada loo ülesehitust, teha teistega koostööd ja jälgida oma edenemist. Vaatame üle peamised võimalused."
     },
     "addChapter": {
-      "title": "Uute peatükkide lisamine",
-      "content": "Siin lisad oma loole uusi peatükke. Uue peatüki loomiseks klõpsa nuppu „Uus peatükk“. Lugu paneb peatükid automaatselt õigesse järjekorda. Peatükke saad lisada ka peatükkide nimekirja lõpust."
+      "title": "Uus peatükk",
+      "content": "Lisa peatükk ja ava see kirjutamiseks."
     },
     "statistics": {
       "title": "Jälgi oma edenemist",
@@ -288,12 +288,12 @@
       "content": "Lülitu täisekraanirežiimi, et kirjutamisruumi oleks võimalikult palju ja segajad kaoksid. Sobib suurepäraselt keskendunud kirjutamiseks."
     },
     "saveButton": {
-      "title": "Salvesta oma töö",
-      "content": "Mustand salvestatakse automaatselt. Sinu töö salvestub kirjutamise ajal, kuid võid selle igal ajal ka käsitsi salvestada."
+      "title": "Salvesta",
+      "content": "Mustandi salvestamine ei avalda seda."
     },
     "publishMenu": {
-      "title": "Avaldamisvalikud",
-      "content": "Kui mustand on valmis, on aeg luua redaktsioon. Redaktsiooni saad luua beetalugejatele või avalikkusele. Kui otsustad avaldada, saad ise määrata, millal peatükk nähtavaks muutub."
+      "title": "Rohkem salvestusvalikuid",
+      "content": "Vali „Beeta“, et jagada versiooni beetalugejatega, või „Avalda“, et see lugejatele avaldada."
     },
     "chapterTitle": {
       "title": "Peatüki pealkiri",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Loo põhitekst",
-      "content": "See on sinu peamine kirjutamisala, kus sinu lugu ellu ärkab. Kirjuta peatüki sisu siia – kasutada on kõik vormindatud teksti võimalused."
+      "content": "Alusta ühe repliigiga. Mida su tegelane tahab?"
     },
     "asidePanel": {
       "title": "Külgriba tööriistakast",
@@ -347,12 +347,12 @@
       "content": "Vaatame kiiresti ringi. Selles tööruumis tõlgid algteksti ja hoiad samal ajal viitematerjali käepärast."
     },
     "originalColumn": {
-      "title": "Algtekst vasakul",
-      "content": "Vasakul on algne peatükk ja autori märkused. Hoia need töötamise ajal võrdluseks avatuna."
+      "title": "Originaal",
+      "content": "Kontrolli nimede kirjapilti originaalist."
     },
     "translationColumn": {
-      "title": "Tõlgi paremal",
-      "content": "Kirjuta oma tõlge paremale. Kõik, mille siin salvestad, on versioon, mida selle keele lugejad näevad."
+      "title": "Tõlkimine",
+      "content": "Mustandi salvestamine ei avalda seda."
     },
     "encyclopedia": {
       "title": "Juurdepääs universumi entsüklopeediale",
@@ -378,8 +378,8 @@
       "content": "Otsinguga leiad kiiresti mis tahes kirje oma entsüklopeediast. Otsi nime, sisu või siltide järgi ja teave on kohe käes."
     },
     "add": {
-      "title": "Loo uusi kirjeid",
-      "content": "Lisa oma entsüklopeediasse uusi kirjeid. Igal kategoorial on alustamiseks oma vormimall, kuid võid seda oma äranägemise järgi muuta."
+      "title": "Lisa uus kirje",
+      "content": "Kus su tegelased esimest korda kohtusid? Loo selle koha kohta kirje."
     },
     "settings": {
       "title": "Kohanda oma entsüklopeediat",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Beetalugeja juhend",
     "welcome": {
-      "title": "Tere tulemast beetalugejaks!",
-      "content": "Beetalugejana on sul oluline roll: aitad autoritel nende lugusid paremaks muuta. Sinu tagasiside aitab leida probleeme, muuta teksti selgemaks ja teha lood lugejatele nauditavamaks. See juhend näitab, kuidas beetalugemise liideses liikuda ja tõhusat tagasisidet anda."
+      "title": "Beetalugeja juhend",
+      "content": "Tsiteeri üht lauset ja räägi autorile, mida sa seda lugedes tundsid."
     },
     "comments": {
       "title": "Sinu peamine suhtlusvahend",

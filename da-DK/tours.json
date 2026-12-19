@@ -104,7 +104,7 @@
     "title": "Dit personlige bibliotek",
     "continueReading": {
       "title": "Fortsæt læsning",
-      "content": "Velkommen til dit personlige bibliotek! Her ser du de historier og universer, du har tilføjet for at holde styr på, hvor langt du er nået. Afsnittet Fortsæt læsning viser det, du senest har åbnet, så du nemt kan fortsætte, hvor du slap."
+      "content": "Vend tilbage til dit bogmærke i en historie eller tegneserie, du har læst for nylig."
     },
     "all": {
       "title": "Hele dit bibliotek",
@@ -197,8 +197,8 @@
       "content": "Dette er din histories kommandocentral, hvor du styrer alle dele af din fortælling. Her kan du skrive kapitler, strukturere historien, samarbejde med andre og følge din fremdrift. Lad os se på de vigtigste funktioner."
     },
     "addChapter": {
-      "title": "Tilføj nye kapitler",
-      "content": "Her tilføjer du nye kapitler til din historie. Klik på knappen ”Ny kapitel” for at oprette et nyt kapitel. Historien holder automatisk kapitlerne i den rigtige rækkefølge. Du kan også tilføje kapitler nederst i kapitellisten."
+      "title": "Ny kapitel",
+      "content": "Tilføj et kapitel, og åbn det for at skrive."
     },
     "statistics": {
       "title": "Følg din fremdrift",
@@ -288,12 +288,12 @@
       "content": "Gå i fuldskærm for at få mest mulig skriveplads og fjerne forstyrrelser. Perfekt til koncentrerede skrivesessioner."
     },
     "saveButton": {
-      "title": "Gem dit arbejde",
-      "content": "Din kladde gemmes automatisk. Dit arbejde gemmes, mens du skriver, men du kan også gemme manuelt når som helst."
+      "title": "Gem",
+      "content": "Når du gemmer en kladde, bliver den ikke udgivet."
     },
     "publishMenu": {
-      "title": "Udgivelsesmuligheder",
-      "content": "Når du er færdig med din kladde, er det tid til at oprette en revision. Du kan oprette en revision til betalæsere eller til offentligheden. Når du vælger at udgive, bestemmer du selv, hvornår kapitlet går live."
+      "title": "Flere gemmemuligheder",
+      "content": "Vælg “Beta” for at dele en version med betalæsere eller “Udgiv” for at udgive den til læserne."
     },
     "chapterTitle": {
       "title": "Kapiteltitel",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Historiens hovedtekst",
-      "content": "Dette er dit primære skrivefelt, hvor din historie får liv. Skriv kapitlets indhold her med alle muligheder for formateret tekst."
+      "content": "Begynd med en replik. Hvad vil din karakter?"
     },
     "asidePanel": {
       "title": "Værktøjskassen i sidepanelet",
@@ -347,12 +347,12 @@
       "content": "Lad os se os hurtigt omkring. Brug dette arbejdsrum til at oversætte originalteksten, mens du har referencematerialet lige ved hånden."
     },
     "originalColumn": {
-      "title": "Originalteksten til venstre",
-      "content": "Venstre side viser det originale kapitel og forfatterens noter. Hav den åben som reference, mens du arbejder."
+      "title": "Original",
+      "content": "Tjek stavningen af navne i originalen."
     },
     "translationColumn": {
-      "title": "Oversæt til højre",
-      "content": "Skriv din oversættelse til højre. Alt, hvad du gemmer her, bliver den version, som læsere på dette sprog får at se."
+      "title": "Oversættelse",
+      "content": "Når du gemmer en kladde, bliver den ikke udgivet."
     },
     "encyclopedia": {
       "title": "Adgang til universets encyklopædi",
@@ -378,8 +378,8 @@
       "content": "Brug søgningen til hurtigt at finde en post i din encyklopædi. Søg på navn, indhold eller tags, og find oplysningerne med det samme."
     },
     "add": {
-      "title": "Opret nye poster",
-      "content": "Tilføj nye poster til din encyklopædi. Hver kategori har sin egen formularskabelon, der hjælper dig i gang, men du kan tilpasse dem, som du vil."
+      "title": "Tilføj en ny post",
+      "content": "Hvor mødtes dine personer første gang? Opret et opslag om stedet."
     },
     "settings": {
       "title": "Tilpas din encyklopædi",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Guide til betalæsere",
     "welcome": {
-      "title": "Velkommen til betalæsning!",
-      "content": "Som betalæser spiller du en afgørende rolle i at hjælpe forfattere med at gøre deres historier bedre. Din feedback fanger fejl, gør teksten klarere og gør historierne sjovere at læse. Denne guide viser dig, hvordan du finder rundt i betalæsningen og giver god feedback."
+      "title": "Guide til betalæsere",
+      "content": "Citér en linje, og fortæl forfatteren, hvad den fik dig til at føle."
     },
     "comments": {
       "title": "Dit vigtigste kommunikationsværktøj",

@@ -104,7 +104,7 @@
     "title": "Thư viện cá nhân của bạn",
     "continueReading": {
       "title": "Tiếp tục Đọc",
-      "content": "Chào mừng đến với thư viện cá nhân của bạn! Tại đây bạn có thể xem những câu chuyện và vũ trụ đã thêm để theo dõi tiến độ đọc. Mục Tiếp tục Đọc hiển thị nội dung bạn mở gần đây nhất để bạn dễ dàng đọc tiếp từ chỗ đã dừng."
+      "content": "Quay lại dấu trang trong truyện hoặc truyện tranh bạn vừa đọc."
     },
     "all": {
       "title": "Toàn bộ thư viện của bạn",
@@ -197,8 +197,8 @@
       "content": "Đây là trung tâm điều khiển của câu chuyện, nơi bạn quản lý mọi khía cạnh của tác phẩm. Tại đây bạn có thể viết chương, sắp xếp cấu trúc truyện, cộng tác với người khác và theo dõi tiến độ. Hãy cùng khám phá các tính năng chính."
     },
     "addChapter": {
-      "title": "Thêm chương mới",
-      "content": "Đây là nơi bạn thêm chương mới vào câu chuyện. Nhấp vào nút \"Chương mới\" để tạo một chương mới. Câu chuyện sẽ tự động sắp xếp các chương theo đúng thứ tự. Bạn cũng có thể thêm chương từ cuối danh sách chương."
+      "title": "Chương mới",
+      "content": "Thêm một chương rồi mở chương đó để bắt đầu viết."
     },
     "statistics": {
       "title": "Theo dõi tiến độ của bạn",
@@ -288,12 +288,12 @@
       "content": "Vào chế độ toàn màn hình để mở rộng tối đa không gian viết và loại bỏ xao nhãng. Rất phù hợp cho những buổi viết tập trung."
     },
     "saveButton": {
-      "title": "Lưu tác phẩm của bạn",
-      "content": "Bản nháp của bạn được lưu tự động. Tác phẩm được lưu trong lúc bạn gõ, nhưng bạn cũng có thể lưu thủ công bất cứ lúc nào."
+      "title": "Lưu",
+      "content": "Lưu bản nháp sẽ không xuất bản nội dung."
     },
     "publishMenu": {
-      "title": "Tùy chọn xuất bản",
-      "content": "Khi đã xong bản nháp, đã đến lúc tạo một phiên bản. Bạn có thể tạo phiên bản cho độc giả beta hoặc cho công chúng. Khi quyết định xuất bản, bạn là người quyết định thời điểm chương được đăng."
+      "title": "Thêm tùy chọn lưu",
+      "content": "Chọn “Beta” để chia sẻ một phiên bản với độc giả đọc thử hoặc “Xuất bản” để xuất bản cho độc giả."
     },
     "chapterTitle": {
       "title": "Tiêu đề chương",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Nội dung chính của truyện",
-      "content": "Đây là khu vực viết chính, nơi câu chuyện của bạn thành hình. Hãy viết nội dung chương tại đây với đầy đủ khả năng định dạng văn bản."
+      "content": "Bắt đầu bằng một câu thoại. Nhân vật của bạn muốn gì?"
     },
     "asidePanel": {
       "title": "Hộp công cụ ở thanh bên",
@@ -347,12 +347,12 @@
       "content": "Hãy cùng xem qua một vòng. Dùng không gian làm việc này để dịch văn bản gốc trong khi tài liệu tham khảo luôn ở ngay trong tầm tay."
     },
     "originalColumn": {
-      "title": "Văn bản gốc ở bên trái",
-      "content": "Bên trái hiển thị chương gốc và ghi chú của tác giả. Hãy để mở phần này làm tài liệu đối chiếu trong lúc bạn làm việc."
+      "title": "Bản gốc",
+      "content": "Đối chiếu cách viết tên với bản gốc."
     },
     "translationColumn": {
-      "title": "Dịch ở bên phải",
-      "content": "Viết bản dịch của bạn ở bên phải. Mọi thứ bạn lưu ở đây sẽ trở thành phiên bản mà độc giả của ngôn ngữ này nhìn thấy."
+      "title": "Dịch thuật",
+      "content": "Lưu bản nháp sẽ không xuất bản nội dung."
     },
     "encyclopedia": {
       "title": "Truy cập bách khoa toàn thư của vũ trụ",
@@ -378,8 +378,8 @@
       "content": "Dùng ô tìm kiếm để nhanh chóng tìm bất kỳ mục nào trong bách khoa toàn thư. Tìm theo tên, nội dung hoặc thẻ để thấy thông tin ngay lập tức."
     },
     "add": {
-      "title": "Tạo mục mới",
-      "content": "Thêm mục mới vào bách khoa toàn thư của bạn. Mỗi danh mục có mẫu biểu riêng để bạn bắt đầu, nhưng bạn có thể điều chỉnh tùy ý."
+      "title": "Thêm một mục mới",
+      "content": "Các nhân vật của bạn gặp nhau lần đầu ở đâu? Hãy tạo một mục cho địa điểm đó."
     },
     "settings": {
       "title": "Tùy chỉnh bách khoa toàn thư",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Hướng dẫn cho độc giả beta",
     "welcome": {
-      "title": "Chào mừng đến với việc đọc beta!",
-      "content": "Là độc giả beta, bạn giữ vai trò quan trọng trong việc giúp tác giả hoàn thiện câu chuyện. Phản hồi của bạn giúp phát hiện vấn đề, làm rõ ý và khiến câu chuyện hấp dẫn hơn với người đọc. Hướng dẫn này chỉ cho bạn cách dùng giao diện đọc beta và đưa ra phản hồi hiệu quả."
+      "title": "Hướng dẫn cho độc giả beta",
+      "content": "Trích một câu và cho tác giả biết cảm xúc của bạn khi đọc câu đó."
     },
     "comments": {
       "title": "Công cụ giao tiếp chính của bạn",
