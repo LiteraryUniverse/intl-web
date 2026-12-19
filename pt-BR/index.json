@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "Sua mensagem",
   "plans.gift.review.pay": "Pagar com Stripe",
   "plans.gift.review.returns": "Se o presente for recusado ou não for resgatado a tempo, ele volta para você. Aí você pode enviá-lo para outra pessoa ou usá-lo na sua conta.",
-  "plans.gift.review.tax": "Os impostos, quando aplicáveis, são adicionados na finalização da compra.",
+  "plans.gift.review.tax": "Dependendo da moeda, os impostos estão incluídos no preço ou são adicionados na finalização da compra.",
   "plans.gift.review.terms": "Entendo que este é um pagamento único pela associação de outra pessoa e aceito os <tos>Termos de Serviço</tos>.",
   "plans.gift.review.title": "Revisar e pagar",
   "plans.gift.sent.body": "A associação {plan} de {months, plural, one {# mês} other {# meses}} começa quando {name} resgatar o presente.",

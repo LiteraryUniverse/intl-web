@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "Az üzeneted",
   "plans.gift.review.pay": "Fizetés Stripe-pal",
   "plans.gift.review.returns": "Ha az ajándékot elutasítják vagy nem veszik át időben, visszakerül hozzád. Ekkor elküldheted valaki másnak, vagy felhasználhatod te magad.",
-  "plans.gift.review.tax": "Az esetleges adót fizetéskor adjuk hozzá.",
+  "plans.gift.review.tax": "A pénznemtől függően az adó benne van az árban, vagy fizetéskor adjuk hozzá.",
   "plans.gift.review.terms": "Tudomásul veszem, hogy ez egyszeri fizetés valaki más tagságáért, és elfogadom a <tos>Felhasználási feltételeket</tos>.",
   "plans.gift.review.title": "Áttekintés és fizetés",
   "plans.gift.sent.body": "{months, plural, one {# hónapnyi} other {# hónapnyi}} {plan} tagság indul, amikor {name} átveszi az ajándékot.",

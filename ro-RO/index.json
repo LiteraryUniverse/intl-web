@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "Mesajul tău",
   "plans.gift.review.pay": "Plătește cu Stripe",
   "plans.gift.review.returns": "În cazul în care cadoul este refuzat sau nu este acceptat la timp, se întoarce la tine. Atunci îl poți trimite altcuiva sau îl poți folosi chiar tu.",
-  "plans.gift.review.tax": "Taxele, acolo unde se aplică, se adaugă la finalizarea plății.",
+  "plans.gift.review.tax": "În funcție de monedă, taxele sunt incluse în preț sau se adaugă la finalizarea plății.",
   "plans.gift.review.terms": "Înțeleg că aceasta este o plată unică pentru abonamentul altei persoane și accept <tos>Termenii și condițiile</tos>.",
   "plans.gift.review.title": "Verifică și plătește",
   "plans.gift.sent.body": "Abonamentul {plan} ({months, plural, one {# lună} few {# luni} other {# de luni}}) începe când {name} acceptă cadoul.",

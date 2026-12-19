@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "Ang mensahe mo",
   "plans.gift.review.pay": "Magbayad gamit ang Stripe",
   "plans.gift.review.returns": "Kung tanggihan ang regalo o hindi ma-claim sa takdang oras, babalik ito sa iyo. Puwede mo na itong ipadala sa iba o gamitin mo mismo.",
-  "plans.gift.review.tax": "Idinaragdag ang buwis sa checkout, kung naaangkop.",
+  "plans.gift.review.tax": "Depende sa currency, kasama na ang buwis sa presyo o idinaragdag ito sa checkout.",
   "plans.gift.review.terms": "Nauunawaan kong isang beses na bayad ito para sa membership ng ibang tao, at tinatanggap ko ang <tos>Mga Tuntunin ng Serbisyo</tos>.",
   "plans.gift.review.title": "Suriin at magbayad",
   "plans.gift.sent.body": "Magsisimula ang {months, plural, one {# buwan} other {# buwan}} ng {plan} kapag na-claim ni {name} ang regalo.",

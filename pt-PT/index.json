@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "A sua mensagem",
   "plans.gift.review.pay": "Pagar com Stripe",
   "plans.gift.review.returns": "Se a prenda for recusada ou não for aceite a tempo, volta para si. Pode então enviá-la a outra pessoa ou usá-la para si.",
-  "plans.gift.review.tax": "Os impostos, quando aplicáveis, são adicionados no momento do pagamento.",
+  "plans.gift.review.tax": "Consoante a moeda, os impostos estão incluídos no preço ou são adicionados no momento do pagamento.",
   "plans.gift.review.terms": "Compreendo que se trata de um pagamento único pela adesão de outra pessoa e aceito os <tos>Termos de Utilização</tos>.",
   "plans.gift.review.title": "Rever e pagar",
   "plans.gift.sent.body": "A adesão {plan} de {months, plural, one {# mês} other {# meses}} começa quando {name} aceitar a prenda.",

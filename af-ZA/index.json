@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "Jou boodskap",
   "plans.gift.review.pay": "Betaal met Stripe",
   "plans.gift.review.returns": "As die geskenk afgewys word of nie betyds aanvaar word nie, kom dit na jou toe terug. Jy kan dit dan vir iemand anders stuur of dit self gebruik.",
-  "plans.gift.review.tax": "Belasting, waar van toepassing, word by betaling bygevoeg.",
+  "plans.gift.review.tax": "Afhangend van die geldeenheid is belasting by die prys ingesluit of word dit by betaling bygevoeg.",
   "plans.gift.review.terms": "Ek verstaan dat dit 'n eenmalige betaling vir iemand anders se lidmaatskap is, en ek aanvaar die <tos>Diensbepalings</tos>.",
   "plans.gift.review.title": "Hersien en betaal",
   "plans.gift.sent.body": "{months, plural, one {# maand} other {# maande}} van {plan} begin wanneer {name} die geskenk aanvaar.",

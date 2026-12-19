@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "Vaša správa",
   "plans.gift.review.pay": "Zaplatiť cez Stripe",
   "plans.gift.review.returns": "Ak bude darček odmietnutý alebo nebude včas prijatý, vráti sa k vám. Potom ho môžete poslať niekomu inému alebo ho využiť pre seba.",
-  "plans.gift.review.tax": "Prípadná daň sa pripočíta pri platbe.",
+  "plans.gift.review.tax": "Podľa meny je daň zahrnutá v cene, alebo sa pripočíta pri platbe.",
   "plans.gift.review.terms": "Rozumiem, že ide o jednorazovú platbu za členstvo niekoho iného, a prijímam <tos>Podmienky služby</tos>.",
   "plans.gift.review.title": "Kontrola a platba",
   "plans.gift.sent.body": "Členstvo {plan} na {months, plural, one {# mesiac} few {# mesiace} many {# mesiaca} other {# mesiacov}} sa začne, keď {name} darček prijme.",

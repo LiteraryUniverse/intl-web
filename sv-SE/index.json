@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "Ditt meddelande",
   "plans.gift.review.pay": "Betala med Stripe",
   "plans.gift.review.returns": "Om gåvan avböjs eller inte löses in i tid kommer den tillbaka till dig. Då kan du skicka den till någon annan eller använda den själv.",
-  "plans.gift.review.tax": "Eventuell skatt läggs till i kassan.",
+  "plans.gift.review.tax": "Beroende på valuta ingår skatten i priset eller läggs till i kassan.",
   "plans.gift.review.terms": "Jag förstår att detta är en engångsbetalning för någon annans medlemskap, och jag godkänner <tos>användarvillkoren</tos>.",
   "plans.gift.review.title": "Granska och betala",
   "plans.gift.sent.body": "{months, plural, one {# månad} other {# månader}} med {plan} börjar när {name} löser in gåvan.",

@@ -705,7 +705,7 @@
   "plans.gift.review.message": "내 메시지",
   "plans.gift.review.pay": "Stripe로 결제",
   "plans.gift.review.returns": "선물이 거절되거나 기한 내에 수령되지 않으면 회원님에게 돌아옵니다. 그러면 다른 사람에게 보내거나 직접 사용할 수 있습니다.",
-  "plans.gift.review.tax": "세금이 적용되는 경우 결제 단계에서 추가됩니다.",
+  "plans.gift.review.tax": "통화에 따라 세금이 가격에 포함되어 있거나 결제 단계에서 추가됩니다.",
   "plans.gift.review.terms": "다른 사람의 멤버십을 위한 일회성 결제임을 이해하며, <tos>서비스 약관</tos>에 동의합니다.",
   "plans.gift.review.title": "확인 및 결제",
   "plans.gift.sent.body": "{name}님이 선물을 받으면 {plan} 멤버십 {months, plural, other {#개월}}이 시작됩니다.",

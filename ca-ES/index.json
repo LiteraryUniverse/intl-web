@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "El teu missatge",
   "plans.gift.review.pay": "Paga amb Stripe",
   "plans.gift.review.returns": "Si el regal es rebutja o no s'accepta a temps, torna a tu. Aleshores el pots enviar a una altra persona o fer-lo servir tu.",
-  "plans.gift.review.tax": "Els impostos, si escau, s'afegeixen en el moment de pagar.",
+  "plans.gift.review.tax": "Segons la moneda, els impostos estan inclosos en el preu o s'afegeixen en el moment de pagar.",
   "plans.gift.review.terms": "Entenc que és un pagament únic per la membresia d'una altra persona i accepto les <tos>Condicions del servei</tos>.",
   "plans.gift.review.title": "Revisa i paga",
   "plans.gift.sent.body": "La membresia {plan} de {months, plural, one {# mes} other {# mesos}} comença quan {name} accepti el regal.",

@@ -705,7 +705,7 @@
   "plans.gift.review.message": "您的留言",
   "plans.gift.review.pay": "使用 Stripe 付款",
   "plans.gift.review.returns": "如果禮物被婉拒或未在期限內領取，禮物會回到您手上。屆時您可以轉送給其他人，或留給自己使用。",
-  "plans.gift.review.tax": "如需課稅，稅金會在結帳時加上。",
+  "plans.gift.review.tax": "依幣別而定，稅金已含在價格中，或會在結帳時加上。",
   "plans.gift.review.terms": "我了解這是為他人的會員資格所做的一次性付款，並接受<tos>服務條款</tos>。",
   "plans.gift.review.title": "確認並付款",
   "plans.gift.sent.body": "{name} 領取禮物後，{months, plural, other {# 個月}}的 {plan} 就會開始。",

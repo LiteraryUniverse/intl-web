@@ -705,7 +705,7 @@
   "plans.gift.review.message": "Ihre Nachricht",
   "plans.gift.review.pay": "Mit Stripe bezahlen",
   "plans.gift.review.returns": "Wird das Geschenk abgelehnt oder nicht rechtzeitig eingelöst, geht es an Sie zurück. Sie können es dann jemand anderem schicken oder selbst nutzen.",
-  "plans.gift.review.tax": "Steuern werden, sofern sie anfallen, beim Bezahlen hinzugerechnet.",
+  "plans.gift.review.tax": "Je nach Währung sind Steuern im Preis enthalten oder werden beim Bezahlen hinzugerechnet.",
   "plans.gift.review.terms": "Mir ist bewusst, dass dies eine einmalige Zahlung für die Mitgliedschaft einer anderen Person ist, und ich akzeptiere die <tos>Nutzungsbedingungen</tos>.",
   "plans.gift.review.title": "Prüfen und bezahlen",
   "plans.gift.sent.body": "Sobald {name} das Geschenk einlöst, {months, plural, one {beginnt # Monat} other {beginnen # Monate}} {plan}.",

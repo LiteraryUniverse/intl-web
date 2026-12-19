@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "Il tuo messaggio",
   "plans.gift.review.pay": "Paga con Stripe",
   "plans.gift.review.returns": "Se il regalo viene rifiutato o non viene accettato in tempo, torna a te. Potrai allora inviarlo a un'altra persona oppure usarlo tu.",
-  "plans.gift.review.tax": "Le imposte, se dovute, vengono aggiunte al momento del pagamento.",
+  "plans.gift.review.tax": "A seconda della valuta, le imposte sono incluse nel prezzo o vengono aggiunte al momento del pagamento.",
   "plans.gift.review.terms": "Ho capito che si tratta di un pagamento unico per l'abbonamento di un'altra persona e accetto i <tos>Termini di servizio</tos>.",
   "plans.gift.review.title": "Controlla e paga",
   "plans.gift.sent.body": "L'abbonamento {plan} di {months, plural, one {# mese} other {# mesi}} inizia quando {name} accetta il regalo.",

@@ -705,7 +705,7 @@
   "plans.gift.review.message": "Twoja wiadomość",
   "plans.gift.review.pay": "Zapłać przez Stripe",
   "plans.gift.review.returns": "Jeśli prezent zostanie odrzucony lub nie zostanie odebrany na czas, wróci do Ciebie. Możesz wtedy wysłać go komuś innemu albo wykorzystać dla siebie.",
-  "plans.gift.review.tax": "Podatek, jeśli ma zastosowanie, zostanie doliczony przy płatności.",
+  "plans.gift.review.tax": "W zależności od waluty podatek jest wliczony w cenę lub zostanie doliczony przy płatności.",
   "plans.gift.review.terms": "Rozumiem, że to jednorazowa płatność za członkostwo innej osoby, i akceptuję <tos>Warunki użytkowania</tos>.",
   "plans.gift.review.title": "Sprawdź i zapłać",
   "plans.gift.sent.body": "Członkostwo {plan} na {months, plural, one {# miesiąc} few {# miesiące} many {# miesięcy} other {# miesiąca}} zacznie się, gdy {name} odbierze prezent.",

@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "Pesan Anda",
   "plans.gift.review.pay": "Bayar dengan Stripe",
   "plans.gift.review.returns": "Jika hadiah ditolak atau tidak diklaim tepat waktu, hadiah itu kembali kepada Anda. Anda kemudian dapat mengirimkannya kepada orang lain atau menggunakannya sendiri.",
-  "plans.gift.review.tax": "Pajak, jika berlaku, ditambahkan saat checkout.",
+  "plans.gift.review.tax": "Tergantung mata uangnya, pajak sudah termasuk dalam harga atau ditambahkan saat checkout.",
   "plans.gift.review.terms": "Saya memahami bahwa ini adalah pembayaran satu kali untuk keanggotaan orang lain, dan saya menyetujui <tos>Ketentuan Layanan</tos>.",
   "plans.gift.review.title": "Tinjau dan bayar",
   "plans.gift.sent.body": "{months, plural, other {# bulan}} keanggotaan {plan} dimulai saat {name} mengklaim hadiah.",

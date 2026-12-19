@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "Mesej anda",
   "plans.gift.review.pay": "Bayar dengan Stripe",
   "plans.gift.review.returns": "Jika hadiah ditolak atau tidak dituntut tepat pada masanya, hadiah itu kembali kepada anda. Anda kemudian boleh menghantarnya kepada orang lain atau menggunakannya sendiri.",
-  "plans.gift.review.tax": "Cukai, jika dikenakan, ditambah semasa pembayaran.",
+  "plans.gift.review.tax": "Bergantung pada mata wang, cukai sudah termasuk dalam harga atau ditambah semasa pembayaran.",
   "plans.gift.review.terms": "Saya faham bahawa ini bayaran sekali sahaja untuk keahlian orang lain, dan saya menerima <tos>Terma Perkhidmatan</tos>.",
   "plans.gift.review.title": "Semak dan bayar",
   "plans.gift.sent.body": "{months, plural, other {# bulan}} keahlian {plan} bermula apabila {name} menuntut hadiah.",

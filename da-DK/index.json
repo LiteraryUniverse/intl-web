@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "Din besked",
   "plans.gift.review.pay": "Betal med Stripe",
   "plans.gift.review.returns": "Hvis gaven afvises eller ikke indløses i tide, kommer den tilbage til dig. Så kan du sende den til en anden eller bruge den selv.",
-  "plans.gift.review.tax": "Eventuelle skatter og afgifter lægges til ved betalingen.",
+  "plans.gift.review.tax": "Afhængigt af valutaen er skatter og afgifter inkluderet i prisen eller lægges til ved betalingen.",
   "plans.gift.review.terms": "Jeg forstår, at dette er en engangsbetaling for en andens medlemskab, og jeg accepterer <tos>servicevilkårene</tos>.",
   "plans.gift.review.title": "Gennemse og betal",
   "plans.gift.sent.body": "{months, plural, one {# måned} other {# måneder}} med {plan} starter, når {name} indløser gaven.",

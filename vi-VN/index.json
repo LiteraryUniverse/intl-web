@@ -6224,7 +6224,7 @@
   "plans.gift.review.message": "Lời nhắn của bạn",
   "plans.gift.review.pay": "Thanh toán bằng Stripe",
   "plans.gift.review.returns": "Nếu quà bị từ chối hoặc không được nhận kịp thời hạn, quà sẽ quay về với bạn. Khi đó bạn có thể gửi cho người khác hoặc tự mình sử dụng.",
-  "plans.gift.review.tax": "Thuế (nếu có) sẽ được cộng thêm khi thanh toán.",
+  "plans.gift.review.tax": "Tùy theo đơn vị tiền tệ, thuế đã bao gồm trong giá hoặc được cộng thêm khi thanh toán.",
   "plans.gift.review.terms": "Tôi hiểu rằng đây là khoản thanh toán một lần cho gói thành viên của người khác, và tôi chấp nhận <tos>Điều khoản Dịch vụ</tos>.",
   "plans.gift.review.title": "Xem lại và thanh toán",
   "plans.gift.sent.body": "{months, plural, other {# tháng}} gói {plan} sẽ bắt đầu khi {name} nhận quà.",
