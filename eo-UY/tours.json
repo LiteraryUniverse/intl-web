@@ -104,7 +104,7 @@
     "title": "Via persona Biblioteko",
     "continueReading": {
       "title": "Daŭrigi la legadon",
-      "content": "Bonvenon al via persona biblioteko! Ĉi tie vi vidas la rakontojn kaj universojn, kiujn vi aldonis por sekvi vian legprogreson. La sekcio «Daŭrigi la legadon» montras la enhavon, kiun vi laste malfermis, por ke vi facile daŭrigu de tie, kie vi ĉesis."
+      "content": "Reiru al via legosigno en ĵus legita rakonto aŭ bildstrio."
     },
     "all": {
       "title": "Via tuta Biblioteko",
@@ -197,8 +197,8 @@
       "content": "Jen la komandejo de via rakonto, kie vi administras ĉiujn ĝiajn aspektojn. Ĉi tie vi povas verki ĉapitrojn, ordigi la strukturon de la rakonto, kunlabori kun aliaj kaj sekvi vian progreson. Ni esploru la ĉefajn funkciojn."
     },
     "addChapter": {
-      "title": "Aldoni novajn ĉapitrojn",
-      "content": "Ĉi tie vi aldonas novajn ĉapitrojn al via rakonto. Alklaku la butonon «Nova ĉapitro» por krei novan ĉapitron. La rakonto aŭtomate tenas la ĉapitrojn en la ĝusta ordo. Vi povas aldoni ĉapitrojn ankaŭ de la fino de la ĉapitrolisto."
+      "title": "Nova ĉapitro",
+      "content": "Aldonu ĉapitron kaj malfermu ĝin por ekverki."
     },
     "statistics": {
       "title": "Sekvu vian progreson",
@@ -288,12 +288,12 @@
       "content": "Eniru la plenekranan reĝimon por maksimumigi vian verkan spacon kaj forigi distraĵojn. Ideala por koncentritaj verkaj seancoj."
     },
     "saveButton": {
-      "title": "Konservu vian laboron",
-      "content": "Via malneto konserviĝas aŭtomate. Via laboro estas konservata dum vi tajpas, sed vi povas ankaŭ mem konservi ĝin iam ajn."
+      "title": "Konservu",
+      "content": "Konservi malneton ne publikigas ĝin."
     },
     "publishMenu": {
-      "title": "Publikigaj opcioj",
-      "content": "Kiam vi finis vian malneton, estas tempo krei revizion. Vi povas krei revizion por beta-legantoj aŭ por la publiko. Kiam vi decidas publikigi, vi mem regas, kiam la ĉapitro aperos."
+      "title": "Pliaj opcioj de konservado",
+      "content": "Elektu “Beta” por kunhavigi version kun provlegantoj aŭ “Publikigi” por publikigi ĝin por legantoj."
     },
     "chapterTitle": {
       "title": "Titolo de la ĉapitro",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Ĉefa teksto de la rakonto",
-      "content": "Jen via ĉefa verka areo, kie via rakonto ekvivas. Verku ĉi tie la enhavon de via ĉapitro kun ĉiuj ebloj de riĉteksta redaktado."
+      "content": "Komencu per dialoglinio. Kion volas via rolulo?"
     },
     "asidePanel": {
       "title": "Ilujo de la flanka panelo",
@@ -347,12 +347,12 @@
       "content": "Ni rapide ĉirkaŭrigardu. Uzu ĉi tiun laborspacon por traduki la originalan tekston, havante la referencan materialon ĉemane."
     },
     "originalColumn": {
-      "title": "Originala teksto maldekstre",
-      "content": "La maldekstra flanko montras la originalan ĉapitron kaj la notojn de la aŭtoro. Tenu ĝin malfermita kiel referencon dum la laboro."
+      "title": "Originalo",
+      "content": "Kontrolu la literumon de nomoj en la originalo."
     },
     "translationColumn": {
-      "title": "Traduku dekstre",
-      "content": "Skribu vian tradukon dekstre. Ĉio, kion vi konservas ĉi tie, fariĝas la versio, kiun vidos la legantoj de ĉi tiu lingvo."
+      "title": "Tradukado",
+      "content": "Konservi malneton ne publikigas ĝin."
     },
     "encyclopedia": {
       "title": "Aliro al la Enciklopedio de la universo",
@@ -378,8 +378,8 @@
       "content": "Uzu la serĉon por rapide trovi iun ajn eron en via enciklopedio. Serĉu laŭ nomo, enhavo aŭ etikedoj por tuj trovi la informon."
     },
     "add": {
-      "title": "Kreu novajn erojn",
-      "content": "Aldonu novajn erojn al via enciklopedio. Ĉiu kategorio havas propran formularan ŝablonon por komenci, sed vi povas adapti ilin laŭplaĉe."
+      "title": "Aldoni novan eniron",
+      "content": "Kie viaj roluloj unue renkontiĝis? Kreu artikolon pri tiu loko."
     },
     "settings": {
       "title": "Adaptu vian Enciklopedion",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Gvidilo por beta-legantoj",
     "welcome": {
-      "title": "Bonvenon al la beta-legado!",
-      "content": "Kiel beta-leganto vi ludas gravegan rolon: vi helpas aŭtorojn plibonigi siajn rakontojn. Viaj rimarkoj helpas trovi problemojn, plibonigi la klarecon kaj igi la rakontojn pli ĝuindaj por la legantoj. Ĉi tiu gvidilo montros, kiel uzi la interfacon de beta-legado kaj doni utilajn rimarkojn."
+      "title": "Gvidilo por beta-legantoj",
+      "content": "Citu frazon kaj rakontu al la aŭtoro, kion vi sentis legante ĝin."
     },
     "comments": {
       "title": "Via ĉefa komunikilo",

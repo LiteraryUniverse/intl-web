@@ -104,7 +104,7 @@
     "title": "Je persoonlijke bibliotheek",
     "continueReading": {
       "title": "Verder lezen",
-      "content": "Welkom in je persoonlijke bibliotheek! Hier zie je de verhalen en universums die je hebt toegevoegd om je leesvoortgang bij te houden. Onder ‘Verder lezen’ staat wat je het laatst hebt geopend, zodat je zo verdergaat waar je was gebleven."
+      "content": "Ga terug naar je bladwijzer in een verhaal of strip die je onlangs hebt gelezen."
     },
     "all": {
       "title": "Je volledige bibliotheek",
@@ -197,8 +197,8 @@
       "content": "Dit is het commandocentrum van je verhaal, waar je alle onderdelen van je vertelling beheert. Hier schrijf je hoofdstukken, orden je de opbouw van je verhaal, werk je samen met anderen en volg je je voortgang. We bekijken de belangrijkste functies."
     },
     "addChapter": {
-      "title": "Nieuwe hoofdstukken toevoegen",
-      "content": "Hier voeg je nieuwe hoofdstukken toe aan je verhaal. Klik op de knop ‘Nieuw hoofdstuk’ om een hoofdstuk aan te maken. De hoofdstukken komen automatisch in de juiste volgorde te staan. Je kunt ook onderaan de hoofdstukkenlijst hoofdstukken toevoegen."
+      "title": "Nieuw hoofdstuk",
+      "content": "Voeg een hoofdstuk toe en open het om te beginnen met schrijven."
     },
     "statistics": {
       "title": "Volg je voortgang",
@@ -288,12 +288,12 @@
       "content": "Ga naar volledig scherm voor zo veel mogelijk schrijfruimte en zonder afleiding. Ideaal voor geconcentreerde schrijfsessies."
     },
     "saveButton": {
-      "title": "Sla je werk op",
-      "content": "Je concept wordt automatisch opgeslagen terwijl je typt, maar je kunt ook op elk moment handmatig opslaan."
+      "title": "Opslaan",
+      "content": "Als je een concept opslaat, blijft het ongepubliceerd."
     },
     "publishMenu": {
-      "title": "Publicatieopties",
-      "content": "Als je concept af is, is het tijd om een revisie te maken. Je kunt een revisie maken voor bètalezers of voor het publiek. Als je besluit te publiceren, bepaal je zelf wanneer het hoofdstuk online komt."
+      "title": "Meer opties om op te slaan",
+      "content": "Kies ‘Bèta’ om een versie te delen met proeflezers of ‘Publiceren’ om die voor je lezers te publiceren."
     },
     "chapterTitle": {
       "title": "Hoofdstuktitel",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Hoofdtekst van het verhaal",
-      "content": "Dit is je eigenlijke schrijfruimte, waar je verhaal tot leven komt. Schrijf hier de inhoud van je hoofdstuk, met alle mogelijkheden van opgemaakte tekst."
+      "content": "Begin met een regel dialoog. Wat wil je personage?"
     },
     "asidePanel": {
       "title": "Gereedschapskist in de zijbalk",
@@ -347,12 +347,12 @@
       "content": "We kijken even kort rond. In deze werkruimte vertaal je de originele tekst, met het referentiemateriaal binnen handbereik."
     },
     "originalColumn": {
-      "title": "Links de originele tekst",
-      "content": "Links staan het originele hoofdstuk en de aantekeningen van de auteur. Houd die kant open als referentie terwijl je werkt."
+      "title": "Origineel",
+      "content": "Controleer de spelling van namen in het origineel."
     },
     "translationColumn": {
-      "title": "Rechts vertalen",
-      "content": "Schrijf je vertaling aan de rechterkant. Alles wat je hier opslaat, wordt de versie die lezers van deze taal te zien krijgen."
+      "title": "Vertaling",
+      "content": "Als je een concept opslaat, blijft het ongepubliceerd."
     },
     "encyclopedia": {
       "title": "Toegang tot de encyclopedie van het universum",
@@ -378,8 +378,8 @@
       "content": "Met de zoekfunctie vind je snel elk item in je encyclopedie. Zoek op naam, inhoud of tags en je hebt de informatie meteen."
     },
     "add": {
-      "title": "Nieuwe items maken",
-      "content": "Voeg nieuwe items toe aan je encyclopedie. Elke categorie heeft een eigen formuliersjabloon om mee te beginnen, en je kunt die naar wens aanpassen."
+      "title": "Voeg een nieuwe invoer toe",
+      "content": "Waar ontmoetten je personages elkaar voor het eerst? Maak een artikel over die plek."
     },
     "settings": {
       "title": "Pas je encyclopedie aan",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Gids voor bètalezers",
     "welcome": {
-      "title": "Welkom bij het bètalezen!",
-      "content": "Als bètalezer speel je een belangrijke rol: je helpt auteurs hun verhalen te verbeteren. Jouw feedback haalt problemen boven water, maakt de tekst duidelijker en zorgt dat lezers meer van het verhaal genieten. Deze gids laat zien hoe je je weg vindt in de bètaleesweergave en hoe je goede feedback geeft."
+      "title": "Gids voor bètalezers",
+      "content": "Citeer een zin en vertel de auteur wat die bij je opriep."
     },
     "comments": {
       "title": "Je belangrijkste communicatiemiddel",

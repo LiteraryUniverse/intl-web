@@ -104,7 +104,7 @@
     "title": "Jūsų asmeninė biblioteka",
     "continueReading": {
       "title": "Tęsti skaitymą",
-      "content": "Sveiki atvykę į savo asmeninę biblioteką! Čia matote istorijas ir visatas, kurias pridėjote, kad galėtumėte sekti savo skaitymo pažangą. Skiltyje „Tęsti skaitymą“ rodomas vėliausiai atvertas turinys, kad galėtumėte lengvai tęsti nuo ten, kur baigėte."
+      "content": "Grįžkite prie žymelės neseniai skaitytoje istorijoje ar komikse."
     },
     "all": {
       "title": "Visa jūsų biblioteka",
@@ -197,8 +197,8 @@
       "content": "Tai jūsų istorijos valdymo centras, kuriame tvarkote visus pasakojimo aspektus. Čia galite rašyti skyrius, dėlioti istorijos struktūrą, bendradarbiauti su kitais ir stebėti pažangą. Apžvelkime pagrindines funkcijas."
     },
     "addChapter": {
-      "title": "Naujų skyrių pridėjimas",
-      "content": "Čia pridedate naujus istorijos skyrius. Spustelėkite mygtuką „Naujas skyrius“, kad sukurtumėte skyrių. Istorija automatiškai išdėstys skyrius tinkama tvarka. Skyrių taip pat galite pridėti skyrių sąrašo apačioje."
+      "title": "Naujas skyrius",
+      "content": "Pridėkite skyrių ir atverkite jį, kad galėtumėte rašyti."
     },
     "statistics": {
       "title": "Stebėkite savo pažangą",
@@ -288,12 +288,12 @@
       "content": "Įjunkite viso ekrano režimą, kad turėtumėte kuo daugiau vietos rašyti ir niekas neblaškytų. Puikiai tinka, kai reikia susikaupti."
     },
     "saveButton": {
-      "title": "Įrašykite savo darbą",
-      "content": "Juodraštis įrašomas automatiškai, kol rašote, tačiau bet kada galite įrašyti ir rankiniu būdu."
+      "title": "Įrašyti",
+      "content": "Išsaugotas juodraštis nėra paskelbiamas."
     },
     "publishMenu": {
-      "title": "Publikavimo parinktys",
-      "content": "Kai juodraštis baigtas, metas sukurti redakciją. Ją galite sukurti beta skaitytojams arba visiems. Nusprendę publikuoti, patys pasirenkate, kada skyrius taps prieinamas."
+      "title": "Daugiau išsaugojimo parinkčių",
+      "content": "Pasirinkite „Beta“, kad pasidalytumėte versija su bandomaisiais skaitytojais, arba „Publikuoti“, kad paskelbtumėte ją skaitytojams."
     },
     "chapterTitle": {
       "title": "Skyriaus pavadinimas",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Pagrindinis istorijos tekstas",
-      "content": "Tai pagrindinė rašymo sritis, kurioje jūsų istorija atgyja. Rašykite čia skyriaus tekstą, naudodamiesi visomis raiškiojo teksto redagavimo galimybėmis."
+      "content": "Pradėkite nuo dialogo eilutės. Ko nori jūsų veikėjas?"
     },
     "asidePanel": {
       "title": "Šoninio skydelio įrankiai",
@@ -347,12 +347,12 @@
       "content": "Trumpai apsidairykime. Šioje darbo erdvėje verčiate originalo tekstą, o pagalbinė medžiaga visada po ranka."
     },
     "originalColumn": {
-      "title": "Originalas kairėje",
-      "content": "Kairėje rodomas originalus skyrius ir autoriaus pastabos. Laikykite juos atvertus ir remkitės jais dirbdami."
+      "title": "Originalus",
+      "content": "Patikrinkite, kaip vardai rašomi originale."
     },
     "translationColumn": {
-      "title": "Vertimas dešinėje",
-      "content": "Vertimą rašykite dešinėje. Viskas, ką čia įrašysite, taps versija, kurią matys šios kalbos skaitytojai."
+      "title": "Vertimas",
+      "content": "Išsaugotas juodraštis nėra paskelbiamas."
     },
     "encyclopedia": {
       "title": "Prieiga prie visatos enciklopedijos",
@@ -378,8 +378,8 @@
       "content": "Paieška padeda greitai rasti bet kurį enciklopedijos įrašą. Ieškokite pagal pavadinimą, turinį ar žymas ir iškart raskite reikiamą informaciją."
     },
     "add": {
-      "title": "Kurkite naujus įrašus",
-      "content": "Pridėkite į enciklopediją naujų įrašų. Kiekviena kategorija turi savo formos šabloną pradžiai, bet galite jį keisti kaip norite."
+      "title": "Pridėti naują įrašą",
+      "content": "Kur pirmą kartą susitiko jūsų veikėjai? Sukurkite įrašą apie tą vietą."
     },
     "settings": {
       "title": "Pritaikykite enciklopediją",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Beta skaitytojo vadovas",
     "welcome": {
-      "title": "Sveiki atvykę į beta skaitymą!",
-      "content": "Beta skaitytojo vaidmuo labai svarbus: padedate autoriams tobulinti istorijas. Jūsų atsiliepimai padeda pastebėti trūkumus, padaryti tekstą aiškesnį, o istorijas malonesnes skaitytojams. Šis vadovas parodys, kaip naudotis beta skaitymo sąsaja ir teikti naudingus atsiliepimus."
+      "title": "Beta skaitytojo vadovas",
+      "content": "Pacituokite eilutę ir papasakokite autoriui, ką jautėte ją skaitydami."
     },
     "comments": {
       "title": "Jūsų pagrindinis bendravimo įrankis",

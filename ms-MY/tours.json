@@ -104,7 +104,7 @@
     "title": "Perpustakaan peribadi anda",
     "continueReading": {
       "title": "Teruskan membaca",
-      "content": "Selamat datang ke perpustakaan peribadi anda! Di sini anda boleh melihat cerita dan univers yang telah anda tambah untuk menjejaki kemajuan bacaan anda. Bahagian Teruskan membaca memaparkan kandungan yang terakhir anda buka supaya anda mudah menyambung dari tempat anda berhenti."
+      "content": "Kembali ke penanda buku dalam cerita atau komik yang baru dibaca."
     },
     "all": {
       "title": "Perpustakaan lengkap anda",
@@ -197,8 +197,8 @@
       "content": "Inilah pusat kawalan cerita anda, tempat anda mengurus semua aspek naratif. Di sini anda boleh menulis bab, menyusun struktur cerita, bekerjasama dengan orang lain dan menjejaki kemajuan anda. Mari terokai ciri-ciri utamanya."
     },
     "addChapter": {
-      "title": "Menambah bab baharu",
-      "content": "Di sinilah anda menambah bab baharu pada cerita anda. Klik butang \"Bab baharu\" untuk mencipta bab baharu. Cerita anda akan menyusun bab mengikut urutan yang betul secara automatik. Anda juga boleh menambah bab dari bahagian bawah senarai bab."
+      "title": "Bab baharu",
+      "content": "Tambah bab dan buka bab itu untuk mula menulis."
     },
     "statistics": {
       "title": "Jejaki kemajuan anda",
@@ -288,12 +288,12 @@
       "content": "Masuk ke mod skrin penuh untuk memaksimumkan ruang menulis dan menghapuskan gangguan. Sesuai untuk sesi penulisan yang fokus."
     },
     "saveButton": {
-      "title": "Simpan kerja anda",
-      "content": "Draf anda disimpan secara automatik. Kerja anda disimpan semasa anda menaip, tetapi anda juga boleh menyimpannya secara manual pada bila-bila masa."
+      "title": "Simpan",
+      "content": "Menyimpan draf tidak menerbitkannya."
     },
     "publishMenu": {
-      "title": "Pilihan penerbitan",
-      "content": "Setelah draf anda siap, tibalah masa untuk mencipta revisi. Anda boleh mencipta revisi untuk pembaca beta atau untuk orang awam. Apabila anda memutuskan untuk menerbitkan, anda yang menentukan bila bab itu disiarkan."
+      "title": "Lagi pilihan simpan",
+      "content": "Pilih “Beta” untuk berkongsi versi dengan pembaca beta atau “Terbitkan” untuk menerbitkannya kepada pembaca."
     },
     "chapterTitle": {
       "title": "Tajuk bab",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Teks utama cerita",
-      "content": "Inilah ruang menulis utama anda, tempat cerita anda menjadi hidup. Tulis kandungan bab anda di sini dengan keupayaan penyuntingan teks kaya yang lengkap."
+      "content": "Mulakan dengan sebaris dialog. Apakah yang watak anda mahukan?"
     },
     "asidePanel": {
       "title": "Kotak alat bar sisi",
@@ -347,12 +347,12 @@
       "content": "Mari lihat sekeliling sebentar. Gunakan ruang kerja ini untuk menterjemah teks asal sambil bahan rujukan sentiasa di hujung jari anda."
     },
     "originalColumn": {
-      "title": "Teks asal di sebelah kiri",
-      "content": "Bahagian kiri memaparkan bab asal dan nota penulis. Biarkan ia terbuka sebagai rujukan semasa anda bekerja."
+      "title": "Asli",
+      "content": "Semak ejaan nama dalam teks asal."
     },
     "translationColumn": {
-      "title": "Terjemah di sebelah kanan",
-      "content": "Tulis terjemahan anda di sebelah kanan. Semua yang anda simpan di sini menjadi versi yang akan dilihat oleh pembaca bahasa ini."
+      "title": "Terjemahan",
+      "content": "Menyimpan draf tidak menerbitkannya."
     },
     "encyclopedia": {
       "title": "Akses ensiklopedia univers",
@@ -378,8 +378,8 @@
       "content": "Gunakan carian untuk mencari mana-mana entri dalam ensiklopedia anda dengan pantas. Cari mengikut nama, kandungan atau tag untuk menemui maklumat serta-merta."
     },
     "add": {
-      "title": "Cipta entri baharu",
-      "content": "Tambah entri baharu ke ensiklopedia anda. Setiap kategori mempunyai templat borang tersendiri sebagai permulaan, tetapi anda boleh mengubahnya mengikut kehendak anda."
+      "title": "Tambah entri baru",
+      "content": "Di manakah watak anda mula-mula bertemu? Cipta entri untuk tempat itu."
     },
     "settings": {
       "title": "Sesuaikan ensiklopedia anda",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Panduan pembaca beta",
     "welcome": {
-      "title": "Selamat datang ke pembacaan beta!",
-      "content": "Sebagai pembaca beta, anda memainkan peranan penting dalam membantu penulis menambah baik cerita mereka. Maklum balas anda membantu mengesan masalah, menjelaskan penulisan dan menjadikan cerita lebih menyeronokkan untuk dibaca. Panduan ini menunjukkan cara menggunakan antara muka pembacaan beta dan memberikan maklum balas yang berkesan."
+      "title": "Panduan pembaca beta",
+      "content": "Petik satu ayat dan beritahu penulis perasaan anda ketika membacanya."
     },
     "comments": {
       "title": "Alat komunikasi utama anda",

@@ -104,7 +104,7 @@
     "title": "Ang iyong personal na Aklatan",
     "continueReading": {
       "title": "Magpatuloy sa pagbabasa",
-      "content": "Maligayang pagdating sa iyong personal na aklatan! Dito mo makikita ang mga kwento at unibersong idinagdag mo para subaybayan ang iyong pagbabasa. Ipinapakita ng seksyong Magpatuloy sa pagbabasa ang nilalamang pinakahuli mong binuksan para madali mong maituloy kung saan ka huminto."
+      "content": "Balikan ang bookmark mo sa kuwento o komiks na binasa mo kamakailan."
     },
     "all": {
       "title": "Ang buo mong Aklatan",
@@ -197,8 +197,8 @@
       "content": "Ito ang command center ng iyong kwento kung saan mo pinamamahalaan ang lahat ng aspeto ng iyong salaysay. Dito ka makakapagsulat ng mga kabanata, makakapag-ayos ng istruktura ng kwento, makikipagtulungan sa iba, at makakasubaybay sa iyong pag-usad. Tuklasin natin ang mga pangunahing feature."
     },
     "addChapter": {
-      "title": "Pagdaragdag ng mga bagong kabanata",
-      "content": "Dito ka nagdaragdag ng mga bagong kabanata sa iyong kwento. I-click ang button na \"Bagong kabanata\" para lumikha ng bagong kabanata. Awtomatikong aayusin ng iyong kwento ang mga kabanata sa tamang pagkakasunod-sunod. Maaari ka ring magdagdag ng kabanata mula sa ibaba ng listahan ng mga kabanata."
+      "title": "Bagong kabanata",
+      "content": "Magdagdag ng kabanata at buksan ito para magsimulang magsulat."
     },
     "statistics": {
       "title": "Subaybayan ang iyong pag-usad",
@@ -288,12 +288,12 @@
       "content": "Pumasok sa fullscreen mode para palakihin ang espasyo mo sa pagsusulat at alisin ang mga abala. Tamang-tama para sa nakatutok na pagsusulat."
     },
     "saveButton": {
-      "title": "I-save ang iyong gawa",
-      "content": "Awtomatikong sine-save ang iyong draft. Nase-save ang gawa mo habang nagta-type ka, pero maaari ka ring mag-save nang manu-mano anumang oras."
+      "title": "I-save",
+      "content": "Hindi nailalathala ang burador kapag sine-save mo ito."
     },
     "publishMenu": {
-      "title": "Mga opsyon sa paglalathala",
-      "content": "Kapag tapos ka na sa iyong draft, oras na para lumikha ng rebisyon. Maaari kang lumikha ng rebisyon para sa mga beta reader o para sa publiko. Kapag nagpasya kang maglathala, ikaw ang may kontrol kung kailan lalabas ang kabanata."
+      "title": "Higit pang opsyon sa pag-save",
+      "content": "Piliin ang “Beta” para magbahagi ng bersyon sa mga beta reader o “I-publish” para ilathala ito sa mga mambabasa."
     },
     "chapterTitle": {
       "title": "Pamagat ng kabanata",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Pangunahing teksto ng kwento",
-      "content": "Ito ang pangunahin mong lugar sa pagsusulat kung saan nabubuhay ang iyong kwento. Isulat dito ang nilalaman ng iyong kabanata gamit ang kumpletong kakayahan sa rich text editing."
+      "content": "Magsimula sa isang linya ng usapan. Ano ang gusto ng tauhan mo?"
     },
     "asidePanel": {
       "title": "Toolbox sa sidebar",
@@ -347,12 +347,12 @@
       "content": "Tumingin-tingin muna tayo sandali. Gamitin ang workspace na ito para isalin ang orihinal na teksto habang abot-kamay ang mga sanggunian."
     },
     "originalColumn": {
-      "title": "Orihinal na teksto sa kaliwa",
-      "content": "Ipinapakita sa kaliwa ang orihinal na kabanata at mga tala ng may-akda. Panatilihin itong bukas bilang sanggunian habang nagtatrabaho ka."
+      "title": "Orihinal",
+      "content": "Tingnan ang baybay ng mga pangalan sa orihinal."
     },
     "translationColumn": {
-      "title": "Magsalin sa kanan",
-      "content": "Isulat ang iyong salin sa kanan. Lahat ng ise-save mo rito ang magiging bersyong makikita ng mga mambabasa ng wikang ito."
+      "title": "Pagsasalin",
+      "content": "Hindi nailalathala ang burador kapag sine-save mo ito."
     },
     "encyclopedia": {
       "title": "Access sa ensiklopedya ng uniberso",
@@ -378,8 +378,8 @@
       "content": "Gamitin ang paghahanap para mabilis na makita ang anumang entry sa iyong ensiklopedya. Maghanap ayon sa pangalan, nilalaman, o mga tag para agad matagpuan ang impormasyon."
     },
     "add": {
-      "title": "Lumikha ng mga bagong entry",
-      "content": "Magdagdag ng mga bagong entry sa iyong ensiklopedya. May sariling form template ang bawat kategorya bilang panimula, pero maaari mo itong baguhin ayon sa gusto mo."
+      "title": "Magdagdag ng bagong entry",
+      "content": "Saan unang nagkita ang mga tauhan mo? Gumawa ng tala para sa lugar na iyon."
     },
     "settings": {
       "title": "I-customize ang iyong ensiklopedya",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Gabay para sa Beta reader",
     "welcome": {
-      "title": "Maligayang pagdating sa beta reading!",
-      "content": "Bilang beta reader, mahalaga ang papel mo sa pagtulong sa mga may-akda na pagbutihin ang kanilang mga kwento. Nakakatulong ang iyong puna na makita ang mga problema, gawing mas malinaw ang akda, at gawing mas kasiya-siya ang mga kwento para sa mga mambabasa. Ipapakita ng gabay na ito kung paano gamitin ang interface ng beta reading at magbigay ng mabisang puna."
+      "title": "Gabay para sa Beta reader",
+      "content": "Sumipi ng isang linya at ikuwento sa may-akda ang naramdaman mo habang binabasa ito."
     },
     "comments": {
       "title": "Ang pangunahin mong tool sa komunikasyon",

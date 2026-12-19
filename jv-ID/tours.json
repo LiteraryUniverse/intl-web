@@ -104,7 +104,7 @@
     "title": "Perpustakaan Pribadi Panjenengan",
     "continueReading": {
       "title": "Terusake maca",
-      "content": "Sugeng rawuh ing perpustakaan pribadi panjenengan! Ing kene panjenengan bisa ndeleng crita lan jagad sing wis ditambahake kanggo mantau kemajuan maca. Bagean Terusake maca nuduhake konten sing paling anyar dibukak supaya panjenengan gampang nerusake saka panggonan sing ditinggal."
+      "content": "Balèkna menyang tetenger ing crita utawa komik sing mentas kokwaca."
     },
     "all": {
       "title": "Perpustakaan Lengkap Panjenengan",
@@ -197,8 +197,8 @@
       "content": "Iki pusat kendali crita panjenengan, papan kanggo ngelola kabeh aspek narasi panjenengan. Ing kene panjenengan bisa nulis bab, ngatur struktur crita, kolaborasi karo wong liya, lan mantau kemajuan. Ayo dideleng fitur-fitur utamane."
     },
     "addChapter": {
-      "title": "Nambah Bab Anyar",
-      "content": "Ing kene panjenengan nambah bab anyar ing crita panjenengan. Klik tombol \"Bab anyar\" kanggo nggawe bab anyar. Crita panjenengan bakal ngurutake bab kanthi otomatis. Panjenengan uga bisa nambah bab saka ngisor dhaptar bab."
+      "title": "Bab anyar",
+      "content": "Tambah bab banjur bukak kanggo miwiti nulis."
     },
     "statistics": {
       "title": "Pantau Kemajuan Panjenengan",
@@ -288,12 +288,12 @@
       "content": "Mlebu mode layar kebak kanggo nggedhekake papan nulis lan ngilangi gangguan. Cocog kanggo nulis kanthi fokus."
     },
     "saveButton": {
-      "title": "Simpen Karyamu",
-      "content": "Draf sampeyan disimpen kanthi otomatis. Karyamu disimpen sajrone ngetik, nanging sampeyan uga bisa nyimpen kanthi manual kapan wae."
+      "title": "Simpen",
+      "content": "Nyimpen draf ora nerbitaké draf kuwi."
     },
     "publishMenu": {
-      "title": "Pilihan Nerbitake",
-      "content": "Yen drafmu wis rampung, wektune nggawe revisi. Sampeyan bisa nggawe revisi kanggo pamaca beta utawa kanggo umum. Yen wis mutusake nerbitake, sampeyan sing ngatur kapan bab kasebut tayang."
+      "title": "Pilihan nyimpen liyane",
+      "content": "Pilih “Beta” kanggo nuduhaké vèrsi marang pamaca beta utawa “Terbitake” kanggo nerbitaké marang pamaca."
     },
     "chapterTitle": {
       "title": "Judhul Bab",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Teks Crita Utama",
-      "content": "Iki area nulis utamamu ing ngendi critamu urip. Tulis isi bab ing kene kanthi kemampuan nyunting teks sugih sing lengkap."
+      "content": "Wiwitana nganggo sak ukara pacelathon. Apa karepé paragamu?"
     },
     "asidePanel": {
       "title": "Kothak Piranti Sidebar",
@@ -347,12 +347,12 @@
       "content": "Ayo ndeleng sakubenge sedhela. Gunakake papan kerja iki kanggo nerjemahake teks asli nalika bahan referensi tetep cedhak."
     },
     "originalColumn": {
-      "title": "Teks Asli ing Sisih Kiwa",
-      "content": "Sisih kiwa nuduhake bab asli lan cathetan panulis. Bukaken minangka referensi nalika sampeyan nyambut gawe."
+      "title": "Asli",
+      "content": "Cocogna éjaan jeneng karo naskah asli."
     },
     "translationColumn": {
-      "title": "Terjemahake ing Sisih Tengen",
-      "content": "Tulis terjemahanmu ing sisih tengen. Kabeh sing sampeyan simpen ing kene dadi versi sing bakal dideleng pamaca basa iki."
+      "title": "Terjemahan",
+      "content": "Nyimpen draf ora nerbitaké draf kuwi."
     },
     "encyclopedia": {
       "title": "Akses Ensiklopedia Jagad",
@@ -378,8 +378,8 @@
       "content": "Gunakake panelusuran kanggo nemokake entri apa wae ing ensiklopediamu kanthi cepet. Golek miturut jeneng, isi, utawa tag kanggo nemokake informasi sanalika."
     },
     "add": {
-      "title": "Gawe Entri Anyar",
-      "content": "Tambahake entri anyar menyang ensiklopediamu. Saben kategori duwe cithakan formulir dhewe kanggo miwiti, nanging sampeyan bisa ngowahi sakarepe."
+      "title": "Tambah entri anyar",
+      "content": "Ing endi paraga-paragamu sepisanan ketemu? Gawé èntri kanggo panggonan kuwi."
     },
     "settings": {
       "title": "Atur Ensiklopediamu",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Pandhuan Pamaca Beta",
     "welcome": {
-      "title": "Sugeng rawuh ing Maca Beta!",
-      "content": "Minangka pamaca beta, sampeyan duwe peran penting kanggo mbantu panulis nambahi apike critane. Masukanmu mbantu nemokake masalah, nambah kajelasan, lan nggawe crita luwih nyenengake kanggo pamaca. Pandhuan iki bakal nuduhake carane nggunakake antarmuka maca beta lan menehi masukan sing efektif."
+      "title": "Pandhuan Pamaca Beta",
+      "content": "Pethik sak ukara lan critakna marang panganggit apa sing kokrasakaké nalika maca."
     },
     "comments": {
       "title": "Piranti Komunikasi Utamamu",

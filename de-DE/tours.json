@@ -104,7 +104,7 @@
     "title": "Deine persönliche Bibliothek",
     "continueReading": {
       "title": "Weiterlesen",
-      "content": "Willkommen in deiner persönlichen Bibliothek! Hier siehst du die Geschichten und Universen, die du hinzugefügt hast, um deinen Lesefortschritt zu verfolgen. Der Bereich „Weiterlesen“ zeigt, was du zuletzt geöffnet hast, damit du genau dort weitermachen kannst, wo du aufgehört hast."
+      "content": "Kehre zum Lesezeichen in einer kürzlich gelesenen Geschichte oder einem Comic zurück."
     },
     "all": {
       "title": "Deine gesamte Bibliothek",
@@ -197,8 +197,8 @@
       "content": "Das ist die Kommandozentrale deiner Geschichte, in der du alle Aspekte deiner Erzählung verwaltest. Hier schreibst du Kapitel, ordnest den Aufbau, arbeitest mit anderen zusammen und verfolgst deinen Fortschritt. Sehen wir uns die wichtigsten Funktionen an."
     },
     "addChapter": {
-      "title": "Neue Kapitel hinzufügen",
-      "content": "Hier fügst du deiner Geschichte neue Kapitel hinzu. Klicke auf die Schaltfläche „Neues Kapitel“, um ein Kapitel anzulegen. Die Kapitel werden automatisch in die richtige Reihenfolge gebracht. Du kannst Kapitel auch am Ende der Kapitelliste hinzufügen."
+      "title": "Neues Kapitel",
+      "content": "Füge ein Kapitel hinzu und öffne es, um zu schreiben."
     },
     "statistics": {
       "title": "Deinen Fortschritt verfolgen",
@@ -288,12 +288,12 @@
       "content": "Wechsle in den Vollbildmodus, um mehr Platz zum Schreiben zu haben und Ablenkungen auszublenden. Ideal für konzentrierte Schreibsitzungen."
     },
     "saveButton": {
-      "title": "Deine Arbeit speichern",
-      "content": "Dein Entwurf wird automatisch gespeichert, während du tippst. Du kannst aber auch jederzeit von Hand speichern."
+      "title": "Speichern",
+      "content": "Wenn du einen Entwurf speicherst, bleibt er unveröffentlicht."
     },
     "publishMenu": {
-      "title": "Veröffentlichungsoptionen",
-      "content": "Wenn dein Entwurf fertig ist, wird es Zeit für eine Überarbeitung. Du kannst eine Überarbeitung für Beta-Leser oder für die Öffentlichkeit erstellen. Wenn du dich für die Veröffentlichung entscheidest, bestimmst du, wann das Kapitel online geht."
+      "title": "Weitere Speicheroptionen",
+      "content": "Mit „Beta“ teilst du eine Fassung mit Testlesern. Mit „Veröffentlichen“ veröffentlichst du sie für deine Leserschaft."
     },
     "chapterTitle": {
       "title": "Kapiteltitel",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Haupttext der Geschichte",
-      "content": "Das ist dein eigentlicher Schreibbereich, in dem deine Geschichte zum Leben erwacht. Schreibe hier den Inhalt deines Kapitels, mit allen Möglichkeiten der Rich-Text-Bearbeitung."
+      "content": "Beginne mit einer Dialogzeile. Was will deine Figur?"
     },
     "asidePanel": {
       "title": "Werkzeugkasten in der Seitenleiste",
@@ -347,12 +347,12 @@
       "content": "Sehen wir uns kurz um. In diesem Arbeitsbereich übersetzt du den Originaltext und hast dabei das Referenzmaterial immer zur Hand."
     },
     "originalColumn": {
-      "title": "Links der Originaltext",
-      "content": "Links siehst du das Originalkapitel und die Anmerkungen des Autors. Lass diese Seite beim Arbeiten als Referenz geöffnet."
+      "title": "Original",
+      "content": "Prüfe die Schreibweise der Namen im Original."
     },
     "translationColumn": {
-      "title": "Rechts übersetzen",
-      "content": "Schreibe deine Übersetzung auf der rechten Seite. Alles, was du hier speicherst, wird zu der Fassung, die Leser dieser Sprache sehen."
+      "title": "Übersetzung",
+      "content": "Wenn du einen Entwurf speicherst, bleibt er unveröffentlicht."
     },
     "encyclopedia": {
       "title": "Zugriff auf die Enzyklopädie des Universums",
@@ -378,8 +378,8 @@
       "content": "Mit der Suche findest du jeden Eintrag deiner Enzyklopädie schnell. Suche nach Name, Inhalt oder Tags, und du hast die Information sofort."
     },
     "add": {
-      "title": "Neue Einträge erstellen",
-      "content": "Füge deiner Enzyklopädie neue Einträge hinzu. Jede Kategorie bringt eine eigene Formularvorlage für den Einstieg mit, die du nach Belieben anpassen kannst."
+      "title": "Einen neuen Eintrag hinzufügen",
+      "content": "Wo haben sich deine Figuren kennengelernt? Lege einen Eintrag für diesen Ort an."
     },
     "settings": {
       "title": "Deine Enzyklopädie anpassen",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Leitfaden für Beta-Leser",
     "welcome": {
-      "title": "Willkommen beim Beta-Lesen!",
-      "content": "Als Beta-Leser spielst du eine wichtige Rolle dabei, Autoren beim Verbessern ihrer Geschichten zu helfen. Dein Feedback deckt Probleme auf, sorgt für mehr Klarheit und macht Geschichten für Leser unterhaltsamer. Dieser Leitfaden zeigt dir, wie du dich in der Beta-Leseansicht zurechtfindest und hilfreiches Feedback gibst."
+      "title": "Leitfaden für Beta-Leser",
+      "content": "Zitiere eine Zeile und beschreibe, was sie in dir ausgelöst hat."
     },
     "comments": {
       "title": "Dein wichtigstes Kommunikationsmittel",

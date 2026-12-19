@@ -104,7 +104,7 @@
     "title": "La tua raccolta personale",
     "continueReading": {
       "title": "Continua a leggere",
-      "content": "Benvenuto nella tua raccolta personale! Qui trovi le storie e gli universi che hai aggiunto per tenere traccia dei tuoi progressi di lettura. La sezione Continua a leggere mostra i contenuti aperti più di recente, così riprendi facilmente da dove avevi lasciato."
+      "content": "Torna al segnalibro di una storia o di un fumetto che hai letto di recente."
     },
     "all": {
       "title": "La tua raccolta completa",
@@ -197,8 +197,8 @@
       "content": "Questa è la cabina di regia della tua storia, da cui gestisci ogni aspetto della narrazione. Qui puoi scrivere i capitoli, organizzare la struttura della storia, collaborare con altri e seguire i tuoi progressi. Vediamo le funzioni principali."
     },
     "addChapter": {
-      "title": "Aggiungere nuovi capitoli",
-      "content": "Qui aggiungi nuovi capitoli alla tua storia. Clicca sul pulsante «Nuovo capitolo» per crearne uno. I capitoli vengono disposti automaticamente nell'ordine corretto. Puoi aggiungerne anche dal fondo dell'elenco dei capitoli."
+      "title": "Nuovo capitolo",
+      "content": "Aggiungi un capitolo e aprilo per iniziare a scrivere."
     },
     "statistics": {
       "title": "Segui i tuoi progressi",
@@ -288,12 +288,12 @@
       "content": "Passa allo schermo intero per ampliare lo spazio di scrittura ed eliminare le distrazioni. Ideale per le sessioni di scrittura concentrate."
     },
     "saveButton": {
-      "title": "Salva il tuo lavoro",
-      "content": "La bozza viene salvata automaticamente mentre scrivi, ma puoi anche salvarla manualmente in qualsiasi momento."
+      "title": "Salva",
+      "content": "Salvare una bozza non la pubblica."
     },
     "publishMenu": {
-      "title": "Opzioni di pubblicazione",
-      "content": "Quando la bozza è pronta, è il momento di creare una revisione. Puoi crearne una per i lettori beta o per il pubblico. Quando decidi di pubblicare, sei tu a scegliere il momento in cui il capitolo va online."
+      "title": "Altre opzioni di salvataggio",
+      "content": "Scegli «Beta» per condividere una versione con i beta reader o «Pubblica» per pubblicarla per i lettori."
     },
     "chapterTitle": {
       "title": "Titolo del capitolo",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Testo principale della storia",
-      "content": "Questa è la tua area di scrittura principale, dove la storia prende vita. Scrivi qui il contenuto del capitolo con tutte le funzioni di formattazione del testo."
+      "content": "Comincia con una battuta di dialogo. Che cosa vuole il tuo personaggio?"
     },
     "asidePanel": {
       "title": "Strumenti nella barra laterale",
@@ -347,12 +347,12 @@
       "content": "Diamo una rapida occhiata in giro. Usa questo spazio di lavoro per tradurre il testo originale tenendo i materiali di riferimento a portata di mano."
     },
     "originalColumn": {
-      "title": "Testo originale a sinistra",
-      "content": "Sul lato sinistro trovi il capitolo originale e le note dell'autore. Tienilo aperto come riferimento mentre lavori."
+      "title": "Originale",
+      "content": "Controlla come si scrivono i nomi nell’originale."
     },
     "translationColumn": {
-      "title": "Traduci a destra",
-      "content": "Scrivi la tua traduzione a destra. Tutto ciò che salvi qui diventa la versione che vedranno i lettori di questa lingua."
+      "title": "Traduzione",
+      "content": "Salvare una bozza non la pubblica."
     },
     "encyclopedia": {
       "title": "Accesso all'enciclopedia dell'universo",
@@ -378,8 +378,8 @@
       "content": "Usa la ricerca per trovare rapidamente qualsiasi voce della tua enciclopedia. Cerca per nome, contenuto o tag per arrivare subito all'informazione."
     },
     "add": {
-      "title": "Crea nuove voci",
-      "content": "Aggiungi nuove voci alla tua enciclopedia. Ogni categoria ha il proprio modello di modulo per partire, ma puoi adattarlo come preferisci."
+      "title": "Aggiungi una nuova voce",
+      "content": "Dove si sono incontrati i tuoi personaggi per la prima volta? Crea una voce per quel luogo."
     },
     "settings": {
       "title": "Personalizza la tua enciclopedia",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Guida per lettori beta",
     "welcome": {
-      "title": "Benvenuto nella lettura beta!",
-      "content": "Come lettore beta hai un ruolo fondamentale nell'aiutare gli autori a migliorare le loro storie. I tuoi riscontri aiutano a individuare i problemi, a rendere il testo più chiaro e le storie più piacevoli da leggere. Questa guida ti mostra come muoverti nell'interfaccia di lettura beta e come dare riscontri efficaci."
+      "title": "Guida per lettori beta",
+      "content": "Cita una frase e racconta all’autore che cosa hai provato leggendola."
     },
     "comments": {
       "title": "Il tuo principale strumento di comunicazione",

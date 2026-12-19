@@ -104,7 +104,7 @@
     "title": "Votre bibliothèque personnelle",
     "continueReading": {
       "title": "Reprendre la lecture",
-      "content": "Bienvenue dans votre bibliothèque personnelle ! Vous y trouvez les histoires et les univers que vous avez ajoutés pour suivre votre progression de lecture. La section Reprendre la lecture affiche les contenus que vous avez consultés en dernier, pour reprendre facilement là où vous vous étiez arrêté."
+      "content": "Retrouvez votre marque-page dans une histoire ou une BD lue récemment."
     },
     "all": {
       "title": "Toute votre bibliothèque",
@@ -197,8 +197,8 @@
       "content": "Voici le poste de commande de votre histoire, d'où vous gérez tous les aspects de votre récit. Vous pouvez y écrire des chapitres, organiser la structure de l'histoire, collaborer avec d'autres et suivre votre progression. Découvrons les fonctions principales."
     },
     "addChapter": {
-      "title": "Ajouter de nouveaux chapitres",
-      "content": "C'est ici que vous ajoutez de nouveaux chapitres à votre histoire. Cliquez sur le bouton « Nouveau chapitre » pour en créer un. Les chapitres sont automatiquement rangés dans le bon ordre. Vous pouvez aussi en ajouter depuis le bas de la liste des chapitres."
+      "title": "Nouveau chapitre",
+      "content": "Ajoutez un chapitre, puis ouvrez-le pour commencer à écrire."
     },
     "statistics": {
       "title": "Suivez votre progression",
@@ -288,12 +288,12 @@
       "content": "Passez en plein écran pour agrandir votre espace d'écriture et éliminer les distractions. Idéal pour les séances d'écriture concentrées."
     },
     "saveButton": {
-      "title": "Enregistrez votre travail",
-      "content": "Votre brouillon est enregistré automatiquement au fil de la saisie, mais vous pouvez aussi l'enregistrer manuellement à tout moment."
+      "title": "Sauvegarder",
+      "content": "Enregistrer un brouillon ne le publie pas."
     },
     "publishMenu": {
-      "title": "Options de publication",
-      "content": "Une fois votre brouillon terminé, il est temps de créer une révision. Vous pouvez en créer une pour les lecteurs bêta ou pour le public. Quand vous décidez de publier, c'est vous qui choisissez le moment où le chapitre est mis en ligne."
+      "title": "Plus d'options d'enregistrement",
+      "content": "Choisissez « Bêta » pour partager une version avec les bêta-lecteurs ou « Publier » pour la publier à l’intention de vos lecteurs."
     },
     "chapterTitle": {
       "title": "Titre du chapitre",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Texte principal de l'histoire",
-      "content": "Voici votre zone d'écriture principale, là où votre histoire prend vie. Rédigez le contenu de votre chapitre avec toutes les possibilités de mise en forme du texte enrichi."
+      "content": "Commencez par une réplique. Que veut votre personnage ?"
     },
     "asidePanel": {
       "title": "Boîte à outils latérale",
@@ -347,12 +347,12 @@
       "content": "Faisons un tour rapide. Cet espace de travail vous permet de traduire le texte original tout en gardant les documents de référence à portée de main."
     },
     "originalColumn": {
-      "title": "Le texte original à gauche",
-      "content": "La partie gauche affiche le chapitre original et les notes de l'auteur. Gardez-la ouverte comme référence pendant que vous travaillez."
+      "title": "Original",
+      "content": "Vérifiez l’orthographe des noms dans le texte original."
     },
     "translationColumn": {
-      "title": "Traduisez à droite",
-      "content": "Rédigez votre traduction à droite. Tout ce que vous enregistrez ici devient la version que verront les lecteurs de cette langue."
+      "title": "Traduction",
+      "content": "Enregistrer un brouillon ne le publie pas."
     },
     "encyclopedia": {
       "title": "Accès à l'encyclopédie de l'univers",
@@ -378,8 +378,8 @@
       "content": "Utilisez la recherche pour retrouver rapidement n'importe quelle entrée de votre encyclopédie. Cherchez par nom, par contenu ou par étiquette pour trouver l'information en un instant."
     },
     "add": {
-      "title": "Créez de nouvelles entrées",
-      "content": "Ajoutez de nouvelles entrées à votre encyclopédie. Chaque catégorie propose son propre modèle de formulaire pour démarrer, que vous pouvez adapter à votre guise."
+      "title": "Ajouter une nouvelle entrée",
+      "content": "Où vos personnages se sont-ils rencontrés ? Créez une fiche pour ce lieu."
     },
     "settings": {
       "title": "Personnalisez votre encyclopédie",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Guide du lecteur bêta",
     "welcome": {
-      "title": "Bienvenue dans la lecture bêta !",
-      "content": "En tant que lecteur bêta, vous jouez un rôle essentiel pour aider les auteurs à améliorer leurs histoires. Vos retours permettent de repérer les problèmes, de gagner en clarté et de rendre les histoires plus agréables à lire. Ce guide vous montre comment vous repérer dans l'interface de lecture bêta et donner des retours utiles."
+      "title": "Guide du lecteur bêta",
+      "content": "Citez une phrase et dites à l’auteur ce que vous avez ressenti en la lisant."
     },
     "comments": {
       "title": "Votre principal outil de communication",
