@@ -767,5 +767,10 @@
   "way.floor": "Explorer לכל החיים",
   "way.exchanged": "הומר",
   "way.private": "סיפורים פרטיים",
-  "way.saved": "נשמר להמשך"
+  "way.saved": "נשמר להמשך",
+  "plans.sale.year": "שנה ראשונה",
+  "plans.sale.month": "חודש ראשון",
+  "plans.sale.credit": "זיכוי על זמן שלא נוצל",
+  "plans.sale.resend": "מתנות שהוחזרו ניתנות לשליחה חוזרת בלבד.",
+  "plans.sale.deferred": "התחלת החיוב לאחר המתנה או תקופת הניסיון"
 }

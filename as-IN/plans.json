@@ -767,5 +767,10 @@
   "way.floor": "স্থায়ী Explorer",
   "way.exchanged": "বিনিময় কৰা হৈছে",
   "way.private": "ব্যক্তিগত কাহিনী",
-  "way.saved": "পিছৰ বাবে সাঁচি থোৱা হৈছে"
+  "way.saved": "পিছৰ বাবে সাঁচি থোৱা হৈছে",
+  "plans.sale.year": "প্ৰথম বছৰ",
+  "plans.sale.month": "প্ৰথম মাহ",
+  "plans.sale.credit": "অব্যৱহৃত সময়ৰ জমা ধন",
+  "plans.sale.resend": "ঘূৰি অহা উপহাৰ কেৱল পুনৰ পঠিয়াব পাৰি।",
+  "plans.sale.deferred": "উপহাৰ বা পৰীক্ষামূলক সময়ৰ পিছত বিল আৰম্ভ কৰক"
 }

@@ -767,5 +767,10 @@
   "way.floor": "Explorer à vie",
   "way.exchanged": "Échangée",
   "way.private": "Histoires privées",
-  "way.saved": "Conservée pour plus tard"
+  "way.saved": "Conservée pour plus tard",
+  "plans.sale.year": "Première année",
+  "plans.sale.month": "Premier mois",
+  "plans.sale.credit": "Avoir pour la durée non utilisée",
+  "plans.sale.resend": "Les cadeaux retournés peuvent uniquement être renvoyés.",
+  "plans.sale.deferred": "Commencer la facturation après le cadeau ou la période d’essai"
 }

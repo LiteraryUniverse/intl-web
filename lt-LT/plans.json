@@ -767,5 +767,10 @@
   "way.floor": "Nuolatinė Explorer narystė",
   "way.exchanged": "Iškeista",
   "way.private": "Privačios istorijos",
-  "way.saved": "Išsaugota vėlesniam laikui"
+  "way.saved": "Išsaugota vėlesniam laikui",
+  "plans.sale.year": "Pirmi metai",
+  "plans.sale.month": "Pirmas mėnuo",
+  "plans.sale.credit": "Įskaityta už nepanaudotą laiką",
+  "plans.sale.resend": "Grąžintas dovanas galima tik išsiųsti dar kartą.",
+  "plans.sale.deferred": "Pradėti apmokestinti po dovanos ar bandomojo laikotarpio"
 }

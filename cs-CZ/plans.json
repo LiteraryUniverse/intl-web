@@ -767,5 +767,10 @@
   "way.floor": "Explorer natrvalo",
   "way.exchanged": "Vyměněno",
   "way.private": "Soukromé příběhy",
-  "way.saved": "Uloženo na později"
+  "way.saved": "Uloženo na později",
+  "plans.sale.year": "První rok",
+  "plans.sale.month": "První měsíc",
+  "plans.sale.credit": "Kredit za nevyužitou dobu",
+  "plans.sale.resend": "Vrácené dárky lze pouze znovu odeslat.",
+  "plans.sale.deferred": "Začít účtovat po skončení dárku nebo zkušební doby"
 }

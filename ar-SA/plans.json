@@ -767,5 +767,10 @@
   "way.floor": "عضوية Explorer دائمة",
   "way.exchanged": "تم الاستبدال",
   "way.private": "قصص خاصة",
-  "way.saved": "محفوظة لوقت لاحق"
+  "way.saved": "محفوظة لوقت لاحق",
+  "plans.sale.year": "السنة الأولى",
+  "plans.sale.month": "الشهر الأول",
+  "plans.sale.credit": "رصيد المدة غير المستخدمة",
+  "plans.sale.resend": "لا يمكن إلا إعادة إرسال الهدايا المرتجعة.",
+  "plans.sale.deferred": "بدء الفوترة بعد انتهاء الهدية أو الفترة التجريبية"
 }

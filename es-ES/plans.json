@@ -767,5 +767,10 @@
   "way.floor": "Explorer de por vida",
   "way.exchanged": "Canjeada",
   "way.private": "Historias privadas",
-  "way.saved": "Guardado para más tarde"
+  "way.saved": "Guardado para más tarde",
+  "plans.sale.year": "Primer año",
+  "plans.sale.month": "Primer mes",
+  "plans.sale.credit": "Saldo por tiempo no utilizado",
+  "plans.sale.resend": "Los regalos devueltos solo se pueden volver a enviar.",
+  "plans.sale.deferred": "Empezar a cobrar al finalizar el regalo o la prueba"
 }

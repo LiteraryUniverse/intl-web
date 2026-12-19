@@ -767,5 +767,10 @@
   "way.floor": "Permanent Explorer",
   "way.exchanged": "Ombyttet",
   "way.private": "Private historier",
-  "way.saved": "Gemt til senere"
+  "way.saved": "Gemt til senere",
+  "plans.sale.year": "Første år",
+  "plans.sale.month": "Første måned",
+  "plans.sale.credit": "Tilgodehavende for ubrugt tid",
+  "plans.sale.resend": "Returnerede gaver kan kun sendes igen.",
+  "plans.sale.deferred": "Start betaling efter gaven eller prøveperioden"
 }

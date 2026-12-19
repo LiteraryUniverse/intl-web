@@ -767,5 +767,10 @@
   "way.floor": "Explorer na stałe",
   "way.exchanged": "Wymieniono",
   "way.private": "Prywatne historie",
-  "way.saved": "Zachowano na później"
+  "way.saved": "Zachowano na później",
+  "plans.sale.year": "Pierwszy rok",
+  "plans.sale.month": "Pierwszy miesiąc",
+  "plans.sale.credit": "Uznanie za niewykorzystany czas",
+  "plans.sale.resend": "Zwrócone prezenty można tylko wysłać ponownie.",
+  "plans.sale.deferred": "Rozpocznij naliczanie opłat po zakończeniu prezentu lub okresu próbnego"
 }

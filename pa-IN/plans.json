@@ -767,5 +767,10 @@
   "way.floor": "ਸਥਾਈ Explorer",
   "way.exchanged": "ਬਦਲਿਆ ਗਿਆ",
   "way.private": "ਨਿੱਜੀ ਕਹਾਣੀਆਂ",
-  "way.saved": "ਬਾਅਦ ਲਈ ਰੱਖਿਆ"
+  "way.saved": "ਬਾਅਦ ਲਈ ਰੱਖਿਆ",
+  "plans.sale.year": "ਪਹਿਲਾ ਸਾਲ",
+  "plans.sale.month": "ਪਹਿਲਾ ਮਹੀਨਾ",
+  "plans.sale.credit": "ਨਾ ਵਰਤੇ ਸਮੇਂ ਦਾ ਕ੍ਰੈਡਿਟ",
+  "plans.sale.resend": "ਵਾਪਸ ਆਏ ਤੋਹਫ਼ੇ ਸਿਰਫ਼ ਦੁਬਾਰਾ ਭੇਜੇ ਜਾ ਸਕਦੇ ਹਨ।",
+  "plans.sale.deferred": "ਤੋਹਫ਼ੇ ਜਾਂ ਅਜ਼ਮਾਇਸ਼ ਤੋਂ ਬਾਅਦ ਬਿਲਿੰਗ ਸ਼ੁਰੂ ਕਰੋ"
 }

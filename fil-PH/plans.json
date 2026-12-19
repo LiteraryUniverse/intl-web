@@ -767,5 +767,10 @@
   "way.floor": "Panghabambuhay na Explorer",
   "way.exchanged": "Naipagpalit",
   "way.private": "Mga pribadong kuwento",
-  "way.saved": "Naka-save para sa ibang pagkakataon"
+  "way.saved": "Naka-save para sa ibang pagkakataon",
+  "plans.sale.year": "Unang taon",
+  "plans.sale.month": "Unang buwan",
+  "plans.sale.credit": "Kredito para sa hindi nagamit na oras",
+  "plans.sale.resend": "Maaari lang ipadala muli ang mga ibinalik na regalo.",
+  "plans.sale.deferred": "Simulan ang pagsingil pagkatapos ng regalo o pagsubok"
 }

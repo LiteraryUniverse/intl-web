@@ -767,5 +767,10 @@
   "way.floor": "स्थायी Explorer",
   "way.exchanged": "बदला गया",
   "way.private": "निजी कहानियाँ",
-  "way.saved": "बाद के लिए सहेजा गया"
+  "way.saved": "बाद के लिए सहेजा गया",
+  "plans.sale.year": "पहला साल",
+  "plans.sale.month": "पहला महीना",
+  "plans.sale.credit": "अप्रयुक्त समय का क्रेडिट",
+  "plans.sale.resend": "लौटाए गए उपहार केवल दोबारा भेजे जा सकते हैं।",
+  "plans.sale.deferred": "उपहार या परीक्षण अवधि के बाद बिलिंग शुरू करें"
 }

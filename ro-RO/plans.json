@@ -767,5 +767,10 @@
   "way.floor": "Explorer pe viață",
   "way.exchanged": "Schimbată",
   "way.private": "Povești private",
-  "way.saved": "Păstrată pentru mai târziu"
+  "way.saved": "Păstrată pentru mai târziu",
+  "plans.sale.year": "Primul an",
+  "plans.sale.month": "Prima lună",
+  "plans.sale.credit": "Credit pentru timpul neutilizat",
+  "plans.sale.resend": "Cadourile returnate pot fi doar retrimise.",
+  "plans.sale.deferred": "Începe facturarea după cadou sau perioada de probă"
 }

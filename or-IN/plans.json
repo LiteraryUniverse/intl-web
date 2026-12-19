@@ -767,5 +767,10 @@
   "way.floor": "ସ୍ଥାୟୀ Explorer",
   "way.exchanged": "ବଦଳାଯାଇଛି",
   "way.private": "ବ୍ୟକ୍ତିଗତ କାହାଣୀ",
-  "way.saved": "ପରେ ବ୍ୟବହାର ପାଇଁ ରଖାଯାଇଛି"
+  "way.saved": "ପରେ ବ୍ୟବହାର ପାଇଁ ରଖାଯାଇଛି",
+  "plans.sale.year": "ପ୍ରଥମ ବର୍ଷ",
+  "plans.sale.month": "ପ୍ରଥମ ମାସ",
+  "plans.sale.credit": "ଅବ୍ୟବହୃତ ସମୟ ପାଇଁ ଜମା ରାଶି",
+  "plans.sale.resend": "ଫେରିଥିବା ଉପହାର କେବଳ ପୁଣି ପଠାଯାଇପାରିବ।",
+  "plans.sale.deferred": "ଉପହାର କିମ୍ବା ପରୀକ୍ଷଣ ଅବଧି ପରେ ବିଲ୍ ଆରମ୍ଭ କରନ୍ତୁ"
 }

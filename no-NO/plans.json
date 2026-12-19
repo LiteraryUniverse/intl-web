@@ -767,5 +767,10 @@
   "way.floor": "Livsvarig Explorer",
   "way.exchanged": "Byttet",
   "way.private": "Private historier",
-  "way.saved": "Lagret til senere"
+  "way.saved": "Lagret til senere",
+  "plans.sale.year": "Første år",
+  "plans.sale.month": "Første måned",
+  "plans.sale.credit": "Tilgodebeløp for ubrukt tid",
+  "plans.sale.resend": "Returnerte gaver kan bare sendes på nytt.",
+  "plans.sale.deferred": "Start fakturering etter gave- eller prøveperioden"
 }

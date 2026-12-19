@@ -767,5 +767,10 @@
   "way.floor": "lo vitno Explorer",
   "way.exchanged": "ba'o se canja",
   "way.private": "lo sivni lisri",
-  "way.saved": "pu se sorcu te zu pilno"
+  "way.saved": "pu se sorcu te zu pilno",
+  "plans.sale.year": "pa moi nanca",
+  "plans.sale.month": "pa moi masti",
+  "plans.sale.credit": "jdima be lo na se pilno temci",
+  "plans.sale.resend": "lo se xruti ke se dunda ka'e se benji za'u re'u po'o",
+  "plans.sale.deferred": "cfari lo nu pleji ba lo nu dunda ja cipra"
 }

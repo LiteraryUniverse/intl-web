@@ -767,5 +767,10 @@
   "way.floor": "Pysyvä Explorer",
   "way.exchanged": "Vaihdettu",
   "way.private": "Yksityiset tarinat",
-  "way.saved": "Tallennettu myöhemmäksi"
+  "way.saved": "Tallennettu myöhemmäksi",
+  "plans.sale.year": "Ensimmäinen vuosi",
+  "plans.sale.month": "Ensimmäinen kuukausi",
+  "plans.sale.credit": "Hyvitys käyttämättömästä ajasta",
+  "plans.sale.resend": "Palautetut lahjat voi vain lähettää uudelleen.",
+  "plans.sale.deferred": "Aloita laskutus lahja- tai kokeilujakson jälkeen"
 }
