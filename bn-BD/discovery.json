@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "ইচ্ছাতালিকায় যোগ করুন",
+  "wishlist.saved": "আপনার ইচ্ছাতালিকায় আছে",
+  "wishlist.drops": "দাম কমলে",
+  "wishlist.finish": "গল্পটি শেষ হলে",
   "discovery.row.finishedAt": "{date, date, medium} তারিখে সমাপ্ত",
   "discovery.row.storiesCount": "{num, plural, one {#টি গল্প} other {#টি গল্প}}",
   "discover.search.hasComicAdaptation": "মাঙ্গা বা কমিকস রূপান্তর আছে",

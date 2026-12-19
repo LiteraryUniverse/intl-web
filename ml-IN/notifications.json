@@ -143,6 +143,8 @@
   "notifications.filter.default": "വായിക്കാത്തതും വായിച്ചതും",
   "notification.newMessage": "{count, plural, one {{sender} നിങ്ങൾക്ക് ഒരു സന്ദേശം അയച്ചു.} other {{sender} നിങ്ങൾക്ക് # സന്ദേശങ്ങൾ അയച്ചു.}}",
   "notification.org.invited": "{organization}-ൽ {role} ആയി ചേരാൻ {inviter} നിങ്ങളെ ക്ഷണിച്ചു.",
+  "notifications.workflow.wishlistPriceDrop": "ആഗ്രഹപ്പട്ടിക · വില കുറയുമ്പോൾ",
+  "notifications.workflow.wishlistFinish": "ആഗ്രഹപ്പട്ടിക · കഥ പൂർത്തിയാകുമ്പോൾ",
   "notifications.workflow.storyFinished": "പൂർത്തിയായ കഥകൾ",
   "notifications.workflow.organizationInvitation": "സ്ഥാപന ക്ഷണങ്ങൾ",
   "notifications.workflow.friendRequest": "സൗഹൃദ അഭ്യർത്ഥനകൾ",

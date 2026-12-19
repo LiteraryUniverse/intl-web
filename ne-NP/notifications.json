@@ -143,6 +143,8 @@
   "notifications.filter.default": "नपढिएका र पढिएका",
   "notification.newMessage": "{count, plural, one {{sender} ले तपाईंलाई सन्देश पठाउनुभयो।} other {{sender} ले तपाईंलाई # सन्देशहरू पठाउनुभयो।}}",
   "notification.org.invited": "{inviter} ले तपाईंलाई {organization} मा {role} का रूपमा सामेल हुन निम्तो दिनुभयो।",
+  "notifications.workflow.wishlistPriceDrop": "इच्छा-सूची · मूल्य घट्दा",
+  "notifications.workflow.wishlistFinish": "इच्छा-सूची · कथा पूरा हुँदा",
   "notifications.workflow.storyFinished": "पूरा भएका कथाहरू",
   "notifications.workflow.organizationInvitation": "संस्थाका निम्तोहरू",
   "notifications.workflow.friendRequest": "मित्रता अनुरोधहरू",

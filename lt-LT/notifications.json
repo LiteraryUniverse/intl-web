@@ -143,6 +143,8 @@
   "notifications.filter.default": "Neskaityti ir skaityti",
   "notification.newMessage": "{count, plural, one {{sender} atsiuntė jums žinutę.} few {{sender} atsiuntė jums # žinutes.} many {{sender} atsiuntė jums # žinutės.} other {{sender} atsiuntė jums # žinučių.}}",
   "notification.org.invited": "{inviter} pakvietė jus prisijungti prie {organization}; vaidmuo: {role}.",
+  "notifications.workflow.wishlistPriceDrop": "Pageidavimų sąrašas · Kainos sumažėjimas",
+  "notifications.workflow.wishlistFinish": "Pageidavimų sąrašas · Kai istorija bus baigta",
   "notifications.workflow.storyFinished": "Užbaigtos istorijos",
   "notifications.workflow.organizationInvitation": "Kvietimai į organizacijas",
   "notifications.workflow.friendRequest": "Kvietimai draugauti",

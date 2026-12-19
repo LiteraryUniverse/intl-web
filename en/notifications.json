@@ -143,6 +143,8 @@
   "notifications.filter.default": "Unread & read",
   "notification.newMessage": "{count, plural, one {{sender} sent you a message.} other {{sender} sent you # messages.}}",
   "notification.org.invited": "{inviter} invited you to join {organization} as {role}.",
+  "notifications.workflow.wishlistPriceDrop": "Wishlist · Price drops",
+  "notifications.workflow.wishlistFinish": "Wishlist · When the story is finished",
   "notifications.workflow.storyFinished": "Finished stories",
   "notifications.workflow.organizationInvitation": "Organization invitations",
   "notifications.workflow.friendRequest": "Friend requests",

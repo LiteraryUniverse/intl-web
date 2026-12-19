@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Lisa soovinimekirja",
+  "wishlist.saved": "Sinu soovinimekirjas",
+  "wishlist.drops": "Hinnalangused",
+  "wishlist.finish": "Kui lugu on valmis",
   "discovery.row.finishedAt": "Lõpetatud {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {# lugu} other {# lugu}}",
   "discover.search.hasComicAdaptation": "On manga- või koomiksikohandus",

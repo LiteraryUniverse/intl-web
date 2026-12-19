@@ -143,6 +143,8 @@
   "notifications.filter.default": "未読と既読",
   "notification.newMessage": "{count, plural, other {{sender}さんから#件のメッセージが届きました。}}",
   "notification.org.invited": "{inviter}さんがあなたを{organization}に{role}として招待しました。",
+  "notifications.workflow.wishlistPriceDrop": "ウィッシュリスト · 値下げ時",
+  "notifications.workflow.wishlistFinish": "ウィッシュリスト · 物語が完結したとき",
   "notifications.workflow.storyFinished": "完結した物語",
   "notifications.workflow.organizationInvitation": "組織への招待",
   "notifications.workflow.friendRequest": "友だちリクエスト",

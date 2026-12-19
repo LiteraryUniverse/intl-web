@@ -143,6 +143,8 @@
   "notifications.filter.default": "Durung & wis diwaca",
   "notification.newMessage": "{count, plural, other {{sender} ngirim # pesen marang sampeyan.}}",
   "notification.org.invited": "{inviter} ngundang sampeyan gabung ing {organization} minangka {role}.",
+  "notifications.workflow.wishlistPriceDrop": "Dhaptar kepinginan · Rega mudhun",
+  "notifications.workflow.wishlistFinish": "Dhaptar kepinginan · Nalika crita rampung",
   "notifications.workflow.storyFinished": "Crita sing wis rampung",
   "notifications.workflow.organizationInvitation": "Undhangan organisasi",
   "notifications.workflow.friendRequest": "Panjaluk kekancan",

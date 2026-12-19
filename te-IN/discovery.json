@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "కోరికల జాబితాకు జోడించండి",
+  "wishlist.saved": "మీ కోరికల జాబితాలో ఉంది",
+  "wishlist.drops": "ధర తగ్గినప్పుడు",
+  "wishlist.finish": "కథ పూర్తయినప్పుడు",
   "discovery.row.finishedAt": "{date, date, medium}న పూర్తయింది",
   "discovery.row.storiesCount": "{num, plural, one {# కథ} other {# కథలు}}",
   "discover.search.hasComicAdaptation": "మాంగా లేదా కామిక్ రూపాంతరం ఉంది",
