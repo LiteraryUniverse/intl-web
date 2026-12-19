@@ -115,5 +115,19 @@
   "audiobook.whereToListen": "Missä kuunnella",
   "audiobook.team.members": "Tiimin jäsenet",
   "audiobook.team.noMembers": "Tiimissä ei ole vielä jäseniä.",
-  "audiobook.orgFeatureDisabled": "Äänikirjat eivät ole käytössä tässä organisaatiossa."
+  "audiobook.orgFeatureDisabled": "Äänikirjat eivät ole käytössä tässä organisaatiossa.",
+  "audiobook.narration.what": "Luettava sisältö",
+  "audiobook.narration.voices": "Äänet",
+  "audiobook.narration.generate": "Luo luenta",
+  "audiobook.narration.rights": "Minulla on oikeus luetuttaa tämä teksti tekoälyäänillä.",
+  "audiobook.narration.attach": "Liitä ääni",
+  "audiobook.narration.stability": "Vakaus",
+  "audiobook.narration.similarity": "Samankaltaisuus",
+  "audiobook.narration.changed": "Tekstiä on muutettu",
+  "audiobook.narration.existing": "Nykyinen äänite",
+  "audiobook.narration.cost": "Luonti ja uudet yritykset lähettävät tekstiä ElevenLabsille ja voivat kuluttaa krediittejä.",
+  "audiobook.narration.limit": "Luku on liian pitkä",
+  "audiobook.narration.credits": "ElevenLabs-krediitit ovat lopussa",
+  "audiobook.narration.rate": "Liikaa pyyntöjä. Yritä myöhemmin uudelleen.",
+  "audiobook.narration.unconfirmed": "Ääntä ei ole vahvistettu. ElevenLabs on saattanut veloittaa sinua."
 }

@@ -115,5 +115,19 @@
   "audiobook.whereToListen": "Waar te luisteren",
   "audiobook.team.members": "Teamleden",
   "audiobook.team.noMembers": "Nog geen teamleden.",
-  "audiobook.orgFeatureDisabled": "Luisterboeken zijn niet ingeschakeld voor deze organisatie."
+  "audiobook.orgFeatureDisabled": "Luisterboeken zijn niet ingeschakeld voor deze organisatie.",
+  "audiobook.narration.what": "Wat wil je laten voorlezen?",
+  "audiobook.narration.voices": "Stemmen",
+  "audiobook.narration.generate": "Vertelling maken",
+  "audiobook.narration.rights": "Ik mag deze tekst door AI-stemmen laten voorlezen.",
+  "audiobook.narration.attach": "Audio toevoegen",
+  "audiobook.narration.stability": "Stabiliteit",
+  "audiobook.narration.similarity": "Gelijkenis",
+  "audiobook.narration.changed": "Tekst gewijzigd",
+  "audiobook.narration.existing": "Bestaande audio",
+  "audiobook.narration.cost": "Bij het genereren en opnieuw proberen wordt tekst naar ElevenLabs gestuurd. Dit kan credits kosten.",
+  "audiobook.narration.limit": "Hoofdstuk te lang",
+  "audiobook.narration.credits": "Geen ElevenLabs-tegoed meer",
+  "audiobook.narration.rate": "Te veel verzoeken. Probeer het later opnieuw.",
+  "audiobook.narration.unconfirmed": "Audio niet bevestigd. ElevenLabs heeft mogelijk al kosten in rekening gebracht."
 }

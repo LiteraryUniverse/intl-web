@@ -115,5 +115,19 @@
   "audiobook.whereToListen": "Πού να ακούσετε",
   "audiobook.team.members": "Μέλη ομάδας",
   "audiobook.team.noMembers": "Δεν υπάρχουν ακόμη μέλη στην ομάδα.",
-  "audiobook.orgFeatureDisabled": "Τα ηχητικά βιβλία δεν είναι ενεργοποιημένα για αυτόν τον οργανισμό."
+  "audiobook.orgFeatureDisabled": "Τα ηχητικά βιβλία δεν είναι ενεργοποιημένα για αυτόν τον οργανισμό.",
+  "audiobook.narration.what": "Τι θα διαβαστεί",
+  "audiobook.narration.voices": "Φωνές",
+  "audiobook.narration.generate": "Δημιουργία αφήγησης",
+  "audiobook.narration.rights": "Έχω το δικαίωμα να χρησιμοποιήσω φωνές ΤΝ για την αφήγηση αυτού του κειμένου.",
+  "audiobook.narration.attach": "Επισύναψη ήχου",
+  "audiobook.narration.stability": "Σταθερότητα",
+  "audiobook.narration.similarity": "Ομοιότητα",
+  "audiobook.narration.changed": "Το κείμενο άλλαξε",
+  "audiobook.narration.existing": "Υπάρχων ήχος",
+  "audiobook.narration.cost": "Η δημιουργία και οι επαναλήψεις στέλνουν κείμενο στο ElevenLabs και μπορεί να καταναλώσουν μονάδες.",
+  "audiobook.narration.limit": "Το κεφάλαιο είναι πολύ μεγάλο",
+  "audiobook.narration.credits": "Τελείωσαν οι μονάδες ElevenLabs",
+  "audiobook.narration.rate": "Πάρα πολλά αιτήματα. Δοκιμάστε αργότερα.",
+  "audiobook.narration.unconfirmed": "Ο ήχος δεν επιβεβαιώθηκε. Η ElevenLabs ενδέχεται να σας έχει χρεώσει."
 }

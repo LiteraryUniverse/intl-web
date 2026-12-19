@@ -115,5 +115,19 @@
   "audiobook.whereToListen": "ಎಲ್ಲಿ ಕೇಳಬೇಕು",
   "audiobook.team.members": "ತಂಡದ ಸದಸ್ಯರು",
   "audiobook.team.noMembers": "ಇನ್ನೂ ತಂಡದ ಸದಸ್ಯರಿಲ್ಲ.",
-  "audiobook.orgFeatureDisabled": "ಈ ಸಂಸ್ಥೆಗೆ ಆಡಿಯೊ ಪುಸ್ತಕಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿಲ್ಲ."
+  "audiobook.orgFeatureDisabled": "ಈ ಸಂಸ್ಥೆಗೆ ಆಡಿಯೊ ಪುಸ್ತಕಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಲಾಗಿಲ್ಲ.",
+  "audiobook.narration.what": "ಏನು ಓದಬೇಕು",
+  "audiobook.narration.voices": "ಧ್ವನಿಗಳು",
+  "audiobook.narration.generate": "ನಿರೂಪಣೆ ರಚಿಸಿ",
+  "audiobook.narration.rights": "ಈ ಪಠ್ಯವನ್ನು ಎಐ ಧ್ವನಿಗಳಲ್ಲಿ ಓದಿಸುವ ಹಕ್ಕು ನನಗಿದೆ.",
+  "audiobook.narration.attach": "ಆಡಿಯೊ ಲಗತ್ತಿಸಿ",
+  "audiobook.narration.stability": "ಸ್ಥಿರತೆ",
+  "audiobook.narration.similarity": "ಹೋಲಿಕೆ",
+  "audiobook.narration.changed": "ಪಠ್ಯ ಬದಲಾಗಿದೆ",
+  "audiobook.narration.existing": "ಈಗಿರುವ ಆಡಿಯೊ",
+  "audiobook.narration.cost": "ರಚನೆ ಮತ್ತು ಮರುಪ್ರಯತ್ನದ ವೇಳೆ ಪಠ್ಯವನ್ನು ElevenLabs ಗೆ ಕಳುಹಿಸಲಾಗುತ್ತದೆ ಮತ್ತು ಕ್ರೆಡಿಟ್‌ಗಳು ಖರ್ಚಾಗಬಹುದು.",
+  "audiobook.narration.limit": "ಅಧ್ಯಾಯ ತುಂಬಾ ಉದ್ದವಾಗಿದೆ",
+  "audiobook.narration.credits": "ElevenLabs ಕ್ರೆಡಿಟ್‌ಗಳು ಮುಗಿದಿವೆ",
+  "audiobook.narration.rate": "ತುಂಬಾ ಕೋರಿಕೆಗಳು. ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+  "audiobook.narration.unconfirmed": "ಆಡಿಯೊ ದೃಢಪಟ್ಟಿಲ್ಲ. ElevenLabs ಶುಲ್ಕ ವಿಧಿಸಿರಬಹುದು."
 }
