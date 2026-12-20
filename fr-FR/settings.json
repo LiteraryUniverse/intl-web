@@ -84,6 +84,7 @@
   "settings.resetPasswordEmailSend": "Nous vous avons envoyé des instructions sur la façon de réinitialiser votre mot de passe dans votre email.",
   "settings.theme.title": "Thématisation du site",
   "settings.theme.label": "Thème du site",
+  "settings.theme.cursors": "Utiliser les curseurs du thème dans ce navigateur",
   "settings.theme.light": "Clair",
   "settings.theme.dark": "Sombre",
   "settings.links.title": "Lien vers vos autres sites web",

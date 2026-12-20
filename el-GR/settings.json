@@ -84,6 +84,7 @@
   "settings.resetPasswordEmailSend": "Σας έχουμε στείλει οδηγίες για το πώς να επαναφέρετε τον κωδικό πρόσβασής σας στο email σας.",
   "settings.theme.title": "Θεματική επιλογή ιστότοπου",
   "settings.theme.label": "Θέμα ιστότοπου",
+  "settings.theme.cursors": "Χρήση των δεικτών του θέματος σε αυτό το πρόγραμμα περιήγησης",
   "settings.theme.light": "Φως",
   "settings.theme.dark": "Σκούρο",
   "settings.links.title": "Σύνδεσμος προς άλλους ιστοτόπους σας",

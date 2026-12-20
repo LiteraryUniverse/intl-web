@@ -6733,6 +6733,7 @@
   "settings.resetPasswordEmailSend": "Olemme lähettäneet sinulle ohjeet salasanan nollaamiseksi sähköpostiisi.",
   "settings.theme.title": "Sivuston teema",
   "settings.theme.label": "Sivuston teema",
+  "settings.theme.cursors": "Käytä tässä selaimessa teeman mukaisia osoittimia",
   "settings.theme.light": "Vaalea",
   "settings.theme.dark": "Tumma",
   "settings.links.title": "Linkki muihin verkkosivustoihisi",

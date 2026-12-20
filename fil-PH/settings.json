@@ -84,6 +84,7 @@
   "settings.resetPasswordEmailSend": "Nagpadala kami sa iyo ng mga tagubilin kung paano i-reset ang iyong password sa iyong e-mail.",
   "settings.theme.title": "Paggawa ng tema ng site",
   "settings.theme.label": "Tema ng site",
+  "settings.theme.cursors": "Gamitin ang mga cursor ng tema sa browser na ito",
   "settings.theme.light": "Maliwanag",
   "settings.theme.dark": "Madilim",
   "settings.links.title": "Link sa iyong iba pang mga website",

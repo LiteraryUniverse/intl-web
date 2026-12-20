@@ -84,6 +84,7 @@
   "settings.resetPasswordEmailSend": "Abbiamo inviato le istruzioni su come reimpostare la password alla tua e-mail.",
   "settings.theme.title": "Temi del sito",
   "settings.theme.label": "Tema sito",
+  "settings.theme.cursors": "Usa i cursori del tema in questo browser",
   "settings.theme.light": "Chiaro",
   "settings.theme.dark": "Scuro",
   "settings.links.title": "Link ai tuoi siti web",

@@ -84,6 +84,7 @@
   "settings.resetPasswordEmailSend": "Poslali jsme Vám pokyny, jak resetovat Vaše heslo na Váš e-mail.",
   "settings.theme.title": "Vzhled stránky",
   "settings.theme.label": "Motiv stránky",
+  "settings.theme.cursors": "Používat v tomto prohlížeči kurzory podle motivu",
   "settings.theme.light": "Světlý",
   "settings.theme.dark": "Tmavý",
   "settings.links.title": "Odkazy na Vaše další webové stránky",

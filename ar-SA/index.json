@@ -6733,6 +6733,7 @@
   "settings.resetPasswordEmailSend": "لقد أرسلنا لك تعليمات حول كيفية إعادة تعيين كلمة المرور إلى بريدك الإلكتروني.",
   "settings.theme.title": "تصميم الموقع",
   "settings.theme.label": "سمة الموقع",
+  "settings.theme.cursors": "استخدام مؤشرات الفأرة المتوافقة مع السمة في هذا المتصفح",
   "settings.theme.light": "فاتح",
   "settings.theme.dark": "داكن",
   "settings.links.title": "رابط إلى مواقع الويب الأخرى الخاصة بك",

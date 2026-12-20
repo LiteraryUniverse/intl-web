@@ -84,6 +84,7 @@
   "settings.resetPasswordEmailSend": "비밀번호 재설정 방법에 대한 안내 메일을 보냈습니다.",
   "settings.theme.title": "사이트 테마 설정",
   "settings.theme.label": "사이트 테마",
+  "settings.theme.cursors": "이 브라우저에서 테마에 맞는 커서 사용",
   "settings.theme.light": "밝은 테마",
   "settings.theme.dark": "어두운 테마",
   "settings.links.title": "다른 웹사이트에 대한 링크",

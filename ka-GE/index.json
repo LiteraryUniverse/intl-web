@@ -6733,6 +6733,7 @@
   "settings.resetPasswordEmailSend": "ჩვენ თქვენს ელექტრონულ ფოსტაზე გამოგიგზავნეთ ინსტრუქცია პაროლის აღდგენის შესახებ.",
   "settings.theme.title": "საიტის თემატიკა",
   "settings.theme.label": "საიტის თემა",
+  "settings.theme.cursors": "ამ ბრაუზერში თემის შესაბამისი კურსორების გამოყენება",
   "settings.theme.light": "მსუბუქი",
   "settings.theme.dark": "მუქი",
   "settings.links.title": "ბმული თქვენს სხვა ვებსაიტებზე",

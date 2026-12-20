@@ -84,6 +84,7 @@
   "settings.resetPasswordEmailSend": "Elküldtünk neked utasításokat a jelszavad visszaállításához az e-mail címedre.",
   "settings.theme.title": "Webhely témázása",
   "settings.theme.label": "Webhely téma",
+  "settings.theme.cursors": "A témához illő kurzorok használata ebben a böngészőben",
   "settings.theme.light": "Világos",
   "settings.theme.dark": "Sötét",
   "settings.links.title": "Link a másik webhelyeidre",

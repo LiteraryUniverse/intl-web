@@ -6733,6 +6733,7 @@
   "settings.resetPasswordEmailSend": "เราได้ส่งคำแนะนำในการรีเซ็ตรหัสผ่านไปยังอีเมลของคุณแล้ว",
   "settings.theme.title": "การจัดรูปแบบเว็บไซต์",
   "settings.theme.label": "ธีมของเว็บไซต์",
+  "settings.theme.cursors": "ใช้ตัวชี้เมาส์ตามธีมในเบราว์เซอร์นี้",
   "settings.theme.light": "สว่าง",
   "settings.theme.dark": "มืด",
   "settings.links.title": "ลิงก์ไปยังเว็บไซต์อื่นของคุณ",

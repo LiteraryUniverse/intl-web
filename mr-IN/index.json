@@ -6733,6 +6733,7 @@
   "settings.resetPasswordEmailSend": "आपल्याला आपला संकेतशब्द रीसेट करण्याचे निर्देश आपल्या ईमेलवर पाठविले आहे.",
   "settings.theme.title": "साइटची थीमिंग",
   "settings.theme.label": "साइट थीम",
+  "settings.theme.cursors": "या ब्राउझरमध्ये थीमनुसार कर्सर वापरा",
   "settings.theme.light": "प्रकाश",
   "settings.theme.dark": "गडद",
   "settings.links.title": "तुमच्या इतर वेबसाइटला दुवा",

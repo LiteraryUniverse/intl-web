@@ -84,6 +84,7 @@
   "settings.resetPasswordEmailSend": "Ni sendis al vi instrukciojn pri kiel remeti vian pasvorton al via retpoŝto.",
   "settings.theme.title": "Temo de la retejo",
   "settings.theme.label": "Temo de la retejo",
+  "settings.theme.cursors": "Uzi la kursorojn de la etoso en ĉi tiu retumilo",
   "settings.theme.light": "Luma",
   "settings.theme.dark": "Malhela",
   "settings.links.title": "Ligilo al viaj aliaj retejoj",

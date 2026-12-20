@@ -6733,6 +6733,7 @@
   "settings.resetPasswordEmailSend": "Mes išsiuntėme jums instrukcijas, kaip atkurti slaptažodį jūsų el. paštu.",
   "settings.theme.title": "Svetainės tematika",
   "settings.theme.label": "Svetainės tema",
+  "settings.theme.cursors": "Šioje naršyklėje naudoti temos žymeklius",
   "settings.theme.light": "Šviesi",
   "settings.theme.dark": "Tamsi",
   "settings.links.title": "Nuoroda į jūsų kitas svetaines",

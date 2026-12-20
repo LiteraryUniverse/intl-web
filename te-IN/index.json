@@ -6733,6 +6733,7 @@
   "settings.resetPasswordEmailSend": "మీ పాస్‌వర్డ్‌ను ఎలా రీసెట్ చేయాలో సూచనలను మీ ఇ-మెయిల్‌కు పంపాము.",
   "settings.theme.title": "సైట్ థీమింగ్",
   "settings.theme.label": "సైట్ థీమ్",
+  "settings.theme.cursors": "ఈ బ్రౌజర్‌లో థీమ్‌కు సరిపోయే కర్సర్‌లను ఉపయోగించండి",
   "settings.theme.light": "లైట్",
   "settings.theme.dark": "డార్క్",
   "settings.links.title": "మీ ఇతర వెబ్‌సైట్‌లకు లింక్",

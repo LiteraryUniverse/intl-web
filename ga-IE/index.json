@@ -6733,6 +6733,7 @@
   "settings.resetPasswordEmailSend": "Tá treoracha chun do phasfhocal a athshocrú seolta chugat tríd an ríomhphost curtha chugat.",
   "settings.theme.title": "Téama an tsuímh",
   "settings.theme.label": "Téama an tsuímh",
+  "settings.theme.cursors": "Úsáid cúrsóirí an téama sa bhrabhsálaí seo",
   "settings.theme.light": "Geal",
   "settings.theme.dark": "Dorcha",
   "settings.links.title": "Nasc chuig do shuíomhanna gréasáin eile",

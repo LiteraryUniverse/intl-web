@@ -84,6 +84,7 @@
   "settings.resetPasswordEmailSend": "আমি আপুনালৈ আপোনাৰ গুপ্তশব্দ পুনৰ স্থাপন কৰিবলৈ নিৰ্দেশনা প্ৰেৰণ কৰিছোঁ আপোনাৰ ই-মেইলত।",
   "settings.theme.title": "চাইটৰ থীমিং",
   "settings.theme.label": "চাইটৰ থীম",
+  "settings.theme.cursors": "এই ব্ৰাউজাৰত থীম অনুসৰি কাৰ্চাৰ ব্যৱহাৰ কৰক",
   "settings.theme.light": "আলো",
   "settings.theme.dark": "অন্ধকাৰ",
   "settings.links.title": "আপোনাৰ অন্য ওয়েবচাইটৰ লিংক",

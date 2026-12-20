@@ -84,6 +84,7 @@
   "settings.resetPasswordEmailSend": "メールでパスワードのリセット方法をお送りしました。",
   "settings.theme.title": "ウェブサイトのテーマ",
   "settings.theme.label": "ウェブサイトのテーマ",
+  "settings.theme.cursors": "このブラウザーでテーマに合わせたカーソルを使う",
   "settings.theme.light": "明るい",
   "settings.theme.dark": "暗い",
   "settings.links.title": "別のあなたのサイトにリンクする",

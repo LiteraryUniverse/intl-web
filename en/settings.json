@@ -84,6 +84,7 @@
   "settings.resetPasswordEmailSend": "We have send you instructions on how to reset your password to your e-mail.",
   "settings.theme.title": "Site theming",
   "settings.theme.label": "Site theme",
+  "settings.theme.cursors": "Use themed cursors in this browser",
   "settings.theme.light": "Light",
   "settings.theme.dark": "Dark",
   "settings.links.title": "Link to your other websites",

@@ -84,6 +84,7 @@
   "settings.resetPasswordEmailSend": "हामीले तपाईंलाई आफ्नो ईमेलमा पासवर्ड रिसेट गर्ने निर्देशनहरू पठाएका छौं।",
   "settings.theme.title": "साइट थिमिंग",
   "settings.theme.label": "साइट थिम",
+  "settings.theme.cursors": "एहि ब्राउजरमे थीमक अनुसार कर्सर प्रयोग करू",
   "settings.theme.light": "उज्यालो",
   "settings.theme.dark": "अँध्यारो",
   "settings.links.title": "तपाईंको अन्य वेबसाइटहरूमा लिंक",

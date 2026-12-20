@@ -6733,6 +6733,7 @@
   "settings.resetPasswordEmailSend": "Wir haben Ihnen eine Anleitung zum Zurücksetzen Ihres Passworts an Ihre E-Mail geschickt.",
   "settings.theme.title": "Thematisierung der Website",
   "settings.theme.label": "Thema der Seite",
+  "settings.theme.cursors": "In diesem Browser die Mauszeiger des Designs verwenden",
   "settings.theme.light": "Leicht",
   "settings.theme.dark": "Dunkel",
   "settings.links.title": "Link zu Ihren anderen Websites",

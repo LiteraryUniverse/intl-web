@@ -84,6 +84,7 @@
   "settings.resetPasswordEmailSend": "T'hem enviat instruccions sobre com restablir la teva contrasenya al teu correu electrònic.",
   "settings.theme.title": "Tema del lloc web",
   "settings.theme.label": "Tema del lloc web",
+  "settings.theme.cursors": "Utilitza els cursors del tema en aquest navegador",
   "settings.theme.light": "Clar",
   "settings.theme.dark": "Fosc",
   "settings.links.title": "Enllaç als teus altres llocs web",

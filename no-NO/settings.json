@@ -84,6 +84,7 @@
   "settings.resetPasswordEmailSend": "Vi har sendt deg instruksjoner om hvordan du tilbakestiller passordet ditt til e-posten din.",
   "settings.theme.title": "Nettstedsutforming",
   "settings.theme.label": "Nettstedsdesign",
+  "settings.theme.cursors": "Bruk temaets musepekere i denne nettleseren",
   "settings.theme.light": "Lyst",
   "settings.theme.dark": "Mørkt",
   "settings.links.title": "Lenke til dine andre nettsteder",

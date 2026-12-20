@@ -84,6 +84,7 @@
   "settings.resetPasswordEmailSend": "Мы выслали вам инструкции по восстановлению пароля на вашу электронную почту.",
   "settings.theme.title": "Темы сайта",
   "settings.theme.label": "Тема",
+  "settings.theme.cursors": "Использовать курсоры темы в этом браузере",
   "settings.theme.light": "Светлая",
   "settings.theme.dark": "Тёмная",
   "settings.links.title": "Ссылка на другие ваши сайты",

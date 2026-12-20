@@ -6733,6 +6733,7 @@
   "settings.resetPasswordEmailSend": "我們已將重設密碼的指示發送到您的電子郵件。",
   "settings.theme.title": "網站主題設定",
   "settings.theme.label": "網站主題",
+  "settings.theme.cursors": "在此瀏覽器中使用符合佈景主題的游標",
   "settings.theme.light": "亮色",
   "settings.theme.dark": "暗色",
   "settings.links.title": "連結到您的其他網站",

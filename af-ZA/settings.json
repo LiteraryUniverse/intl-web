@@ -84,6 +84,7 @@
   "settings.resetPasswordEmailSend": "Ons het instruksies gestuur oor hoe om jou wagwoord te herstel na jou e-pos.",
   "settings.theme.title": "Webwerf tematisering",
   "settings.theme.label": "Webwerf tema",
+  "settings.theme.cursors": "Gebruik temawysers in hierdie blaaier",
   "settings.theme.light": "Lig",
   "settings.theme.dark": "Donker",
   "settings.links.title": "Skakel na jou ander webwerwe",

@@ -84,6 +84,7 @@
   "settings.resetPasswordEmailSend": "ನಿಮ್ಮ ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸುವ ಸೂಚನೆಗಳನ್ನು ನಿಮ್ಮ ಇಮೇಲ್‌ಗೆ ಕಳುಹಿಸಿದ್ದೇವೆ.",
   "settings.theme.title": "ಸೈಟ್ ಥೀಮ್",
   "settings.theme.label": "ಸೈಟ್ ಥೀಮ್",
+  "settings.theme.cursors": "ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಥೀಮ್‌ಗೆ ಹೊಂದುವ ಕರ್ಸರ್‌ಗಳನ್ನು ಬಳಸಿ",
   "settings.theme.light": "ತಿಳಿ",
   "settings.theme.dark": "ಗಾಢ",
   "settings.links.title": "ನಿಮ್ಮ ಇತರ ಜಾಲತಾಣಗಳಿಗೆ ಲಿಂಕ್",
