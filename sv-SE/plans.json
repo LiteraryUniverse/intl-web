@@ -767,5 +767,10 @@
   "way.floor": "Livslång Explorer",
   "way.exchanged": "Inbytt",
   "way.private": "Privata berättelser",
-  "way.saved": "Sparad till senare"
+  "way.saved": "Sparad till senare",
+  "plans.sale.year": "Första året",
+  "plans.sale.month": "Första månaden",
+  "plans.sale.credit": "Tillgodohavande för oanvänd tid",
+  "plans.sale.resend": "Returnerade gåvor kan bara skickas igen.",
+  "plans.sale.deferred": "Börja debitera efter gåvan eller provperioden"
 }

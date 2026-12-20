@@ -767,5 +767,10 @@
   "way.floor": "Explorer vitalício",
   "way.exchanged": "Trocada",
   "way.private": "Histórias privadas",
-  "way.saved": "Guardado para mais tarde"
+  "way.saved": "Guardado para mais tarde",
+  "plans.sale.year": "Primeiro ano",
+  "plans.sale.month": "Primeiro mês",
+  "plans.sale.credit": "Crédito pelo tempo não utilizado",
+  "plans.sale.resend": "As ofertas devolvidas só podem ser reenviadas.",
+  "plans.sale.deferred": "Iniciar a faturação após a oferta ou o período experimental"
 }

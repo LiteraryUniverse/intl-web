@@ -767,5 +767,10 @@
   "way.floor": "Explorer buan",
   "way.exchanged": "Malartaithe",
   "way.private": "Scéalta príobháideacha",
-  "way.saved": "Sábháilte don am atá romhainn"
+  "way.saved": "Sábháilte don am atá romhainn",
+  "plans.sale.year": "An chéad bhliain",
+  "plans.sale.month": "An chéad mhí",
+  "plans.sale.credit": "Creidmheas as am nár úsáideadh",
+  "plans.sale.resend": "Ní féidir bronntanais a cuireadh ar ais ach a sheoladh arís.",
+  "plans.sale.deferred": "Tosaigh ag gearradh táille tar éis an bhronntanais nó na trialach"
 }

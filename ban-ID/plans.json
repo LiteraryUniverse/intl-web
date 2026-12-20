@@ -767,5 +767,10 @@
   "way.floor": "Explorer salaminipun",
   "way.exchanged": "Sampun katuker",
   "way.private": "Satua pribadi",
-  "way.saved": "Kasimpen anggén nyanan"
+  "way.saved": "Kasimpen anggén nyanan",
+  "plans.sale.year": "Warsa kapertama",
+  "plans.sale.month": "Sasih kapertama",
+  "plans.sale.credit": "Kredit galah sané durung kaanggén",
+  "plans.sale.resend": "Bebungah sané mawali wantah prasida kakirim malih.",
+  "plans.sale.deferred": "Wiwitin tagihan sasampun bebungah utawi uji coba"
 }

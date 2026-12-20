@@ -767,5 +767,10 @@
   "way.floor": "स्थायी Explorer",
   "way.exchanged": "बदलल गेल",
   "way.private": "निजी कथा",
-  "way.saved": "बादक लेल सहेजल गेल"
+  "way.saved": "बादक लेल सहेजल गेल",
+  "plans.sale.year": "पहिल साल",
+  "plans.sale.month": "पहिल मास",
+  "plans.sale.credit": "प्रयोग नहि कएल समयक जमा राशि",
+  "plans.sale.resend": "घुरि आएल उपहार केवल फेर पठाओल जा सकैत अछि।",
+  "plans.sale.deferred": "उपहार वा परीक्षण अवधि समाप्त भेला पर बिल शुरू करू"
 }

@@ -767,5 +767,10 @@
   "way.floor": "Explorer salawasé",
   "way.exchanged": "Wis diijolaké",
   "way.private": "Crita pribadi",
-  "way.saved": "Disimpen kanggo mengko"
+  "way.saved": "Disimpen kanggo mengko",
+  "plans.sale.year": "Taun kapisan",
+  "plans.sale.month": "Sasi kapisan",
+  "plans.sale.credit": "Kredit kanggo wektu sing ora dienggo",
+  "plans.sale.resend": "Bebungah sing dibalekake mung bisa dikirim maneh.",
+  "plans.sale.deferred": "Miwiti tagihan sawise bebungah utawa uji coba"
 }

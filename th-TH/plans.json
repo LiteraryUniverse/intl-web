@@ -767,5 +767,10 @@
   "way.floor": "Explorer ตลอดชีพ",
   "way.exchanged": "แลกแล้ว",
   "way.private": "เรื่องส่วนตัว",
-  "way.saved": "เก็บไว้ใช้ภายหลัง"
+  "way.saved": "เก็บไว้ใช้ภายหลัง",
+  "plans.sale.year": "ปีแรก",
+  "plans.sale.month": "เดือนแรก",
+  "plans.sale.credit": "เครดิตสำหรับเวลาที่ไม่ได้ใช้",
+  "plans.sale.resend": "ของขวัญที่ส่งคืนจะส่งต่อได้เท่านั้น",
+  "plans.sale.deferred": "เริ่มเรียกเก็บเงินหลังของขวัญหรือช่วงทดลองใช้สิ้นสุด"
 }
