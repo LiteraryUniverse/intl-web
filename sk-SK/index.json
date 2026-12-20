@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "Pokyny na obnovenie hesla sme vám poslali na váš e-mail.",
   "settings.theme.title": "Vzhľad stránky",
   "settings.theme.label": "Vzhľad stránky",
-  "settings.theme.cursors": "Kurzory v tomto prehliadači",
+  "settings.theme.cursors": "Kurzory",
   "settings.theme.cursors.system": "Systémové",
   "settings.theme.cursors.themed": "Podľa motívu",
   "settings.theme.cursors.animated": "Animované",

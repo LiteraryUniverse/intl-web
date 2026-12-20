@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "เราได้ส่งคำแนะนำในการรีเซ็ตรหัสผ่านไปยังอีเมลของคุณแล้ว",
   "settings.theme.title": "การจัดรูปแบบเว็บไซต์",
   "settings.theme.label": "ธีมของเว็บไซต์",
-  "settings.theme.cursors": "เคอร์เซอร์ในเบราว์เซอร์นี้",
+  "settings.theme.cursors": "เคอร์เซอร์",
   "settings.theme.cursors.system": "ตามระบบ",
   "settings.theme.cursors.themed": "ตามธีม",
   "settings.theme.cursors.animated": "แบบเคลื่อนไหว",

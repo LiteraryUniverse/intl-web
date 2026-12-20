@@ -84,7 +84,7 @@
   "settings.resetPasswordEmailSend": "ჩვენ თქვენს ელექტრონულ ფოსტაზე გამოგიგზავნეთ ინსტრუქცია პაროლის აღდგენის შესახებ.",
   "settings.theme.title": "საიტის თემატიკა",
   "settings.theme.label": "საიტის თემა",
-  "settings.theme.cursors": "კურსორები ამ ბრაუზერში",
+  "settings.theme.cursors": "კურსორები",
   "settings.theme.cursors.system": "სისტემური",
   "settings.theme.cursors.themed": "თემის მიხედვით",
   "settings.theme.cursors.animated": "ანიმაციური",

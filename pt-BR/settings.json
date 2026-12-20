@@ -84,7 +84,7 @@
   "settings.resetPasswordEmailSend": "Enviamos-lhe instruções sobre como redefinir sua senha para seu e-mail.",
   "settings.theme.title": "Temas do site",
   "settings.theme.label": "Tema do site",
-  "settings.theme.cursors": "Cursores neste navegador",
+  "settings.theme.cursors": "Cursores",
   "settings.theme.cursors.system": "Do sistema",
   "settings.theme.cursors.themed": "Do tema",
   "settings.theme.cursors.animated": "Animados",

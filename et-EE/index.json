@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "Oleme saatnud sulle e-kirjaga juhised, kuidas lähtestada oma parool.",
   "settings.theme.title": "Veebisaidi kujundus",
   "settings.theme.label": "Veebisaidi teema",
-  "settings.theme.cursors": "Selle brauseri kursorid",
+  "settings.theme.cursors": "Kursorid",
   "settings.theme.cursors.system": "Süsteemi omad",
   "settings.theme.cursors.themed": "Teema järgi",
   "settings.theme.cursors.animated": "Animeeritud",

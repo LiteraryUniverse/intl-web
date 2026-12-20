@@ -84,7 +84,7 @@
   "settings.resetPasswordEmailSend": "Kami telah mengirimkan instruksi tentang cara mengatur ulang kata sandi Anda ke email Anda.",
   "settings.theme.title": "Pembuatan tema situs",
   "settings.theme.label": "Tema situs",
-  "settings.theme.cursors": "Kursor di peramban ini",
+  "settings.theme.cursors": "Kursor",
   "settings.theme.cursors.system": "Sistem",
   "settings.theme.cursors.themed": "Sesuai tema",
   "settings.theme.cursors.animated": "Beranimasi",

@@ -84,7 +84,7 @@
   "settings.resetPasswordEmailSend": "Ni sendis al vi instrukciojn pri kiel remeti vian pasvorton al via retpoŝto.",
   "settings.theme.title": "Temo de la retejo",
   "settings.theme.label": "Temo de la retejo",
-  "settings.theme.cursors": "Kursoroj en ĉi tiu retumilo",
+  "settings.theme.cursors": "Kursoroj",
   "settings.theme.cursors.system": "Sistemaj",
   "settings.theme.cursors.themed": "Laŭ la etoso",
   "settings.theme.cursors.animated": "Movbildaj",

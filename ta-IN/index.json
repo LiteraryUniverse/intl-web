@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "உங்கள் கடவுச்சொல்லை மீட்டமைப்பது எப்படி என்பதற்கான வழிமுறைகளை உங்கள் மின்னஞ்சலுக்கு அனுப்பியுள்ளோம்.",
   "settings.theme.title": "தள கருப்பொருள் அமைத்தல்",
   "settings.theme.label": "தளக் கருப்பொருள்",
-  "settings.theme.cursors": "இந்த உலாவியின் சுட்டிகள்",
+  "settings.theme.cursors": "சுட்டிகள்",
   "settings.theme.cursors.system": "கணினியின் இயல்புநிலை",
   "settings.theme.cursors.themed": "தீமுக்கு ஏற்ப",
   "settings.theme.cursors.animated": "அசைவூட்டப்பட்டவை",

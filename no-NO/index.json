@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "Vi har sendt deg instruksjoner om hvordan du tilbakestiller passordet ditt til e-posten din.",
   "settings.theme.title": "Nettstedsutforming",
   "settings.theme.label": "Nettstedsdesign",
-  "settings.theme.cursors": "Pekere i denne nettleseren",
+  "settings.theme.cursors": "Pekere",
   "settings.theme.cursors.system": "Systemets",
   "settings.theme.cursors.themed": "Etter tema",
   "settings.theme.cursors.animated": "Animerte",

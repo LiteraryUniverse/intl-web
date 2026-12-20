@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "Poslali jsme Vám pokyny, jak resetovat Vaše heslo na Váš e-mail.",
   "settings.theme.title": "Vzhled stránky",
   "settings.theme.label": "Motiv stránky",
-  "settings.theme.cursors": "Kurzory v tomto prohlížeči",
+  "settings.theme.cursors": "Kurzory",
   "settings.theme.cursors.system": "Systémové",
   "settings.theme.cursors.themed": "Podle motivu",
   "settings.theme.cursors.animated": "Animované",

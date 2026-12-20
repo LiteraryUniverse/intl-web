@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "We have send you instructions on how to reset your password to your e-mail.",
   "settings.theme.title": "Site theming",
   "settings.theme.label": "Site theme",
-  "settings.theme.cursors": "Cursors in this browser",
+  "settings.theme.cursors": "Cursors",
   "settings.theme.cursors.system": "System",
   "settings.theme.cursors.themed": "Themed",
   "settings.theme.cursors.animated": "Animated",

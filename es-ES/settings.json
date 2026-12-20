@@ -84,7 +84,7 @@
   "settings.resetPasswordEmailSend": "Te hemos enviado al correo instrucciones sobre cómo restablecer tu contraseña.",
   "settings.theme.title": "Tema del sitio",
   "settings.theme.label": "Tema del sitio",
-  "settings.theme.cursors": "Cursores en este navegador",
+  "settings.theme.cursors": "Cursores",
   "settings.theme.cursors.system": "Del sistema",
   "settings.theme.cursors.themed": "Del tema",
   "settings.theme.cursors.animated": "Animados",

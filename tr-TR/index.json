@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "Şifrenizi sıfırlamanız için size e-posta ile talimatlar gönderdik.",
   "settings.theme.title": "Site temaları",
   "settings.theme.label": "Site teması",
-  "settings.theme.cursors": "Bu tarayıcıdaki imleçler",
+  "settings.theme.cursors": "İmleçler",
   "settings.theme.cursors.system": "Sistem",
   "settings.theme.cursors.themed": "Temaya göre",
   "settings.theme.cursors.animated": "Hareketli",

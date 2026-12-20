@@ -84,7 +84,7 @@
   "settings.resetPasswordEmailSend": "Nous vous avons envoyé des instructions sur la façon de réinitialiser votre mot de passe dans votre email.",
   "settings.theme.title": "Thématisation du site",
   "settings.theme.label": "Thème du site",
-  "settings.theme.cursors": "Curseurs dans ce navigateur",
+  "settings.theme.cursors": "Curseurs",
   "settings.theme.cursors.system": "Du système",
   "settings.theme.cursors.themed": "Du thème",
   "settings.theme.cursors.animated": "Animés",

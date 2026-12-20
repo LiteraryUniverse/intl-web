@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "Σας έχουμε στείλει οδηγίες για το πώς να επαναφέρετε τον κωδικό πρόσβασής σας στο email σας.",
   "settings.theme.title": "Θεματική επιλογή ιστότοπου",
   "settings.theme.label": "Θέμα ιστότοπου",
-  "settings.theme.cursors": "Δείκτες σε αυτό το πρόγραμμα περιήγησης",
+  "settings.theme.cursors": "Δείκτες",
   "settings.theme.cursors.system": "Συστήματος",
   "settings.theme.cursors.themed": "Σύμφωνα με το θέμα",
   "settings.theme.cursors.animated": "Κινούμενοι",

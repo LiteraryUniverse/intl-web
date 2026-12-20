@@ -84,7 +84,7 @@
   "settings.resetPasswordEmailSend": "Vi har sendt dig instruktioner om, hvordan du nulstiller din adgangskode til din e-mail.",
   "settings.theme.title": "Websteds-tema",
   "settings.theme.label": "Websteds-tema",
-  "settings.theme.cursors": "Markører i denne browser",
+  "settings.theme.cursors": "Markører",
   "settings.theme.cursors.system": "Systemets",
   "settings.theme.cursors.themed": "Efter tema",
   "settings.theme.cursors.animated": "Animerede",

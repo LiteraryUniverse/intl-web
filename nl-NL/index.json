@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "We hebben je instructies gestuurd over hoe je je wachtwoord kunt resetten naar je e-mailadres.",
   "settings.theme.title": "Thema van de site",
   "settings.theme.label": "Site-thema",
-  "settings.theme.cursors": "Cursors in deze browser",
+  "settings.theme.cursors": "Cursors",
   "settings.theme.cursors.system": "Van het systeem",
   "settings.theme.cursors.themed": "Volgens thema",
   "settings.theme.cursors.animated": "Geanimeerd",
