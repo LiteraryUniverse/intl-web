@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "हामीले तपाईंलाई आफ्नो ईमेलमा पासवर्ड रिसेट गर्ने निर्देशनहरू पठाएका छौं।",
   "settings.theme.title": "साइट थिमिंग",
   "settings.theme.label": "साइट थिम",
-  "settings.theme.cursors": "एहि ब्राउजरमे कर्सर",
+  "settings.theme.cursors": "कर्सर",
   "settings.theme.cursors.system": "सिस्टमक",
   "settings.theme.cursors.themed": "थीमक अनुसार",
   "settings.theme.cursors.animated": "एनिमेटेड",

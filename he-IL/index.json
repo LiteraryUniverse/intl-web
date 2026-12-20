@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "שלחנו לך הוראות כיצד לאפס את הסיסמה שלך לכתובת הדוא\"ל שלך.",
   "settings.theme.title": "עיצוב האתר",
   "settings.theme.label": "ערכת נושא לאתר",
-  "settings.theme.cursors": "סמנים בדפדפן זה",
+  "settings.theme.cursors": "סמנים",
   "settings.theme.cursors.system": "של המערכת",
   "settings.theme.cursors.themed": "לפי ערכת הנושא",
   "settings.theme.cursors.animated": "מונפשים",

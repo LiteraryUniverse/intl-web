@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "ཁྱེད་ཀྱི་གསང་ཚིག་སླར་སྒྲིག་བྱེད་སྟངས་ཀྱི་ལམ་སྟོན་ཁྱེད་ཀྱི་གློག་འཕྲིན་ལ་བཏང་ཟིན།",
   "settings.theme.title": "དྲ་ཚིགས་ཀྱི་བརྗོད་གཞི།",
   "settings.theme.label": "དྲ་ཚིགས་ཀྱི་བརྗོད་གཞི།",
-  "settings.theme.cursors": "བཤར་ཆས་འདིའི་སྟོན་རྟགས།",
+  "settings.theme.cursors": "སྟོན་རྟགས།",
   "settings.theme.cursors.system": "མ་ལག",
   "settings.theme.cursors.themed": "བརྗོད་གཞི་ལྟར།",
   "settings.theme.cursors.animated": "འགུལ་རིས་ཅན།",

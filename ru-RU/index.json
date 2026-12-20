@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "Мы выслали вам инструкции по восстановлению пароля на вашу электронную почту.",
   "settings.theme.title": "Темы сайта",
   "settings.theme.label": "Тема",
-  "settings.theme.cursors": "Курсоры в этом браузере",
+  "settings.theme.cursors": "Курсоры",
   "settings.theme.cursors.system": "Системные",
   "settings.theme.cursors.themed": "В стиле темы",
   "settings.theme.cursors.animated": "Анимированные",

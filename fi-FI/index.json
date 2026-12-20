@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "Olemme lähettäneet sinulle ohjeet salasanan nollaamiseksi sähköpostiisi.",
   "settings.theme.title": "Sivuston teema",
   "settings.theme.label": "Sivuston teema",
-  "settings.theme.cursors": "Tämän selaimen osoittimet",
+  "settings.theme.cursors": "Osoittimet",
   "settings.theme.cursors.system": "Järjestelmän",
   "settings.theme.cursors.themed": "Teeman mukaiset",
   "settings.theme.cursors.animated": "Animoidut",

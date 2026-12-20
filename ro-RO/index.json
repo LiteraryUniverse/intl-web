@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "Ți-am trimis instrucțiuni despre cum să-ți resetezi parola pe adresa ta de e-mail.",
   "settings.theme.title": "Tematica site-ului",
   "settings.theme.label": "Tematica site-ului",
-  "settings.theme.cursors": "Cursoare în acest browser",
+  "settings.theme.cursors": "Cursoare",
   "settings.theme.cursors.system": "Ale sistemului",
   "settings.theme.cursors.themed": "Conform temei",
   "settings.theme.cursors.animated": "Animate",

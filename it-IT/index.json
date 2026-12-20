@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "Abbiamo inviato le istruzioni su come reimpostare la password alla tua e-mail.",
   "settings.theme.title": "Temi del sito",
   "settings.theme.label": "Tema sito",
-  "settings.theme.cursors": "Cursori in questo browser",
+  "settings.theme.cursors": "Cursori",
   "settings.theme.cursors.system": "Di sistema",
   "settings.theme.cursors.themed": "Del tema",
   "settings.theme.cursors.animated": "Animati",

@@ -6733,7 +6733,7 @@
   "settings.resetPasswordEmailSend": "Chúng tôi đã gửi cho bạn hướng dẫn về cách đặt lại mật khẩu qua email.",
   "settings.theme.title": "Giao diện trang web",
   "settings.theme.label": "Giao diện trang web",
-  "settings.theme.cursors": "Con trỏ trong trình duyệt này",
+  "settings.theme.cursors": "Con trỏ",
   "settings.theme.cursors.system": "Theo hệ thống",
   "settings.theme.cursors.themed": "Theo giao diện",
   "settings.theme.cursors.animated": "Có hiệu ứng động",

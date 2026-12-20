@@ -84,7 +84,7 @@
   "settings.resetPasswordEmailSend": "Ми надіслали вам на електронну пошту інструкції про те, як скинути пароль.",
   "settings.theme.title": "Тематика сайту",
   "settings.theme.label": "Тема сайту",
-  "settings.theme.cursors": "Курсори в цьому браузері",
+  "settings.theme.cursors": "Курсори",
   "settings.theme.cursors.system": "Системні",
   "settings.theme.cursors.themed": "Відповідно до теми",
   "settings.theme.cursors.animated": "Анімовані",
