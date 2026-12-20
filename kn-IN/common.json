@@ -151,6 +151,7 @@
   "common.legal.privacy.short": "ಗೌಪ್ಯತೆ",
   "common.legal.organizationTerms": "ಸಂಸ್ಥೆಯ ನಿಯಮಗಳು",
   "common.legal.organizationPublishingAgreement": "ಸಂಸ್ಥೆಯ ಪ್ರಕಾಶನ ಒಪ್ಪಂದ",
+  "common.legal.refunds": "ಮರುಪಾವತಿಗಳು",
   "common.legal.tos": "ಸೇವೆಗಳ ನಿಯಮಗಳು",
   "common.legal.tos.short": "ನಿಯಮಗಳು",
   "common.legal.versionDisplay": "{type, select,\n    tos {ಸೇವೆಗಳ ನಿಯಮಗಳು}\n    community {ಸಮುದಾಯದ ಮಾರ್ಗದರ್ಶಿಕೆಗಳು}\n    privacy {ಗೌಪ್ಯತೆ ನೀತಿ}\n    copyright {ಹಕ್ಕುಸ್ವಾಮ್ಯ ಒಪ್ಪಂದ}\n    publishingAgreement {ಪ್ರಕಾಶನ ಒಪ್ಪಂದ}\n    cookies {ಕುಕೀಗಳ ಬಗ್ಗೆ}\n    organizationTerms {ಸಂಸ್ಥೆಯ ನಿಯಮಗಳು}\n    organizationPublishingAgreement {ಸಂಸ್ಥೆಯ ಪ್ರಕಾಶನ ಒಪ್ಪಂದ}\n    other {ಒಪ್ಪಂದ}\n  } ಆವೃತ್ತಿ {version} - {date, date}",

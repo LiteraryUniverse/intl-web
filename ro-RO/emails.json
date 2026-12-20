@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} a acceptat abonamentul {tier} pe care l-ai trimis. Perioada de {months, plural, one {# lună} few {# luni} other {# de luni}} a început astăzi.",
   "email.gift.declined.subject": "{recipient} a refuzat cadoul tău",
   "email.gift.declined.title": "Cadoul tău a fost refuzat",
-  "email.gift.declined.details": "{recipient} a refuzat abonamentul {tier} pe care l-ai trimis. Primești toți banii înapoi; de obicei, banii ajung în câteva zile.",
+  "email.gift.declined.details": "{recipient} a refuzat abonamentul {tier} pe care l-ai trimis. Cadoul este din nou al tău: trimite-l altcuiva sau folosește-l chiar tu.",
   "email.gift.expired.subject": "Cadoul tău pentru {recipient} nu a fost acceptat",
   "email.gift.expired.title": "Cadoul tău nu a fost acceptat la timp",
-  "email.gift.expired.details": "{recipient} nu a acceptat abonamentul {tier} pe care l-ai trimis. Primești toți banii înapoi; de obicei, banii ajung în câteva zile.",
+  "email.gift.expired.details": "{recipient} nu a acceptat abonamentul {tier} pe care l-ai trimis. Cadoul este din nou al tău: trimite-l altcuiva sau folosește-l chiar tu.",
   "email.gift.sender.cta": "Vezi cadourile mele"
 }

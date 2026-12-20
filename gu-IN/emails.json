@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient}એ તમે મોકલેલું {tier} સભ્યપદ સ્વીકાર્યું છે. તેમનું {months, plural, one {# મહિનાનું} other {# મહિનાનું}} સભ્યપદ આજથી શરૂ થયું છે.",
   "email.gift.declined.subject": "{recipient}એ તમારી ભેટ નકારી",
   "email.gift.declined.title": "તમારી ભેટ નકારવામાં આવી",
-  "email.gift.declined.details": "{recipient}એ તમે મોકલેલું {tier} સભ્યપદ નકાર્યું છે. તમને પૂરું રિફંડ મળશે; પૈસા સામાન્ય રીતે થોડા દિવસોમાં પાછા આવી જાય છે.",
+  "email.gift.declined.details": "{recipient}એ તમે મોકલેલું {tier} સભ્યપદ નકાર્યું છે. ભેટ ફરી તમારી છે: તેને બીજા કોઈને મોકલો અથવા જાતે વાપરો.",
   "email.gift.expired.subject": "{recipient}ને મોકલેલી તમારી ભેટ સ્વીકારવામાં આવી નથી",
   "email.gift.expired.title": "તમારી ભેટ સમયસર સ્વીકારવામાં આવી નથી",
-  "email.gift.expired.details": "{recipient}એ તમે મોકલેલું {tier} સભ્યપદ સ્વીકાર્યું નથી. તમને પૂરું રિફંડ મળશે; પૈસા સામાન્ય રીતે થોડા દિવસોમાં પાછા આવી જાય છે.",
+  "email.gift.expired.details": "{recipient}એ તમે મોકલેલું {tier} સભ્યપદ સ્વીકાર્યું નથી. ભેટ ફરી તમારી છે: તેને બીજા કોઈને મોકલો અથવા જાતે વાપરો.",
   "email.gift.sender.cta": "મારી ભેટો જુઓ"
 }

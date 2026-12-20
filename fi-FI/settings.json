@@ -68,6 +68,7 @@
   "settings.age.title": "Ikäsi",
   "settings.age.explicit": "Näytä yksiselitteinen sisältö (ikäluokitus 21+)",
   "settings.age.birthday": "Syntymäaika",
+  "settings.age.correction": "Voit korjata syntymäaikasi kerran 72 tunnin kuluessa rekisteröitymisestä.",
   "settings.age.usage": "Tämä tieto pysyy yksityisenä. Olemme lain mukaan velvollisia kysymään ikääsi. Käytämme näitä tietoja alustan analytiikkaan, näytämme sisältöä ikärajan perusteella ja anonymisoituun analytiikkaan luojiin päin, kun luet heidän tarinoitaan.",
   "settings.country.title": "Maasi",
   "settings.country.usage": "Olemme lain mukaan velvollisia kysymään maatasi vastataksemme hallituksen tiedusteluihin. Käytämme näitä tietoja alustan analytiikkaan ja anonymisoituun analytiikkaan luojiin päin, kun luet heidän tarinoitaan. Voit halutessasi näyttää tämän tiedon profiilissasi.",

@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} ਨੇ ਤੁਹਾਡੀ ਭੇਜੀ {tier} ਮੈਂਬਰਸ਼ਿਪ ਸਵੀਕਾਰ ਕਰ ਲਈ। ਉਨ੍ਹਾਂ ਦੀ {months, plural, one {# ਮਹੀਨੇ} other {# ਮਹੀਨਿਆਂ}} ਦੀ ਮਿਆਦ ਅੱਜ ਸ਼ੁਰੂ ਹੋ ਗਈ।",
   "email.gift.declined.subject": "{recipient} ਨੇ ਤੁਹਾਡੇ ਤੋਹਫ਼ੇ ਤੋਂ ਇਨਕਾਰ ਕਰ ਦਿੱਤਾ",
   "email.gift.declined.title": "ਤੁਹਾਡੇ ਤੋਹਫ਼ੇ ਤੋਂ ਇਨਕਾਰ ਕਰ ਦਿੱਤਾ ਗਿਆ",
-  "email.gift.declined.details": "{recipient} ਨੇ ਤੁਹਾਡੀ ਭੇਜੀ {tier} ਮੈਂਬਰਸ਼ਿਪ ਤੋਂ ਇਨਕਾਰ ਕਰ ਦਿੱਤਾ। ਤੁਹਾਨੂੰ ਪੂਰਾ ਰਿਫੰਡ ਮਿਲੇਗਾ; ਪੈਸੇ ਆਮ ਤੌਰ ’ਤੇ ਕੁਝ ਦਿਨਾਂ ਵਿੱਚ ਵਾਪਸ ਆ ਜਾਂਦੇ ਹਨ।",
+  "email.gift.declined.details": "{recipient} ਨੇ ਤੁਹਾਡੀ ਭੇਜੀ {tier} ਮੈਂਬਰਸ਼ਿਪ ਤੋਂ ਇਨਕਾਰ ਕਰ ਦਿੱਤਾ। ਤੋਹਫ਼ਾ ਮੁੜ ਤੁਹਾਡਾ ਹੈ: ਇਸਨੂੰ ਕਿਸੇ ਹੋਰ ਨੂੰ ਭੇਜੋ ਜਾਂ ਖ਼ੁਦ ਵਰਤੋ।",
   "email.gift.expired.subject": "{recipient} ਲਈ ਤੁਹਾਡਾ ਤੋਹਫ਼ਾ ਸਵੀਕਾਰ ਨਹੀਂ ਕੀਤਾ ਗਿਆ",
   "email.gift.expired.title": "ਤੁਹਾਡਾ ਤੋਹਫ਼ਾ ਸਮੇਂ ਸਿਰ ਸਵੀਕਾਰ ਨਹੀਂ ਕੀਤਾ ਗਿਆ",
-  "email.gift.expired.details": "{recipient} ਨੇ ਤੁਹਾਡੀ ਭੇਜੀ {tier} ਮੈਂਬਰਸ਼ਿਪ ਸਵੀਕਾਰ ਨਹੀਂ ਕੀਤੀ। ਤੁਹਾਨੂੰ ਪੂਰਾ ਰਿਫੰਡ ਮਿਲੇਗਾ; ਪੈਸੇ ਆਮ ਤੌਰ ’ਤੇ ਕੁਝ ਦਿਨਾਂ ਵਿੱਚ ਵਾਪਸ ਆ ਜਾਂਦੇ ਹਨ।",
+  "email.gift.expired.details": "{recipient} ਨੇ ਤੁਹਾਡੀ ਭੇਜੀ {tier} ਮੈਂਬਰਸ਼ਿਪ ਸਵੀਕਾਰ ਨਹੀਂ ਕੀਤੀ। ਤੋਹਫ਼ਾ ਮੁੜ ਤੁਹਾਡਾ ਹੈ: ਇਸਨੂੰ ਕਿਸੇ ਹੋਰ ਨੂੰ ਭੇਜੋ ਜਾਂ ਖ਼ੁਦ ਵਰਤੋ।",
   "email.gift.sender.cta": "ਮੇਰੇ ਤੋਹਫ਼ੇ ਦੇਖੋ"
 }

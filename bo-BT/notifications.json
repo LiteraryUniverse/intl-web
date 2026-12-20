@@ -260,7 +260,7 @@
   "notification.gift.received": "{sender} sent you a gift: {months, plural, one {# month} other {# months}} of {tier}.",
   "notification.gift.reminder": "A gift from {sender} is still waiting for you: {months, plural, one {# month} other {# months}} of {tier}.",
   "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
-  "notification.gift.declined": "{recipient} declined your gift. You are refunded in full.",
-  "notification.gift.expired": "Your gift to {recipient} was not claimed in time. You are refunded in full.",
+  "notification.gift.declined": "{recipient} ནས་ཁྱེད་ཀྱི་ལེགས་སྐྱེས་དགག་སོང་། ཁྱེད་ཀྱིས་དེ་མི་གཞན་ཞིག་ལ་གཏོང་བའམ་རང་ཉིད་ཀྱིས་བེད་སྤྱོད་བྱེད་ཆོག",
+  "notification.gift.expired": "ཁྱེད་ཀྱིས་ {recipient} ལ་བཏང་བའི་ལེགས་སྐྱེས་དེ་དུས་ཐོག་ཏུ་མ་བླངས། ཁྱེད་ཀྱིས་དེ་མི་གཞན་ཞིག་ལ་གཏོང་བའམ་རང་ཉིད་ཀྱིས་བེད་སྤྱོད་བྱེད་ཆོག",
   "notifications.workflow.gift": "Gifts"
 }

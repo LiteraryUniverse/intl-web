@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} ha acceptat la membresia {tier} que vas enviar. El seu període de {months, plural, one {# mes} other {# mesos}} ha començat avui.",
   "email.gift.declined.subject": "{recipient} ha rebutjat el teu regal",
   "email.gift.declined.title": "El teu regal s'ha rebutjat",
-  "email.gift.declined.details": "{recipient} ha rebutjat la membresia {tier} que vas enviar. Rebràs el reemborsament íntegre; els diners solen arribar en pocs dies.",
+  "email.gift.declined.details": "{recipient} ha rebutjat la membresia {tier} que vas enviar. El regal torna a ser teu: envia'l a una altra persona o fes-lo servir tu.",
   "email.gift.expired.subject": "El teu regal per a {recipient} no s'ha acceptat",
   "email.gift.expired.title": "El teu regal no s'ha acceptat a temps",
-  "email.gift.expired.details": "{recipient} no ha acceptat la membresia {tier} que vas enviar. Rebràs el reemborsament íntegre; els diners solen arribar en pocs dies.",
+  "email.gift.expired.details": "{recipient} no ha acceptat la membresia {tier} que vas enviar. El regal torna a ser teu: envia'l a una altra persona o fes-lo servir tu.",
   "email.gift.sender.cta": "Veure els meus regals"
 }

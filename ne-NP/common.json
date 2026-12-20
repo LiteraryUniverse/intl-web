@@ -151,6 +151,7 @@
   "common.legal.privacy.short": "गोपनीयता",
   "common.legal.organizationTerms": "संस्थाका सर्तहरू",
   "common.legal.organizationPublishingAgreement": "संस्थाको प्रकाशन सम्झौता",
+  "common.legal.refunds": "रकम फिर्ता",
   "common.legal.tos": "सेवा को नियम",
   "common.legal.tos.short": "नियमहरू",
   "common.legal.versionDisplay": "{type, select,\n    tos {सेवाका सर्तहरू}\n    community {समुदाय दिशानिर्देशहरू}\n    privacy {गोपनीयता नीति}\n    copyright {प्रतिलिपि अधिकार सम्झौता}\n    publishingAgreement {प्रकाशन सम्झौता}\n    cookies {कुकीहरूबारे}\n    organizationTerms {संस्थाका सर्तहरू}\n    organizationPublishingAgreement {संस्थाको प्रकाशन सम्झौता}\n    other {सम्झौता}\n  } संस्करण {version} - {date, date}",

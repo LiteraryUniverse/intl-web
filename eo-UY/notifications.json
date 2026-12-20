@@ -260,7 +260,7 @@
   "notification.gift.received": "{sender} sendis al vi donacon: {months, plural, one {# monato} other {# monatoj}} da membreco {tier}.",
   "notification.gift.reminder": "Donaco de {sender} ankoraŭ atendas vin: {months, plural, one {# monato} other {# monatoj}} da membreco {tier}.",
   "notification.gift.claimed": "{recipient} akceptis vian donacon: membreco {tier}.",
-  "notification.gift.declined": "{recipient} rifuzis vian donacon. Vi ricevos plenan repagon.",
-  "notification.gift.expired": "Via donaco al {recipient} ne estis akceptita ĝustatempe. Vi ricevos plenan repagon.",
+  "notification.gift.declined": "{recipient} rifuzis vian donacon. Vi povas sendi ĝin al iu alia aŭ uzi ĝin mem.",
+  "notification.gift.expired": "Via donaco al {recipient} ne estis akceptita ĝustatempe. Vi povas sendi ĝin al iu alia aŭ uzi ĝin mem.",
   "notifications.workflow.gift": "Donacoj"
 }

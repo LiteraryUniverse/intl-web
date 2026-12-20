@@ -68,6 +68,7 @@
   "settings.age.title": "Din alder",
   "settings.age.explicit": "Vis eksplisitt innhold (aldersgrense 21+)",
   "settings.age.birthday": "Fødselsdato",
+  "settings.age.correction": "Du kan rette fødselsdatoen din én gang innen 72 timer etter registrering.",
   "settings.age.usage": "Denne informasjonen vil forbli privat. Vi er juridisk forpliktet til å spørre om alderen din. Vi bruker disse dataene til plattformanalyse, visning av innhold basert på aldersgrenser og anonymisert analyse for skaperne når du leser historiene deres.",
   "settings.country.title": "Ditt land",
   "settings.country.usage": "Vi er juridisk forpliktet til å spørre om landet ditt for å svare på henvendelser fra myndighetene. Vi bruker disse dataene til plattformanalyse og anonymisert analyse for skaperne når du leser historiene deres. Hvis du ønsker det, kan du vise denne informasjonen på profilen din.",

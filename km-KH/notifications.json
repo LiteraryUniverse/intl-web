@@ -260,7 +260,7 @@
   "notification.gift.received": "{sender} sent you a gift: {months, plural, one {# month} other {# months}} of {tier}.",
   "notification.gift.reminder": "A gift from {sender} is still waiting for you: {months, plural, one {# month} other {# months}} of {tier}.",
   "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
-  "notification.gift.declined": "{recipient} declined your gift. You are refunded in full.",
-  "notification.gift.expired": "Your gift to {recipient} was not claimed in time. You are refunded in full.",
+  "notification.gift.declined": "{recipient} បានបដិសេធអំណោយរបស់អ្នក។ អ្នកអាចផ្ញើវាទៅអ្នកផ្សេង ឬប្រើវាដោយខ្លួនឯង។",
+  "notification.gift.expired": "អំណោយរបស់អ្នកសម្រាប់ {recipient} មិនត្រូវបានទទួលយកទាន់ពេលទេ។ អ្នកអាចផ្ញើវាទៅអ្នកផ្សេង ឬប្រើវាដោយខ្លួនឯង។",
   "notifications.workflow.gift": "Gifts"
 }

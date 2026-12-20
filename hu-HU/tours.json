@@ -104,7 +104,7 @@
     "title": "A személyes könyvtárad",
     "continueReading": {
       "title": "Olvasás folytatása",
-      "content": "Üdvözlünk a személyes könyvtáradban! Itt látod azokat a történeteket és univerzumokat, amelyeket azért adtál hozzá, hogy kövesd, hol tartasz az olvasásban. Az Olvasás folytatása rész a legutóbb megnyitott tartalmakat mutatja, így könnyen folytathatod ott, ahol abbahagytad."
+      "content": "Térj vissza egy nemrég olvasott történet vagy képregény könyvjelzőjéhez."
     },
     "all": {
       "title": "A teljes könyvtárad",
@@ -197,8 +197,8 @@
       "content": "Ez a történeted irányítóközpontja, ahol az elbeszélésed minden részletét kezelheted. Itt írhatsz fejezeteket, rendezheted a történeted szerkezetét, együtt dolgozhatsz másokkal, és követheted a haladásodat. Nézzük meg a legfontosabb funkciókat."
     },
     "addChapter": {
-      "title": "Új fejezetek hozzáadása",
-      "content": "Itt adhatsz új fejezeteket a történetedhez. Új fejezet létrehozásához kattints az „Új fejezet” gombra. A történet automatikusan a megfelelő sorrendbe rendezi a fejezeteket. A fejezetlista aljáról is hozzáadhatsz fejezeteket."
+      "title": "Új fejezet",
+      "content": "Adj hozzá egy fejezetet, majd nyisd meg, és kezdj írni."
     },
     "statistics": {
       "title": "Kövesd a haladásodat",
@@ -288,12 +288,12 @@
       "content": "Válts teljes képernyős módra, hogy a lehető legnagyobb legyen az írófelületed, és semmi ne vonja el a figyelmedet. Tökéletes az elmélyült íráshoz."
     },
     "saveButton": {
-      "title": "Mentsd el a munkádat",
-      "content": "A piszkozatod automatikusan mentődik. A munkád gépelés közben is mentésre kerül, de bármikor kézzel is elmentheted."
+      "title": "Mentés",
+      "content": "A piszkozat mentése nem teszi közzé a szöveget."
     },
     "publishMenu": {
-      "title": "Közzétételi lehetőségek",
-      "content": "Ha elkészültél a piszkozattal, ideje létrehozni egy változatot. Készíthetsz változatot a bétaolvasóknak vagy a nagyközönségnek. Ha a közzététel mellett döntesz, te határozod meg, mikor válik elérhetővé a fejezet."
+      "title": "További mentési lehetőségek",
+      "content": "A „Béta” lehetőséggel a bétaolvasókkal oszthatod meg a változatot, a „Közzététel” lehetőséggel pedig közzéteheted az olvasóknak."
     },
     "chapterTitle": {
       "title": "Fejezet címe",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "A történet fő szövege",
-      "content": "Ez a fő írófelületed, ahol a történeted életre kel. Ide írd a fejezeted tartalmát – a formázott szöveg szerkesztésének minden lehetősége a rendelkezésedre áll."
+      "content": "Kezdj egy mondattal egy párbeszédből. Mit akar a szereplőd?"
     },
     "asidePanel": {
       "title": "Oldalsávi eszköztár",
@@ -347,12 +347,12 @@
       "content": "Nézzünk körül gyorsan. Ebben a munkatérben fordíthatod le az eredeti szöveget úgy, hogy a segédanyagok végig kéznél vannak."
     },
     "originalColumn": {
-      "title": "Eredeti szöveg a bal oldalon",
-      "content": "A bal oldalon az eredeti fejezet és a szerző megjegyzései láthatók. Hagyd nyitva, hogy munka közben viszonyítási alapként szolgáljon."
+      "title": "Eredeti",
+      "content": "Ellenőrizd a nevek írásmódját az eredetiben."
     },
     "translationColumn": {
-      "title": "Fordíts a jobb oldalon",
-      "content": "A jobb oldalra írd a fordításodat. Amit itt elmentesz, azt a változatot látják majd ennek a nyelvnek az olvasói."
+      "title": "Fordítás",
+      "content": "A piszkozat mentése nem teszi közzé a szöveget."
     },
     "encyclopedia": {
       "title": "Hozzáférés az univerzum enciklopédiájához",
@@ -378,8 +378,8 @@
       "content": "A keresővel gyorsan megtalálod az enciklopédiád bármelyik bejegyzését. Keress név, tartalom vagy címkék alapján, és azonnal megvan az információ."
     },
     "add": {
-      "title": "Hozz létre új bejegyzéseket",
-      "content": "Adj új bejegyzéseket az enciklopédiádhoz. Minden kategóriának saját űrlapsablonja van, amely segít elindulni, de tetszés szerint módosíthatod."
+      "title": "Új bejegyzés hozzáadása",
+      "content": "Hol találkoztak először a szereplőid? Készíts szócikket a helyszínről."
     },
     "settings": {
       "title": "Szabd testre az enciklopédiádat",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Útmutató bétaolvasóknak",
     "welcome": {
-      "title": "Üdvözlünk a bétaolvasásban!",
-      "content": "Bétaolvasóként kulcsszereped van abban, hogy a szerzők jobbá tehessék a történeteiket. A visszajelzésed segít kiszűrni a hibákat, érthetőbbé tenni a szöveget, és élvezetesebbé tenni a történeteket az olvasók számára. Ez az útmutató megmutatja, hogyan igazodj el a bétaolvasói felületen, és hogyan adj hasznos visszajelzést."
+      "title": "Útmutató bétaolvasóknak",
+      "content": "Idézz egy sort, és írd meg a szerzőnek, milyen érzést keltett benned."
     },
     "comments": {
       "title": "A legfontosabb kommunikációs eszközöd",

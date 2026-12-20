@@ -104,7 +104,7 @@
     "title": "Ditt personlige bibliotek",
     "continueReading": {
       "title": "Fortsett å lese",
-      "content": "Velkommen til ditt personlige bibliotek! Her ser du historiene og universene du har lagt til for å holde oversikt over hvor langt du har lest. Delen Fortsett å lese viser det du sist åpnet, så du enkelt kan fortsette der du slapp."
+      "content": "Gå tilbake til bokmerket i en historie eller tegneserie du nylig leste."
     },
     "all": {
       "title": "Hele biblioteket ditt",
@@ -197,8 +197,8 @@
       "content": "Dette er historiens kommandosentral, der du styrer alle sider ved fortellingen. Her kan du skrive kapitler, ordne strukturen i historien, samarbeide med andre og følge fremdriften din. La oss se på de viktigste funksjonene."
     },
     "addChapter": {
-      "title": "Legg til nye kapitler",
-      "content": "Her legger du til nye kapitler i historien din. Klikk på knappen «Nytt kapittel» for å opprette et nytt kapittel. Historien holder automatisk kapitlene i riktig rekkefølge. Du kan også legge til kapitler nederst i kapittellisten."
+      "title": "Nytt kapittel",
+      "content": "Legg til et kapittel og åpne det for å begynne å skrive."
     },
     "statistics": {
       "title": "Følg fremdriften din",
@@ -288,12 +288,12 @@
       "content": "Gå til fullskjerm for å få mest mulig skriveplass og fjerne forstyrrelser. Perfekt for konsentrerte skriveøkter."
     },
     "saveButton": {
-      "title": "Lagre arbeidet ditt",
-      "content": "Utkastet ditt lagres automatisk. Arbeidet lagres mens du skriver, men du kan også lagre manuelt når som helst."
+      "title": "Lagre",
+      "content": "Utkastet blir ikke publisert når du lagrer det."
     },
     "publishMenu": {
-      "title": "Publiseringsalternativer",
-      "content": "Når du er ferdig med utkastet, er det på tide å opprette en revisjon. Du kan opprette en revisjon for betalesere eller for offentligheten. Når du bestemmer deg for å publisere, styrer du selv når kapitlet går live."
+      "title": "Flere lagringsalternativer",
+      "content": "Velg «Beta» for å dele en versjon med betalesere eller «Publiser» for å publisere den for leserne."
     },
     "chapterTitle": {
       "title": "Kapitteltittel",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Historiens hovedtekst",
-      "content": "Dette er hovedskrivefeltet ditt, der historien får liv. Skriv innholdet i kapitlet her med alle muligheter for formatert tekst."
+      "content": "Begynn med en replikk. Hva vil karakteren din?"
     },
     "asidePanel": {
       "title": "Verktøykassen i sidepanelet",
@@ -347,12 +347,12 @@
       "content": "La oss se oss raskt omkring. Bruk dette arbeidsrommet til å oversette originalteksten mens du har referansematerialet lett tilgjengelig."
     },
     "originalColumn": {
-      "title": "Originalteksten til venstre",
-      "content": "Venstre side viser det originale kapitlet og forfatterens notater. Ha den åpen som referanse mens du jobber."
+      "title": "Original",
+      "content": "Sjekk stavemåten til navnene i originalen."
     },
     "translationColumn": {
-      "title": "Oversett til høyre",
-      "content": "Skriv oversettelsen din til høyre. Alt du lagrer her, blir den versjonen som lesere på dette språket får se."
+      "title": "Oversettelse",
+      "content": "Utkastet blir ikke publisert når du lagrer det."
     },
     "encyclopedia": {
       "title": "Tilgang til universets leksikon",
@@ -378,8 +378,8 @@
       "content": "Bruk søket til å finne en oppføring i leksikonet raskt. Søk på navn, innhold eller merkelapper og finn informasjonen med en gang."
     },
     "add": {
-      "title": "Opprett nye oppføringer",
-      "content": "Legg til nye oppføringer i leksikonet ditt. Hver kategori har sin egen skjemamal som hjelper deg i gang, men du kan tilpasse dem som du vil."
+      "title": "Legg til en ny oppføring",
+      "content": "Hvor møttes karakterene dine for første gang? Lag en oppføring om stedet."
     },
     "settings": {
       "title": "Tilpass leksikonet ditt",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Veiledning for betalesere",
     "welcome": {
-      "title": "Velkommen til betalesing!",
-      "content": "Som betaleser spiller du en avgjørende rolle i å hjelpe forfattere med å gjøre historiene sine bedre. Tilbakemeldingene dine fanger opp problemer, gjør teksten tydeligere og gjør historiene morsommere å lese. Denne veiledningen viser deg hvordan du finner frem i betalesingen og gir gode tilbakemeldinger."
+      "title": "Veiledning for betalesere",
+      "content": "Siter en linje og fortell forfatteren hva du følte da du leste den."
     },
     "comments": {
       "title": "Ditt viktigste kommunikasjonsverktøy",

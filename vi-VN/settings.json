@@ -68,6 +68,7 @@
   "settings.age.title": "Tuổi của bạn",
   "settings.age.explicit": "Hiển thị nội dung nhạy cảm (dành cho người từ 21 tuổi trở lên)",
   "settings.age.birthday": "Ngày sinh",
+  "settings.age.correction": "Bạn có thể sửa ngày sinh một lần trong vòng 72 giờ sau khi đăng ký.",
   "settings.age.usage": "Thông tin này sẽ được bảo mật. Chúng tôi có nghĩa vụ pháp lý hỏi về tuổi của bạn. Chúng tôi sử dụng dữ liệu này cho phân tích nền tảng, hiển thị nội dung dựa trên đánh giá và phân tích ẩn danh cho các tác giả khi bạn đọc truyện của họ.",
   "settings.country.title": "Quốc gia của bạn",
   "settings.country.usage": "Chúng tôi có nghĩa vụ pháp lý hỏi về quốc gia của bạn để đáp ứng các yêu cầu từ chính phủ. Chúng tôi sử dụng dữ liệu này cho phân tích nền tảng và phân tích ẩn danh cho các tác giả khi bạn đọc truyện của họ. Nếu bạn muốn, bạn có thể hiển thị thông tin này trên hồ sơ của mình.",

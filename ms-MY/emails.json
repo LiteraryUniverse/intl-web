@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} telah menuntut keahlian {tier} yang anda hantar. Tempoh {months, plural, other {# bulan}} itu bermula hari ini.",
   "email.gift.declined.subject": "{recipient} menolak hadiah anda",
   "email.gift.declined.title": "Hadiah anda ditolak",
-  "email.gift.declined.details": "{recipient} menolak keahlian {tier} yang anda hantar. Anda menerima bayaran balik penuh; wang biasanya dikembalikan dalam masa beberapa hari.",
+  "email.gift.declined.details": "{recipient} menolak keahlian {tier} yang anda hantar. Hadiah ini milik anda semula: hantar kepada orang lain atau gunakan sendiri.",
   "email.gift.expired.subject": "Hadiah anda kepada {recipient} tidak dituntut",
   "email.gift.expired.title": "Hadiah anda tidak dituntut tepat pada masanya",
-  "email.gift.expired.details": "{recipient} tidak menuntut keahlian {tier} yang anda hantar. Anda menerima bayaran balik penuh; wang biasanya dikembalikan dalam masa beberapa hari.",
+  "email.gift.expired.details": "{recipient} tidak menuntut keahlian {tier} yang anda hantar. Hadiah ini milik anda semula: hantar kepada orang lain atau gunakan sendiri.",
   "email.gift.sender.cta": "Lihat hadiah saya"
 }

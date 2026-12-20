@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} odbiera członkostwo {tier} od Ciebie. Podarowany czas ({months, plural, one {# miesiąc} few {# miesiące} many {# miesięcy} other {# miesiąca}}) zaczął się dzisiaj.",
   "email.gift.declined.subject": "{recipient} odrzuca Twój prezent",
   "email.gift.declined.title": "Twój prezent został odrzucony",
-  "email.gift.declined.details": "{recipient} odrzuca członkostwo {tier} od Ciebie. Otrzymasz pełny zwrot; pieniądze zwykle wracają w ciągu kilku dni.",
+  "email.gift.declined.details": "{recipient} odrzuca członkostwo {tier} od Ciebie. Prezent znów jest Twój: wyślij go komuś innemu albo wykorzystaj dla siebie.",
   "email.gift.expired.subject": "Twój prezent nie został odebrany (osoba obdarowana: {recipient})",
   "email.gift.expired.title": "Twój prezent nie został odebrany na czas",
-  "email.gift.expired.details": "Członkostwo {tier} od Ciebie nie zostało odebrane na czas (osoba obdarowana: {recipient}). Otrzymasz pełny zwrot; pieniądze zwykle wracają w ciągu kilku dni.",
+  "email.gift.expired.details": "Członkostwo {tier} od Ciebie nie zostało odebrane na czas (osoba obdarowana: {recipient}). Prezent znów jest Twój: wyślij go komuś innemu albo wykorzystaj dla siebie.",
   "email.gift.sender.cta": "Zobacz moje prezenty"
 }

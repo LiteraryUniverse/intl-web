@@ -104,7 +104,7 @@
     "title": "Do Leabharlann Phearsanta",
     "continueReading": {
       "title": "Lean ar aghaidh ag léamh",
-      "content": "Fáilte chuig do leabharlann phearsanta! Anseo feicfidh tú na scéalta agus na cruinní a chuir tú leis chun do dhul chun cinn léitheoireachta a rianú. Taispeánann an chuid “Lean ar aghaidh ag léamh” an t-ábhar is déanaí a d’oscail tú, ionas gur féidir leat leanúint ar aghaidh go héasca ón áit ar stop tú."
+      "content": "Fill ar do leabharmharc i scéal nó i ngreannán a léigh tú le déanaí."
     },
     "all": {
       "title": "Do Leabharlann Iomlán",
@@ -197,8 +197,8 @@
       "content": "Seo é ionad ceannais do scéil, áit a mbainistíonn tú gach gné de do insint. Anseo is féidir leat caibidlí a scríobh, struchtúr do scéil a eagrú, comhoibriú le daoine eile agus do dhul chun cinn a rianú. Déanaimis iniúchadh ar na príomhghnéithe."
     },
     "addChapter": {
-      "title": "Caibidlí nua a chur leis",
-      "content": "Is anseo a chuireann tú caibidlí nua le do scéal. Cliceáil an cnaipe \"Caibidil nua\" chun caibidil nua a chruthú. Eagróidh do scéal na caibidlí san ord ceart go huathoibríoch. Is féidir leat caibidlí a chur leis ó bhun liosta na gcaibidlí freisin."
+      "title": "Caibidil nua",
+      "content": "Cuir caibidil leis agus oscail í chun tosú ag scríobh."
     },
     "statistics": {
       "title": "Rianaigh do dhul chun cinn",
@@ -288,12 +288,12 @@
       "content": "Téigh isteach sa mhód lánscáileáin chun do spás scríbhneoireachta a uasmhéadú agus seachráin a sheachaint. Foirfe do sheisiúin scríbhneoireachta dírithe."
     },
     "saveButton": {
-      "title": "Sábháil do shaothar",
-      "content": "Sábháiltear do dhréacht go huathoibríoch. Sábháiltear do shaothar de réir mar a chlóscríobhann tú, ach is féidir leat é a shábháil de láimh am ar bith freisin."
+      "title": "Sábháil",
+      "content": "Ní fhoilsítear dréacht nuair a shábhálann tú é."
     },
     "publishMenu": {
-      "title": "Roghanna foilsithe",
-      "content": "Nuair a bheidh do dhréacht críochnaithe, tá sé in am leasú a chruthú. Is féidir leat leasú a chruthú do bhéite-léitheoirí nó don phobal. Nuair a shocraíonn tú foilsiú, is tusa a roghnaíonn cathain a théann an chaibidil beo."
+      "title": "Tuilleadh roghanna sábhála",
+      "content": "Roghnaigh “Beidh” chun leagan a roinnt le béitléitheoirí nó “Foilsigh” chun é a fhoilsiú do léitheoirí."
     },
     "chapterTitle": {
       "title": "Teideal na caibidle",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Príomhthéacs an scéil",
-      "content": "Seo é do phríomhláthair scríbhneoireachta, áit a dtagann do scéal chun beatha. Scríobh ábhar do chaibidle anseo le hiomlán na n-uirlisí eagarthóireachta téacs saibhir."
+      "content": "Tosaigh le líne chomhrá. Cad atá ó do charachtar?"
     },
     "asidePanel": {
       "title": "Bosca uirlisí an bharra taoibh",
@@ -347,12 +347,12 @@
       "content": "Déanaimis sracfhéachaint thart. Úsáid an spás oibre seo chun an buntéacs a aistriú agus ábhar tagartha i gcónaí faoi láimh agat."
     },
     "originalColumn": {
-      "title": "An buntéacs ar chlé",
-      "content": "Taispeánann an taobh clé an bhunchaibidil agus nótaí an údair. Coinnigh oscailte é mar thagairt agus tú ag obair."
+      "title": "Bunleagan",
+      "content": "Seiceáil litriú na n-ainmneacha sa bhunleagan."
     },
     "translationColumn": {
-      "title": "Aistrigh ar dheis",
-      "content": "Scríobh d’aistriúchán ar dheis. Is é gach rud a shábhálann tú anseo an leagan a fheicfidh léitheoirí na teanga seo."
+      "title": "Aistriúchán",
+      "content": "Ní fhoilsítear dréacht nuair a shábhálann tú é."
     },
     "encyclopedia": {
       "title": "Rochtain ar chiclipéid na cruinne",
@@ -378,8 +378,8 @@
       "content": "Úsáid an cuardach chun aon iontráil i do chiclipéid a aimsiú go tapa. Cuardaigh de réir ainm, ábhair nó clibeanna chun faisnéis a aimsiú láithreach."
     },
     "add": {
-      "title": "Cruthaigh iontrálacha nua",
-      "content": "Cuir iontrálacha nua le do chiclipéid. Tá a theimpléad foirme féin ag gach catagóir chun tú a chur ar bun, ach is féidir leat iad a choigeartú mar is mian leat."
+      "title": "Cuir iontráil nua",
+      "content": "Cár bhuail do chuid carachtar lena chéile den chéad uair? Cruthaigh iontráil don áit sin."
     },
     "settings": {
       "title": "Saincheap do chiclipéid",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Treoir don bhéite-léitheoir",
     "welcome": {
-      "title": "Fáilte chuig béite-léamh!",
-      "content": "Mar bhéite-léitheoir, tá ról ríthábhachtach agat ag cabhrú le húdair a scéalta a fheabhsú. Cabhraíonn d’aiseolas le fadhbanna a aimsiú, soiléireacht a fheabhsú agus scéalta a dhéanamh níos taitneamhaí do léitheoirí. Taispeánfaidh an treoir seo duit conas comhéadan an bhéite-léite a úsáid agus aiseolas éifeachtach a thabhairt."
+      "title": "Treoir don bhéite-léitheoir",
+      "content": "Luaigh líne agus inis don údar conas a mhothaigh tú agus í á léamh agat."
     },
     "comments": {
       "title": "Do phríomhuirlis chumarsáide",

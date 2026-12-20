@@ -260,7 +260,7 @@
   "notification.gift.received": "{sender} enviou-lhe uma prenda: {months, plural, one {# mês} other {# meses}} de adesão {tier}.",
   "notification.gift.reminder": "Uma prenda de {sender} continua à sua espera: {months, plural, one {# mês} other {# meses}} de adesão {tier}.",
   "notification.gift.claimed": "{recipient} aceitou a sua prenda de adesão {tier}.",
-  "notification.gift.declined": "{recipient} recusou a sua prenda. Vai receber o reembolso total.",
-  "notification.gift.expired": "A sua prenda para {recipient} não foi aceite a tempo. Vai receber o reembolso total.",
+  "notification.gift.declined": "{recipient} recusou a sua prenda. Pode enviá-la a outra pessoa ou usá-la para si.",
+  "notification.gift.expired": "A sua prenda para {recipient} não foi aceite a tempo. Pode enviá-la a outra pessoa ou usá-la para si.",
   "notifications.workflow.gift": "Prendas"
 }

@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} akceptis la membrecon {tier}, kiun vi sendis. La periodo de {months, plural, one {# monato} other {# monatoj}} komenciĝis hodiaŭ.",
   "email.gift.declined.subject": "{recipient} rifuzis vian donacon",
   "email.gift.declined.title": "Via donaco estis rifuzita",
-  "email.gift.declined.details": "{recipient} rifuzis la membrecon {tier}, kiun vi sendis. Vi ricevos plenan repagon; la mono kutime revenas post kelkaj tagoj.",
+  "email.gift.declined.details": "{recipient} rifuzis la membrecon {tier}, kiun vi sendis. La donaco denove estas via: sendu ĝin al iu alia aŭ uzu ĝin mem.",
   "email.gift.expired.subject": "Via donaco al {recipient} ne estis akceptita",
   "email.gift.expired.title": "Via donaco ne estis akceptita ĝustatempe",
-  "email.gift.expired.details": "{recipient} ne akceptis la membrecon {tier}, kiun vi sendis. Vi ricevos plenan repagon; la mono kutime revenas post kelkaj tagoj.",
+  "email.gift.expired.details": "{recipient} ne akceptis la membrecon {tier}, kiun vi sendis. La donaco denove estas via: sendu ĝin al iu alia aŭ uzu ĝin mem.",
   "email.gift.sender.cta": "Vidi miajn donacojn"
 }
