@@ -40,11 +40,14 @@
   "universe.maps": "Péta",
   "universe.maps.new": "Péta anyar",
   "universe.maps.empty": "Jagad iki durung duwé péta.",
-  "universe.maps.hex": "Segi enem",
-  "universe.maps.square": "Kothak",
-  "universe.maps.columns": "Cacahé sel saben larik",
   "universe.maps.rights": "Kanthi ngunggah gambar iki, sampeyan netepaké yèn sampeyan duwé hak kanggo nggunakake.",
   "universe.maps.place": "Selehake ing péta",
-  "universe.maps.extend": "Tambah sel",
-  "universe.maps.overlap": "Rong panggonan ana ing sel sing padha. Pilihen kothak sing luwih cilik."
+  "universe.maps.world": "Donya",
+  "universe.maps.region": "Tlatah",
+  "universe.maps.city": "Kutha",
+  "universe.maps.building": "Gedhung",
+  "universe.maps.interior": "Bagean njero",
+  "universe.maps.zoomIn": "Gedhèkaké",
+  "universe.maps.zoomOut": "Cilikaké",
+  "universe.maps.placeHint": "Tutul péta utawa gunakna tombol panah lan Enter kanggo masang tandha."
 }

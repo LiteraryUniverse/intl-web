@@ -40,11 +40,14 @@
   "universe.maps": "ས་ཁྲ།",
   "universe.maps.new": "ས་ཁྲ་གསར་པ།",
   "universe.maps.empty": "འཇིག་རྟེན་འདིར་ད་དུང་ས་ཁྲ་མེད།",
-  "universe.maps.hex": "ཟུར་དྲུག་མ།",
-  "universe.maps.square": "གྲུ་བཞི་མཉམ་པ།",
-  "universe.maps.columns": "འཕྲེད་ཀྱི་མིག་གྲངས།",
   "universe.maps.rights": "པར་འདི་ཡར་འཇུག་བྱས་པས་ཁྱེད་ལ་དེ་བཀོལ་སྤྱོད་བྱེད་པའི་ཐོབ་ཐང་ཡོད་པ་གཏན་འཁེལ་བྱེད།",
   "universe.maps.place": "ས་ཁྲར་འགོད།",
-  "universe.maps.extend": "མིག་སྣོན།",
-  "universe.maps.overlap": "ས་གནས་གཉིས་མིག་གཅིག་ཏུ་འཁེལ་བས་དྲ་མིག་ཞིབ་མོ་འདེམས་རོགས།"
+  "universe.maps.world": "འཛམ་གླིང་།",
+  "universe.maps.region": "ས་ཁུལ།",
+  "universe.maps.city": "གྲོང་ཁྱེར།",
+  "universe.maps.building": "ཁང་བརྩེགས།",
+  "universe.maps.interior": "ནང་ཁུལ།",
+  "universe.maps.zoomIn": "ཆེ་རུ་གཏོང་།",
+  "universe.maps.zoomOut": "ཆུང་དུ་གཏོང་།",
+  "universe.maps.placeHint": "རྟགས་འགོད་པར་ས་ཁྲར་མནོན་པའམ་མདའ་རྟགས་ཀྱི་མཐེབ་དང་ Enter བཀོལ་རོགས།"
 }

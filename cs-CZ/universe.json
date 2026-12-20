@@ -40,11 +40,14 @@
   "universe.maps": "Mapy",
   "universe.maps.new": "Nová mapa",
   "universe.maps.empty": "Tento vesmír zatím nemá žádné mapy.",
-  "universe.maps.hex": "Šestiúhelníky",
-  "universe.maps.square": "Čtverce",
-  "universe.maps.columns": "Počet polí na šířku",
   "universe.maps.rights": "Nahráním obrázku potvrzujete, že máte právo ho použít.",
   "universe.maps.place": "Umístit na mapu",
-  "universe.maps.extend": "Přidat pole",
-  "universe.maps.overlap": "V této mřížce připadnou dvě místa na stejné pole. Zvolte jemnější mřížku."
+  "universe.maps.world": "Svět",
+  "universe.maps.region": "Oblast",
+  "universe.maps.city": "Město",
+  "universe.maps.building": "Budova",
+  "universe.maps.interior": "Interiér",
+  "universe.maps.zoomIn": "Přiblížit",
+  "universe.maps.zoomOut": "Oddálit",
+  "universe.maps.placeHint": "Značku umístíte klepnutím na mapu nebo pomocí šipek a klávesy Enter."
 }

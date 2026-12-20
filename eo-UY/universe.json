@@ -40,11 +40,14 @@
   "universe.maps": "Mapoj",
   "universe.maps.new": "Nova mapo",
   "universe.maps.empty": "Ĉi tiu universo ankoraŭ ne havas mapojn.",
-  "universe.maps.hex": "Seslateroj",
-  "universe.maps.square": "Kvadratoj",
-  "universe.maps.columns": "Ĉeloj en vico",
   "universe.maps.rights": "Alŝutante ĉi tiun bildon, vi konfirmas, ke vi rajtas uzi ĝin.",
   "universe.maps.place": "Meti sur mapon",
-  "universe.maps.extend": "Aldoni ĉelojn",
-  "universe.maps.overlap": "Du lokoj estas en la sama ĉelo. Elektu pli fajnan kradon."
+  "universe.maps.world": "Mondo",
+  "universe.maps.region": "Regiono",
+  "universe.maps.city": "Urbo",
+  "universe.maps.building": "Konstruaĵo",
+  "universe.maps.interior": "Interno",
+  "universe.maps.zoomIn": "Pligrandigi",
+  "universe.maps.zoomOut": "Malpligrandigi",
+  "universe.maps.placeHint": "Tuŝu la mapon aŭ uzu la sagoklavojn kaj la enigan klavon por meti markilon."
 }

@@ -40,11 +40,14 @@
   "universe.maps": "地図",
   "universe.maps.new": "新しい地図",
   "universe.maps.empty": "このユニバースにはまだ地図がありません。",
-  "universe.maps.hex": "六角形",
-  "universe.maps.square": "正方形",
-  "universe.maps.columns": "横方向のマス数",
   "universe.maps.rights": "画像をアップロードすることで、この画像を使用する権利があることを確認したものとします。",
   "universe.maps.place": "地図に配置",
-  "universe.maps.extend": "マスを追加",
-  "universe.maps.overlap": "2 か所が同じマスに重なります。グリッドを細かくしてください。"
+  "universe.maps.world": "世界",
+  "universe.maps.region": "地域",
+  "universe.maps.city": "都市",
+  "universe.maps.building": "建物",
+  "universe.maps.interior": "屋内",
+  "universe.maps.zoomIn": "拡大",
+  "universe.maps.zoomOut": "縮小",
+  "universe.maps.placeHint": "地図をタップするか、矢印キーと Enter キーでピンを置きます。"
 }

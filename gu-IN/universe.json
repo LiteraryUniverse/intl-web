@@ -40,11 +40,14 @@
   "universe.maps": "નકશા",
   "universe.maps.new": "નવો નકશો",
   "universe.maps.empty": "આ બ્રહ્માંડમાં હજી કોઈ નકશા નથી.",
-  "universe.maps.hex": "ષટ્કોણ",
-  "universe.maps.square": "ચોરસ",
-  "universe.maps.columns": "દરેક હરોળમાં ખાનાં",
   "universe.maps.rights": "આ છબી અપલોડ કરીને તમે પુષ્ટિ કરો છો કે તમને તેનો ઉપયોગ કરવાનો અધિકાર છે.",
   "universe.maps.place": "નકશા પર મૂકો",
-  "universe.maps.extend": "ખાનાં ઉમેરો",
-  "universe.maps.overlap": "બે સ્થળો એક જ ખાનામાં આવે છે. નાનાં ખાનાંવાળી ગ્રીડ પસંદ કરો."
+  "universe.maps.world": "વિશ્વ",
+  "universe.maps.region": "પ્રદેશ",
+  "universe.maps.city": "શહેર",
+  "universe.maps.building": "ઇમારત",
+  "universe.maps.interior": "અંદરનો ભાગ",
+  "universe.maps.zoomIn": "મોટું કરો",
+  "universe.maps.zoomOut": "નાનું કરો",
+  "universe.maps.placeHint": "પિન મૂકવા નકશા પર ટૅપ કરો અથવા તીર કી અને Enter વાપરો."
 }

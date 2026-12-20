@@ -40,11 +40,14 @@
   "universe.maps": "नकाशे",
   "universe.maps.new": "नवीन नकाशा",
   "universe.maps.empty": "या विश्वात अजून नकाशे नाहीत.",
-  "universe.maps.hex": "षट्कोन",
-  "universe.maps.square": "चौरस",
-  "universe.maps.columns": "प्रत्येक ओळीतील घरे",
   "universe.maps.rights": "हे चित्र अपलोड करून तुम्ही ते वापरण्याचा अधिकार असल्याची पुष्टी करता.",
   "universe.maps.place": "नकाशावर ठेवा",
-  "universe.maps.extend": "घरे जोडा",
-  "universe.maps.overlap": "दोन ठिकाणे एकाच घरात येतात. लहान घरांची जाळी निवडा."
+  "universe.maps.world": "जग",
+  "universe.maps.region": "प्रदेश",
+  "universe.maps.city": "शहर",
+  "universe.maps.building": "इमारत",
+  "universe.maps.interior": "आतील भाग",
+  "universe.maps.zoomIn": "मोठे करा",
+  "universe.maps.zoomOut": "लहान करा",
+  "universe.maps.placeHint": "पिन लावण्यासाठी नकाशावर टॅप करा किंवा बाणाच्या कळा आणि Enter वापरा."
 }

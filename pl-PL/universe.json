@@ -40,11 +40,14 @@
   "universe.maps": "Mapy",
   "universe.maps.new": "Nowa mapa",
   "universe.maps.empty": "Ten wszechświat nie ma jeszcze map.",
-  "universe.maps.hex": "Sześciokąty",
-  "universe.maps.square": "Kwadraty",
-  "universe.maps.columns": "Liczba pól w rzędzie",
   "universe.maps.rights": "Przesyłając obraz, potwierdzasz, że masz prawo go użyć.",
   "universe.maps.place": "Umieść na mapie",
-  "universe.maps.extend": "Dodaj pola",
-  "universe.maps.overlap": "Dwa miejsca trafiają na to samo pole. Wybierz gęstszą siatkę."
+  "universe.maps.world": "Świat",
+  "universe.maps.region": "Region",
+  "universe.maps.city": "Miasto",
+  "universe.maps.building": "Budynek",
+  "universe.maps.interior": "Wnętrze",
+  "universe.maps.zoomIn": "Przybliż",
+  "universe.maps.zoomOut": "Oddal",
+  "universe.maps.placeHint": "Dotknij mapy lub użyj klawiszy strzałek i klawisza Enter, aby umieścić pinezkę."
 }

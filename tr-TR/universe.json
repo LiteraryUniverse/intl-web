@@ -40,11 +40,14 @@
   "universe.maps": "Haritalar",
   "universe.maps.new": "Yeni harita",
   "universe.maps.empty": "Bu evrende henüz harita yok.",
-  "universe.maps.hex": "Altıgenler",
-  "universe.maps.square": "Kareler",
-  "universe.maps.columns": "Satır başına hücre",
   "universe.maps.rights": "Bu görseli yükleyerek onu kullanma hakkınız olduğunu onaylıyorsunuz.",
   "universe.maps.place": "Haritaya yerleştir",
-  "universe.maps.extend": "Hücre ekle",
-  "universe.maps.overlap": "İki yer aynı hücreye denk geliyor. Daha sık bir ızgara seçin."
+  "universe.maps.world": "Dünya",
+  "universe.maps.region": "Bölge",
+  "universe.maps.city": "Şehir",
+  "universe.maps.building": "Bina",
+  "universe.maps.interior": "İç mekân",
+  "universe.maps.zoomIn": "Yakınlaştır",
+  "universe.maps.zoomOut": "Uzaklaştır",
+  "universe.maps.placeHint": "İşaret koymak için haritaya dokunun veya ok tuşlarını ve Enter tuşunu kullanın."
 }

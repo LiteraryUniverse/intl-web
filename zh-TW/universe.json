@@ -40,11 +40,14 @@
   "universe.maps": "地圖",
   "universe.maps.new": "新增地圖",
   "universe.maps.empty": "這個宇宙還沒有地圖。",
-  "universe.maps.hex": "六邊形",
-  "universe.maps.square": "正方形",
-  "universe.maps.columns": "每列格數",
   "universe.maps.rights": "上傳此圖片即表示您確認有權使用這張圖片。",
   "universe.maps.place": "在地圖上標示",
-  "universe.maps.extend": "新增格子",
-  "universe.maps.overlap": "兩個地點落在同一格中。請選擇更細的網格。"
+  "universe.maps.world": "世界",
+  "universe.maps.region": "區域",
+  "universe.maps.city": "城市",
+  "universe.maps.building": "建築物",
+  "universe.maps.interior": "室內",
+  "universe.maps.zoomIn": "放大",
+  "universe.maps.zoomOut": "縮小",
+  "universe.maps.placeHint": "輕觸地圖，或使用方向鍵和 Enter 鍵放置圖釘。"
 }

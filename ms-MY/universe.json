@@ -40,11 +40,14 @@
   "universe.maps": "Peta",
   "universe.maps.new": "Peta baharu",
   "universe.maps.empty": "Alam ini belum mempunyai peta.",
-  "universe.maps.hex": "Heksagon",
-  "universe.maps.square": "Segi empat sama",
-  "universe.maps.columns": "Sel setiap baris",
   "universe.maps.rights": "Dengan memuat naik imej ini, anda mengesahkan bahawa anda berhak menggunakannya.",
   "universe.maps.place": "Letakkan pada peta",
-  "universe.maps.extend": "Tambah sel",
-  "universe.maps.overlap": "Dua tempat berada dalam sel yang sama. Pilih grid yang lebih halus."
+  "universe.maps.world": "Dunia",
+  "universe.maps.region": "Wilayah",
+  "universe.maps.city": "Bandar",
+  "universe.maps.building": "Bangunan",
+  "universe.maps.interior": "Ruang dalaman",
+  "universe.maps.zoomIn": "Zum masuk",
+  "universe.maps.zoomOut": "Zum keluar",
+  "universe.maps.placeHint": "Ketik peta atau gunakan kekunci anak panah dan Enter untuk meletakkan pin."
 }

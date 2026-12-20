@@ -40,11 +40,14 @@
   "universe.maps": "Hărți",
   "universe.maps.new": "Hartă nouă",
   "universe.maps.empty": "Acest univers nu are încă hărți.",
-  "universe.maps.hex": "Hexagoane",
-  "universe.maps.square": "Pătrate",
-  "universe.maps.columns": "Celule pe rând",
   "universe.maps.rights": "Încărcând această imagine, confirmi că ai dreptul să o folosești.",
   "universe.maps.place": "Plasează pe hartă",
-  "universe.maps.extend": "Adaugă celule",
-  "universe.maps.overlap": "Două locuri ajung în aceeași celulă. Alege o grilă mai fină."
+  "universe.maps.world": "Lume",
+  "universe.maps.region": "Regiune",
+  "universe.maps.city": "Oraș",
+  "universe.maps.building": "Clădire",
+  "universe.maps.interior": "Interior",
+  "universe.maps.zoomIn": "Mărește",
+  "universe.maps.zoomOut": "Micșorează",
+  "universe.maps.placeHint": "Atinge harta sau folosește tastele săgeată și Enter pentru a plasa un marcaj."
 }

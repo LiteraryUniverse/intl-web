@@ -40,11 +40,14 @@
   "universe.maps": "Мапи",
   "universe.maps.new": "Нова мапа",
   "universe.maps.empty": "У цьому всесвіті ще немає мап.",
-  "universe.maps.hex": "Шестикутники",
-  "universe.maps.square": "Квадрати",
-  "universe.maps.columns": "Клітинок по горизонталі",
   "universe.maps.rights": "Завантажуючи зображення, ви підтверджуєте своє право на його використання.",
   "universe.maps.place": "Позначити на мапі",
-  "universe.maps.extend": "Додати клітинки",
-  "universe.maps.overlap": "Два місця потрапляють в одну клітинку. Виберіть дрібнішу сітку."
+  "universe.maps.world": "Світ",
+  "universe.maps.region": "Регіон",
+  "universe.maps.city": "Місто",
+  "universe.maps.building": "Будівля",
+  "universe.maps.interior": "Приміщення",
+  "universe.maps.zoomIn": "Наблизити",
+  "universe.maps.zoomOut": "Віддалити",
+  "universe.maps.placeHint": "Щоб поставити позначку, торкніться карти або скористайтеся клавішами зі стрілками й Enter."
 }

@@ -40,11 +40,14 @@
   "universe.maps": "Mapas",
   "universe.maps.new": "Novo mapa",
   "universe.maps.empty": "Este universo ainda não tem mapas.",
-  "universe.maps.hex": "Hexágonos",
-  "universe.maps.square": "Quadrados",
-  "universe.maps.columns": "Células por linha",
   "universe.maps.rights": "Ao enviar esta imagem, você confirma que tem o direito de usá-la.",
   "universe.maps.place": "Colocar no mapa",
-  "universe.maps.extend": "Adicionar células",
-  "universe.maps.overlap": "Dois lugares ficam na mesma célula. Escolha uma grade mais fina."
+  "universe.maps.world": "Mundo",
+  "universe.maps.region": "Região",
+  "universe.maps.city": "Cidade",
+  "universe.maps.building": "Edifício",
+  "universe.maps.interior": "Interior",
+  "universe.maps.zoomIn": "Ampliar",
+  "universe.maps.zoomOut": "Reduzir",
+  "universe.maps.placeHint": "Toque no mapa ou use as setas e a tecla Enter para colocar um marcador."
 }

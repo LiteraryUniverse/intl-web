@@ -40,11 +40,14 @@
   "universe.maps": "Карты",
   "universe.maps.new": "Новая карта",
   "universe.maps.empty": "В этой вселенной пока нет карт.",
-  "universe.maps.hex": "Шестиугольники",
-  "universe.maps.square": "Квадраты",
-  "universe.maps.columns": "Ячеек по горизонтали",
   "universe.maps.rights": "Загружая изображение, вы подтверждаете своё право его использовать.",
   "universe.maps.place": "Отметить на карте",
-  "universe.maps.extend": "Добавить ячейки",
-  "universe.maps.overlap": "Два места попадают в одну ячейку. Выберите более мелкую сетку."
+  "universe.maps.world": "Мир",
+  "universe.maps.region": "Регион",
+  "universe.maps.city": "Город",
+  "universe.maps.building": "Здание",
+  "universe.maps.interior": "Помещение",
+  "universe.maps.zoomIn": "Приблизить",
+  "universe.maps.zoomOut": "Отдалить",
+  "universe.maps.placeHint": "Коснитесь карты или используйте клавиши со стрелками и Enter, чтобы поставить метку."
 }
