@@ -767,5 +767,10 @@
   "way.floor": "Explorer 永久会員",
   "way.exchanged": "交換済み",
   "way.private": "非公開の物語",
-  "way.saved": "あとで使うために保存済み"
+  "way.saved": "あとで使うために保存済み",
+  "plans.sale.year": "初年度",
+  "plans.sale.month": "初月",
+  "plans.sale.credit": "未使用期間の充当額",
+  "plans.sale.resend": "戻ってきたギフトは再送のみ可能です。",
+  "plans.sale.deferred": "ギフトまたはお試し期間の終了後に課金を開始"
 }

@@ -767,5 +767,10 @@
   "way.floor": "Konstanta Explorer",
   "way.exchanged": "Interŝanĝita",
   "way.private": "Privataj rakontoj",
-  "way.saved": "Konservita por poste"
+  "way.saved": "Konservita por poste",
+  "plans.sale.year": "Unua jaro",
+  "plans.sale.month": "Unua monato",
+  "plans.sale.credit": "Kredito por neuzita tempo",
+  "plans.sale.resend": "Revenintajn donacojn eblas nur resendi al alia homo.",
+  "plans.sale.deferred": "Komenci fakturadon post la donaco aŭ provo"
 }

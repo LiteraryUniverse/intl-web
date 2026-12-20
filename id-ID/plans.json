@@ -767,5 +767,10 @@
   "way.floor": "Explorer seumur hidup",
   "way.exchanged": "Ditukar",
   "way.private": "Cerita pribadi",
-  "way.saved": "Disimpan untuk nanti"
+  "way.saved": "Disimpan untuk nanti",
+  "plans.sale.year": "Tahun pertama",
+  "plans.sale.month": "Bulan pertama",
+  "plans.sale.credit": "Kredit untuk waktu yang tidak terpakai",
+  "plans.sale.resend": "Hadiah yang dikembalikan hanya dapat dikirim ulang.",
+  "plans.sale.deferred": "Mulai penagihan setelah hadiah atau uji coba berakhir"
 }

@@ -767,5 +767,10 @@
   "way.floor": "Örökös Explorer",
   "way.exchanged": "Átváltva",
   "way.private": "Privát történetek",
-  "way.saved": "Későbbre elmentve"
+  "way.saved": "Későbbre elmentve",
+  "plans.sale.year": "Első év",
+  "plans.sale.month": "Első hónap",
+  "plans.sale.credit": "Jóváírás a fel nem használt időre",
+  "plans.sale.resend": "A visszaküldött ajándékokat csak újra elküldeni lehet.",
+  "plans.sale.deferred": "Számlázás indítása az ajándék vagy a próbaidő után"
 }

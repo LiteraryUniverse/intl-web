@@ -767,5 +767,10 @@
   "way.floor": "Explorer a vita",
   "way.exchanged": "Convertita",
   "way.private": "Storie private",
-  "way.saved": "Conservato per dopo"
+  "way.saved": "Conservato per dopo",
+  "plans.sale.year": "Primo anno",
+  "plans.sale.month": "Primo mese",
+  "plans.sale.credit": "Credito per il tempo non utilizzato",
+  "plans.sale.resend": "I regali restituiti possono solo essere inviati di nuovo.",
+  "plans.sale.deferred": "Avvia la fatturazione dopo il regalo o la prova"
 }

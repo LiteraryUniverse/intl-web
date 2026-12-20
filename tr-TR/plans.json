@@ -767,5 +767,10 @@
   "way.floor": "Ömür boyu Explorer",
   "way.exchanged": "Dönüştürüldü",
   "way.private": "Özel hikâyeler",
-  "way.saved": "Daha sonrası için saklandı"
+  "way.saved": "Daha sonrası için saklandı",
+  "plans.sale.year": "İlk yıl",
+  "plans.sale.month": "İlk ay",
+  "plans.sale.credit": "Kullanılmayan süre için alacak",
+  "plans.sale.resend": "İade edilen hediyeler yalnızca yeniden gönderilebilir.",
+  "plans.sale.deferred": "Hediye veya deneme süresi bitince faturalandırmayı başlat"
 }

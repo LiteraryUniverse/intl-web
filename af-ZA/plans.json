@@ -767,5 +767,10 @@
   "way.floor": "Permanente Explorer",
   "way.exchanged": "Omgeruil",
   "way.private": "Privaat stories",
-  "way.saved": "Vir later bewaar"
+  "way.saved": "Vir later bewaar",
+  "plans.sale.year": "Eerste jaar",
+  "plans.sale.month": "Eerste maand",
+  "plans.sale.credit": "Krediet vir ongebruikte tyd",
+  "plans.sale.resend": "Geskenke wat terugkom, kan net weer gestuur word.",
+  "plans.sale.deferred": "Begin fakturering ná die geskenk of proeftyd"
 }
