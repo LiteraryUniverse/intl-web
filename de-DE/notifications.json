@@ -262,7 +262,7 @@
   "notification.gift.received": "{sender} hat Ihnen ein Geschenk geschickt: {months, plural, one {# Monat} other {# Monate}} {tier}.",
   "notification.gift.reminder": "Ein Geschenk von {sender} wartet noch auf Sie: {months, plural, one {# Monat} other {# Monate}} {tier}.",
   "notification.gift.claimed": "{recipient} hat Ihr Geschenk ({tier}) eingelöst.",
-  "notification.gift.declined": "{recipient} hat Ihr Geschenk abgelehnt. Sie erhalten den vollen Betrag zurück.",
-  "notification.gift.expired": "Ihr Geschenk an {recipient} wurde nicht rechtzeitig eingelöst. Sie erhalten den vollen Betrag zurück.",
+  "notification.gift.declined": "{recipient} hat Ihr Geschenk abgelehnt. Sie können es jemand anderem schicken oder selbst nutzen.",
+  "notification.gift.expired": "Ihr Geschenk an {recipient} wurde nicht rechtzeitig eingelöst. Sie können es jemand anderem schicken oder selbst nutzen.",
   "notifications.workflow.gift": "Geschenke"
 }

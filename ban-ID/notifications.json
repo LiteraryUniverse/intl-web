@@ -262,7 +262,7 @@
   "notification.gift.received": "{sender} sent you a gift: {months, plural, one {# month} other {# months}} of {tier}.",
   "notification.gift.reminder": "A gift from {sender} is still waiting for you: {months, plural, one {# month} other {# months}} of {tier}.",
   "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
-  "notification.gift.declined": "{recipient} declined your gift. You are refunded in full.",
-  "notification.gift.expired": "Your gift to {recipient} was not claimed in time. You are refunded in full.",
+  "notification.gift.declined": "{recipient} nulak hadiah ragané. Ragané dados ngirim hadiahé ring anak lianan utawi nganggén ngraga.",
+  "notification.gift.expired": "Hadiah ragané majeng ring {recipient} nénten kaambil ring galahné. Ragané dados ngirim hadiahé ring anak lianan utawi nganggén ngraga.",
   "notifications.workflow.gift": "Gifts"
 }

@@ -262,7 +262,7 @@
   "notification.gift.received": "Pinadalhan ka ni {sender} ng regalo: {months, plural, one {# buwan} other {# buwan}} ng {tier}.",
   "notification.gift.reminder": "Naghihintay pa rin sa iyo ang regalo mula kay {sender}: {months, plural, one {# buwan} other {# buwan}} ng {tier}.",
   "notification.gift.claimed": "Na-claim ni {recipient} ang regalo mong {tier}.",
-  "notification.gift.declined": "Tinanggihan ni {recipient} ang regalo mo. Ire-refund sa iyo ang buong halaga.",
-  "notification.gift.expired": "Hindi na-claim sa takdang oras ang regalo mo kay {recipient}. Ire-refund sa iyo ang buong halaga.",
+  "notification.gift.declined": "Tinanggihan ni {recipient} ang regalo mo. Puwede mo itong ipadala sa iba o gamitin mo mismo.",
+  "notification.gift.expired": "Hindi na-claim sa takdang oras ang regalo mo kay {recipient}. Puwede mo itong ipadala sa iba o gamitin mo mismo.",
   "notifications.workflow.gift": "Mga regalo"
 }

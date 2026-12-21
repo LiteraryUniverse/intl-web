@@ -262,7 +262,7 @@
   "notification.gift.received": "{sender} przesyła Ci prezent: {tier} na {months, plural, one {# miesiąc} few {# miesiące} many {# miesięcy} other {# miesiąca}}.",
   "notification.gift.reminder": "Prezent, który przesyła Ci {sender}, wciąż na Ciebie czeka: {tier} na {months, plural, one {# miesiąc} few {# miesiące} many {# miesięcy} other {# miesiąca}}.",
   "notification.gift.claimed": "{recipient} odbiera Twój prezent: {tier}.",
-  "notification.gift.declined": "{recipient} odrzuca Twój prezent. Otrzymasz pełny zwrot.",
-  "notification.gift.expired": "Twój prezent nie został odebrany na czas (osoba obdarowana: {recipient}). Otrzymasz pełny zwrot.",
+  "notification.gift.declined": "{recipient} odrzuca Twój prezent. Możesz wysłać go komuś innemu albo wykorzystać dla siebie.",
+  "notification.gift.expired": "Twój prezent nie został odebrany na czas (osoba obdarowana: {recipient}). Możesz wysłać go komuś innemu albo wykorzystać dla siebie.",
   "notifications.workflow.gift": "Prezenty"
 }

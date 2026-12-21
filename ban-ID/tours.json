@@ -104,7 +104,7 @@
     "title": "Perpustakaan Pribadi Ragané",
     "continueReading": {
       "title": "Lanturang ngwacén",
-      "content": "Rahajeng rauh ring perpustakaan pribadi ragané! Iriki ragané prasida nyingakin satua lan jagat sané sampun katambahang anggén mantau kamajuan ngwacén. Bagian Lanturang ngwacén nyihnayang konten sané pinih anyar kabuka, mangda ragané éasa nglanturang saking genah sané kalaksanayang."
+      "content": "Wali ka tetenger ring satua utawi komik sané wau kawaca."
     },
     "all": {
       "title": "Perpustakaan Ragané sané Jangkep",
@@ -197,8 +197,8 @@
       "content": "Puniki pusat kendali satua ragane, genah ragane ngelola sami aspek narasi ragane. Iriki ragane prasida nyurat bab, nata struktur satua, kolaborasi sareng anak lianan, tur mantau kemajuan ragane. Ngiring cingak fitur-fitur utama."
     },
     "addChapter": {
-      "title": "Nambahang Bab Anyar",
-      "content": "Iriki genah ragane nambahang bab anyar ring satua ragane. Klik tombol \"Bab anyar\" anggen ngardi bab anyar. Satua ragane jagi otomatis nata bab manut urutan sane patut. Ragane taler prasida nambahang bab saking sor daftar bab."
+      "title": "Bab anyar",
+      "content": "Wewehin bab, raris bukak anggén ngawitin nyurat."
     },
     "statistics": {
       "title": "Pantau Kemajuan Ragane",
@@ -288,12 +288,12 @@
       "content": "Ranjing ka mode layar pebek mangda genah nyurat ageng tur nenten wenten gangguan. Becik pisan anggen nyurat sane fokus."
     },
     "saveButton": {
-      "title": "Simpen Karyan Ragane",
-      "content": "Draf ragane kasimpen otomatis. Karyan ragane kasimpen rikala ngetik, nanging ragane taler prasida nyimpen manual sabilang wanti."
+      "title": "Simpen",
+      "content": "Nyimpen draf nénten nerbitang draf punika."
     },
     "publishMenu": {
-      "title": "Pilihan Nerbitang",
-      "content": "Yening draf ragane sampun puput, sampun galah ngaryanin revisi. Ragane prasida ngaryanin revisi anggen para ngwacen beta utawi anggen umum. Yening sampun mutusang nerbitang, ragane sane ngatur pidan bab punika kaedengang."
+      "title": "Pilihan nyimpen tiosan",
+      "content": "Pilih “Béta” anggén ngabagi vérsi ring pamaca beta utawi “Wedarang” anggén nerbitang ring pamaca."
     },
     "chapterTitle": {
       "title": "Murda Bab",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Teks Satua Utama",
-      "content": "Puniki genah nyurat utama ragane, genah satuan ragane urip. Surat daging bab ragane iriki antuk kemampuan nyunting teks sane jangkep."
+      "content": "Kawitin antuk aukara dialog. Napi sané kakayunang tokoh ragane?"
     },
     "asidePanel": {
       "title": "Kotak Piranti Sidebar",
@@ -347,12 +347,12 @@
       "content": "Ngiring cingakin sakadi gelis. Anggen genah makarya puniki anggen nerjemahang teks asli sinambi bahan referensi tetep tampek."
     },
     "originalColumn": {
-      "title": "Teks Asli ring Kiwa",
-      "content": "Sisi kiwa ngedengang bab asli miwah cacatan pangawi. Bukak dados referensi rikala ragane makarya."
+      "title": "Asli",
+      "content": "Cingak sasuratan aran ring naskah asli."
     },
     "translationColumn": {
-      "title": "Terjemahang ring Tengen",
-      "content": "Surat terjemahan ragane ring sisi tengen. Sami sane kasimpen iriki dados versi sane pacang kacingakin olih para ngwacen basa puniki."
+      "title": "Terjemahan",
+      "content": "Nyimpen draf nénten nerbitang draf punika."
     },
     "encyclopedia": {
       "title": "Akses Ensiklopedi Jagat",
@@ -378,8 +378,8 @@
       "content": "Anggen pangrerehan anggen gelis nemuang entri napi ja ring ensiklopedi ragane. Rereh manut adan, daging, utawi tag anggen nemuang informasi sagelis-gelisne."
     },
     "add": {
-      "title": "Karyanin Entri Anyar",
-      "content": "Tambahang entri anyar ka ensiklopedi ragane. Sabilang kategori madue cetakan formulir pedidi anggen ngawitin, nanging ragane prasida ngobah manut kayun."
+      "title": "Tambahang éntri anyar",
+      "content": "Ring dija para tokoh ragane kapertama matemu? Wangun éntri indik genah punika."
     },
     "settings": {
       "title": "Atur Ensiklopedi Ragane",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Pituduh Pangwacen Beta",
     "welcome": {
-      "title": "Rahajeng rauh ring Ngwacen Beta!",
-      "content": "Pinaka pangwacen beta, ragane madue peran penting nulungin para pangawi ngabecikang satuan ipun. Masukan ragane nulungin nemuang pikobet, ngawi luwih jelas, tur ngawi satua luwih ngulangunin anggen para ngwacen. Pituduh puniki pacang ngedengang sapunapi nganggen antarmuka ngwacen beta tur ngicen masukan sane efektif."
+      "title": "Pituduh Pangwacen Beta",
+      "content": "Petik aukara tur aturang ring pangawi napi sané karasayang rikala maca."
     },
     "comments": {
       "title": "Piranti Komunikasi Utama Ragane",

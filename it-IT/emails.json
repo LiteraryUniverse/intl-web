@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} ha accettato l'abbonamento {tier} che hai inviato. Il suo periodo di {months, plural, one {# mese} other {# mesi}} è iniziato oggi.",
   "email.gift.declined.subject": "{recipient} ha rifiutato il tuo regalo",
   "email.gift.declined.title": "Il tuo regalo è stato rifiutato",
-  "email.gift.declined.details": "{recipient} ha rifiutato l'abbonamento {tier} che hai inviato. Riceverai un rimborso completo; di solito i soldi tornano entro pochi giorni.",
+  "email.gift.declined.details": "{recipient} ha rifiutato l'abbonamento {tier} che hai inviato. Il regalo è di nuovo tuo: invialo a un'altra persona oppure usalo tu.",
   "email.gift.expired.subject": "Il tuo regalo per {recipient} non è stato accettato",
   "email.gift.expired.title": "Il tuo regalo non è stato accettato in tempo",
-  "email.gift.expired.details": "{recipient} non ha accettato l'abbonamento {tier} che hai inviato. Riceverai un rimborso completo; di solito i soldi tornano entro pochi giorni.",
+  "email.gift.expired.details": "{recipient} non ha accettato l'abbonamento {tier} che hai inviato. Il regalo è di nuovo tuo: invialo a un'altra persona oppure usalo tu.",
   "email.gift.sender.cta": "Vedi i miei regali"
 }

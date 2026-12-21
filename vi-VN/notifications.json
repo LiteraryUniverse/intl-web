@@ -262,7 +262,7 @@
   "notification.gift.received": "{sender} đã gửi cho bạn một món quà: {months, plural, other {# tháng}} gói {tier}.",
   "notification.gift.reminder": "Một món quà từ {sender} vẫn đang chờ bạn: {months, plural, other {# tháng}} gói {tier}.",
   "notification.gift.claimed": "{recipient} đã nhận món quà {tier} của bạn.",
-  "notification.gift.declined": "{recipient} đã từ chối quà của bạn. Bạn sẽ được hoàn tiền toàn bộ.",
-  "notification.gift.expired": "Món quà bạn gửi cho {recipient} không được nhận kịp thời hạn. Bạn sẽ được hoàn tiền toàn bộ.",
+  "notification.gift.declined": "{recipient} đã từ chối quà của bạn. Bạn có thể gửi cho người khác hoặc tự mình sử dụng.",
+  "notification.gift.expired": "Món quà bạn gửi cho {recipient} không được nhận kịp thời hạn. Bạn có thể gửi cho người khác hoặc tự mình sử dụng.",
   "notifications.workflow.gift": "Quà tặng"
 }

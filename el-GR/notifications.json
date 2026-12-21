@@ -262,7 +262,7 @@
   "notification.gift.received": "{sender} σας έστειλε ένα δώρο: {months, plural, one {# μήνας} other {# μήνες}} συνδρομής {tier}.",
   "notification.gift.reminder": "Ένα δώρο από {sender} σας περιμένει ακόμη: {months, plural, one {# μήνας} other {# μήνες}} συνδρομής {tier}.",
   "notification.gift.claimed": "{recipient} εξαργύρωσε το δώρο σας: συνδρομή {tier}.",
-  "notification.gift.declined": "{recipient} απέρριψε το δώρο σας. Σας επιστρέφεται ολόκληρο το ποσό.",
-  "notification.gift.expired": "Το δώρο σας προς {recipient} δεν εξαργυρώθηκε εγκαίρως. Σας επιστρέφεται ολόκληρο το ποσό.",
+  "notification.gift.declined": "{recipient} απέρριψε το δώρο σας. Μπορείτε να το στείλετε σε άλλο άτομο ή να το χρησιμοποιήσετε εσείς.",
+  "notification.gift.expired": "Το δώρο σας προς {recipient} δεν εξαργυρώθηκε εγκαίρως. Μπορείτε να το στείλετε σε άλλο άτομο ή να το χρησιμοποιήσετε εσείς.",
   "notifications.workflow.gift": "Δώρα"
 }

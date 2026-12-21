@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} 已領取您送出的 {tier} 會員資格。對方的{months, plural, other {# 個月}}已從今天開始計算。",
   "email.gift.declined.subject": "{recipient} 婉拒了您的禮物",
   "email.gift.declined.title": "您的禮物已被婉拒",
-  "email.gift.declined.details": "{recipient} 婉拒了您送出的 {tier} 會員資格。您會獲得全額退款；款項通常會在幾天內退回。",
+  "email.gift.declined.details": "{recipient} 婉拒了您送出的 {tier} 會員資格。這份禮物又回到您手上：您可以轉送給其他人，或留給自己使用。",
   "email.gift.expired.subject": "{recipient} 未領取您的禮物",
   "email.gift.expired.title": "您的禮物未在期限內被領取",
-  "email.gift.expired.details": "{recipient} 沒有領取您送出的 {tier} 會員資格。您會獲得全額退款；款項通常會在幾天內退回。",
+  "email.gift.expired.details": "{recipient} 沒有領取您送出的 {tier} 會員資格。這份禮物又回到您手上：您可以轉送給其他人，或留給自己使用。",
   "email.gift.sender.cta": "檢視我的禮物"
 }

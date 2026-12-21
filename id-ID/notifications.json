@@ -262,7 +262,7 @@
   "notification.gift.received": "{sender} mengirimi Anda hadiah: {months, plural, other {# bulan}} keanggotaan {tier}.",
   "notification.gift.reminder": "Hadiah dari {sender} masih menunggu Anda: {months, plural, other {# bulan}} keanggotaan {tier}.",
   "notification.gift.claimed": "{recipient} mengklaim hadiah keanggotaan {tier} dari Anda.",
-  "notification.gift.declined": "{recipient} menolak hadiah Anda. Dana Anda dikembalikan sepenuhnya.",
-  "notification.gift.expired": "Hadiah Anda untuk {recipient} tidak diklaim tepat waktu. Dana Anda dikembalikan sepenuhnya.",
+  "notification.gift.declined": "{recipient} menolak hadiah Anda. Anda dapat mengirimkannya kepada orang lain atau menggunakannya sendiri.",
+  "notification.gift.expired": "Hadiah Anda untuk {recipient} tidak diklaim tepat waktu. Anda dapat mengirimkannya kepada orang lain atau menggunakannya sendiri.",
   "notifications.workflow.gift": "Hadiah"
 }

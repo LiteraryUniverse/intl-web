@@ -262,7 +262,7 @@
   "notification.gift.received": "{sender} გიგზავნით საჩუქარს: {months, plural, one {# თვის} other {# თვის}} {tier} წევრობა.",
   "notification.gift.reminder": "თქვენ კვლავ გელოდებათ საჩუქარი: {months, plural, one {# თვის} other {# თვის}} {tier} წევრობა. გამომგზავნი: {sender}.",
   "notification.gift.claimed": "მომხმარებელმა {recipient} გაააქტიურა თქვენი საჩუქარი: {tier} წევრობა.",
-  "notification.gift.declined": "მომხმარებელმა {recipient} უარყო თქვენი საჩუქარი. თანხა სრულად დაგიბრუნდებათ.",
-  "notification.gift.expired": "თქვენი საჩუქარი დროულად არ გააქტიურებულა (მიმღები: {recipient}). თანხა სრულად დაგიბრუნდებათ.",
+  "notification.gift.declined": "მომხმარებელმა {recipient} უარყო თქვენი საჩუქარი. შეგიძლიათ სხვას გაუგზავნოთ ან თავად გამოიყენოთ.",
+  "notification.gift.expired": "თქვენი საჩუქარი დროულად არ გააქტიურებულა (მიმღები: {recipient}). შეგიძლიათ სხვას გაუგზავნოთ ან თავად გამოიყენოთ.",
   "notifications.workflow.gift": "საჩუქრები"
 }

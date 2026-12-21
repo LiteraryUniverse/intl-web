@@ -262,7 +262,7 @@
   "notification.gift.received": "{sender} saatis teile kingituse: {tier} liikmesus {months, plural, one {# kuuks} other {# kuuks}}.",
   "notification.gift.reminder": "Kingitus, mille saatis {sender}, ootab teid endiselt: {tier} liikmesus {months, plural, one {# kuuks} other {# kuuks}}.",
   "notification.gift.claimed": "{recipient} võttis teie kingituse vastu: {tier}.",
-  "notification.gift.declined": "{recipient} keeldus teie kingitusest. Teile makstakse kogu summa tagasi.",
-  "notification.gift.expired": "Teie kingitust ei võetud õigel ajal vastu (saaja: {recipient}). Teile makstakse kogu summa tagasi.",
+  "notification.gift.declined": "{recipient} keeldus teie kingitusest. Võite selle saata kellelegi teisele või kasutada seda ise.",
+  "notification.gift.expired": "Teie kingitust ei võetud õigel ajal vastu (saaja: {recipient}). Võite selle saata kellelegi teisele või kasutada seda ise.",
   "notifications.workflow.gift": "Kingitused"
 }

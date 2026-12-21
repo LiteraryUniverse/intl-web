@@ -151,6 +151,7 @@
   "common.legal.privacy.short": "Privacy",
   "common.legal.organizationTerms": "Organisatievoorwaarden",
   "common.legal.organizationPublishingAgreement": "Publicatieovereenkomst voor organisaties",
+  "common.legal.refunds": "Terugbetalingen",
   "common.legal.tos": "Algemene voorwaarden",
   "common.legal.tos.short": "Voorwaarden",
   "common.legal.versionDisplay": "{type, select,\n    tos {Servicevoorwaarden}\n    community {Richtlijnen voor de gemeenschap}\n    privacy {Privacybeleid}\n    copyright {Auteursrechtovereenkomst}\n    publishingAgreement {Uitgeversovereenkomst}\n    cookies {Over cookies}\n    organizationTerms {Organization Terms}\n    organizationPublishingAgreement {Organization Publishing Agreement}\n    other {Overeenkomst}\n  } Versie {version} - {date, date}",

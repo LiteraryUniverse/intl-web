@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} claimed the {tier} membership you sent. Their {months, plural, one {# month} other {# months}} started today.",
   "email.gift.declined.subject": "{recipient} declined your gift",
   "email.gift.declined.title": "Your gift was declined",
-  "email.gift.declined.details": "{recipient} declined the {tier} membership you sent. You are refunded in full; the money is usually back within a few days.",
+  "email.gift.declined.details": "la'o gy. {recipient} gy. pu fitytoltu'i lo nu cmima la'o gy. {tier} gy. kei poi do benji .i do za'ure'u ponse lo seldu'a .i ko benji sy lo drata prenu gi'a pilno sy seva'u do",
   "email.gift.expired.subject": "Your gift to {recipient} was not claimed",
   "email.gift.expired.title": "Your gift was not claimed in time",
-  "email.gift.expired.details": "{recipient} did not claim the {tier} membership you sent. You are refunded in full; the money is usually back within a few days.",
+  "email.gift.expired.details": "la'o gy. {recipient} gy. na pu cpacu lo nu cmima la'o gy. {tier} gy. kei poi do benji .i do za'ure'u ponse lo seldu'a .i ko benji sy lo drata prenu gi'a pilno sy seva'u do",
   "email.gift.sender.cta": "View my gifts"
 }

@@ -104,7 +104,7 @@
     "title": "Jou persoonlike biblioteek",
     "continueReading": {
       "title": "Lees verder",
-      "content": "Welkom by jou persoonlike biblioteek! Hier sien jy die stories en heelalle wat jy bygevoeg het om jou leesvordering te volg. Die afdeling “Lees verder” wys wat jy mees onlangs oopgemaak het, sodat jy maklik kan voortgaan waar jy opgehou het."
+      "content": "Keer terug na jou boekmerk in ’n onlangse storie of strokiesprent."
     },
     "all": {
       "title": "Jou volledige biblioteek",
@@ -197,8 +197,8 @@
       "content": "Dit is jou storie se beheersentrum, waar jy alle aspekte van jou vertelling bestuur. Hier kan jy hoofstukke skryf, jou storie se struktuur orden, met ander saamwerk en jou vordering volg. Kom ons verken die belangrikste funksies."
     },
     "addChapter": {
-      "title": "Voeg nuwe hoofstukke by",
-      "content": "Hier voeg jy nuwe hoofstukke by jou storie. Klik op die knoppie “Nuwe hoofstuk” om 'n hoofstuk te skep. Jou storie orden die hoofstukke outomaties in die regte volgorde. Jy kan ook hoofstukke onderaan die hoofstuklys byvoeg."
+      "title": "Nuwe hoofstuk",
+      "content": "Voeg ’n hoofstuk by en maak dit oop om te begin skryf."
     },
     "statistics": {
       "title": "Volg jou vordering",
@@ -288,12 +288,12 @@
       "content": "Gaan na volskermmodus om jou skryfruimte so groot as moontlik te maak en afleidings uit te skakel. Ideaal vir gefokusde skryfsessies."
     },
     "saveButton": {
-      "title": "Stoor jou werk",
-      "content": "Jou konsep word outomaties gestoor terwyl jy tik, maar jy kan ook enige tyd self stoor."
+      "title": "Stoor",
+      "content": "As jy ’n konsep stoor, word dit nie gepubliseer nie."
     },
     "publishMenu": {
-      "title": "Publikasie-opsies",
-      "content": "Wanneer jou konsep klaar is, is dit tyd om 'n hersiening te skep. Jy kan 'n hersiening vir beta-lesers of vir die publiek skep. Sodra jy besluit om te publiseer, bepaal jy self wanneer die hoofstuk verskyn."
+      "title": "Meer stooropsies",
+      "content": "Kies “Beta” om ’n weergawe met betalesers te deel of “Publiseer” om dit vir lesers te publiseer."
     },
     "chapterTitle": {
       "title": "Hoofstuktitel",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Hoofteks van die storie",
-      "content": "Dit is jou hoofskryfarea, waar jou storie lewe kry. Skryf jou hoofstuk se inhoud hier, met volledige ryk teksredigering."
+      "content": "Begin met ’n reël dialoog. Wat wil jou karakter hê?"
     },
     "asidePanel": {
       "title": "Gereedskapkis in die sybalk",
@@ -347,12 +347,12 @@
       "content": "Kom ons kyk vinnig rond. Gebruik hierdie werkruimte om die oorspronklike teks te vertaal terwyl jy die verwysingsmateriaal byderhand hou."
     },
     "originalColumn": {
-      "title": "Oorspronklike teks aan die linkerkant",
-      "content": "Die linkerkant wys die oorspronklike hoofstuk en die skrywer se notas. Hou dit oop as verwysing terwyl jy werk."
+      "title": "Oorspronklik",
+      "content": "Vergelyk die spelling van name met die oorspronklike teks."
     },
     "translationColumn": {
-      "title": "Vertaal aan die regterkant",
-      "content": "Skryf jou vertaling aan die regterkant. Alles wat jy hier stoor, word die weergawe wat lesers van hierdie taal sal sien."
+      "title": "Vertaling",
+      "content": "As jy ’n konsep stoor, word dit nie gepubliseer nie."
     },
     "encyclopedia": {
       "title": "Toegang tot die heelal se ensiklopedie",
@@ -378,8 +378,8 @@
       "content": "Gebruik die soekfunksie om enige inskrywing in jou ensiklopedie vinnig te vind. Soek volgens naam, inhoud of etikette om inligting dadelik op te spoor."
     },
     "add": {
-      "title": "Skep nuwe inskrywings",
-      "content": "Voeg nuwe inskrywings by jou ensiklopedie. Elke kategorie het sy eie vormsjabloon om jou aan die gang te kry, maar jy kan dit aanpas soos jy wil."
+      "title": "Voeg 'n nuwe inskrywing by",
+      "content": "Waar het jou karakters mekaar ontmoet? Skep ’n inskrywing vir daardie plek."
     },
     "settings": {
       "title": "Pas jou ensiklopedie aan",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Gids vir beta-lesers",
     "welcome": {
-      "title": "Welkom by beta-lees!",
-      "content": "As beta-leser speel jy 'n deurslaggewende rol om skrywers te help om hul stories te verbeter. Jou terugvoer help om probleme raak te sien, die teks duideliker te maak en stories lekkerder vir lesers te maak. Hierdie gids wys jou hoe om jou pad in die beta-leeskoppelvlak te vind en doeltreffende terugvoer te gee."
+      "title": "Gids vir beta-lesers",
+      "content": "Haal ’n reël aan en vertel die skrywer hoe dit jou laat voel het."
     },
     "comments": {
       "title": "Jou vernaamste kommunikasiemiddel",

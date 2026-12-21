@@ -104,7 +104,7 @@
     "title": "Twoja osobista biblioteczka",
     "continueReading": {
       "title": "Czytaj dalej",
-      "content": "Witaj w swojej osobistej biblioteczce! Widzisz tu opowieści i uniwersa dodane po to, by śledzić postępy w czytaniu. Sekcja Czytaj dalej pokazuje ostatnio otwierane treści, dzięki czemu łatwo wrócisz do miejsca, w którym skończyła się lektura."
+      "content": "Wróć do zakładki w ostatnio czytanej historii lub komiksie."
     },
     "all": {
       "title": "Cała Twoja biblioteczka",
@@ -197,8 +197,8 @@
       "content": "To centrum dowodzenia Twojej opowieści, z którego zarządzasz wszystkim, co jej dotyczy. Możesz tu pisać rozdziały, porządkować strukturę opowieści, współpracować z innymi i śledzić postępy. Poznajmy najważniejsze funkcje."
     },
     "addChapter": {
-      "title": "Dodawanie nowych rozdziałów",
-      "content": "Tutaj dodajesz do opowieści nowe rozdziały. Kliknij przycisk „Nowy rozdział”, aby utworzyć rozdział. Rozdziały automatycznie układają się we właściwej kolejności. Możesz je też dodawać na dole listy rozdziałów."
+      "title": "Nowy rozdział",
+      "content": "Dodaj rozdział i otwórz go, aby zacząć pisać."
     },
     "statistics": {
       "title": "Śledź swoje postępy",
@@ -288,12 +288,12 @@
       "content": "Włącz tryb pełnoekranowy, aby zyskać jak najwięcej miejsca do pisania i pozbyć się rozpraszaczy. Idealny do pisania w skupieniu."
     },
     "saveButton": {
-      "title": "Zapisz swoją pracę",
-      "content": "Wersja robocza zapisuje się automatycznie. Tekst jest zapisywany na bieżąco podczas pisania, ale w każdej chwili możesz też zapisać go ręcznie."
+      "title": "Zapisz",
+      "content": "Zapisanie szkicu nie powoduje jego publikacji."
     },
     "publishMenu": {
-      "title": "Opcje publikacji",
-      "content": "Gdy wersja robocza jest gotowa, pora utworzyć rewizję. Możesz utworzyć rewizję dla beta-czytelników albo dla wszystkich. Gdy zdecydujesz się publikować, samodzielnie ustalasz, kiedy rozdział się ukaże."
+      "title": "Więcej opcji zapisu",
+      "content": "Wybierz „Beta”, aby udostępnić wersję czytelnikom beta, lub „Opublikuj”, aby opublikować ją dla czytelników."
     },
     "chapterTitle": {
       "title": "Tytuł rozdziału",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Główny tekst opowieści",
-      "content": "To główny obszar pisania, w którym Twoja opowieść ożywa. Tutaj piszesz treść rozdziału, mając do dyspozycji pełne formatowanie tekstu."
+      "content": "Zacznij od jednej kwestii dialogu. Czego chce twoja postać?"
     },
     "asidePanel": {
       "title": "Narzędzia w panelu bocznym",
@@ -347,12 +347,12 @@
       "content": "Rozejrzyjmy się tu przez chwilę. W tej przestrzeni tłumaczysz tekst oryginału, mając materiały pomocnicze zawsze pod ręką."
     },
     "originalColumn": {
-      "title": "Tekst oryginału po lewej",
-      "content": "Po lewej widzisz oryginalny rozdział i notatki autora. Miej je otwarte podczas pracy jako punkt odniesienia."
+      "title": "Oryginał",
+      "content": "Sprawdź pisownię imion w oryginale."
     },
     "translationColumn": {
-      "title": "Tłumacz po prawej",
-      "content": "Tłumaczenie wpisuj po prawej. Wszystko, co tu zapiszesz, stanie się wersją, którą zobaczą czytelnicy w tym języku."
+      "title": "Tłumaczenie",
+      "content": "Zapisanie szkicu nie powoduje jego publikacji."
     },
     "encyclopedia": {
       "title": "Dostęp do encyklopedii uniwersum",
@@ -378,8 +378,8 @@
       "content": "Dzięki wyszukiwarce szybko znajdziesz dowolny wpis w swojej encyklopedii. Szukaj według nazwy, treści lub tagów, a informacje znajdziesz od razu."
     },
     "add": {
-      "title": "Twórz nowe wpisy",
-      "content": "Dodawaj do encyklopedii nowe wpisy. Każda kategoria ma na start własny szablon formularza, ale możesz go dowolnie dostosować."
+      "title": "Dodaj nowy wpis",
+      "content": "Gdzie twoi bohaterowie spotkali się po raz pierwszy? Utwórz wpis o tym miejscu."
     },
     "settings": {
       "title": "Dostosuj swoją encyklopedię",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Przewodnik dla beta-czytelników",
     "welcome": {
-      "title": "Witaj w beta-czytaniu!",
-      "content": "Jako beta-czytelnik odgrywasz kluczową rolę: pomagasz autorom ulepszać ich opowieści. Twoje uwagi pomagają wychwycić błędy, poprawić czytelność i sprawić, że opowieści będą dla czytelników przyjemniejsze. Ten przewodnik pokaże Ci, jak poruszać się po interfejsie beta-czytania i jak dawać skuteczne uwagi."
+      "title": "Przewodnik dla beta-czytelników",
+      "content": "Zacytuj zdanie i napisz autorowi, jakie emocje w tobie wywołało."
     },
     "comments": {
       "title": "Twoje główne narzędzie komunikacji",

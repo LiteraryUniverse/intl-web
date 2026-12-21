@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} claimed the {tier} membership you sent. Their {months, plural, one {# month} other {# months}} started today.",
   "email.gift.declined.subject": "{recipient} declined your gift",
   "email.gift.declined.title": "Your gift was declined",
-  "email.gift.declined.details": "{recipient} declined the {tier} membership you sent. You are refunded in full; the money is usually back within a few days.",
+  "email.gift.declined.details": "Dhiúltaigh {recipient} don bhallraíocht {tier} a sheol tú. Is leatsa an bronntanas arís: seol chuig duine eile é nó bain úsáid as tú féin.",
   "email.gift.expired.subject": "Your gift to {recipient} was not claimed",
   "email.gift.expired.title": "Your gift was not claimed in time",
-  "email.gift.expired.details": "{recipient} did not claim the {tier} membership you sent. You are refunded in full; the money is usually back within a few days.",
+  "email.gift.expired.details": "Níor éiligh {recipient} an bhallraíocht {tier} a sheol tú. Is leatsa an bronntanas arís: seol chuig duine eile é nó bain úsáid as tú féin.",
   "email.gift.sender.cta": "View my gifts"
 }

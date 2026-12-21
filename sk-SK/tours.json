@@ -104,7 +104,7 @@
     "title": "Vaša osobná knižnica",
     "continueReading": {
       "title": "Pokračovať v čítaní",
-      "content": "Vitajte vo svojej osobnej knižnici! Tu vidíte príbehy a vesmíry, ktoré ste si pridali, aby ste mohli sledovať, kam ste dočítali. Sekcia Pokračovať v čítaní ukazuje obsah, ktorý ste otvorili naposledy, takže ľahko nadviažete tam, kde ste skončili."
+      "content": "Vráťte sa k záložke v nedávno čítanom príbehu alebo komikse."
     },
     "all": {
       "title": "Celá vaša knižnica",
@@ -197,8 +197,8 @@
       "content": "Toto je riadiace centrum vášho príbehu, odkiaľ spravujete všetko, čo sa ho týka. Môžete tu písať kapitoly, usporiadať štruktúru príbehu, spolupracovať s ostatnými a sledovať svoj pokrok. Poďme si prejsť to najdôležitejšie."
     },
     "addChapter": {
-      "title": "Pridávanie nových kapitol",
-      "content": "Tu pridávate do príbehu nové kapitoly. Novú kapitolu vytvoríte kliknutím na tlačidlo „Nová kapitola“. Kapitoly sa v príbehu automaticky radia v správnom poradí. Pridať ich môžete aj na konci zoznamu kapitol."
+      "title": "Nová kapitola",
+      "content": "Pridajte kapitolu a otvorte ju, aby ste mohli začať písať."
     },
     "statistics": {
       "title": "Sledujte svoj pokrok",
@@ -288,12 +288,12 @@
       "content": "Prepnite na celú obrazovku, aby ste získali čo najviac miesta na písanie a zbavili sa rozptýlení. Ideálne na sústredené písanie."
     },
     "saveButton": {
-      "title": "Uložte svoju prácu",
-      "content": "Koncept sa ukladá automaticky. Vaša práca sa ukladá priebežne počas písania, kedykoľvek ju však môžete uložiť aj ručne."
+      "title": "Uložiť",
+      "content": "Uložením konceptu ho nezverejníte."
     },
     "publishMenu": {
-      "title": "Možnosti publikovania",
-      "content": "Keď máte koncept hotový, je čas vytvoriť revíziu. Revíziu môžete vytvoriť pre beta čitateľov alebo pre verejnosť. Keď sa rozhodnete publikovať, sami určíte, kedy sa kapitola zverejní."
+      "title": "Ďalšie možnosti ukladania",
+      "content": "Voľbou „Beta“ sprístupníte verziu beta čitateľom. Voľbou „Publikovať“ ju vydáte pre čitateľov."
     },
     "chapterTitle": {
       "title": "Názov kapitoly",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Hlavný text príbehu",
-      "content": "Toto je hlavný priestor na písanie, kde váš príbeh ožíva. Sem píšete obsah kapitoly a máte k dispozícii plnohodnotné formátovanie textu."
+      "content": "Začnite replikou. Čo chce vaša postava?"
     },
     "asidePanel": {
       "title": "Nástroje v bočnom paneli",
@@ -347,12 +347,12 @@
       "content": "Poďme sa tu krátko poobzerať. V tomto pracovnom priestore prekladáte pôvodný text a podklady máte stále na dosah ruky."
     },
     "originalColumn": {
-      "title": "Pôvodný text vľavo",
-      "content": "Vľavo vidíte pôvodnú kapitolu a poznámky autora. Nechajte si ich pri práci otvorené ako predlohu."
+      "title": "Originál",
+      "content": "Podľa originálu skontrolujte, ako sa píšu mená."
     },
     "translationColumn": {
-      "title": "Prekladajte vpravo",
-      "content": "Svoj preklad píšte vpravo. Všetko, čo tu uložíte, sa stane verziou, ktorú uvidia čitatelia v tomto jazyku."
+      "title": "Preklad",
+      "content": "Uložením konceptu ho nezverejníte."
     },
     "encyclopedia": {
       "title": "Prístup k encyklopédii vesmíru",
@@ -378,8 +378,8 @@
       "content": "Pomocou vyhľadávania rýchlo nájdete akýkoľvek záznam vo svojej encyklopédii. Hľadajte podľa názvu, obsahu alebo značiek a informácie budete mať okamžite."
     },
     "add": {
-      "title": "Vytvárajte nové záznamy",
-      "content": "Pridávajte do encyklopédie nové záznamy. Každá kategória má na začiatok vlastnú šablónu formulára, ktorú si však môžete upraviť podľa seba."
+      "title": "Pridať nový záznam",
+      "content": "Kde sa vaše postavy prvýkrát stretli? Vytvorte záznam o tomto mieste."
     },
     "settings": {
       "title": "Prispôsobte si encyklopédiu",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Sprievodca pre beta čitateľov",
     "welcome": {
-      "title": "Vitajte pri beta čítaní!",
-      "content": "Ako beta čitateľ zohrávate kľúčovú úlohu v tom, že pomáhate autorom vylepšovať ich príbehy. Vaša spätná väzba pomáha odhaliť chyby, zlepšiť zrozumiteľnosť a urobiť príbehy pre čitateľov zábavnejšími. Tento sprievodca vám ukáže, ako sa v rozhraní na beta čítanie orientovať a ako dávať účinnú spätnú väzbu."
+      "title": "Sprievodca pre beta čitateľov",
+      "content": "Citujte vetu a napíšte autorovi, ako na vás zapôsobila."
     },
     "comments": {
       "title": "Váš hlavný komunikačný nástroj",

@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} εξαργύρωσε τη συνδρομή {tier} που στείλατε. Η διάρκειά της ({months, plural, one {# μήνας} other {# μήνες}}) ξεκίνησε σήμερα.",
   "email.gift.declined.subject": "{recipient} απέρριψε το δώρο σας",
   "email.gift.declined.title": "Το δώρο σας απορρίφθηκε",
-  "email.gift.declined.details": "{recipient} απέρριψε τη συνδρομή {tier} που στείλατε. Σας επιστρέφεται ολόκληρο το ποσό· τα χρήματα επιστρέφουν συνήθως μέσα σε λίγες ημέρες.",
+  "email.gift.declined.details": "{recipient} απέρριψε τη συνδρομή {tier} που στείλατε. Το δώρο είναι ξανά δικό σας: στείλτε το σε άλλο άτομο ή χρησιμοποιήστε το εσείς.",
   "email.gift.expired.subject": "Το δώρο σας προς {recipient} δεν εξαργυρώθηκε",
   "email.gift.expired.title": "Το δώρο σας δεν εξαργυρώθηκε εγκαίρως",
-  "email.gift.expired.details": "{recipient} δεν εξαργύρωσε τη συνδρομή {tier} που στείλατε. Σας επιστρέφεται ολόκληρο το ποσό· τα χρήματα επιστρέφουν συνήθως μέσα σε λίγες ημέρες.",
+  "email.gift.expired.details": "{recipient} δεν εξαργύρωσε τη συνδρομή {tier} που στείλατε. Το δώρο είναι ξανά δικό σας: στείλτε το σε άλλο άτομο ή χρησιμοποιήστε το εσείς.",
   "email.gift.sender.cta": "Προβολή των δώρων μου"
 }

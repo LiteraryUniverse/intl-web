@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} átvette az általad küldött {tier} tagságot. A tagsága ({months, plural, one {# hónap} other {# hónap}}) ma elindult.",
   "email.gift.declined.subject": "{recipient} elutasította az ajándékodat",
   "email.gift.declined.title": "Az ajándékodat elutasították",
-  "email.gift.declined.details": "{recipient} elutasította az általad küldött {tier} tagságot. Visszakapod a teljes összeget; a pénz általában néhány napon belül megérkezik.",
+  "email.gift.declined.details": "{recipient} elutasította az általad küldött {tier} tagságot. Az ajándék újra a tiéd: küldd el valaki másnak, vagy használd fel te magad.",
   "email.gift.expired.subject": "{recipient} nem vette át az ajándékodat",
   "email.gift.expired.title": "Az ajándékodat nem vették át időben",
-  "email.gift.expired.details": "{recipient} nem vette át az általad küldött {tier} tagságot. Visszakapod a teljes összeget; a pénz általában néhány napon belül megérkezik.",
+  "email.gift.expired.details": "{recipient} nem vette át az általad küldött {tier} tagságot. Az ajándék újra a tiéd: küldd el valaki másnak, vagy használd fel te magad.",
   "email.gift.sender.cta": "Ajándékaim megtekintése"
 }

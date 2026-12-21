@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "আপনার পাঠানো {tier} সদস্যপদটি {recipient} গ্রহণ করেছেন। তাঁর {months, plural, one {# মাস} other {# মাস}} আজ থেকে শুরু হয়েছে।",
   "email.gift.declined.subject": "{recipient} আপনার উপহার প্রত্যাখ্যান করেছেন",
   "email.gift.declined.title": "আপনার উপহার প্রত্যাখ্যান করা হয়েছে",
-  "email.gift.declined.details": "আপনার পাঠানো {tier} সদস্যপদটি {recipient} প্রত্যাখ্যান করেছেন। আপনি পুরো টাকা ফেরত পাবেন; টাকা সাধারণত কয়েক দিনের মধ্যে ফিরে আসে।",
+  "email.gift.declined.details": "আপনার পাঠানো {tier} সদস্যপদটি {recipient} প্রত্যাখ্যান করেছেন। উপহারটি আবার আপনার: এটি অন্য কাউকে পাঠান অথবা নিজে ব্যবহার করুন।",
   "email.gift.expired.subject": "{recipient}-কে পাঠানো আপনার উপহারটি গ্রহণ করা হয়নি",
   "email.gift.expired.title": "আপনার উপহার সময়মতো গ্রহণ করা হয়নি",
-  "email.gift.expired.details": "আপনার পাঠানো {tier} সদস্যপদটি {recipient} গ্রহণ করেননি। আপনি পুরো টাকা ফেরত পাবেন; টাকা সাধারণত কয়েক দিনের মধ্যে ফিরে আসে।",
+  "email.gift.expired.details": "আপনার পাঠানো {tier} সদস্যপদটি {recipient} গ্রহণ করেননি। উপহারটি আবার আপনার: এটি অন্য কাউকে পাঠান অথবা নিজে ব্যবহার করুন।",
   "email.gift.sender.cta": "আমার উপহারগুলো দেখুন"
 }

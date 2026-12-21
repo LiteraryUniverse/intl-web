@@ -262,7 +262,7 @@
   "notification.gift.received": "{sender} lähetti sinulle lahjan: {months, plural, one {# kuukausi} other {# kuukautta}} {tier}-jäsenyyttä.",
   "notification.gift.reminder": "{sender} lähetti sinulle lahjan, joka odottaa sinua yhä: {months, plural, one {# kuukausi} other {# kuukautta}} {tier}-jäsenyyttä.",
   "notification.gift.claimed": "{recipient} lunasti lahjoittamasi {tier}-jäsenyyden.",
-  "notification.gift.declined": "{recipient} hylkäsi lahjasi. Saat koko summan takaisin.",
-  "notification.gift.expired": "{recipient} ei lunastanut lahjaasi ajoissa. Saat koko summan takaisin.",
+  "notification.gift.declined": "{recipient} hylkäsi lahjasi. Voit lähettää sen jollekulle toiselle tai käyttää sen itse.",
+  "notification.gift.expired": "{recipient} ei lunastanut lahjaasi ajoissa. Voit lähettää sen jollekulle toiselle tai käyttää sen itse.",
   "notifications.workflow.gift": "Lahjat"
 }

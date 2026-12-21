@@ -262,7 +262,7 @@
   "notification.gift.received": "{sender} ले तपाईंलाई उपहार पठाउनुभएको छ: {months, plural, one {# महिनाको} other {# महिनाको}} {tier}।",
   "notification.gift.reminder": "{sender} को उपहार अझै तपाईंको प्रतीक्षामा छ: {months, plural, one {# महिनाको} other {# महिनाको}} {tier}।",
   "notification.gift.claimed": "{recipient} ले तपाईंको {tier} को उपहार स्वीकार गर्नुभयो।",
-  "notification.gift.declined": "{recipient} ले तपाईंको उपहार अस्वीकार गर्नुभयो। तपाईंले पूरै रकम फिर्ता पाउनुहुन्छ।",
-  "notification.gift.expired": "{recipient} लाई पठाइएको तपाईंको उपहार समयमै स्वीकार गरिएन। तपाईंले पूरै रकम फिर्ता पाउनुहुन्छ।",
+  "notification.gift.declined": "{recipient} ले तपाईंको उपहार अस्वीकार गर्नुभयो। तपाईं यसलाई अरू कसैलाई पठाउन वा आफैँ प्रयोग गर्न सक्नुहुन्छ।",
+  "notification.gift.expired": "{recipient} लाई पठाइएको तपाईंको उपहार समयमै स्वीकार गरिएन। तपाईं यसलाई अरू कसैलाई पठाउन वा आफैँ प्रयोग गर्न सक्नुहुन्छ।",
   "notifications.workflow.gift": "उपहारहरू"
 }

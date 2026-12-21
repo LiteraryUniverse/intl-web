@@ -151,6 +151,7 @@
   "common.legal.privacy.short": "Privasi",
   "common.legal.organizationTerms": "Terma Organisasi",
   "common.legal.organizationPublishingAgreement": "Perjanjian Penerbitan Organisasi",
+  "common.legal.refunds": "Bayaran balik",
   "common.legal.tos": "Terma Perkhidmatan",
   "common.legal.tos.short": "Terma",
   "common.legal.versionDisplay": "{type, select,\n    tos {Terma Perkhidmatan}\n    community {Panduan Komuniti}\n    privacy {Polisi Privasi}\n    copyright {Perjanjian Hak Cipta}\n    publishingAgreement {Perjanjian Penerbitan}\n    cookies {Tentang Kuki}\n    organizationTerms {Terma Organisasi}\n    organizationPublishingAgreement {Perjanjian Penerbitan Organisasi}\n    other {Perjanjian}\n  } Versi {version} - {date, date}",

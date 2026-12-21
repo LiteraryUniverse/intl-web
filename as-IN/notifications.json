@@ -262,7 +262,7 @@
   "notification.gift.received": "{sender} sent you a gift: {months, plural, one {# month} other {# months}} of {tier}.",
   "notification.gift.reminder": "A gift from {sender} is still waiting for you: {months, plural, one {# month} other {# months}} of {tier}.",
   "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
-  "notification.gift.declined": "{recipient} declined your gift. You are refunded in full.",
-  "notification.gift.expired": "Your gift to {recipient} was not claimed in time. You are refunded in full.",
+  "notification.gift.declined": "{recipient}-এ আপোনাৰ উপহাৰ প্ৰত্যাখ্যান কৰিছে। আপুনি ইয়াক আন কাৰোবাক পঠিয়াব পাৰে বা নিজে ব্যৱহাৰ কৰিব পাৰে।",
+  "notification.gift.expired": "{recipient}-ক পঠোৱা আপোনাৰ উপহাৰ সময়মতে গ্ৰহণ কৰা হোৱা নাই। আপুনি ইয়াক আন কাৰোবাক পঠিয়াব পাৰে বা নিজে ব্যৱহাৰ কৰিব পাৰে।",
   "notifications.workflow.gift": "Gifts"
 }

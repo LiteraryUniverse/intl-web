@@ -104,7 +104,7 @@
     "title": "La teva biblioteca personal",
     "continueReading": {
       "title": "Continua llegint",
-      "content": "Et donem la benvinguda a la teva biblioteca personal! Aquí veus les històries i els universos que has afegit per seguir el teu progrés de lectura. La secció Continua llegint mostra el contingut que has obert més recentment perquè puguis reprendre'l fàcilment on el vas deixar."
+      "content": "Torna al punt de llibre d’una història o un còmic que hagis llegit fa poc."
     },
     "all": {
       "title": "Tota la teva biblioteca",
@@ -197,8 +197,8 @@
       "content": "Aquest és el centre de comandament de la teva història, des d'on en gestiones tots els aspectes. Aquí pots escriure capítols, organitzar l'estructura de la història, col·laborar amb altres persones i seguir el teu progrés. Explorem-ne les funcions principals."
     },
     "addChapter": {
-      "title": "Afegir capítols nous",
-      "content": "Aquí afegeixes capítols nous a la teva història. Fes clic al botó «Capítol nou» per crear-ne un. Els capítols s'ordenen automàticament en l'ordre correcte. També en pots afegir des del final de la llista de capítols."
+      "title": "Capítol nou",
+      "content": "Afegeix un capítol i obre’l per començar a escriure."
     },
     "statistics": {
       "title": "Segueix el teu progrés",
@@ -288,12 +288,12 @@
       "content": "Entra al mode de pantalla completa per ampliar l'espai d'escriptura i eliminar distraccions. Ideal per a sessions d'escriptura concentrades."
     },
     "saveButton": {
-      "title": "Desa la teva feina",
-      "content": "L'esborrany es desa automàticament mentre escrius, però també el pots desar manualment en qualsevol moment."
+      "title": "Desar",
+      "content": "Desar un esborrany no el publica."
     },
     "publishMenu": {
-      "title": "Opcions de publicació",
-      "content": "Quan tinguis l'esborrany enllestit, és hora de crear una revisió. En pots crear una per als lectors beta o per al públic. Quan decideixis publicar, tu tries en quin moment surt el capítol."
+      "title": "Més opcions de desament",
+      "content": "Tria «Beta» per compartir una versió amb els lectors beta o «Publica» per publicar-la per als lectors."
     },
     "chapterTitle": {
       "title": "Títol del capítol",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Text principal de la història",
-      "content": "Aquesta és la teva zona d'escriptura principal, on la història pren vida. Escriu aquí el contingut del capítol amb totes les opcions d'edició de text enriquit."
+      "content": "Comença amb una línia de diàleg. Què vol el teu personatge?"
     },
     "asidePanel": {
       "title": "Caixa d'eines lateral",
@@ -347,12 +347,12 @@
       "content": "Fem-hi un cop d'ull ràpid. Fes servir aquest espai de treball per traduir el text original amb el material de referència sempre a mà."
     },
     "originalColumn": {
-      "title": "El text original, a l'esquerra",
-      "content": "La banda esquerra mostra el capítol original i les notes de l'autor. Tingues-la oberta com a referència mentre treballes."
+      "title": "Original",
+      "content": "Comprova com s’escriuen els noms a l’original."
     },
     "translationColumn": {
-      "title": "Tradueix a la dreta",
-      "content": "Escriu la teva traducció a la dreta. Tot el que desis aquí serà la versió que veuran els lectors d'aquest idioma."
+      "title": "Traducció",
+      "content": "Desar un esborrany no el publica."
     },
     "encyclopedia": {
       "title": "Accés a l'enciclopèdia de l'univers",
@@ -378,8 +378,8 @@
       "content": "Fes servir la cerca per trobar ràpidament qualsevol entrada de la teva enciclopèdia. Cerca per nom, contingut o etiquetes per localitzar la informació a l'instant."
     },
     "add": {
-      "title": "Crea entrades noves",
-      "content": "Afegeix entrades noves a la teva enciclopèdia. Cada categoria té la seva pròpia plantilla de formulari per començar, però la pots adaptar com vulguis."
+      "title": "Afegir una nova entrada",
+      "content": "On es van conèixer els teus personatges? Crea una entrada per a aquell lloc."
     },
     "settings": {
       "title": "Personalitza la teva enciclopèdia",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Guia per a lectors beta",
     "welcome": {
-      "title": "Et donem la benvinguda a la lectura beta!",
-      "content": "Com a lector beta tens un paper clau a l'hora d'ajudar els autors a millorar les seves històries. Els teus comentaris ajuden a detectar problemes, a guanyar claredat i a fer les històries més agradables de llegir. Aquesta guia t'ensenya a moure't per la interfície de lectura beta i a donar opinions útils."
+      "title": "Guia per a lectors beta",
+      "content": "Cita una frase i explica a l’autor com t’ha fet sentir."
     },
     "comments": {
       "title": "La teva eina principal de comunicació",

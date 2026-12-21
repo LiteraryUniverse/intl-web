@@ -262,7 +262,7 @@
   "notification.gift.received": "{sender} మీకు ఒక బహుమతి పంపారు: {months, plural, one {# నెల} other {# నెలల}} {tier} సభ్యత్వం.",
   "notification.gift.reminder": "{sender} పంపిన బహుమతి ఇంకా మీ కోసం వేచి ఉంది: {months, plural, one {# నెల} other {# నెలల}} {tier} సభ్యత్వం.",
   "notification.gift.claimed": "{recipient} మీ {tier} బహుమతిని స్వీకరించారు.",
-  "notification.gift.declined": "{recipient} మీ బహుమతిని తిరస్కరించారు. మీకు పూర్తి మొత్తం వాపసు చేయబడుతుంది.",
-  "notification.gift.expired": "మీరు పంపిన బహుమతిని {recipient} సకాలంలో స్వీకరించలేదు. మీకు పూర్తి మొత్తం వాపసు చేయబడుతుంది.",
+  "notification.gift.declined": "{recipient} మీ బహుమతిని తిరస్కరించారు. మీరు దాన్ని మరొకరికి పంపవచ్చు లేదా మీరే ఉపయోగించుకోవచ్చు.",
+  "notification.gift.expired": "మీరు పంపిన బహుమతిని {recipient} సకాలంలో స్వీకరించలేదు. మీరు దాన్ని మరొకరికి పంపవచ్చు లేదా మీరే ఉపయోగించుకోవచ్చు.",
   "notifications.workflow.gift": "బహుమతులు"
 }

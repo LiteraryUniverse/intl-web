@@ -262,7 +262,7 @@
   "notification.gift.received": "{sender} atsiuntė jums dovaną: {months, plural, one {# mėnesio} few {# mėnesių} many {# mėnesio} other {# mėnesių}} „{tier}“ narystę.",
   "notification.gift.reminder": "Jūsų vis dar laukia dovana, kurią atsiuntė {sender}: {months, plural, one {# mėnesio} few {# mėnesių} many {# mėnesio} other {# mėnesių}} „{tier}“ narystė.",
   "notification.gift.claimed": "{recipient} priėmė jūsų dovaną: „{tier}“ narystę.",
-  "notification.gift.declined": "{recipient} atsisakė jūsų dovanos. Jums grąžinama visa suma.",
-  "notification.gift.expired": "Jūsų dovana nebuvo priimta laiku (gavėjas: {recipient}). Jums grąžinama visa suma.",
+  "notification.gift.declined": "{recipient} atsisakė jūsų dovanos. Galite ją nusiųsti kam nors kitam arba panaudoti sau.",
+  "notification.gift.expired": "Jūsų dovana nebuvo priimta laiku (gavėjas: {recipient}). Galite ją nusiųsti kam nors kitam arba panaudoti sau.",
   "notifications.workflow.gift": "Dovanos"
 }

@@ -262,7 +262,7 @@
   "notification.gift.received": "{sender} ti ha inviato un regalo: {months, plural, one {# mese} other {# mesi}} di abbonamento {tier}.",
   "notification.gift.reminder": "Un regalo di {sender} ti sta ancora aspettando: {months, plural, one {# mese} other {# mesi}} di abbonamento {tier}.",
   "notification.gift.claimed": "{recipient} ha accettato il tuo regalo: l'abbonamento {tier}.",
-  "notification.gift.declined": "{recipient} ha rifiutato il tuo regalo. Riceverai un rimborso completo.",
-  "notification.gift.expired": "Il tuo regalo per {recipient} non è stato accettato in tempo. Riceverai un rimborso completo.",
+  "notification.gift.declined": "{recipient} ha rifiutato il tuo regalo. Puoi inviarlo a un'altra persona oppure usarlo tu.",
+  "notification.gift.expired": "Il tuo regalo per {recipient} non è stato accettato in tempo. Puoi inviarlo a un'altra persona oppure usarlo tu.",
   "notifications.workflow.gift": "Regali"
 }

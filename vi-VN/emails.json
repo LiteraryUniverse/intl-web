@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} đã nhận gói thành viên {tier} bạn gửi. {months, plural, other {# tháng}} của họ bắt đầu từ hôm nay.",
   "email.gift.declined.subject": "{recipient} đã từ chối quà của bạn",
   "email.gift.declined.title": "Quà của bạn đã bị từ chối",
-  "email.gift.declined.details": "{recipient} đã từ chối gói thành viên {tier} bạn gửi. Bạn sẽ được hoàn tiền toàn bộ; tiền thường về trong vòng vài ngày.",
+  "email.gift.declined.details": "{recipient} đã từ chối gói thành viên {tier} bạn gửi. Món quà lại là của bạn: hãy gửi cho người khác hoặc tự mình sử dụng.",
   "email.gift.expired.subject": "Món quà bạn gửi cho {recipient} chưa được nhận",
   "email.gift.expired.title": "Quà của bạn không được nhận kịp thời hạn",
-  "email.gift.expired.details": "{recipient} đã không nhận gói thành viên {tier} bạn gửi. Bạn sẽ được hoàn tiền toàn bộ; tiền thường về trong vòng vài ngày.",
+  "email.gift.expired.details": "{recipient} đã không nhận gói thành viên {tier} bạn gửi. Món quà lại là của bạn: hãy gửi cho người khác hoặc tự mình sử dụng.",
   "email.gift.sender.cta": "Xem quà của tôi"
 }

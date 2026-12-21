@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "تم استلام عضوية {tier} التي أرسلتها إلى {recipient}. بدأت اليوم مدة العضوية: {months, plural, zero {# شهر} one {شهر واحد} two {شهران} few {# أشهر} many {# شهرًا} other {# شهر}}.",
   "email.gift.declined.subject": "رُفضت هديتك إلى {recipient}",
   "email.gift.declined.title": "رُفضت هديتك",
-  "email.gift.declined.details": "رُفضت عضوية {tier} التي أرسلتها إلى {recipient}. يُرد إليك المبلغ كاملًا؛ ويعود المال عادةً خلال أيام قليلة.",
+  "email.gift.declined.details": "رُفضت عضوية {tier} التي أرسلتها إلى {recipient}. عادت الهدية إليك: أرسلها إلى شخص آخر أو استخدمها لنفسك.",
   "email.gift.expired.subject": "هديتك إلى {recipient} لم تُستلم",
   "email.gift.expired.title": "لم تُستلم هديتك في الوقت المحدد",
-  "email.gift.expired.details": "عضوية {tier} التي أرسلتها إلى {recipient} لم تُستلم. يُرد إليك المبلغ كاملًا؛ ويعود المال عادةً خلال أيام قليلة.",
+  "email.gift.expired.details": "عضوية {tier} التي أرسلتها إلى {recipient} لم تُستلم. عادت الهدية إليك: أرسلها إلى شخص آخر أو استخدمها لنفسك.",
   "email.gift.sender.cta": "عرض هداياي"
 }

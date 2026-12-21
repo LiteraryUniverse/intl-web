@@ -151,6 +151,7 @@
   "common.legal.privacy.short": "Prywatność",
   "common.legal.organizationTerms": "Regulamin dla organizacji",
   "common.legal.organizationPublishingAgreement": "Umowa wydawnicza dla organizacji",
+  "common.legal.refunds": "Zwroty pieniędzy",
   "common.legal.tos": "Warunki użytkowania",
   "common.legal.tos.short": "Regulamin",
   "common.legal.versionDisplay": "{type, select,\n    tos {Warunki użytkowania}\n    community {Wytyczne dla społeczności}\n    privacy {Polityka prywatności}\n    copyright {Umowa o prawie autorskim}\n    publishingAgreement {Umowa wydawnicza}\n    cookies {Informacje o plikach cookie}\n    organizationTerms {Organization Terms}\n    organizationPublishingAgreement {Organization Publishing Agreement}\n    other {Umowa}\n  }, wersja {version} - {date, date}",

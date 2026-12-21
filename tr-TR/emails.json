@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient}, gönderdiğiniz {tier} üyeliğini kabul etti. {months, plural, one {# aylık} other {# aylık}} süresi bugün başladı.",
   "email.gift.declined.subject": "{recipient} hediyenizi reddetti",
   "email.gift.declined.title": "Hediyeniz reddedildi",
-  "email.gift.declined.details": "{recipient}, gönderdiğiniz {tier} üyeliğini reddetti. Ödemenizin tamamı iade edilecek; para genellikle birkaç gün içinde hesabınıza geçer.",
+  "email.gift.declined.details": "{recipient}, gönderdiğiniz {tier} üyeliğini reddetti. Hediye yeniden sizin: başka birine gönderin ya da kendiniz kullanın.",
   "email.gift.expired.subject": "{recipient} hediyenizi kabul etmedi",
   "email.gift.expired.title": "Hediyeniz zamanında kabul edilmedi",
-  "email.gift.expired.details": "{recipient}, gönderdiğiniz {tier} üyeliğini kabul etmedi. Ödemenizin tamamı iade edilecek; para genellikle birkaç gün içinde hesabınıza geçer.",
+  "email.gift.expired.details": "{recipient}, gönderdiğiniz {tier} üyeliğini kabul etmedi. Hediye yeniden sizin: başka birine gönderin ya da kendiniz kullanın.",
   "email.gift.sender.cta": "Hediyelerimi görüntüle"
 }
