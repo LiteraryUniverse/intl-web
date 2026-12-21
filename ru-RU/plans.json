@@ -772,5 +772,11 @@
   "plans.sale.month": "Первый месяц",
   "plans.sale.credit": "Зачёт за неиспользованное время",
   "plans.sale.resend": "Возвращённые подарки можно только отправить повторно.",
-  "plans.sale.deferred": "Начать оплату после окончания подарка или пробного периода"
+  "plans.sale.deferred": "Начать оплату после окончания подарка или пробного периода",
+  "plans.sale.banner.title": "Скидка {discount} на {tiers}",
+  "plans.sale.banner.gifts": "Скидка {discount} на подарочное членство",
+  "plans.sale.banner.terms": "{terms, select, year {На первый год.} month {На первый месяц.} other {На первый месяц или год.}}",
+  "plans.sale.banner.until": "Предложение действует до {date}.",
+  "plans.sale.banner.plans": "Посмотреть тарифы",
+  "plans.sale.chargedOn": "Списание {date}"
 }

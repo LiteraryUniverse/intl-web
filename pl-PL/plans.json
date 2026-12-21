@@ -772,5 +772,11 @@
   "plans.sale.month": "Pierwszy miesiąc",
   "plans.sale.credit": "Uznanie za niewykorzystany czas",
   "plans.sale.resend": "Zwrócone prezenty można tylko wysłać ponownie.",
-  "plans.sale.deferred": "Rozpocznij naliczanie opłat po zakończeniu prezentu lub okresu próbnego"
+  "plans.sale.deferred": "Rozpocznij naliczanie opłat po zakończeniu prezentu lub okresu próbnego",
+  "plans.sale.banner.title": "{discount} zniżki na {tiers}",
+  "plans.sale.banner.gifts": "{discount} zniżki na członkostwa w prezencie",
+  "plans.sale.banner.terms": "{terms, select, year {Na pierwszy rok.} month {Na pierwszy miesiąc.} other {Na pierwszy miesiąc lub rok.}}",
+  "plans.sale.banner.until": "Oferta ważna do {date}.",
+  "plans.sale.banner.plans": "Zobacz plany",
+  "plans.sale.chargedOn": "Płatność zostanie pobrana {date}"
 }

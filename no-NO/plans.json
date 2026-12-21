@@ -772,5 +772,11 @@
   "plans.sale.month": "Første måned",
   "plans.sale.credit": "Tilgodebeløp for ubrukt tid",
   "plans.sale.resend": "Returnerte gaver kan bare sendes på nytt.",
-  "plans.sale.deferred": "Start fakturering etter gave- eller prøveperioden"
+  "plans.sale.deferred": "Start fakturering etter gave- eller prøveperioden",
+  "plans.sale.banner.title": "{discount} rabatt på {tiers}",
+  "plans.sale.banner.gifts": "{discount} rabatt på gavemedlemskap",
+  "plans.sale.banner.terms": "{terms, select, year {Gjelder ditt første år.} month {Gjelder din første måned.} other {Gjelder din første måned eller ditt første år.}}",
+  "plans.sale.banner.until": "Tilbudet utløper {date}.",
+  "plans.sale.banner.plans": "Se abonnementer",
+  "plans.sale.chargedOn": "Belastes {date}"
 }

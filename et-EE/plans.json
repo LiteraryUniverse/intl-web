@@ -772,5 +772,11 @@
   "plans.sale.month": "Esimene kuu",
   "plans.sale.credit": "Krediit kasutamata aja eest",
   "plans.sale.resend": "Tagastatud kingitusi saab ainult uuesti saata.",
-  "plans.sale.deferred": "Alusta arveldamist pärast kingi- või prooviperioodi"
+  "plans.sale.deferred": "Alusta arveldamist pärast kingi- või prooviperioodi",
+  "plans.sale.banner.title": "{discount} allahindlust: {tiers}",
+  "plans.sale.banner.gifts": "{discount} allahindlust kingitavatele liikmesustele",
+  "plans.sale.banner.terms": "{terms, select, year {Esimesel aastal.} month {Esimesel kuul.} other {Esimesel kuul või aastal.}}",
+  "plans.sale.banner.until": "Pakkumine kehtib kuni {date}.",
+  "plans.sale.banner.plans": "Vaata pakette",
+  "plans.sale.chargedOn": "Makse võetakse {date}"
 }

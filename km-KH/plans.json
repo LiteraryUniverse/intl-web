@@ -772,5 +772,11 @@
   "plans.sale.month": "ខែដំបូង",
   "plans.sale.credit": "ឥណទានសម្រាប់ពេលវេលាដែលមិនបានប្រើ",
   "plans.sale.resend": "អំណោយដែលបានត្រឡប់មកវិញអាចផ្ញើឡើងវិញបានតែប៉ុណ្ណោះ។",
-  "plans.sale.deferred": "ចាប់ផ្ដើមគិតប្រាក់បន្ទាប់ពីអំណោយ ឬការសាកល្បង"
+  "plans.sale.deferred": "ចាប់ផ្ដើមគិតប្រាក់បន្ទាប់ពីអំណោយ ឬការសាកល្បង",
+  "plans.sale.banner.title": "បញ្ចុះតម្លៃ {discount} សម្រាប់ {tiers}",
+  "plans.sale.banner.gifts": "បញ្ចុះតម្លៃ {discount} សម្រាប់សមាជិកភាពជាអំណោយ",
+  "plans.sale.banner.terms": "{terms, select, year {សម្រាប់ឆ្នាំដំបូង។} month {សម្រាប់ខែដំបូង។} other {សម្រាប់ខែ ឬឆ្នាំដំបូង។}}",
+  "plans.sale.banner.until": "ការផ្ដល់ជូននេះបញ្ចប់នៅ {date}។",
+  "plans.sale.banner.plans": "មើលគម្រោង",
+  "plans.sale.chargedOn": "គិតប្រាក់នៅ {date}"
 }

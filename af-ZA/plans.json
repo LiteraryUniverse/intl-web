@@ -772,5 +772,11 @@
   "plans.sale.month": "Eerste maand",
   "plans.sale.credit": "Krediet vir ongebruikte tyd",
   "plans.sale.resend": "Geskenke wat terugkom, kan net weer gestuur word.",
-  "plans.sale.deferred": "Begin fakturering ná die geskenk of proeftyd"
+  "plans.sale.deferred": "Begin fakturering ná die geskenk of proeftyd",
+  "plans.sale.banner.title": "{discount} afslag op {tiers}",
+  "plans.sale.banner.gifts": "{discount} afslag op geskenklidmaatskappe",
+  "plans.sale.banner.terms": "{terms, select, year {Op jou eerste jaar.} month {Op jou eerste maand.} other {Op jou eerste maand of jaar.}}",
+  "plans.sale.banner.until": "Aanbod eindig op {date}.",
+  "plans.sale.banner.plans": "Sien planne",
+  "plans.sale.chargedOn": "Gehef op {date}"
 }

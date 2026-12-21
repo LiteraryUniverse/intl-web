@@ -772,5 +772,11 @@
   "plans.sale.month": "முதல் மாதம்",
   "plans.sale.credit": "பயன்படுத்தாத காலத்திற்கான வரவு",
   "plans.sale.resend": "திரும்பிய பரிசுகளை மீண்டும் அனுப்ப மட்டுமே முடியும்.",
-  "plans.sale.deferred": "பரிசு அல்லது சோதனைக் காலத்திற்குப் பிறகு கட்டணத்தைத் தொடங்கு"
+  "plans.sale.deferred": "பரிசு அல்லது சோதனைக் காலத்திற்குப் பிறகு கட்டணத்தைத் தொடங்கு",
+  "plans.sale.banner.title": "{tiers} மீது {discount} தள்ளுபடி",
+  "plans.sale.banner.gifts": "பரிசு உறுப்பினர் தகுதிகளுக்கு {discount} தள்ளுபடி",
+  "plans.sale.banner.terms": "{terms, select, year {உங்கள் முதல் ஆண்டுக்கு.} month {உங்கள் முதல் மாதத்திற்கு.} other {உங்கள் முதல் மாதம் அல்லது ஆண்டுக்கு.}}",
+  "plans.sale.banner.until": "சலுகை {date} அன்று முடிவடைகிறது.",
+  "plans.sale.banner.plans": "திட்டங்களைக் காண்க",
+  "plans.sale.chargedOn": "{date} அன்று கட்டணம் வசூலிக்கப்படும்"
 }

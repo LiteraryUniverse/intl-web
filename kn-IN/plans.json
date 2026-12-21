@@ -772,5 +772,11 @@
   "plans.sale.month": "ಮೊದಲ ತಿಂಗಳು",
   "plans.sale.credit": "ಬಳಸದ ಅವಧಿಯ ಜಮಾ ಮೊತ್ತ",
   "plans.sale.resend": "ಹಿಂತಿರುಗಿದ ಉಡುಗೊರೆಗಳನ್ನು ಮತ್ತೆ ಕಳುಹಿಸಲು ಮಾತ್ರ ಸಾಧ್ಯ.",
-  "plans.sale.deferred": "ಉಡುಗೊರೆ ಅಥವಾ ಪ್ರಾಯೋಗಿಕ ಅವಧಿಯ ನಂತರ ಬಿಲ್ಲಿಂಗ್ ಪ್ರಾರಂಭಿಸಿ"
+  "plans.sale.deferred": "ಉಡುಗೊರೆ ಅಥವಾ ಪ್ರಾಯೋಗಿಕ ಅವಧಿಯ ನಂತರ ಬಿಲ್ಲಿಂಗ್ ಪ್ರಾರಂಭಿಸಿ",
+  "plans.sale.banner.title": "{tiers} ಮೇಲೆ {discount} ರಿಯಾಯಿತಿ",
+  "plans.sale.banner.gifts": "ಉಡುಗೊರೆ ಸದಸ್ಯತ್ವಗಳ ಮೇಲೆ {discount} ರಿಯಾಯಿತಿ",
+  "plans.sale.banner.terms": "{terms, select, year {ಮೊದಲ ವರ್ಷಕ್ಕೆ.} month {ಮೊದಲ ತಿಂಗಳಿಗೆ.} other {ಮೊದಲ ತಿಂಗಳು ಅಥವಾ ವರ್ಷಕ್ಕೆ.}}",
+  "plans.sale.banner.until": "ಕೊಡುಗೆ {date} ರಂದು ಕೊನೆಗೊಳ್ಳುತ್ತದೆ.",
+  "plans.sale.banner.plans": "ಯೋಜನೆಗಳನ್ನು ನೋಡಿ",
+  "plans.sale.chargedOn": "{date} ರಂದು ಶುಲ್ಕ ವಿಧಿಸಲಾಗುತ್ತದೆ"
 }

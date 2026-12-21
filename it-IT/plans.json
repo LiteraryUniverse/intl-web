@@ -772,5 +772,11 @@
   "plans.sale.month": "Primo mese",
   "plans.sale.credit": "Credito per il tempo non utilizzato",
   "plans.sale.resend": "I regali restituiti possono solo essere inviati di nuovo.",
-  "plans.sale.deferred": "Avvia la fatturazione dopo il regalo o la prova"
+  "plans.sale.deferred": "Avvia la fatturazione dopo il regalo o la prova",
+  "plans.sale.banner.title": "{discount} di sconto su {tiers}",
+  "plans.sale.banner.gifts": "{discount} di sconto sugli abbonamenti regalo",
+  "plans.sale.banner.terms": "{terms, select, year {Sul primo anno.} month {Sul primo mese.} other {Sul primo mese o anno.}}",
+  "plans.sale.banner.until": "L'offerta termina il {date}.",
+  "plans.sale.banner.plans": "Vedi i piani",
+  "plans.sale.chargedOn": "Addebito il {date}"
 }

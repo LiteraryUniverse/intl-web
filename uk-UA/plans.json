@@ -772,5 +772,11 @@
   "plans.sale.month": "Перший місяць",
   "plans.sale.credit": "Залік за невикористаний час",
   "plans.sale.resend": "Повернуті подарунки можна лише надіслати повторно.",
-  "plans.sale.deferred": "Почати нарахування після закінчення подарунка або пробного періоду"
+  "plans.sale.deferred": "Почати нарахування після закінчення подарунка або пробного періоду",
+  "plans.sale.banner.title": "Знижка {discount} на {tiers}",
+  "plans.sale.banner.gifts": "Знижка {discount} на подарункове членство",
+  "plans.sale.banner.terms": "{terms, select, year {На перший рік.} month {На перший місяць.} other {На перший місяць або рік.}}",
+  "plans.sale.banner.until": "Пропозиція діє до {date}.",
+  "plans.sale.banner.plans": "Переглянути тарифи",
+  "plans.sale.chargedOn": "Списання {date}"
 }

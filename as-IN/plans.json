@@ -772,5 +772,11 @@
   "plans.sale.month": "প্ৰথম মাহ",
   "plans.sale.credit": "অব্যৱহৃত সময়ৰ জমা ধন",
   "plans.sale.resend": "ঘূৰি অহা উপহাৰ কেৱল পুনৰ পঠিয়াব পাৰি।",
-  "plans.sale.deferred": "উপহাৰ বা পৰীক্ষামূলক সময়ৰ পিছত বিল আৰম্ভ কৰক"
+  "plans.sale.deferred": "উপহাৰ বা পৰীক্ষামূলক সময়ৰ পিছত বিল আৰম্ভ কৰক",
+  "plans.sale.banner.title": "{tiers}ত {discount} ৰেহাই",
+  "plans.sale.banner.gifts": "উপহাৰ সদস্যপদত {discount} ৰেহাই",
+  "plans.sale.banner.terms": "{terms, select, year {আপোনাৰ প্ৰথম বছৰত।} month {আপোনাৰ প্ৰথম মাহত।} other {আপোনাৰ প্ৰথম মাহ বা বছৰত।}}",
+  "plans.sale.banner.until": "অফাৰ {date} লৈকে বৈধ।",
+  "plans.sale.banner.plans": "প্লেন চাওক",
+  "plans.sale.chargedOn": "ধন কটাৰ তাৰিখ: {date}"
 }

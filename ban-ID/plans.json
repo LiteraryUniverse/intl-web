@@ -772,5 +772,11 @@
   "plans.sale.month": "Sasih kapertama",
   "plans.sale.credit": "Kredit galah sané durung kaanggén",
   "plans.sale.resend": "Bebungah sané mawali wantah prasida kakirim malih.",
-  "plans.sale.deferred": "Wiwitin tagihan sasampun bebungah utawi uji coba"
+  "plans.sale.deferred": "Wiwitin tagihan sasampun bebungah utawi uji coba",
+  "plans.sale.banner.title": "Diskon {discount} anggén {tiers}",
+  "plans.sale.banner.gifts": "Diskon {discount} anggén kaanggotaan hadiah",
+  "plans.sale.banner.terms": "{terms, select, year {Ring warsa kapertama ragané.} month {Ring sasih kapertama ragané.} other {Ring sasih utawi warsa kapertama ragané.}}",
+  "plans.sale.banner.until": "Penawaran puput ring {date}.",
+  "plans.sale.banner.plans": "Cingakin paket",
+  "plans.sale.chargedOn": "Katagih ring {date}"
 }

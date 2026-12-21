@@ -772,5 +772,11 @@
   "plans.sale.month": "Prvý mesiac",
   "plans.sale.credit": "Kredit za nevyužitý čas",
   "plans.sale.resend": "Vrátené darčeky možno iba znova odoslať.",
-  "plans.sale.deferred": "Začať účtovať po skončení darčeka alebo skúšobnej doby"
+  "plans.sale.deferred": "Začať účtovať po skončení darčeka alebo skúšobnej doby",
+  "plans.sale.banner.title": "Zľava {discount} na {tiers}",
+  "plans.sale.banner.gifts": "Zľava {discount} na darované členstvá",
+  "plans.sale.banner.terms": "{terms, select, year {Na prvý rok.} month {Na prvý mesiac.} other {Na prvý mesiac alebo rok.}}",
+  "plans.sale.banner.until": "Ponuka platí do {date}.",
+  "plans.sale.banner.plans": "Zobraziť plány",
+  "plans.sale.chargedOn": "Platba bude stiahnutá {date}"
 }
