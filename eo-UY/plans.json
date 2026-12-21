@@ -772,5 +772,11 @@
   "plans.sale.month": "Unua monato",
   "plans.sale.credit": "Kredito por neuzita tempo",
   "plans.sale.resend": "Revenintajn donacojn eblas nur resendi al alia homo.",
-  "plans.sale.deferred": "Komenci fakturadon post la donaco aŭ provo"
+  "plans.sale.deferred": "Komenci fakturadon post la donaco aŭ provo",
+  "plans.sale.banner.title": "Rabato de {discount} por {tiers}",
+  "plans.sale.banner.gifts": "Rabato de {discount} por donacaj membrecoj",
+  "plans.sale.banner.terms": "{terms, select, year {Por via unua jaro.} month {Por via unua monato.} other {Por via unua monato aŭ jaro.}}",
+  "plans.sale.banner.until": "La oferto validas ĝis {date}.",
+  "plans.sale.banner.plans": "Vidi planojn",
+  "plans.sale.chargedOn": "Pagota je {date}"
 }

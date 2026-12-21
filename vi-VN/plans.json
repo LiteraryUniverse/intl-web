@@ -772,5 +772,11 @@
   "plans.sale.month": "Tháng đầu tiên",
   "plans.sale.credit": "Khoản trừ cho thời gian chưa dùng",
   "plans.sale.resend": "Quà tặng bị trả lại chỉ có thể gửi lại.",
-  "plans.sale.deferred": "Bắt đầu tính phí sau khi hết hạn quà tặng hoặc dùng thử"
+  "plans.sale.deferred": "Bắt đầu tính phí sau khi hết hạn quà tặng hoặc dùng thử",
+  "plans.sale.banner.title": "Giảm {discount} cho {tiers}",
+  "plans.sale.banner.gifts": "Giảm {discount} cho gói thành viên quà tặng",
+  "plans.sale.banner.terms": "{terms, select, year {Áp dụng cho năm đầu tiên của bạn.} month {Áp dụng cho tháng đầu tiên của bạn.} other {Áp dụng cho tháng hoặc năm đầu tiên của bạn.}}",
+  "plans.sale.banner.until": "Ưu đãi kết thúc vào {date}.",
+  "plans.sale.banner.plans": "Xem các gói",
+  "plans.sale.chargedOn": "Tính phí vào {date}"
 }

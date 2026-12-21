@@ -772,5 +772,11 @@
   "plans.sale.month": "Bulan pertama",
   "plans.sale.credit": "Kredit untuk masa yang tidak digunakan",
   "plans.sale.resend": "Hadiah yang dikembalikan hanya boleh dihantar semula.",
-  "plans.sale.deferred": "Mulakan pengebilan selepas hadiah atau percubaan tamat"
+  "plans.sale.deferred": "Mulakan pengebilan selepas hadiah atau percubaan tamat",
+  "plans.sale.banner.title": "Diskaun {discount} untuk {tiers}",
+  "plans.sale.banner.gifts": "Diskaun {discount} untuk keahlian hadiah",
+  "plans.sale.banner.terms": "{terms, select, year {Untuk tahun pertama.} month {Untuk bulan pertama.} other {Untuk bulan atau tahun pertama.}}",
+  "plans.sale.banner.until": "Tawaran berakhir pada {date}.",
+  "plans.sale.banner.plans": "Lihat pelan",
+  "plans.sale.chargedOn": "Dicaj pada {date}"
 }

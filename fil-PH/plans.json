@@ -772,5 +772,11 @@
   "plans.sale.month": "Unang buwan",
   "plans.sale.credit": "Kredito para sa hindi nagamit na oras",
   "plans.sale.resend": "Maaari lang ipadala muli ang mga ibinalik na regalo.",
-  "plans.sale.deferred": "Simulan ang pagsingil pagkatapos ng regalo o pagsubok"
+  "plans.sale.deferred": "Simulan ang pagsingil pagkatapos ng regalo o pagsubok",
+  "plans.sale.banner.title": "{discount} diskwento sa {tiers}",
+  "plans.sale.banner.gifts": "{discount} diskwento sa mga regalong membership",
+  "plans.sale.banner.terms": "{terms, select, year {Sa iyong unang taon.} month {Sa iyong unang buwan.} other {Sa iyong unang buwan o taon.}}",
+  "plans.sale.banner.until": "Matatapos ang alok sa {date}.",
+  "plans.sale.banner.plans": "Tingnan ang mga plano",
+  "plans.sale.chargedOn": "Sisingilin sa {date}"
 }

@@ -772,5 +772,11 @@
   "plans.sale.month": "पहिल मास",
   "plans.sale.credit": "प्रयोग नहि कएल समयक जमा राशि",
   "plans.sale.resend": "घुरि आएल उपहार केवल फेर पठाओल जा सकैत अछि।",
-  "plans.sale.deferred": "उपहार वा परीक्षण अवधि समाप्त भेला पर बिल शुरू करू"
+  "plans.sale.deferred": "उपहार वा परीक्षण अवधि समाप्त भेला पर बिल शुरू करू",
+  "plans.sale.banner.title": "{tiers} पर {discount} छूट",
+  "plans.sale.banner.gifts": "उपहार सदस्यता पर {discount} छूट",
+  "plans.sale.banner.terms": "{terms, select, year {पहिल साल पर।} month {पहिल मास पर।} other {पहिल मास वा साल पर।}}",
+  "plans.sale.banner.until": "ऑफर {date} केँ समाप्त होएत।",
+  "plans.sale.banner.plans": "योजना देखू",
+  "plans.sale.chargedOn": "{date} केँ शुल्क लेल जाएत"
 }

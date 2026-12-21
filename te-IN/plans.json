@@ -772,5 +772,11 @@
   "plans.sale.month": "మొదటి నెల",
   "plans.sale.credit": "ఉపయోగించని కాలానికి జమ",
   "plans.sale.resend": "తిరిగి వచ్చిన బహుమతులను మళ్లీ పంపడం మాత్రమే సాధ్యం.",
-  "plans.sale.deferred": "బహుమతి లేదా ట్రయల్ ముగిసిన తర్వాత బిల్లింగ్ ప్రారంభించండి"
+  "plans.sale.deferred": "బహుమతి లేదా ట్రయల్ ముగిసిన తర్వాత బిల్లింగ్ ప్రారంభించండి",
+  "plans.sale.banner.title": "{tiers}పై {discount} తగ్గింపు",
+  "plans.sale.banner.gifts": "బహుమతి సభ్యత్వాలపై {discount} తగ్గింపు",
+  "plans.sale.banner.terms": "{terms, select, year {మీ మొదటి సంవత్సరానికి.} month {మీ మొదటి నెలకు.} other {మీ మొదటి నెల లేదా సంవత్సరానికి.}}",
+  "plans.sale.banner.until": "ఆఫర్ {date}న ముగుస్తుంది.",
+  "plans.sale.banner.plans": "ప్లాన్‌లను చూడండి",
+  "plans.sale.chargedOn": "{date}న చెల్లింపు వసూలు చేయబడుతుంది"
 }

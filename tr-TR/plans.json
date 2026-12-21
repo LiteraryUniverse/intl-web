@@ -772,5 +772,11 @@
   "plans.sale.month": "İlk ay",
   "plans.sale.credit": "Kullanılmayan süre için alacak",
   "plans.sale.resend": "İade edilen hediyeler yalnızca yeniden gönderilebilir.",
-  "plans.sale.deferred": "Hediye veya deneme süresi bitince faturalandırmayı başlat"
+  "plans.sale.deferred": "Hediye veya deneme süresi bitince faturalandırmayı başlat",
+  "plans.sale.banner.title": "{tiers} için {discount} indirim",
+  "plans.sale.banner.gifts": "Hediye üyeliklerde {discount} indirim",
+  "plans.sale.banner.terms": "{terms, select, year {İlk yılınız için.} month {İlk ayınız için.} other {İlk ayınız veya yılınız için.}}",
+  "plans.sale.banner.until": "Teklif {date} tarihinde sona eriyor.",
+  "plans.sale.banner.plans": "Planları gör",
+  "plans.sale.chargedOn": "Ödeme tarihi: {date}"
 }

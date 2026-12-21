@@ -772,5 +772,11 @@
   "plans.sale.month": "חודש ראשון",
   "plans.sale.credit": "זיכוי על זמן שלא נוצל",
   "plans.sale.resend": "מתנות שהוחזרו ניתנות לשליחה חוזרת בלבד.",
-  "plans.sale.deferred": "התחלת החיוב לאחר המתנה או תקופת הניסיון"
+  "plans.sale.deferred": "התחלת החיוב לאחר המתנה או תקופת הניסיון",
+  "plans.sale.banner.title": "הנחה של {discount} על {tiers}",
+  "plans.sale.banner.gifts": "הנחה של {discount} על חברות במתנה",
+  "plans.sale.banner.terms": "{terms, select, year {בשנה הראשונה.} month {בחודש הראשון.} other {בחודש או בשנה הראשונים.}}",
+  "plans.sale.banner.until": "המבצע מסתיים ב־{date}.",
+  "plans.sale.banner.plans": "צפייה במסלולים",
+  "plans.sale.chargedOn": "החיוב יתבצע ב־{date}"
 }

@@ -772,5 +772,11 @@
   "plans.sale.month": "Pirmas mėnuo",
   "plans.sale.credit": "Įskaityta už nepanaudotą laiką",
   "plans.sale.resend": "Grąžintas dovanas galima tik išsiųsti dar kartą.",
-  "plans.sale.deferred": "Pradėti apmokestinti po dovanos ar bandomojo laikotarpio"
+  "plans.sale.deferred": "Pradėti apmokestinti po dovanos ar bandomojo laikotarpio",
+  "plans.sale.banner.title": "{discount} nuolaida: {tiers}",
+  "plans.sale.banner.gifts": "{discount} nuolaida dovanojamoms narystėms",
+  "plans.sale.banner.terms": "{terms, select, year {Pirmiems metams.} month {Pirmam mėnesiui.} other {Pirmam mėnesiui arba metams.}}",
+  "plans.sale.banner.until": "Pasiūlymas galioja iki {date}.",
+  "plans.sale.banner.plans": "Žiūrėti planus",
+  "plans.sale.chargedOn": "Mokestis bus nuskaičiuotas {date}"
 }
