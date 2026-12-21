@@ -115,5 +115,19 @@
   "audiobook.whereToListen": "Dove ascoltare",
   "audiobook.team.members": "Membri del team",
   "audiobook.team.noMembers": "Ancora nessun membro nel team.",
-  "audiobook.orgFeatureDisabled": "Gli audiolibri non sono abilitati per questa organizzazione."
+  "audiobook.orgFeatureDisabled": "Gli audiolibri non sono abilitati per questa organizzazione.",
+  "audiobook.narration.what": "Cosa narrare",
+  "audiobook.narration.voices": "Voci",
+  "audiobook.narration.generate": "Genera narrazione",
+  "audiobook.narration.rights": "Ho i diritti per far leggere questo testo con voci IA.",
+  "audiobook.narration.attach": "Allega audio",
+  "audiobook.narration.stability": "Stabilità",
+  "audiobook.narration.similarity": "Somiglianza",
+  "audiobook.narration.changed": "Testo modificato",
+  "audiobook.narration.existing": "Audio esistente",
+  "audiobook.narration.cost": "La generazione e i nuovi tentativi inviano testo a ElevenLabs e possono consumare crediti.",
+  "audiobook.narration.limit": "Capitolo troppo lungo",
+  "audiobook.narration.credits": "Crediti ElevenLabs esauriti",
+  "audiobook.narration.rate": "Troppe richieste. Riprova più tardi.",
+  "audiobook.narration.unconfirmed": "Audio non confermato. ElevenLabs potrebbe aver già addebitato il costo."
 }

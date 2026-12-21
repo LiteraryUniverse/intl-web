@@ -115,5 +115,19 @@
   "audiobook.whereToListen": "កន្លែងស្ដាប់",
   "audiobook.team.members": "សមាជិកក្រុម",
   "audiobook.team.noMembers": "មិនទាន់មានសមាជិកក្រុមនៅឡើយទេ។",
-  "audiobook.orgFeatureDisabled": "សៀវភៅសំឡេងមិនត្រូវបានបើកសម្រាប់អង្គភាពនេះទេ។"
+  "audiobook.orgFeatureDisabled": "សៀវភៅសំឡេងមិនត្រូវបានបើកសម្រាប់អង្គភាពនេះទេ។",
+  "audiobook.narration.what": "អត្ថបទដែលត្រូវអាន",
+  "audiobook.narration.voices": "សំឡេង",
+  "audiobook.narration.generate": "បង្កើតការអាន",
+  "audiobook.narration.rights": "ខ្ញុំមានសិទ្ធិឱ្យសំឡេង AI អានអត្ថបទនេះ។",
+  "audiobook.narration.attach": "ភ្ជាប់សំឡេង",
+  "audiobook.narration.stability": "ស្ថិរភាព",
+  "audiobook.narration.similarity": "ភាពស្រដៀងគ្នា",
+  "audiobook.narration.changed": "អត្ថបទបានផ្លាស់ប្តូរ",
+  "audiobook.narration.existing": "សំឡេងដែលមានស្រាប់",
+  "audiobook.narration.cost": "ការបង្កើត និងសាកល្បងឡើងវិញបញ្ជូនអត្ថបទទៅ ElevenLabs ហើយអាចប្រើក្រេឌីត។",
+  "audiobook.narration.limit": "ជំពូកវែងពេក",
+  "audiobook.narration.credits": "អស់ក្រេឌីត ElevenLabs",
+  "audiobook.narration.rate": "សំណើច្រើនពេក។ សូមព្យាយាមម្តងទៀតនៅពេលក្រោយ។",
+  "audiobook.narration.unconfirmed": "សំឡេងមិនទាន់បានបញ្ជាក់។ ElevenLabs ប្រហែលជាបានគិតថ្លៃរួចហើយ។"
 }

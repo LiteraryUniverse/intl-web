@@ -115,5 +115,19 @@
   "audiobook.whereToListen": "ఎక్కడ వినాలి",
   "audiobook.team.members": "బృంద సభ్యులు",
   "audiobook.team.noMembers": "ఇంకా బృంద సభ్యులు లేరు.",
-  "audiobook.orgFeatureDisabled": "ఈ సంస్థకు ఆడియో పుస్తకాలు ప్రారంభించబడలేదు."
+  "audiobook.orgFeatureDisabled": "ఈ సంస్థకు ఆడియో పుస్తకాలు ప్రారంభించబడలేదు.",
+  "audiobook.narration.what": "ఏమి చదవాలి",
+  "audiobook.narration.voices": "స్వరాలు",
+  "audiobook.narration.generate": "కథనం రూపొందించండి",
+  "audiobook.narration.rights": "ఈ పాఠాన్ని ఏఐ స్వరాలతో చదివించే హక్కు నాకు ఉంది.",
+  "audiobook.narration.attach": "ఆడియో జోడించండి",
+  "audiobook.narration.stability": "స్థిరత్వం",
+  "audiobook.narration.similarity": "పోలిక",
+  "audiobook.narration.changed": "పాఠం మారింది",
+  "audiobook.narration.existing": "ప్రస్తుత ఆడియో",
+  "audiobook.narration.cost": "రూపొందించినప్పుడు, మళ్లీ ప్రయత్నించినప్పుడు పాఠం ElevenLabsకి పంపబడుతుంది. క్రెడిట్‌లు ఖర్చు కావచ్చు.",
+  "audiobook.narration.limit": "అధ్యాయం చాలా పొడవుగా ఉంది",
+  "audiobook.narration.credits": "ElevenLabs క్రెడిట్‌లు అయిపోయాయి",
+  "audiobook.narration.rate": "చాలా అభ్యర్థనలు. తర్వాత మళ్లీ ప్రయత్నించండి.",
+  "audiobook.narration.unconfirmed": "ఆడియో నిర్ధారణ కాలేదు. ElevenLabs రుసుము వసూలు చేసి ఉండవచ్చు."
 }
