@@ -1612,5 +1612,5 @@
   "legal.outsideProposal.declined": "Tanggal kaborbor: {date}. Karya ipuné nénten malih mauwah. Ipun prasida nagingin pakaryan puniki ring organisasi sané pateh malih ring basa sané kasarengin: {language}. Ipun prasida nyelehin malih saking tanggal puniki: {retry}.",
   "legal.outsideProposal.withdrawNote": "Ipun prasida ngamedalang proposal sane kantun kaaptiang. Puniki ngicalang genah, sakéwanten panyilurannyané kantun kaitung ring wates bulanan {sends} proposal.",
   "legal.currentLicence.title": "Lisénsi mangkin",
-  "legal.currentLicence.orgLicences": "Lisénsi organisasi · Aktif {count, number}"
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Durung wénten lisénsi organisasi.} other {Lisénsi organisasi · Aktif #}}"
 }

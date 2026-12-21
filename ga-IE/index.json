@@ -5330,7 +5330,7 @@
   "org.review.taken.body": "Tá an ceadúnas don aistriúchán seo ag eagraíocht eile cheana féin. Teanga: {language}. Ní mór an ceadúnas sin deireadh ar dtús.",
   "org.review.taken.next": "Tá an togra fós ar feitheamh. Diúltaigh dó nó fan go rachaidh an ceadúnas in éag.",
   "org.review.accept.attached": "Ón lá inniu, tá an saothar seo ceadúnaithe sa teanga shonraithe. Saothar: {title} · Teanga: {language}",
-  "org.review.accept.owner": "Tá {name} fós ar an úinéir. Ní aistríonn úinéireacht go {organization}.",
+  "org.review.accept.owner": "Is le {name} an saothar fós. Ní aistrítear an úinéireacht chuig {organization}.",
   "org.review.accept.share": "Ón lá inniu amach, gheobhaidh {organization} {share, number, ::percent scale/0.01} de gach díolachán sa teanga seo a leanas: {language}. Ní áirítear díolacháin roimhe seo. Má chuireann {organization} an saothar le plean síntiúis, íocfar {name} as ciste cruthaitheoirí an phlean.",
   "org.review.accept.ending": "Féadfaidh ceachtar páirtí an comhaontú a fhoirceannadh le fógra {days} lá. Coinníonn léitheoirí an rochtain a fuair siad.",
   "org.review.taken.note": "Níl aon athrú tagtha ar aon rud. Ní chuirfear {name} ar an eolas.",

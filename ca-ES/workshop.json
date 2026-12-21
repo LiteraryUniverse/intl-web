@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "L' equip de llicències revisa la vostra presentació i els termes de la llicència.",
   "legal.outsideProposal.decision": "Decisió",
   "legal.outsideProposal.decisionText": "Se us notificarà la decisió en qualsevol cas.",
-  "legal.agreement.subscriptionsValue": "Els pagaments provenen del fons del creador de cada pla de subscripció, basat en el nombre de lectures.",
+  "legal.agreement.subscriptionsValue": "Els pagaments provenen del fons de creadors de cada pla i depenen del nombre de lectures.",
   "legal.agreement.translators": "Traductors",
   "legal.outsideProposal.declined": "Data de rebutjament: {date}. La teva feina no ha canviat. Podeu oferir aquest treball a la mateixa organització de nou en el següent idioma: {language}. Podeu tornar a enviar- lo des d' aquesta data: {retry}.",
   "legal.outsideProposal.withdrawNote": "Podeu retirar una proposta mentre està esperant una decisió. Això allibera un espai, però l' enviament encara compta cap al vostre límit mensual de {sends} propostes.",

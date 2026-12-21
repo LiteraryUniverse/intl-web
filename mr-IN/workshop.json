@@ -1607,10 +1607,10 @@
   "legal.outsideProposal.reviewingText": "लाइसेन्सिंग गट तुमच्या सादरीकरणाची आणि लाइसेंसच्या शर्तींची तपासणी करतो.",
   "legal.outsideProposal.decision": "निर्णय",
   "legal.outsideProposal.decisionText": "या दोन्ही प्रकरणात निर्णयाची तुम्हाला माहिती दिली जाईल.",
-  "legal.agreement.subscriptionsValue": "भुगतान प्रत्येक सदस्यता प्लॅनच्या निर्माता फंडमधून येतात, वाचणांची संख्या आधारित.",
+  "legal.agreement.subscriptionsValue": "वाचनसंख्येनुसार प्रत्येक योजनेतील निर्मात्यांच्या निधीतून मोबदला दिला जातो.",
   "legal.agreement.translators": "भाषांतरक",
   "legal.outsideProposal.declined": "नकार दिनांक: {date}. तुमचे काम बदलले नाही. तुम्ही हे काम खालील भाषेत पुन्हा त्याच संस्थेला देऊ शकता: {language}. तुम्ही हे या तारखेपासून पुन्हा सादर करू शकता: {retry}.",
   "legal.outsideProposal.withdrawNote": "निर्णय घेण्याची प्रतीक्षा करताना एक प्रस्ताव रद्द करू शकता. यामुळे एक जागा मोकळी होते, पण सादरीकरण अजूनही तुमच्या महिन्यातील {sends} प्रस्तावांच्या मर्यादेत गणले जाते.",
   "legal.currentLicence.title": "वर्तमान लाइसेंस",
-  "legal.currentLicence.orgLicences": "संघटनेचे परवाने · सक्रिय {count, number}"
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {अजून कोणत्याही संस्थेचा परवाना नाही.} other {संघटनेचे परवाने · सक्रिय #}}"
 }

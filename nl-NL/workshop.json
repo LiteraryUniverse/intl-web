@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "Het licentieteam beoordeelt uw presentatie en de licentievoorwaarden.",
   "legal.outsideProposal.decision": "Besluit",
   "legal.outsideProposal.decisionText": "U wordt in beide gevallen op de hoogte gesteld van de beslissing.",
-  "legal.agreement.subscriptionsValue": "Betalingen komen uit het creatorfonds van elk abonnementsplan, gebaseerd op het aantal gelezen artikelen.",
+  "legal.agreement.subscriptionsValue": "De vergoeding komt uit het makersfonds van elk abonnement en hangt af van het aantal leesbeurten.",
   "legal.agreement.translators": "Vertalers",
   "legal.outsideProposal.declined": "Datum van afwijzing: {date}. Uw werk is niet veranderd. U kunt dit werk opnieuw aanbieden aan dezelfde organisatie in de volgende taal: {language}. U kunt het opnieuw indienen vanaf deze datum: {retry}.",
   "legal.outsideProposal.withdrawNote": "U kunt een voorstel intrekken terwijl het in afwachting is van een beslissing. Hierdoor wordt er ruimte vrijgemaakt, maar de inzending telt nog steeds mee voor je maandelijkse limiet van {sends} voorstellen.",

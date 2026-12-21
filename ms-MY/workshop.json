@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "Pasukan lesen menilai persembahan anda dan syarat lesen.",
   "legal.outsideProposal.decision": "Keputusan",
   "legal.outsideProposal.decisionText": "Anda akan diberitahu keputusan dalam kedua-dua kes.",
-  "legal.agreement.subscriptionsValue": "Pembayaran datang dari dana pencipta setiap rancangan langganan, berdasarkan bilangan bacaan.",
+  "legal.agreement.subscriptionsValue": "Bayaran dibuat daripada dana pencipta bagi setiap pelan langganan berdasarkan bilangan bacaan.",
   "legal.agreement.translators": "Penterjemah-penterjemah",
   "legal.outsideProposal.declined": "Tarikh tolak: {date}. Kerja awak tak berubah. Anda boleh menawarkan kerja ini kepada organisasi yang sama lagi dalam bahasa berikut: {language}. Anda boleh hantar semula dari tarikh ini: {retry}.",
   "legal.outsideProposal.withdrawNote": "Anda boleh menarik balik cadangan semasa ia menunggu keputusan. Ini membebaskan ruang, tetapi penyerahan masih dikira ke dalam had bulanan anda {sends} cadangan.",

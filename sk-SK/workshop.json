@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "Tím licencií skontroluje vašu prezentáciu a licenčné podmienky.",
   "legal.outsideProposal.decision": "Rozhodnutie",
   "legal.outsideProposal.decisionText": "V oboch prípadoch vám bude oznámené rozhodnutie o vašom žiadaní.",
-  "legal.agreement.subscriptionsValue": "Platby pochádzajú z fondu tvorcu každého predplatného plánu, na základe počtu čítaní.",
+  "legal.agreement.subscriptionsValue": "Odmeny sa vyplácajú z fondu tvorcov každého plánu podľa počtu prečítaní.",
   "legal.agreement.translators": "Prekladatelia",
   "legal.outsideProposal.declined": "Dátum odmietnutia: {date}. Vaša práca sa nezmenila. Túto prácu môžete ponúknuť rovnakej organizácii znova v nasledujúcom jazyku: {language}. Od tohto dátumu ho môžete opätovne odoslať: {retry}.",
   "legal.outsideProposal.withdrawNote": "Návrh môžete stiahnuť, kým čaká na rozhodnutie. Týmto sa uvoľní priestor, ale odoslanie sa stále počíta do mesačného limitu {sends} návrhov.",

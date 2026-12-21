@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "Nhóm cấp phép xem xét bài trình bày của anh và điều khoản cấp phép.",
   "legal.outsideProposal.decision": "Quyết định",
   "legal.outsideProposal.decisionText": "Anh sẽ được thông báo về quyết định trong cả hai trường hợp.",
-  "legal.agreement.subscriptionsValue": "Các khoản thanh toán đến từ quỹ của người tạo ra mỗi kế hoạch đăng ký, dựa trên số lượng đọc.",
+  "legal.agreement.subscriptionsValue": "Khoản thanh toán được trích từ quỹ dành cho các tác giả của từng gói đăng ký theo số lượt đọc.",
   "legal.agreement.translators": "Các dịch giả",
   "legal.outsideProposal.declined": "Ngày từ chối: {date}. Công việc của anh không thay đổi. Bạn có thể gửi tác phẩm này lại cho cùng một tổ chức bằng ngôn ngữ sau: {language}. Bạn có thể gửi lại nó từ ngày này: {retry}.",
   "legal.outsideProposal.withdrawNote": "Bạn có thể rút lại một đề nghị trong khi nó đang chờ một quyết định. Điều này giải phóng một khoảng trống, nhưng việc gửi vẫn được tính vào giới hạn {sends} đề xuất hàng tháng của anh.",

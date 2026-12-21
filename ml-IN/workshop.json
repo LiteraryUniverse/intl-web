@@ -1607,10 +1607,10 @@
   "legal.outsideProposal.reviewingText": "ലൈസന്‍സിംഗ് ടീം നിങ്ങളുടെ പ്രദര്‍ശനവും ലൈസെന്‍സ് വ്യവസ്ഥകളും പരിശോധിക്കുന്നു.",
   "legal.outsideProposal.decision": "തീരുമാനം",
   "legal.outsideProposal.decisionText": "ഏത് കേസിലും തീരുമാനം അറിയിക്കും.",
-  "legal.agreement.subscriptionsValue": "ഓരോ ഘട്ടത്തിലും വായനക്കാരുടെ എണ്ണം അനുസരിച്ച് ഓരോ വായനക്കാരനും ലഭിക്കുന്ന സമ്മാനത്തുകയുടെ അളവാണ് വായനയുടെ അളവ്.",
+  "legal.agreement.subscriptionsValue": "വായനകളുടെ എണ്ണമനുസരിച്ച് ഓരോ പ്ലാനിലെയും സ്രഷ്ടാക്കൾക്കുള്ള ഫണ്ടിൽ നിന്ന് പ്രതിഫലം നൽകുന്നു.",
   "legal.agreement.translators": "പരിഭാഷകൾ",
   "legal.outsideProposal.declined": "നിരസിച്ച തീയതി: {date}. നിന്‍റെ ജോലി മാറിയിട്ടില്ല. നിങ്ങള്‍ക്കിത് ഈ ഭാഷയില്‍ വീണ്ടും ഒരേ സംഘടനയ്ക്ക് നല്‍കാം: {language}. ഈ തീയതി മുതല്‍ വീണ്ടും സമര്‍പ്പിക്കാം: {retry}.",
   "legal.outsideProposal.withdrawNote": "തീരുമാനം കാത്തിരിക്കുന്ന സമയത്ത് നിങ്ങള്‍ക്ക് ഒരു നിര്‍ദ്ദേശം പിന്‍വലിക്കാന്‍ കഴിയും. ഇത് ഒരു സ്ഥലം ഒഴിവാക്കുന്നു, പക്ഷെ ഈ സമര്‍പ്പണം നിങ്ങളുടെ മാസം {sends} പ്രമേയങ്ങള്‍ എന്ന പരിധിയിലേക്ക് കണക്കാക്കുന്നു.",
   "legal.currentLicence.title": "നിലവിലുള്ള ലൈസന്‍സ്",
-  "legal.currentLicence.orgLicences": "സംഘടനാ ലൈസൻസുകൾ · സജീവം {count, number}"
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {ഇതുവരെ സംഘടനാ ലൈസൻസുകളൊന്നുമില്ല.} other {സംഘടനാ ലൈസൻസുകൾ · സജീവം #}}"
 }

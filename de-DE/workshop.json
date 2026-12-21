@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "Das Lizenzteam überprüft Ihre Präsentation und die Lizenzbedingungen.",
   "legal.outsideProposal.decision": "Entscheidung",
   "legal.outsideProposal.decisionText": "Sie werden in beiden Fällen über die Entscheidung informiert.",
-  "legal.agreement.subscriptionsValue": "Die Zahlungen erfolgen aus dem Creator-Fonds jedes Abonnements, basierend auf der Anzahl der Lesungen.",
+  "legal.agreement.subscriptionsValue": "Die Vergütung aus dem Creator-Fonds jedes Abos richtet sich danach, wie oft das Werk gelesen wird.",
   "legal.agreement.translators": "Übersetzer",
   "legal.outsideProposal.declined": "Datum der Ablehnung: {date}. Deine Arbeit hat sich nicht verändert. Sie können diese Arbeit derselben Organisation erneut in der folgenden Sprache anbieten: {language}. Sie können es ab diesem Datum erneut einreichen: {retry}.",
   "legal.outsideProposal.withdrawNote": "Sie können einen Vorschlag zurückziehen, während er auf eine Entscheidung wartet. Dadurch wird Platz frei, aber die Einreichung zählt immer noch zu Ihrem monatlichen Limit von {sends} Vorschlägen.",

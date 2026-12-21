@@ -1607,10 +1607,10 @@
   "legal.outsideProposal.reviewingText": "ლიცენზირების გუნდი გადახედავს თქვენს პრეზენტაციას და ლიცენზიას პირობებს.",
   "legal.outsideProposal.decision": "გადაწყვეტილება",
   "legal.outsideProposal.decisionText": "გადაწყვეტილების შესახებ შეტყობინებას ნებისმიერ შემთხვევაში მიიღებთ.",
-  "legal.agreement.subscriptionsValue": "გადახდის იწვევს თითოეული რეგისტრაციის გეგმა შექმნის ფული, ძირითადად წაიკითხვის რაოდენობის მიხედვით.",
+  "legal.agreement.subscriptionsValue": "ანაზღაურება გაიცემა თითოეული გეგმის ავტორთა ფონდიდან წაკითხვების რაოდენობის მიხედვით.",
   "legal.agreement.translators": "თარგმანები",
   "legal.outsideProposal.declined": "უარყოფის თარიღი: {date}. თქვენი მუშაობა არ შეცვალოს. თქვენ შეგიძლიათ ამ სამუშაოს ისევ შეთავაზება იგივე ორგანიზაციას შემდეგ ენაზე: {language}. შეგიძლიათ ისევ გაუგზავნოთ ამ თარიღიდან: {retry}.",
   "legal.outsideProposal.withdrawNote": "თქვენ შეგიძლიათ დატოვოთ პროექტს, ხოლო ეს მოითხოვს გადაწყვეტილებებს. ეს გაქირავებს ფართობი, მაგრამ შეტყობინება ჯერ კიდევ ითვლება თქვენი თვეში შეზღუდვა {sends} პროექტი.",
   "legal.currentLicence.title": "მიმდინარე ლიცენზია",
-  "legal.currentLicence.orgLicences": "ორგანიზაციის ლიცენზიები · აქტიური {count, number}"
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {ორგანიზაციის ლიცენზიები ჯერ არ არის.} other {ორგანიზაციის ლიცენზიები · აქტიური #}}"
 }

@@ -165,6 +165,6 @@
   "licensing.readers.title": "読者の方へ",
   "licensing.readers.body": "作品が組織のライセンスやサブスクリプションから外れる際は、少なくとも {days} 日前に作品ページで告知が表示されます。購入したものはそのままあなたのもので、サブスクリプションを通じてすでに獲得した恒久的なアクセス権も維持されます。",
   "licenses.editionSwitchNotice": "この翻訳は {date, date, medium} に所属組織のライセンスから離脱します — それを通じて提供されているアクセスはその時点で終了する場合があります。",
-  "licenses.editionSwitchNotice.keep": "この翻訳は {date, date, medium} に所属組織のライセンスから離脱します — それを通じて提供されているアクセスはその時点で終了する場合があります。 買ったりロック解除したコピーを 持ってる",
-  "licenses.subscriptionRemovalNotice.keep": "この作品は {date, date, medium} に {org} のサブスクリプションから離脱します — それを通じて提供されているアクセスはその時点で終了します。 買ったりロック解除したコピーを 持ってる"
+  "licenses.editionSwitchNotice.keep": "{date, date, medium}にこの翻訳は組織のライセンスの対象外となり、ライセンスによる閲覧ができなくなる場合があります。購入またはロック解除したコピーは引き続きお手元に残ります。",
+  "licenses.subscriptionRemovalNotice.keep": "{date, date, medium}にこの作品は {org} の購読プランから外れ、プランを通じた閲覧は終了します。購入またはロック解除したコピーは引き続きお手元に残ります。"
 }

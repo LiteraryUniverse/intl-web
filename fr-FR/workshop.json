@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "L'équipe de licences examine votre présentation et les conditions de licence.",
   "legal.outsideProposal.decision": "Décision",
   "legal.outsideProposal.decisionText": "Vous serez informé de la décision dans les deux cas.",
-  "legal.agreement.subscriptionsValue": "Les paiements proviennent du fonds de créateur de chaque plan d'abonnement, en fonction du nombre de lectures.",
+  "legal.agreement.subscriptionsValue": "La rémunération provient du fonds des créateurs de chaque formule et dépend du nombre de lectures.",
   "legal.agreement.translators": "Traducteurs",
   "legal.outsideProposal.declined": "Date de rejet: {date}. Votre travail n’a pas changé. Vous pouvez offrir ce travail à la même organisation à nouveau dans la langue suivante: {language}. Vous pouvez le soumettre à nouveau à partir de cette date: {retry}.",
   "legal.outsideProposal.withdrawNote": "Vous pouvez retirer une proposition en attendant qu'une décision soit prise. Cela libère un espace, mais la soumission compte toujours pour votre limite mensuelle de {sends} propositions.",

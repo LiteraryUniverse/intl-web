@@ -1600,7 +1600,7 @@
   "workshop.inspiration.ask.credits": "अपने AI संतुलन जाँचें या अन्य मॉडल चुनें.",
   "workshop.inspiration.ask.record": "इस कार्य में हमने एक मॉडल तैयार किया है।",
   "workshop.inspiration.ask.field": "इस क्षेत्र को भरें",
-  "legal.agreement.ownedAccepted": "आप मालिक रहता है. · {date} को स्वीकार किया गया",
+  "legal.agreement.ownedAccepted": "कृति के मालिक आप ही रहेंगे · {date} को स्वीकार किया गया",
   "legal.outsideProposal.sentOn": "भेजे गए · {date}",
   "legal.outsideProposal.sentText": "आपका प्रस्तुतिकरण तथा लाइसेंस शर्तें संगठन को भेजी गईं.",
   "legal.outsideProposal.reviewing": "संगठन आपके प्रस्ताव की समीक्षा कर रहा है",
@@ -1612,5 +1612,5 @@
   "legal.outsideProposal.declined": "अस्वीकार तिथि: {date}. आपका कार्य नहीं बदला है. आप इस कार्य को उसी संगठन को निम्न भाषा में फिर से पेश कर सकते हैं: {language}. आप इसे इस तारीख़ से फिर से जमा कर सकते हैं: {retry}.",
   "legal.outsideProposal.withdrawNote": "आप एक प्रस्ताव वापस ले सकते हैं जबकि यह निर्णय के लिए इंतजार कर रहा है. यह एक जगह मुक्त करता है, लेकिन प्रस्तुति अभी भी {sends} प्रस्तावों की आपकी मासिक सीमा के लिए गिनती करता है.",
   "legal.currentLicence.title": "वर्तमान लाइसेंस",
-  "legal.currentLicence.orgLicences": "संगठन के लाइसेंस · सक्रिय {count, number}"
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {अभी किसी संगठन का कोई लाइसेंस नहीं है।} other {संगठन के लाइसेंस · सक्रिय #}}"
 }

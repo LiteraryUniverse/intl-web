@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "Zespół ds. licencjonowania sprawdza prezentację i warunki licencji.",
   "legal.outsideProposal.decision": "Decyzja",
   "legal.outsideProposal.decisionText": "W obu przypadkach zostaniesz powiadomiony o decyzji.",
-  "legal.agreement.subscriptionsValue": "Płatności pochodzą z funduszu twórcy każdego planu subskrypcji, w oparciu o liczbę odczytów.",
+  "legal.agreement.subscriptionsValue": "Wypłaty z puli twórców każdego planu zależą od liczby odczytań.",
   "legal.agreement.translators": "Tłumacze",
   "legal.outsideProposal.declined": "Data odrzucenia: {date}. Twoja praca nie zmieniła się. Możesz zaoferować tę pracę tej samej organizacji ponownie w następującym języku: {language}. Możesz przesłać go ponownie od tej daty: {retry}.",
   "legal.outsideProposal.withdrawNote": "Możesz wycofać wniosek, gdy jest on w trakcie oczekiwania na decyzję. Zwolni to miejsce, ale zgłoszenie nadal będzie się liczyć do miesięcznego limitu {sends} propozycji.",

@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "El equipo de licencias revisa su presentación y los términos de licencia.",
   "legal.outsideProposal.decision": "Decisión",
   "legal.outsideProposal.decisionText": "Se le notificará la decisión en cualquier caso.",
-  "legal.agreement.subscriptionsValue": "Los pagos provienen del fondo del creador de cada plan de suscripción, basado en el número de lecturas.",
+  "legal.agreement.subscriptionsValue": "Los pagos proceden del fondo de creadores de cada plan y dependen del número de lecturas.",
   "legal.agreement.translators": "Traductores",
   "legal.outsideProposal.declined": "Fecha de rechazo: {date}. Su trabajo no ha cambiado. Puedes ofrecer este trabajo a la misma organización de nuevo en el siguiente idioma: {language}. Puede volver a enviarla a partir de esta fecha: {retry}.",
   "legal.outsideProposal.withdrawNote": "Puede retirar una propuesta mientras está a la espera de una decisión. Esto libera espacio, pero el envío sigue contando para tu límite mensual de {sends} propuestas.",

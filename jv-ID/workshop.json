@@ -1612,5 +1612,5 @@
   "legal.outsideProposal.declined": "Tanggal ditolak: {date}. Karyamu ora wis owah. Sampeyan bisa nyedhiyani karya iki marang organisasi kang padha maneh ing basa kang ngisor iki: {language}. Sampeyan bisa ngirim maneh saka tanggal iki: {retry}.",
   "legal.outsideProposal.withdrawNote": "Sampeyan bisa njaluk proposal nalika iku ngarep keputusan. Iki bakal nyiptaké ruang, nanging pangiriman isih diitung ing watesan {sends} proposal saben wulan.",
   "legal.currentLicence.title": "Lisensi saiki",
-  "legal.currentLicence.orgLicences": "Lisensi organisasi · Aktif {count, number}"
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Durung ana lisensi organisasi.} other {Lisensi organisasi · Aktif #}}"
 }

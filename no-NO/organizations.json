@@ -388,7 +388,7 @@
   "org.outside.review.ifAccepted": "Hvis {organization} godtar forslaget",
   "org.outside.review.ifAccepted.attached": "Verket ditt får en lisens for følgende språk: {language}. Du forblir eieren.",
   "org.outside.review.ifAccepted.share": "Bare din andel reduseres med beløpet som er betalt til {organization}. Dine samarbeidspartnere beholder sin fulle andel av inntektene.",
-  "org.outside.review.ifAccepted.readers": "Leserne beholder permanent tilgang de har kjøpt, selv etter at lisensen er utløpt.",
+  "org.outside.review.ifAccepted.readers": "Leserne beholder all permanent tilgang de har fått, også etter at lisensen utløper.",
   "org.outside.consent": "Jeg eier dette verket og godtar lisensvilkårene. {organization} mottar kun de rettighetene som gis av lisensen. Jeg beholder eierskapet.",
   "org.outside.send": "Send forslag",
   "org.outside.step1.text": "Du forblir eieren. Hvis {organization} godtar, mottar den rettighetene og andelen som er spesifisert i lisensen.",

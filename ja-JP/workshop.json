@@ -1607,9 +1607,9 @@
   "legal.outsideProposal.reviewingText": "ライセンスチームは、あなたのプレゼンテーションとライセンス条件を検討します。",
   "legal.outsideProposal.decision": "決定",
   "legal.outsideProposal.decisionText": "どちらの場合でも決定は あなたに通知されます",
-  "legal.agreement.subscriptionsValue": "支払いは読み取り数に基づいて各購読プランのクリエイター基金から行われる。",
+  "legal.agreement.subscriptionsValue": "閲覧数に応じて各購読プランのクリエイター向け分配金が支払われます。",
   "legal.agreement.translators": "翻訳者",
-  "legal.outsideProposal.declined": "拒否日時: {date}. あなたの仕事は変わっていない。 この作品を同じ組織に次の言語で再度提供できます。 {language}. 次の日から再送信できます: {retry}.",
+  "legal.outsideProposal.declined": "{date}に提案が断られました。作品に変更はありません。{retry}から、この組織に同じ作品の{language}版を再び提案できます。",
   "legal.outsideProposal.withdrawNote": "決定を待つ間は提案を撤回できます。 これでスペースが空きましたが、提出は月間制限の {sends} 件の提案に加算されます。",
   "legal.currentLicence.title": "現在のライセンス",
   "legal.currentLicence.orgLicences": "{count, plural, =0 {組織ライセンスはまだありません。} other {アクティブな組織ライセンス · #}}"

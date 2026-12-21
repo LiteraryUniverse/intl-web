@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "Echipa de licențiere examinează prezentarea și termenii licenței.",
   "legal.outsideProposal.decision": "Decizie",
   "legal.outsideProposal.decisionText": "Veți fi notificat cu privire la decizia luată în oricare dintre cazuri.",
-  "legal.agreement.subscriptionsValue": "Plățile provin din fondul creatorului fiecărui plan de abonament, pe baza numărului de citiri.",
+  "legal.agreement.subscriptionsValue": "Plățile provin din fondul creatorilor fiecărui plan și depind de numărul de citiri.",
   "legal.agreement.translators": "Traducători",
   "legal.outsideProposal.declined": "Data respingerii: {date}. Munca ta nu s-a schimbat. Poți oferi această lucrare aceleiași organizații din nou în următoarea limbă: {language}. Puteți să o trimiteți din nou de la această dată: {retry}.",
   "legal.outsideProposal.withdrawNote": "Puteți retrage o propunere în timp ce așteaptă o decizie. Acest lucru eliberează un spațiu, dar trimiterea este totuși luată în considerare în limita lunară de {sends} propuneri.",

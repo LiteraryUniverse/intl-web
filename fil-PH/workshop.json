@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "Tinitignan ng koponan ng pag-license ang iyong pagtatanghal at ang mga tuntunin ng lisensya.",
   "legal.outsideProposal.decision": "Pasya",
   "legal.outsideProposal.decisionText": "Ikaw ay ipapaalam ng desisyon sa alinman sa mga kaso.",
-  "legal.agreement.subscriptionsValue": "Ang mga pagbabayad ay mula sa tagapaglikha ng pondo ng bawat subscription plan, batay sa bilang ng mga basahin.",
+  "legal.agreement.subscriptionsValue": "Ang bayad ay mula sa pondo ng bawat subscription plan para sa mga tagalikha, batay sa dami ng pagbasa.",
   "legal.agreement.translators": "Mga Tagasalin",
   "legal.outsideProposal.declined": "Pagtatanggi petsa: {date}. Ang iyong trabaho ay hindi nagbago. Maaari mong ipagkaloob muli ang gawaing ito sa parehong organisasyon sa mga sumusunod na wika: {language}. Maaari mong ipadala ito muli mula sa petsa na ito: {retry}.",
   "legal.outsideProposal.withdrawNote": "Maaari mong i-withdraw ang isang panukala habang ito ay naghihintay ng isang desisyon. Ito ay naglalabas ng espasyo, ngunit ang pagsusumite ay may bisa pa rin sa iyong buwanang limitasyon ng {sends} mga panukala.",

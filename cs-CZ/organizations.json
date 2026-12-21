@@ -406,7 +406,7 @@
   "org.outside.limitsHint": "Každé odeslání se počítá do měsíčního limitu {sends} nabídek pro organizaci {organization}. Na rozhodnutí mohou čekat nejvýše {waiting} nabídky najednou.",
   "org.outside.reviewButton": "Zkontrolovat nabídku",
   "org.outside.noWorks": "Zatím nemáte vhodné dílo. Nabídnout můžete vlastní veřejně dostupné dílo vydané pod licencí {base}.",
-  "org.outside.goToWorkshop": "Přejít na seminář",
+  "org.outside.goToWorkshop": "Přejít do Ateliéru",
   "org.outside.problem.cooldownUntil": "Organizace {organization} před méně než {days} dny odmítla toto dílo v jazyce {language}. Znovu ho můžete nabídnout od {date}. Ostatních děl a jazyků se to netýká.",
   "org.outside.problem.cooldown": "Organizace {organization} před méně než {days} dny odmítla toto dílo v jazyce {language}. Ostatních děl a jazyků se to netýká.",
   "org.outside.problem.monthlyLimit": "Tento měsíc jste organizaci {organization} poslali už {sends} nabídky. Další můžete poslat od {date}. Stažením nabídky se měsíční limit neobnoví.",

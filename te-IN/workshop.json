@@ -1612,5 +1612,5 @@
   "legal.outsideProposal.declined": "తిరస్కరించు తేదీ: {date}. మీ పని మార్చబడలేదు. మీరు ఈ పనిని అదే సంస్థకు మళ్ళీ ఈ క్రింది భాషలో అందించవచ్చు: {language}. మీరు ఈ తేదీ నుండి మళ్ళీ పంపవచ్చు: {retry}.",
   "legal.outsideProposal.withdrawNote": "ఒక నిర్ణ‌యం కోసం ఎదురుచూస్తున్న‌ప్పుడు ఒక ప్ర‌తిపాద‌న‌ను మీరు తిర‌స్క‌రించ‌వ‌చ్చు. ఇది ఒక స్థలాన్ని ఖాళీ చేస్తుంది, కానీ సమర్పణ ఇంకా మీ నెలవారీ {sends} ప్రతిపాదనల పరిమితికి లెక్కించబడుతుంది.",
   "legal.currentLicence.title": "ప్రస్తుత లైసెన్స్",
-  "legal.currentLicence.orgLicences": "సంస్థ లైసెన్సులు · సక్రియం {count, number}"
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {ఇంకా సంస్థ లైసెన్సులు లేవు.} other {సంస్థ లైసెన్సులు · సక్రియం #}}"
 }

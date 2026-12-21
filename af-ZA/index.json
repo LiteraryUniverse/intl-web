@@ -5290,7 +5290,7 @@
   "org.outside.review.ifAccepted.readers": "Lesers behou enige permanente toegang wat hulle verkry het, selfs nadat die lisensie eindig.",
   "org.outside.consent": "Ek besit hierdie werk en stem in met die lisensievoorwaardes. {organization} ontvang slegs die regte wat deur die lisensie toegestaan word. Ek behou die eienaarskap",
   "org.outside.send": "Stuur voorstel",
-  "org.outside.step1.text": "Jy bly die eienaar As {organization} aanvaar, ontvang dit die regte en die deel wat in die lisensie gespesifiseer is.",
+  "org.outside.step1.text": "Jy bly die eienaar. As {organization} die voorstel aanvaar, kry die organisasie die regte en die deel van die verkoopsinkomste wat in die lisensie bepaal word.",
   "org.outside.summary": "{share, number, ::percent scale/0.01} van elke verkoop · Kennisgewingperiode van {days} dae",
   "org.outside.change": "Verander",
   "org.outside.worksError": "Jou werke kon nie gelaai word nie. Bevestig jou verbinding en probeer weer.",

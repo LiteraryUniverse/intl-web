@@ -1609,7 +1609,7 @@
   "legal.outsideProposal.decisionText": "Päätöksestä ilmoitetaan kummassakin tapauksessa.",
   "legal.agreement.subscriptionsValue": "Maksut tulevat kunkin tilaussuunnitelman luojan rahastosta, joka perustuu lukemien määrään.",
   "legal.agreement.translators": "Kääntäjät",
-  "legal.outsideProposal.declined": "Hylkäämispäivä: {date}. Työsi ei ole muuttunut. Voit tarjota tätä työtä samalle organisaatiolle uudelleen seuraavalla kielellä: English {language}. Voit lähettää sen uudelleen tästä päivämäärästä alkaen: {retry}.",
+  "legal.outsideProposal.declined": "Ehdotus hylättiin {date}. Teoksesi ei muuttunut. Voit tarjota teosta tälle organisaatiolle uudelleen {retry} alkaen kielellä {language}.",
   "legal.outsideProposal.withdrawNote": "Voit peruuttaa ehdotuksen, kun se odottaa päätöstä. Tämä vapauttaa tilaa, mutta lähetys lasketaan silti kuukausittaiseen {sends} ehdotuksen rajaasi.",
   "legal.currentLicence.title": "Nykyinen lisenssi",
   "legal.currentLicence.orgLicences": "{count, plural, =0 {Ei vielä organisaatiolisenssejä.} other {Aktiiviset organisaatiolisenssit · #}}"

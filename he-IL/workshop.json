@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "צוות הרישוי מסתכל על המצגת שלך ועל תנאי הרישיון.",
   "legal.outsideProposal.decision": "החלטה",
   "legal.outsideProposal.decisionText": "תקבל הודעה על ההחלטה בכל מקרה.",
-  "legal.agreement.subscriptionsValue": "התשלומים מגיעים מקרן היוצר של כל תוכנית מנוי, בהתבסס על מספר הקריאות.",
+  "legal.agreement.subscriptionsValue": "התשלום מגיע מקרן היוצרים של כל תוכנית מנוי לפי מספר הקריאות.",
   "legal.agreement.translators": "מתרגמים",
   "legal.outsideProposal.declined": "תאריך דחייה: {date}. העבודה שלך לא השתנתה. אתה יכול להציע את העבודה הזו שוב לאותה ארגון בשפה הבאה: {language}. אתה יכול להגיש אותו שוב מתאריך זה: {retry}.",
   "legal.outsideProposal.withdrawNote": "אתה יכול לסגור הצעה בזמן שהיא מחכה להחלטה. זה משחרר מקום, אבל ההגשה עדיין נחשבה למגבלה החודשית שלך של {sends} הצעות.",
