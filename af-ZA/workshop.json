@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Kon nie jou veranderinge stoor nie. Probeer weer.",
   "workshop.inspiration.ask.credits": "Bevestig jou AI-balans of kies 'n ander model.",
   "workshop.inspiration.ask.record": "Ons neem die model op hierdie werk op",
-  "workshop.inspiration.ask.field": "Vul in hierdie veld"
+  "workshop.inspiration.ask.field": "Vul in hierdie veld",
+  "legal.agreement.ownedAccepted": "Jy bly die eienaar · Aanvaar op {date}",
+  "legal.outsideProposal.sentOn": "Gestuur · {date}",
+  "legal.outsideProposal.sentText": "Jou aanbieding en die lisensie terme is gestuur na die organisasie.",
+  "legal.outsideProposal.reviewing": "Die organisasie is besig om jou voorstel te hersien",
+  "legal.outsideProposal.reviewingText": "Die lisensiëring span hersien jou aanbieding en die lisensie terme.",
+  "legal.outsideProposal.decision": "Besluit",
+  "legal.outsideProposal.decisionText": "Jy sal in elk geval van die besluit in kennis gestel word.",
+  "legal.agreement.subscriptionsValue": "Betalings kom van die skepperfonds van elke inskrywingsplan, gebaseer op die aantal leess.",
+  "legal.agreement.translators": "Vertalers",
+  "legal.outsideProposal.declined": "Verwerp datum: {date}. Jou werk het nie verander nie. Jy kan hierdie werk weer aan die zelfde organisasie aanbied in die volgende taal: {language}. Jy kan dit weer instuur vanaf hierdie datum: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Jy kan 'n voorstel terugtrek terwyl dit wag vir' n besluit. Hierdie maak 'n spasie vry, maar die instuur tel nog teen jou maand beperk van {sends} voorstelle.",
+  "legal.currentLicence.title": "Huidige lisensie",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Geen organisasie lisensies nog nie.} other {Aktiewe organisasie lisensies · #}}"
 }

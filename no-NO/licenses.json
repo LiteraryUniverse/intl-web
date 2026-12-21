@@ -164,5 +164,7 @@
   "licensing.organizations.curation": "En lisens gir deg rett til å ta et verk med i abonnementene dine, ikke en plikt: du bestemmer hvilke lisensierte verk som går inn i hvilken plan, og hvilke som bare blir stående i katalogen for salg. Å ta et verk ut av et abonnement tar også {days} dager, så leserne blir aldri avskåret uten varsel.",
   "licensing.readers.title": "For lesere",
   "licensing.readers.body": "Når et verk er i ferd med å forlate en organisasjons lisens eller abonnement, vises et varsel på verket minst {days} dager i forveien. Alt du har kjøpt, forblir ditt, og permanent tilgang du allerede har opptjent gjennom et abonnement, beholder du.",
-  "licenses.editionSwitchNotice": "Denne oversettelsen forlater lisensen til organisasjonen sin {date, date, medium} — tilgang gitt gjennom den kan opphøre da."
+  "licenses.editionSwitchNotice": "Denne oversettelsen forlater lisensen til organisasjonen sin {date, date, medium} — tilgang gitt gjennom den kan opphøre da.",
+  "licenses.editionSwitchNotice.keep": "Denne oversettelsen forlater lisensen til organisasjonen sin {date, date, medium} — tilgang gitt gjennom den kan opphøre da. Du beholder kopiene du kjøpte eller låste opp.",
+  "licenses.subscriptionRemovalNotice.keep": "Dette verket forlater {org} sitt abonnement {date, date, medium} — tilgang gitt gjennom det opphører da. Du beholder kopiene du kjøpte eller låste opp."
 }

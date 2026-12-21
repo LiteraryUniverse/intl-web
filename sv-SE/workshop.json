@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Det gick inte att spara dina ändringar. Försök igen.",
   "workshop.inspiration.ask.credits": "Kontrollera ditt AI-saldo eller välj en annan modell.",
   "workshop.inspiration.ask.record": "Vi spelar in modellen på detta arbete.",
-  "workshop.inspiration.ask.field": "Fyll i detta fält"
+  "workshop.inspiration.ask.field": "Fyll i detta fält",
+  "legal.agreement.ownedAccepted": "Du förblir ägare. · Accepterad {date}",
+  "legal.outsideProposal.sentOn": "Skickade · {date}",
+  "legal.outsideProposal.sentText": "Din presentation och licensvillkoren har skickats till organisationen.",
+  "legal.outsideProposal.reviewing": "Organisationen granskar ditt förslag",
+  "legal.outsideProposal.reviewingText": "Licensteamet granskar din presentation och licensvillkoren.",
+  "legal.outsideProposal.decision": "Beslut",
+  "legal.outsideProposal.decisionText": "Du kommer att meddelas om beslutet i båda fallen.",
+  "legal.agreement.subscriptionsValue": "Betalningarna kommer från skaparens fond för varje prenumerationsplan, baserat på antalet läsningar.",
+  "legal.agreement.translators": "Översättare",
+  "legal.outsideProposal.declined": "Datum för avslag: {date}. Ditt arbete har inte förändrats. Du kan erbjuda detta arbete till samma organisation igen på följande språk: {language}. Du kan skicka in den igen från och med detta datum: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Du kan dra tillbaka ett förslag medan det väntar på beslut. Detta frigör utrymme, men inlämningen räknas fortfarande mot din månatliga gräns på {sends} förslag.",
+  "legal.currentLicence.title": "Aktuell licens",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Inga organisationslicenser ännu.} other {Aktiva organisationslicenser · #}}"
 }

@@ -164,5 +164,7 @@
   "licensing.organizations.curation": "Lisensi menehi hak marang sampeyan kanggo nglebokake karya ing langgananmu, dudu kewajiban: sampeyan sing nemtokake karya berlisensi endi sing mlebu paket endi lan endi sing tetep ing katalogmu kanggo didol wae. Ngetokake karya saka langganan uga mbutuhake {days} dina, mula pamaca ora tau dipedhot tanpa pepeling.",
   "licensing.readers.title": "Kanggo pamaca",
   "licensing.readers.body": "Nalika sawijining karya arep metu saka lisensi utawa langganan organisasi, kabar bakal katon ing karya kasebut paling ora {days} dina sadurunge. Apa wae sing wis sampeyan tuku tetep dadi duwekmu, lan akses permanen sing wis sampeyan entuk liwat langganan tetep dijaga.",
-  "licenses.editionSwitchNotice": "Terjemahan iki bakal metu saka lisensi organisasiné tanggal {date, date, medium} — akses sing diwenehake liwat lisensi kuwi bisa uga rampung nalika iku."
+  "licenses.editionSwitchNotice": "Terjemahan iki bakal metu saka lisensi organisasiné tanggal {date, date, medium} — akses sing diwenehake liwat lisensi kuwi bisa uga rampung nalika iku.",
+  "licenses.editionSwitchNotice.keep": "Terjemahan iki bakal metu saka lisensi organisasiné tanggal {date, date, medium} — akses sing diwenehake liwat lisensi kuwi bisa uga rampung nalika iku. Sampeyan tetep salinan sing sampeyan tuku utawa unlocked.",
+  "licenses.subscriptionRemovalNotice.keep": "Karya iki bakal metu saka langganan {org} tanggal {date, date, medium} — akses sing diwenehake liwat iku bakal rampung nalika iku. Sampeyan tetep salinan sing sampeyan tuku utawa unlocked."
 }

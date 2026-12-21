@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "ไม่สามารถบันทึกการเปลี่ยนแปลงของคุณได้ โปรดลองใหม่อีกครั้ง",
   "workshop.inspiration.ask.credits": "ตรวจสอบสมดุล AI หรือเลือกแบบอื่น",
   "workshop.inspiration.ask.record": "เราบันทึกแบบจำลองในงานนี้",
-  "workshop.inspiration.ask.field": "เติมข้อมูลในช่องนี้"
+  "workshop.inspiration.ask.field": "เติมข้อมูลในช่องนี้",
+  "legal.agreement.ownedAccepted": "คุณยังคงเป็นเจ้าของ · ยอมรับเมื่อ {date}",
+  "legal.outsideProposal.sentOn": "ที่ส่งแล้ว · {date}",
+  "legal.outsideProposal.sentText": "ข้อเสนอของคุณและเงื่อนไขการอนุญาต ถูกส่งไปยังองค์กร",
+  "legal.outsideProposal.reviewing": "องค์กรกำลังตรวจสอบข้อเสนอของคุณ",
+  "legal.outsideProposal.reviewingText": "ทีมที่รับผิดชอบเรื่องใบอนุญาต กำลังตรวจสอบการนำเสนอของคุณ และเงื่อนไขใบอนุษยกรรม",
+  "legal.outsideProposal.decision": "การตัดสินใจ",
+  "legal.outsideProposal.decisionText": "คุณจะได้รับแจ้งการตัดสินใจ ในกรณีใดก็ตาม",
+  "legal.agreement.subscriptionsValue": "การจ่ายเงินมาจากกองทุนของผู้สร้าง ของแผนการซื้อ ทุกอย่างขึ้นอยู่กับจำนวนการอ่าน",
+  "legal.agreement.translators": "ผู้แปล",
+  "legal.outsideProposal.declined": "วันที่ปฏิเสธ: {date}. งานของคุณไม่ได้เปลี่ยนแปลง คุณสามารถเสนองานนี้ให้องค์กรเดียวกันอีกครั้ง ในภาษาต่อไปนี้: {language}. คุณสามารถส่งมันกลับมาได้อีกครั้ง ตั้งแต่วันที่นี้: {retry}.",
+  "legal.outsideProposal.withdrawNote": "คุณสามารถถอนคำเสนอได้ ขณะที่รอการตัดสินใจ นี่จะทำให้มีพื้นที่ว่าง แต่การส่งก็ยังนับเป็น ข้อจำกัดของเดือนของคุณ {sends} ข้อเสนอ",
+  "legal.currentLicence.title": "ใบอนุญาตปัจจุบัน",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {ยังไม่ได้ใบอนุญาตองค์กร} other {ใบอนุญาตขององค์กรที่ใช้งานอยู่ · #}}"
 }

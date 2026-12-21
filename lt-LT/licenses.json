@@ -164,5 +164,7 @@
   "licensing.organizations.curation": "Licencija suteikia jums teisę, o ne pareigą, įtraukti kūrinį į savo prenumeratas: patys sprendžiate, kurie licencijuoti kūriniai pateks į kurią pakopą, o kurie liks kataloge tik pardavimui. Kūrinio pašalinimas iš prenumeratos taip pat trunka {days} dienų, tad skaitytojai niekada nelieka be prieigos be įspėjimo.",
   "licensing.readers.title": "Skaitytojams",
   "licensing.readers.body": "Kai kūrinys rengiasi palikti organizacijos licenciją ar prenumeratą, likus bent {days} dienoms prie jo pasirodo įspėjimas. Viskas, ką įsigijote, lieka jūsų, o nuolatinė prieiga, kurią jau įgijote per prenumeratą, išsaugoma.",
-  "licenses.editionSwitchNotice": "Šis vertimas palieka savo organizacijos licenciją {date, date, medium} — per ją suteikta prieiga tada gali baigtis."
+  "licenses.editionSwitchNotice": "Šis vertimas palieka savo organizacijos licenciją {date, date, medium} — per ją suteikta prieiga tada gali baigtis.",
+  "licenses.editionSwitchNotice.keep": "Šis vertimas palieka savo organizacijos licenciją {date, date, medium} — per ją suteikta prieiga tada gali baigtis. Jūs pasiliekate kopijas, kurias įsigijote arba atrakinote.",
+  "licenses.subscriptionRemovalNotice.keep": "Šis kūrinys palieka {org} prenumeratą {date, date, medium} — per ją suteikta prieiga tada baigiasi. Jūs pasiliekate kopijas, kurias įsigijote arba atrakinote."
 }

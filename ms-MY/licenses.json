@@ -164,5 +164,7 @@
   "licensing.organizations.curation": "Lesen memberi anda hak untuk memasukkan sesebuah karya ke dalam langganan anda, bukan kewajipan: anda yang menentukan karya berlesen mana masuk ke dalam pelan yang mana dan mana yang kekal dalam katalog anda untuk jualan sahaja. Mengeluarkan sesebuah karya daripada langganan juga mengambil masa {days} hari, jadi pembaca tidak pernah diputuskan tanpa amaran.",
   "licensing.readers.title": "Untuk pembaca",
   "licensing.readers.body": "Apabila sesebuah karya bakal meninggalkan lesen atau langganan sesebuah organisasi, notis dipaparkan pada karya itu sekurang-kurangnya {days} hari lebih awal. Apa-apa yang anda beli kekal milik anda, dan akses kekal yang sudah anda peroleh melalui langganan tetap dikekalkan.",
-  "licenses.editionSwitchNotice": "Terjemahan ini meninggalkan lesen organisasinya pada {date, date, medium} — akses yang diberikan melaluinya mungkin tamat ketika itu."
+  "licenses.editionSwitchNotice": "Terjemahan ini meninggalkan lesen organisasinya pada {date, date, medium} — akses yang diberikan melaluinya mungkin tamat ketika itu.",
+  "licenses.editionSwitchNotice.keep": "Terjemahan ini meninggalkan lesen organisasinya pada {date, date, medium} — akses yang diberikan melaluinya mungkin tamat ketika itu. Kau simpan salinan yang kau beli atau buka.",
+  "licenses.subscriptionRemovalNotice.keep": "Karya ini meninggalkan langganan {org} pada {date, date, medium} — akses yang diberikan melaluinya tamat ketika itu. Kau simpan salinan yang kau beli atau buka."
 }

@@ -164,5 +164,7 @@
   "licensing.organizations.curation": "Licencia vám dáva právo zaradiť dielo do svojich predplatných, nie povinnosť: sami rozhodujete, ktoré licencované diela pôjdu do ktorej úrovne a ktoré zostanú len v katalógu na samostatný predaj. Aj vyradenie diela z predplatného trvá {days} dní, takže čitatelia nikdy neprídu o prístup bez varovania.",
   "licensing.readers.title": "Pre čitateľov",
   "licensing.readers.body": "Keď sa dielo chystá opustiť licenciu alebo predplatné organizácie, najmenej {days} dní vopred sa pri ňom objaví upozornenie. Čokoľvek ste si kúpili, zostáva vaše, a trvalý prístup, ktorý ste už predplatným získali, vám nikto nevezme.",
-  "licenses.editionSwitchNotice": "Tento preklad opúšťa licenciu svojej organizácie dňa {date, date, medium} — prístup poskytovaný cez ňu sa tým môže skončiť."
+  "licenses.editionSwitchNotice": "Tento preklad opúšťa licenciu svojej organizácie dňa {date, date, medium} — prístup poskytovaný cez ňu sa tým môže skončiť.",
+  "licenses.editionSwitchNotice.keep": "Tento preklad opúšťa licenciu svojej organizácie dňa {date, date, medium} — prístup poskytovaný cez ňu sa tým môže skončiť. Kópie, ktoré ste si kúpili alebo odomkli, si ponecháte.",
+  "licenses.subscriptionRemovalNotice.keep": "Toto dielo opúšťa predplatné organizácie {org} dňa {date, date, medium} — prístup poskytovaný jeho prostredníctvom sa vtedy skončí. Kópie, ktoré ste si kúpili alebo odomkli, si ponecháte."
 }

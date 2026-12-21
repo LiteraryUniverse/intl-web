@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Změny se nepodařilo uložit. Zkuste to znovu.",
   "workshop.inspiration.ask.credits": "Zkontrolujte zůstatek kreditů na AI nebo vyberte jiný model.",
   "workshop.inspiration.ask.record": "U tohoto díla zaznamenáme použitý model.",
-  "workshop.inspiration.ask.field": "Doplnit toto pole"
+  "workshop.inspiration.ask.field": "Doplnit toto pole",
+  "legal.agreement.ownedAccepted": "Dílo je stále vaše · přijato {date}",
+  "legal.outsideProposal.sentOn": "Odeslané · {date}",
+  "legal.outsideProposal.sentText": "Vaše prezentace a licenční podmínky byly odeslány do organizace.",
+  "legal.outsideProposal.reviewing": "Organizace zkoumá váš návrh",
+  "legal.outsideProposal.reviewingText": "Licenční tým zkontroluje vaši prezentaci a licenční podmínky.",
+  "legal.outsideProposal.decision": "Rozhodnutí",
+  "legal.outsideProposal.decisionText": "V obou případech vám bude rozhodnutí oznámeno.",
+  "legal.agreement.subscriptionsValue": "Platby pocházejí z tvůrčího fondu každého předplatného plánu, na základě počtu čtení.",
+  "legal.agreement.translators": "Překladatelé",
+  "legal.outsideProposal.declined": "Datum odmítnutí: {date}. Vaše práce se nezměnila. Tuto práci můžete stejné organizaci nabídnout znovu v následujícím jazyce: {language}. Od tohoto data jej můžete znovu odeslat: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Návrh můžete stáhnout, dokud čeká na rozhodnutí. Tím uvolníte místo, ale odeslání se stále započítává do měsíčního limitu {sends} návrhů.",
+  "legal.currentLicence.title": "Aktuální licence",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Zatím žádné licence organizací.} one {# platná licence organizace.} few {# platné licence organizací.} other {# platných licencí organizací.}}"
 }

@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "ცვლილებები ვერ შევინახეთ. ხელახლა სცადეთ.",
   "workshop.inspiration.ask.credits": "შეამოწმეთ ხელოვნური ინტელექტის კრედიტების ნაშთი ან აირჩიეთ სხვა მოდელი.",
   "workshop.inspiration.ask.record": "ამ ნაწარმოებზე გამოყენებულ მოდელს აღვნიშნავთ.",
-  "workshop.inspiration.ask.field": "ამ ველის შევსება"
+  "workshop.inspiration.ask.field": "ამ ველის შევსება",
+  "legal.agreement.ownedAccepted": "თქვენ ხართ მფლობელი. · მიღებულია {date}",
+  "legal.outsideProposal.sentOn": "გაგზავნილი · {date}",
+  "legal.outsideProposal.sentText": "თქვენი შეტყობინება და ლიცენზიის პირობები გაგზავნილია ორგანიზაციაში.",
+  "legal.outsideProposal.reviewing": "ორგანიზაცია შეამოწმოებს თქვენი პროექტს",
+  "legal.outsideProposal.reviewingText": "ლიცენზირების გუნდი გადახედავს თქვენს პრეზენტაციას და ლიცენზიას პირობებს.",
+  "legal.outsideProposal.decision": "გადაწყვეტილება",
+  "legal.outsideProposal.decisionText": "გადაწყვეტილების შესახებ შეტყობინებას ნებისმიერ შემთხვევაში მიიღებთ.",
+  "legal.agreement.subscriptionsValue": "გადახდის იწვევს თითოეული რეგისტრაციის გეგმა შექმნის ფული, ძირითადად წაიკითხვის რაოდენობის მიხედვით.",
+  "legal.agreement.translators": "თარგმანები",
+  "legal.outsideProposal.declined": "უარყოფის თარიღი: {date}. თქვენი მუშაობა არ შეცვალოს. თქვენ შეგიძლიათ ამ სამუშაოს ისევ შეთავაზება იგივე ორგანიზაციას შემდეგ ენაზე: {language}. შეგიძლიათ ისევ გაუგზავნოთ ამ თარიღიდან: {retry}.",
+  "legal.outsideProposal.withdrawNote": "თქვენ შეგიძლიათ დატოვოთ პროექტს, ხოლო ეს მოითხოვს გადაწყვეტილებებს. ეს გაქირავებს ფართობი, მაგრამ შეტყობინება ჯერ კიდევ ითვლება თქვენი თვეში შეზღუდვა {sends} პროექტი.",
+  "legal.currentLicence.title": "მიმდინარე ლიცენზია",
+  "legal.currentLicence.orgLicences": "ორგანიზაციის ლიცენზიები · აქტიური {count, number}"
 }

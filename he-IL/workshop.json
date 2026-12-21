@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "לא ניתן לשמור את השינויים שלך. נסה שוב.",
   "workshop.inspiration.ask.credits": "בדוק את האיזון של הבינה המלאכותית שלך או בחר מודל אחר.",
   "workshop.inspiration.ask.record": "אנחנו מקליטים את המודל על העבודה הזו.",
-  "workshop.inspiration.ask.field": "מלא את השדה הזה"
+  "workshop.inspiration.ask.field": "מלא את השדה הזה",
+  "legal.agreement.ownedAccepted": "אתה נשאר הבעלים. · התקבל ב-{date}",
+  "legal.outsideProposal.sentOn": "נשלחו · {date}",
+  "legal.outsideProposal.sentText": "המצגת שלך ותנאי הרישיון נשלחו לארגון.",
+  "legal.outsideProposal.reviewing": "הארגון מסתכל על ההצעה שלך.",
+  "legal.outsideProposal.reviewingText": "צוות הרישוי מסתכל על המצגת שלך ועל תנאי הרישיון.",
+  "legal.outsideProposal.decision": "החלטה",
+  "legal.outsideProposal.decisionText": "תקבל הודעה על ההחלטה בכל מקרה.",
+  "legal.agreement.subscriptionsValue": "התשלומים מגיעים מקרן היוצר של כל תוכנית מנוי, בהתבסס על מספר הקריאות.",
+  "legal.agreement.translators": "מתרגמים",
+  "legal.outsideProposal.declined": "תאריך דחייה: {date}. העבודה שלך לא השתנתה. אתה יכול להציע את העבודה הזו שוב לאותה ארגון בשפה הבאה: {language}. אתה יכול להגיש אותו שוב מתאריך זה: {retry}.",
+  "legal.outsideProposal.withdrawNote": "אתה יכול לסגור הצעה בזמן שהיא מחכה להחלטה. זה משחרר מקום, אבל ההגשה עדיין נחשבה למגבלה החודשית שלך של {sends} הצעות.",
+  "legal.currentLicence.title": "רישיון קיים",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {אין רישיון ארגון עדיין.} other {רישיון ארגון פעיל · #}}"
 }

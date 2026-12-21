@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Nu am putut salva modificările dvs. Încercați din nou.",
   "workshop.inspiration.ask.credits": "Verificați soldul AI sau alegeți un alt model.",
   "workshop.inspiration.ask.record": "Înregistrăm modelul pe această lucrare.",
-  "workshop.inspiration.ask.field": "Completați acest câmp"
+  "workshop.inspiration.ask.field": "Completați acest câmp",
+  "legal.agreement.ownedAccepted": "Rămâneți proprietarul. · Acceptată la {date}",
+  "legal.outsideProposal.sentOn": "Trimise · {date}",
+  "legal.outsideProposal.sentText": "Prezentarea și termenii licenței au fost trimiși organizației.",
+  "legal.outsideProposal.reviewing": "Organizația examinează propunerea dvs.",
+  "legal.outsideProposal.reviewingText": "Echipa de licențiere examinează prezentarea și termenii licenței.",
+  "legal.outsideProposal.decision": "Decizie",
+  "legal.outsideProposal.decisionText": "Veți fi notificat cu privire la decizia luată în oricare dintre cazuri.",
+  "legal.agreement.subscriptionsValue": "Plățile provin din fondul creatorului fiecărui plan de abonament, pe baza numărului de citiri.",
+  "legal.agreement.translators": "Traducători",
+  "legal.outsideProposal.declined": "Data respingerii: {date}. Munca ta nu s-a schimbat. Poți oferi această lucrare aceleiași organizații din nou în următoarea limbă: {language}. Puteți să o trimiteți din nou de la această dată: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Puteți retrage o propunere în timp ce așteaptă o decizie. Acest lucru eliberează un spațiu, dar trimiterea este totuși luată în considerare în limita lunară de {sends} propuneri.",
+  "legal.currentLicence.title": "Licența curentă",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Nu există încă licențe pentru organizații.} other {Licenţele organizaţiei active · #}}"
 }

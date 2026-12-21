@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Muudatusi ei õnnestunud salvestada. Proovige uuesti.",
   "workshop.inspiration.ask.credits": "Kontrollige oma AI tasakaalu või valida muu mudel.",
   "workshop.inspiration.ask.record": "Salvestame mudeli selle töö kohta.",
-  "workshop.inspiration.ask.field": "Täitke see väli"
+  "workshop.inspiration.ask.field": "Täitke see väli",
+  "legal.agreement.ownedAccepted": "Te jääte omanikuks. · Vastu võetud {date}",
+  "legal.outsideProposal.sentOn": "Saadetud · {date}",
+  "legal.outsideProposal.sentText": "Teie esitlus ja litsentsitingimused saadeti asutusele.",
+  "legal.outsideProposal.reviewing": "Organisatsioon vaatab teie ettepanekut läbi",
+  "legal.outsideProposal.reviewingText": "Litsentsimismeeskond vaatab teie esitluse ja litsentsitingimused üle.",
+  "legal.outsideProposal.decision": "Otsus",
+  "legal.outsideProposal.decisionText": "Mõlemal juhul teavitatakse teid otsusest.",
+  "legal.agreement.subscriptionsValue": "Maksed tulevad iga tellimuse plaani looja fondist, mis põhineb lugemiste arvul.",
+  "legal.agreement.translators": "Tõlkijad",
+  "legal.outsideProposal.declined": "Tagasilükkamise kuupäev: {date}. Sinu töö ei ole muutunud. Sa võid pakkuda seda tööd samale organisatsioonile uuesti järgmises keeles: {language}. Saate selle uuesti esitada alates sellest kuupäevast: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Ettepanek võib tagasi võtta, kui see ootab otsuse tegemist. See vabastab ruumi, kuid esitamine läheb ikkagi arvesse teie igakuise {sends} ettepaneku piiri osas.",
+  "legal.currentLicence.title": "Praegune litsents",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Organisatsiooni litsentse veel pole.} other {Aktiivsed organisatsiooni litsentsid · #}}"
 }

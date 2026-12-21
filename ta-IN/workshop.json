@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "உங்கள் மாற்றங்களை சேமிக்க முடியவில்லை. மீண்டும் முயற்சி செய்யவும்.",
   "workshop.inspiration.ask.credits": "உங்கள் AI சமநிலையை சரிபார்க்க அல்லது வேறு மாதிரியை தேர்ந்தெடுக்கவும்.",
   "workshop.inspiration.ask.record": "இந்த வேலையில் நாம் மாதிரி பதிவு.",
-  "workshop.inspiration.ask.field": "இந்த புலத்தை நிரப்பு"
+  "workshop.inspiration.ask.field": "இந்த புலத்தை நிரப்பு",
+  "legal.agreement.ownedAccepted": "நீங்கள் உரிமையாளர் இருக்க வேண்டும். · {date} அன்று ஏற்கப்பட்டது",
+  "legal.outsideProposal.sentOn": "அனுப்பியவை · {date}",
+  "legal.outsideProposal.sentText": "உங்கள் அளிக்கை மற்றும் உரிம விதிமுறைகள் நிறுவனத்திற்கு அனுப்பப்பட்டது.",
+  "legal.outsideProposal.reviewing": "நிறுவனம் உங்கள் பரிந்துரையை பரிசீலிக்கிறது",
+  "legal.outsideProposal.reviewingText": "அனுமதி வழங்கும் குழு உங்கள் அளிக்கையை மற்றும் அனுமதியின் விதிமுறைகளை பரிசீலிக்கிறது.",
+  "legal.outsideProposal.decision": "தீர்மானம்",
+  "legal.outsideProposal.decisionText": "எந்தவொரு வழக்கிலும், நீங்கள் முடிவு குறித்து அறியப்படுவீர்கள்.",
+  "legal.agreement.subscriptionsValue": "ஒவ்வொரு பதிவு திட்டத்தின் உருவாக்குநர் நிதியில் இருந்து பணம் வருகிறது, படித்தவர்களின் எண்ணிக்கையை அடிப்படையாகக் கொண்டு.",
+  "legal.agreement.translators": "மொழிபெயர்ப்பாளர்கள்",
+  "legal.outsideProposal.declined": "நிராகரிப்பு தேதி: {date}. உங்கள் வேலை மாற்றப்படவில்லை. நீங்கள் இந்த வேலையை அதே நிறுவனத்திற்கு மீண்டும் இந்த மொழியில் வழங்கலாம்: {language}. இந்த தேதியில் இருந்து நீங்கள் அதை மீண்டும் அனுப்பலாம்: {retry}.",
+  "legal.outsideProposal.withdrawNote": "ஒரு தீர்மானம் எடுக்கப்படுவதற்கு காத்திருக்கும் போது நீங்கள் ஒரு பரிந்துரையை திரும்பப் பெறலாம். இது ஒரு இடத்தை விடுவிக்கும், ஆனால் இது உங்கள் மாதம் {sends} பரிந்துரைகள் வரையறைக்கு ஏற்ப கணக்கிடப்படுகிறது.",
+  "legal.currentLicence.title": "தற்போதைய உரிமம்",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {நிறுவன அனுமதிகள் இன்னும் இல்லை.} other {செயல்படும் நிறுவன உரிமங்கள் · #}}"
 }

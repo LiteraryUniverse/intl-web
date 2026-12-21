@@ -164,5 +164,7 @@
   "licensing.organizations.curation": "Een licentie geeft je het recht om een werk in je abonnementen op te nemen, geen plicht: jij bepaalt welke gelicentieerde werken in welk niveau komen en welke alleen in je catalogus te koop blijven. Een werk uit een abonnement halen duurt eveneens {days} dagen, zodat lezers nooit zonder waarschuwing worden afgesloten.",
   "licensing.readers.title": "Voor lezers",
   "licensing.readers.body": "Wanneer een werk de licentie of het abonnement van een organisatie gaat verlaten, verschijnt er minstens {days} dagen van tevoren een melding bij het werk. Alles wat je hebt gekocht blijft van jou, en permanente toegang die je al via een abonnement hebt verdiend, blijft behouden.",
-  "licenses.editionSwitchNotice": "Deze vertaling verlaat de licentie van haar organisatie op {date, date, medium} — toegang die via die licentie wordt geboden kan dan eindigen."
+  "licenses.editionSwitchNotice": "Deze vertaling verlaat de licentie van haar organisatie op {date, date, medium} — toegang die via die licentie wordt geboden kan dan eindigen.",
+  "licenses.editionSwitchNotice.keep": "Deze vertaling verlaat de licentie van haar organisatie op {date, date, medium} — toegang die via die licentie wordt geboden kan dan eindigen. Je houdt de exemplaren die je hebt gekocht of ontgrendeld.",
+  "licenses.subscriptionRemovalNotice.keep": "Dit werk verlaat het abonnement van {org} op {date, date, medium} — toegang die daarmee wordt geboden eindigt dan. Je houdt de exemplaren die je hebt gekocht of ontgrendeld."
 }

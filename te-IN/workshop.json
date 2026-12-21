@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "మీ మార్పులను దాచలేక పోయింది. మళ్ళీ ప్రయత్నించుము.",
   "workshop.inspiration.ask.credits": "మీ AI సమతుల్యతను పరిశీలించండి లేదా వేరొక మాడ్యూల్ ను ఎంచుకోండి.",
   "workshop.inspiration.ask.record": "ఈ పనిలో మాదిరిని రికార్డు.",
-  "workshop.inspiration.ask.field": "ఈ క్షేత్రమును నింపండి"
+  "workshop.inspiration.ask.field": "ఈ క్షేత్రమును నింపండి",
+  "legal.agreement.ownedAccepted": "మీరు యజమాని కొనసాగుతుంది. · {date}న ఆమోదించబడింది",
+  "legal.outsideProposal.sentOn": "పంపినవి · {date}",
+  "legal.outsideProposal.sentText": "మీ ప్రెజెంటెషన్‌ను మరియు లైసెన్స్ నిబంధనలను సంస్థకు పంపబడింది.",
+  "legal.outsideProposal.reviewing": "సంస్థ మీ ప్రతిపాదనను సమీక్షిస్తోంది",
+  "legal.outsideProposal.reviewingText": "లైసెన్సు బృందము మీ ప్రెజెంటేషన్ మరియు లైసెన్స్ నిబంధనలను సమీక్షిస్తుంది.",
+  "legal.outsideProposal.decision": "నిర్ణయం",
+  "legal.outsideProposal.decisionText": "ఏదైనా ఒక కేసులో నిర్ణయం తీసుకున్నప్పుడు మీకు తెలియజేయబడుతుంది.",
+  "legal.agreement.subscriptionsValue": "చెల్లింపులు ప్రతి సబ్‌స్క్రైబర్ ప్లాన్‌ యొక్క క్రియేటర్ ఫండ్‌ నుండి వస్తాయి, చదివిన సంఖ్య ఆధారంగా.",
+  "legal.agreement.translators": "అనువాదకులు",
+  "legal.outsideProposal.declined": "తిరస్కరించు తేదీ: {date}. మీ పని మార్చబడలేదు. మీరు ఈ పనిని అదే సంస్థకు మళ్ళీ ఈ క్రింది భాషలో అందించవచ్చు: {language}. మీరు ఈ తేదీ నుండి మళ్ళీ పంపవచ్చు: {retry}.",
+  "legal.outsideProposal.withdrawNote": "ఒక నిర్ణ‌యం కోసం ఎదురుచూస్తున్న‌ప్పుడు ఒక ప్ర‌తిపాద‌న‌ను మీరు తిర‌స్క‌రించ‌వ‌చ్చు. ఇది ఒక స్థలాన్ని ఖాళీ చేస్తుంది, కానీ సమర్పణ ఇంకా మీ నెలవారీ {sends} ప్రతిపాదనల పరిమితికి లెక్కించబడుతుంది.",
+  "legal.currentLicence.title": "ప్రస్తుత లైసెన్స్",
+  "legal.currentLicence.orgLicences": "సంస్థ లైసెన్సులు · సక్రియం {count, number}"
 }

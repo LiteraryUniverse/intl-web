@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Nepavyko išsaugoti pakeitimų. Bandykite dar kartą.",
   "workshop.inspiration.ask.credits": "Patikrinkite savo AI balansą arba pasirinkti kitą modelį.",
   "workshop.inspiration.ask.record": "Įrašome modelį šiame darbe.",
-  "workshop.inspiration.ask.field": "Užpildykite šį lauką"
+  "workshop.inspiration.ask.field": "Užpildykite šį lauką",
+  "legal.agreement.ownedAccepted": "Jūs lieka savininkas. · Priimta {date}",
+  "legal.outsideProposal.sentOn": "Išsiųsti · {date}",
+  "legal.outsideProposal.sentText": "Jūsų pateiktis ir licencijos sąlygos buvo išsiųstos į organizaciją.",
+  "legal.outsideProposal.reviewing": "Organizacija peržiūri jūsų pasiūlymą",
+  "legal.outsideProposal.reviewingText": "Licencijavimo komanda peržiūri jūsų pateiktį ir licencijos sąlygas.",
+  "legal.outsideProposal.decision": "Sprendimas",
+  "legal.outsideProposal.decisionText": "Bet kuriuo atveju jums bus pranešta apie sprendimą.",
+  "legal.agreement.subscriptionsValue": "Mokėjimai gaunami iš kiekvieno prenumeratos plano kūrėjo fondo, atsižvelgiant į skaitymų skaičių.",
+  "legal.agreement.translators": "Vertėjai",
+  "legal.outsideProposal.declined": "Atmetimo data: {date}. Jūsų darbas nepasikeitė. Jūs galite pasiūlyti šį darbą tai pačiai organizacijai dar kartą šia kalba: {language}. Galite pateikti jį iš naujo nuo šios datos: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Galite atsiimti pasiūlymą, kol jis laukia sprendimo. Tai atlaisvina vietą, tačiau pateikimas vis tiek skaičiuojamas atsižvelgiant į mėnesio limitą, kuris yra {sends} pasiūlymų.",
+  "legal.currentLicence.title": "Dabartinė licencija",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Nėra organizacijos licencijų dar.} other {Aktyvi organizacija licencijos · #}}"
 }

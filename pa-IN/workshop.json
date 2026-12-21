@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "ਆਪਣੀਆਂ ਤਬਦੀਲੀਆਂ ਸੰਭਾਲੀਆਂ ਨਹੀਂ ਜਾ ਸਕੀਆਂ । ਮੁੜ ਕੋਸ਼ਿਸ ਕਰੋ ।",
   "workshop.inspiration.ask.credits": "ਆਪਣੇ AI ਬੈਲੇਂਸ ਦੀ ਜਾਂਚ ਕਰੋ ਜਾਂ ਹੋਰ ਮਾਡਲ ਚੁਣੋ।",
   "workshop.inspiration.ask.record": "ਅਸੀਂ ਇਸ ਕੰਮ ਉੱਤੇ ਮਾਡਲ ਰਿਕਾਰਡ ਕਰਦੇ ਹਾਂ।",
-  "workshop.inspiration.ask.field": "ਇਹ ਖੇਤਰ ਭਰੋ"
+  "workshop.inspiration.ask.field": "ਇਹ ਖੇਤਰ ਭਰੋ",
+  "legal.agreement.ownedAccepted": "ਤੁਸੀਂ ਮਾਲਕ ਰਹਿਣ ਦਿਓ । · {date} ਨੂੰ ਸਵੀਕਾਰ ਕੀਤਾ ਗਿਆ",
+  "legal.outsideProposal.sentOn": "ਭੇਜੇ · {date}",
+  "legal.outsideProposal.sentText": "ਤੁਹਾਡਾ ਪੇਸ਼ਕਾਰੀ ਅਤੇ ਲਾਈਸੈਂਸ ਸ਼ਰਤਾਂ ਸੰਗਠਨ ਨੂੰ ਭੇਜੇ ਗਏ ਹਨ ।",
+  "legal.outsideProposal.reviewing": "ਸੰਗਠਨ ਤੁਹਾਡੇ ਪ੍ਰਸਤਾਵ ਦੀ ਸਮੀਖਿਆ ਕਰ ਰਿਹਾ ਹੈ",
+  "legal.outsideProposal.reviewingText": "ਲਾਈਸੈਂਸਿੰਗ ਟੀਮ ਤੁਹਾਡੀ ਪੇਸ਼ਕਾਰੀ ਅਤੇ ਲਾਈਸੈੱਸ ਸ਼ਰਤਾਂ ਦੀ ਜਾਂਚ ਕਰ ਰਹੀ ਹੈ ।",
+  "legal.outsideProposal.decision": "ਫੈਸਲਾ",
+  "legal.outsideProposal.decisionText": "ਕਿਸੇ ਵੀ ਹਾਲਤ ਵਿੱਚ ਤੁਹਾਨੂੰ ਫੈਸਲੇ ਬਾਰੇ ਸੂਚਿਤ ਕੀਤਾ ਜਾਵੇਗਾ।",
+  "legal.agreement.subscriptionsValue": "ਭੁਗਤਾਨ ਹਰੇਕ ਮੈਂਬਰਸ਼ਿਪ ਯੋਜਨਾ ਦੇ ਨਿਰਮਾਤਾ ਫੰਡ ਤੋਂ ਆਉਂਦਾ ਹੈ, ਜੋ ਕਿ ਪੜ੍ਹਨ ਦੀ ਗਿਣਤੀ ਉੱਤੇ ਅਧਾਰਤ ਹੈ।",
+  "legal.agreement.translators": "ਅਨੁਵਾਦਕਾਂ",
+  "legal.outsideProposal.declined": "ਰੱਦ ਕਰਨ ਮਿਤੀ: {date}. ਤੁਹਾਡਾ ਕੰਮ ਬਦਲਿਆ ਨਹੀਂ ਹੈ । ਤੁਸੀਂ ਇਹ ਕੰਮ ਇਸੇ ਸੰਗਠਨ ਨੂੰ ਹੇਠ ਦਿੱਤੀ ਭਾਸ਼ਾ ਵਿੱਚ ਮੁੜ ਪੇਸ਼ ਕਰ ਸਕਦੇ ਹੋ: {language}. ਤੁਸੀਂ ਇਸ ਮਿਤੀ ਤੋਂ ਮੁੜ ਭੇਜ ਸਕਦੇ ਹੋ: {retry}.",
+  "legal.outsideProposal.withdrawNote": "ਤੁਸੀਂ ਇੱਕ ਪ੍ਰਸਤਾਵ ਨੂੰ ਵਾਪਸ ਲੈ ਸਕਦੇ ਹੋ ਜਦੋਂ ਤੱਕ ਇਹ ਫੈਸਲਾ ਲੈਣ ਦੀ ਉਡੀਕ ਵਿੱਚ ਹੈ। ਇਹ ਥਾਂ ਖਾਲੀ ਕਰ ਦੇਵੇਗਾ, ਪਰ ਭੇਜਣਾ ਤੁਹਾਡੀ ਮਹੀਨਾਵਾਰ {sends} ਪ੍ਰਸਤਾਵ ਦੀ ਸੀਮਾ ਵਿੱਚ ਗਿਣਤੀ ਕਰੇਗਾ ।",
+  "legal.currentLicence.title": "ਮੌਜੂਦਾ ਲਾਈਸੈਂਸ",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {ਹਾਲੇ ਕੋਈ ਸੰਗਠਨ ਲਾਈਸੈਂਸ ਨਹੀਂ ਹੈ ।} other {ਸਰਗਰਮ ਸੰਗਠਨ ਲਾਈਸੈਂਸ · #}}"
 }

@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Nem sikerült menteni a módosításokat. Próbálja újra.",
   "workshop.inspiration.ask.credits": "Ellenőrizze AI egyenlegét, vagy válasszon egy másik modellt.",
   "workshop.inspiration.ask.record": "A modellt rögzítjük ezen a munkán.",
-  "workshop.inspiration.ask.field": "Kérjük, töltse ki ezt a mezőt"
+  "workshop.inspiration.ask.field": "Kérjük, töltse ki ezt a mezőt",
+  "legal.agreement.ownedAccepted": "Ön marad a tulajdonos. · Elfogadva: {date}",
+  "legal.outsideProposal.sentOn": "Küldött · {date}",
+  "legal.outsideProposal.sentText": "A bemutató és a licencfeltételek elküldve lettek a szervezetnek.",
+  "legal.outsideProposal.reviewing": "A szervezet éppen felülvizsgálja a javaslatot",
+  "legal.outsideProposal.reviewingText": "A licencelési csapat áttekinti a bemutatót és a licencfeltételeket.",
+  "legal.outsideProposal.decision": "Döntés",
+  "legal.outsideProposal.decisionText": "A döntésről mindkét esetben értesíteni fogjuk Önt.",
+  "legal.agreement.subscriptionsValue": "A kifizetések az egyes előfizetési csomagok alkotói alapjából származnak, az olvasások száma alapján.",
+  "legal.agreement.translators": "Fordítók",
+  "legal.outsideProposal.declined": "A visszautasítás dátuma: {date}. A munkád nem változott. Ezt a munkát újra felajánlhatod ugyanannak a szervezetnek a következő nyelven: {language}. Ettől a dátumtól kezdve újra beküldheti a jelentkezést: {retry}.",
+  "legal.outsideProposal.withdrawNote": "A döntésre váró javaslatot visszavonhatja. Ezzel felszabadít egy helyet, de a beküldött javaslat továbbra is beleszámít a havi {sends} javaslat korlátjába.",
+  "legal.currentLicence.title": "Jelenlegi licenc",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Még nincs szervezeti licenc.} other {Aktív szervezeti licencek · #}}"
 }

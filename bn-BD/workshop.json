@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "আপনার পরিবর্তন সংরক্ষণ করা যায়নি । আবার চেষ্টা করুন ।",
   "workshop.inspiration.ask.credits": "আপনার AI ভারসাম্য পরীক্ষা করুন অথবা অন্য মডেল নির্বাচন করুন।",
   "workshop.inspiration.ask.record": "আমরা এই কাজের মডেল রেকর্ড করছি।",
-  "workshop.inspiration.ask.field": "এই ক্ষেত্রটি পূরণ করুন"
+  "workshop.inspiration.ask.field": "এই ক্ষেত্রটি পূরণ করুন",
+  "legal.agreement.ownedAccepted": "তুমিই মালিক। · {date} তারিখে গৃহীত",
+  "legal.outsideProposal.sentOn": "প্রেরিত · {date}",
+  "legal.outsideProposal.sentText": "আপনার উপস্থাপনা এবং লাইসেন্সের শর্তাবলী সংস্থার কাছে পাঠানো হয়েছে।",
+  "legal.outsideProposal.reviewing": "সংস্থাটি আপনার প্রস্তাব পর্যালোচনা করছে",
+  "legal.outsideProposal.reviewingText": "লাইসেন্সিং দল আপনার উপস্থাপনা এবং লাইসেন্সের শর্তাবলী পর্যালোচনা করে।",
+  "legal.outsideProposal.decision": "সিদ্ধান্ত",
+  "legal.outsideProposal.decisionText": "যে কোন ক্ষেত্রেই আপনারা সিদ্ধান্তের ব্যাপারে অবহিত হবেন।",
+  "legal.agreement.subscriptionsValue": "প্রত্যেকটি সাবস্ক্রাইব প্ল্যানের জন্য নির্মাতাদের তহবিল থেকে অর্থ প্রদান করা হয়, যা পাঠের সংখ্যার উপর ভিত্তি করে।",
+  "legal.agreement.translators": "অনুবাদকগণ",
+  "legal.outsideProposal.declined": "প্রত্যাখ্যানের তারিখ: {date}. তোমার কাজ বদলাবে না। আপনি এই কাজটি একই সংস্থাকে নিম্নলিখিত ভাষায় আবারও উপস্থাপন করতে পারেন: {language}. এই তারিখ থেকে আপনি আবারও তা জমা দিতে পারবেন: {retry}.",
+  "legal.outsideProposal.withdrawNote": "আপনি একটি প্রস্তাব প্রত্যাহার করতে পারেন যখন এটি একটি সিদ্ধান্ত অপেক্ষা করছে। এর ফলে কিছু জায়গা ফাঁকা হয়ে যাবে, কিন্তু এই প্রস্তাবটি আপনার মাসিক {sends}টি প্রস্তাবের সীমার মধ্যে পড়বে।",
+  "legal.currentLicence.title": "বর্তমান লাইসেন্স",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {এখনো কোন সংস্থার লাইসেন্স নেই।} other {সক্রিয় প্রতিষ্ঠান লাইসেন্স · #}}"
 }

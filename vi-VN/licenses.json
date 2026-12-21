@@ -164,5 +164,7 @@
   "licensing.organizations.curation": "Giấy phép cho bạn quyền đưa một tác phẩm vào các gói đăng ký của mình, chứ không phải nghĩa vụ: bạn quyết định tác phẩm được cấp phép nào vào gói nào, và tác phẩm nào chỉ nằm trong danh mục để bán lẻ. Việc rút một tác phẩm khỏi gói đăng ký cũng mất {days} ngày, nên người đọc không bao giờ bị cắt quyền truy cập mà không được báo trước.",
   "licensing.readers.title": "Dành cho người đọc",
   "licensing.readers.body": "Khi một tác phẩm sắp rời khỏi giấy phép hoặc gói đăng ký của một tổ chức, thông báo sẽ xuất hiện trên tác phẩm ít nhất {days} ngày trước đó. Những gì bạn đã mua vẫn là của bạn, và quyền truy cập vĩnh viễn mà bạn đã có được qua gói đăng ký cũng được giữ lại.",
-  "licenses.editionSwitchNotice": "Bản dịch này sẽ rời khỏi giấy phép của tổ chức mình vào {date, date, medium} — quyền truy cập được cung cấp qua giấy phép đó có thể kết thúc khi đó."
+  "licenses.editionSwitchNotice": "Bản dịch này sẽ rời khỏi giấy phép của tổ chức mình vào {date, date, medium} — quyền truy cập được cung cấp qua giấy phép đó có thể kết thúc khi đó.",
+  "licenses.editionSwitchNotice.keep": "Bản dịch này sẽ rời khỏi giấy phép của tổ chức mình vào {date, date, medium} — quyền truy cập được cung cấp qua giấy phép đó có thể kết thúc khi đó. Anh giữ bản sao mà anh mua hoặc mở khóa.",
+  "licenses.subscriptionRemovalNotice.keep": "Tác phẩm này sẽ rời khỏi gói đăng ký của {org} vào {date, date, medium} — quyền truy cập được cung cấp qua đó sẽ kết thúc khi ấy. Anh giữ bản sao mà anh mua hoặc mở khóa."
 }

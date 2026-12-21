@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Не вдалося зберегти зміни. Спробуйте ще раз.",
   "workshop.inspiration.ask.credits": "Перевірте баланс вашого штучного інтелекту або виберіть іншу модель.",
   "workshop.inspiration.ask.record": "Ми записуємо модель на цю роботу.",
-  "workshop.inspiration.ask.field": "Заповнити це поле"
+  "workshop.inspiration.ask.field": "Заповнити це поле",
+  "legal.agreement.ownedAccepted": "Ти залишаєшся власником. · Прийнято {date}",
+  "legal.outsideProposal.sentOn": "Надіслані · {date}",
+  "legal.outsideProposal.sentText": "Вашу презентацію та умови ліцензії було надіслано до організації.",
+  "legal.outsideProposal.reviewing": "Організація переглядає вашу пропозицію",
+  "legal.outsideProposal.reviewingText": "Команда з ліцензування переглядає вашу презентацію і умови ліцензії.",
+  "legal.outsideProposal.decision": "Рішення",
+  "legal.outsideProposal.decisionText": "У будь-якому випадку, ви будете повідомлені про рішення.",
+  "legal.agreement.subscriptionsValue": "Платежі надходять з фонду творця кожного плану підписки, заснованого на кількості прочитань.",
+  "legal.agreement.translators": "Перекладачі",
+  "legal.outsideProposal.declined": "Дата відхилення: {date}. Ваша робота не змінилася. Ви можете знову запропонувати цю роботу тій же організації наступною мовою: {language}. Ви можете знову надіслати його з цієї дати: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Ви можете відкликати пропозицію, якщо вона очікує на рішення. Це звільнить місце, але подача все одно буде враховуватися у вашому щомісячному обмеженні на {sends} пропозицій.",
+  "legal.currentLicence.title": "Поточний ліцензійний договір",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Лицензій організації ще немає.} other {Активні ліцензії організації · #}}"
 }

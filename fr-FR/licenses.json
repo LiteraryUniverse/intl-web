@@ -164,5 +164,7 @@
   "licensing.organizations.curation": "Une licence vous donne le droit d'inclure une œuvre dans vos abonnements, pas l'obligation de le faire : vous décidez quelles œuvres sous licence entrent dans quel plan et lesquelles restent à votre catalogue, à la vente uniquement. Retirer une œuvre d'un abonnement prend également {days} jours, afin que les lecteurs ne soient jamais coupés sans avertissement.",
   "licensing.readers.title": "Pour les lecteurs",
   "licensing.readers.body": "Lorsqu'une œuvre est sur le point de quitter la licence ou l'abonnement d'une organisation, un avis apparaît sur l'œuvre au moins {days} jours à l'avance. Tout ce que vous avez acheté vous reste acquis, et l'accès permanent que vous avez déjà obtenu grâce à un abonnement est conservé.",
-  "licenses.editionSwitchNotice": "Cette traduction quittera la licence de son organisation le {date, date, medium} — l'accès fourni par son intermédiaire pourra alors prendre fin."
+  "licenses.editionSwitchNotice": "Cette traduction quittera la licence de son organisation le {date, date, medium} — l'accès fourni par son intermédiaire pourra alors prendre fin.",
+  "licenses.editionSwitchNotice.keep": "Cette traduction quittera la licence de son organisation le {date, date, medium} — l'accès fourni par son intermédiaire pourra alors prendre fin. Vous conservez les copies que vous avez achetées ou déverrouillées.",
+  "licenses.subscriptionRemovalNotice.keep": "Cette œuvre quittera l'abonnement de {org} le {date, date, medium} — l'accès fourni par ce biais prendra alors fin. Vous conservez les copies que vous avez achetées ou déverrouillées."
 }

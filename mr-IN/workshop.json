@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "बदलाव संचयीत करू शकले नाही. पुन्हा प्रयत्न करा.",
   "workshop.inspiration.ask.credits": "तुमचे AI बॅलन्स तपासा किंवा दुसरे मॉडेल निवडा.",
   "workshop.inspiration.ask.record": "हा लेख कामठी जिल्ह्याविषयी आहे.",
-  "workshop.inspiration.ask.field": "हे क्षेत्र भरा"
+  "workshop.inspiration.ask.field": "हे क्षेत्र भरा",
+  "legal.agreement.ownedAccepted": "तुम्ही मालक राहाल. · {date} रोजी स्वीकारला",
+  "legal.outsideProposal.sentOn": "पाठवलेली · {date}",
+  "legal.outsideProposal.sentText": "तुमची प्रस्तुती आणि लाइसेंस शर्ते संस्थेला पाठवण्यात आली.",
+  "legal.outsideProposal.reviewing": "संघटना तुमचा प्रस्ताव तपासत आहे",
+  "legal.outsideProposal.reviewingText": "लाइसेन्सिंग गट तुमच्या सादरीकरणाची आणि लाइसेंसच्या शर्तींची तपासणी करतो.",
+  "legal.outsideProposal.decision": "निर्णय",
+  "legal.outsideProposal.decisionText": "या दोन्ही प्रकरणात निर्णयाची तुम्हाला माहिती दिली जाईल.",
+  "legal.agreement.subscriptionsValue": "भुगतान प्रत्येक सदस्यता प्लॅनच्या निर्माता फंडमधून येतात, वाचणांची संख्या आधारित.",
+  "legal.agreement.translators": "भाषांतरक",
+  "legal.outsideProposal.declined": "नकार दिनांक: {date}. तुमचे काम बदलले नाही. तुम्ही हे काम खालील भाषेत पुन्हा त्याच संस्थेला देऊ शकता: {language}. तुम्ही हे या तारखेपासून पुन्हा सादर करू शकता: {retry}.",
+  "legal.outsideProposal.withdrawNote": "निर्णय घेण्याची प्रतीक्षा करताना एक प्रस्ताव रद्द करू शकता. यामुळे एक जागा मोकळी होते, पण सादरीकरण अजूनही तुमच्या महिन्यातील {sends} प्रस्तावांच्या मर्यादेत गणले जाते.",
+  "legal.currentLicence.title": "वर्तमान लाइसेंस",
+  "legal.currentLicence.orgLicences": "संघटनेचे परवाने · सक्रिय {count, number}"
 }

@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Kunne ikke gemme dine ændringer. Prøv igen.",
   "workshop.inspiration.ask.credits": "Tjek din AI balance eller vælge en anden model.",
   "workshop.inspiration.ask.record": "Vi optager modellen på dette arbejde.",
-  "workshop.inspiration.ask.field": "Udfyld dette felt"
+  "workshop.inspiration.ask.field": "Udfyld dette felt",
+  "legal.agreement.ownedAccepted": "Du forbliver ejeren. · Accepteret den {date}",
+  "legal.outsideProposal.sentOn": "Sendte · {date}",
+  "legal.outsideProposal.sentText": "Din præsentation og licensvilkårene er blevet sendt til organisationen.",
+  "legal.outsideProposal.reviewing": "Organisationen gennemgår dit forslag",
+  "legal.outsideProposal.reviewingText": "Licensteamet gennemgår din præsentation og licensvilkårene.",
+  "legal.outsideProposal.decision": "Beslutning",
+  "legal.outsideProposal.decisionText": "Du vil blive underrettet om afgørelsen i begge tilfælde.",
+  "legal.agreement.subscriptionsValue": "Betalinger kommer fra skaberens fond for hver abonnementsplan, baseret på antallet af læsninger.",
+  "legal.agreement.translators": "Oversættere",
+  "legal.outsideProposal.declined": "Afvisningsdato: {date}. Dit arbejde har ikke ændret sig. Du kan tilbyde dette arbejde til den samme organisation igen på følgende sprog: {language}. Du kan indsende den igen fra denne dato: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Du kan trække et forslag tilbage, mens det afventer en beslutning. Dette frigør plads, men indsendelse tæller stadig med i din månedlige grænse på {sends} forslag.",
+  "legal.currentLicence.title": "Aktuel licens",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Ingen organisationslicenser endnu.} other {Aktive organisationslicenser · #}}"
 }

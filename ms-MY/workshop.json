@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Tidak dapat simpan perubahan anda. Cuba lagi.",
   "workshop.inspiration.ask.credits": "Periksa keseimbangan AI anda atau pilih model lain.",
   "workshop.inspiration.ask.record": "Kami rakam model dalam kerja ini.",
-  "workshop.inspiration.ask.field": "Isikan medan ini"
+  "workshop.inspiration.ask.field": "Isikan medan ini",
+  "legal.agreement.ownedAccepted": "Awak tetap pemilik. · Diterima pada {date}",
+  "legal.outsideProposal.sentOn": "Dihantar · {date}",
+  "legal.outsideProposal.sentText": "Persembahan anda dan syarat lesen telah dihantar ke organisasi.",
+  "legal.outsideProposal.reviewing": "Organisasi sedang mengkaji cadangan anda",
+  "legal.outsideProposal.reviewingText": "Pasukan lesen menilai persembahan anda dan syarat lesen.",
+  "legal.outsideProposal.decision": "Keputusan",
+  "legal.outsideProposal.decisionText": "Anda akan diberitahu keputusan dalam kedua-dua kes.",
+  "legal.agreement.subscriptionsValue": "Pembayaran datang dari dana pencipta setiap rancangan langganan, berdasarkan bilangan bacaan.",
+  "legal.agreement.translators": "Penterjemah-penterjemah",
+  "legal.outsideProposal.declined": "Tarikh tolak: {date}. Kerja awak tak berubah. Anda boleh menawarkan kerja ini kepada organisasi yang sama lagi dalam bahasa berikut: {language}. Anda boleh hantar semula dari tarikh ini: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Anda boleh menarik balik cadangan semasa ia menunggu keputusan. Ini membebaskan ruang, tetapi penyerahan masih dikira ke dalam had bulanan anda {sends} cadangan.",
+  "legal.currentLicence.title": "Lesen semasa",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Tiada lesen organisasi lagi.} other {Lesen organisasi aktif · #}}"
 }

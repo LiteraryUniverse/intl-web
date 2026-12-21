@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "មិន​អាច​រក្សាទុក​ការ​ផ្លាស់ប្ដូរ​របស់​អ្នក។ ព្យាយាម​ម្ដង​ទៀត។",
   "workshop.inspiration.ask.credits": "ពិនិត្យ​មើល​តុល្យភាព AI របស់​អ្នក ឬ​ជ្រើស​ម៉ូដែល​ផ្សេង​ទៀត ។",
   "workshop.inspiration.ask.record": "យើង​បាន​ថត​ម៉ូដែល​នៅ​លើ​ការងារ​នេះ។",
-  "workshop.inspiration.ask.field": "បំពេញ​វាល​នេះ"
+  "workshop.inspiration.ask.field": "បំពេញ​វាល​នេះ",
+  "legal.agreement.ownedAccepted": "អ្នកត្រូវការសិទ្ធិរបស់អ្នកសម្រាប់ការងាររបស់អ្នក។ · បានទទួលយកនៅ {date}",
+  "legal.outsideProposal.sentOn": "បានផ្ញើ · {date}",
+  "legal.outsideProposal.sentText": "ការបោះពុម្ពរបស់អ្នកនិងតម្រូវការអាជ្ញាប័ណ្ណរបស់អ្នកត្រូវបានផ្ញើទៅក្រុមហ៊ុននេះ។",
+  "legal.outsideProposal.reviewing": "អង្គការ កំពុង ពិនិត្យ មើល សំណើ របស់ អ្នក",
+  "legal.outsideProposal.reviewingText": "ក្រុម អាជ្ញាប័ណ្ណ ពិនិត្យ មើល ការ បង្ហាញ របស់ អ្នក និង លក្ខខណ្ឌ អាជ្ញាបណ្ណ។",
+  "legal.outsideProposal.decision": "សេចក្តី សម្រេច ចិត្ត",
+  "legal.outsideProposal.decisionText": "អ្នកនឹងត្រូវបានអនុម័តអំពីការសម្រេចបាននៅក្នុងបញ្ហាទាំងពីរ។",
+  "legal.agreement.subscriptionsValue": "ការ ទូទាត់ មក ពី មូលនិធិ អ្នក បង្កើត នៃ ផែនការ ជាវ ប្រចាំ នីមួយៗ ដែល ផ្អែក លើ ចំនួន អាន។",
+  "legal.agreement.translators": "អ្នកបកប្រែ",
+  "legal.outsideProposal.declined": "កាលបរិច្ឆេទ បដិសេធ ៖ {date}. សកម្មភាពរបស់អ្នកមិនបានផ្លាស់ប្តូរទេ។ អ្នក អាច ផ្ដល់ ការងារ នេះ ទៅ អង្គការ ដូចគ្នា ម្ដង ទៀត ក្នុង ភាសា ដូច ខាង ក្រោម ៖ {language}. អ្នកអាចបញ្ជូនវាឡើងវិញពីថ្ងៃនេះ: {retry}.",
+  "legal.outsideProposal.withdrawNote": "អ្នក អាច ដក សំណើ ចេញ ខណៈ ពេល ដែល វា កំពុង រង់ចាំ ការ សម្រេច ចិត្ត។ នេះ នឹង ដោះ លែង ចន្លោះ មួយ ប៉ុន្តែ ការ ដាក់ ស្នើ នៅតែ រាប់ ទៅ កាន់ ដែន កំណត់ ប្រចាំ ខែ របស់ អ្នក នៃ សំណើ ចំនួន {sends}។",
+  "legal.currentLicence.title": "ការអនុញ្ញាតឥឡូវនេះ",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {គ្មាន អាជ្ញាប័ណ្ណ របស់ អង្គការ នៅ ឡើយ ទេ។} other {អាជ្ញាប័ណ្ណ អង្គការ សកម្ម ៖ · #}}"
 }

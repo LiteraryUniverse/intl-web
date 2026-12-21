@@ -164,5 +164,7 @@
   "licensing.organizations.curation": "Binibigyan ka ng lisensya ng karapatang isama ang isang akda sa iyong mga subscription, hindi obligasyon: ikaw ang magpapasya kung aling mga lisensyadong akda ang mapupunta sa aling plano at alin ang mananatili sa iyong katalogo para ipagbili lamang. Ang pag-aalis ng akda sa isang subscription ay umaabot din nang {days} araw, kaya hindi kailanman naputol ang mga mambabasa nang walang paunang abiso.",
   "licensing.readers.title": "Para sa mga mambabasa",
   "licensing.readers.body": "Kapag malapit nang umalis ang isang akda sa lisensya o subscription ng isang organisasyon, lilitaw ang abiso sa akda nang hindi bababa sa {days} araw bago iyon. Mananatiling iyo ang anumang binili mo, at mapapanatili ang permanenteng access na nakuha mo na sa pamamagitan ng subscription.",
-  "licenses.editionSwitchNotice": "Aalis ang salin na ito sa lisensya ng organisasyon nito sa {date, date, medium} — maaaring matapos noon ang access na ibinibigay sa pamamagitan nito."
+  "licenses.editionSwitchNotice": "Aalis ang salin na ito sa lisensya ng organisasyon nito sa {date, date, medium} — maaaring matapos noon ang access na ibinibigay sa pamamagitan nito.",
+  "licenses.editionSwitchNotice.keep": "Aalis ang salin na ito sa lisensya ng organisasyon nito sa {date, date, medium} — maaaring matapos noon ang access na ibinibigay sa pamamagitan nito. Ikaw ang mananatili sa mga kopyang binili mo o na-unlock mo.",
+  "licenses.subscriptionRemovalNotice.keep": "Aalis ang akdang ito sa subscription ng {org} sa {date, date, medium} — matatapos noon ang access na ibinibigay sa pamamagitan nito. Ikaw ang mananatili sa mga kopyang binili mo o na-unlock mo."
 }

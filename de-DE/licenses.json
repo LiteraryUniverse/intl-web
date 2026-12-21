@@ -164,5 +164,7 @@
   "licensing.organizations.curation": "Eine Lizenz gibt Ihnen das Recht, ein Werk in Ihre Abonnements aufzunehmen, aber keine Pflicht: Sie entscheiden, welche lizenzierten Werke in welche Stufe kommen und welche nur zum Verkauf in Ihrem Katalog bleiben. Auch die Herausnahme eines Werks aus einem Abonnement dauert {days} Tage, damit Lesern der Zugang nie ohne Vorwarnung entzogen wird.",
   "licensing.readers.title": "Für Leser",
   "licensing.readers.body": "Wenn ein Werk die Lizenz oder das Abonnement einer Organisation verlässt, erscheint mindestens {days} Tage vorher ein Hinweis beim Werk. Alles, was Sie gekauft haben, bleibt Ihnen, und dauerhafter Zugang, den Sie sich bereits über ein Abonnement verdient haben, bleibt erhalten.",
-  "licenses.editionSwitchNotice": "Diese Übersetzung verlässt die Lizenz ihrer Organisation am {date, date, medium} — der darüber gewährte Zugang kann dann enden."
+  "licenses.editionSwitchNotice": "Diese Übersetzung verlässt die Lizenz ihrer Organisation am {date, date, medium} — der darüber gewährte Zugang kann dann enden.",
+  "licenses.editionSwitchNotice.keep": "Diese Übersetzung verlässt die Lizenz ihrer Organisation am {date, date, medium} — der darüber gewährte Zugang kann dann enden. Sie behalten die Kopien, die Sie gekauft oder freigeschaltet haben.",
+  "licenses.subscriptionRemovalNotice.keep": "Dieses Werk verlässt das Abonnement von {org} am {date, date, medium} — der darüber gewährte Zugang endet dann. Sie behalten die Kopien, die Sie gekauft oder freigeschaltet haben."
 }

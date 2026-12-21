@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Nie można zapisać zmian. Spróbuj ponownie.",
   "workshop.inspiration.ask.credits": "Sprawdź saldo AI lub wybierz inny model.",
   "workshop.inspiration.ask.record": "Zapisujemy model na tej pracy.",
-  "workshop.inspiration.ask.field": "Wypełnij to pole"
+  "workshop.inspiration.ask.field": "Wypełnij to pole",
+  "legal.agreement.ownedAccepted": "Ty pozostajesz właścicielem. · Przyjęto {date}",
+  "legal.outsideProposal.sentOn": "Wysłane · {date}",
+  "legal.outsideProposal.sentText": "Prezentacja i warunki licencji zostały wysłane do organizacji.",
+  "legal.outsideProposal.reviewing": "Organizacja sprawdza Twój wniosek",
+  "legal.outsideProposal.reviewingText": "Zespół ds. licencjonowania sprawdza prezentację i warunki licencji.",
+  "legal.outsideProposal.decision": "Decyzja",
+  "legal.outsideProposal.decisionText": "W obu przypadkach zostaniesz powiadomiony o decyzji.",
+  "legal.agreement.subscriptionsValue": "Płatności pochodzą z funduszu twórcy każdego planu subskrypcji, w oparciu o liczbę odczytów.",
+  "legal.agreement.translators": "Tłumacze",
+  "legal.outsideProposal.declined": "Data odrzucenia: {date}. Twoja praca nie zmieniła się. Możesz zaoferować tę pracę tej samej organizacji ponownie w następującym języku: {language}. Możesz przesłać go ponownie od tej daty: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Możesz wycofać wniosek, gdy jest on w trakcie oczekiwania na decyzję. Zwolni to miejsce, ale zgłoszenie nadal będzie się liczyć do miesięcznego limitu {sends} propozycji.",
+  "legal.currentLicence.title": "Aktualna licencja",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Brak licencji organizacyjnych jeszcze.} other {Licencje aktywnych organizacji · #}}"
 }

@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Không thể lưu thay đổi của bạn. Hãy thử lại.",
   "workshop.inspiration.ask.credits": "Kiểm tra cân bằng AI của bạn hoặc chọn một mẫu khác.",
   "workshop.inspiration.ask.record": "Chúng tôi ghi hình mẫu trên công việc này.",
-  "workshop.inspiration.ask.field": "Lập đầy đủ trường này"
+  "workshop.inspiration.ask.field": "Lập đầy đủ trường này",
+  "legal.agreement.ownedAccepted": "Anh vẫn là chủ sở hữu. · Đã chấp nhận vào {date}",
+  "legal.outsideProposal.sentOn": "Đã gửi · {date}",
+  "legal.outsideProposal.sentText": "Bài trình bày của anh và điều khoản giấy phép đã được gửi đến tổ chức.",
+  "legal.outsideProposal.reviewing": "Tổ chức đang xem xét đề nghị của anh.",
+  "legal.outsideProposal.reviewingText": "Nhóm cấp phép xem xét bài trình bày của anh và điều khoản cấp phép.",
+  "legal.outsideProposal.decision": "Quyết định",
+  "legal.outsideProposal.decisionText": "Anh sẽ được thông báo về quyết định trong cả hai trường hợp.",
+  "legal.agreement.subscriptionsValue": "Các khoản thanh toán đến từ quỹ của người tạo ra mỗi kế hoạch đăng ký, dựa trên số lượng đọc.",
+  "legal.agreement.translators": "Các dịch giả",
+  "legal.outsideProposal.declined": "Ngày từ chối: {date}. Công việc của anh không thay đổi. Bạn có thể gửi tác phẩm này lại cho cùng một tổ chức bằng ngôn ngữ sau: {language}. Bạn có thể gửi lại nó từ ngày này: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Bạn có thể rút lại một đề nghị trong khi nó đang chờ một quyết định. Điều này giải phóng một khoảng trống, nhưng việc gửi vẫn được tính vào giới hạn {sends} đề xuất hàng tháng của anh.",
+  "legal.currentLicence.title": "Giấy phép hiện tại",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Chưa có giấy phép tổ chức.} other {Giấy phép tổ chức đang hoạt động · #}}"
 }
