@@ -115,5 +115,19 @@
   "audiobook.whereToListen": "ਕਿੱਥੇ ਸੁਣਨਾ ਹੈ",
   "audiobook.team.members": "ਟੀਮ ਮੈਂਬਰ",
   "audiobook.team.noMembers": "ਅਜੇ ਕੋਈ ਟੀਮ ਮੈਂਬਰ ਨਹੀਂ।",
-  "audiobook.orgFeatureDisabled": "ਇਸ ਸੰਗਠਨ ਲਈ ਆਡੀਓ ਬੁੱਕਾਂ ਚਾਲੂ ਨਹੀਂ ਹਨ।"
+  "audiobook.orgFeatureDisabled": "ਇਸ ਸੰਗਠਨ ਲਈ ਆਡੀਓ ਬੁੱਕਾਂ ਚਾਲੂ ਨਹੀਂ ਹਨ।",
+  "audiobook.narration.what": "ਕੀ ਪੜ੍ਹਨਾ ਹੈ",
+  "audiobook.narration.voices": "ਆਵਾਜ਼ਾਂ",
+  "audiobook.narration.generate": "ਵਾਚਨ ਬਣਾਓ",
+  "audiobook.narration.rights": "ਮੈਨੂੰ ਇਹ ਲਿਖਤ ਏਆਈ ਆਵਾਜ਼ਾਂ ਵਿੱਚ ਪੜ੍ਹਾਉਣ ਦਾ ਹੱਕ ਹੈ।",
+  "audiobook.narration.attach": "ਆਡੀਓ ਜੋੜੋ",
+  "audiobook.narration.stability": "ਸਥਿਰਤਾ",
+  "audiobook.narration.similarity": "ਸਮਾਨਤਾ",
+  "audiobook.narration.changed": "ਲਿਖਤ ਬਦਲੀ ਗਈ",
+  "audiobook.narration.existing": "ਮੌਜੂਦਾ ਆਡੀਓ",
+  "audiobook.narration.cost": "ਬਣਾਉਣ ਅਤੇ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰਨ ਵੇਲੇ ਲਿਖਤ ElevenLabs ਨੂੰ ਭੇਜੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਕ੍ਰੈਡਿਟ ਖ਼ਰਚ ਹੋ ਸਕਦੇ ਹਨ।",
+  "audiobook.narration.limit": "ਅਧਿਆਇ ਬਹੁਤ ਲੰਮਾ ਹੈ",
+  "audiobook.narration.credits": "ElevenLabs ਕ੍ਰੈਡਿਟ ਖ਼ਤਮ ਹੋ ਗਏ ਹਨ",
+  "audiobook.narration.rate": "ਬਹੁਤ ਜ਼ਿਆਦਾ ਬੇਨਤੀਆਂ। ਬਾਅਦ ਵਿੱਚ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+  "audiobook.narration.unconfirmed": "ਆਡੀਓ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੋਈ। ਹੋ ਸਕਦਾ ਹੈ ElevenLabs ਨੇ ਫ਼ੀਸ ਲਈ ਹੋਵੇ।"
 }

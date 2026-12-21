@@ -115,5 +115,19 @@
   "audiobook.whereToListen": "कुठे ऐकावे",
   "audiobook.team.members": "टीमचे सदस्य",
   "audiobook.team.noMembers": "अजून टीममध्ये कोणीही सदस्य नाही.",
-  "audiobook.orgFeatureDisabled": "या संघटनेसाठी ऑडिओ बुक्स सक्षम केलेली नाहीत."
+  "audiobook.orgFeatureDisabled": "या संघटनेसाठी ऑडिओ बुक्स सक्षम केलेली नाहीत.",
+  "audiobook.narration.what": "काय वाचायचे",
+  "audiobook.narration.voices": "आवाज",
+  "audiobook.narration.generate": "निवेदन तयार करा",
+  "audiobook.narration.rights": "हा मजकूर एआय आवाजात वाचून घेण्याचा मला अधिकार आहे.",
+  "audiobook.narration.attach": "ऑडिओ जोडा",
+  "audiobook.narration.stability": "स्थिरता",
+  "audiobook.narration.similarity": "साम्य",
+  "audiobook.narration.changed": "मजकूर बदलला",
+  "audiobook.narration.existing": "सध्याचा ऑडिओ",
+  "audiobook.narration.cost": "तयार करताना आणि पुन्हा प्रयत्न करताना मजकूर ElevenLabs कडे पाठवला जातो आणि क्रेडिट खर्च होऊ शकतात.",
+  "audiobook.narration.limit": "प्रकरण खूप मोठे आहे",
+  "audiobook.narration.credits": "ElevenLabs क्रेडिट संपले",
+  "audiobook.narration.rate": "खूप जास्त विनंत्या. नंतर पुन्हा प्रयत्न करा.",
+  "audiobook.narration.unconfirmed": "ऑडिओची पुष्टी झाली नाही. ElevenLabs ने शुल्क आकारले असू शकते."
 }
