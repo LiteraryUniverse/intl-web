@@ -5248,7 +5248,7 @@
   "org.outside.how.pick": "Válassz egy licencet és egy művet",
   "org.outside.how.pitch": "Mondd el {organization}-nek, hogy miért megfelelő a munkád.",
   "org.outside.rules.limitsTitle": "Korlátok",
-  "org.outside.rules.limits": "Havonta legfeljebb {sends} ajánlatot küldhet {organization}-nek. Egyszerre legfeljebb {waiting} függőben lévő javaslattal rendelkezhet. A javaslat visszavonása felszabadít egy tárhelyet, de nem állítja vissza a havi kvótát.",
+  "org.outside.rules.limits": "Havonta legfeljebb {sends} javaslatot küldhet a következő szervezetnek: {organization}. Egyszerre legfeljebb {waiting} javaslat várhat döntésre. A visszavonással felszabadul egy hely, de az elküldött javaslat továbbra is beleszámít a havi keretbe.",
   "org.outside.rules.whoTitle": "Ki nyújthat be pályázatot?",
   "org.outside.rules.who": "Ellenőrzött e-mail címre, legalább {days} napja létező fiókra és egy olyan publikált munkára van szükséged, amely a tiéd. Nem kell fizetett előfizetés.",
   "org.outside.rules.cooldownTitle": "Egy elutasítás után",

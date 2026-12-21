@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "Litsentsimismeeskond vaatab teie esitluse ja litsentsitingimused üle.",
   "legal.outsideProposal.decision": "Otsus",
   "legal.outsideProposal.decisionText": "Mõlemal juhul teavitatakse teid otsusest.",
-  "legal.agreement.subscriptionsValue": "Maksed tulevad iga tellimuse plaani looja fondist, mis põhineb lugemiste arvul.",
+  "legal.agreement.subscriptionsValue": "Tasu makstakse iga tellimuspaketi autorite fondist lugemiskordade arvu alusel.",
   "legal.agreement.translators": "Tõlkijad",
   "legal.outsideProposal.declined": "Tagasilükkamise kuupäev: {date}. Sinu töö ei ole muutunud. Sa võid pakkuda seda tööd samale organisatsioonile uuesti järgmises keeles: {language}. Saate selle uuesti esitada alates sellest kuupäevast: {retry}.",
   "legal.outsideProposal.withdrawNote": "Ettepanek võib tagasi võtta, kui see ootab otsuse tegemist. See vabastab ruumi, kuid esitamine läheb ikkagi arvesse teie igakuise {sends} ettepaneku piiri osas.",

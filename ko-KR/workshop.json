@@ -1601,7 +1601,7 @@
   "workshop.inspiration.ask.record": "이 작품에서 모델을 기록합니다.",
   "workshop.inspiration.ask.field": "이 필드를 작성하십시오",
   "legal.agreement.ownedAccepted": "당신은 소유자가 남아 있습니다. · {date}에 수락됨",
-  "legal.outsideProposal.sentOn": "보낸 초대 · {date}",
+  "legal.outsideProposal.sentOn": "제안 발송 · {date}",
   "legal.outsideProposal.sentText": "프레젠테이션과 라이선스 약관이 조직에 전송되었습니다.",
   "legal.outsideProposal.reviewing": "조직이 제안서를 검토 중입니다.",
   "legal.outsideProposal.reviewingText": "라이선싱 팀이 프레젠테이션과 라이센스 조건을 검토합니다.",

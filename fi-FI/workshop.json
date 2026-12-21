@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "Lisensointitiimi tarkistaa esityksesi ja lisenssiehdot.",
   "legal.outsideProposal.decision": "Päätös",
   "legal.outsideProposal.decisionText": "Päätöksestä ilmoitetaan kummassakin tapauksessa.",
-  "legal.agreement.subscriptionsValue": "Maksut tulevat kunkin tilaussuunnitelman luojan rahastosta, joka perustuu lukemien määrään.",
+  "legal.agreement.subscriptionsValue": "Korvaus maksetaan kunkin tilauksen tekijärahastosta lukukertojen perusteella.",
   "legal.agreement.translators": "Kääntäjät",
   "legal.outsideProposal.declined": "Ehdotus hylättiin {date}. Teoksesi ei muuttunut. Voit tarjota teosta tälle organisaatiolle uudelleen {retry} alkaen kielellä {language}.",
   "legal.outsideProposal.withdrawNote": "Voit peruuttaa ehdotuksen, kun se odottaa päätöstä. Tämä vapauttaa tilaa, mutta lähetys lasketaan silti kuukausittaiseen {sends} ehdotuksen rajaasi.",

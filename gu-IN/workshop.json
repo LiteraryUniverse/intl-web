@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "લાઇસન્સીંગ જૂથ તમારી રજૂઆત અને લાઇસંસ શરતો ચકાસે છે.",
   "legal.outsideProposal.decision": "નિર્ણય",
   "legal.outsideProposal.decisionText": "કોઈ પણ કિસ્સામાં તમને નિર્ણયની જાણકારી આપવામાં આવશે.",
-  "legal.agreement.subscriptionsValue": "ચૂકવણી દરેક સબસ્ક્રાઇબ યોજનાનાં ક્રિએટર ફંડમાંથી આવે છે, જે વાંચનની સંખ્યા પર આધારિત છે.",
+  "legal.agreement.subscriptionsValue": "કૃતિ કેટલી વાર વંચાઈ તેના આધારે દરેક યોજનાના સર્જકો માટેના ભંડોળમાંથી ચુકવણી થાય છે.",
   "legal.agreement.translators": "અનુવાદકો",
   "legal.outsideProposal.declined": "નકારવાની તારીખ: {date}. તમારો કાર્ય બદલાયો નથી. તમે આ કામને નીચેની ભાષામાં એ જ સંસ્થાને ફરીથી ઓફર કરી શકો છો: {language}. તમે તેને આ તારીખથી ફરીથી રજૂ કરી શકો છો: {retry}.",
   "legal.outsideProposal.withdrawNote": "તમે જ્યારે પ્રસ્તાવ નિર્ણયની રાહ જોતા હોય ત્યારે તેને પાછો ખેંચી શકો છો. આ જગ્યા મુક્ત કરે છે, પરંતુ રજૂઆત હજુ પણ તમારી માસિક મર્યાદા {sends} પ્રસ્તાવનો તરફ ગણાય છે.",

@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "La licenca teamo revizias vian prezentaĵon kaj la licencajn kondiĉojn.",
   "legal.outsideProposal.decision": "Decido",
   "legal.outsideProposal.decisionText": "Vi estos informita pri la decido en ambaŭ kazoj.",
-  "legal.agreement.subscriptionsValue": "La pagoj venas el la kreintofonduso de ĉiu subskribplano, bazita sur la nombro de leĝoj.",
+  "legal.agreement.subscriptionsValue": "La pagoj el la fonduso por kreintoj de ĉiu abonplano dependas de la nombro de legadoj.",
   "legal.agreement.translators": "Tradukistoj",
   "legal.outsideProposal.declined": "Dato de malakcepto: {date}. Via laboro ne ŝanĝiĝis. Vi povas proponi ĉi tiun laboron al la sama organizo denove en la sekva lingvo: {language}. Vi povas sendi ĝin denove ekde tiu dato: {retry}.",
   "legal.outsideProposal.withdrawNote": "Vi povas retiri proponon dum ĝi atendas decidon. Tio liberigas spacon, sed la enmeto ankoraŭ kalkuliĝas al via monata limigo de {sends} proponoj.",

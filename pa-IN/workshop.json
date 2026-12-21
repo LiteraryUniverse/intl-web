@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "ਲਾਈਸੈਂਸਿੰਗ ਟੀਮ ਤੁਹਾਡੀ ਪੇਸ਼ਕਾਰੀ ਅਤੇ ਲਾਈਸੈੱਸ ਸ਼ਰਤਾਂ ਦੀ ਜਾਂਚ ਕਰ ਰਹੀ ਹੈ ।",
   "legal.outsideProposal.decision": "ਫੈਸਲਾ",
   "legal.outsideProposal.decisionText": "ਕਿਸੇ ਵੀ ਹਾਲਤ ਵਿੱਚ ਤੁਹਾਨੂੰ ਫੈਸਲੇ ਬਾਰੇ ਸੂਚਿਤ ਕੀਤਾ ਜਾਵੇਗਾ।",
-  "legal.agreement.subscriptionsValue": "ਭੁਗਤਾਨ ਹਰੇਕ ਮੈਂਬਰਸ਼ਿਪ ਯੋਜਨਾ ਦੇ ਨਿਰਮਾਤਾ ਫੰਡ ਤੋਂ ਆਉਂਦਾ ਹੈ, ਜੋ ਕਿ ਪੜ੍ਹਨ ਦੀ ਗਿਣਤੀ ਉੱਤੇ ਅਧਾਰਤ ਹੈ।",
+  "legal.agreement.subscriptionsValue": "ਹਰੇਕ ਯੋਜਨਾ ਦੇ ਰਚਨਾਕਾਰਾਂ ਲਈ ਰੱਖੇ ਫੰਡ ਵਿੱਚੋਂ ਭੁਗਤਾਨ ਇਸ ਆਧਾਰ ’ਤੇ ਹੁੰਦਾ ਹੈ ਕਿ ਰਚਨਾ ਕਿੰਨੀ ਵਾਰ ਪੜ੍ਹੀ ਗਈ ਹੈ।",
   "legal.agreement.translators": "ਅਨੁਵਾਦਕਾਂ",
   "legal.outsideProposal.declined": "ਰੱਦ ਕਰਨ ਮਿਤੀ: {date}. ਤੁਹਾਡਾ ਕੰਮ ਬਦਲਿਆ ਨਹੀਂ ਹੈ । ਤੁਸੀਂ ਇਹ ਕੰਮ ਇਸੇ ਸੰਗਠਨ ਨੂੰ ਹੇਠ ਦਿੱਤੀ ਭਾਸ਼ਾ ਵਿੱਚ ਮੁੜ ਪੇਸ਼ ਕਰ ਸਕਦੇ ਹੋ: {language}. ਤੁਸੀਂ ਇਸ ਮਿਤੀ ਤੋਂ ਮੁੜ ਭੇਜ ਸਕਦੇ ਹੋ: {retry}.",
   "legal.outsideProposal.withdrawNote": "ਤੁਸੀਂ ਇੱਕ ਪ੍ਰਸਤਾਵ ਨੂੰ ਵਾਪਸ ਲੈ ਸਕਦੇ ਹੋ ਜਦੋਂ ਤੱਕ ਇਹ ਫੈਸਲਾ ਲੈਣ ਦੀ ਉਡੀਕ ਵਿੱਚ ਹੈ। ਇਹ ਥਾਂ ਖਾਲੀ ਕਰ ਦੇਵੇਗਾ, ਪਰ ਭੇਜਣਾ ਤੁਹਾਡੀ ਮਹੀਨਾਵਾਰ {sends} ਪ੍ਰਸਤਾਵ ਦੀ ਸੀਮਾ ਵਿੱਚ ਗਿਣਤੀ ਕਰੇਗਾ ।",

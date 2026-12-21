@@ -5248,7 +5248,7 @@
   "org.outside.how.pick": "Wählen Sie eine Lizenz und eines Ihrer Werke aus",
   "org.outside.how.pitch": "Sagen Sie {organization}, warum Ihre Arbeit geeignet ist.",
   "org.outside.rules.limitsTitle": "Grenzwerte",
-  "org.outside.rules.limits": "Sie können bis zu {sends} Vorschläge pro Monat an {organization} senden. Sie können bis zu {waiting} ausstehende Vorschläge gleichzeitig haben. Durch das Zurückziehen eines Vorschlags wird Speicherplatz freigegeben, aber Ihr monatliches Kontingent wird nicht wiederhergestellt.",
+  "org.outside.rules.limits": "Sie können monatlich bis zu {sends} Vorschläge an {organization} senden. Davon dürfen höchstens {waiting} gleichzeitig offen sein. Wenn Sie einen Vorschlag zurückziehen, wird ein Platz frei. Der Vorschlag zählt weiterhin zum Monatslimit.",
   "org.outside.rules.whoTitle": "Wer kann einen Vorschlag einreichen?",
   "org.outside.rules.who": "Du benötigst eine verifizierte E-Mail-Adresse, einen Account, der mindestens {days} Tage alt ist, und ein veröffentlichtes Werk, das du besitzt. Sie benötigen kein kostenpflichtiges Abonnement.",
   "org.outside.rules.cooldownTitle": "Nach einer Ablehnung",

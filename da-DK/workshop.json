@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "Licensteamet gennemgår din præsentation og licensvilkårene.",
   "legal.outsideProposal.decision": "Beslutning",
   "legal.outsideProposal.decisionText": "Du vil blive underrettet om afgørelsen i begge tilfælde.",
-  "legal.agreement.subscriptionsValue": "Betalinger kommer fra skaberens fond for hver abonnementsplan, baseret på antallet af læsninger.",
+  "legal.agreement.subscriptionsValue": "Betalinger kommer fra hver abonnementsplans skaberfond og afhænger af antallet af læsninger.",
   "legal.agreement.translators": "Oversættere",
   "legal.outsideProposal.declined": "Afvisningsdato: {date}. Dit arbejde har ikke ændret sig. Du kan tilbyde dette arbejde til den samme organisation igen på følgende sprog: {language}. Du kan indsende den igen fra denne dato: {retry}.",
   "legal.outsideProposal.withdrawNote": "Du kan trække et forslag tilbage, mens det afventer en beslutning. Dette frigør plads, men indsendelse tæller stadig med i din månedlige grænse på {sends} forslag.",

@@ -1601,7 +1601,7 @@
   "workshop.inspiration.ask.record": "我們記錄了模型在這項工作。",
   "workshop.inspiration.ask.field": "填寫此字段",
   "legal.agreement.ownedAccepted": "您仍擁有此作品 · 於 {date} 接受",
-  "legal.outsideProposal.sentOn": "寄出的邀請 · {date}",
+  "legal.outsideProposal.sentOn": "已送出提案 · {date}",
   "legal.outsideProposal.sentText": "您的簡報和許可條款已傳送到該組織。",
   "legal.outsideProposal.reviewing": "該組織正在審查您的提案",
   "legal.outsideProposal.reviewingText": "許可團隊審查您的簡報和許可條款。",

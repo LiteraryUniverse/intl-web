@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "Die lisensiëring span hersien jou aanbieding en die lisensie terme.",
   "legal.outsideProposal.decision": "Besluit",
   "legal.outsideProposal.decisionText": "Jy sal in elk geval van die besluit in kennis gestel word.",
-  "legal.agreement.subscriptionsValue": "Betalings kom van die skepperfonds van elke inskrywingsplan, gebaseer op die aantal leess.",
+  "legal.agreement.subscriptionsValue": "Betalings kom uit elke intekeningplan se skepperfonds en hang af van hoe gereeld die werk gelees word.",
   "legal.agreement.translators": "Vertalers",
   "legal.outsideProposal.declined": "Verwerp datum: {date}. Jou werk het nie verander nie. Jy kan hierdie werk weer aan die zelfde organisasie aanbied in die volgende taal: {language}. Jy kan dit weer instuur vanaf hierdie datum: {retry}.",
   "legal.outsideProposal.withdrawNote": "Jy kan 'n voorstel terugtrek terwyl dit wag vir' n besluit. Hierdie maak 'n spasie vry, maar die instuur tel nog teen jou maand beperk van {sends} voorstelle.",

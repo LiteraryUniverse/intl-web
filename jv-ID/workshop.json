@@ -1607,7 +1607,7 @@
   "legal.outsideProposal.reviewingText": "Tim lisensi nindakake presentasi lan syarat lisènsi.",
   "legal.outsideProposal.decision": "Keputusan",
   "legal.outsideProposal.decisionText": "Sampeyan bakal diinformasikan babagan keputusan ing saben kasus.",
-  "legal.agreement.subscriptionsValue": "Pembayaran teka saka dana pencipta saka saben rencana langganan, dumunung ing nomer baca.",
+  "legal.agreement.subscriptionsValue": "Bayaran dijupuk saka dana kanggo para pangripta ing saben paket miturut ping pira karya diwaca.",
   "legal.agreement.translators": "Penerjemah",
   "legal.outsideProposal.declined": "Tanggal ditolak: {date}. Karyamu ora wis owah. Sampeyan bisa nyedhiyani karya iki marang organisasi kang padha maneh ing basa kang ngisor iki: {language}. Sampeyan bisa ngirim maneh saka tanggal iki: {retry}.",
   "legal.outsideProposal.withdrawNote": "Sampeyan bisa njaluk proposal nalika iku ngarep keputusan. Iki bakal nyiptaké ruang, nanging pangiriman isih diitung ing watesan {sends} proposal saben wulan.",
