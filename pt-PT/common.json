@@ -151,6 +151,7 @@
   "common.legal.privacy.short": "Privacidade",
   "common.legal.organizationTerms": "Termos para Organizações",
   "common.legal.organizationPublishingAgreement": "Acordo de Publicação para Organizações",
+  "common.legal.refunds": "Reembolsos",
   "common.legal.tos": "Termos de Utilização",
   "common.legal.tos.short": "Termos",
   "common.legal.versionDisplay": "{type, select,\n    tos {Termos de Serviço}\n    community {Diretrizes da Comunidade}\n    privacy {Política de Privacidade}\n    copyright {Acordo de Direitos de Autor}\n    publishingAgreement {Acordo de Publicação}\n    cookies {Acerca de Cookies}\n    organizationTerms {Organization Terms}\n    organizationPublishingAgreement {Organization Publishing Agreement}\n    other {Acordo}\n  } Versão {version} - {date, date}",

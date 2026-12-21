@@ -260,7 +260,7 @@
   "notification.gift.received": "{sender} enviou um presente para você: {months, plural, one {# mês} other {# meses}} de associação {tier}.",
   "notification.gift.reminder": "Um presente de {sender} ainda está esperando por você: {months, plural, one {# mês} other {# meses}} de associação {tier}.",
   "notification.gift.claimed": "{recipient} resgatou seu presente de associação {tier}.",
-  "notification.gift.declined": "{recipient} recusou seu presente. Você recebe o reembolso integral.",
-  "notification.gift.expired": "Seu presente para {recipient} não foi resgatado a tempo. Você recebe o reembolso integral.",
+  "notification.gift.declined": "{recipient} recusou seu presente. Você pode enviá-lo para outra pessoa ou usá-lo na sua conta.",
+  "notification.gift.expired": "Seu presente para {recipient} não foi resgatado a tempo. Você pode enviá-lo para outra pessoa ou usá-lo na sua conta.",
   "notifications.workflow.gift": "Presentes"
 }

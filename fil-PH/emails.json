@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "Na-claim ni {recipient} ang membership na {tier} na ipinadala mo. Nagsimula ngayong araw ang kanyang {months, plural, one {# buwan} other {# buwan}}.",
   "email.gift.declined.subject": "Tinanggihan ni {recipient} ang regalo mo",
   "email.gift.declined.title": "Tinanggihan ang regalo mo",
-  "email.gift.declined.details": "Tinanggihan ni {recipient} ang membership na {tier} na ipinadala mo. Ire-refund sa iyo ang buong halaga; karaniwang bumabalik ang pera sa loob ng ilang araw.",
+  "email.gift.declined.details": "Tinanggihan ni {recipient} ang membership na {tier} na ipinadala mo. Sa iyo na ulit ang regalo: ipadala ito sa iba o gamitin mo mismo.",
   "email.gift.expired.subject": "Hindi na-claim ang regalo mo kay {recipient}",
   "email.gift.expired.title": "Hindi na-claim sa takdang oras ang regalo mo",
-  "email.gift.expired.details": "Hindi na-claim ni {recipient} ang membership na {tier} na ipinadala mo. Ire-refund sa iyo ang buong halaga; karaniwang bumabalik ang pera sa loob ng ilang araw.",
+  "email.gift.expired.details": "Hindi na-claim ni {recipient} ang membership na {tier} na ipinadala mo. Sa iyo na ulit ang regalo: ipadala ito sa iba o gamitin mo mismo.",
   "email.gift.sender.cta": "Tingnan ang mga regalo ko"
 }

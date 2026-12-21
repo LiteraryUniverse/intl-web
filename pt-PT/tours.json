@@ -104,7 +104,7 @@
     "title": "A sua biblioteca pessoal",
     "continueReading": {
       "title": "Continuar a ler",
-      "content": "Boas-vindas à sua biblioteca pessoal! Aqui pode ver as histórias e os universos que adicionou para acompanhar o seu progresso de leitura. A secção Continuar a ler mostra os conteúdos a que acedeu mais recentemente, para retomar facilmente a leitura onde a deixou."
+      "content": "Volta ao marcador de uma história ou banda desenhada que leste há pouco."
     },
     "all": {
       "title": "A sua biblioteca completa",
@@ -197,8 +197,8 @@
       "content": "Este é o centro de comando da sua história, onde gere todos os aspetos da narrativa. Aqui pode escrever capítulos, organizar a estrutura da história, colaborar com outras pessoas e acompanhar o seu progresso. Vamos explorar as principais funcionalidades."
     },
     "addChapter": {
-      "title": "Adicionar novos capítulos",
-      "content": "É aqui que adiciona novos capítulos à sua história. Clique no botão “Novo capítulo” para criar um. A história organiza automaticamente os capítulos pela ordem correta. Também pode adicionar capítulos a partir do fim da lista de capítulos."
+      "title": "Novo capítulo",
+      "content": "Adiciona um capítulo e abre-o para começares a escrever."
     },
     "statistics": {
       "title": "Acompanhe o seu progresso",
@@ -288,12 +288,12 @@
       "content": "Entre no modo de ecrã inteiro para maximizar o seu espaço de escrita e eliminar distrações. Ideal para sessões de escrita concentrada."
     },
     "saveButton": {
-      "title": "Guarde o seu trabalho",
-      "content": "O seu rascunho é guardado automaticamente à medida que escreve, mas também pode guardá-lo manualmente em qualquer altura."
+      "title": "Guardar",
+      "content": "Guardar um rascunho não o publica."
     },
     "publishMenu": {
-      "title": "Opções de publicação",
-      "content": "Quando terminar o rascunho, é altura de criar uma revisão. Pode criar uma revisão para os leitores beta ou para o público. Quando decidir publicar, é o autor quem controla o momento em que o capítulo fica disponível."
+      "title": "Mais opções para guardar",
+      "content": "Escolhe «Beta» para partilhares uma versão com leitores beta ou «Publicar» para a publicares para os leitores."
     },
     "chapterTitle": {
       "title": "Título do capítulo",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Texto principal da história",
-      "content": "Esta é a sua área principal de escrita, onde a história ganha vida. Escreva aqui o conteúdo do capítulo com todas as capacidades de edição de texto formatado."
+      "content": "Começa com uma fala. O que quer a tua personagem?"
     },
     "asidePanel": {
       "title": "Caixa de ferramentas lateral",
@@ -347,12 +347,12 @@
       "content": "Vamos dar uma vista de olhos rápida. Use este espaço de trabalho para traduzir o texto original, mantendo o material de referência sempre à mão."
     },
     "originalColumn": {
-      "title": "Texto original à esquerda",
-      "content": "O lado esquerdo mostra o capítulo original e as notas do autor. Mantenha-o aberto como referência enquanto trabalha."
+      "title": "Original",
+      "content": "Confere a grafia dos nomes no original."
     },
     "translationColumn": {
-      "title": "Traduza à direita",
-      "content": "Escreva a sua tradução à direita. Tudo o que guardar aqui passa a ser a versão que os leitores deste idioma irão ver."
+      "title": "Tradução",
+      "content": "Guardar um rascunho não o publica."
     },
     "encyclopedia": {
       "title": "Acesso à enciclopédia do universo",
@@ -378,8 +378,8 @@
       "content": "Use a pesquisa para encontrar rapidamente qualquer entrada da sua enciclopédia. Pesquise por nome, conteúdo ou etiquetas para localizar a informação de imediato."
     },
     "add": {
-      "title": "Crie novas entradas",
-      "content": "Adicione novas entradas à sua enciclopédia. Cada categoria tem o seu próprio modelo de formulário para começar, mas pode ajustá-lo como quiser."
+      "title": "Adicionar uma nova entrada",
+      "content": "Onde se conheceram as tuas personagens? Cria uma entrada para esse lugar."
     },
     "settings": {
       "title": "Personalize a sua enciclopédia",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Guia do leitor beta",
     "welcome": {
-      "title": "Boas-vindas à leitura beta!",
-      "content": "Como leitor beta, desempenha um papel fundamental ao ajudar os autores a melhorar as suas histórias. As suas opiniões ajudam a detetar problemas, a melhorar a clareza e a tornar as histórias mais agradáveis para os leitores. Este guia mostra-lhe como navegar na interface de leitura beta e dar opiniões úteis."
+      "title": "Guia do leitor beta",
+      "content": "Cita uma frase e conta ao autor o que sentiste ao lê-la."
     },
     "comments": {
       "title": "A sua principal ferramenta de comunicação",

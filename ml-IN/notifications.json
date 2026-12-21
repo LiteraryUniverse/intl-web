@@ -260,7 +260,7 @@
   "notification.gift.received": "{sender} നിങ്ങൾക്ക് ഒരു സമ്മാനം അയച്ചു: {months, plural, one {# മാസത്തെ} other {# മാസത്തെ}} {tier} അംഗത്വം.",
   "notification.gift.reminder": "{sender} അയച്ച സമ്മാനം ഇപ്പോഴും നിങ്ങളെ കാത്തിരിക്കുന്നു: {months, plural, one {# മാസത്തെ} other {# മാസത്തെ}} {tier} അംഗത്വം.",
   "notification.gift.claimed": "{recipient} നിങ്ങളുടെ {tier} സമ്മാനം സ്വീകരിച്ചു.",
-  "notification.gift.declined": "{recipient} നിങ്ങളുടെ സമ്മാനം നിരസിച്ചു. മുഴുവൻ തുകയും നിങ്ങൾക്ക് റീഫണ്ട് ചെയ്യും.",
-  "notification.gift.expired": "നിങ്ങൾ അയച്ച സമ്മാനം {recipient} സമയത്തിനുള്ളിൽ സ്വീകരിച്ചില്ല. മുഴുവൻ തുകയും നിങ്ങൾക്ക് റീഫണ്ട് ചെയ്യും.",
+  "notification.gift.declined": "{recipient} നിങ്ങളുടെ സമ്മാനം നിരസിച്ചു. നിങ്ങൾക്ക് അത് മറ്റൊരാൾക്ക് അയയ്ക്കുകയോ സ്വയം ഉപയോഗിക്കുകയോ ചെയ്യാം.",
+  "notification.gift.expired": "നിങ്ങൾ അയച്ച സമ്മാനം {recipient} സമയത്തിനുള്ളിൽ സ്വീകരിച്ചില്ല. നിങ്ങൾക്ക് അത് മറ്റൊരാൾക്ക് അയയ്ക്കുകയോ സ്വയം ഉപയോഗിക്കുകയോ ചെയ്യാം.",
   "notifications.workflow.gift": "സമ്മാനങ്ങൾ"
 }

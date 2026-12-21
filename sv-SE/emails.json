@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} har löst in {tier}-medlemskapet som du skickade. {months, plural, one {Den # månaden} other {De # månaderna}} började i dag.",
   "email.gift.declined.subject": "{recipient} har avböjt din gåva",
   "email.gift.declined.title": "Din gåva avböjdes",
-  "email.gift.declined.details": "{recipient} har avböjt {tier}-medlemskapet som du skickade. Du får hela beloppet tillbaka; pengarna brukar vara tillbaka inom några dagar.",
+  "email.gift.declined.details": "{recipient} har avböjt {tier}-medlemskapet som du skickade. Gåvan är din igen: skicka den till någon annan eller använd den själv.",
   "email.gift.expired.subject": "Din gåva till {recipient} löstes inte in",
   "email.gift.expired.title": "Din gåva löstes inte in i tid",
-  "email.gift.expired.details": "{recipient} löste inte in {tier}-medlemskapet som du skickade. Du får hela beloppet tillbaka; pengarna brukar vara tillbaka inom några dagar.",
+  "email.gift.expired.details": "{recipient} löste inte in {tier}-medlemskapet som du skickade. Gåvan är din igen: skicka den till någon annan eller använd den själv.",
   "email.gift.sender.cta": "Visa mina gåvor"
 }

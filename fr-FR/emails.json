@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} a accepté l'adhésion {tier} que vous avez envoyée. Sa durée de {months, plural, one {# mois} other {# mois}} a commencé aujourd'hui.",
   "email.gift.declined.subject": "{recipient} a refusé votre cadeau",
   "email.gift.declined.title": "Votre cadeau a été refusé",
-  "email.gift.declined.details": "{recipient} a refusé l'adhésion {tier} que vous avez envoyée. Vous recevez un remboursement intégral ; l'argent revient généralement en quelques jours.",
+  "email.gift.declined.details": "{recipient} a refusé l'adhésion {tier} que vous avez envoyée. Le cadeau est de nouveau à vous : envoyez-le à quelqu'un d'autre ou utilisez-le vous-même.",
   "email.gift.expired.subject": "Votre cadeau pour {recipient} n'a pas été accepté",
   "email.gift.expired.title": "Votre cadeau n'a pas été accepté à temps",
-  "email.gift.expired.details": "{recipient} n'a pas accepté l'adhésion {tier} que vous avez envoyée. Vous recevez un remboursement intégral ; l'argent revient généralement en quelques jours.",
+  "email.gift.expired.details": "{recipient} n'a pas accepté l'adhésion {tier} que vous avez envoyée. Le cadeau est de nouveau à vous : envoyez-le à quelqu'un d'autre ou utilisez-le vous-même.",
   "email.gift.sender.cta": "Voir mes cadeaux"
 }

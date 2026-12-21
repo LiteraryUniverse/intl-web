@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} priėmė jūsų atsiųstą „{tier}“ narystę. Dovanotas laikas ({months, plural, one {# mėnuo} few {# mėnesiai} many {# mėnesio} other {# mėnesių}}) prasidėjo šiandien.",
   "email.gift.declined.subject": "{recipient} atsisakė jūsų dovanos",
   "email.gift.declined.title": "Jūsų dovanos atsisakyta",
-  "email.gift.declined.details": "{recipient} atsisakė jūsų atsiųstos „{tier}“ narystės. Jums grąžinama visa suma; pinigai paprastai grįžta per kelias dienas.",
+  "email.gift.declined.details": "{recipient} atsisakė jūsų atsiųstos „{tier}“ narystės. Dovana vėl jūsų: nusiųskite ją kam nors kitam arba panaudokite sau.",
   "email.gift.expired.subject": "Jūsų dovana nepriimta (gavėjas: {recipient})",
   "email.gift.expired.title": "Jūsų dovana nebuvo priimta laiku",
-  "email.gift.expired.details": "{recipient} nepriėmė jūsų atsiųstos „{tier}“ narystės. Jums grąžinama visa suma; pinigai paprastai grįžta per kelias dienas.",
+  "email.gift.expired.details": "{recipient} nepriėmė jūsų atsiųstos „{tier}“ narystės. Dovana vėl jūsų: nusiųskite ją kam nors kitam arba panaudokite sau.",
   "email.gift.sender.cta": "Peržiūrėti mano dovanas"
 }

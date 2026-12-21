@@ -260,7 +260,7 @@
   "notification.gift.received": "{sender} vous a envoyé un cadeau : {months, plural, one {# mois} other {# mois}} d'adhésion {tier}.",
   "notification.gift.reminder": "Un cadeau envoyé par {sender} vous attend toujours : {months, plural, one {# mois} other {# mois}} d'adhésion {tier}.",
   "notification.gift.claimed": "{recipient} a accepté votre cadeau : l'adhésion {tier}.",
-  "notification.gift.declined": "{recipient} a refusé votre cadeau. Vous recevez un remboursement intégral.",
-  "notification.gift.expired": "Votre cadeau pour {recipient} n'a pas été accepté à temps. Vous recevez un remboursement intégral.",
+  "notification.gift.declined": "{recipient} a refusé votre cadeau. Vous pouvez l'envoyer à quelqu'un d'autre ou l'utiliser vous-même.",
+  "notification.gift.expired": "Votre cadeau pour {recipient} n'a pas été accepté à temps. Vous pouvez l'envoyer à quelqu'un d'autre ou l'utiliser vous-même.",
   "notifications.workflow.gift": "Cadeaux"
 }

@@ -104,7 +104,7 @@
     "title": "Oma kirjastosi",
     "continueReading": {
       "title": "Jatka lukemista",
-      "content": "Tervetuloa omaan kirjastoosi! Täällä näet tarinat ja universumit, jotka olet lisännyt seurataksesi lukemisesi edistymistä. Jatka lukemista -osiossa näkyy viimeksi avaamasi sisältö, joten voit helposti jatkaa siitä, mihin jäit."
+      "content": "Palaa kirjanmerkkiisi hiljattain lukemassasi tarinassa tai sarjakuvassa."
     },
     "all": {
       "title": "Koko kirjastosi",
@@ -197,8 +197,8 @@
       "content": "Tämä on tarinasi komentokeskus, jossa hallitset kertomuksesi kaikkia puolia. Täällä voit kirjoittaa lukuja, jäsentää tarinasi rakennetta, tehdä yhteistyötä muiden kanssa ja seurata edistymistäsi. Tutustutaan tärkeimpiin ominaisuuksiin."
     },
     "addChapter": {
-      "title": "Uusien lukujen lisääminen",
-      "content": "Täällä lisäät tarinaasi uusia lukuja. Luo uusi luku napsauttamalla Uusi luku -painiketta. Tarinasi järjestää luvut automaattisesti oikeaan järjestykseen. Voit lisätä lukuja myös lukuluettelon alaosasta."
+      "title": "Uusi luku",
+      "content": "Lisää luku ja avaa se, niin pääset kirjoittamaan."
     },
     "statistics": {
       "title": "Seuraa edistymistäsi",
@@ -288,12 +288,12 @@
       "content": "Siirry koko näytön tilaan, niin saat kirjoitustilaa mahdollisimman paljon ja häiriötekijät katoavat. Sopii erinomaisesti keskittyneeseen kirjoittamiseen."
     },
     "saveButton": {
-      "title": "Tallenna työsi",
-      "content": "Luonnoksesi tallentuu automaattisesti. Työsi tallentuu kirjoittaessasi, mutta voit myös tallentaa sen itse milloin tahansa."
+      "title": "Tallenna",
+      "content": "Luonnoksen tallentaminen ei julkaise sitä."
     },
     "publishMenu": {
-      "title": "Julkaisuvaihtoehdot",
-      "content": "Kun luonnoksesi on valmis, on aika luoda versio. Voit luoda version betalukijoille tai yleisölle. Kun päätät julkaista, saat itse valita, milloin luku tulee näkyviin."
+      "title": "Lisää tallennusvaihtoehtoja",
+      "content": "Jaa versio koelukijoille valitsemalla ”Beta” tai julkaise se lukijoille valitsemalla ”Julkaise”."
     },
     "chapterTitle": {
       "title": "Luvun otsikko",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Tarinan varsinainen teksti",
-      "content": "Tämä on varsinainen kirjoitusalueesi, jossa tarinasi herää eloon. Kirjoita lukusi sisältö tähän – käytössäsi ovat kaikki rikkaan tekstin muotoilut."
+      "content": "Aloita repliikillä. Mitä hahmosi haluaa?"
     },
     "asidePanel": {
       "title": "Sivupalkin työkalupakki",
@@ -347,12 +347,12 @@
       "content": "Katsotaan nopeasti ympärille. Tässä työtilassa käännät alkuperäistä tekstiä ja pidät samalla lähdeaineiston käden ulottuvilla."
     },
     "originalColumn": {
-      "title": "Alkuperäinen teksti vasemmalla",
-      "content": "Vasemmalla näkyvät alkuperäinen luku ja tekijän huomautukset. Pidä ne auki vertailukohtana työskennellessäsi."
+      "title": "Alkuperäinen",
+      "content": "Tarkista nimien kirjoitusasu alkuperäistekstistä."
     },
     "translationColumn": {
-      "title": "Käännä oikealla",
-      "content": "Kirjoita käännöksesi oikealle. Kaikki, mitä tallennat tähän, on se versio, jonka tämän kielen lukijat näkevät."
+      "title": "Käännös",
+      "content": "Luonnoksen tallentaminen ei julkaise sitä."
     },
     "encyclopedia": {
       "title": "Pääsy universumin tietosanakirjaan",
@@ -378,8 +378,8 @@
       "content": "Haulla löydät nopeasti minkä tahansa tietosanakirjasi merkinnän. Hae nimellä, sisällöllä tai tunnisteilla, niin tieto löytyy hetkessä."
     },
     "add": {
-      "title": "Luo uusia merkintöjä",
-      "content": "Lisää tietosanakirjaasi uusia merkintöjä. Jokaisella kategorialla on oma lomakepohjansa, josta pääset alkuun, mutta voit muokata sitä mielesi mukaan."
+      "title": "Lisää uusi merkintä",
+      "content": "Missä hahmosi tapasivat ensimmäisen kerran? Luo paikalle oma artikkeli."
     },
     "settings": {
       "title": "Mukauta tietosanakirjaasi",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Betalukijan opas",
     "welcome": {
-      "title": "Tervetuloa betalukijaksi!",
-      "content": "Betalukijana autat kirjoittajia tekemään tarinoistaan parempia. Palautteesi auttaa löytämään ongelmia, selkeyttämään tekstiä ja tekemään tarinoista lukijoille nautittavampia. Tässä oppaassa näytetään, miten betalukunäkymässä liikutaan ja miten annat hyödyllistä palautetta."
+      "title": "Betalukijan opas",
+      "content": "Lainaa lausetta ja kerro kirjailijalle, miltä se sinusta tuntui."
     },
     "comments": {
       "title": "Tärkein viestintäkanavasi",

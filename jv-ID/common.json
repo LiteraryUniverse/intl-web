@@ -151,6 +151,7 @@
   "common.legal.privacy.short": "Privasi",
   "common.legal.organizationTerms": "Katemtuan Organisasi",
   "common.legal.organizationPublishingAgreement": "Prajanjian Penerbitan Organisasi",
+  "common.legal.refunds": "Mbalèkaké dhuwit",
   "common.legal.tos": "Katentuan layanan",
   "common.legal.tos.short": "Katentuan",
   "common.legal.versionDisplay": "{type, select,\n    tos {Terms of Service}\n    community {Community Guidelines}\n    privacy {Privacy Policy}\n    copyright {Copyright Agreement}\n    publishingAgreement {Publishing Agreement}\n    organizationTerms {Organization Terms}\n    organizationPublishingAgreement {Organization Publishing Agreement}\n    other {Agreement}\n  } Version {version} - {date, date}",

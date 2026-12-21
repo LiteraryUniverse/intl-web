@@ -151,6 +151,7 @@
   "common.legal.privacy.short": "Soukromí",
   "common.legal.organizationTerms": "Podmínky pro organizace",
   "common.legal.organizationPublishingAgreement": "Vydavatelská smlouva pro organizace",
+  "common.legal.refunds": "Vrácení peněz",
   "common.legal.tos": "Podmínky užívání",
   "common.legal.tos.short": "Podmínky",
   "common.legal.versionDisplay": "{type, select,\n    tos {Podmínky služby}\n    community {Komunitní zásady}\n    privacy {Zásady ochrany osobních údajů}\n    copyright {Ochrana autorských práv}\n    publishingAgreement {Dohoda o publikování}\n    cookies {O souborech cookie}\n    organizationTerms {Organization Terms}\n    organizationPublishingAgreement {Organization Publishing Agreement}\n    other {Dohoda}\n  } Verze {version} - {date, date}",

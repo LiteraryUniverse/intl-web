@@ -260,7 +260,7 @@
   "notification.gift.received": "{sender} дарит вам подарок: {tier} на {months, plural, one {# месяц} few {# месяца} many {# месяцев} other {# месяца}}.",
   "notification.gift.reminder": "Вас всё ещё ждёт подарок, который дарит {sender}: {tier} на {months, plural, one {# месяц} few {# месяца} many {# месяцев} other {# месяца}}.",
   "notification.gift.claimed": "{recipient} принимает ваш подарок: {tier}.",
-  "notification.gift.declined": "{recipient} отклоняет ваш подарок. Вам вернут всю сумму.",
-  "notification.gift.expired": "Ваш подарок не был принят вовремя (получатель: {recipient}). Вам вернут всю сумму.",
+  "notification.gift.declined": "{recipient} отклоняет ваш подарок. Вы можете отправить его кому-нибудь другому или использовать сами.",
+  "notification.gift.expired": "Ваш подарок не был принят вовремя (получатель: {recipient}). Вы можете отправить его кому-нибудь другому или использовать сами.",
   "notifications.workflow.gift": "Подарки"
 }

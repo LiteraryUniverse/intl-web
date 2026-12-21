@@ -278,9 +278,9 @@
   "email.gift.claimed.details": "{recipient} võttis vastu teie saadetud {tier} liikmesuse. Kingitud aeg ({months, plural, one {# kuu} other {# kuud}}) algas täna.",
   "email.gift.declined.subject": "{recipient} keeldus teie kingitusest",
   "email.gift.declined.title": "Teie kingitusest keelduti",
-  "email.gift.declined.details": "{recipient} keeldus teie saadetud {tier} liikmesusest. Teile makstakse kogu summa tagasi; raha jõuab tavaliselt tagasi mõne päeva jooksul.",
+  "email.gift.declined.details": "{recipient} keeldus teie saadetud {tier} liikmesusest. Kingitus on jälle teie: saatke see kellelegi teisele või kasutage seda ise.",
   "email.gift.expired.subject": "Teie kingitust ei võetud vastu (saaja: {recipient})",
   "email.gift.expired.title": "Teie kingitust ei võetud õigel ajal vastu",
-  "email.gift.expired.details": "{recipient} ei võtnud teie saadetud {tier} liikmesust õigel ajal vastu. Teile makstakse kogu summa tagasi; raha jõuab tavaliselt tagasi mõne päeva jooksul.",
+  "email.gift.expired.details": "{recipient} ei võtnud teie saadetud {tier} liikmesust õigel ajal vastu. Kingitus on jälle teie: saatke see kellelegi teisele või kasutage seda ise.",
   "email.gift.sender.cta": "Vaadake minu kingitusi"
 }

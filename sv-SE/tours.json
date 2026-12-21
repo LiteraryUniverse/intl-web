@@ -104,7 +104,7 @@
     "title": "Ditt personliga bibliotek",
     "continueReading": {
       "title": "Fortsätt läsa",
-      "content": "Välkommen till ditt personliga bibliotek! Här ser du de berättelser och universum som du har lagt till för att hålla koll på hur långt du har läst. Avsnittet Fortsätt läsa visar det du senast öppnade, så att du enkelt kan fortsätta där du slutade."
+      "content": "Gå tillbaka till bokmärket i en berättelse eller serie som du nyligen läst."
     },
     "all": {
       "title": "Hela ditt bibliotek",
@@ -197,8 +197,8 @@
       "content": "Det här är din berättelses ledningscentral där du sköter alla delar av den. Här kan du skriva kapitel, ordna berättelsens struktur, samarbeta med andra och följa dina framsteg. Vi tittar på de viktigaste funktionerna."
     },
     "addChapter": {
-      "title": "Lägg till nya kapitel",
-      "content": "Här lägger du till nya kapitel i din berättelse. Klicka på knappen ”Nytt kapitel” för att skapa ett nytt kapitel. Berättelsen håller automatiskt kapitlen i rätt ordning. Du kan också lägga till kapitel längst ner i kapitellistan."
+      "title": "Nytt kapitel",
+      "content": "Lägg till ett kapitel och öppna det för att börja skriva."
     },
     "statistics": {
       "title": "Följ dina framsteg",
@@ -288,12 +288,12 @@
       "content": "Gå över till helskärm för att få så stor skrivyta som möjligt och slippa störningar. Perfekt för fokuserade skrivpass."
     },
     "saveButton": {
-      "title": "Spara ditt arbete",
-      "content": "Ditt utkast sparas automatiskt. Ditt arbete sparas medan du skriver, men du kan också spara manuellt när du vill."
+      "title": "Spara",
+      "content": "När du sparar ett utkast publiceras det inte."
     },
     "publishMenu": {
-      "title": "Publiceringsalternativ",
-      "content": "När du är klar med ditt utkast är det dags att skapa en revidering. Du kan skapa en revidering för betaläsare eller för allmänheten. När du bestämmer dig för att publicera styr du själv när kapitlet går live."
+      "title": "Fler sparalternativ",
+      "content": "Välj ”Beta” för att dela en version med testläsare eller ”Publicera” för att publicera den för läsarna."
     },
     "chapterTitle": {
       "title": "Kapiteltitel",
@@ -305,7 +305,7 @@
     },
     "storyText": {
       "title": "Berättelsens huvudtext",
-      "content": "Det här är ditt huvudsakliga skrivfält där din berättelse får liv. Skriv kapitlets innehåll här med alla möjligheter till formaterad text."
+      "content": "Börja med en replik. Vad vill din karaktär?"
     },
     "asidePanel": {
       "title": "Verktygslådan i sidopanelen",
@@ -347,12 +347,12 @@
       "content": "Vi ser oss snabbt omkring. Använd den här arbetsytan för att översätta originaltexten med referensmaterialet nära till hands."
     },
     "originalColumn": {
-      "title": "Originaltexten till vänster",
-      "content": "Vänster sida visar originalkapitlet och författarens anteckningar. Ha den öppen som referens medan du arbetar."
+      "title": "Original",
+      "content": "Kontrollera hur namnen stavas i originalet."
     },
     "translationColumn": {
-      "title": "Översätt till höger",
-      "content": "Skriv din översättning till höger. Allt du sparar här blir den version som läsare på det här språket får se."
+      "title": "Översättning",
+      "content": "När du sparar ett utkast publiceras det inte."
     },
     "encyclopedia": {
       "title": "Åtkomst till universumets encyklopedi",
@@ -378,8 +378,8 @@
       "content": "Använd sökningen för att snabbt hitta en post i din encyklopedi. Sök på namn, innehåll eller taggar och hitta informationen direkt."
     },
     "add": {
-      "title": "Skapa nya poster",
-      "content": "Lägg till nya poster i din encyklopedi. Varje kategori har sin egen formulärmall som hjälper dig igång, men du kan anpassa dem som du vill."
+      "title": "Lägg till en ny post",
+      "content": "Var träffades dina karaktärer första gången? Skapa en artikel om platsen."
     },
     "settings": {
       "title": "Anpassa din encyklopedi",
@@ -393,8 +393,8 @@
   "betaReader": {
     "title": "Guide för betaläsare",
     "welcome": {
-      "title": "Välkommen till betaläsning!",
-      "content": "Som betaläsare har du en avgörande roll i att hjälpa författare att göra sina berättelser bättre. Din återkoppling fångar upp problem, gör texten tydligare och gör berättelserna roligare att läsa. Den här guiden visar hur du hittar i betaläsningen och ger bra återkoppling."
+      "title": "Guide för betaläsare",
+      "content": "Citera en rad och berätta för författaren vad du kände när du läste den."
     },
     "comments": {
       "title": "Ditt viktigaste kommunikationsverktyg",

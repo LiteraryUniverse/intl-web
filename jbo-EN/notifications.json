@@ -260,7 +260,7 @@
   "notification.gift.received": "{sender} sent you a gift: {months, plural, one {# month} other {# months}} of {tier}.",
   "notification.gift.reminder": "A gift from {sender} is still waiting for you: {months, plural, one {# month} other {# months}} of {tier}.",
   "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
-  "notification.gift.declined": "{recipient} declined your gift. You are refunded in full.",
-  "notification.gift.expired": "Your gift to {recipient} was not claimed in time. You are refunded in full.",
+  "notification.gift.declined": "la'o gy. {recipient} gy. pu fitytoltu'i lo do seldu'a .i do ka'e benji sy lo drata prenu gi'a pilno sy seva'u do",
+  "notification.gift.expired": "lo do seldu'a be fi la'o gy. {recipient} gy. na pu se cpacu ca'o lo se curmi temci .i do ka'e benji sy lo drata prenu gi'a pilno sy seva'u do",
   "notifications.workflow.gift": "Gifts"
 }

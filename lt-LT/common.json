@@ -151,6 +151,7 @@
   "common.legal.privacy.short": "Privatumas",
   "common.legal.organizationTerms": "Organizacijos sąlygos",
   "common.legal.organizationPublishingAgreement": "Organizacijos leidybos sutartis",
+  "common.legal.refunds": "Pinigų grąžinimas",
   "common.legal.tos": "Paslaugų teikimo sąlygos",
   "common.legal.tos.short": "Sąlygos",
   "common.legal.versionDisplay": "{type, select,\n    tos {Paslaugų teikimo sąlygos}\n    community {Bendruomenės gairės}\n    privacy {Privatumo politika}\n    copyright {Autorių teisių sutartis}\n    publishingAgreement {Leidybos sutartis}\n    cookies {Apie slapukus}\n    organizationTerms {Organization Terms}\n    organizationPublishingAgreement {Organization Publishing Agreement}\n    other {Sutartis}\n  } Versija {version} - {date, date}~.",

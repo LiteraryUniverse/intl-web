@@ -151,6 +151,7 @@
   "common.legal.privacy.short": "Конфиденциальность",
   "common.legal.organizationTerms": "Условия для организаций",
   "common.legal.organizationPublishingAgreement": "Издательское соглашение для организаций",
+  "common.legal.refunds": "Возврат средств",
   "common.legal.tos": "Условия использования",
   "common.legal.tos.short": "Условия",
   "common.legal.versionDisplay": "{type, select,\n    tos {Условия предоставления услуг}\n    community {Рекомендации сообщества}\n    privacy {Политика конфиденциальности}\n    copyright {Соглашение об авторских правах}\n    publishingAgreement {Соглашение о публикации}\n    cookies {О cookie}\n    organizationTerms {Organization Terms}\n    organizationPublishingAgreement {Organization Publishing Agreement}\n    other {Соглашение}\n  } Версия {version} - {date, date}.",
