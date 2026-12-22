@@ -36,5 +36,18 @@
   "universe.createdby": "সৃষ্টিকৰ্তা",
   "universe.fanArt.picture": "ফেন আৰ্টৰ ছবি",
   "universe.stories": "কাহিনী",
-  "universe.stories.otherLanguages": "অন্য ভাষাত"
+  "universe.stories.otherLanguages": "অন্য ভাষাত",
+  "universe.maps": "মানচিত্ৰসমূহ",
+  "universe.maps.new": "নতুন মানচিত্ৰ",
+  "universe.maps.empty": "এই বিশ্বব্ৰহ্মাণ্ডত এতিয়ালৈকে কোনো মানচিত্ৰ নাই।",
+  "universe.maps.rights": "এই ছবিখন আপলোড কৰি আপুনি ইয়াক ব্যৱহাৰ কৰাৰ অধিকাৰ থকাটো নিশ্চিত কৰিছে।",
+  "universe.maps.place": "মানচিত্ৰত ৰাখক",
+  "universe.maps.world": "বিশ্ব",
+  "universe.maps.region": "অঞ্চল",
+  "universe.maps.city": "চহৰ",
+  "universe.maps.building": "ভৱন",
+  "universe.maps.interior": "ভিতৰভাগ",
+  "universe.maps.zoomIn": "ডাঙৰ কৰক",
+  "universe.maps.zoomOut": "সৰু কৰক",
+  "universe.maps.placeHint": "পিন দিবলৈ মানচিত্ৰত টিপক বা কাঁড় চিহ্নৰ কী আৰু Enter ব্যৱহাৰ কৰক।"
 }

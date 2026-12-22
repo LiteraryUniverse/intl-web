@@ -36,5 +36,18 @@
   "universe.createdby": "Dibuat oleh",
   "universe.fanArt.picture": "Gambar seni penggemar",
   "universe.stories": "Cerita",
-  "universe.stories.otherLanguages": "Dalam bahasa lain"
+  "universe.stories.otherLanguages": "Dalam bahasa lain",
+  "universe.maps": "Peta",
+  "universe.maps.new": "Peta baru",
+  "universe.maps.empty": "Semesta ini belum memiliki peta.",
+  "universe.maps.rights": "Dengan mengunggah gambar ini, Anda menyatakan bahwa Anda berhak menggunakannya.",
+  "universe.maps.place": "Tempatkan di peta",
+  "universe.maps.world": "Dunia",
+  "universe.maps.region": "Wilayah",
+  "universe.maps.city": "Kota",
+  "universe.maps.building": "Bangunan",
+  "universe.maps.interior": "Interior",
+  "universe.maps.zoomIn": "Perbesar",
+  "universe.maps.zoomOut": "Perkecil",
+  "universe.maps.placeHint": "Ketuk peta atau gunakan tombol panah dan Enter untuk memasang pin."
 }

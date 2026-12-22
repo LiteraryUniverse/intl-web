@@ -36,5 +36,18 @@
   "universe.createdby": "Skapad av",
   "universe.fanArt.picture": "Fan art-bild",
   "universe.stories": "Berättelser",
-  "universe.stories.otherLanguages": "På andra språk"
+  "universe.stories.otherLanguages": "På andra språk",
+  "universe.maps": "Kartor",
+  "universe.maps.new": "Ny karta",
+  "universe.maps.empty": "Det här universumet har inga kartor ännu.",
+  "universe.maps.rights": "När du laddar upp bilden bekräftar du att du har rätt att använda den.",
+  "universe.maps.place": "Placera på en karta",
+  "universe.maps.world": "Värld",
+  "universe.maps.region": "Region",
+  "universe.maps.city": "Stad",
+  "universe.maps.building": "Byggnad",
+  "universe.maps.interior": "Interiör",
+  "universe.maps.zoomIn": "Zooma in",
+  "universe.maps.zoomOut": "Zooma ut",
+  "universe.maps.placeHint": "Tryck på kartan eller använd piltangenterna och Enter för att sätta ut en nål."
 }

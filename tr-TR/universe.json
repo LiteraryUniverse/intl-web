@@ -36,5 +36,18 @@
   "universe.createdby": "Oluşturan",
   "universe.fanArt.picture": "Hayran sanatı görseli",
   "universe.stories": "Hikayeler",
-  "universe.stories.otherLanguages": "Diğer dillerde"
+  "universe.stories.otherLanguages": "Diğer dillerde",
+  "universe.maps": "Haritalar",
+  "universe.maps.new": "Yeni harita",
+  "universe.maps.empty": "Bu evrende henüz harita yok.",
+  "universe.maps.rights": "Bu görseli yükleyerek onu kullanma hakkınız olduğunu onaylıyorsunuz.",
+  "universe.maps.place": "Haritaya yerleştir",
+  "universe.maps.world": "Dünya",
+  "universe.maps.region": "Bölge",
+  "universe.maps.city": "Şehir",
+  "universe.maps.building": "Bina",
+  "universe.maps.interior": "İç mekân",
+  "universe.maps.zoomIn": "Yakınlaştır",
+  "universe.maps.zoomOut": "Uzaklaştır",
+  "universe.maps.placeHint": "İşaret koymak için haritaya dokunun veya ok tuşlarını ve Enter tuşunu kullanın."
 }

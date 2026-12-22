@@ -36,5 +36,18 @@
   "universe.createdby": "Gemaakt door",
   "universe.fanArt.picture": "Fanart-afbeelding",
   "universe.stories": "Verhalen",
-  "universe.stories.otherLanguages": "In andere talen"
+  "universe.stories.otherLanguages": "In andere talen",
+  "universe.maps": "Kaarten",
+  "universe.maps.new": "Nieuwe kaart",
+  "universe.maps.empty": "Dit universum heeft nog geen kaarten.",
+  "universe.maps.rights": "Door deze afbeelding te uploaden bevestig je dat je die mag gebruiken.",
+  "universe.maps.place": "Op een kaart zetten",
+  "universe.maps.world": "Wereld",
+  "universe.maps.region": "Regio",
+  "universe.maps.city": "Stad",
+  "universe.maps.building": "Gebouw",
+  "universe.maps.interior": "Binnenruimte",
+  "universe.maps.zoomIn": "Inzoomen",
+  "universe.maps.zoomOut": "Uitzoomen",
+  "universe.maps.placeHint": "Tik op de kaart of gebruik de pijltjestoetsen en Enter om een speld te plaatsen."
 }

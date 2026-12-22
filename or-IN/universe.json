@@ -36,5 +36,18 @@
   "universe.createdby": "ସୃଷ୍ଟିକର୍ତ୍ତା",
   "universe.fanArt.picture": "ଫ୍ୟାନ୍ ଆର୍ଟ ଛବି",
   "universe.stories": "କାହାଣୀ",
-  "universe.stories.otherLanguages": "ଅନ୍ୟ ଭାଷାରେ"
+  "universe.stories.otherLanguages": "ଅନ୍ୟ ଭାଷାରେ",
+  "universe.maps": "ମାନଚିତ୍ରଗୁଡ଼ିକ",
+  "universe.maps.new": "ନୂଆ ମାନଚିତ୍ର",
+  "universe.maps.empty": "ଏହି ବ୍ରହ୍ମାଣ୍ଡରେ ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ମାନଚିତ୍ର ନାହିଁ।",
+  "universe.maps.rights": "ଏହି ଛବି ଅପଲୋଡ୍ କରି ଆପଣ ଏହା ବ୍ୟବହାର କରିବାର ଅଧିକାର ଥିବା ନିଶ୍ଚିତ କରୁଛନ୍ତି।",
+  "universe.maps.place": "ମାନଚିତ୍ରରେ ରଖନ୍ତୁ",
+  "universe.maps.world": "ବିଶ୍ୱ",
+  "universe.maps.region": "ଅଞ୍ଚଳ",
+  "universe.maps.city": "ସହର",
+  "universe.maps.building": "କୋଠା",
+  "universe.maps.interior": "ଭିତର ଭାଗ",
+  "universe.maps.zoomIn": "ବଡ଼ କରନ୍ତୁ",
+  "universe.maps.zoomOut": "ଛୋଟ କରନ୍ତୁ",
+  "universe.maps.placeHint": "ପିନ୍ ଲଗାଇବା ପାଇଁ ମାନଚିତ୍ରରେ ଟ୍ୟାପ୍ କରନ୍ତୁ କିମ୍ବା ତୀର କୀ ଓ Enter ବ୍ୟବହାର କରନ୍ତୁ।"
 }

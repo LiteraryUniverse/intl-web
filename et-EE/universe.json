@@ -36,5 +36,18 @@
   "universe.createdby": "Looja",
   "universe.fanArt.picture": "Fännikunsti pilt",
   "universe.stories": "Lood",
-  "universe.stories.otherLanguages": "Teistes keeltes"
+  "universe.stories.otherLanguages": "Teistes keeltes",
+  "universe.maps": "Kaardid",
+  "universe.maps.new": "Uus kaart",
+  "universe.maps.empty": "Selles universumis pole veel kaarte.",
+  "universe.maps.rights": "Pildi üleslaadimisega kinnitad, et sul on õigus seda kasutada.",
+  "universe.maps.place": "Aseta kaardile",
+  "universe.maps.world": "Maailm",
+  "universe.maps.region": "Piirkond",
+  "universe.maps.city": "Linn",
+  "universe.maps.building": "Hoone",
+  "universe.maps.interior": "Siseruum",
+  "universe.maps.zoomIn": "Suurenda",
+  "universe.maps.zoomOut": "Vähenda",
+  "universe.maps.placeHint": "Märgise lisamiseks puuduta kaarti või kasuta nooleklahve ja sisestusklahvi."
 }

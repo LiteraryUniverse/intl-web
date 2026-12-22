@@ -36,5 +36,18 @@
   "universe.createdby": "Creat de",
   "universe.fanArt.picture": "Imagine fan art",
   "universe.stories": "Povești",
-  "universe.stories.otherLanguages": "În alte limbi"
+  "universe.stories.otherLanguages": "În alte limbi",
+  "universe.maps": "Hărți",
+  "universe.maps.new": "Hartă nouă",
+  "universe.maps.empty": "Acest univers nu are încă hărți.",
+  "universe.maps.rights": "Încărcând această imagine, confirmi că ai dreptul să o folosești.",
+  "universe.maps.place": "Plasează pe hartă",
+  "universe.maps.world": "Lume",
+  "universe.maps.region": "Regiune",
+  "universe.maps.city": "Oraș",
+  "universe.maps.building": "Clădire",
+  "universe.maps.interior": "Interior",
+  "universe.maps.zoomIn": "Mărește",
+  "universe.maps.zoomOut": "Micșorează",
+  "universe.maps.placeHint": "Atinge harta sau folosește tastele săgeată și Enter pentru a plasa un marcaj."
 }

@@ -36,5 +36,18 @@
   "universe.createdby": "შემქმნელი",
   "universe.fanArt.picture": "ფანარტის სურათი",
   "universe.stories": "ისტორიები",
-  "universe.stories.otherLanguages": "სხვა ენებზე"
+  "universe.stories.otherLanguages": "სხვა ენებზე",
+  "universe.maps": "რუკები",
+  "universe.maps.new": "ახალი რუკა",
+  "universe.maps.empty": "ამ სამყაროს ჯერ რუკები არ აქვს.",
+  "universe.maps.rights": "ამ სურათის ატვირთვით ადასტურებთ, რომ მისი გამოყენების უფლება გაქვთ.",
+  "universe.maps.place": "რუკაზე განთავსება",
+  "universe.maps.world": "სამყარო",
+  "universe.maps.region": "რეგიონი",
+  "universe.maps.city": "ქალაქი",
+  "universe.maps.building": "შენობა",
+  "universe.maps.interior": "შიდა სივრცე",
+  "universe.maps.zoomIn": "გადიდება",
+  "universe.maps.zoomOut": "შემცირება",
+  "universe.maps.placeHint": "ნიშნულის დასამატებლად შეეხეთ რუკას ან გამოიყენეთ ისრები და Enter."
 }

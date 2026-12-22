@@ -36,5 +36,18 @@
   "universe.createdby": "Erstellt von",
   "universe.fanArt.picture": "Fan-Art-Bild",
   "universe.stories": "Geschichten",
-  "universe.stories.otherLanguages": "In anderen Sprachen"
+  "universe.stories.otherLanguages": "In anderen Sprachen",
+  "universe.maps": "Karten",
+  "universe.maps.new": "Neue Karte",
+  "universe.maps.empty": "Dieses Universum hat noch keine Karten.",
+  "universe.maps.rights": "Mit dem Hochladen bestätigst du, dass du dieses Bild verwenden darfst.",
+  "universe.maps.place": "Auf einer Karte platzieren",
+  "universe.maps.world": "Welt",
+  "universe.maps.region": "Region",
+  "universe.maps.city": "Stadt",
+  "universe.maps.building": "Gebäude",
+  "universe.maps.interior": "Innenraum",
+  "universe.maps.zoomIn": "Vergrößern",
+  "universe.maps.zoomOut": "Verkleinern",
+  "universe.maps.placeHint": "Tippe auf die Karte oder nutze die Pfeiltasten und die Eingabetaste, um eine Markierung zu setzen."
 }

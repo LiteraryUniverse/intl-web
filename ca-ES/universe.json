@@ -36,5 +36,18 @@
   "universe.createdby": "Creat per",
   "universe.fanArt.picture": "Imatge de fan art",
   "universe.stories": "Històries",
-  "universe.stories.otherLanguages": "En altres idiomes"
+  "universe.stories.otherLanguages": "En altres idiomes",
+  "universe.maps": "Mapes",
+  "universe.maps.new": "Mapa nou",
+  "universe.maps.empty": "Aquest univers encara no té cap mapa.",
+  "universe.maps.rights": "En pujar aquesta imatge, confirmes que tens dret a utilitzar-la.",
+  "universe.maps.place": "Situa al mapa",
+  "universe.maps.world": "Món",
+  "universe.maps.region": "Regió",
+  "universe.maps.city": "Ciutat",
+  "universe.maps.building": "Edifici",
+  "universe.maps.interior": "Interior",
+  "universe.maps.zoomIn": "Apropa",
+  "universe.maps.zoomOut": "Allunya",
+  "universe.maps.placeHint": "Toca el mapa o fes servir les fletxes i la tecla Retorn per posar-hi un marcador."
 }
