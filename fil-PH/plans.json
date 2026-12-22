@@ -185,8 +185,6 @@
   "plan.button.chooseNow": "Piliin ang iyong Literary Universe plan ngayon",
   "plans.subscription.manage": "Pamahalaan ang subscription",
   "plans.taxMayApply": "* Maaaring mag-apply ang VAT at iba pang lokal na buwis",
-  "plans.faq.crypto": "Mag-aalok ka ba ng mga pagbabayad sa crypto?",
-  "plans.faq.cryptoAnswer": "Oo, kami ay nagtatrabaho dito. Kami ay malalaking tagahanga ng Web3 at hinahanap namin ang mga paraan upang maisama ang Web3 sa platform sa malapit na hinaharap. Sa kasalukuyan, pinapayagan namin ang login gamit ang Web3 at hinahanap namin na palawakin ang alok na ito lalo na pagdating sa pagbibigay ng kabayaran sa mga lumikha at pagbibigay sa mga lumikha ng kakayahang pumili ng lahat ng posibleng mga pagpipilian sa pagbabayad na nais nilang tanggapin.",
   "plans.subscribed.updating": "Maaaring tumagal ng kaunting oras upang i-update ang impormasyon ng iyong subscription. Salamat sa iyong pasensya!",
   "stripeConnect.settings.title": "Mga Setting ng Pagpapalabas",
   "stripeConnect.settings.intro": "Kung nais mong tumanggap ng pondo o magbenta sa pamamagitan ng Literary Universe, kailangan mong lumikha ng Stripe account sa pamamagitan ng pindutan sa ibaba.",
