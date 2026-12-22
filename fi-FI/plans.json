@@ -185,8 +185,6 @@
   "plan.button.chooseNow": "Valitse Literary Universe -suunnitelmasi nyt",
   "plans.subscription.manage": "Hallinnoi tilausta",
   "plans.taxMayApply": "* ALV ja muut paikalliset verot voivat olla voimassa",
-  "plans.faq.crypto": "Tarjoatko kryptovaluutta-maksuja?",
-  "plans.faq.cryptoAnswer": "Kyllä, työstämme sitä. Olemme suuria Web3-faneja ja etsimme tapoja integroida Web3-alustaamme lähitulevaisuudessa. Sallimme tällä hetkellä kirjautumisen Web3:n avulla ja pyrimme laajentamaan tätä tarjontaa erityisesti luojien korvauksen tarjoamiseen ja luojien mahdollisuuteen valita kaikki mahdolliset maksuvaihtoehdot, joita he haluavat hyväksyä.",
   "plans.subscribed.updating": "Tilaustietojesi päivittäminen saattaa kestää hetken. Kiitos kärsivällisyydestäsi!",
   "stripeConnect.settings.title": "Maksujen asetukset",
   "stripeConnect.settings.intro": "Jos haluat vastaanottaa varoja tai myydä Literary Universen kautta, sinun on luotava Stripe-tili painikkeen kautta.",

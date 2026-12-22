@@ -185,8 +185,6 @@
   "plan.button.chooseNow": "Elektu vian Literary Universe planon nun",
   "plans.subscription.manage": "Administri abonadon",
   "plans.taxMayApply": "* Eble aplikiĝas VAT kaj aliaj lokaj impostoj",
-  "plans.faq.crypto": "Ĉu vi proponos kriptopagojn?",
-  "plans.faq.cryptoAnswer": "Jes, ni laboras pri tio. Ni estas grandaj admirantoj de Web3 kaj ni serĉas manierojn por integri Web3 en la platformo en la proksima estonteco. Nun ni permesas ensaluti per Web3 kaj ni serĉas pligrandigi tiun oferton, speciale kiam temas pri provizi kompenson al kreantoj kaj doni al kreantoj la eblecon elekti ĉiujn eblajn pago-opciojn, kiujn ili volas akcepti.",
   "plans.subscribed.updating": "Eble iom daŭros ĝis ĝisdatigi vian aboninformon. Dankon pro via pacienco!",
   "stripeConnect.settings.title": "Agordoj de elspezo",
   "stripeConnect.settings.intro": "Se vi volas ricevi monon aŭ vendi per Literatura Universo, vi devas krei Stripe-konton per la butono sube.",

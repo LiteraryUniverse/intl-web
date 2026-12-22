@@ -5724,8 +5724,6 @@
   "plan.button.chooseNow": "Pilih rencana Literary Universe Anda sekarang",
   "plans.subscription.manage": "Kelola langganan",
   "plans.taxMayApply": "* PPN dan pajak lokal lainnya mungkin berlaku",
-  "plans.faq.crypto": "Apakah Anda akan menawarkan pembayaran kripto?",
-  "plans.faq.cryptoAnswer": "Ya, kami sedang mengerjakannya. Kami adalah penggemar Web3 dan kami sedang mencari cara untuk mengintegrasikan Web3 ke dalam platform di masa depan. Saat ini kami memungkinkan login dengan Web3 dan kami berencana untuk mengembangkan penawaran ini terutama dalam hal memberikan kompensasi kepada para pencipta dan memberikan kemampuan kepada para pencipta untuk memilih semua opsi pembayaran yang mereka inginkan.",
   "plans.subscribed.updating": "Mungkin membutuhkan waktu sedikit untuk memperbarui informasi langganan Anda. Terima kasih atas kesabaran Anda!",
   "stripeConnect.settings.title": "Pengaturan Pencairan",
   "stripeConnect.settings.intro": "Jika Anda ingin menerima dana atau menjual melalui Literary Universe, Anda perlu membuat akun Stripe melalui tombol di bawah ini.",

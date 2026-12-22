@@ -5724,8 +5724,6 @@
   "plan.button.chooseNow": "Escolha agora o seu plano do Literary Universe",
   "plans.subscription.manage": "Gerenciar assinatura",
   "plans.taxMayApply": "* Pode haver cobrança de VAT e outros impostos locais",
-  "plans.faq.crypto": "Você oferecerá pagamentos com criptomoedas?",
-  "plans.faq.cryptoAnswer": "Sim, estamos trabalhando nisso. Somos grandes fãs do Web3 e estamos procurando maneiras de integrar o Web3 à plataforma em um futuro próximo. Atualmente, permitimos o login com Web3 e estamos buscando expandir essa oferta, especialmente quando se trata de fornecer compensação aos criadores e dar aos criadores a capacidade de escolher todas as opções de pagamento possíveis que desejam aceitar.",
   "plans.subscribed.updating": "Pode levar um pouco para atualizar as informações da sua assinatura. Obrigado pela sua paciência!",
   "stripeConnect.settings.title": "Configurações de pagamentos",
   "stripeConnect.settings.intro": "Se você deseja receber fundos ou vender através do Literary Universe, é necessário criar uma conta no Stripe por meio do botão abaixo.",

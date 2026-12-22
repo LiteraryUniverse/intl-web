@@ -5724,8 +5724,6 @@
   "plan.button.chooseNow": "Literary Universe planınızı şimdi seçin",
   "plans.subscription.manage": "Aboneliği yönet",
   "plans.taxMayApply": "* KDV ve diğer yerel vergiler uygulanabilir",
-  "plans.faq.crypto": "Kripto ödemeler sunacak mısınız?",
-  "plans.faq.cryptoAnswer": "Evet, üzerinde çalışıyoruz. Web3'e büyük hayranlarız ve yakın gelecekte platforma Web3'ü entegre etme yolları arıyoruz. Şu anda Web3 ile giriş yapmaya izin veriyoruz ve özellikle yaratıcılara tazminat sağlama ve yaratıcılara kabul etmek istedikleri tüm olası ödeme seçeneklerini seçme yeteneği sunma konusunda bu sunumu genişletmeyi düşünüyoruz.",
   "plans.subscribed.updating": "Abonelik bilgilerinizin güncellenmesi biraz zaman alabilir. Sabrınız için teşekkür ederiz!",
   "stripeConnect.settings.title": "Ödeme ayarları",
   "stripeConnect.settings.intro": "Literary Universe aracılığıyla ödeme almak veya satış yapmak isterseniz, Stripe hesabı oluşturmanız gerekmektedir. Bunun için aşağıdaki düğmeyi kullanın.",

@@ -5724,8 +5724,6 @@
   "plan.button.chooseNow": "Velg ditt Literary Universe-abonnement nå",
   "plans.subscription.manage": "Administrer abonnement",
   "plans.taxMayApply": "* MVA og andre lokale skatter kan tilkomme",
-  "plans.faq.crypto": "Vil du tilby kryptobetalinger?",
-  "plans.faq.cryptoAnswer": "Ja, vi jobber med det. Vi er store fans av Web3 og ser etter måter å integrere Web3 i plattformen i nær fremtid. Vi tillater for øyeblikket innlogging med Web3, og vi ser etter å utvide dette tilbudet spesielt når det gjelder å gi kompensasjon til skapere og gi skaperne muligheten til å velge alle mulige betalingsalternativer de ønsker å godta.",
   "plans.subscribed.updating": "Det kan ta litt tid å oppdatere abonnementsinformasjonen din. Takk for tålmodigheten din!",
   "stripeConnect.settings.title": "Innstillinger for utbetalinger",
   "stripeConnect.settings.intro": "Hvis du ønsker å motta midler eller selge gjennom Literary Universe, må du opprette en Stripe-konto via knappen nedenfor.",
