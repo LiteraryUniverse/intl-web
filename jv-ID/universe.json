@@ -36,5 +36,18 @@
   "universe.createdby": "Digawe dening",
   "universe.fanArt.picture": "Gambar seni penggemar",
   "universe.stories": "Crita",
-  "universe.stories.otherLanguages": "Ing basa liya"
+  "universe.stories.otherLanguages": "Ing basa liya",
+  "universe.maps": "Péta",
+  "universe.maps.new": "Péta anyar",
+  "universe.maps.empty": "Jagad iki durung duwé péta.",
+  "universe.maps.rights": "Kanthi ngunggah gambar iki, sampeyan netepaké yèn sampeyan duwé hak kanggo nggunakake.",
+  "universe.maps.place": "Selehake ing péta",
+  "universe.maps.world": "Donya",
+  "universe.maps.region": "Tlatah",
+  "universe.maps.city": "Kutha",
+  "universe.maps.building": "Gedhung",
+  "universe.maps.interior": "Bagean njero",
+  "universe.maps.zoomIn": "Gedhèkaké",
+  "universe.maps.zoomOut": "Cilikaké",
+  "universe.maps.placeHint": "Tutul péta utawa gunakna tombol panah lan Enter kanggo masang tandha."
 }

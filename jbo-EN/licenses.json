@@ -164,5 +164,7 @@
   "licensing.organizations.curation": ".i lo klesi tu'a dunda cu dunda do lo krali be lo nu jmina lo se finti lo do selpleji gi'e na dunda lo bilga .i do cuxna lo du'u ma kau se curmi se finti cu nenri ma kau selpleji gi'e cuxna lo du'u ma kau stali lo do liste tezu'e lo nu se vecnu po'o .i lo nu vimcu lo se finti lo selpleji ji'a cu nitcu lo {days} djedi .i se ki'u bo lo tcidu prenu cu no roi se sisti fi lo nu ka'e tcidu sepi'o no notci",
   "licensing.readers.title": "fi lo tcidu prenu",
   "licensing.readers.body": ".i ca lo nu lo se finti cu jbini lo nu cliva lo girzu klesi tu'a dunda ja lo selpleji kei lo notci cu se jarco bu'u lo se finti pu lo su'o {days} djedi .i ro da poi do pu te vecnu cu ranji lo ka se ponse do .ije lo vitno nu ka'e tcidu poi do pu jerna sepi'o lo selpleji cu se ralte",
-  "licenses.editionSwitchNotice": "le se fanva cu cliva lo klesi tu'a dunda be lo girzu be ri ca {date, date, medium} .i ba bo lo nu pilno sepi'o ri cu ka'e fanmo"
+  "licenses.editionSwitchNotice": "le se fanva cu cliva lo klesi tu'a dunda be lo girzu be ri ca {date, date, medium} .i ba bo lo nu pilno sepi'o ri cu ka'e fanmo",
+  "licenses.editionSwitchNotice.keep": "le se fanva cu cliva lo curmi be le girzu ca {date, date, medium} .i ba bo lo nu pilno sepi'o ri cu ka'e fanmo .i do za'o ponse ro le krefu poi do terve'u ja tolcikna ke'a",
+  "licenses.subscriptionRemovalNotice.keep": "le se finti cu cliva lo selpleji be {org} ca {date, date, medium} .i ba bo lo nu tcidu sepi'o ri cu fanmo .i do za'o ponse ro le krefu poi do terve'u ja tolcikna ke'a"
 }

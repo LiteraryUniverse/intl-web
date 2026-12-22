@@ -36,5 +36,18 @@
   "universe.createdby": "נוצר על ידי",
   "universe.fanArt.picture": "תמונת אמנות מעריצים",
   "universe.stories": "סיפורים",
-  "universe.stories.otherLanguages": "בשפות אחרות"
+  "universe.stories.otherLanguages": "בשפות אחרות",
+  "universe.maps": "מפות",
+  "universe.maps.new": "מפה חדשה",
+  "universe.maps.empty": "עדיין אין מפות ביקום הזה.",
+  "universe.maps.rights": "העלאת התמונה מהווה אישור שיש לך זכות להשתמש בה.",
+  "universe.maps.place": "מיקום על מפה",
+  "universe.maps.world": "עולם",
+  "universe.maps.region": "אזור",
+  "universe.maps.city": "עיר",
+  "universe.maps.building": "מבנה",
+  "universe.maps.interior": "חלל פנימי",
+  "universe.maps.zoomIn": "הגדלה",
+  "universe.maps.zoomOut": "הקטנה",
+  "universe.maps.placeHint": "כדי להציב סיכה יש להקיש על המפה או להשתמש במקשי החצים ובמקש Enter."
 }

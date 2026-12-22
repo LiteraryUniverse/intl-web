@@ -36,5 +36,18 @@
   "universe.createdby": "Dicipta oleh",
   "universe.fanArt.picture": "Imej seni peminat",
   "universe.stories": "Cerita",
-  "universe.stories.otherLanguages": "Dalam bahasa lain"
+  "universe.stories.otherLanguages": "Dalam bahasa lain",
+  "universe.maps": "Peta",
+  "universe.maps.new": "Peta baharu",
+  "universe.maps.empty": "Alam ini belum mempunyai peta.",
+  "universe.maps.rights": "Dengan memuat naik imej ini, anda mengesahkan bahawa anda berhak menggunakannya.",
+  "universe.maps.place": "Letakkan pada peta",
+  "universe.maps.world": "Dunia",
+  "universe.maps.region": "Wilayah",
+  "universe.maps.city": "Bandar",
+  "universe.maps.building": "Bangunan",
+  "universe.maps.interior": "Ruang dalaman",
+  "universe.maps.zoomIn": "Zum masuk",
+  "universe.maps.zoomOut": "Zum keluar",
+  "universe.maps.placeHint": "Ketik peta atau gunakan kekunci anak panah dan Enter untuk meletakkan pin."
 }

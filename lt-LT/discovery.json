@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Įtraukti į norų sąrašą",
+  "wishlist.saved": "Jūsų norų sąraše",
+  "wishlist.drops": "Kainos sumažėjimas",
+  "wishlist.finish": "Kai istorija bus baigta",
   "discovery.row.finishedAt": "Baigta {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {# istorija} few {# istorijos} many {# istorijos} other {# istorijų}}",
   "discover.search.hasComicAdaptation": "Turi mangos ar komikso adaptaciją",

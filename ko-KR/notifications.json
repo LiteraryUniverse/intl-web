@@ -143,6 +143,8 @@
   "notifications.filter.default": "읽지 않음 및 읽음",
   "notification.newMessage": "{count, plural, one {{sender} 님이 메시지를 보냈습니다.} other {{sender} 님이 메시지 #개를 보냈습니다.}}",
   "notification.org.invited": "{inviter} 님이 회원님을 {organization}에 {role}(으)로 초대했습니다.",
+  "notifications.workflow.wishlistPriceDrop": "위시리스트 · 가격 인하",
+  "notifications.workflow.wishlistFinish": "위시리스트 · 이야기가 완결될 때",
   "notifications.workflow.storyFinished": "완결된 스토리",
   "notifications.workflow.organizationInvitation": "조직 초대",
   "notifications.workflow.friendRequest": "친구 요청",

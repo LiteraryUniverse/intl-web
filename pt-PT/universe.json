@@ -36,5 +36,18 @@
   "universe.createdby": "Criado por",
   "universe.fanArt.picture": "Imagem de arte de fã",
   "universe.stories": "Histórias",
-  "universe.stories.otherLanguages": "Noutros idiomas"
+  "universe.stories.otherLanguages": "Noutros idiomas",
+  "universe.maps": "Mapas",
+  "universe.maps.new": "Novo mapa",
+  "universe.maps.empty": "Este universo ainda não tem mapas.",
+  "universe.maps.rights": "Ao carregar esta imagem, confirma que tem o direito de a utilizar.",
+  "universe.maps.place": "Colocar num mapa",
+  "universe.maps.world": "Mundo",
+  "universe.maps.region": "Região",
+  "universe.maps.city": "Cidade",
+  "universe.maps.building": "Edifício",
+  "universe.maps.interior": "Interior",
+  "universe.maps.zoomIn": "Ampliar",
+  "universe.maps.zoomOut": "Reduzir",
+  "universe.maps.placeHint": "Toque no mapa ou utilize as setas e a tecla Enter para colocar um marcador."
 }

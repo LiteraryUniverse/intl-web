@@ -36,5 +36,18 @@
   "universe.createdby": "உருவாக்கியவர்",
   "universe.fanArt.picture": "ரசிகர் ஓவியப் படம்",
   "universe.stories": "கதைகள்",
-  "universe.stories.otherLanguages": "மற்ற மொழிகளில்"
+  "universe.stories.otherLanguages": "மற்ற மொழிகளில்",
+  "universe.maps": "வரைபடங்கள்",
+  "universe.maps.new": "புதிய வரைபடம்",
+  "universe.maps.empty": "இந்தப் பிரபஞ்சத்தில் இன்னும் வரைபடங்கள் இல்லை.",
+  "universe.maps.rights": "இந்தப் படத்தைப் பதிவேற்றுவதன் மூலம் இதைப் பயன்படுத்த உங்களுக்கு உரிமை இருப்பதை உறுதிப்படுத்துகிறீர்கள்.",
+  "universe.maps.place": "வரைபடத்தில் குறிக்கவும்",
+  "universe.maps.world": "உலகம்",
+  "universe.maps.region": "பகுதி",
+  "universe.maps.city": "நகரம்",
+  "universe.maps.building": "கட்டிடம்",
+  "universe.maps.interior": "உட்புறம்",
+  "universe.maps.zoomIn": "பெரிதாக்கு",
+  "universe.maps.zoomOut": "சிறிதாக்கு",
+  "universe.maps.placeHint": "குறியிட வரைபடத்தைத் தட்டவும் அல்லது அம்புக்குறி விசைகளையும் Enter விசையையும் பயன்படுத்தவும்."
 }

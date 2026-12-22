@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Hozzáadás a kívánságlistához",
+  "wishlist.saved": "A kívánságlistádon",
+  "wishlist.drops": "Árcsökkenések",
+  "wishlist.finish": "Amikor a történet elkészül",
   "discovery.row.finishedAt": "Befejezve: {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {# történet} other {# történet}}",
   "discover.search.hasComicAdaptation": "Van manga- vagy képregény-adaptációja",

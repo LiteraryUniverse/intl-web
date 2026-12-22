@@ -36,5 +36,18 @@
   "universe.createdby": "Creato da",
   "universe.fanArt.picture": "Immagine della fan art",
   "universe.stories": "Storie",
-  "universe.stories.otherLanguages": "In altre lingue"
+  "universe.stories.otherLanguages": "In altre lingue",
+  "universe.maps": "Mappe",
+  "universe.maps.new": "Nuova mappa",
+  "universe.maps.empty": "Questo universo non ha ancora mappe.",
+  "universe.maps.rights": "Caricando questa immagine, confermi di avere il diritto di usarla.",
+  "universe.maps.place": "Posiziona su una mappa",
+  "universe.maps.world": "Mondo",
+  "universe.maps.region": "Regione",
+  "universe.maps.city": "Città",
+  "universe.maps.building": "Edificio",
+  "universe.maps.interior": "Interno",
+  "universe.maps.zoomIn": "Ingrandisci",
+  "universe.maps.zoomOut": "Riduci",
+  "universe.maps.placeHint": "Tocca la mappa o usa le frecce e il tasto Invio per posizionare un segnaposto."
 }

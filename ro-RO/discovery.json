@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Adaugă la lista de dorințe",
+  "wishlist.saved": "În lista ta de dorințe",
+  "wishlist.drops": "Scăderi de preț",
+  "wishlist.finish": "Când povestea este terminată",
   "discovery.row.finishedAt": "Finalizată pe {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {# poveste} few {# povești} other {# de povești}}",
   "discover.search.hasComicAdaptation": "Are o adaptare manga sau bandă desenată",

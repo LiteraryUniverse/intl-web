@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "ആഗ്രഹപ്പട്ടികയിൽ ചേർക്കുക",
+  "wishlist.saved": "നിങ്ങളുടെ ആഗ്രഹപ്പട്ടികയിൽ ഉണ്ട്",
+  "wishlist.drops": "വില കുറയുമ്പോൾ",
+  "wishlist.finish": "കഥ പൂർത്തിയാകുമ്പോൾ",
   "discovery.row.finishedAt": "{date, date, medium}-ന് പൂർത്തിയായി",
   "discovery.row.storiesCount": "{num, plural, one {# കഥ} other {# കഥകൾ}}",
   "discover.search.hasComicAdaptation": "മാംഗ അല്ലെങ്കിൽ കോമിക് രൂപാന്തരം ഉണ്ട്",

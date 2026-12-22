@@ -36,5 +36,18 @@
   "universe.createdby": "Створено",
   "universe.fanArt.picture": "Зображення фан-арту",
   "universe.stories": "Історії",
-  "universe.stories.otherLanguages": "Іншими мовами"
+  "universe.stories.otherLanguages": "Іншими мовами",
+  "universe.maps": "Мапи",
+  "universe.maps.new": "Нова мапа",
+  "universe.maps.empty": "У цьому всесвіті ще немає мап.",
+  "universe.maps.rights": "Завантажуючи зображення, ви підтверджуєте своє право на його використання.",
+  "universe.maps.place": "Позначити на мапі",
+  "universe.maps.world": "Світ",
+  "universe.maps.region": "Регіон",
+  "universe.maps.city": "Місто",
+  "universe.maps.building": "Будівля",
+  "universe.maps.interior": "Приміщення",
+  "universe.maps.zoomIn": "Наблизити",
+  "universe.maps.zoomOut": "Віддалити",
+  "universe.maps.placeHint": "Щоб поставити позначку, торкніться карти або скористайтеся клавішами зі стрілками й Enter."
 }

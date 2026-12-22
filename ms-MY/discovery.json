@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Tambah ke senarai hajat",
+  "wishlist.saved": "Dalam senarai hajat anda",
+  "wishlist.drops": "Penurunan harga",
+  "wishlist.finish": "Apabila cerita selesai",
   "discovery.row.finishedAt": "Selesai pada {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, other {# cerita}}",
   "discover.search.hasComicAdaptation": "Mempunyai adaptasi manga atau komik",

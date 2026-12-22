@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Die Änderungen konnten nicht gespeichert werden. Versuchen Sie es erneut.",
   "workshop.inspiration.ask.credits": "Überprüfen Sie Ihr AI-Guthaben oder wählen Sie ein anderes Modell.",
   "workshop.inspiration.ask.record": "Wir nehmen das Modell auf dieser Arbeit auf.",
-  "workshop.inspiration.ask.field": "Dieses Feld ausfüllen"
+  "workshop.inspiration.ask.field": "Dieses Feld ausfüllen",
+  "legal.agreement.ownedAccepted": "Sie bleiben der Eigentümer. · Angenommen am {date}",
+  "legal.outsideProposal.sentOn": "Gesendet · {date}",
+  "legal.outsideProposal.sentText": "Ihre Präsentation und die Lizenzbedingungen wurden an die Organisation gesendet.",
+  "legal.outsideProposal.reviewing": "Die Organisation prüft Ihren Vorschlag",
+  "legal.outsideProposal.reviewingText": "Das Lizenzteam überprüft Ihre Präsentation und die Lizenzbedingungen.",
+  "legal.outsideProposal.decision": "Entscheidung",
+  "legal.outsideProposal.decisionText": "Sie werden in beiden Fällen über die Entscheidung informiert.",
+  "legal.agreement.subscriptionsValue": "Die Vergütung aus dem Creator-Fonds jedes Abos richtet sich danach, wie oft das Werk gelesen wird.",
+  "legal.agreement.translators": "Übersetzer",
+  "legal.outsideProposal.declined": "Datum der Ablehnung: {date}. Deine Arbeit hat sich nicht verändert. Sie können diese Arbeit derselben Organisation erneut in der folgenden Sprache anbieten: {language}. Sie können es ab diesem Datum erneut einreichen: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Sie können einen Vorschlag zurückziehen, während er auf eine Entscheidung wartet. Dadurch wird Platz frei, aber die Einreichung zählt immer noch zu Ihrem monatlichen Limit von {sends} Vorschlägen.",
+  "legal.currentLicence.title": "Aktuelle Lizenz",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Noch keine Organisationslizenzen.} other {Aktive Organisationslizenzen · #}}"
 }

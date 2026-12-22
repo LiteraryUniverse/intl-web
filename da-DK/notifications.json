@@ -143,6 +143,8 @@
   "notifications.filter.default": "Ulæste og læste",
   "notification.newMessage": "{count, plural, one {{sender} har sendt dig en besked.} other {{sender} har sendt dig # beskeder.}}",
   "notification.org.invited": "{inviter} har inviteret dig til at blive medlem af {organization} som {role}.",
+  "notifications.workflow.wishlistPriceDrop": "Ønskeliste · Prisfald",
+  "notifications.workflow.wishlistFinish": "Ønskeliste · Når historien er færdig",
   "notifications.workflow.storyFinished": "Afsluttede historier",
   "notifications.workflow.organizationInvitation": "Organisationsinvitationer",
   "notifications.workflow.friendRequest": "Venneanmodninger",

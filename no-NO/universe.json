@@ -36,5 +36,18 @@
   "universe.createdby": "Opprettet av",
   "universe.fanArt.picture": "Fankunstbilde",
   "universe.stories": "Historier",
-  "universe.stories.otherLanguages": "På andre språk"
+  "universe.stories.otherLanguages": "På andre språk",
+  "universe.maps": "Kart",
+  "universe.maps.new": "Nytt kart",
+  "universe.maps.empty": "Dette universet har ingen kart ennå.",
+  "universe.maps.rights": "Når du laster opp bildet, bekrefter du at du har rett til å bruke det.",
+  "universe.maps.place": "Plasser på et kart",
+  "universe.maps.world": "Verden",
+  "universe.maps.region": "Område",
+  "universe.maps.city": "By",
+  "universe.maps.building": "Bygning",
+  "universe.maps.interior": "Interiør",
+  "universe.maps.zoomIn": "Zoom inn",
+  "universe.maps.zoomOut": "Zoom ut",
+  "universe.maps.placeHint": "Trykk på kartet eller bruk piltastene og Enter for å plassere en nål."
 }

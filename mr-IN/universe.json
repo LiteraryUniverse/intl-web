@@ -36,5 +36,18 @@
   "universe.createdby": "निर्माते",
   "universe.fanArt.picture": "फॅन आर्ट प्रतिमा",
   "universe.stories": "कथा",
-  "universe.stories.otherLanguages": "इतर भाषांमध्ये"
+  "universe.stories.otherLanguages": "इतर भाषांमध्ये",
+  "universe.maps": "नकाशे",
+  "universe.maps.new": "नवीन नकाशा",
+  "universe.maps.empty": "या विश्वात अजून नकाशे नाहीत.",
+  "universe.maps.rights": "हे चित्र अपलोड करून तुम्ही ते वापरण्याचा अधिकार असल्याची पुष्टी करता.",
+  "universe.maps.place": "नकाशावर ठेवा",
+  "universe.maps.world": "जग",
+  "universe.maps.region": "प्रदेश",
+  "universe.maps.city": "शहर",
+  "universe.maps.building": "इमारत",
+  "universe.maps.interior": "आतील भाग",
+  "universe.maps.zoomIn": "मोठे करा",
+  "universe.maps.zoomOut": "लहान करा",
+  "universe.maps.placeHint": "पिन लावण्यासाठी नकाशावर टॅप करा किंवा बाणाच्या कळा आणि Enter वापरा."
 }

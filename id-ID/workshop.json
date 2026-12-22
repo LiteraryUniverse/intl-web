@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Tidak dapat menyimpan perubahan Anda. Coba lagi.",
   "workshop.inspiration.ask.credits": "Periksa saldo AI Anda atau pilih model lain.",
   "workshop.inspiration.ask.record": "Kami merekam model pada pekerjaan ini.",
-  "workshop.inspiration.ask.field": "Isikan medan ini"
+  "workshop.inspiration.ask.field": "Isikan medan ini",
+  "legal.agreement.ownedAccepted": "Kau tetap pemiliknya. · Diterima pada {date}",
+  "legal.outsideProposal.sentOn": "Terkirim · {date}",
+  "legal.outsideProposal.sentText": "Presentasi Anda dan syarat lisensi telah dikirim ke organisasi.",
+  "legal.outsideProposal.reviewing": "Organisasi sedang menilai proposalmu",
+  "legal.outsideProposal.reviewingText": "Tim lisensi meninjau presentasi Anda dan syarat lisensi.",
+  "legal.outsideProposal.decision": "Keputusan",
+  "legal.outsideProposal.decisionText": "Kamu akan diberitahu keputusan dalam kedua kasus.",
+  "legal.agreement.subscriptionsValue": "Pembayaran berasal dari dana untuk para kreator setiap paket dan dihitung berdasarkan jumlah pembacaan.",
+  "legal.agreement.translators": "Penerjemah",
+  "legal.outsideProposal.declined": "Tanggal penolakan: {date}. Kerjamu tidak berubah. Anda dapat menawarkan karya ini ke organisasi yang sama lagi dalam bahasa berikut: {language}. Anda dapat mengirimkannya lagi dari tanggal ini: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Anda dapat menarik kembali proposal saat menunggu keputusan. Ini membebaskan ruang, tapi pengiriman masih dihitung untuk batas bulanan Anda dari {sends} proposal.",
+  "legal.currentLicence.title": "Lisensi saat ini",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Belum ada lisensi organisasi.} other {Lisensi organisasi aktif · #}}"
 }

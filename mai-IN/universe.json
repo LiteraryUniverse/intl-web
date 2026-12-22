@@ -36,5 +36,18 @@
   "universe.createdby": "निर्माता",
   "universe.fanArt.picture": "फैन आर्ट चित्र",
   "universe.stories": "कथा",
-  "universe.stories.otherLanguages": "आन भाषामे"
+  "universe.stories.otherLanguages": "आन भाषामे",
+  "universe.maps": "नक्शासभ",
+  "universe.maps.new": "नव नक्शा",
+  "universe.maps.empty": "एहि ब्रह्माण्डमे एखन धरि कोनो नक्शा नहि अछि।",
+  "universe.maps.rights": "ई चित्र अपलोड कऽ अहाँ पुष्टि करैत छी जे अहाँकेँ एकर उपयोग करबाक अधिकार अछि।",
+  "universe.maps.place": "नक्शापर राखू",
+  "universe.maps.world": "विश्व",
+  "universe.maps.region": "क्षेत्र",
+  "universe.maps.city": "शहर",
+  "universe.maps.building": "भवन",
+  "universe.maps.interior": "भीतरी भाग",
+  "universe.maps.zoomIn": "पैघ करू",
+  "universe.maps.zoomOut": "छोट करू",
+  "universe.maps.placeHint": "पिन लगाबय लेल नक्शा पर टैप करू वा तीरक कुंजी आ Enter प्रयोग करू।"
 }

@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Δεν ήταν δυνατή η αποθήκευση των αλλαγών σας. Δοκιμάστε ξανά.",
   "workshop.inspiration.ask.credits": "Ελέγξτε την ισορροπία σας ή επιλέξτε ένα άλλο μοντέλο.",
   "workshop.inspiration.ask.record": "Καταγράφουμε το μοντέλο σε αυτό το έργο.",
-  "workshop.inspiration.ask.field": "Συμπληρώστε αυτό το πεδίο"
+  "workshop.inspiration.ask.field": "Συμπληρώστε αυτό το πεδίο",
+  "legal.agreement.ownedAccepted": "Παραμένετε ο ιδιοκτήτης. · Έγινε αποδεκτή στις {date}",
+  "legal.outsideProposal.sentOn": "Απεσταλμένες · {date}",
+  "legal.outsideProposal.sentText": "Η παρουσίασή σας και οι όροι άδειας χρήσης στάλθηκαν στον οργανισμό.",
+  "legal.outsideProposal.reviewing": "Ο οργανισμός εξετάζει την πρότασή σας",
+  "legal.outsideProposal.reviewingText": "Η ομάδα αδειοδότησης εξετάζει την παρουσίασή σας και τους όρους της άδειας χρήσης.",
+  "legal.outsideProposal.decision": "Απόφαση",
+  "legal.outsideProposal.decisionText": "Θα ενημερωθείτε για την απόφαση σε κάθε περίπτωση.",
+  "legal.agreement.subscriptionsValue": "Οι πληρωμές προέρχονται από το ταμείο δημιουργών κάθε προγράμματος και εξαρτώνται από τον αριθμό των αναγνώσεων.",
+  "legal.agreement.translators": "Μεταφραστές",
+  "legal.outsideProposal.declined": "Ημερομηνία απόρριψης: {date}. Η δουλειά σου δεν έχει αλλάξει. Μπορείτε να προσφέρετε αυτή τη δουλειά στον ίδιο οργανισμό ξανά στην ακόλουθη γλώσσα: {language}. Μπορείτε να την υποβάλετε ξανά από αυτή την ημερομηνία: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Μπορείτε να αποσύρετε μια πρόταση ενώ αναμένεται η λήψη απόφασης. Αυτό ελευθερώνει χώρο, αλλά η υποβολή εξακολουθεί να υπολογίζεται στο μηνιαίο όριο των {sends} προτάσεων.",
+  "legal.currentLicence.title": "Τρέχουσα άδεια χρήσης",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Δεν υπάρχουν άδειες οργανισμού ακόμα.} other {Ενεργές άδειες οργανισμού · #}}"
 }

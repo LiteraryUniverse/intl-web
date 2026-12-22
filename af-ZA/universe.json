@@ -36,5 +36,18 @@
   "universe.createdby": "Geskep deur",
   "universe.fanArt.picture": "Aanhangerkunsprent",
   "universe.stories": "Stories",
-  "universe.stories.otherLanguages": "In ander tale"
+  "universe.stories.otherLanguages": "In ander tale",
+  "universe.maps": "Kaarte",
+  "universe.maps.new": "Nuwe kaart",
+  "universe.maps.empty": "Hierdie heelal het nog geen kaarte nie.",
+  "universe.maps.rights": "Deur hierdie prent op te laai, bevestig jy dat jy die reg het om dit te gebruik.",
+  "universe.maps.place": "Plaas op ’n kaart",
+  "universe.maps.world": "Wêreld",
+  "universe.maps.region": "Streek",
+  "universe.maps.city": "Stad",
+  "universe.maps.building": "Gebou",
+  "universe.maps.interior": "Binnekant",
+  "universe.maps.zoomIn": "Zoem in",
+  "universe.maps.zoomOut": "Zoem uit",
+  "universe.maps.placeHint": "Tik op die kaart of gebruik die pyltjies en Enter om ’n speld te plaas."
 }

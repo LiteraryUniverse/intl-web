@@ -36,5 +36,18 @@
   "universe.createdby": "បង្កើតដោយ",
   "universe.fanArt.picture": "រូបភាពស្នាដៃអ្នកគាំទ្រ",
   "universe.stories": "រឿង",
-  "universe.stories.otherLanguages": "ជាភាសាផ្សេងទៀត"
+  "universe.stories.otherLanguages": "ជាភាសាផ្សេងទៀត",
+  "universe.maps": "ផែនទី",
+  "universe.maps.new": "ផែនទីថ្មី",
+  "universe.maps.empty": "ចក្រវាលនេះមិនទាន់មានផែនទីនៅឡើយទេ។",
+  "universe.maps.rights": "ការបង្ហោះរូបភាពនេះបញ្ជាក់ថាអ្នកមានសិទ្ធិប្រើវា។",
+  "universe.maps.place": "ដាក់លើផែនទី",
+  "universe.maps.world": "ពិភពលោក",
+  "universe.maps.region": "តំបន់",
+  "universe.maps.city": "ទីក្រុង",
+  "universe.maps.building": "អគារ",
+  "universe.maps.interior": "ផ្នែកខាងក្នុង",
+  "universe.maps.zoomIn": "ពង្រីក",
+  "universe.maps.zoomOut": "បង្រួម",
+  "universe.maps.placeHint": "ប៉ះផែនទី ឬប្រើគ្រាប់ចុចព្រួញ និង Enter ដើម្បីដាក់ម្ជុលសម្គាល់។"
 }

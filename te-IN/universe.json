@@ -36,5 +36,18 @@
   "universe.createdby": "సృష్టించినవారు",
   "universe.fanArt.picture": "ఫ్యాన్ ఆర్ట్ చిత్రం",
   "universe.stories": "కథలు",
-  "universe.stories.otherLanguages": "ఇతర భాషల్లో"
+  "universe.stories.otherLanguages": "ఇతర భాషల్లో",
+  "universe.maps": "పటాలు",
+  "universe.maps.new": "కొత్త పటం",
+  "universe.maps.empty": "ఈ విశ్వంలో ఇంకా పటాలు లేవు.",
+  "universe.maps.rights": "ఈ చిత్రాన్ని అప్‌లోడ్ చేయడం ద్వారా దీన్ని ఉపయోగించే హక్కు మీకు ఉందని నిర్ధారిస్తున్నారు.",
+  "universe.maps.place": "పటంలో ఉంచండి",
+  "universe.maps.world": "ప్రపంచం",
+  "universe.maps.region": "ప్రాంతం",
+  "universe.maps.city": "నగరం",
+  "universe.maps.building": "భవనం",
+  "universe.maps.interior": "లోపలి భాగం",
+  "universe.maps.zoomIn": "పెద్దది చేయి",
+  "universe.maps.zoomOut": "చిన్నది చేయి",
+  "universe.maps.placeHint": "పిన్ ఉంచడానికి మ్యాప్‌పై నొక్కండి లేదా బాణం కీలను, Enter కీని ఉపయోగించండి."
 }

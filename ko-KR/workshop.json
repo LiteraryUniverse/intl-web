@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "변경 사항을 저장할 수 없습니다. 다시 시도하십시오.",
   "workshop.inspiration.ask.credits": "AI 밸런스를 확인하거나 다른 모델을 선택합니다.",
   "workshop.inspiration.ask.record": "이 작품에서 모델을 기록합니다.",
-  "workshop.inspiration.ask.field": "이 필드를 작성하십시오"
+  "workshop.inspiration.ask.field": "이 필드를 작성하십시오",
+  "legal.agreement.ownedAccepted": "당신은 소유자가 남아 있습니다. · {date}에 수락됨",
+  "legal.outsideProposal.sentOn": "제안 발송 · {date}",
+  "legal.outsideProposal.sentText": "프레젠테이션과 라이선스 약관이 조직에 전송되었습니다.",
+  "legal.outsideProposal.reviewing": "조직이 제안서를 검토 중입니다.",
+  "legal.outsideProposal.reviewingText": "라이선싱 팀이 프레젠테이션과 라이센스 조건을 검토합니다.",
+  "legal.outsideProposal.decision": "결정",
+  "legal.outsideProposal.decisionText": "어느 경우든 결정에 대해 통지를 받게 됩니다.",
+  "legal.agreement.subscriptionsValue": "읽은 횟수에 따라 각 구독 요금제의 창작자 기금에서 수익을 지급받습니다.",
+  "legal.agreement.translators": "번역자들",
+  "legal.outsideProposal.declined": "거부 날짜: {date}. 당신의 일은 변하지 않았습니다. 다음 언어로 같은 단체에 이 작품을 다시 제안할 수 있습니다: {language}. 이 날짜부터 다시 제출할 수 있습니다. {retry}.",
+  "legal.outsideProposal.withdrawNote": "결정을 기다리는 동안 제안을 철회할 수 있습니다. 이렇게 하면 공간이 늘어나지만, 제출된 제안서는 여전히 {sends}개의 제안서로 구성된 월간 제한에 포함됩니다.",
+  "legal.currentLicence.title": "현재 라이선스",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {아직 조직 라이선스가 없습니다.} other {활성 조직 라이선스 · #}}"
 }

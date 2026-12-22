@@ -36,5 +36,18 @@
   "universe.createdby": "Ginawa ni",
   "universe.fanArt.picture": "Larawan ng fan art",
   "universe.stories": "Mga kuwento",
-  "universe.stories.otherLanguages": "Sa ibang mga wika"
+  "universe.stories.otherLanguages": "Sa ibang mga wika",
+  "universe.maps": "Mga mapa",
+  "universe.maps.new": "Bagong mapa",
+  "universe.maps.empty": "Wala pang mapa ang unibersong ito.",
+  "universe.maps.rights": "Sa pag-upload ng larawang ito, kinukumpirma mong may karapatan kang gamitin ito.",
+  "universe.maps.place": "Ilagay sa mapa",
+  "universe.maps.world": "Mundo",
+  "universe.maps.region": "Rehiyon",
+  "universe.maps.city": "Lungsod",
+  "universe.maps.building": "Gusali",
+  "universe.maps.interior": "Loob",
+  "universe.maps.zoomIn": "Mag-zoom in",
+  "universe.maps.zoomOut": "Mag-zoom out",
+  "universe.maps.placeHint": "I-tap ang mapa o gamitin ang mga arrow key at Enter para maglagay ng pin."
 }

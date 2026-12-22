@@ -36,5 +36,18 @@
   "universe.createdby": "Vytvoril",
   "universe.fanArt.picture": "Obrázok fanúšikovského diela",
   "universe.stories": "Príbehy",
-  "universe.stories.otherLanguages": "V iných jazykoch"
+  "universe.stories.otherLanguages": "V iných jazykoch",
+  "universe.maps": "Mapy",
+  "universe.maps.new": "Nová mapa",
+  "universe.maps.empty": "Tento vesmír zatiaľ nemá žiadne mapy.",
+  "universe.maps.rights": "Nahraním obrázka potvrdzujete, že máte právo ho použiť.",
+  "universe.maps.place": "Umiestniť na mapu",
+  "universe.maps.world": "Svet",
+  "universe.maps.region": "Oblasť",
+  "universe.maps.city": "Mesto",
+  "universe.maps.building": "Budova",
+  "universe.maps.interior": "Interiér",
+  "universe.maps.zoomIn": "Priblížiť",
+  "universe.maps.zoomOut": "Oddialiť",
+  "universe.maps.placeHint": "Značku umiestnite ťuknutím na mapu alebo pomocou šípok a klávesu Enter."
 }

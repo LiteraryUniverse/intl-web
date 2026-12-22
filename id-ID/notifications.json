@@ -143,6 +143,8 @@
   "notifications.filter.default": "Belum dibaca & sudah dibaca",
   "notification.newMessage": "{count, plural, other {{sender} mengirimi Anda # pesan.}}",
   "notification.org.invited": "{inviter} mengundang Anda untuk bergabung dengan {organization} sebagai {role}.",
+  "notifications.workflow.wishlistPriceDrop": "Daftar Keinginan · Penurunan harga",
+  "notifications.workflow.wishlistFinish": "Daftar Keinginan · Saat cerita selesai",
   "notifications.workflow.storyFinished": "Cerita yang selesai",
   "notifications.workflow.organizationInvitation": "Undangan organisasi",
   "notifications.workflow.friendRequest": "Permintaan pertemanan",
