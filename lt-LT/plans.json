@@ -185,8 +185,6 @@
   "plan.button.chooseNow": "Pasirinkite savo „Literary Universe“ planą dabar",
   "plans.subscription.manage": "Valdyti prenumeratą",
   "plans.taxMayApply": "* Gali būti taikoma PVM ir kiti vietiniai mokesčiai",
-  "plans.faq.crypto": "Ar siūlote kriptovaliutų mokėjimus?",
-  "plans.faq.cryptoAnswer": "Taip, dirbame šiuo klausimu. Mes esame dideli „Web3“ gerbėjai ir ieškome būdų, kaip integruoti „Web3“ į platformą artimiausioje ateityje. Šiuo metu leidžiame prisijungti su „Web3“ ir siekiame plėsti šią paslaugą, ypač atlyginimo kūrėjams ir galimybės kūrėjams pasirinkti visas galimas mokėjimo parinktis, kurias jie nori priimti, atžvilgiu.",
   "plans.subscribed.updating": "Gali užtrukti šiek tiek laiko, kol atnaujinsime jūsų prenumeratos informaciją. Dėkojame už kantrybę!",
   "stripeConnect.settings.title": "Mokėjimų nustatymai",
   "stripeConnect.settings.intro": "Jei norite gauti lėšas arba parduoti per „Literary Universe“, turite sukurti „Stripe“ paskyrą per žemiau esantį mygtuką.",
@@ -772,5 +770,11 @@
   "plans.sale.month": "Pirmas mėnuo",
   "plans.sale.credit": "Įskaityta už nepanaudotą laiką",
   "plans.sale.resend": "Grąžintas dovanas galima tik išsiųsti dar kartą.",
-  "plans.sale.deferred": "Pradėti apmokestinti po dovanos ar bandomojo laikotarpio"
+  "plans.sale.deferred": "Pradėti apmokestinti po dovanos ar bandomojo laikotarpio",
+  "plans.sale.banner.title": "{discount} nuolaida: {tiers}",
+  "plans.sale.banner.gifts": "{discount} nuolaida dovanojamoms narystėms",
+  "plans.sale.banner.terms": "{terms, select, year {Pirmiems metams.} month {Pirmam mėnesiui.} other {Pirmam mėnesiui arba metams.}}",
+  "plans.sale.banner.until": "Pasiūlymas galioja iki {date}.",
+  "plans.sale.banner.plans": "Žiūrėti planus",
+  "plans.sale.chargedOn": "Mokestis bus nuskaičiuotas {date}"
 }

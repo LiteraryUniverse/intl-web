@@ -185,8 +185,6 @@
   "plan.button.chooseNow": "Escolha agora o seu plano do Literary Universe",
   "plans.subscription.manage": "Gerenciar assinatura",
   "plans.taxMayApply": "* Impostos e taxas locais podem ser aplicáveis",
-  "plans.faq.crypto": "Você oferecerá pagamentos com criptomoedas?",
-  "plans.faq.cryptoAnswer": "Sim, estamos trabalhando nisso. Somos grandes fãs do Web3 e estamos procurando maneiras de integrar o Web3 na plataforma em um futuro próximo. Atualmente, permitimos o login com Web3 e estamos buscando expandir essa oferta, especialmente quando se trata de fornecer compensação aos criadores e dar aos criadores a capacidade de escolher todas as opções de pagamento possíveis que desejam aceitar.",
   "plans.subscribed.updating": "Pode levar um pouco para atualizar as informações de sua assinatura. Agradecemos sua paciência!",
   "stripeConnect.settings.title": "Configurações de Pagamentos",
   "stripeConnect.settings.intro": "Se você deseja receber fundos ou vender através do Literary Universe, é necessário criar uma conta no Stripe através do botão abaixo.",
@@ -772,5 +770,11 @@
   "plans.sale.month": "Primeiro mês",
   "plans.sale.credit": "Crédito pelo tempo não utilizado",
   "plans.sale.resend": "As ofertas devolvidas só podem ser reenviadas.",
-  "plans.sale.deferred": "Iniciar a faturação após a oferta ou o período experimental"
+  "plans.sale.deferred": "Iniciar a faturação após a oferta ou o período experimental",
+  "plans.sale.banner.title": "{discount} de desconto em {tiers}",
+  "plans.sale.banner.gifts": "{discount} de desconto em adesões de oferta",
+  "plans.sale.banner.terms": "{terms, select, year {No seu primeiro ano.} month {No seu primeiro mês.} other {No seu primeiro mês ou ano.}}",
+  "plans.sale.banner.until": "Oferta válida até {date}.",
+  "plans.sale.banner.plans": "Ver planos",
+  "plans.sale.chargedOn": "Cobrança a {date}"
 }

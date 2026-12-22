@@ -185,8 +185,6 @@
   "plan.button.chooseNow": "Válassza ki a Literary Universe tervét most",
   "plans.subscription.manage": "Előfizetés kezelése",
   "plans.taxMayApply": "* Az ÁFA és más helyi adók érvényesek lehetnek",
-  "plans.faq.crypto": "Felajánl crypto fizetést?",
-  "plans.faq.cryptoAnswer": "Igen, dolgozunk rajta. Nagy rajongói vagyunk a Web3-nak, és a közeljövőben szeretnénk integrálni a platformba. Jelenleg lehetőséget biztosítunk a Web3-mal történő bejelentkezésre, és szeretnénk bővíteni ezt a lehetőséget, különösen a készítők kompenzációjának biztosítása és a készítőknek a kívánt összes fizetési lehetőség kiválasztásának lehetősége terén.",
   "plans.subscribed.updating": "Egy kicsit tart, hogy frissítse az előfizetési információit. Köszönjük a türelmét!",
   "stripeConnect.settings.title": "Kifizetési beállítások",
   "stripeConnect.settings.intro": "Ha szeretne pénzt kapni vagy értékesíteni a Literary Universe-n keresztül, létre kell hoznia egy Stripe fiókot a lenti gomb segítségével.",
@@ -772,5 +770,11 @@
   "plans.sale.month": "Első hónap",
   "plans.sale.credit": "Jóváírás a fel nem használt időre",
   "plans.sale.resend": "A visszaküldött ajándékokat csak újra elküldeni lehet.",
-  "plans.sale.deferred": "Számlázás indítása az ajándék vagy a próbaidő után"
+  "plans.sale.deferred": "Számlázás indítása az ajándék vagy a próbaidő után",
+  "plans.sale.banner.title": "{discount} kedvezmény: {tiers}",
+  "plans.sale.banner.gifts": "{discount} kedvezmény az ajándéktagságokra",
+  "plans.sale.banner.terms": "{terms, select, year {Az első évre.} month {Az első hónapra.} other {Az első hónapra vagy évre.}}",
+  "plans.sale.banner.until": "Az ajánlat vége: {date}.",
+  "plans.sale.banner.plans": "Csomagok megtekintése",
+  "plans.sale.chargedOn": "Terhelés dátuma: {date}"
 }

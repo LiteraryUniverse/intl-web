@@ -185,8 +185,6 @@
   "plan.button.chooseNow": "Valige oma Literary Universe'i plaan kohe",
   "plans.subscription.manage": "Halda tellimust",
   "plans.taxMayApply": "* VÕI ja muud kohalikud maksud võivad kehtida",
-  "plans.faq.crypto": "Kas te pakute krüptoraha makseid?",
-  "plans.faq.cryptoAnswer": "Jah, me töötame selle kallal. Oleme suured Web3 fännid ja otsime võimalusi Web3 integreerimiseks platvormi lähitulevikus. Hetkel lubame sisselogimist Web3-ga ja soovime seda pakkumist laiendada, eriti seoses loojatele hüvitiste pakkumise ja loojatele kõigi soovitud makseviiside valimise võimalusega.",
   "plans.subscribed.updating": "Teie tellimusteabe värskendamine võib võtta veidi aega. Täname kannatlikkuse eest!",
   "stripeConnect.settings.title": "Väljamakse seaded",
   "stripeConnect.settings.intro": "Kui soovite saada raha või müüa läbi Literary Universe, peate looma Stripe'i konto alloleva nupu kaudu.",
@@ -772,5 +770,11 @@
   "plans.sale.month": "Esimene kuu",
   "plans.sale.credit": "Krediit kasutamata aja eest",
   "plans.sale.resend": "Tagastatud kingitusi saab ainult uuesti saata.",
-  "plans.sale.deferred": "Alusta arveldamist pärast kingi- või prooviperioodi"
+  "plans.sale.deferred": "Alusta arveldamist pärast kingi- või prooviperioodi",
+  "plans.sale.banner.title": "{discount} allahindlust: {tiers}",
+  "plans.sale.banner.gifts": "{discount} allahindlust kingitavatele liikmesustele",
+  "plans.sale.banner.terms": "{terms, select, year {Esimesel aastal.} month {Esimesel kuul.} other {Esimesel kuul või aastal.}}",
+  "plans.sale.banner.until": "Pakkumine kehtib kuni {date}.",
+  "plans.sale.banner.plans": "Vaata pakette",
+  "plans.sale.chargedOn": "Makse võetakse {date}"
 }

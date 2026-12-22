@@ -185,8 +185,6 @@
   "plan.button.chooseNow": "હમણાં જ તમારો Literary Universe પ્લાન પસંદ કરો",
   "plans.subscription.manage": "સબ્સ્ક્રિપ્શન મેનેજ કરો",
   "plans.taxMayApply": "* VAT અને અન્ય સ્થાનિક કર લાગુ પડી શકે છે",
-  "plans.faq.crypto": "શું તમે ક્રિપ્ટો ચુકવણીઓ આપશો?",
-  "plans.faq.cryptoAnswer": "હા, અમે તેના પર કામ કરી રહ્યા છીએ. અમે Web3 ના મોટા ચાહકો છીએ અને નજીકના ભવિષ્યમાં પ્લેટફોર્મમાં Web3 ને સંકલિત કરવાની રીતો શોધી રહ્યા છીએ. હાલમાં અમે Web3 સાથે લૉગિનની મંજૂરી આપીએ છીએ અને આ સુવિધાને વિસ્તારવા માંગીએ છીએ, ખાસ કરીને સર્જકોને વળતર આપવા અને સર્જકોને તેઓ સ્વીકારવા માંગતા તમામ સંભવિત ચુકવણી વિકલ્પો પસંદ કરવાની ક્ષમતા આપવાના સંદર્ભમાં.",
   "plans.subscribed.updating": "તમારી સબ્સ્ક્રિપ્શન માહિતી અપડેટ થવામાં થોડો સમય લાગી શકે છે. તમારી ધીરજ બદલ આભાર!",
   "stripeConnect.settings.title": "પેઆઉટ સેટિંગ્સ",
   "stripeConnect.settings.intro": "જો તમે Literary Universe દ્વારા ભંડોળ મેળવવા અથવા વેચાણ કરવા માંગતા હો, તો તમારે નીચેના બટન દ્વારા Stripe એકાઉન્ટ બનાવવું પડશે.",
@@ -772,5 +770,11 @@
   "plans.sale.month": "પ્રથમ મહિનો",
   "plans.sale.credit": "વણવપરાયેલા સમયની જમા રકમ",
   "plans.sale.resend": "પરત આવેલી ભેટો ફક્ત ફરી મોકલી શકાય છે.",
-  "plans.sale.deferred": "ભેટ અથવા અજમાયશ પછી બિલ શરૂ કરો"
+  "plans.sale.deferred": "ભેટ અથવા અજમાયશ પછી બિલ શરૂ કરો",
+  "plans.sale.banner.title": "{tiers} પર {discount} છૂટ",
+  "plans.sale.banner.gifts": "ભેટ સભ્યપદ પર {discount} છૂટ",
+  "plans.sale.banner.terms": "{terms, select, year {તમારા પ્રથમ વર્ષ પર.} month {તમારા પ્રથમ મહિના પર.} other {તમારા પ્રથમ મહિના અથવા વર્ષ પર.}}",
+  "plans.sale.banner.until": "ઑફર {date} સુધી માન્ય છે.",
+  "plans.sale.banner.plans": "પ્લાન જુઓ",
+  "plans.sale.chargedOn": "{date}ના રોજ ચાર્જ કરવામાં આવશે"
 }

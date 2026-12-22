@@ -115,5 +115,19 @@
   "audiobook.whereToListen": "收聽管道",
   "audiobook.team.members": "團隊成員",
   "audiobook.team.noMembers": "尚無團隊成員。",
-  "audiobook.orgFeatureDisabled": "此組織未啟用有聲書。"
+  "audiobook.orgFeatureDisabled": "此組織未啟用有聲書。",
+  "audiobook.narration.what": "朗讀內容",
+  "audiobook.narration.voices": "聲音",
+  "audiobook.narration.generate": "產生旁白",
+  "audiobook.narration.rights": "我有權使用 AI 語音朗讀此文字。",
+  "audiobook.narration.attach": "附加音訊",
+  "audiobook.narration.stability": "穩定度",
+  "audiobook.narration.similarity": "相似度",
+  "audiobook.narration.changed": "文字已變更",
+  "audiobook.narration.existing": "現有音訊",
+  "audiobook.narration.cost": "產生和重試時會將文字傳送至 ElevenLabs，並可能消耗點數。",
+  "audiobook.narration.limit": "章節過長",
+  "audiobook.narration.credits": "ElevenLabs 點數已用完",
+  "audiobook.narration.rate": "請求過多，請稍後再試。",
+  "audiobook.narration.unconfirmed": "尚未確認音訊是否產生。ElevenLabs 可能已扣款。"
 }

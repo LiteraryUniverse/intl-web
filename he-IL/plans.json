@@ -185,8 +185,6 @@
   "plan.button.chooseNow": "בחר את תוכנית Literary Universe שלך עכשיו",
   "plans.subscription.manage": "ניהול מנוי",
   "plans.taxMayApply": "* עשרות מע\"מ ומסים מקומיים נוספים עשויים להחול",
-  "plans.faq.crypto": "האם תציעו תשלומים בקריפטו?",
-  "plans.faq.cryptoAnswer": "כן, אנחנו עובדים על זה. אנחנו מעריכים מאוד את Web3 ומחפשים דרכים לשלב את Web3 לתוך הפלטפורמה בעתיד הקרוב. כרגע אנחנו מאפשרים התחברות עם Web3 ואנחנו מחפשים להרחיב את ההצעה הזו במיוחד כאשר מדובר בתשלום פיצויים ליוצרים ובאפשרות של היוצרים לבחור את כל אפשרויות התשלום האפשריות שהם רוצים לקבל.",
   "plans.subscribed.updating": "עשוי לקחת קצת זמן לעדכן את מידע המנוי שלך. תודה על הסבלנות!",
   "stripeConnect.settings.title": "הגדרות העברות",
   "stripeConnect.settings.intro": "אם ברצונך לקבל כספים או למכור דרך Literary Universe, עליך ליצור חשבון ב־Stripe באמצעות הכפתור למטה.",
@@ -772,5 +770,11 @@
   "plans.sale.month": "חודש ראשון",
   "plans.sale.credit": "זיכוי על זמן שלא נוצל",
   "plans.sale.resend": "מתנות שהוחזרו ניתנות לשליחה חוזרת בלבד.",
-  "plans.sale.deferred": "התחלת החיוב לאחר המתנה או תקופת הניסיון"
+  "plans.sale.deferred": "התחלת החיוב לאחר המתנה או תקופת הניסיון",
+  "plans.sale.banner.title": "הנחה של {discount} על {tiers}",
+  "plans.sale.banner.gifts": "הנחה של {discount} על חברות במתנה",
+  "plans.sale.banner.terms": "{terms, select, year {בשנה הראשונה.} month {בחודש הראשון.} other {בחודש או בשנה הראשונים.}}",
+  "plans.sale.banner.until": "המבצע מסתיים ב־{date}.",
+  "plans.sale.banner.plans": "צפייה במסלולים",
+  "plans.sale.chargedOn": "החיוב יתבצע ב־{date}"
 }

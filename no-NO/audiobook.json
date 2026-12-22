@@ -115,5 +115,19 @@
   "audiobook.whereToListen": "Hvor du kan lytte",
   "audiobook.team.members": "Teammedlemmer",
   "audiobook.team.noMembers": "Ingen teammedlemmer ennå.",
-  "audiobook.orgFeatureDisabled": "Lydbøker er ikke aktivert for denne organisasjonen."
+  "audiobook.orgFeatureDisabled": "Lydbøker er ikke aktivert for denne organisasjonen.",
+  "audiobook.narration.what": "Hva skal leses opp?",
+  "audiobook.narration.voices": "Stemmer",
+  "audiobook.narration.generate": "Generer opplesning",
+  "audiobook.narration.rights": "Jeg har rett til å få denne teksten lest opp med KI-stemmer.",
+  "audiobook.narration.attach": "Legg ved lyd",
+  "audiobook.narration.stability": "Stabilitet",
+  "audiobook.narration.similarity": "Likhet",
+  "audiobook.narration.changed": "Teksten er endret",
+  "audiobook.narration.existing": "Eksisterende lyd",
+  "audiobook.narration.cost": "Generering og nye forsøk sender tekst til ElevenLabs og kan bruke kreditter.",
+  "audiobook.narration.limit": "Kapittelet er for langt",
+  "audiobook.narration.credits": "Ingen ElevenLabs-kreditter igjen",
+  "audiobook.narration.rate": "For mange forespørsler. Prøv igjen senere.",
+  "audiobook.narration.unconfirmed": "Lyden er ikke bekreftet. ElevenLabs kan ha belastet kontoen din."
 }

@@ -185,8 +185,6 @@
   "plan.button.chooseNow": "Velg ditt Literary Universe-abonnement nå",
   "plans.subscription.manage": "Administrer abonnement",
   "plans.taxMayApply": "* MVA og andre lokale skatter kan tilkomme",
-  "plans.faq.crypto": "Vil du tilby kryptobetalinger?",
-  "plans.faq.cryptoAnswer": "Ja, vi jobber med det. Vi er store fans av Web3 og ser etter måter å integrere Web3 i plattformen i nær fremtid. Vi tillater for øyeblikket innlogging med Web3, og vi ser etter å utvide dette tilbudet spesielt når det gjelder å gi kompensasjon til skapere og gi skaperne muligheten til å velge alle mulige betalingsalternativer de ønsker å godta.",
   "plans.subscribed.updating": "Det kan ta litt tid å oppdatere abonnementsinformasjonen din. Takk for tålmodigheten din!",
   "stripeConnect.settings.title": "Innstillinger for utbetalinger",
   "stripeConnect.settings.intro": "Hvis du ønsker å motta midler eller selge gjennom Literary Universe, må du opprette en Stripe-konto via knappen nedenfor.",
@@ -772,5 +770,11 @@
   "plans.sale.month": "Første måned",
   "plans.sale.credit": "Tilgodebeløp for ubrukt tid",
   "plans.sale.resend": "Returnerte gaver kan bare sendes på nytt.",
-  "plans.sale.deferred": "Start fakturering etter gave- eller prøveperioden"
+  "plans.sale.deferred": "Start fakturering etter gave- eller prøveperioden",
+  "plans.sale.banner.title": "{discount} rabatt på {tiers}",
+  "plans.sale.banner.gifts": "{discount} rabatt på gavemedlemskap",
+  "plans.sale.banner.terms": "{terms, select, year {Gjelder ditt første år.} month {Gjelder din første måned.} other {Gjelder din første måned eller ditt første år.}}",
+  "plans.sale.banner.until": "Tilbudet utløper {date}.",
+  "plans.sale.banner.plans": "Se abonnementer",
+  "plans.sale.chargedOn": "Belastes {date}"
 }

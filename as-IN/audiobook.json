@@ -115,5 +115,19 @@
   "audiobook.team.you": "আপুনি",
   "audiobook.whereToListen": "ক'ত শুনিব",
   "audiobook.team.members": "দলৰ সদস্য",
-  "audiobook.team.noMembers": "এতিয়ালৈকে দলৰ কোনো সদস্য নাই।"
+  "audiobook.team.noMembers": "এতিয়ালৈকে দলৰ কোনো সদস্য নাই।",
+  "audiobook.narration.what": "কি পঢ়িব",
+  "audiobook.narration.voices": "কণ্ঠসমূহ",
+  "audiobook.narration.generate": "কথন সৃষ্টি কৰক",
+  "audiobook.narration.rights": "মোৰ এই পাঠ এআই কণ্ঠেৰে পঢ়োৱাৰ অধিকাৰ আছে।",
+  "audiobook.narration.attach": "অডিঅ’ সংলগ্ন কৰক",
+  "audiobook.narration.stability": "স্থিৰতা",
+  "audiobook.narration.similarity": "সাদৃশ্য",
+  "audiobook.narration.changed": "পাঠ সলনি হৈছে",
+  "audiobook.narration.existing": "বৰ্তমানৰ অডিঅ’",
+  "audiobook.narration.cost": "সৃষ্টি আৰু পুনৰ চেষ্টাৰ সময়ত পাঠ ElevenLabs লৈ পঠিওৱা হয় আৰু ক্ৰেডিট খৰচ হ’ব পাৰে।",
+  "audiobook.narration.limit": "অধ্যায়টো অতি দীঘল",
+  "audiobook.narration.credits": "ElevenLabs ক্ৰেডিট শেষ",
+  "audiobook.narration.rate": "অত্যধিক অনুৰোধ। পিছত পুনৰ চেষ্টা কৰক।",
+  "audiobook.narration.unconfirmed": "অডিঅ’ নিশ্চিত হোৱা নাই। ElevenLabs-এ মাচুল লোৱা হ’ব পাৰে।"
 }

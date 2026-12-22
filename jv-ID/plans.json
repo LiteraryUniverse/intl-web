@@ -185,8 +185,6 @@
   "plan.button.chooseNow": "Pilih paket Literary Universe sampeyan saiki",
   "plans.subscription.manage": "Atur langganan",
   "plans.taxMayApply": "* PPN lan pajak lokal liyane bisa uga laku",
-  "plans.faq.crypto": "Apa sampeyan bakal nawakake pambayaran kripto?",
-  "plans.faq.cryptoAnswer": "Ya, kita lagi nggarap. Kita penggemar gedhe Web3 lan kita lagi nggoleki cara kanggo nggabungake Web3 menyang platform ing wektu cedhak. Saiki kita ngidinake mlebu nganggo Web3 lan kita arep ngembangake tawaran iki utamane babagan menehi ganjaran marang kreator lan menehi kreator kemampuan milih kabeh pilihan pambayaran sing arep ditampa.",
   "plans.subscribed.updating": "Bisa uga butuh sawetara wektu kanggo nganyari informasi langganan sampeyan. Matur nuwun kanggo kasabarane!",
   "stripeConnect.settings.title": "Setelan pambayaran metu",
   "stripeConnect.settings.intro": "Yen sampeyan arep nampa dana utawa ngedol liwat Literary Universe, sampeyan kudu nggawe akun Stripe liwat tombol ing ngisor iki.",
@@ -772,5 +770,11 @@
   "plans.sale.month": "Sasi kapisan",
   "plans.sale.credit": "Kredit kanggo wektu sing ora dienggo",
   "plans.sale.resend": "Bebungah sing dibalekake mung bisa dikirim maneh.",
-  "plans.sale.deferred": "Miwiti tagihan sawise bebungah utawa uji coba"
+  "plans.sale.deferred": "Miwiti tagihan sawise bebungah utawa uji coba",
+  "plans.sale.banner.title": "Diskon {discount} kanggo {tiers}",
+  "plans.sale.banner.gifts": "Diskon {discount} kanggo keanggotaan bebungah",
+  "plans.sale.banner.terms": "{terms, select, year {Kanggo taun kapisan.} month {Kanggo sasi kapisan.} other {Kanggo sasi utawa taun kapisan.}}",
+  "plans.sale.banner.until": "Tawaran rampung ing {date}.",
+  "plans.sale.banner.plans": "Deleng paket",
+  "plans.sale.chargedOn": "Ditagih ing {date}"
 }
