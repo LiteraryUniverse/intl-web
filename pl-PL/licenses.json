@@ -164,5 +164,7 @@
   "licensing.organizations.curation": "Licencja daje Ci prawo, a nie obowiązek, włączenia dzieła do swoich subskrypcji: sam decydujesz, które licencjonowane dzieła trafią do którego poziomu, a które zostaną w katalogu wyłącznie na sprzedaż. Wycofanie dzieła z subskrypcji również trwa {days} dni, więc czytelnicy nigdy nie tracą dostępu bez uprzedzenia.",
   "licensing.readers.title": "Dla czytelników",
   "licensing.readers.body": "Gdy dzieło ma opuścić licencję lub subskrypcję organizacji, co najmniej {days} dni wcześniej pojawia się przy nim powiadomienie. Wszystko, co kupiłeś, pozostaje Twoje, a stały dostęp zdobyty już dzięki subskrypcji zostaje zachowany.",
-  "licenses.editionSwitchNotice": "To tłumaczenie opuszcza licencję swojej organizacji w dniu {date, date, medium} — dostęp zapewniany za jej pośrednictwem może wtedy wygasnąć."
+  "licenses.editionSwitchNotice": "To tłumaczenie opuszcza licencję swojej organizacji w dniu {date, date, medium} — dostęp zapewniany za jej pośrednictwem może wtedy wygasnąć.",
+  "licenses.editionSwitchNotice.keep": "To tłumaczenie opuszcza licencję swojej organizacji w dniu {date, date, medium} — dostęp zapewniany za jej pośrednictwem może wtedy wygasnąć. Zachowujecie kopie, które kupiliście lub odblokowaliście.",
+  "licenses.subscriptionRemovalNotice.keep": "To dzieło opuszcza subskrypcję {org} w dniu {date, date, medium} — dostęp zapewniany przez nią wtedy wygasa. Zachowujecie kopie, które kupiliście lub odblokowaliście."
 }

@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "འགྱུར་བ་འདི་ཚུ་བསམ་ཚུགས་པ་མེདཔ་ཨིན། ལོག་བརྟག་དཔྱད་འབད།",
   "workshop.inspiration.ask.credits": "ཁྱེད་ཀྱི་AI གི་དངུལ་འབོར་བརྟག་ཞིབ་འབད་ཡང་ན་གཞན་མི་མུ་མཐུད་ཐོན་སྐྱེད་ཅིག་བཏོན་ལ།",
   "workshop.inspiration.ask.record": "ང་བཅས་ཀྱིས་འདི་གི་ལཱ་གི་ཐོག་ལུ་དཔེ་ཚད་འདི་ཐོ་བཀོད་འབད་དེ་ཡོདཔ་ཨིན།",
-  "workshop.inspiration.ask.field": "ཡིག་ཚང་མ་ཚང་བ"
+  "workshop.inspiration.ask.field": "ཡིག་ཚང་མ་ཚང་བ",
+  "legal.agreement.ownedAccepted": "ཁྱོད་ཀྱིས་བདག་པོ་འདི་བཞག་འོང་། · {date} ལ་དང་ལེན་བྱས།",
+  "legal.outsideProposal.sentOn": "བཏང་བ · {date}",
+  "legal.outsideProposal.sentText": "ཁྱེད་ཀྱི་གསལ་བཤད་དང་ ཡིག་ཆའི་ཐོབ་ཐང་གི་གནས་སྐབས་ཚུ་ ཚོགས་པ་འདི་ལུ་ བཏང་ཡོདཔ་ཨིན།",
+  "legal.outsideProposal.reviewing": "ཚོགས་པ་འདི་གིས་ ཁྱེད་ཀྱི་གྲོས་འཆར་འདི་བསྐྱར་ཞིབ་འབད་དོ་ཡོདཔ་ཨིན།",
+  "legal.outsideProposal.reviewingText": "ཐོབ་ཐང་སྡེ་ཚན་གྱིས་ ཁྱེད་ཀྱི་གསལ་བཤད་དང་ཐོབ་ཐང་གི་གནས་སྐབས་ཚུ་བལྟ་འོང་།",
+  "legal.outsideProposal.decision": "གྲོས་ཐག་བཅད།",
+  "legal.outsideProposal.decisionText": "ཐད་ཀར་དུ་ ཁྱེད་ཀྱིས་ གྲོས་ཐག་བཅད་མི་འདི་གི་སྐོར་ལས་ བརྡ་སྤྲོད་འབད་འོང་།",
+  "legal.agreement.subscriptionsValue": "ཀློག་གྲངས་ལྟར་མཁོ་མངགས་རེའི་རྩོམ་པ་པོའི་མ་དངུལ་ནས་དངུལ་སྤྲོད།",
+  "legal.agreement.translators": "སློབ་ཚན་ཚེ།",
+  "legal.outsideProposal.declined": "{date} ལ་དང་ལེན་མ་བྱས། བརྩམས་ཆོས་ལ་འགྱུར་བ་མེད། {retry} ནས་ {language} ནང་གི་བརྩམས་ཆོས་འདི་ཚོགས་པ་འདི་ལ་ཡང་བསྐྱར་འབུལ་ཆོག",
+  "legal.outsideProposal.withdrawNote": "གྲོས་འཆར་འདི་གྲོས་ཐག་བཅད་དེ་ཡོད་སྐབས་ ཁྱོད་ཀྱིས་གྲོས་འཆར་དེ་ཕྱིར་བཏོན་འབད་ཚུགས། འདི་གི་སྦེ་ ས་སྒོ་ཅིག་བཀོལ་སྤྱོད་འབད་ཚུགས་ནི་ཨིན་རུང་ ཞུ་དག་འདི་གིས་ ཟླ་རེའི་གྲོས་འཆར་{sends}གི་ཚད་གཞི་ནང་ལུ་ རྩིས་བསྡོམ་ཚུགས་ནི་ཨིན་མས།",
+  "legal.currentLicence.title": "ད་ལྟའི་ལག་ཆས།",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {ད་དུང་ཚོགས་པའི་ཆོག་མཆན་མེད།} other {ཚོགས་པའི་ཆོག་མཆན། · ནུས་ལྡན། #}}"
 }

@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "तपाईँको परिवर्तन बचत गर्न सकेन । फेरि प्रयास गर्नुहोस् ।",
   "workshop.inspiration.ask.credits": "आफ्नो AI शेष जाँच वा अर्को नमूना रोज्नुहोस्।",
   "workshop.inspiration.ask.record": "यो पत्रिकाको प्रकाशक तारानाथ शर्मा हो।",
-  "workshop.inspiration.ask.field": "यो फिल्ड भर्नुहोस्"
+  "workshop.inspiration.ask.field": "यो फिल्ड भर्नुहोस्",
+  "legal.agreement.ownedAccepted": "तपाईँ मालिक हुनुहुन्छ । · {date} मा स्वीकार गरिएको",
+  "legal.outsideProposal.sentOn": "पठाइएका · {date}",
+  "legal.outsideProposal.sentText": "तपाईँको प्रस्तुतिकरण र इजाजतपत्र शर्तहरू संगठनमा पठाइएको थियो ।",
+  "legal.outsideProposal.reviewing": "संगठनले तपाईँको प्रस्ताव पुनरावलोकन गर्दैछ",
+  "legal.outsideProposal.reviewingText": "इजाजतपत्र समूहले तपाईँको प्रस्तुतिकरण र इजाजत पत्र शर्तहरू समीक्षा गर्दछ ।",
+  "legal.outsideProposal.decision": "निर्णय",
+  "legal.outsideProposal.decisionText": "तपाईँलाई कुनै पनि अवस्थामा निर्णयको सूचना दिइनेछ ।",
+  "legal.agreement.subscriptionsValue": "हरेक योजनाको सर्जकहरूको कोषबाट कृति कति पटक पढियो भन्ने आधारमा भुक्तानी गरिन्छ।",
+  "legal.agreement.translators": "अनुवादकहरू",
+  "legal.outsideProposal.declined": "अस्वीकार मिति: {date}. तपाईँको काम परिवर्तन भएको छैन । तपाईँले निम्न भाषामा उही संगठनलाई यो काम फेरि प्रस्ताव गर्न सक्नुहुन्छ: {language}. तपाईँले यो मितिबाट यसलाई फेरि पेश गर्न सक्नुहुन्छ: {retry}.",
+  "legal.outsideProposal.withdrawNote": "यो निर्णयको प्रतीक्षामा छ भने तपाईँले प्रस्ताव फिर्ता लिन सक्नुहुन्छ । यो खाली स्थान माथि मुक्त, तर पेश अझै पनि {sends} प्रस्ताव आफ्नो मासिक सीमा तिर गणना.",
+  "legal.currentLicence.title": "वर्तमान लाइसेंस",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {अहिलेसम्म कुनै संस्थाको इजाजतपत्र छैन।} other {संगठन लाइसेन्सहरू · सक्रिय #}}"
 }

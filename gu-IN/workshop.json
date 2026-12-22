@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "તમારા ફેરફારો સંગ્રહી શક્યા નહિં. ફરીથી પ્રયત્ન કરો.",
   "workshop.inspiration.ask.credits": "તમારા AI બૅલન્સને ચકાસો અથવા બીજું મોડેલ પસંદ કરો.",
   "workshop.inspiration.ask.record": "અમે આ કામ પર મોડેલ રેકોર્ડ કરીએ છીએ.",
-  "workshop.inspiration.ask.field": "આ ક્ષેત્રને ભરો"
+  "workshop.inspiration.ask.field": "આ ક્ષેત્રને ભરો",
+  "legal.agreement.ownedAccepted": "તમે માલિક છો. · {date}ના રોજ સ્વીકારાયું",
+  "legal.outsideProposal.sentOn": "મોકલેલાં · {date}",
+  "legal.outsideProposal.sentText": "તમારો રજૂઆત અને લાઇસન્સ શરતો સંસ્થાને મોકલવામાં આવ્યા હતા.",
+  "legal.outsideProposal.reviewing": "સંસ્થા તમારી દરખાસ્તની સમીક્ષા કરી રહી છે",
+  "legal.outsideProposal.reviewingText": "લાઇસન્સીંગ જૂથ તમારી રજૂઆત અને લાઇસંસ શરતો ચકાસે છે.",
+  "legal.outsideProposal.decision": "નિર્ણય",
+  "legal.outsideProposal.decisionText": "કોઈ પણ કિસ્સામાં તમને નિર્ણયની જાણકારી આપવામાં આવશે.",
+  "legal.agreement.subscriptionsValue": "કૃતિ કેટલી વાર વંચાઈ તેના આધારે દરેક યોજનાના સર્જકો માટેના ભંડોળમાંથી ચુકવણી થાય છે.",
+  "legal.agreement.translators": "અનુવાદકો",
+  "legal.outsideProposal.declined": "નકારવાની તારીખ: {date}. તમારો કાર્ય બદલાયો નથી. તમે આ કામને નીચેની ભાષામાં એ જ સંસ્થાને ફરીથી ઓફર કરી શકો છો: {language}. તમે તેને આ તારીખથી ફરીથી રજૂ કરી શકો છો: {retry}.",
+  "legal.outsideProposal.withdrawNote": "તમે જ્યારે પ્રસ્તાવ નિર્ણયની રાહ જોતા હોય ત્યારે તેને પાછો ખેંચી શકો છો. આ જગ્યા મુક્ત કરે છે, પરંતુ રજૂઆત હજુ પણ તમારી માસિક મર્યાદા {sends} પ્રસ્તાવનો તરફ ગણાય છે.",
+  "legal.currentLicence.title": "વર્તમાન લાઇસન્સ",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {સંસ્થા લાઇસન્સ હજુ નથી.} other {સક્રિય સંસ્થા લાઇસન્સ · #}}"
 }

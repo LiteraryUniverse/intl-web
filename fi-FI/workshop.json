@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Muutoksia ei voitu tallentaa. Yritä uudelleen.",
   "workshop.inspiration.ask.credits": "Tarkista AI saldo tai valitse toinen malli.",
   "workshop.inspiration.ask.record": "Tallennamme mallin tähän työhön.",
-  "workshop.inspiration.ask.field": "Täytä tämä kenttä"
+  "workshop.inspiration.ask.field": "Täytä tämä kenttä",
+  "legal.agreement.ownedAccepted": "Omistaja pysyy omistajana. · Hyväksytty {date}",
+  "legal.outsideProposal.sentOn": "Lähetetyt · {date}",
+  "legal.outsideProposal.sentText": "Esityksesi ja lisenssiehdot lähetettiin organisaatiolle.",
+  "legal.outsideProposal.reviewing": "Organisaatio arvioi ehdotustasi",
+  "legal.outsideProposal.reviewingText": "Lisensointitiimi tarkistaa esityksesi ja lisenssiehdot.",
+  "legal.outsideProposal.decision": "Päätös",
+  "legal.outsideProposal.decisionText": "Päätöksestä ilmoitetaan kummassakin tapauksessa.",
+  "legal.agreement.subscriptionsValue": "Korvaus maksetaan kunkin tilauksen tekijärahastosta lukukertojen perusteella.",
+  "legal.agreement.translators": "Kääntäjät",
+  "legal.outsideProposal.declined": "Ehdotus hylättiin {date}. Teoksesi ei muuttunut. Voit tarjota teosta tälle organisaatiolle uudelleen {retry} alkaen kielellä {language}.",
+  "legal.outsideProposal.withdrawNote": "Voit peruuttaa ehdotuksen, kun se odottaa päätöstä. Tämä vapauttaa tilaa, mutta lähetys lasketaan silti kuukausittaiseen {sends} ehdotuksen rajaasi.",
+  "legal.currentLicence.title": "Nykyinen lisenssi",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Ei vielä organisaatiolisenssejä.} other {Aktiiviset organisaatiolisenssit · #}}"
 }

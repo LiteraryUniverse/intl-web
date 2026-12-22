@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Nénten prasida nyarin pauwahan. Pamargi malih.",
   "workshop.inspiration.ask.credits": "Nyelehin keseimbangan AI ipuné utawi milih model tiosan.",
   "workshop.inspiration.ask.record": "Iraga nyatet model ring pakaryan puniki.",
-  "workshop.inspiration.ask.field": "Ngepasin genah puniki"
+  "workshop.inspiration.ask.field": "Ngepasin genah puniki",
+  "legal.agreement.ownedAccepted": "Ipun ngajaga hak miliki karya ipunne. · Katrima ring {date}",
+  "legal.outsideProposal.sentOn": "Kakirim · {date}",
+  "legal.outsideProposal.sentText": "Presentasi miwah prarem lisensi sampun kakirimang ring organisasi.",
+  "legal.outsideProposal.reviewing": "Organisasi puniki kantun nlatarang usulan Iraga",
+  "legal.outsideProposal.reviewingText": "Tim lisensi nyelehin presentasi miwah kahanan lisensi.",
+  "legal.outsideProposal.decision": "Pamutus",
+  "legal.outsideProposal.decisionText": "Ipun pacang kauratiang indik pamutus ring kakalih pamargi punika.",
+  "legal.agreement.subscriptionsValue": "Pambayaran saking dana pangawi ring soang-soang paket langganan manut akéhnyané kawacén.",
+  "legal.agreement.translators": "Para penerjemah",
+  "legal.outsideProposal.declined": "Tanggal kaborbor: {date}. Karya ipuné nénten malih mauwah. Ipun prasida nagingin pakaryan puniki ring organisasi sané pateh malih ring basa sané kasarengin: {language}. Ipun prasida nyelehin malih saking tanggal puniki: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Ipun prasida ngamedalang proposal sane kantun kaaptiang. Puniki ngicalang genah, sakéwanten panyilurannyané kantun kaitung ring wates bulanan {sends} proposal.",
+  "legal.currentLicence.title": "Lisénsi mangkin",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Durung wénten lisénsi organisasi.} other {Lisénsi organisasi · Aktif #}}"
 }

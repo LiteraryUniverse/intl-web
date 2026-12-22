@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Could not save your changes. Try again.",
   "workshop.inspiration.ask.credits": "Check your AI balance or choose another model.",
   "workshop.inspiration.ask.record": "We record the model on this work.",
-  "workshop.inspiration.ask.field": "Fill in this field"
+  "workshop.inspiration.ask.field": "Fill in this field",
+  "legal.agreement.ownedAccepted": "You still own this work · accepted {date}",
+  "legal.outsideProposal.sentOn": "Sent {date}",
+  "legal.outsideProposal.sentText": "Your pitch and the licence terms went to the organization.",
+  "legal.outsideProposal.reviewing": "The organization is reviewing",
+  "legal.outsideProposal.reviewingText": "Its licensing team reads your pitch and the licence terms.",
+  "legal.outsideProposal.decision": "Decision",
+  "legal.outsideProposal.decisionText": "You'll get a notification either way.",
+  "legal.agreement.subscriptionsValue": "Paid from each plan's creator pool, based on reads",
+  "legal.agreement.translators": "Translators",
+  "legal.outsideProposal.declined": "Declined on {date}. Nothing changed on your work. You can offer it in {language} to this organization again from {retry}.",
+  "legal.outsideProposal.withdrawNote": "You can withdraw while it's awaiting a decision. That frees a waiting slot, but it still counts toward this month's {sends} proposals.",
+  "legal.currentLicence.title": "Current licence",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {No organization licences yet.} one {# organization licence in force.} other {# organization licences in force.}}"
 }

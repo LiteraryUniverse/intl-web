@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "आपन परिवर्तन के संरक्षित ना कर सकलो. फेर कोशिश करल जा रहल ह.",
   "workshop.inspiration.ask.credits": "आपन AI संतुलन जाँच के चाहे दोसर मॉडल चुनल जा सकई हई।",
   "workshop.inspiration.ask.record": "हम ई काम पर मॉडल के रिकॉर्ड करई हई।",
-  "workshop.inspiration.ask.field": "ई क्षेत्र भरें"
+  "workshop.inspiration.ask.field": "ई क्षेत्र भरें",
+  "legal.agreement.ownedAccepted": "आप मालिक बनल रहई। · {date} केँ स्वीकार कयल गेल",
+  "legal.outsideProposal.sentOn": "पठाओल · {date}",
+  "legal.outsideProposal.sentText": "आपका प्रस्तुति आउर लाइसेंस के शर्त संगठन के भेजल गेल रहई।",
+  "legal.outsideProposal.reviewing": "संगठन आपन प्रस्ताव के समीक्षा कर रहल हई",
+  "legal.outsideProposal.reviewingText": "लाइसेंस टीम आपन प्रस्तुति अउर लाइसेंस शर्त के समीक्षा करई हई।",
+  "legal.outsideProposal.decision": "निर्णय",
+  "legal.outsideProposal.decisionText": "कोनो भी मामले में फैसला के बारे में आपको सूचित कैल जाई छलई।",
+  "legal.agreement.subscriptionsValue": "प्रत्येक योजनाक रचनाकार सभक कोषसँ भुगतान एहि आधार पर होइत अछि जे कृति कतेक बेर पढ़ल गेल।",
+  "legal.agreement.translators": "अनुवादकहरू",
+  "legal.outsideProposal.declined": "अस्वीकार तिथि: {date}. आपका काम बदलल ना गेल हई। आप ई काम के निम्नलिखित भाषा में फेर से उही संगठन के पेश कर सकई हई: {language}. ई तारीख से आप एकरा फिर से जमा कर सकई हई: {retry}.",
+  "legal.outsideProposal.withdrawNote": "जब तक ई निर्णय के प्रतीक्षा करई हई, तब तक आप एगो प्रस्ताव वापस ले सकई हई। ई एगो जगह मुक्त करई हई, लेकिन प्रस्तुति अभीयो {sends} प्रस्ताव के अपन मासिक सीमा के ओर गिनतई हई।",
+  "legal.currentLicence.title": "वर्तमान लाइसेंस",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {एखन धरि कोनो संगठनक लाइसेंस नहि अछि।} other {संगठनक लाइसेंस · सक्रिय #}}"
 }
