@@ -5718,8 +5718,6 @@
   "plan.button.chooseNow": "Tria ara el teu pla de Literary Universe",
   "plans.subscription.manage": "Gestiona la subscripció",
   "plans.taxMayApply": "* Potser s'apliquen l'IVA i altres impostos locals",
-  "plans.faq.crypto": "Oferireu pagaments amb criptomoneda?",
-  "plans.faq.cryptoAnswer": "Sí, hi estem treballant. Som grans fans de Web3 i estem buscant maneres d'integrar Web3 a la plataforma en un futur proper. Actualment permetem iniciar sessió amb Web3 i estem buscant ampliar aquesta oferta, especialment en el que es refereix a proporcionar compensació als creadors i donar-los la capacitat de triar totes les possibles opcions de pagament que vulguin acceptar.",
   "plans.subscribed.updating": "Pot trigar una mica a actualitzar la informació de la teva subscripció. Gràcies per la teva paciència!",
   "stripeConnect.settings.title": "Configuració de pagaments",
   "stripeConnect.settings.intro": "Si vols rebre fons o vendre a través de Literary Universe, has de crear un compte de Stripe mitjançant el botó de sota.",

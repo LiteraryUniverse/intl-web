@@ -5718,8 +5718,6 @@
   "plan.button.chooseNow": "Chọn gói Literary Universe của bạn ngay bây giờ",
   "plans.subscription.manage": "Quản lý đăng ký",
   "plans.taxMayApply": "* Có thể áp dụng VAT và các loại thuế địa phương khác",
-  "plans.faq.crypto": "Bạn sẽ cung cấp thanh toán crypto không?",
-  "plans.faq.cryptoAnswer": "Vâng, chúng tôi đang làm việc trên điều đó. Chúng tôi là người hâm mộ lớn của Web3 và đang tìm cách tích hợp Web3 vào nền tảng trong tương lai gần. Hiện tại, chúng tôi cho phép đăng nhập bằng Web3 và chúng tôi đang tìm cách mở rộng dịch vụ này đặc biệt khi liên quan đến việc cung cấp bồi thường cho người sáng tạo và cho phép người sáng tạo có khả năng chọn tất cả các tùy chọn thanh toán có thể họ muốn chấp nhận.",
   "plans.subscribed.updating": "Việc cập nhật thông tin đăng ký của bạn có thể mất một chút thời gian. Xin cảm ơn sự kiên nhẫn của bạn!",
   "stripeConnect.settings.title": "Cài đặt thanh toán",
   "stripeConnect.settings.intro": "Nếu bạn muốn nhận tiền hoặc bán hàng thông qua Literary Universe, bạn cần tạo tài khoản Stripe qua nút bên dưới.",
