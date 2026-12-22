@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "விருப்பப் பட்டியலில் சேர்",
+  "wishlist.saved": "உங்கள் விருப்பப் பட்டியலில் உள்ளது",
+  "wishlist.drops": "விலை குறையும்போது",
+  "wishlist.finish": "கதை முடிவடையும்போது",
   "discovery.row.finishedAt": "{date, date, medium} அன்று நிறைவடைந்தது",
   "discovery.row.storiesCount": "{num, plural, one {# கதை} other {# கதைகள்}}",
   "discover.search.hasComicAdaptation": "மாங்கா அல்லது காமிக் தழுவல் உள்ளது",

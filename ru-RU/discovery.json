@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Добавить в список желаний",
+  "wishlist.saved": "В вашем списке желаний",
+  "wishlist.drops": "Снижение цены",
+  "wishlist.finish": "Когда история будет завершена",
   "discovery.row.finishedAt": "Завершена {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, one {# история} few {# истории} many {# историй} other {# истории}}",
   "discover.search.hasComicAdaptation": "Есть адаптация в виде манги или комикса",

@@ -143,6 +143,8 @@
   "notifications.filter.default": "చదవనివి & చదివినవి",
   "notification.newMessage": "{count, plural, one {{sender} మీకు ఒక సందేశం పంపారు.} other {{sender} మీకు # సందేశాలు పంపారు.}}",
   "notification.org.invited": "{inviter} మిమ్మల్ని {organization} లో {role} గా చేరమని ఆహ్వానించారు.",
+  "notifications.workflow.wishlistPriceDrop": "ఇష్టాలు జాబితా · ధర తగ్గినప్పుడు",
+  "notifications.workflow.wishlistFinish": "ఇష్టాలు జాబితా · కథ పూర్తయినప్పుడు",
   "notifications.workflow.storyFinished": "పూర్తయిన కథలు",
   "notifications.workflow.organizationInvitation": "సంస్థ ఆహ్వానాలు",
   "notifications.workflow.friendRequest": "స్నేహ అభ్యర్థనలు",

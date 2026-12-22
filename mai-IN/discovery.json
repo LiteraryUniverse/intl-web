@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "इच्छा सूचीमे जोड़ू",
+  "wishlist.saved": "अहाँक इच्छा सूचीमे अछि",
+  "wishlist.drops": "दाम घटला पर",
+  "wishlist.finish": "कथा पूरा भेला पर",
   "discovery.row.finishedAt": "{date, date, medium} केँ समाप्त",
   "discovery.row.storiesCount": "{num, plural, one {# कथा} other {# कथा}}",
   "discover.search.hasComicAdaptation": "मंगा वा कॉमिक रूपांतरण अछि",

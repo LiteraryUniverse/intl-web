@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "أضف إلى قائمة الأمنيات",
+  "wishlist.saved": "في قائمة أمنياتك",
+  "wishlist.drops": "انخفاض السعر",
+  "wishlist.finish": "عند اكتمال القصة",
   "discovery.row.finishedAt": "اكتملت في {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, zero {لا قصص} one {قصة واحدة} two {قصتان} few {# قصص} many {# قصة} other {# قصة}}",
   "discover.search.hasComicAdaptation": "له اقتباس مانغا أو قصة مصورة",

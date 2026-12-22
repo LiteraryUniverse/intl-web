@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "İstek listesine ekle",
+  "wishlist.saved": "İstek listende",
+  "wishlist.drops": "Fiyat düşüşleri",
+  "wishlist.finish": "Hikâye tamamlandığında",
   "discovery.row.finishedAt": "{date, date, medium} tarihinde tamamlandı",
   "discovery.row.storiesCount": "{num, plural, one {# hikaye} other {# hikaye}}",
   "discover.search.hasComicAdaptation": "Manga veya çizgi roman uyarlaması var",

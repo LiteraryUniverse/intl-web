@@ -143,6 +143,8 @@
   "notifications.filter.default": "নপঢ়া আৰু পঢ়া",
   "notification.newMessage": "{count, plural, one {{sender} এ আপোনালৈ এটা বাৰ্তা পঠিয়াইছে।} other {{sender} এ আপোনালৈ # টা বাৰ্তা পঠিয়াইছে।}}",
   "notification.org.invited": "{inviter} এ আপোনাক {role} হিচাপে {organization} ত যোগ দিবলৈ আমন্ত্ৰণ জনাইছে।",
+  "notifications.workflow.wishlistPriceDrop": "ইচ্ছা তালিকা · মূল্য হ্ৰাস",
+  "notifications.workflow.wishlistFinish": "ইচ্ছা তালিকা · কাহিনী শেষ হ’লে",
   "notifications.workflow.storyFinished": "সম্পূৰ্ণ কাহিনী",
   "notifications.workflow.organizationInvitation": "সংগঠনৰ আমন্ত্ৰণ",
   "notifications.workflow.friendRequest": "বন্ধুত্বৰ অনুৰোধ",

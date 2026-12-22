@@ -1,4 +1,8 @@
 {
+  "wishlist.add": "Thêm vào danh sách mong muốn",
+  "wishlist.saved": "Trong danh sách mong muốn của bạn",
+  "wishlist.drops": "Giảm giá",
+  "wishlist.finish": "Khi truyện hoàn thành",
   "discovery.row.finishedAt": "Hoàn thành ngày {date, date, medium}",
   "discovery.row.storiesCount": "{num, plural, other {# truyện}}",
   "discover.search.hasComicAdaptation": "Có bản chuyển thể manga hoặc truyện tranh",
