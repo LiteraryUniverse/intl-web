@@ -5718,8 +5718,6 @@
   "plan.button.chooseNow": "立即選擇您的Literary Universe方案",
   "plans.subscription.manage": "管理訂閱",
   "plans.taxMayApply": "* 可能適用增值稅和其他當地稅項",
-  "plans.faq.crypto": "您會提供加密貨幣付款嗎？",
-  "plans.faq.cryptoAnswer": "是的，我們正在努力中。我們非常喜歡Web3，並且正在尋找在不久的將來將Web3整合到平台中的方式。目前，我們允許使用Web3進行登錄，並且我們希望在這一領域進一步擴展，特別是在為創作者提供報酬和讓創作者能夠選擇所有可能的付款選項方面。",
   "plans.subscribed.updating": "更新您的訂閱資訊可能需要一點時間。感謝您的耐心！",
   "stripeConnect.settings.title": "支付設定",
   "stripeConnect.settings.intro": "如果您想通過Literary Universe接收款項或銷售，您需要通過下方的按鈕創建Stripe帳戶。",

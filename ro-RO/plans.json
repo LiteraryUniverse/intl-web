@@ -185,8 +185,6 @@
   "plan.button.chooseNow": "Alege-ți acum planul Literary Universe",
   "plans.subscription.manage": "Gestionează abonamentul",
   "plans.taxMayApply": "* TVA și alte taxe locale pot fi aplicabile",
-  "plans.faq.crypto": "Vei oferi plăți cu criptomonede?",
-  "plans.faq.cryptoAnswer": "Da, lucrăm la asta. Suntem mari fani ai Web3 și căutăm modalități de a integra Web3 în platformă în viitorul apropiat. În prezent, permitem conectarea prin Web3 și dorim să extindem această ofertă, în special în ceea ce privește compensarea creatorilor și oferirea creatorilor posibilitatea de a alege toate opțiunile de plată pe care doresc să le accepte.",
   "plans.subscribed.updating": "Actualizarea informațiilor despre abonamentul tău poate dura puțin. Mulțumim pentru răbdare!",
   "stripeConnect.settings.title": "Setări plăți",
   "stripeConnect.settings.intro": "Dacă dorești să primești fonduri sau să vinzi prin intermediul Literary Universe, trebuie să creezi un cont Stripe prin butonul de mai jos.",
