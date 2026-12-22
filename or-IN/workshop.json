@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "ଆପଣଙ୍କର ପରିବର୍ତ୍ତନଗୁଡ଼ିକୁ ସଂରକ୍ଷଣ କରିପାରିଲା ନାହିଁ । ପୁଣିଥରେ ଚେଷ୍ଟାକରନ୍ତୁ ।",
   "workshop.inspiration.ask.credits": "ଆପଣଙ୍କର AI ସନ୍ତୁଳନ ଯାଞ୍ଚ କରନ୍ତୁ କିମ୍ବା ଅନ୍ୟ ଏକ ମଡେଲ ବାଛନ୍ତୁ।",
   "workshop.inspiration.ask.record": "ଆମେ ଏହି କାର୍ଯ୍ୟର ମଡେଲକୁ ରେକର୍ଡ କରୁ ।",
-  "workshop.inspiration.ask.field": "ଏହି କ୍ଷେତ୍ରକୁ ଭରଣ କରନ୍ତୁ"
+  "workshop.inspiration.ask.field": "ଏହି କ୍ଷେତ୍ରକୁ ଭରଣ କରନ୍ତୁ",
+  "legal.agreement.ownedAccepted": "ଆପଣ ମାଲିକ ହୋଇ ରହିଯାଆନ୍ତୁ । · {date} ରେ ଗୃହୀତ",
+  "legal.outsideProposal.sentOn": "ପଠାଯାଇଛି · {date}",
+  "legal.outsideProposal.sentText": "ଆପଣଙ୍କର ଉପସ୍ଥାପନ ଏବଂ ଲାଇସେନ୍ସ ନିୟମଗୁଡ଼ିକୁ ସଂସ୍ଥାକୁ ପଠାଯାଇଛି।",
+  "legal.outsideProposal.reviewing": "ସଂସ୍ଥା ଆପଣଙ୍କର ପ୍ରସ୍ତାବକୁ ସମୀକ୍ଷା କରୁଅଛି",
+  "legal.outsideProposal.reviewingText": "ଲାଇସେନ୍ସିଙ୍ଗ ଦଳ ଆପଣଙ୍କର ଉପସ୍ଥାପନ ଏବଂ ଲାଇସେନସ ନିୟମଗୁଡ଼ିକୁ ଯାଞ୍ଚ କରିଥାଏ ।",
+  "legal.outsideProposal.decision": "ନିଷ୍ପତ୍ତି",
+  "legal.outsideProposal.decisionText": "କୌଣସି ଏକ ମାମଲାରେ ନିଷ୍ପତ୍ତି ନେଇଥିବା କ୍ଷେତ୍ରରେ ଆପଣମାନଙ୍କୁ ସୂଚନା ଦିଆଯିବ ।",
+  "legal.agreement.subscriptionsValue": "ପ୍ରତ୍ୟେକ ଉପଭୋକ୍ତା ଯୋଜନାର ନିର୍ମାତା ପାଣ୍ଠିରୁ ପଇସା ମିଳିଥାଏ, ଯାହା ପଢ଼ାଯାଇଥିବା ସଂଖ୍ୟା ଆଧାରରେ ମିଳିଥାଏ ।",
+  "legal.agreement.translators": "ଅନୁବାଦକ୍ରମି",
+  "legal.outsideProposal.declined": "ପ୍ରତ୍ୟାଖ୍ୟାନ ତାରିଖ: {date}. ଆପଣଙ୍କର କାର୍ଯ୍ୟ ପରିବର୍ତ୍ତିତ ହୋଇନାହିଁ । ଆପଣ ଏହି କାର୍ଯ୍ୟକୁ ନିମ୍ନଲିଖିତ ଭାଷାରେ ସେହି ସଂସ୍ଥାକୁ ପୁଣିଥରେ ପ୍ରଦାନ କରିପାରିବେ: {language}. ଆପଣ ଏହାକୁ ଏହି ତାରିଖରୁ ପୁଣିଥରେ ଦାଖଲ କରିପାରିବେ: {retry}.",
+  "legal.outsideProposal.withdrawNote": "ଆପଣ ପ୍ରସ୍ତାବକୁ ପ୍ରତ୍ୟାହାର କରିପାରିବେ ଯେତେବେଳେ ଏହା ନିଷ୍ପତ୍ତି ପାଇଁ ଅପେକ୍ଷା କରୁଛି । ଏହା ଗୋଟିଏ ସ୍ଥାନକୁ ମୁକ୍ତ କରିଥାଏ, କିନ୍ତୁ ଦାଖଲକୁ ଆପଣଙ୍କର ମାସିକ {sends} ପ୍ରସ୍ତାବ ସୀମାରେଖାରେ ଗ୍ରହଣ କରାଯାଏ ।",
+  "legal.currentLicence.title": "ପ୍ରଚଳିତ ଅନୁମତି ପତ୍ର",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି ସଂସ୍ଥା ଲାଇସେନ୍ସ ନାହିଁ।} other {ସକ୍ରିୟ ସଂସ୍ଥା ଲାଇସେନ୍ସଗୁଡ଼ିକ · #}}"
 }

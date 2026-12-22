@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "পৰিবৰ্তনসমূহ সংৰক্ষণ কৰা নাযায় । পুনঃ চেষ্টা কৰক ।",
   "workshop.inspiration.ask.credits": "আপোনাৰ AI ভাৰসাম্য পৰীক্ষা কৰক অথবা অন্য এটা মডেল বাছক।",
   "workshop.inspiration.ask.record": "এই কামত আমি মডেল ৰেকৰ্ড কৰিছো।",
-  "workshop.inspiration.ask.field": "এই ক্ষেত্ৰ পূৰণ কৰক"
+  "workshop.inspiration.ask.field": "এই ক্ষেত্ৰ পূৰণ কৰক",
+  "legal.agreement.ownedAccepted": "আপুনি আপোনাৰ কামৰ মালিকানা বজাই ৰাখক। · {date}-ত গৃহীত",
+  "legal.outsideProposal.sentOn": "প্ৰেৰিত · {date}",
+  "legal.outsideProposal.sentText": "আপোনাৰ উপস্থাপনা আৰু লাইসেন্সৰ শৰ্তাৱলী সংস্থালৈ প্ৰেৰণ কৰা হৈছে।",
+  "legal.outsideProposal.reviewing": "সংগঠনে আপোনাৰ প্ৰস্তাৱ পুনৰ পৰীক্ষা কৰি আছে",
+  "legal.outsideProposal.reviewingText": "লাইসেন্সিং দলে আপোনাৰ প্ৰদৰ্শন আৰু লাইচেন্সৰ শৰ্তাৱলী পৰীক্ষা কৰে।",
+  "legal.outsideProposal.decision": "সিদ্ধান্ত",
+  "legal.outsideProposal.decisionText": "দুয়োটা ক্ষেত্ৰতেই সিদ্ধান্তৰ বিষয়ে আপুনি অৱগত হ’ব।",
+  "legal.agreement.subscriptionsValue": "প্ৰতিখন আঁচনিৰ সৃষ্টিকৰ্তাসকলৰ তহবিলৰ পৰা পঠনৰ সংখ্যাৰ ভিত্তিত পাৰিশ্ৰমিক দিয়া হয়।",
+  "legal.agreement.translators": "অনুবাদকসমূহ",
+  "legal.outsideProposal.declined": "নাকচ কৰাৰ তাৰিখ: {date}. আপোনাৰ কাম পৰিবৰ্তন কৰা হোৱা নাই। আপুনি নিম্নলিখিত ভাষাত একই সংস্থাক এই কাম পুনৰ প্ৰদান কৰিব পাৰিব: {language}. আপুনি ইয়াক এই তাৰিখৰ পৰা পুনৰ প্ৰেৰণ কৰিব পাৰিব: {retry}.",
+  "legal.outsideProposal.withdrawNote": "আপুনি এটা প্ৰস্তাৱক সিদ্ধান্তৰ বাবে অপেক্ষা কৰাৰ সময়ত আঁতৰাব পাৰে। ইয়াৰ ফলত কিছু স্থান ৰিক্ত হ'ব, কিন্তু প্ৰেৰণ কৰা প্ৰস্তাৱসমূহ আপোনাৰ মাহেকীয়া {sends} প্ৰস্তাৱৰ সীমাত গণনা কৰা হ'ब।",
+  "legal.currentLicence.title": "বৰ্তমান লাইসেন্স",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {এতিয়ালৈকে কোনো সংগঠনৰ অনুজ্ঞাপত্ৰ নাই।} other {সংগঠনৰ লাইচেন্স · সক্ৰিয় #}}"
 }

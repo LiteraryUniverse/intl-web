@@ -164,5 +164,7 @@
   "licensing.organizations.curation": "Uma licença dá-lhe o direito de incluir uma obra nas suas subscrições, não a obrigação: é você que decide que obras licenciadas entram em que plano e quais ficam no seu catálogo apenas para venda. Retirar uma obra de uma subscrição demora também {days} dias, para que os leitores nunca fiquem sem acesso sem aviso.",
   "licensing.readers.title": "Para leitores",
   "licensing.readers.body": "Quando uma obra está prestes a deixar a licença ou a subscrição de uma organização, aparece um aviso na obra pelo menos {days} dias antes. Tudo o que comprou continua a ser seu, e o acesso permanente que já tenha conquistado através de uma subscrição mantém-se.",
-  "licenses.editionSwitchNotice": "Esta tradução deixará a licença da sua organização em {date, date, medium} — o acesso disponibilizado através dela poderá terminar nessa data."
+  "licenses.editionSwitchNotice": "Esta tradução deixará a licença da sua organização em {date, date, medium} — o acesso disponibilizado através dela poderá terminar nessa data.",
+  "licenses.editionSwitchNotice.keep": "Esta tradução deixará a licença da sua organização em {date, date, medium} — o acesso disponibilizado através dela poderá terminar nessa data. Você mantém as cópias que comprou ou desbloqueou.",
+  "licenses.subscriptionRemovalNotice.keep": "Esta obra deixará a subscrição de {org} em {date, date, medium} — o acesso disponibilizado através dela termina nessa data. Você mantém as cópias que comprou ou desbloqueou."
 }

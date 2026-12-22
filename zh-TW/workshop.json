@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "無法保存您的更改,請重試。",
   "workshop.inspiration.ask.credits": "檢查您的AI平衡或選擇另一個模型。",
   "workshop.inspiration.ask.record": "我們記錄了模型在這項工作。",
-  "workshop.inspiration.ask.field": "填寫此字段"
+  "workshop.inspiration.ask.field": "填寫此字段",
+  "legal.agreement.ownedAccepted": "您仍擁有此作品 · 於 {date} 接受",
+  "legal.outsideProposal.sentOn": "已送出提案 · {date}",
+  "legal.outsideProposal.sentText": "您的簡報和許可條款已傳送到該組織。",
+  "legal.outsideProposal.reviewing": "該組織正在審查您的提案",
+  "legal.outsideProposal.reviewingText": "許可團隊審查您的簡報和許可條款。",
+  "legal.outsideProposal.decision": "決定",
+  "legal.outsideProposal.decisionText": "無論如何,您都將收到決定通知。",
+  "legal.agreement.subscriptionsValue": "依閱讀次數從各訂閱方案的創作者基金支付報酬",
+  "legal.agreement.translators": "翻譯者",
+  "legal.outsideProposal.declined": "拒絕日期： {date}. 你的工作沒有改變。 您可以用以下語言再次向同一組織提供此作品: {language}. 您可以從此日期開始再次提交: {retry}.",
+  "legal.outsideProposal.withdrawNote": "您可以在等待決定時撤回提案。 這樣可以騰出空間,但提交的內容仍然會計入您每月{sends}份提案的限額。",
+  "legal.currentLicence.title": "現行許可證",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {目前沒有組織授權。} other {目前有 # 份有效的組織授權。}}"
 }

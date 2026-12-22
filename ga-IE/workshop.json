@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Níorbh fhéidir do chuid athruithe a shábháil. Bain triail eile as.",
   "workshop.inspiration.ask.credits": "Seiceáil do chothromaíocht AI nó roghnaigh samhail eile.",
   "workshop.inspiration.ask.record": "Taifeadfaimid an tsamhail ar an obair seo.",
-  "workshop.inspiration.ask.field": "Líon isteach an réimse seo"
+  "workshop.inspiration.ask.field": "Líon isteach an réimse seo",
+  "legal.agreement.ownedAccepted": "Tá tú fós an t-úinéir. · Glacadh leis ar {date}",
+  "legal.outsideProposal.sentOn": "Seolta · {date}",
+  "legal.outsideProposal.sentText": "Seoladh do chur i láthair agus téarmaí an cheadúnais chuig an eagraíocht.",
+  "legal.outsideProposal.reviewing": "Tá an eagraíocht ag athbhreithniú do thogra",
+  "legal.outsideProposal.reviewingText": "Déanann an fhoireann ceadúnaithe athbhreithniú ar do chur i láthair agus ar na téarmaí ceadúnais.",
+  "legal.outsideProposal.decision": "Cinneadh",
+  "legal.outsideProposal.decisionText": "Cuirfear an cinneadh in iúl duit i gceachtar cás.",
+  "legal.agreement.subscriptionsValue": "Déantar íocaíochtaí as ciste na gcruthaitheoirí i ngach plean de réir líon na n-uaireanta a léitear an saothar.",
+  "legal.agreement.translators": "Aistritheoirí",
+  "legal.outsideProposal.declined": "Dáta diúltaithe: {date}. Níl do chuid oibre athraithe. Is féidir leat an obair seo a thairiscint don eagraíocht chéanna arís sa teanga seo a leanas: {language}. Is féidir leat é a chur isteach arís ón dáta seo: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Is féidir leat togra a tharraingt siar fad is atá sé ag feitheamh ar chinneadh. Saoraítear spás leis seo, ach cuirtear an aighneacht san áireamh fós i leith do theorainn mhíosúil de {sends} thogra.",
+  "legal.currentLicence.title": "Ceadúnas reatha",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Níl ceadúnais eagraíochta ann fós.} other {Ceadúnais ghníomhacha eagraíochta · #}}"
 }

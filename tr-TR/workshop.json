@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Değişiklikleriniz kaydedilemedi. Tekrar deneyelim.",
   "workshop.inspiration.ask.credits": "Yapay zeka dengesini kontrol et veya başka bir model seç.",
   "workshop.inspiration.ask.record": "Bu çalışmada modelimizi kaydettik.",
-  "workshop.inspiration.ask.field": "Bu alanı doldurun"
+  "workshop.inspiration.ask.field": "Bu alanı doldurun",
+  "legal.agreement.ownedAccepted": "Sen hala sahibisin. · {date} tarihinde kabul edildi",
+  "legal.outsideProposal.sentOn": "Gönderilenler · {date}",
+  "legal.outsideProposal.sentText": "Sunumunuz ve lisans şartları organizasyona gönderildi.",
+  "legal.outsideProposal.reviewing": "Kuruluş önerinizi gözden geçiriyor",
+  "legal.outsideProposal.reviewingText": "Lisanslama ekibi sunumunuzu ve lisans şartlarını inceler.",
+  "legal.outsideProposal.decision": "Karar",
+  "legal.outsideProposal.decisionText": "Her iki durumda da karar size bildirilecek.",
+  "legal.agreement.subscriptionsValue": "Ödeme, her abonelik planının yaratıcı fonundan gelir, okunma sayısına göre.",
+  "legal.agreement.translators": "Çevirmenler",
+  "legal.outsideProposal.declined": "Reddedilmesinin tarihi: {date}. Senin işin değişmedi. Bu işi aynı kuruluşa aşağıdaki dilde tekrar sunabilirsiniz: {language}. Bu tarihten sonra tekrar gönderebilirsiniz: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Öneri karar beklerken geri çekilebilir. Bu bir alan boşaltır ama gönderilen teklifler yine de aylık {sends} öneri limitinize dahil edilir.",
+  "legal.currentLicence.title": "Mevcut lisans",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Henüz organizasyon lisansı yok.} other {Aktif organizasyon lisansları · #}}"
 }

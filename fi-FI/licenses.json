@@ -164,5 +164,7 @@
   "licensing.organizations.curation": "Lisenssi antaa sinulle oikeuden sisällyttää teos tilauksiisi, ei velvollisuutta: sinä päätät, mitkä lisensoidut teokset kuuluvat mihinkin tasoon ja mitkä jäävät katalogiisi pelkkää myyntiä varten. Teoksen poistaminen tilauksesta kestää myös {days} päivää, joten lukijoiden pääsy ei katkea koskaan varoittamatta.",
   "licensing.readers.title": "Lukijoille",
   "licensing.readers.body": "Kun teos on poistumassa organisaation lisenssistä tai tilauksesta, teoksen yhteyteen ilmestyy ilmoitus vähintään {days} päivää etukäteen. Kaikki ostamasi pysyy sinun, ja tilauksen kautta jo ansaitsemasi pysyvä pääsy säilyy.",
-  "licenses.editionSwitchNotice": "Tämä käännös poistuu organisaationsa lisenssistä {date, date, medium} — sen kautta tarjottu pääsy voi päättyä silloin."
+  "licenses.editionSwitchNotice": "Tämä käännös poistuu organisaationsa lisenssistä {date, date, medium} — sen kautta tarjottu pääsy voi päättyä silloin.",
+  "licenses.editionSwitchNotice.keep": "Organisaation lisenssi ei enää kata tätä käännöstä {date, date, medium} alkaen. Lisenssiin perustuva lukuoikeus voi päättyä silloin. Ostamasi tai avaamasi kopiot säilyvät sinulla.",
+  "licenses.subscriptionRemovalNotice.keep": "Tämä teos poistuu organisaation {org} tilauksesta {date, date, medium}. Tilaukseen perustuva lukuoikeus päättyy silloin. Ostamasi tai avaamasi kopiot säilyvät sinulla."
 }

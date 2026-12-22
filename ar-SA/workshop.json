@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "لم يكن من الممكن حفظ تغييراتك، حاول مرة أخرى.",
   "workshop.inspiration.ask.credits": "تحقق من رصيدك الذكي أو إختار نموذجاً آخر",
   "workshop.inspiration.ask.record": "نحن نسجل النموذج على هذا العمل.",
-  "workshop.inspiration.ask.field": "يرجى ملء هذا الحقل"
+  "workshop.inspiration.ask.field": "يرجى ملء هذا الحقل",
+  "legal.agreement.ownedAccepted": "أنت تبقى المالك · قُبل في {date}",
+  "legal.outsideProposal.sentOn": "المرسلة · {date}",
+  "legal.outsideProposal.sentText": "تم إرسال عرضك وشروط الترخيص إلى المنظمة.",
+  "legal.outsideProposal.reviewing": "المنظمة تقوم باستعراض اقتراحك",
+  "legal.outsideProposal.reviewingText": "يقوم فريق الترخيص بمراجعة عرضك وشروط الترخيص.",
+  "legal.outsideProposal.decision": "القرار",
+  "legal.outsideProposal.decisionText": "وسيجري إخطاركم بالقرار في كلتا الحالتين.",
+  "legal.agreement.subscriptionsValue": "وتأتي المدفوعات من صندوق المبدعين لكل خطة اشتراك، استنادا إلى عدد القراءات.",
+  "legal.agreement.translators": "المترجمون",
+  "legal.outsideProposal.declined": "تاريخ الرفض: {date}. لم يتغير عملك يمكنك أن تقدم هذا العمل إلى نفس المنظمة مرة أخرى باللغة التالية: {language}. ويمكنك تقديمه مرة أخرى من هذا التاريخ: {retry}.",
+  "legal.outsideProposal.withdrawNote": "ويمكنكم سحب اقتراح ما بينما هو ينتظر اتخاذ قرار بشأنه. وهذا يحرِّر مساحة، ولكن الطلب لا يزال يحسب في حدودكم الشهرية البالغة {sends} اقتراحاً.",
+  "legal.currentLicence.title": "الرخصة الحالية",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {لا تراخيص منظمة بعد.} other {تراخيص المنظمات النشطة · #}}"
 }

@@ -164,5 +164,7 @@
   "licensing.organizations.curation": "Permesilo donas al vi la rajton inkluzivi verkon en viajn abonojn, ne devon: vi decidas, kiuj permesitaj verkoj eniras kiun planon kaj kiuj restas en via katalogo nur por vendo. Forpreni verkon el abono ankaŭ daŭras {days} tagojn, do legantoj neniam estas fortranĉitaj sen averto.",
   "licensing.readers.title": "Por legantoj",
   "licensing.readers.body": "Kiam verko estas forlasonta la permesilon aŭ la abonon de organizo, averto aperas sur la verko almenaŭ {days} tagojn antaŭe. Ĉio, kion vi aĉetis, restas via, kaj konstanta aliro, kiun vi jam gajnis per abono, konserviĝas.",
-  "licenses.editionSwitchNotice": "Ĉi tiu traduko forlasos la permesilon de sia organizo je {date, date, medium} — la aliro provizita per ĝi eble finiĝos tiam."
+  "licenses.editionSwitchNotice": "Ĉi tiu traduko forlasos la permesilon de sia organizo je {date, date, medium} — la aliro provizita per ĝi eble finiĝos tiam.",
+  "licenses.editionSwitchNotice.keep": "Ĉi tiu traduko forlasos la permesilon de sia organizo je {date, date, medium} — la aliro provizita per ĝi eble finiĝos tiam. Vi tenas la kopiojn, kiujn vi aĉetis aŭ malŝlosis.",
+  "licenses.subscriptionRemovalNotice.keep": "Ĉi tiu verko forlasos la abonon de {org} je {date, date, medium} — la aliro provizita per ĝi tiam finiĝos. Vi tenas la kopiojn, kiujn vi aĉetis aŭ malŝlosis."
 }

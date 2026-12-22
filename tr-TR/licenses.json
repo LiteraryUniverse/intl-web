@@ -164,5 +164,7 @@
   "licensing.organizations.curation": "Lisans size bir eseri aboneliklerinize ekleme hakkı verir, bunu bir zorunluluk hâline getirmez: hangi lisanslı eserin hangi kademeye gireceğine ve hangisinin yalnızca satış için kataloğunuzda kalacağına siz karar verirsiniz. Bir eseri abonelikten çıkarmak da {days} gün sürer, böylece okuyucuların erişimi hiçbir zaman habersizce kesilmez.",
   "licensing.readers.title": "Okuyucular için",
   "licensing.readers.body": "Bir eser bir kuruluşun lisansından veya aboneliğinden ayrılmak üzereyken, en az {days} gün öncesinden eserin üzerinde bir bildirim görünür. Satın aldığınız her şey sizde kalır ve bir abonelik aracılığıyla halihazırda elde ettiğiniz kalıcı erişim korunur.",
-  "licenses.editionSwitchNotice": "Bu çeviri {date, date, medium} tarihinde kuruluşunun lisansından ayrılıyor — bu lisans aracılığıyla sağlanan erişim o tarihte sona erebilir."
+  "licenses.editionSwitchNotice": "Bu çeviri {date, date, medium} tarihinde kuruluşunun lisansından ayrılıyor — bu lisans aracılığıyla sağlanan erişim o tarihte sona erebilir.",
+  "licenses.editionSwitchNotice.keep": "Bu çeviri {date, date, medium} tarihinde kuruluşunun lisansından ayrılıyor — bu lisans aracılığıyla sağlanan erişim o tarihte sona erebilir. Aldığın veya kilidini açtığın kopyaları saklıyorsun.",
+  "licenses.subscriptionRemovalNotice.keep": "Bu eser {date, date, medium} tarihinde {org} aboneliğinden ayrılıyor — bunun aracılığıyla sağlanan erişim o tarihte sona erer. Aldığın veya kilidini açtığın kopyaları saklıyorsun."
 }

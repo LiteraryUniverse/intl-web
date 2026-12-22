@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "No s' han pogut desar els canvis. Torneu- ho a provar.",
   "workshop.inspiration.ask.credits": "Comproveu el vostre balanç d'IA o escolliu un altre model.",
   "workshop.inspiration.ask.record": "Recordem el model en aquest treball.",
-  "workshop.inspiration.ask.field": "Ompleu aquest camp"
+  "workshop.inspiration.ask.field": "Ompleu aquest camp",
+  "legal.agreement.ownedAccepted": "Tu segueixes sent el propietari. · Acceptada el {date}",
+  "legal.outsideProposal.sentOn": "Enviades · {date}",
+  "legal.outsideProposal.sentText": "La vostra presentació i els termes de la llicència s' han enviat a l' organització.",
+  "legal.outsideProposal.reviewing": "L' organització està revisant la vostra proposta",
+  "legal.outsideProposal.reviewingText": "L' equip de llicències revisa la vostra presentació i els termes de la llicència.",
+  "legal.outsideProposal.decision": "Decisió",
+  "legal.outsideProposal.decisionText": "Se us notificarà la decisió en qualsevol cas.",
+  "legal.agreement.subscriptionsValue": "Els pagaments provenen del fons de creadors de cada pla i depenen del nombre de lectures.",
+  "legal.agreement.translators": "Traductors",
+  "legal.outsideProposal.declined": "Data de rebutjament: {date}. La teva feina no ha canviat. Podeu oferir aquest treball a la mateixa organització de nou en el següent idioma: {language}. Podeu tornar a enviar- lo des d' aquesta data: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Podeu retirar una proposta mentre està esperant una decisió. Això allibera un espai, però l' enviament encara compta cap al vostre límit mensual de {sends} propostes.",
+  "legal.currentLicence.title": "Llicència actual",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Encara no hi ha llicències d' organització.} other {Llicències d' organització actives · #}}"
 }

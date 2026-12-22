@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Hindi mai-save ang iyong mga pagbabago. Subukan muli.",
   "workshop.inspiration.ask.credits": "Tingnan ang iyong AI balanse o pumili ng ibang modelo.",
   "workshop.inspiration.ask.record": "Kami ay mag-record ng modelo sa trabaho na ito.",
-  "workshop.inspiration.ask.field": "Punan ang patlang na ito"
+  "workshop.inspiration.ask.field": "Punan ang patlang na ito",
+  "legal.agreement.ownedAccepted": "Ikaw ang mananatiling may-ari. · Tinanggap noong {date}",
+  "legal.outsideProposal.sentOn": "Naipadala · {date}",
+  "legal.outsideProposal.sentText": "Ang iyong pagtatanghal at ang mga tuntunin ng lisensya ay ipinadala sa organisasyon.",
+  "legal.outsideProposal.reviewing": "Ang organisasyon ay pagsusuri ng iyong panukala",
+  "legal.outsideProposal.reviewingText": "Tinitignan ng koponan ng pag-license ang iyong pagtatanghal at ang mga tuntunin ng lisensya.",
+  "legal.outsideProposal.decision": "Pasya",
+  "legal.outsideProposal.decisionText": "Ikaw ay ipapaalam ng desisyon sa alinman sa mga kaso.",
+  "legal.agreement.subscriptionsValue": "Ang bayad ay mula sa pondo ng bawat subscription plan para sa mga tagalikha, batay sa dami ng pagbasa.",
+  "legal.agreement.translators": "Mga Tagasalin",
+  "legal.outsideProposal.declined": "Pagtatanggi petsa: {date}. Ang iyong trabaho ay hindi nagbago. Maaari mong ipagkaloob muli ang gawaing ito sa parehong organisasyon sa mga sumusunod na wika: {language}. Maaari mong ipadala ito muli mula sa petsa na ito: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Maaari mong i-withdraw ang isang panukala habang ito ay naghihintay ng isang desisyon. Ito ay naglalabas ng espasyo, ngunit ang pagsusumite ay may bisa pa rin sa iyong buwanang limitasyon ng {sends} mga panukala.",
+  "legal.currentLicence.title": "Kasalukuyang lisensya",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Walang organisasyon lisensya pa.} other {Aktibong mga lisensya ng organisasyon · #}}"
 }

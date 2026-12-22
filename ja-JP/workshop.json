@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "変更を保存できませんでした。もう一度試してください。",
   "workshop.inspiration.ask.credits": "AI バランスを確認し、他のモデルを選択してください。",
   "workshop.inspiration.ask.record": "また，このモデルを記録した。",
-  "workshop.inspiration.ask.field": "このフィールドを埋め込み"
+  "workshop.inspiration.ask.field": "このフィールドを埋め込み",
+  "legal.agreement.ownedAccepted": "あなたは所有者です · {date} に承諾",
+  "legal.outsideProposal.sentOn": "送信 · {date}",
+  "legal.outsideProposal.sentText": "あなたのプレゼンテーションとライセンス条件は組織に送られました。",
+  "legal.outsideProposal.reviewing": "組織はあなたの提案を 検討中です",
+  "legal.outsideProposal.reviewingText": "ライセンスチームは、あなたのプレゼンテーションとライセンス条件を検討します。",
+  "legal.outsideProposal.decision": "決定",
+  "legal.outsideProposal.decisionText": "どちらの場合でも決定は あなたに通知されます",
+  "legal.agreement.subscriptionsValue": "閲覧数に応じて各購読プランのクリエイター向け分配金が支払われます。",
+  "legal.agreement.translators": "翻訳者",
+  "legal.outsideProposal.declined": "{date}に提案が断られました。作品に変更はありません。{retry}から、この組織に同じ作品の{language}版を再び提案できます。",
+  "legal.outsideProposal.withdrawNote": "決定を待つ間は提案を撤回できます。 これでスペースが空きましたが、提出は月間制限の {sends} 件の提案に加算されます。",
+  "legal.currentLicence.title": "現在のライセンス",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {組織ライセンスはまだありません。} other {アクティブな組織ライセンス · #}}"
 }

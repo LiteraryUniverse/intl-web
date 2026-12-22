@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "Ora bisa nyimpen pangowahanmu. Coba manèh.",
   "workshop.inspiration.ask.credits": "Priksa balanca AI sampeyan utawa pilih model liyane.",
   "workshop.inspiration.ask.record": "Ing ngisor iki gambar model lan cara kerjané.",
-  "workshop.inspiration.ask.field": "Pungkasan"
+  "workshop.inspiration.ask.field": "Pungkasan",
+  "legal.agreement.ownedAccepted": "Sampeyan iku pemilik. · Ditampa tanggal {date}",
+  "legal.outsideProposal.sentOn": "Dikirim · {date}",
+  "legal.outsideProposal.sentText": "Presentasi lan syarat lisensi sampeyan wis dikirim menyang organisasi.",
+  "legal.outsideProposal.reviewing": "Organisasi punika ngresiki usulan sampeyan",
+  "legal.outsideProposal.reviewingText": "Tim lisensi nindakake presentasi lan syarat lisènsi.",
+  "legal.outsideProposal.decision": "Keputusan",
+  "legal.outsideProposal.decisionText": "Sampeyan bakal diinformasikan babagan keputusan ing saben kasus.",
+  "legal.agreement.subscriptionsValue": "Bayaran dijupuk saka dana kanggo para pangripta ing saben paket miturut ping pira karya diwaca.",
+  "legal.agreement.translators": "Penerjemah",
+  "legal.outsideProposal.declined": "Tanggal ditolak: {date}. Karyamu ora wis owah. Sampeyan bisa nyedhiyani karya iki marang organisasi kang padha maneh ing basa kang ngisor iki: {language}. Sampeyan bisa ngirim maneh saka tanggal iki: {retry}.",
+  "legal.outsideProposal.withdrawNote": "Sampeyan bisa njaluk proposal nalika iku ngarep keputusan. Iki bakal nyiptaké ruang, nanging pangiriman isih diitung ing watesan {sends} proposal saben wulan.",
+  "legal.currentLicence.title": "Lisensi saiki",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {Durung ana lisensi organisasi.} other {Lisensi organisasi · Aktif #}}"
 }

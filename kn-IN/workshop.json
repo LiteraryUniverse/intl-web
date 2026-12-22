@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "ನಿಮ್ಮ ಬದಲಾವಣೆಗಳನ್ನು ಉಳಿಸಲಾಗಲಿಲ್ಲ. ಪುನಃ ಪ್ರಯತ್ನಿಸಿ.",
   "workshop.inspiration.ask.credits": "ನಿಮ್ಮ AI ಗಳಿಕೆಯನ್ನು ಪರಿಶೀಲಿಸಿ ಅಥವಾ ಬೇರೆ ಮಾದರಿಯನ್ನು ಆರಿಸಿ.",
   "workshop.inspiration.ask.record": "ಈ ಕೆಲಸದ ಮಾದರಿಯನ್ನು ನಾವು ದಾಖಲಿಸುತ್ತೇವೆ.",
-  "workshop.inspiration.ask.field": "ಈ ಕ್ಷೇತ್ರವನ್ನು ತುಂಬಿ"
+  "workshop.inspiration.ask.field": "ಈ ಕ್ಷೇತ್ರವನ್ನು ತುಂಬಿ",
+  "legal.agreement.ownedAccepted": "ನೀವು ಮಾಲೀಕರಾಗಿ ಉಳಿಯುತ್ತೀರಿ. · {date} ರಂದು ಸ್ವೀಕರಿಸಲಾಗಿದೆ",
+  "legal.outsideProposal.sentOn": "ಕಳುಹಿಸಿದವು · {date}",
+  "legal.outsideProposal.sentText": "ನಿಮ್ಮ ಪ್ರಸ್ತುತಿ ಹಾಗು ಪರವಾನಗಿ ಷರತ್ತುಗಳನ್ನು ಸಂಸ್ಥೆಗೆ ಕಳುಹಿಸಲಾಗಿದೆ.",
+  "legal.outsideProposal.reviewing": "ಸಂಘಟನೆ ನಿಮ್ಮ ಪ್ರಸ್ತಾಪವನ್ನು ಪರಿಶೀಲಿಸುತ್ತಿದೆ",
+  "legal.outsideProposal.reviewingText": "ನಿಮ್ಮ ಪ್ರಸ್ತುತಿ ಮತ್ತು ಪರವಾನಗಿ ಷರತ್ತುಗಳನ್ನು ಪರವಾನಗೀಕರಣ ತಂಡ ಪರಿಶೀಲಿಸುತ್ತದೆ.",
+  "legal.outsideProposal.decision": "ತೀರ್ಮಾನ",
+  "legal.outsideProposal.decisionText": "ಎರಡೂ ಪ್ರಕರಣಗಳಲ್ಲಿಯೂ ನಿರ್ಧಾರದ ಬಗ್ಗೆ ನಿಮಗೆ ತಿಳಿಸಲಾಗುತ್ತದೆ.",
+  "legal.agreement.subscriptionsValue": "ಓದುಗಳ ಸಂಖ್ಯೆಗೆ ಅನುಗುಣವಾಗಿ ಪ್ರತಿ ಯೋಜನೆಯ ಸೃಷ್ಟಿಕರ್ತರ ನಿಧಿಯಿಂದ ಸಂಭಾವನೆ ನೀಡಲಾಗುತ್ತದೆ.",
+  "legal.agreement.translators": "ಭಾಷಾಂತರಿಗಳು",
+  "legal.outsideProposal.declined": "ತಿರಸ್ಕರಿಸುವ ದಿನಾಂಕ: {date}. ನಿಮ್ಮ ಕೆಲಸ ಬದಲಾಗಿಲ್ಲ. ನೀವು ಈ ಕೆಲಸವನ್ನು ಅದೇ ಸಂಸ್ಥೆಗೆ ಈ ಕೆಳಗಿನ ಭಾಷೆಯಲ್ಲಿ ಮತ್ತೆ ಒದಗಿಸಬಹುದು: {language}. ನೀವು ಇದನ್ನು ಈ ದಿನಾಂಕದಿಂದ ಮತ್ತೆ ಸಲ್ಲಿಸಬಹುದು: {retry}.",
+  "legal.outsideProposal.withdrawNote": "ನೀವು ಒಂದು ಪ್ರಸ್ತಾಪವನ್ನು ನಿರ್ಣಯವನ್ನು ಕಾಯುತ್ತಿರುವಾಗಲೇ ಹಿಂಪಡೆಯಬಹುದು. ಇದು ಒಂದು ಸ್ಥಳವನ್ನು ಮುಕ್ತಗೊಳಿಸುತ್ತದೆ, ಆದರೆ ಈ ಸಲ್ಲಿಕೆಯು ನಿಮ್ಮ ತಿಂಗಳಿಗೆ {sends} ಪ್ರಸ್ತಾಪಗಳ ಮಿತಿಯನ್ನು ಮೀರಿರುತ್ತದೆ.",
+  "legal.currentLicence.title": "ಪ್ರಸ್ತುತ ಪರವಾನಗಿ",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {ಇನ್ನೂ ಯಾವುದೇ ಸಂಘಟನೆಯ ಪರವಾನಗಿ ಇಲ್ಲ.} other {ಸಕ್ರಿಯ ಸಂಸ್ಥೆಯ ಪರವಾನಗಿ · #}}"
 }

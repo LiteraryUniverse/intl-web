@@ -1599,5 +1599,18 @@
   "workshop.inspiration.ask.saveError": "na ka'e sorcu le do nu galfi .i ko rapli",
   "workshop.inspiration.ask.credits": "ko catlu le do skami rupnu ja cuxna lo drata skami minra",
   "workshop.inspiration.ask.record": "mi'a vreji le skami minra fi le vi se ciska",
-  "workshop.inspiration.ask.field": "ko mulgau le vi datni pagbu"
+  "workshop.inspiration.ask.field": "ko mulgau le vi datni pagbu",
+  "legal.agreement.ownedAccepted": "do za'o ponse le se finti · se zanru ca {date}",
+  "legal.outsideProposal.sentOn": "se benji ca {date}",
+  "legal.outsideProposal.sentText": "le tordu selci'a .e le javni be le curmi cu se benji fi le girzu",
+  "legal.outsideProposal.reviewing": "le girzu ca cipcta",
+  "legal.outsideProposal.reviewingText": "le curmi girzu cu tcidu le tordu selci'a .e le javni be le curmi",
+  "legal.outsideProposal.decision": "lo nu jdice",
+  "legal.outsideProposal.decisionText": "do ba cpacu lo notci ki'u lo nu jdice",
+  "legal.agreement.subscriptionsValue": "lo jdini cu se lebna lo finti jdini pe ro selpleji se ckaji lo ni tcidu",
+  "legal.agreement.translators": "banvru",
+  "legal.outsideProposal.declined": "se natfe ca {date} .i no da cenba bu'u le se finti .i ko za'u re'u stidi ri sepi'o {language} fi le girzu co'a {retry}",
+  "legal.outsideProposal.withdrawNote": "do ka'e xruti ca lo nu denpa lo se jdice .i ri zifre lo stuzi gi'e ku'i se kancu lo masti jimte be li {sends}",
+  "legal.currentLicence.title": "lo cabna curmi",
+  "legal.currentLicence.orgLicences": "{count, plural, =0 {no curmi pe lo girzu} other {# curmi pe lo girzu cu se pilno}}"
 }

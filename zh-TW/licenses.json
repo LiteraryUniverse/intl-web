@@ -164,5 +164,7 @@
   "licensing.organizations.curation": "許可證給您將作品納入訂閱的權利，而非義務：哪些授權作品要放進哪個方案、哪些只留在目錄中單獨販售，都由您決定。將作品從訂閱中移出同樣需要 {days} 天，因此讀者絕不會在毫無預警下被中斷。",
   "licensing.readers.title": "給讀者",
   "licensing.readers.body": "當一部作品即將退出某組織的許可證或訂閱時，至少會在 {days} 天前於該作品上顯示公告。您買過的內容仍然屬於您，透過訂閱已經取得的永久存取權也會保留。",
-  "licenses.editionSwitchNotice": "此譯本將於 {date, date, medium} 退出其所屬組織的許可證 — 屆時透過該許可證提供的存取權可能終止。"
+  "licenses.editionSwitchNotice": "此譯本將於 {date, date, medium} 退出其所屬組織的許可證 — 屆時透過該許可證提供的存取權可能終止。",
+  "licenses.editionSwitchNotice.keep": "此譯本將於 {date, date, medium} 退出其所屬組織的許可證 — 屆時透過該許可證提供的存取權可能終止。 您保留您購買或解鎖的副本。",
+  "licenses.subscriptionRemovalNotice.keep": "此作品將於 {date, date, medium} 退出 {org} 的訂閱 — 屆時透過該訂閱提供的存取權將終止。 您保留您購買或解鎖的副本。"
 }
