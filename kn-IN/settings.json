@@ -523,7 +523,7 @@
   "settings.integrations.type.official": "ಅಧಿಕೃತ",
   "settings.integrations.type.community": "ಸಮುದಾಯ",
   "settings.apiKeys.scope.companion.read": "ಡೆಸ್ಕ್‌ಟಾಪ್ ಸಹಾಯಕದ ಮಾಹಿತಿಯನ್ನು ಓದಿ",
-  "settings.apiKeys.scope.companion.read.desc": "ದಿನಚರಿಯ ಜ್ಞಾಪನೆಗಳ ಸ್ಥಿತಿ ಮತ್ತು ನಿಮ್ಮ ಇತ್ತೀಚಿನ ಬರವಣಿಗೆಯನ್ನು ಓದಿ",
+  "settings.apiKeys.scope.companion.read.desc": "ನಿಮ್ಮ ಪ್ರೊಫೈಲ್ ಚಿತ್ರ, ಇತ್ತೀಚಿನ ಬರವಣಿಗೆ, ದಿನಚರಿಯ ಜ್ಞಾಪನೆಗಳ ಸ್ಥಿತಿ ಮತ್ತು ನೀವು ಯಾವ ದಿನಗಳಲ್ಲಿ ದಿನಚರಿ ಬರೆದಿದ್ದೀರಿ ಎಂಬುದನ್ನು ಓದಿ, ಆದರೆ ದಿನಚರಿಯ ನಮೂದುಗಳನ್ನು ಅಲ್ಲ",
   "settings.integrations.omarchy.summary": "Omarchy ಗಾಗಿ ನಿಮ್ಮ ಬರವಣಿಗೆಯ ಸಂಗಾತಿ.",
   "settings.integrations.obsidian.summary": "Obsidian ನಲ್ಲಿ ನಿಮ್ಮ ಕಥೆಗಳನ್ನು ಬರೆಯಿರಿ ಮತ್ತು ಅವುಗಳನ್ನು Literary Universe ಜೊತೆ ಸಿಂಕ್‌ನಲ್ಲಿಡಿ.",
   "settings.integrations.obsidian.pull": "ನಿಮ್ಮ ಅಧ್ಯಾಯಗಳು Markdown ಟಿಪ್ಪಣಿಗಳಾಗಿ ನಿಮ್ಮ ವಾಲ್ಟ್‌ಗೆ ಬರುತ್ತವೆ.",

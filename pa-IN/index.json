@@ -7329,7 +7329,7 @@
   "settings.integrations.type.official": "ਅਧਿਕਾਰਤ",
   "settings.integrations.type.community": "ਭਾਈਚਾਰਾ",
   "settings.apiKeys.scope.companion.read": "ਡੈਸਕਟਾਪ ਸਹਾਇਕ ਦਾ ਡਾਟਾ ਪੜ੍ਹੋ",
-  "settings.apiKeys.scope.companion.read.desc": "ਡਾਇਰੀ ਦੇ ਰੀਮਾਈਂਡਰਾਂ ਦੀ ਸਥਿਤੀ ਅਤੇ ਆਪਣੀ ਹਾਲੀਆ ਲਿਖਤ ਪੜ੍ਹੋ",
+  "settings.apiKeys.scope.companion.read.desc": "ਆਪਣੀ ਪ੍ਰੋਫਾਈਲ ਤਸਵੀਰ, ਹਾਲੀਆ ਲਿਖਤ, ਡਾਇਰੀ ਦੇ ਰੀਮਾਈਂਡਰਾਂ ਦੀ ਸਥਿਤੀ ਅਤੇ ਤੁਸੀਂ ਕਿਹੜੇ ਦਿਨ ਡਾਇਰੀ ਲਿਖੀ, ਇਹ ਪੜ੍ਹੋ, ਪਰ ਡਾਇਰੀ ਦੀਆਂ ਐਂਟਰੀਆਂ ਨਹੀਂ",
   "settings.integrations.omarchy.summary": "Omarchy ਲਈ ਤੁਹਾਡਾ ਲਿਖਣ ਸਾਥੀ।",
   "settings.integrations.obsidian.summary": "Obsidian ਵਿੱਚ ਆਪਣੀਆਂ ਕਹਾਣੀਆਂ ਲਿਖੋ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ Literary Universe ਨਾਲ ਸਿੰਕ ਵਿੱਚ ਰੱਖੋ।",
   "settings.integrations.obsidian.pull": "ਤੁਹਾਡੇ ਅਧਿਆਇ Markdown ਨੋਟਾਂ ਵਜੋਂ ਤੁਹਾਡੇ ਵਾਲਟ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।",

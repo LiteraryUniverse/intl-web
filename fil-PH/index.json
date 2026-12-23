@@ -7329,7 +7329,7 @@
   "settings.integrations.type.official": "Opisyal",
   "settings.integrations.type.community": "Komunidad",
   "settings.apiKeys.scope.companion.read": "Basahin ang desktop assistant",
-  "settings.apiKeys.scope.companion.read.desc": "Basahin ang katayuan ng mga paalala sa talaarawan at ang iyong mga kamakailang isinulat",
+  "settings.apiKeys.scope.companion.read.desc": "Basahin ang iyong larawan sa profile, mga kamakailang isinulat, katayuan ng mga paalala sa talaarawan, at kung aling mga araw ka nagsulat sa talaarawan, ngunit hindi ang mga nakasulat doon",
   "settings.integrations.omarchy.summary": "Ang iyong kasama sa pagsusulat para sa Omarchy.",
   "settings.integrations.obsidian.summary": "Isulat ang iyong mga kuwento sa Obsidian at panatilihing naka-sync ang mga ito sa Literary Universe.",
   "settings.integrations.obsidian.pull": "Dumarating ang iyong mga kabanata sa iyong vault bilang mga Markdown note.",

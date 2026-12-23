@@ -7329,7 +7329,7 @@
   "settings.integrations.type.official": "Oficiálne",
   "settings.integrations.type.community": "Komunitne",
   "settings.apiKeys.scope.companion.read": "Čítať údaje pomocníka pre plochu",
-  "settings.apiKeys.scope.companion.read.desc": "Čítať stav pripomenutí denníka a vašu nedávnu tvorbu",
+  "settings.apiKeys.scope.companion.read.desc": "Čítať vašu profilovú fotku, nedávnu tvorbu, stav pripomenutí denníka a dni, keď ste písali do denníka, ale nie samotné zápisy",
   "settings.integrations.omarchy.summary": "Váš pomocník pri písaní pre Omarchy.",
   "settings.integrations.obsidian.summary": "Píšte svoje príbehy v Obsidiane a udržujte ich synchronizované s Literary Universe.",
   "settings.integrations.obsidian.pull": "Vaše kapitoly sa objavia vo vašom trezore ako poznámky v Markdowne.",

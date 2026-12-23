@@ -7329,7 +7329,7 @@
   "settings.integrations.type.official": "আনুষ্ঠানিক",
   "settings.integrations.type.community": "সম্প্ৰদায়",
   "settings.apiKeys.scope.companion.read": "ডেস্কটপ সহায়কৰ তথ্য পঢ়ক",
-  "settings.apiKeys.scope.companion.read.desc": "ডায়েৰীৰ সোঁৱৰণীৰ স্থিতি আৰু আপোনাৰ শেহতীয়া লেখা পঢ়ক",
+  "settings.apiKeys.scope.companion.read.desc": "আপোনাৰ প্ৰ’ফাইল ছবি, শেহতীয়া লেখা, ডায়েৰীৰ সোঁৱৰণীৰ স্থিতি আৰু কোনবোৰ দিনত ডায়েৰী লিখিছে সেয়া পঢ়ক, কিন্তু ডায়েৰীৰ লেখাসমূহ নহয়",
   "settings.integrations.omarchy.summary": "Omarchy-ৰ বাবে আপোনাৰ লেখাৰ সংগী।",
   "settings.integrations.obsidian.summary": "Obsidian-ত আপোনাৰ গল্প লিখক আৰু সেইবোৰ Literary Universe-ৰ সৈতে ছিংক কৰি ৰাখক।",
   "settings.integrations.obsidian.pull": "আপোনাৰ অধ্যায়বোৰ Markdown টোকা হিচাপে আপোনাৰ ভল্টলৈ আহে।",

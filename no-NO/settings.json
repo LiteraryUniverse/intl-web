@@ -523,7 +523,7 @@
   "settings.integrations.type.official": "Offisiell",
   "settings.integrations.type.community": "Fellesskap",
   "settings.apiKeys.scope.companion.read": "Les skrivebordsassistent",
-  "settings.apiKeys.scope.companion.read.desc": "Les status for dagbokpåminnelsene dine og det siste skrivearbeidet ditt",
+  "settings.apiKeys.scope.companion.read.desc": "Les profilbildet ditt, det siste skrivearbeidet ditt, status for dagbokpåminnelsene dine og hvilke dager du har skrevet dagbok, men ikke selve innleggene",
   "settings.integrations.omarchy.summary": "Din skriveassistent for Omarchy.",
   "settings.integrations.obsidian.summary": "Skriv historiene dine i Obsidian, og hold dem synkronisert med Literary Universe.",
   "settings.integrations.obsidian.pull": "Kapitlene dine kommer inn i hvelvet ditt som Markdown-notater.",

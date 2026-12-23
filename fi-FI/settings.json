@@ -523,7 +523,7 @@
   "settings.integrations.type.official": "Virallinen",
   "settings.integrations.type.community": "Yhteisö",
   "settings.apiKeys.scope.companion.read": "Lue työpöytäavustajan tietoja",
-  "settings.apiKeys.scope.companion.read.desc": "Lue päiväkirjamuistutustesi tila ja viimeaikaiset kirjoituksesi",
+  "settings.apiKeys.scope.companion.read.desc": "Lue profiilikuvasi, viimeaikaiset kirjoituksesi, päiväkirjamuistutustesi tila ja päivät, joina kirjoitit päiväkirjaasi, mutta ei merkintöjä",
   "settings.integrations.omarchy.summary": "Kirjoitusavustajasi Omarchylle.",
   "settings.integrations.obsidian.summary": "Kirjoita tarinasi Obsidianissa ja pidä ne synkronoituina Literary Universen kanssa.",
   "settings.integrations.obsidian.pull": "Lukusi saapuvat holviisi Markdown-muistiinpanoina.",

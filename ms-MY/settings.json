@@ -523,7 +523,7 @@
   "settings.integrations.type.official": "Rasmi",
   "settings.integrations.type.community": "Komuniti",
   "settings.apiKeys.scope.companion.read": "Baca pembantu desktop",
-  "settings.apiKeys.scope.companion.read.desc": "Baca status peringatan diari dan penulisan terkini anda",
+  "settings.apiKeys.scope.companion.read.desc": "Baca gambar profil, penulisan terkini, status peringatan diari dan hari anda menulis diari, tetapi bukan kandungannya",
   "settings.integrations.omarchy.summary": "Teman penulisan anda untuk Omarchy.",
   "settings.integrations.obsidian.summary": "Tulis cerita anda dalam Obsidian dan pastikan ia sentiasa disegerakkan dengan Literary Universe.",
   "settings.integrations.obsidian.pull": "Bab anda tiba dalam vault anda sebagai nota Markdown.",

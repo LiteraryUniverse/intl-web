@@ -523,7 +523,7 @@
   "settings.integrations.type.official": "Επίσημη",
   "settings.integrations.type.community": "Κοινότητα",
   "settings.apiKeys.scope.companion.read": "Ανάγνωση βοηθού επιφάνειας εργασίας",
-  "settings.apiKeys.scope.companion.read.desc": "Ανάγνωση της κατάστασης υπενθυμίσεων ημερολογίου και των πρόσφατων γραπτών σας",
+  "settings.apiKeys.scope.companion.read.desc": "Ανάγνωση της εικόνας προφίλ, των πρόσφατων γραπτών, της κατάστασης υπενθυμίσεων ημερολογίου και των ημερών που γράψατε στο ημερολόγιό σας, αλλά όχι των καταχωρίσεων",
   "settings.integrations.omarchy.summary": "Ο βοηθός συγγραφής σας για το Omarchy.",
   "settings.integrations.obsidian.summary": "Γράψτε τις ιστορίες σας στο Obsidian και κρατήστε τες συγχρονισμένες με το Literary Universe.",
   "settings.integrations.obsidian.pull": "Τα κεφάλαιά σας φτάνουν στο θησαυροφυλάκιό σας ως σημειώσεις Markdown.",

@@ -523,7 +523,7 @@
   "settings.integrations.type.official": "అధికారిక",
   "settings.integrations.type.community": "సంఘం",
   "settings.apiKeys.scope.companion.read": "డెస్క్‌టాప్ సహాయకుడి డేటాను చదవండి",
-  "settings.apiKeys.scope.companion.read.desc": "డైరీ రిమైండర్ల స్థితి మరియు మీ ఇటీవలి రచనలను చదవండి",
+  "settings.apiKeys.scope.companion.read.desc": "మీ ప్రొఫైల్ చిత్రం, ఇటీవలి రచనలు, డైరీ రిమైండర్ల స్థితి మరియు మీరు డైరీ రాసిన రోజులను చదవండి, కానీ డైరీలోని విషయాలను కాదు",
   "settings.integrations.omarchy.summary": "Omarchy కోసం మీ రచనా సహచరుడు.",
   "settings.integrations.obsidian.summary": "Obsidian‌లో మీ కథలు రాసి, వాటిని Literary Universe‌తో సింక్‌లో ఉంచండి.",
   "settings.integrations.obsidian.pull": "మీ అధ్యాయాలు Markdown నోట్‌లుగా మీ వాల్ట్‌లోకి వస్తాయి.",

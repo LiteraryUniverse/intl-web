@@ -523,7 +523,7 @@
   "settings.integrations.type.official": "Oficial",
   "settings.integrations.type.community": "Comunidade",
   "settings.apiKeys.scope.companion.read": "Consultar o assistente de desktop",
-  "settings.apiKeys.scope.companion.read.desc": "Ler o status dos lembretes do diário e seus textos recentes",
+  "settings.apiKeys.scope.companion.read.desc": "Ler sua foto de perfil, seus textos recentes, o status dos lembretes do diário e os dias em que você escreveu no diário, mas não as entradas",
   "settings.integrations.omarchy.summary": "Seu companheiro de escrita para Omarchy.",
   "settings.integrations.obsidian.summary": "Escreva suas histórias no Obsidian e mantenha-as sincronizadas com o Literary Universe.",
   "settings.integrations.obsidian.pull": "Seus capítulos chegam ao seu cofre como notas em Markdown.",

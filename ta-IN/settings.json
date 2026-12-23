@@ -523,7 +523,7 @@
   "settings.integrations.type.official": "அதிகாரப்பூர்வமானது",
   "settings.integrations.type.community": "சமூகம்",
   "settings.apiKeys.scope.companion.read": "பணிமேடை உதவியாளர் தரவைப் படிக்கவும்",
-  "settings.apiKeys.scope.companion.read.desc": "நாட்குறிப்பு நினைவூட்டல்களின் நிலை மற்றும் உங்கள் சமீபத்திய எழுத்துகளைப் படித்தல்",
+  "settings.apiKeys.scope.companion.read.desc": "உங்கள் சுயவிவரப் படம், சமீபத்திய எழுத்துகள், நாட்குறிப்பு நினைவூட்டல்களின் நிலை மற்றும் நீங்கள் நாட்குறிப்பு எழுதிய நாட்களைப் படித்தல், ஆனால் நாட்குறிப்பின் உள்ளடக்கத்தை அல்ல",
   "settings.integrations.omarchy.summary": "Omarchy-க்கான உங்கள் எழுத்துத் துணை.",
   "settings.integrations.obsidian.summary": "Obsidian-இல் உங்கள் கதைகளை எழுதி, அவற்றை Literary Universe உடன் ஒத்திசைவில் வைத்திருங்கள்.",
   "settings.integrations.obsidian.pull": "உங்கள் அத்தியாயங்கள் Markdown குறிப்புகளாக உங்கள் வால்ட்டுக்கு வந்து சேரும்.",

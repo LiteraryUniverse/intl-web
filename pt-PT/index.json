@@ -7329,7 +7329,7 @@
   "settings.integrations.type.official": "Oficial",
   "settings.integrations.type.community": "Comunidade",
   "settings.apiKeys.scope.companion.read": "Consultar o assistente de ambiente de trabalho",
-  "settings.apiKeys.scope.companion.read.desc": "Ler o estado dos lembretes do diário e os teus textos recentes",
+  "settings.apiKeys.scope.companion.read.desc": "Ler a tua fotografia de perfil, os teus textos recentes, o estado dos lembretes do diário e os dias em que escreveste no diário, mas não as entradas",
   "settings.integrations.omarchy.summary": "O teu companheiro de escrita para Omarchy.",
   "settings.integrations.obsidian.summary": "Escreve as tuas histórias no Obsidian e mantém-nas sincronizadas com o Literary Universe.",
   "settings.integrations.obsidian.pull": "Os teus capítulos chegam ao teu cofre como notas em Markdown.",

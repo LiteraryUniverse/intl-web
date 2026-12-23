@@ -7329,7 +7329,7 @@
   "settings.integrations.type.official": "Chính thức",
   "settings.integrations.type.community": "Cộng đồng",
   "settings.apiKeys.scope.companion.read": "Đọc dữ liệu trợ lý máy tính",
-  "settings.apiKeys.scope.companion.read.desc": "Đọc trạng thái nhắc viết nhật ký và hoạt động viết gần đây của bạn",
+  "settings.apiKeys.scope.companion.read.desc": "Đọc ảnh hồ sơ, hoạt động viết gần đây, trạng thái nhắc viết nhật ký và những ngày bạn đã viết nhật ký, nhưng không đọc nội dung nhật ký",
   "settings.integrations.omarchy.summary": "Người bạn đồng hành viết lách của bạn trên Omarchy.",
   "settings.integrations.obsidian.summary": "Viết truyện của bạn trong Obsidian và luôn đồng bộ với Literary Universe.",
   "settings.integrations.obsidian.pull": "Các chương của bạn được đưa vào kho của bạn dưới dạng ghi chú Markdown.",

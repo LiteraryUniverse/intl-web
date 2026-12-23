@@ -7329,7 +7329,7 @@
   "settings.integrations.type.official": "Ufficiale",
   "settings.integrations.type.community": "Community",
   "settings.apiKeys.scope.companion.read": "Leggere i dati dell’assistente desktop",
-  "settings.apiKeys.scope.companion.read.desc": "Leggere lo stato dei promemoria del diario e i tuoi scritti recenti",
+  "settings.apiKeys.scope.companion.read.desc": "Leggere la tua immagine del profilo, i tuoi scritti recenti, lo stato dei promemoria del diario e i giorni in cui hai scritto nel diario, ma non le voci",
   "settings.integrations.omarchy.summary": "Il tuo compagno di scrittura per Omarchy.",
   "settings.integrations.obsidian.summary": "Scrivi le tue storie in Obsidian e tienile sincronizzate con Literary Universe.",
   "settings.integrations.obsidian.pull": "I tuoi capitoli arrivano nel tuo vault come note Markdown.",

@@ -523,7 +523,7 @@
   "settings.integrations.type.official": "官方",
   "settings.integrations.type.community": "社群",
   "settings.apiKeys.scope.companion.read": "讀取桌面助手資料",
-  "settings.apiKeys.scope.companion.read.desc": "讀取您的日記提醒狀態及近期寫作活動",
+  "settings.apiKeys.scope.companion.read.desc": "讀取您的個人頭像、近期寫作活動、日記提醒狀態及您寫日記的日期，但不會讀取日記內容",
   "settings.integrations.omarchy.summary": "您在 Omarchy 上的寫作夥伴。",
   "settings.integrations.obsidian.summary": "在 Obsidian 中寫故事，並與 Literary Universe 保持同步。",
   "settings.integrations.obsidian.pull": "您的章節會以 Markdown 筆記的形式進入您的保險庫。",

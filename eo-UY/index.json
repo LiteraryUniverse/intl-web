@@ -7329,7 +7329,7 @@
   "settings.integrations.type.official": "Oficiala",
   "settings.integrations.type.community": "Komunuma",
   "settings.apiKeys.scope.companion.read": "Legi la labortablan helpanton",
-  "settings.apiKeys.scope.companion.read.desc": "Legi la staton de viaj taglibraj memorigiloj kaj viajn lastatempajn verkaĵojn",
+  "settings.apiKeys.scope.companion.read.desc": "Legi vian profilbildon, viajn lastatempajn verkaĵojn, la staton de viaj taglibraj memorigiloj kaj la tagojn, kiam vi skribis en via taglibro, sed ne la enskribojn",
   "settings.integrations.omarchy.summary": "Via skriba kunulo por Omarchy.",
   "settings.integrations.obsidian.summary": "Verku viajn rakontojn en Obsidian kaj tenu ilin sinkronigitaj kun Literary Universe.",
   "settings.integrations.obsidian.pull": "Viaj ĉapitroj alvenas en vian trezorejon kiel Markdown-notoj.",

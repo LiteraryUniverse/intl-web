@@ -7329,7 +7329,7 @@
   "settings.integrations.type.official": "Oficjalna",
   "settings.integrations.type.community": "Społeczność",
   "settings.apiKeys.scope.companion.read": "Odczyt danych pomocnika pulpitu",
-  "settings.apiKeys.scope.companion.read.desc": "Odczytywanie stanu przypomnień o dzienniku i ostatnio tworzonych treści",
+  "settings.apiKeys.scope.companion.read.desc": "Odczytywanie zdjęcia profilowego, ostatnio tworzonych treści, stanu przypomnień o dzienniku i dni, w których prowadzono dziennik, ale nie samych wpisów",
   "settings.integrations.omarchy.summary": "Twój pomocnik pisarski dla Omarchy.",
   "settings.integrations.obsidian.summary": "Pisz swoje historie w Obsidianie i synchronizuj je z Literary Universe.",
   "settings.integrations.obsidian.pull": "Twoje rozdziały trafiają do twojego sejfu jako notatki Markdown.",

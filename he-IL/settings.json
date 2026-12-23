@@ -523,7 +523,7 @@
   "settings.integrations.type.official": "רשמי",
   "settings.integrations.type.community": "קהילה",
   "settings.apiKeys.scope.companion.read": "קריאת נתוני עוזר שולחן העבודה",
-  "settings.apiKeys.scope.companion.read.desc": "קריאת מצב התזכורות ליומן והכתיבה האחרונה שלך",
+  "settings.apiKeys.scope.companion.read.desc": "קריאת תמונת הפרופיל, הכתיבה האחרונה שלך, מצב התזכורות ליומן והימים שבהם כתבת ביומן, אך לא תוכן הרשומות",
   "settings.integrations.omarchy.summary": "עוזר הכתיבה שלך עבור Omarchy.",
   "settings.integrations.obsidian.summary": "כתוב את הסיפורים שלך ב-Obsidian ושמור אותם מסונכרנים עם Literary Universe.",
   "settings.integrations.obsidian.pull": "הפרקים שלך מגיעים לכספת שלך כפתקי Markdown.",

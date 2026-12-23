@@ -7329,7 +7329,7 @@
   "settings.integrations.type.official": "Офіційна",
   "settings.integrations.type.community": "Спільнота",
   "settings.apiKeys.scope.companion.read": "Читання даних помічника робочого столу",
-  "settings.apiKeys.scope.companion.read.desc": "Читати стан нагадувань про щоденник і ваші нещодавні роботи",
+  "settings.apiKeys.scope.companion.read.desc": "Читати ваше зображення профілю, нещодавні роботи, стан нагадувань про щоденник і дні, коли ви вели щоденник, але не самі записи",
   "settings.integrations.omarchy.summary": "Ваш помічник для письма в Omarchy.",
   "settings.integrations.obsidian.summary": "Пишіть історії в Obsidian і синхронізуйте їх із Literary Universe.",
   "settings.integrations.obsidian.pull": "Ваші розділи потрапляють у сховище як нотатки Markdown.",

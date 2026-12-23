@@ -7329,7 +7329,7 @@
   "settings.integrations.type.official": "se curmi",
   "settings.integrations.type.community": "cecmu",
   "settings.apiKeys.scope.companion.read": "tcidu lo samtai sidju datni",
-  "settings.apiKeys.scope.companion.read.desc": "tcidu lo tcika be lo do djedi cukta morji sidju ku joi lo do cnino se ciska",
+  "settings.apiKeys.scope.companion.read.desc": "tcidu lo do pixra .e lo do cnino se ciska .e lo tcini be lo do djedi cukta morji sidju .e lo djedi poi do ciska fi lo do djedi cukta ku'o .enai lo se ciska be fi lo djedi cukta",
   "settings.integrations.omarchy.summary": "lo do ciska sidju be fi la .omarki.",
   "settings.integrations.obsidian.summary": "ko ciska lo do lisri bu'u la'o gy. Obsidian .gy. gi'e ko jgari lo nu ri mapti la'o gy. Literary Universe .gy.",
   "settings.integrations.obsidian.pull": ".i lo do lisri pagbu cu klama lo do vreji ca lo nu ri Markdown notci",

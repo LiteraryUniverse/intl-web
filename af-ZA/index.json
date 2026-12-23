@@ -7329,7 +7329,7 @@
   "settings.integrations.type.official": "Amptelik",
   "settings.integrations.type.community": "Gemeenskap",
   "settings.apiKeys.scope.companion.read": "Lees lessenaarassistent",
-  "settings.apiKeys.scope.companion.read.desc": "Lees die status van jou dagboekherinnerings en jou onlangse skryfwerk",
+  "settings.apiKeys.scope.companion.read.desc": "Lees jou profielfoto, jou onlangse skryfwerk, die status van jou dagboekherinnerings en op watter dae jy in jou dagboek geskryf het, maar nie die inskrywings nie",
   "settings.integrations.omarchy.summary": "Jou skryfmaat vir Omarchy.",
   "settings.integrations.obsidian.summary": "Skryf jou stories in Obsidian en hou hulle gesinkroniseer met Literary Universe.",
   "settings.integrations.obsidian.pull": "Jou hoofstukke kom in jou kluis aan as Markdown-notas.",

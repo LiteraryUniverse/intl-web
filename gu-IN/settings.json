@@ -523,7 +523,7 @@
   "settings.integrations.type.official": "સત્તાવાર",
   "settings.integrations.type.community": "સમુદાય",
   "settings.apiKeys.scope.companion.read": "ડેસ્કટોપ સહાયકનો ડેટા વાંચો",
-  "settings.apiKeys.scope.companion.read.desc": "ડાયરીના રિમાઇન્ડરની સ્થિતિ અને તમારું તાજેતરનું લેખન વાંચો",
+  "settings.apiKeys.scope.companion.read.desc": "તમારું પ્રોફાઇલ ચિત્ર, તાજેતરનું લેખન, ડાયરીના રિમાઇન્ડરની સ્થિતિ અને તમે કયા દિવસોએ ડાયરી લખી તે વાંચો, પરંતુ ડાયરીની નોંધો નહીં",
   "settings.integrations.omarchy.summary": "Omarchy માટે તમારો લેખન સાથી.",
   "settings.integrations.obsidian.summary": "Obsidian માં તમારી વાર્તાઓ લખો અને તેમને Literary Universe સાથે સિંકમાં રાખો.",
   "settings.integrations.obsidian.pull": "તમારાં પ્રકરણો Markdown નોંધો તરીકે તમારા વૉલ્ટમાં આવે છે.",

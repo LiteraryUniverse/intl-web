@@ -523,7 +523,7 @@
   "settings.integrations.type.official": "Official",
   "settings.integrations.type.community": "Community",
   "settings.apiKeys.scope.companion.read": "Read desktop companion",
-  "settings.apiKeys.scope.companion.read.desc": "Read your diary reminder status and recent writing",
+  "settings.apiKeys.scope.companion.read.desc": "Read your profile picture, recent writing, diary reminder status, and which days you wrote in your diary, but not the entries",
   "settings.integrations.omarchy.summary": "Your writing companion for Omarchy.",
   "settings.integrations.obsidian.summary": "Write your stories in Obsidian and keep them in sync with Literary Universe.",
   "settings.integrations.obsidian.pull": "Your chapters arrive in your vault as Markdown notes.",

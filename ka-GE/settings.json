@@ -523,7 +523,7 @@
   "settings.integrations.type.official": "ოფიციალური",
   "settings.integrations.type.community": "საზოგადოება",
   "settings.apiKeys.scope.companion.read": "დესკტოპის დამხმარის მონაცემების წაკითხვა",
-  "settings.apiKeys.scope.companion.read.desc": "დღიურის შეხსენებების მდგომარეობისა და თქვენი ბოლო ნაწერების წაკითხვა",
+  "settings.apiKeys.scope.companion.read.desc": "თქვენი პროფილის სურათის, ბოლო ნაწერების, დღიურის შეხსენებების მდგომარეობისა და იმ დღეების წაკითხვა, როცა დღიურში წერდით, მაგრამ არა თავად ჩანაწერების",
   "settings.integrations.omarchy.summary": "თქვენი წერის დამხმარე Omarchy-სთვის.",
   "settings.integrations.obsidian.summary": "დაწერეთ თქვენი ამბები Obsidian-ში და შეინარჩუნეთ ისინი Literary Universe-თან სინქრონში.",
   "settings.integrations.obsidian.pull": "თქვენი თავები თქვენს საცავში Markdown ჩანაწერებად ხვდება.",

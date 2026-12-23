@@ -7329,7 +7329,7 @@
   "settings.integrations.type.official": "ផ្លូវការ",
   "settings.integrations.type.community": "សហគមន៍",
   "settings.apiKeys.scope.companion.read": "អានទិន្នន័យជំនួយការផ្ទៃតុ",
-  "settings.apiKeys.scope.companion.read.desc": "អានស្ថានភាពការរំលឹកកំណត់ហេតុប្រចាំថ្ងៃ និងសំណេរថ្មីៗរបស់អ្នក",
+  "settings.apiKeys.scope.companion.read.desc": "អានរូបភាពប្រវត្តិរូប សំណេរថ្មីៗ ស្ថានភាពការរំលឹកកំណត់ហេតុប្រចាំថ្ងៃ និងថ្ងៃដែលអ្នកបានសរសេរកំណត់ហេតុ ប៉ុន្តែមិនអានខ្លឹមសារកំណត់ហេតុទេ",
   "settings.integrations.omarchy.summary": "ដៃគូសរសេររបស់អ្នកសម្រាប់ Omarchy។",
   "settings.integrations.obsidian.summary": "សរសេររឿងរបស់អ្នកនៅក្នុង Obsidian ហើយរក្សាវាឱ្យធ្វើសមកាលកម្មជាមួយ Literary Universe។",
   "settings.integrations.obsidian.pull": "ជំពូករបស់អ្នកមកដល់ឃ្លាំងរបស់អ្នកជាកំណត់ចំណាំ Markdown។",

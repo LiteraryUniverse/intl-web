@@ -7329,7 +7329,7 @@
   "settings.integrations.type.official": "رسمي",
   "settings.integrations.type.community": "المجتمع",
   "settings.apiKeys.scope.companion.read": "قراءة بيانات مساعد سطح المكتب",
-  "settings.apiKeys.scope.companion.read.desc": "قراءة حالة تذكيرات يومياتك وكتاباتك الأخيرة",
+  "settings.apiKeys.scope.companion.read.desc": "قراءة صورة ملفك الشخصي وكتاباتك الأخيرة وحالة تذكيرات يومياتك والأيام التي كتبت فيها يومياتك، دون قراءة محتواها",
   "settings.integrations.omarchy.summary": "رفيقك في الكتابة على Omarchy.",
   "settings.integrations.obsidian.summary": "اكتب قصصك في Obsidian وأبقِها متزامنة مع Literary Universe.",
   "settings.integrations.obsidian.pull": "تصل فصولك إلى خزنتك كملاحظات Markdown.",

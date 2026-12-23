@@ -523,7 +523,7 @@
   "settings.integrations.type.official": "Oficială",
   "settings.integrations.type.community": "Comunitate",
   "settings.apiKeys.scope.companion.read": "Citirea asistentului desktop",
-  "settings.apiKeys.scope.companion.read.desc": "Citirea stării mementourilor jurnalului și a scrierilor tale recente",
+  "settings.apiKeys.scope.companion.read.desc": "Citirea fotografiei tale de profil, a scrierilor tale recente, a stării mementourilor jurnalului și a zilelor în care ai scris în jurnal, dar nu și a însemnărilor",
   "settings.integrations.omarchy.summary": "Asistentul tău de scriere pentru Omarchy.",
   "settings.integrations.obsidian.summary": "Scrie-ți poveștile în Obsidian și păstrează-le sincronizate cu Literary Universe.",
   "settings.integrations.obsidian.pull": "Capitolele tale ajung în seiful tău ca note Markdown.",

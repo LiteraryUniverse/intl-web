@@ -523,7 +523,7 @@
   "settings.integrations.type.official": "Resmi",
   "settings.integrations.type.community": "Komunitas",
   "settings.apiKeys.scope.companion.read": "Ngwacen data pangiring desktop",
-  "settings.apiKeys.scope.companion.read.desc": "Ngwacen status pangeling buku harian miwah sesuratan anyar ragane",
+  "settings.apiKeys.scope.companion.read.desc": "Ngwacen gambar profil, sesuratan anyar, status pangeling buku harian, miwah rahina ragane nyurat ring buku harian, nanging nenten daging buku hariane",
   "settings.integrations.omarchy.summary": "Pangiring nyurat Ida antuk Omarchy.",
   "settings.integrations.obsidian.summary": "Nyurat satua ragané ring Obsidian tur jaga mangda satata pateh sareng Literary Universe.",
   "settings.integrations.obsidian.pull": "Bab-bab ragané rauh ring vault ragané dados cacatetan Markdown.",

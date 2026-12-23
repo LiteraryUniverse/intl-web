@@ -7329,7 +7329,7 @@
   "settings.integrations.type.official": "आधिकारिक",
   "settings.integrations.type.community": "समुदाय",
   "settings.apiKeys.scope.companion.read": "डेस्कटप सहायकको डाटा पढ्नुहोस्",
-  "settings.apiKeys.scope.companion.read.desc": "डायरीका सम्झाउने सूचनाको स्थिति र आफ्नो हालैको लेखन पढ्नुहोस्",
+  "settings.apiKeys.scope.companion.read.desc": "आफ्नो प्रोफाइल तस्बिर, हालैको लेखन, डायरीका सम्झाउने सूचनाको स्थिति र कुन-कुन दिन डायरी लेख्नुभयो भन्ने पढ्नुहोस्, तर डायरीका टिपोट होइन",
   "settings.integrations.omarchy.summary": "Omarchy का लागि तपाईंको लेखन साथी।",
   "settings.integrations.obsidian.summary": "Obsidian मा आफ्ना कथाहरू लेख्नुहोस् र तिनलाई Literary Universe सँग सिंकमा राख्नुहोस्।",
   "settings.integrations.obsidian.pull": "तपाईंका अध्यायहरू Markdown नोटका रूपमा तपाईंको भल्टमा आउँछन्।",

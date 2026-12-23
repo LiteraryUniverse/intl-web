@@ -523,7 +523,7 @@
   "settings.integrations.type.official": "Officieel",
   "settings.integrations.type.community": "Community",
   "settings.apiKeys.scope.companion.read": "Desktopassistent lezen",
-  "settings.apiKeys.scope.companion.read.desc": "De status van je dagboekherinneringen en je recente schrijfwerk lezen",
+  "settings.apiKeys.scope.companion.read.desc": "Je profielfoto, je recente schrijfwerk, de status van je dagboekherinneringen en de dagen waarop je in je dagboek schreef lezen, maar niet de dagboekteksten",
   "settings.integrations.omarchy.summary": "Je schrijfassistent voor Omarchy.",
   "settings.integrations.obsidian.summary": "Schrijf je verhalen in Obsidian en houd ze gesynchroniseerd met Literary Universe.",
   "settings.integrations.obsidian.pull": "Je hoofdstukken komen als Markdown-notities in je kluis.",

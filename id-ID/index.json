@@ -7329,7 +7329,7 @@
   "settings.integrations.type.official": "Resmi",
   "settings.integrations.type.community": "Komunitas",
   "settings.apiKeys.scope.companion.read": "Baca pendamping desktop",
-  "settings.apiKeys.scope.companion.read.desc": "Baca status pengingat buku harian dan tulisan terbaru Anda",
+  "settings.apiKeys.scope.companion.read.desc": "Baca foto profil, tulisan terbaru, status pengingat buku harian, dan hari-hari saat Anda menulis buku harian, tetapi bukan isinya",
   "settings.integrations.omarchy.summary": "Pendamping menulis Anda untuk Omarchy.",
   "settings.integrations.obsidian.summary": "Tulis cerita Anda di Obsidian dan jaga agar tetap sinkron dengan Literary Universe.",
   "settings.integrations.obsidian.pull": "Bab Anda masuk ke vault Anda sebagai catatan Markdown.",

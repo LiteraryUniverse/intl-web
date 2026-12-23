@@ -7329,7 +7329,7 @@
   "settings.integrations.type.official": "ଆଧିକାରିକ",
   "settings.integrations.type.community": "ସମ୍ପ୍ରଦାୟ",
   "settings.apiKeys.scope.companion.read": "ଡେସ୍କଟପ୍ ସହାୟକର ତଥ୍ୟ ପଢ଼ନ୍ତୁ",
-  "settings.apiKeys.scope.companion.read.desc": "ଡାଏରୀ ସ୍ମାରକର ସ୍ଥିତି ଓ ଆପଣଙ୍କ ସାମ୍ପ୍ରତିକ ଲେଖା ପଢ଼ନ୍ତୁ",
+  "settings.apiKeys.scope.companion.read.desc": "ଆପଣଙ୍କ ପ୍ରୋଫାଇଲ୍ ଚିତ୍ର, ସାମ୍ପ୍ରତିକ ଲେଖା, ଡାଏରୀ ସ୍ମାରକର ସ୍ଥିତି ଓ କେଉଁ ଦିନ ଡାଏରୀ ଲେଖିଛନ୍ତି ତାହା ପଢ଼ନ୍ତୁ, କିନ୍ତୁ ଡାଏରୀର ଲେଖା ନୁହେଁ",
   "settings.integrations.omarchy.summary": "Omarchy ପାଇଁ ଆପଣଙ୍କ ଲେଖନ ସାଥୀ।",
   "settings.integrations.obsidian.summary": "Obsidian ରେ ଆପଣଙ୍କ ଗଳ୍ପ ଲେଖନ୍ତୁ ଏବଂ ସେଗୁଡ଼ିକୁ Literary Universe ସହ ସିଙ୍କରେ ରଖନ୍ତୁ।",
   "settings.integrations.obsidian.pull": "ଆପଣଙ୍କ ଅଧ୍ୟାୟଗୁଡ଼ିକ Markdown ନୋଟ୍ ଭାବରେ ଆପଣଙ୍କ ଭଲ୍ଟରେ ପହଞ୍ଚେ।",
