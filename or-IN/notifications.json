@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
   "notification.gift.declined": "{recipient} ଆପଣଙ୍କ ଉପହାର ମନା କରିଛନ୍ତି। ଆପଣ ଏହାକୁ ଅନ୍ୟ କାହାକୁ ପଠାଇପାରିବେ କିମ୍ବା ନିଜେ ବ୍ୟବହାର କରିପାରିବେ।",
   "notification.gift.expired": "{recipient}ଙ୍କୁ ପଠାଯାଇଥିବା ଆପଣଙ୍କ ଉପହାର ଠିକ୍ ସମୟରେ ଗ୍ରହଣ କରାଯାଇନାହିଁ। ଆପଣ ଏହାକୁ ଅନ୍ୟ କାହାକୁ ପଠାଇପାରିବେ କିମ୍ବା ନିଜେ ବ୍ୟବହାର କରିପାରିବେ।",
-  "notifications.workflow.gift": "Gifts"
+  "notifications.workflow.gift": "Gifts",
+  "notifications.workflow.inviteReward": "ନିମନ୍ତ୍ରଣ ପୁରସ୍କାର"
 }

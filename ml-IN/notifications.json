@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} നിങ്ങളുടെ {tier} സമ്മാനം സ്വീകരിച്ചു.",
   "notification.gift.declined": "{recipient} നിങ്ങളുടെ സമ്മാനം നിരസിച്ചു. നിങ്ങൾക്ക് അത് മറ്റൊരാൾക്ക് അയയ്ക്കുകയോ സ്വയം ഉപയോഗിക്കുകയോ ചെയ്യാം.",
   "notification.gift.expired": "നിങ്ങൾ അയച്ച സമ്മാനം {recipient} സമയത്തിനുള്ളിൽ സ്വീകരിച്ചില്ല. നിങ്ങൾക്ക് അത് മറ്റൊരാൾക്ക് അയയ്ക്കുകയോ സ്വയം ഉപയോഗിക്കുകയോ ചെയ്യാം.",
-  "notifications.workflow.gift": "സമ്മാനങ്ങൾ"
+  "notifications.workflow.gift": "സമ്മാനങ്ങൾ",
+  "notifications.workflow.inviteReward": "ക്ഷണ സമ്മാനങ്ങൾ"
 }

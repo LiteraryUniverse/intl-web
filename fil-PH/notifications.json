@@ -264,5 +264,6 @@
   "notification.gift.claimed": "Na-claim ni {recipient} ang regalo mong {tier}.",
   "notification.gift.declined": "Tinanggihan ni {recipient} ang regalo mo. Puwede mo itong ipadala sa iba o gamitin mo mismo.",
   "notification.gift.expired": "Hindi na-claim sa takdang oras ang regalo mo kay {recipient}. Puwede mo itong ipadala sa iba o gamitin mo mismo.",
-  "notifications.workflow.gift": "Mga regalo"
+  "notifications.workflow.gift": "Mga regalo",
+  "notifications.workflow.inviteReward": "Mga gantimpala sa imbitasyon"
 }

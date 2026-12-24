@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
   "notification.gift.declined": "{recipient} ನಿಮ್ಮ ಉಡುಗೊರೆಯನ್ನು ನಿರಾಕರಿಸಿದ್ದಾರೆ. ನೀವು ಅದನ್ನು ಬೇರೊಬ್ಬರಿಗೆ ಕಳುಹಿಸಬಹುದು ಅಥವಾ ನೀವೇ ಬಳಸಬಹುದು.",
   "notification.gift.expired": "{recipient} ಅವರಿಗೆ ನೀವು ಕಳುಹಿಸಿದ ಉಡುಗೊರೆಯನ್ನು ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಸ್ವೀಕರಿಸಲಾಗಿಲ್ಲ. ನೀವು ಅದನ್ನು ಬೇರೊಬ್ಬರಿಗೆ ಕಳುಹಿಸಬಹುದು ಅಥವಾ ನೀವೇ ಬಳಸಬಹುದು.",
-  "notifications.workflow.gift": "Gifts"
+  "notifications.workflow.gift": "Gifts",
+  "notifications.workflow.inviteReward": "ಆಹ್ವಾನ ಬಹುಮಾನಗಳು"
 }

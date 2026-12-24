@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} het jou geskenk van {tier} aanvaar.",
   "notification.gift.declined": "{recipient} het jou geskenk afgewys. Jy kan dit vir iemand anders stuur of dit self gebruik.",
   "notification.gift.expired": "Jou geskenk aan {recipient} is nie betyds aanvaar nie. Jy kan dit vir iemand anders stuur of dit self gebruik.",
-  "notifications.workflow.gift": "Geskenke"
+  "notifications.workflow.gift": "Geskenke",
+  "notifications.workflow.inviteReward": "Uitnodigingsbelonings"
 }

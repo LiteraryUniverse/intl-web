@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} võttis teie kingituse vastu: {tier}.",
   "notification.gift.declined": "{recipient} keeldus teie kingitusest. Võite selle saata kellelegi teisele või kasutada seda ise.",
   "notification.gift.expired": "Teie kingitust ei võetud õigel ajal vastu (saaja: {recipient}). Võite selle saata kellelegi teisele või kasutada seda ise.",
-  "notifications.workflow.gift": "Kingitused"
+  "notifications.workflow.gift": "Kingitused",
+  "notifications.workflow.inviteReward": "Kutsete auhinnad"
 }

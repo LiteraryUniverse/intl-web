@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} đã nhận món quà {tier} của bạn.",
   "notification.gift.declined": "{recipient} đã từ chối quà của bạn. Bạn có thể gửi cho người khác hoặc tự mình sử dụng.",
   "notification.gift.expired": "Món quà bạn gửi cho {recipient} không được nhận kịp thời hạn. Bạn có thể gửi cho người khác hoặc tự mình sử dụng.",
-  "notifications.workflow.gift": "Quà tặng"
+  "notifications.workflow.gift": "Quà tặng",
+  "notifications.workflow.inviteReward": "Phần thưởng mời bạn"
 }

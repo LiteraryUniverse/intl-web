@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
   "notification.gift.declined": "{recipient} अहाँक उपहार अस्वीकार कऽ देलनि। अहाँ एकरा ककरो आन केँ पठा सकैत छी वा अपने उपयोग कऽ सकैत छी।",
   "notification.gift.expired": "{recipient} केँ पठाओल अहाँक उपहार समय पर स्वीकार नहि कयल गेल। अहाँ एकरा ककरो आन केँ पठा सकैत छी वा अपने उपयोग कऽ सकैत छी।",
-  "notifications.workflow.gift": "Gifts"
+  "notifications.workflow.gift": "Gifts",
+  "notifications.workflow.inviteReward": "आमंत्रण पुरस्कार"
 }

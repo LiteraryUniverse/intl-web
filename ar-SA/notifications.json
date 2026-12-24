@@ -264,5 +264,6 @@
   "notification.gift.claimed": "تم استلام هديتك إلى {recipient}: عضوية {tier}.",
   "notification.gift.declined": "رُفضت هديتك إلى {recipient}. يمكنك إرسالها إلى شخص آخر أو استخدامها لنفسك.",
   "notification.gift.expired": "هديتك إلى {recipient} لم تُستلم في الوقت المحدد. يمكنك إرسالها إلى شخص آخر أو استخدامها لنفسك.",
-  "notifications.workflow.gift": "الهدايا"
+  "notifications.workflow.gift": "الهدايا",
+  "notifications.workflow.inviteReward": "مكافآت الدعوات"
 }

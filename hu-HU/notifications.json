@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} átvette az ajándékba küldött {tier} tagságot.",
   "notification.gift.declined": "{recipient} elutasította az ajándékodat. Elküldheted valaki másnak, vagy felhasználhatod te magad.",
   "notification.gift.expired": "{recipient} nem vette át időben az ajándékodat. Elküldheted valaki másnak, vagy felhasználhatod te magad.",
-  "notifications.workflow.gift": "Ajándékok"
+  "notifications.workflow.gift": "Ajándékok",
+  "notifications.workflow.inviteReward": "Meghívási jutalmak"
 }

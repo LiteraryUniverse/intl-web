@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} aceitou a sua prenda de adesão {tier}.",
   "notification.gift.declined": "{recipient} recusou a sua prenda. Pode enviá-la a outra pessoa ou usá-la para si.",
   "notification.gift.expired": "A sua prenda para {recipient} não foi aceite a tempo. Pode enviá-la a outra pessoa ou usá-la para si.",
-  "notifications.workflow.gift": "Prendas"
+  "notifications.workflow.gift": "Prendas",
+  "notifications.workflow.inviteReward": "Recompensas de convites"
 }

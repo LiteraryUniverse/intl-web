@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient}, hediye ettiğiniz {tier} üyeliğini kabul etti.",
   "notification.gift.declined": "{recipient} hediyenizi reddetti. Hediyeyi başka birine gönderebilir ya da kendiniz kullanabilirsiniz.",
   "notification.gift.expired": "{recipient} hediyenizi zamanında kabul etmedi. Hediyeyi başka birine gönderebilir ya da kendiniz kullanabilirsiniz.",
-  "notifications.workflow.gift": "Hediyeler"
+  "notifications.workflow.gift": "Hediyeler",
+  "notifications.workflow.inviteReward": "Davet ödülleri"
 }

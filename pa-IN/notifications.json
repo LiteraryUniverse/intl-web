@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} ਨੇ ਤੁਹਾਡਾ {tier} ਦਾ ਤੋਹਫ਼ਾ ਸਵੀਕਾਰ ਕਰ ਲਿਆ।",
   "notification.gift.declined": "{recipient} ਨੇ ਤੁਹਾਡੇ ਤੋਹਫ਼ੇ ਤੋਂ ਇਨਕਾਰ ਕਰ ਦਿੱਤਾ। ਤੁਸੀਂ ਇਸਨੂੰ ਕਿਸੇ ਹੋਰ ਨੂੰ ਭੇਜ ਸਕਦੇ ਹੋ ਜਾਂ ਖ਼ੁਦ ਵਰਤ ਸਕਦੇ ਹੋ।",
   "notification.gift.expired": "{recipient} ਲਈ ਤੁਹਾਡਾ ਤੋਹਫ਼ਾ ਸਮੇਂ ਸਿਰ ਸਵੀਕਾਰ ਨਹੀਂ ਕੀਤਾ ਗਿਆ। ਤੁਸੀਂ ਇਸਨੂੰ ਕਿਸੇ ਹੋਰ ਨੂੰ ਭੇਜ ਸਕਦੇ ਹੋ ਜਾਂ ਖ਼ੁਦ ਵਰਤ ਸਕਦੇ ਹੋ।",
-  "notifications.workflow.gift": "ਤੋਹਫ਼ੇ"
+  "notifications.workflow.gift": "ਤੋਹਫ਼ੇ",
+  "notifications.workflow.inviteReward": "ਸੱਦੇ ਦੇ ਇਨਾਮ"
 }

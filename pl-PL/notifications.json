@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} odbiera Twój prezent: {tier}.",
   "notification.gift.declined": "{recipient} odrzuca Twój prezent. Możesz wysłać go komuś innemu albo wykorzystać dla siebie.",
   "notification.gift.expired": "Twój prezent nie został odebrany na czas (osoba obdarowana: {recipient}). Możesz wysłać go komuś innemu albo wykorzystać dla siebie.",
-  "notifications.workflow.gift": "Prezenty"
+  "notifications.workflow.gift": "Prezenty",
+  "notifications.workflow.inviteReward": "Nagrody za zaproszenia"
 }

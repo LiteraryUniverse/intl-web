@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} приймає ваш подарунок: {tier}.",
   "notification.gift.declined": "{recipient} відхиляє ваш подарунок. Ви можете надіслати його комусь іншому або використати для себе.",
   "notification.gift.expired": "Ваш подарунок не прийнято вчасно (отримувач: {recipient}). Ви можете надіслати його комусь іншому або використати для себе.",
-  "notifications.workflow.gift": "Подарунки"
+  "notifications.workflow.gift": "Подарунки",
+  "notifications.workflow.inviteReward": "Нагороди за запрошення"
 }

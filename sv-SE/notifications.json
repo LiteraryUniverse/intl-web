@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} har löst in din gåva ({tier}).",
   "notification.gift.declined": "{recipient} har avböjt din gåva. Du kan skicka den till någon annan eller använda den själv.",
   "notification.gift.expired": "Din gåva till {recipient} löstes inte in i tid. Du kan skicka den till någon annan eller använda den själv.",
-  "notifications.workflow.gift": "Gåvor"
+  "notifications.workflow.gift": "Gåvor",
+  "notifications.workflow.inviteReward": "Inbjudningsbelöningar"
 }

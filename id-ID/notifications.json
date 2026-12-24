@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} mengklaim hadiah keanggotaan {tier} dari Anda.",
   "notification.gift.declined": "{recipient} menolak hadiah Anda. Anda dapat mengirimkannya kepada orang lain atau menggunakannya sendiri.",
   "notification.gift.expired": "Hadiah Anda untuk {recipient} tidak diklaim tepat waktu. Anda dapat mengirimkannya kepada orang lain atau menggunakannya sendiri.",
-  "notifications.workflow.gift": "Hadiah"
+  "notifications.workflow.gift": "Hadiah",
+  "notifications.workflow.inviteReward": "Hadiah undangan"
 }

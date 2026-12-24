@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} మీ {tier} బహుమతిని స్వీకరించారు.",
   "notification.gift.declined": "{recipient} మీ బహుమతిని తిరస్కరించారు. మీరు దాన్ని మరొకరికి పంపవచ్చు లేదా మీరే ఉపయోగించుకోవచ్చు.",
   "notification.gift.expired": "మీరు పంపిన బహుమతిని {recipient} సకాలంలో స్వీకరించలేదు. మీరు దాన్ని మరొకరికి పంపవచ్చు లేదా మీరే ఉపయోగించుకోవచ్చు.",
-  "notifications.workflow.gift": "బహుమతులు"
+  "notifications.workflow.gift": "బహుమతులు",
+  "notifications.workflow.inviteReward": "ఆహ్వాన బహుమతులు"
 }

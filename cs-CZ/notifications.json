@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} přijímá váš dárek: {tier}.",
   "notification.gift.declined": "{recipient} odmítá váš dárek. Můžete ho poslat někomu jinému, nebo ho využít pro sebe.",
   "notification.gift.expired": "Váš dárek nebyl včas přijat (příjemce: {recipient}). Můžete ho poslat někomu jinému, nebo ho využít pro sebe.",
-  "notifications.workflow.gift": "Dárky"
+  "notifications.workflow.gift": "Dárky",
+  "notifications.workflow.inviteReward": "Odměny za pozvánky"
 }

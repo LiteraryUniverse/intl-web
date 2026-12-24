@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} a acceptat cadoul tău: abonamentul {tier}.",
   "notification.gift.declined": "{recipient} a refuzat cadoul tău. Îl poți trimite altcuiva sau îl poți folosi chiar tu.",
   "notification.gift.expired": "Cadoul tău pentru {recipient} nu a fost acceptat la timp. Îl poți trimite altcuiva sau îl poți folosi chiar tu.",
-  "notifications.workflow.gift": "Cadouri"
+  "notifications.workflow.gift": "Cadouri",
+  "notifications.workflow.inviteReward": "Recompense pentru invitații"
 }

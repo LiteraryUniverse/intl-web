@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} ha accettato il tuo regalo: l'abbonamento {tier}.",
   "notification.gift.declined": "{recipient} ha rifiutato il tuo regalo. Puoi inviarlo a un'altra persona oppure usarlo tu.",
   "notification.gift.expired": "Il tuo regalo per {recipient} non è stato accettato in tempo. Puoi inviarlo a un'altra persona oppure usarlo tu.",
-  "notifications.workflow.gift": "Regali"
+  "notifications.workflow.gift": "Regali",
+  "notifications.workflow.inviteReward": "Ricompense per gli inviti"
 }

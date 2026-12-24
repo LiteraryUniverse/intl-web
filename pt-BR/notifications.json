@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} resgatou seu presente de associação {tier}.",
   "notification.gift.declined": "{recipient} recusou seu presente. Você pode enviá-lo para outra pessoa ou usá-lo na sua conta.",
   "notification.gift.expired": "Seu presente para {recipient} não foi resgatado a tempo. Você pode enviá-lo para outra pessoa ou usá-lo na sua conta.",
-  "notifications.workflow.gift": "Presentes"
+  "notifications.workflow.gift": "Presentes",
+  "notifications.workflow.inviteReward": "Recompensas por convites"
 }

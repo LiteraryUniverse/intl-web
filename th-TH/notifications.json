@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} รับของขวัญ {tier} ของคุณแล้ว",
   "notification.gift.declined": "{recipient} ปฏิเสธของขวัญของคุณ คุณสามารถส่งให้คนอื่นหรือใช้เองได้",
   "notification.gift.expired": "ของขวัญที่คุณส่งให้ {recipient} ไม่ได้ถูกรับภายในเวลาที่กำหนด คุณสามารถส่งให้คนอื่นหรือใช้เองได้",
-  "notifications.workflow.gift": "ของขวัญ"
+  "notifications.workflow.gift": "ของขวัญ",
+  "notifications.workflow.inviteReward": "รางวัลการเชิญ"
 }

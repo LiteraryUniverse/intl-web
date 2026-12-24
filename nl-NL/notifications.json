@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} heeft je cadeau ({tier}) verzilverd.",
   "notification.gift.declined": "{recipient} heeft je cadeau geweigerd. Je kunt het naar iemand anders sturen of het zelf gebruiken.",
   "notification.gift.expired": "Je cadeau aan {recipient} is niet op tijd verzilverd. Je kunt het naar iemand anders sturen of het zelf gebruiken.",
-  "notifications.workflow.gift": "Cadeaus"
+  "notifications.workflow.gift": "Cadeaus",
+  "notifications.workflow.inviteReward": "Uitnodigingsbeloningen"
 }

@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
   "notification.gift.declined": "{recipient} declined your gift. You can send it to someone else or use it yourself.",
   "notification.gift.expired": "Your gift to {recipient} was not claimed in time. You can send it to someone else or use it yourself.",
-  "notifications.workflow.gift": "Gifts"
+  "notifications.workflow.gift": "Gifts",
+  "notifications.workflow.inviteReward": "Invite rewards"
 }

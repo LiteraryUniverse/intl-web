@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
   "notification.gift.declined": "la'o gy. {recipient} gy. pu fitytoltu'i lo do seldu'a .i do ka'e benji sy lo drata prenu gi'a pilno sy seva'u do",
   "notification.gift.expired": "lo do seldu'a be fi la'o gy. {recipient} gy. na pu se cpacu ca'o lo se curmi temci .i do ka'e benji sy lo drata prenu gi'a pilno sy seva'u do",
-  "notifications.workflow.gift": "Gifts"
+  "notifications.workflow.gift": "Gifts",
+  "notifications.workflow.inviteReward": "se cneme lo nu friti"
 }

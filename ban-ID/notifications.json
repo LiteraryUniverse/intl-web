@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
   "notification.gift.declined": "{recipient} nulak hadiah ragané. Ragané dados ngirim hadiahé ring anak lianan utawi nganggén ngraga.",
   "notification.gift.expired": "Hadiah ragané majeng ring {recipient} nénten kaambil ring galahné. Ragané dados ngirim hadiahé ring anak lianan utawi nganggén ngraga.",
-  "notifications.workflow.gift": "Gifts"
+  "notifications.workflow.gift": "Gifts",
+  "notifications.workflow.inviteReward": "Hadiah undangan"
 }

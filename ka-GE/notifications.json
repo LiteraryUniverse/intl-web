@@ -264,5 +264,6 @@
   "notification.gift.claimed": "მომხმარებელმა {recipient} გაააქტიურა თქვენი საჩუქარი: {tier} წევრობა.",
   "notification.gift.declined": "მომხმარებელმა {recipient} უარყო თქვენი საჩუქარი. შეგიძლიათ სხვას გაუგზავნოთ ან თავად გამოიყენოთ.",
   "notification.gift.expired": "თქვენი საჩუქარი დროულად არ გააქტიურებულა (მიმღები: {recipient}). შეგიძლიათ სხვას გაუგზავნოთ ან თავად გამოიყენოთ.",
-  "notifications.workflow.gift": "საჩუქრები"
+  "notifications.workflow.gift": "საჩუქრები",
+  "notifications.workflow.inviteReward": "მოწვევის ჯილდოები"
 }

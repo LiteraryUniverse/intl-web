@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient}さんが{tier}のギフトを受け取りました。",
   "notification.gift.declined": "{recipient}さんがギフトを辞退しました。ほかの人に送ることも、自分で使うこともできます。",
   "notification.gift.expired": "{recipient}さんへのギフトは期限内に受け取られませんでした。ほかの人に送ることも、自分で使うこともできます。",
-  "notifications.workflow.gift": "ギフト"
+  "notifications.workflow.gift": "ギフト",
+  "notifications.workflow.inviteReward": "招待報酬"
 }

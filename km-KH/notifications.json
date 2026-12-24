@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
   "notification.gift.declined": "{recipient} បានបដិសេធអំណោយរបស់អ្នក។ អ្នកអាចផ្ញើវាទៅអ្នកផ្សេង ឬប្រើវាដោយខ្លួនឯង។",
   "notification.gift.expired": "អំណោយរបស់អ្នកសម្រាប់ {recipient} មិនត្រូវបានទទួលយកទាន់ពេលទេ។ អ្នកអាចផ្ញើវាទៅអ្នកផ្សេង ឬប្រើវាដោយខ្លួនឯង។",
-  "notifications.workflow.gift": "Gifts"
+  "notifications.workflow.gift": "Gifts",
+  "notifications.workflow.inviteReward": "រង្វាន់ការអញ្ជើញ"
 }

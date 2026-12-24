@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} lunasti lahjoittamasi {tier}-jäsenyyden.",
   "notification.gift.declined": "{recipient} hylkäsi lahjasi. Voit lähettää sen jollekulle toiselle tai käyttää sen itse.",
   "notification.gift.expired": "{recipient} ei lunastanut lahjaasi ajoissa. Voit lähettää sen jollekulle toiselle tai käyttää sen itse.",
-  "notifications.workflow.gift": "Lahjat"
+  "notifications.workflow.gift": "Lahjat",
+  "notifications.workflow.inviteReward": "Kutsupalkinnot"
 }

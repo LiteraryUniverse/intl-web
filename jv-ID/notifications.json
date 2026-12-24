@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
   "notification.gift.declined": "{recipient} nolak hadiah sampeyan. Sampeyan bisa ngirim menyang wong liya utawa nganggo dhewe.",
   "notification.gift.expired": "Hadiah sampeyan kanggo {recipient} ora ditampa ing wektune. Sampeyan bisa ngirim menyang wong liya utawa nganggo dhewe.",
-  "notifications.workflow.gift": "Gifts"
+  "notifications.workflow.gift": "Gifts",
+  "notifications.workflow.inviteReward": "Bebungah undhangan"
 }

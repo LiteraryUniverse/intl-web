@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} hat Ihr Geschenk ({tier}) eingelöst.",
   "notification.gift.declined": "{recipient} hat Ihr Geschenk abgelehnt. Sie können es jemand anderem schicken oder selbst nutzen.",
   "notification.gift.expired": "Ihr Geschenk an {recipient} wurde nicht rechtzeitig eingelöst. Sie können es jemand anderem schicken oder selbst nutzen.",
-  "notifications.workflow.gift": "Geschenke"
+  "notifications.workflow.gift": "Geschenke",
+  "notifications.workflow.inviteReward": "Einladungsbelohnungen"
 }

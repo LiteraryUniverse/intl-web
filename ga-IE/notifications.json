@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient} claimed your gift of {tier}.",
   "notification.gift.declined": "Dhiúltaigh {recipient} do do bhronntanas. Is féidir leat é a sheoladh chuig duine eile nó úsáid a bhaint as tú féin.",
   "notification.gift.expired": "Níor éilíodh do bhronntanas do {recipient} in am. Is féidir leat é a sheoladh chuig duine eile nó úsáid a bhaint as tú féin.",
-  "notifications.workflow.gift": "Gifts"
+  "notifications.workflow.gift": "Gifts",
+  "notifications.workflow.inviteReward": "Luaíochtaí cuirí"
 }

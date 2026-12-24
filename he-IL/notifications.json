@@ -264,5 +264,6 @@
   "notification.gift.claimed": "המתנה ששלחתם אל {recipient}, חברות {tier}, מומשה.",
   "notification.gift.declined": "המתנה ששלחתם אל {recipient} נדחתה. אפשר לשלוח אותה למישהו אחר או להשתמש בה בעצמכם.",
   "notification.gift.expired": "המתנה ששלחתם אל {recipient} לא מומשה בזמן. אפשר לשלוח אותה למישהו אחר או להשתמש בה בעצמכם.",
-  "notifications.workflow.gift": "מתנות"
+  "notifications.workflow.gift": "מתנות",
+  "notifications.workflow.inviteReward": "פרסי הזמנות"
 }

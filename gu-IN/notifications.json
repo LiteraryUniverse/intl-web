@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient}એ તમારી {tier}ની ભેટ સ્વીકારી છે.",
   "notification.gift.declined": "{recipient}એ તમારી ભેટ નકારી છે. તમે તેને બીજા કોઈને મોકલી શકો છો અથવા જાતે વાપરી શકો છો.",
   "notification.gift.expired": "{recipient}ને મોકલેલી તમારી ભેટ સમયસર સ્વીકારવામાં આવી નથી. તમે તેને બીજા કોઈને મોકલી શકો છો અથવા જાતે વાપરી શકો છો.",
-  "notifications.workflow.gift": "ભેટો"
+  "notifications.workflow.gift": "ભેટો",
+  "notifications.workflow.inviteReward": "આમંત્રણ ઇનામો"
 }

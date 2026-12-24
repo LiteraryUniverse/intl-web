@@ -264,5 +264,6 @@
   "notification.gift.claimed": "{recipient}님이 {tier} 선물을 받았습니다.",
   "notification.gift.declined": "{recipient}님이 선물을 거절했습니다. 다른 사람에게 보내거나 직접 사용할 수 있습니다.",
   "notification.gift.expired": "{recipient}님에게 보낸 선물이 기한 내에 수령되지 않았습니다. 다른 사람에게 보내거나 직접 사용할 수 있습니다.",
-  "notifications.workflow.gift": "선물"
+  "notifications.workflow.gift": "선물",
+  "notifications.workflow.inviteReward": "초대 보상"
 }
