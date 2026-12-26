@@ -291,6 +291,6 @@
   "email.reward.renewalStopped": "Paket berbayar Anda tidak akan diperpanjang, karena Anda tidak lagi membutuhkannya.",
   "email.reward.claim": "Tidak ada yang dimulai sebelum Anda mengklaimnya.",
   "email.reward.cta": "{count, plural, =0 {Lihat hadiah Anda} other {Klaim hadiah Anda}}",
-  "email.reward.authorLevel": "Tingkat Penulis {level, number}",
+  "email.reward.authorLevel": "Level Penulis {level, number}",
   "email.reward.readerLevel": "Level Pembaca {level, number}"
 }

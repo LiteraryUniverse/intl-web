@@ -2788,7 +2788,7 @@
   "email.reward.permanent": "لك إلى الأبد، حتى من دون اشتراك.",
   "email.reward.renewalStopped": "لن تتجدد خطتك المدفوعة، لأنك لم تعد بحاجة إليها.",
   "email.reward.claim": "لا يبدأ أي شيء قبل أن تطالب به.",
-  "email.reward.cta": "{count, plural, =0 {عرض مكافآتك} one {المطالبة بمكافأتك} other {المطالبة بمكافآتك}}",
+  "email.reward.cta": "{count, plural, =0 {عرض مكافآتك} one {المطالبة بمكافأتك} two {المطالبة بمكافأتيك} other {المطالبة بمكافآتك}}",
   "email.reward.authorLevel": "مستوى المؤلف {level, number}",
   "email.reward.readerLevel": "مستوى القارئ {level, number}",
   "encyclopedia.add": "إضافة إدخال جديد",

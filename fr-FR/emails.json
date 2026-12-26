@@ -289,7 +289,7 @@
   "email.reward.membership": "Abonnement {tier}",
   "email.reward.permanent": "À vous pour toujours, même sans abonnement payant.",
   "email.reward.renewalStopped": "Votre formule payante ne sera pas renouvelée, car vous n’en avez plus besoin.",
-  "email.reward.claim": "Rien ne commence avant que vous ne la réclamiez.",
+  "email.reward.claim": "Rien ne commence tant que vous n’avez rien réclamé.",
   "email.reward.cta": "{count, plural, =0 {Voir vos récompenses} one {Réclamer votre récompense} other {Réclamer vos récompenses}}",
   "email.reward.authorLevel": "Niveau d’auteur {level, number}",
   "email.reward.readerLevel": "Niveau de lecteur {level, number}"

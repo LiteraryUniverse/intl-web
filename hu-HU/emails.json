@@ -292,5 +292,5 @@
   "email.reward.claim": "Semmi sem kezdődik el, amíg át nem veszed.",
   "email.reward.cta": "{count, plural, =0 {Jutalmaid megtekintése} one {Jutalmad átvétele} other {Jutalmaid átvétele}}",
   "email.reward.authorLevel": "{level, number}. szerzői szint",
-  "email.reward.readerLevel": "Olvasói szint {level, number}"
+  "email.reward.readerLevel": "{level, number}. olvasói szint"
 }

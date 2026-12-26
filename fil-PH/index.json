@@ -2788,7 +2788,7 @@
   "email.reward.permanent": "Sa iyo na habambuhay, kahit walang subscription.",
   "email.reward.renewalStopped": "Hindi na mare-renew ang bayad mong plan dahil hindi mo na ito kailangan.",
   "email.reward.claim": "Walang magsisimula hangga’t hindi mo ito kinukuha.",
-  "email.reward.cta": "{count, plural, =0 {Tingnan ang iyong mga gantimpala} one {Kunin ang iyong gantimpala} other {Kunin ang iyong mga gantimpala}}",
+  "email.reward.cta": "{count, plural, =0 {Tingnan ang iyong mga gantimpala} =1 {Kunin ang iyong gantimpala} other {Kunin ang iyong mga gantimpala}}",
   "email.reward.authorLevel": "Antas ng may-akda {level, number}",
   "email.reward.readerLevel": "Antas ng mambabasa {level, number}",
   "encyclopedia.add": "Magdagdag ng bagong entry",
