@@ -51,6 +51,9 @@
   "universe.maps.zoomOut": "Micșorează",
   "universe.maps.placeHint": "Atinge harta sau folosește tastele săgeată și Enter pentru a plasa un marcaj.",
   "universe.worlds": "Lumi interactive",
+  "universe.worlds.embedding": "Vizualizare încorporată",
+  "universe.worlds.inside": "Cititorii pot explora acest site în Literary Universe.",
+  "universe.worlds.outside": "Cititorii pot deschide acest site doar într-o filă nouă.",
   "universe.worlds.link": "Asociază o destinație cu un articol din enciclopedie.",
   "universe.worlds.invalid": "Verifică adresa HTTPS, fișierul atlas.json și articolele asociate.",
   "universe.worlds.public": "Publică doar linkuri către conținut public fără spoilere."

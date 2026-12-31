@@ -51,6 +51,9 @@
   "universe.maps.zoomOut": "縮小",
   "universe.maps.placeHint": "輕觸地圖，或使用方向鍵和 Enter 鍵放置圖釘。",
   "universe.worlds": "互動世界",
+  "universe.worlds.embedding": "嵌入式檢視",
+  "universe.worlds.inside": "讀者可以在 Literary Universe 內探索這個網站。",
+  "universe.worlds.outside": "讀者只能在新分頁中開啟這個網站。",
   "universe.worlds.link": "將目的地連結至百科全書條目。",
   "universe.worlds.invalid": "請檢查 HTTPS 網址、atlas.json 和已連結的條目。",
   "universe.worlds.public": "只發布指向不含劇透的公開內容的連結。"

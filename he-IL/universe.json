@@ -51,6 +51,9 @@
   "universe.maps.zoomOut": "הקטנה",
   "universe.maps.placeHint": "כדי להציב סיכה יש להקיש על המפה או להשתמש במקשי החצים ובמקש Enter.",
   "universe.worlds": "עולמות אינטראקטיביים",
+  "universe.worlds.embedding": "תצוגה מוטמעת",
+  "universe.worlds.inside": "הקוראים יכולים לסייר באתר הזה בתוך Literary Universe.",
+  "universe.worlds.outside": "הקוראים יכולים לפתוח את האתר הזה רק בכרטיסייה חדשה.",
   "universe.worlds.link": "יש לקשר יעד לערך באנציקלופדיה.",
   "universe.worlds.invalid": "יש לבדוק את כתובת ה־HTTPS, את atlas.json ואת הערכים המקושרים.",
   "universe.worlds.public": "יש לפרסם רק קישורים לתוכן ציבורי ללא ספוילרים."

@@ -51,6 +51,9 @@
   "universe.maps.zoomOut": "Súmáil amach",
   "universe.maps.placeHint": "Tapáil an léarscáil nó úsáid na saigheadeochracha agus Enter chun biorán a chur ann.",
   "universe.worlds": "Domhain idirghníomhacha",
+  "universe.worlds.embedding": "Amharc leabaithe",
+  "universe.worlds.inside": "Is féidir le léitheoirí an suíomh seo a iniúchadh in Literary Universe.",
+  "universe.worlds.outside": "Ní féidir le léitheoirí an suíomh seo a oscailt ach i gcluaisín nua.",
   "universe.worlds.link": "Ceangail ceann scríbe le hiontráil sa chiclipéid.",
   "universe.worlds.invalid": "Seiceáil an seoladh HTTPS, atlas.json agus na hiontrálacha nasctha.",
   "universe.worlds.public": "Ná foilsigh ach naisc chuig ábhar poiblí nach sceitheann sonraí an phlota."

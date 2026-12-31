@@ -51,6 +51,9 @@
   "universe.maps.zoomOut": "সৰু কৰক",
   "universe.maps.placeHint": "পিন দিবলৈ মানচিত্ৰত টিপক বা কাঁড় চিহ্নৰ কী আৰু Enter ব্যৱহাৰ কৰক।",
   "universe.worlds": "আন্তঃক্ৰিয়াশীল জগতসমূহ",
+  "universe.worlds.embedding": "এম্বেড কৰা দৃশ্য",
+  "universe.worlds.inside": "পাঠকে Literary Universe ৰ ভিতৰত এই ছাইটটো চাব পাৰে।",
+  "universe.worlds.outside": "পাঠকে এই ছাইটটো কেৱল নতুন টেবতহে খুলিব পাৰে।",
   "universe.worlds.link": "এটা গন্তব্যস্থান বিশ্বকোষৰ প্ৰৱিষ্টিৰ সৈতে সংযোগ কৰক।",
   "universe.worlds.invalid": "HTTPS ঠিকনা, atlas.json আৰু সংযুক্ত প্ৰৱিষ্টিসমূহ পৰীক্ষা কৰক।",
   "universe.worlds.public": "কেৱল কাহিনীৰ ৰহস্য নোখোলা ৰাজহুৱা বিষয়বস্তুৰ লিংক প্ৰকাশ কৰক।"

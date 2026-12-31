@@ -51,6 +51,9 @@
   "universe.maps.zoomOut": "Oddálit",
   "universe.maps.placeHint": "Značku umístíte klepnutím na mapu nebo pomocí šipek a klávesy Enter.",
   "universe.worlds": "Interaktivní světy",
+  "universe.worlds.embedding": "Vložené zobrazení",
+  "universe.worlds.inside": "Čtenáři mohou web prozkoumat přímo v Literary Universe.",
+  "universe.worlds.outside": "Čtenáři mohou web otevřít jen na nové kartě.",
   "universe.worlds.link": "Propojte cílové místo s heslem v encyklopedii.",
   "universe.worlds.invalid": "Zkontrolujte adresu HTTPS, soubor atlas.json a propojená hesla.",
   "universe.worlds.public": "Zveřejňujte pouze odkazy na veřejný obsah bez spoilerů."

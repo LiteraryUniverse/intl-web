@@ -51,6 +51,9 @@
   "universe.maps.zoomOut": "ছোট করুন",
   "universe.maps.placeHint": "পিন বসাতে মানচিত্রে ট্যাপ করুন অথবা তীরচিহ্নের কী ও Enter ব্যবহার করুন।",
   "universe.worlds": "ইন্টার‌্যাকটিভ জগৎ",
+  "universe.worlds.embedding": "এম্বেড করা দৃশ্য",
+  "universe.worlds.inside": "পাঠকেরা Literary Universe-এর মধ্যেই এই সাইটটি ঘুরে দেখতে পারেন।",
+  "universe.worlds.outside": "পাঠকেরা শুধু নতুন ট্যাবেই এই সাইটটি খুলতে পারেন।",
   "universe.worlds.link": "বিশ্বকোষের একটি ভুক্তির সঙ্গে গন্তব্য যুক্ত করুন।",
   "universe.worlds.invalid": "HTTPS ঠিকানা, atlas.json ও সংযুক্ত ভুক্তিগুলো পরীক্ষা করুন।",
   "universe.worlds.public": "শুধু এমন সর্বজনীন বিষয়ের লিংক প্রকাশ করুন যা গল্পের চমক ফাঁস করে না।"

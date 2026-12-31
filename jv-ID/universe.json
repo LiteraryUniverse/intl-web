@@ -51,6 +51,9 @@
   "universe.maps.zoomOut": "Cilikaké",
   "universe.maps.placeHint": "Tutul péta utawa gunakna tombol panah lan Enter kanggo masang tandha.",
   "universe.worlds": "Donya interaktif",
+  "universe.worlds.embedding": "Tampilan sematan",
+  "universe.worlds.inside": "Pamaca bisa njelajah situs iki ing Literary Universe.",
+  "universe.worlds.outside": "Pamaca mung bisa mbukak situs iki ing tab anyar.",
   "universe.worlds.link": "Sambungaké panggonan tujuan karo éntri ènsiklopédia.",
   "universe.worlds.invalid": "Priksa alamat HTTPS, atlas.json lan éntri sing kasambung.",
   "universe.worlds.public": "Terbitaké mung pranala menyang kontèn umum tanpa bocoran crita."

@@ -51,6 +51,9 @@
   "universe.maps.zoomOut": "Alejar",
   "universe.maps.placeHint": "Toca el mapa o usa las flechas y la tecla Intro para colocar un marcador.",
   "universe.worlds": "Mundos interactivos",
+  "universe.worlds.embedding": "Vista integrada",
+  "universe.worlds.inside": "Los lectores pueden explorar este sitio en Literary Universe.",
+  "universe.worlds.outside": "Los lectores solo pueden abrir este sitio en una pestaña nueva.",
   "universe.worlds.link": "Vincula un destino a una entrada de la enciclopedia.",
   "universe.worlds.invalid": "Revisa la dirección HTTPS, atlas.json y las entradas vinculadas.",
   "universe.worlds.public": "Publica solo enlaces a contenido público sin destripes."

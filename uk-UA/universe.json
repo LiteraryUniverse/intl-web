@@ -51,6 +51,9 @@
   "universe.maps.zoomOut": "Віддалити",
   "universe.maps.placeHint": "Щоб поставити позначку, торкніться карти або скористайтеся клавішами зі стрілками й Enter.",
   "universe.worlds": "Інтерактивні світи",
+  "universe.worlds.embedding": "Вбудований перегляд",
+  "universe.worlds.inside": "Читачі можуть переглядати цей сайт у Literary Universe.",
+  "universe.worlds.outside": "Читачі можуть відкрити цей сайт лише в новій вкладці.",
   "universe.worlds.link": "Пов’яжіть місце зі статтею енциклопедії.",
   "universe.worlds.invalid": "Перевірте HTTPS-адресу, файл atlas.json і пов’язані статті.",
   "universe.worlds.public": "Публікуйте посилання лише на загальнодоступні матеріали без спойлерів."

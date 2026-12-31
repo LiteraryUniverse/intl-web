@@ -51,6 +51,9 @@
   "universe.maps.zoomOut": "छोट करू",
   "universe.maps.placeHint": "पिन लगाबय लेल नक्शा पर टैप करू वा तीरक कुंजी आ Enter प्रयोग करू।",
   "universe.worlds": "संवादात्मक संसार",
+  "universe.worlds.embedding": "एम्बेड कएल दृश्य",
+  "universe.worlds.inside": "पाठक Literary Universe मे ई साइट देखि सकैत छथि।",
+  "universe.worlds.outside": "पाठक ई साइट केवल नव टैब मे खोलि सकैत छथि।",
   "universe.worlds.link": "गन्तव्य केँ विश्वकोशक प्रविष्टि सँ जोड़ू।",
   "universe.worlds.invalid": "HTTPS पता, atlas.json आ जुड़ल प्रविष्टि जाँचू।",
   "universe.worlds.public": "मात्र ओहि सार्वजनिक सामग्रीक लिंक प्रकाशित करू जे कथाक भेद नहि खोलय।"

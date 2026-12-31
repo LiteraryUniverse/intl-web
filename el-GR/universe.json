@@ -51,6 +51,9 @@
   "universe.maps.zoomOut": "Σμίκρυνση",
   "universe.maps.placeHint": "Πατήστε στον χάρτη ή χρησιμοποιήστε τα βέλη και το Enter για να βάλετε μια πινέζα.",
   "universe.worlds": "Διαδραστικοί κόσμοι",
+  "universe.worlds.embedding": "Ενσωματωμένη προβολή",
+  "universe.worlds.inside": "Οι αναγνώστες μπορούν να εξερευνήσουν τον ιστότοπο στο Literary Universe.",
+  "universe.worlds.outside": "Οι αναγνώστες μπορούν να ανοίξουν τον ιστότοπο μόνο σε νέα καρτέλα.",
   "universe.worlds.link": "Συνδέστε έναν προορισμό με ένα λήμμα της εγκυκλοπαίδειας.",
   "universe.worlds.invalid": "Ελέγξτε τη διεύθυνση HTTPS, το atlas.json και τα συνδεδεμένα λήμματα.",
   "universe.worlds.public": "Δημοσιεύστε συνδέσμους μόνο προς δημόσιο περιεχόμενο χωρίς αποκαλύψεις της πλοκής."
