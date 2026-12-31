@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "Vista previa del código QR",
   "sharing.advanced.qrAlt": "Código QR que enlaza con el contenido",
   "sharing.advanced.download": "Descargar",
+  "sharing.advanced.download.none": "No hay archivos disponibles para ti de esta historia.",
   "sharing.advanced.downloadQR": "Descargar Código QR",
   "sharing.advanced.downloadImage": "Descargar imagen",
   "sharing.advanced.copyLink": "Copiar enlace",

@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "معاينة رمز الاستجابة السريعة",
   "sharing.advanced.qrAlt": "رمز الاستجابة السريعة المرتبط بالمحتوى",
   "sharing.advanced.download": "تنزيل",
+  "sharing.advanced.download.none": "لا توجد ملفات متاحة لك لهذه القصة.",
   "sharing.advanced.downloadQR": "تنزيل رمز الاستجابة السريعة",
   "sharing.advanced.downloadImage": "تنزيل الصورة",
   "sharing.advanced.copyLink": "نسخ الرابط",

@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "Réamhamharc ar an gCód QR",
   "sharing.advanced.qrAlt": "Cód QR a nascann leis an ábhar",
   "sharing.advanced.download": "Íoslódáil",
+  "sharing.advanced.download.none": "Níl aon chomhad ar fáil duit don scéal seo.",
   "sharing.advanced.downloadQR": "Íoslódáil an Cód QR",
   "sharing.advanced.downloadImage": "Íoslódáil an Íomhá",
   "sharing.advanced.copyLink": "Cóipeáil an Nasc",

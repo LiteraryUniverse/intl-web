@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "ตัวอย่างการแสดงผล QR Code",
   "sharing.advanced.qrAlt": "รหัส QR ที่เชื่อมโยงไปยังเนื้อหา",
   "sharing.advanced.download": "ดาวน์โหลด",
+  "sharing.advanced.download.none": "ไม่มีไฟล์ที่คุณใช้ได้สำหรับเรื่องนี้",
   "sharing.advanced.downloadQR": "ดาวน์โหลดคิวอาร์โค้ด",
   "sharing.advanced.downloadImage": "ดาวน์โหลดรูปภาพ",
   "sharing.advanced.copyLink": "คัดลอกลิงก์",

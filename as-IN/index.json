@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "QR ক'ডৰ পূৰ্বদৰ্শন",
   "sharing.advanced.qrAlt": "সমললৈ লিংক কৰা QR ক'ড",
   "sharing.advanced.download": "ডাউনলোড কৰক",
+  "sharing.advanced.download.none": "এই কাহিনীৰ বাবে আপোনাৰ বাবে কোনো ফাইল উপলব্ধ নহয়।",
   "sharing.advanced.downloadQR": "QR ক'ড ডাউনলোড কৰক",
   "sharing.advanced.downloadImage": "ছবি ডাউনলোড কৰক",
   "sharing.advanced.copyLink": "লিংক কপি কৰক",

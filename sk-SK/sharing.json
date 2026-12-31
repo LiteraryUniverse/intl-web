@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "Náhľad kódu QR",
   "sharing.advanced.qrAlt": "Kód QR s prepojením na obsah",
   "sharing.advanced.download": "Stiahnite si",
+  "sharing.advanced.download.none": "Pre tento príbeh pre vás nie sú k dispozícii žiadne súbory.",
   "sharing.advanced.downloadQR": "Stiahnite si kód QR",
   "sharing.advanced.downloadImage": "Stiahnuť obrázok",
   "sharing.advanced.copyLink": "Kopírovať prepojenie",

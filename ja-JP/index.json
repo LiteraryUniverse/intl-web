@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "QRコードプレビュー",
   "sharing.advanced.qrAlt": "コンテンツにリンクするQRコード",
   "sharing.advanced.download": "ダウンロード",
+  "sharing.advanced.download.none": "この作品でご利用いただけるファイルはありません。",
   "sharing.advanced.downloadQR": "QRコードをダウンロード",
   "sharing.advanced.downloadImage": "画像をダウンロード",
   "sharing.advanced.copyLink": "コピーリンク",

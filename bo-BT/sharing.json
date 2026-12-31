@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "QR ཨང་གི་སྔོན་ལྟ།",
   "sharing.advanced.qrAlt": "ནང་དོན་ལ་འབྲེལ་བའི་ QR ཨང་།",
   "sharing.advanced.download": "ཕབ་ལེན།",
+  "sharing.advanced.download.none": "སྒྲུང་འདིའི་ཆེད་དུ་ཁྱེད་ལ་ཡིག་ཆ་གང་ཡང་མེད།",
   "sharing.advanced.downloadQR": "QR ཨང་ཕབ་ལེན།",
   "sharing.advanced.downloadImage": "པར་རིས་ཕབ་ལེན།",
   "sharing.advanced.copyLink": "འབྲེལ་མཐུད་འདྲ་བཤུས།",

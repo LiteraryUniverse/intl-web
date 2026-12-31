@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "Предварительный просмотр QR-кода",
   "sharing.advanced.qrAlt": "Ссылка на контент с помощью QR-кода",
   "sharing.advanced.download": "Скачать",
+  "sharing.advanced.download.none": "Для этой истории нет доступных вам файлов.",
   "sharing.advanced.downloadQR": "Скачать QR Code",
   "sharing.advanced.downloadImage": "Загрузить изображение",
   "sharing.advanced.copyLink": "Копировать ссылку",

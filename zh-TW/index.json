@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "QR 代碼預覽",
   "sharing.advanced.qrAlt": "連結至內容的 QR 代碼",
   "sharing.advanced.download": "下載",
+  "sharing.advanced.download.none": "這個故事沒有可供你下載的檔案。",
   "sharing.advanced.downloadQR": "下載 QR Code",
   "sharing.advanced.downloadImage": "下載圖片",
   "sharing.advanced.copyLink": "複製連結",

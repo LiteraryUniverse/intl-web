@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "Náhled kódu QR",
   "sharing.advanced.qrAlt": "QR kód odkazující na obsah",
   "sharing.advanced.download": "Stáhnout",
+  "sharing.advanced.download.none": "Pro tento příběh pro vás nejsou k dispozici žádné soubory.",
   "sharing.advanced.downloadQR": "Stáhnout QR kód",
   "sharing.advanced.downloadImage": "Stáhnout obrázek",
   "sharing.advanced.copyLink": "Kopírovat odkaz",

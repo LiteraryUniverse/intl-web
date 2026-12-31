@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "Forhåndsvisning af QR-kode",
   "sharing.advanced.qrAlt": "QR-kode, der linker til indhold",
   "sharing.advanced.download": "Download",
+  "sharing.advanced.download.none": "Der er ingen filer tilgængelige for dig til denne historie.",
   "sharing.advanced.downloadQR": "Download QR-kode",
   "sharing.advanced.downloadImage": "Download billede",
   "sharing.advanced.copyLink": "Kopier link",

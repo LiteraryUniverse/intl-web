@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "QR குறியீட்டு முன்னோட்டம்",
   "sharing.advanced.qrAlt": "உள்ளடக்கத்திற்கு இணைக்கும் QR குறியீடு",
   "sharing.advanced.download": "பதிவிறக்கு",
+  "sharing.advanced.download.none": "இந்தக் கதைக்கு உங்களுக்குக் கோப்புகள் எதுவும் கிடைக்கவில்லை.",
   "sharing.advanced.downloadQR": "QR குறியீட்டைப் பதிவிறக்கு",
   "sharing.advanced.downloadImage": "படத்தைப் பதிவிறக்கு",
   "sharing.advanced.copyLink": "இணைப்பை நகலெடு",

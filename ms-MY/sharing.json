@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "Pratonton kod QR",
   "sharing.advanced.qrAlt": "Kod QR yang memaut ke kandungan",
   "sharing.advanced.download": "Muat turun",
+  "sharing.advanced.download.none": "Tiada fail tersedia untuk anda bagi cerita ini.",
   "sharing.advanced.downloadQR": "Muat turun Kod QR",
   "sharing.advanced.downloadImage": "Muat turun imej",
   "sharing.advanced.copyLink": "Salin pautan",

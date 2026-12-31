@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "QR-koodin esikatselu",
   "sharing.advanced.qrAlt": "QR-koodi linkitys sisältöön",
   "sharing.advanced.download": "Lataa",
+  "sharing.advanced.download.none": "Tästä tarinasta ei ole sinulle saatavilla tiedostoja.",
   "sharing.advanced.downloadQR": "Lataa QR-koodi",
   "sharing.advanced.downloadImage": "Lataa kuva",
   "sharing.advanced.copyLink": "Kopioi linkki",

@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "Xem trước mã QR",
   "sharing.advanced.qrAlt": "Mã QR liên kết đến nội dung",
   "sharing.advanced.download": "Tải xuống",
+  "sharing.advanced.download.none": "Không có tệp nào dành cho bạn với truyện này.",
   "sharing.advanced.downloadQR": "Tải xuống mã QR",
   "sharing.advanced.downloadImage": "Tải xuống hình ảnh",
   "sharing.advanced.copyLink": "Sao chép liên kết",

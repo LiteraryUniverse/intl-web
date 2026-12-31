@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "Προεπισκόπηση κώδικα QR",
   "sharing.advanced.qrAlt": "Σύνδεση QR Code με περιεχόμενο",
   "sharing.advanced.download": "Λήψη",
+  "sharing.advanced.download.none": "Δεν υπάρχουν διαθέσιμα αρχεία για σένα για αυτή την ιστορία.",
   "sharing.advanced.downloadQR": "Λήψη κώδικα QR",
   "sharing.advanced.downloadImage": "Λήψη εικόνας",
   "sharing.advanced.copyLink": "Αντιγραφή συνδέσμου",

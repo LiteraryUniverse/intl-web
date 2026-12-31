@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "QR kodo peržiūra",
   "sharing.advanced.qrAlt": "QR kodo nuoroda į turinį",
   "sharing.advanced.download": "Atsisiųsti",
+  "sharing.advanced.download.none": "Šiai istorijai jums nėra prieinamų failų.",
   "sharing.advanced.downloadQR": "Atsisiųsti QR kodą",
   "sharing.advanced.downloadImage": "Atsisiųsti vaizdą",
   "sharing.advanced.copyLink": "Kopijuoti nuorodą",

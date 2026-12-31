@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "תצוגה מקדימה של קוד QR",
   "sharing.advanced.qrAlt": "קוד QR המקושר לתוכן",
   "sharing.advanced.download": "הורדה",
+  "sharing.advanced.download.none": "אין קבצים זמינים עבורך לסיפור הזה.",
   "sharing.advanced.downloadQR": "הורדת קוד QR",
   "sharing.advanced.downloadImage": "הורד תמונה",
   "sharing.advanced.copyLink": "העתק קישור",

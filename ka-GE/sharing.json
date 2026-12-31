@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "QR კოდის გადახედვა",
   "sharing.advanced.qrAlt": "QR კოდი კონტენტის ბმულით",
   "sharing.advanced.download": "ჩამოტვირთვა",
+  "sharing.advanced.download.none": "ამ ისტორიისთვის თქვენთვის ფაილები არ არის ხელმისაწვდომი.",
   "sharing.advanced.downloadQR": "QR კოდის ჩამოტვირთვა",
   "sharing.advanced.downloadImage": "სურათის ჩამოტვირთვა",
   "sharing.advanced.copyLink": "ბმულის კოპირება",

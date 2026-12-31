@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "Previzualizare cod QR",
   "sharing.advanced.qrAlt": "Legătură QR Code la conținut",
   "sharing.advanced.download": "Descărcare",
+  "sharing.advanced.download.none": "Nu există fișiere disponibile pentru tine pentru această poveste.",
   "sharing.advanced.downloadQR": "Descărcați codul QR",
   "sharing.advanced.downloadImage": "Descărcați imaginea",
   "sharing.advanced.copyLink": "Copiere link",

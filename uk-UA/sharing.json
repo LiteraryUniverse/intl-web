@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "Попередній перегляд QR-коду",
   "sharing.advanced.qrAlt": "QR-код для посилання на вміст",
   "sharing.advanced.download": "Завантажити",
+  "sharing.advanced.download.none": "Для цієї історії немає доступних вам файлів.",
   "sharing.advanced.downloadQR": "Завантажити QR-код",
   "sharing.advanced.downloadImage": "Завантажити зображення",
   "sharing.advanced.copyLink": "Копіювати посилання",

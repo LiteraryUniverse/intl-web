@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "QR코드 미리보기",
   "sharing.advanced.qrAlt": "콘텐츠에 연결되는 QR코드",
   "sharing.advanced.download": "다운로드",
+  "sharing.advanced.download.none": "이 작품에서 이용할 수 있는 파일이 없습니다.",
   "sharing.advanced.downloadQR": "QR코드 다운로드",
   "sharing.advanced.downloadImage": "이미지 다운로드",
   "sharing.advanced.copyLink": "링크 복사",

@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "QR-kode-voorskou",
   "sharing.advanced.qrAlt": "QR-kode wat na inhoud skakel",
   "sharing.advanced.download": "Laai af",
+  "sharing.advanced.download.none": "Geen lêers is vir jou beskikbaar vir hierdie storie nie.",
   "sharing.advanced.downloadQR": "Laai QR-kode af",
   "sharing.advanced.downloadImage": "Laai beeld af",
   "sharing.advanced.copyLink": "Kopieer skakel",

@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "Preview ng QR code",
   "sharing.advanced.qrAlt": "QR code na naka-link sa nilalaman",
   "sharing.advanced.download": "I-download",
+  "sharing.advanced.download.none": "Walang file na available sa iyo para sa kuwentong ito.",
   "sharing.advanced.downloadQR": "I-download ang QR code",
   "sharing.advanced.downloadImage": "I-download ang larawan",
   "sharing.advanced.copyLink": "Kopyahin ang link",

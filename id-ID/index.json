@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "Pratinjau Kode QR",
   "sharing.advanced.qrAlt": "Tautan Kode QR ke konten",
   "sharing.advanced.download": "Unduh",
+  "sharing.advanced.download.none": "Tidak ada berkas yang tersedia untuk Anda untuk cerita ini.",
   "sharing.advanced.downloadQR": "Unduh Kode QR",
   "sharing.advanced.downloadImage": "Unduh Gambar",
   "sharing.advanced.copyLink": "Salin tautan",

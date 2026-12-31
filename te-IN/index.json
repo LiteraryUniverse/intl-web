@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "QR కోడ్ ప్రివ్యూ",
   "sharing.advanced.qrAlt": "కంటెంట్‌కు లింక్ చేసే QR కోడ్",
   "sharing.advanced.download": "డౌన్‌లోడ్ చేయండి",
+  "sharing.advanced.download.none": "ఈ కథకు మీకు ఫైల్‌లు ఏవీ అందుబాటులో లేవు.",
   "sharing.advanced.downloadQR": "QR కోడ్‌ను డౌన్‌లోడ్ చేయండి",
   "sharing.advanced.downloadImage": "చిత్రాన్ని డౌన్‌లోడ్ చేయండి",
   "sharing.advanced.copyLink": "లింక్‌ను కాపీ చేయండి",

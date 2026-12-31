@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "QR-Code Vorschau",
   "sharing.advanced.qrAlt": "QR-Code, der auf Inhalte verweist",
   "sharing.advanced.download": "Herunterladen",
+  "sharing.advanced.download.none": "Für diese Geschichte stehen dir keine Dateien zur Verfügung.",
   "sharing.advanced.downloadQR": "QR-Code herunterladen",
   "sharing.advanced.downloadImage": "Bild herunterladen",
   "sharing.advanced.copyLink": "Link kopieren",

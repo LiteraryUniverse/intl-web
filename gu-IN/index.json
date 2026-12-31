@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "QR કોડ પૂર્વાવલોકન",
   "sharing.advanced.qrAlt": "સામગ્રી સાથે લિંક થયેલો QR કોડ",
   "sharing.advanced.download": "ડાઉનલોડ કરો",
+  "sharing.advanced.download.none": "આ વાર્તા માટે તમારા માટે કોઈ ફાઇલ ઉપલબ્ધ નથી.",
   "sharing.advanced.downloadQR": "QR કોડ ડાઉનલોડ કરો",
   "sharing.advanced.downloadImage": "છબી ડાઉનલોડ કરો",
   "sharing.advanced.copyLink": "લિંક કૉપિ કરો",

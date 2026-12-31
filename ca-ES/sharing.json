@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "Vista prèvia del codi QR",
   "sharing.advanced.qrAlt": "Codi QR que enllaça al contingut",
   "sharing.advanced.download": "Baixa",
+  "sharing.advanced.download.none": "No hi ha cap fitxer disponible per a tu d'aquesta història.",
   "sharing.advanced.downloadQR": "Baixa el codi QR",
   "sharing.advanced.downloadImage": "Baixa la imatge",
   "sharing.advanced.copyLink": "Copia l'enllaç",

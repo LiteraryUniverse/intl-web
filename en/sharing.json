@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "QR Code Preview",
   "sharing.advanced.qrAlt": "QR Code linking to content",
   "sharing.advanced.download": "Download",
+  "sharing.advanced.download.none": "No files are available to you for this story.",
   "sharing.advanced.downloadQR": "Download QR Code",
   "sharing.advanced.downloadImage": "Download Image",
   "sharing.advanced.copyLink": "Copy Link",

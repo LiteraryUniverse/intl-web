@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "QR কোডের প্রিভিউ",
   "sharing.advanced.qrAlt": "কনটেন্টের সঙ্গে লিঙ্ক করা QR কোড",
   "sharing.advanced.download": "ডাউনলোড",
+  "sharing.advanced.download.none": "এই গল্পের জন্য আপনার জন্য কোনো ফাইল নেই।",
   "sharing.advanced.downloadQR": "QR কোড ডাউনলোড করুন",
   "sharing.advanced.downloadImage": "ছবি ডাউনলোড করুন",
   "sharing.advanced.copyLink": "লিঙ্ক কপি করুন",

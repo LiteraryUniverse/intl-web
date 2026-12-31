@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "QR कोड पूर्वावलोकन",
   "sharing.advanced.qrAlt": "मजकुराकडे नेणारा QR कोड",
   "sharing.advanced.download": "डाउनलोड करा",
+  "sharing.advanced.download.none": "या कथेसाठी तुमच्यासाठी कोणत्याही फाइल्स उपलब्ध नाहीत.",
   "sharing.advanced.downloadQR": "QR कोड डाउनलोड करा",
   "sharing.advanced.downloadImage": "प्रतिमा डाउनलोड करा",
   "sharing.advanced.copyLink": "लिंक कॉपी करा",

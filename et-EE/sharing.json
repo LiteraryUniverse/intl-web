@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "QR-koodi eelvaade",
   "sharing.advanced.qrAlt": "QR-kood, mis viitab sisule",
   "sharing.advanced.download": "Lae alla",
+  "sharing.advanced.download.none": "Selle loo jaoks pole sulle ühtegi faili saadaval.",
   "sharing.advanced.downloadQR": "Lae alla QR-kood",
   "sharing.advanced.downloadImage": "Pildi allalaadimine",
   "sharing.advanced.copyLink": "Kopeeri link",

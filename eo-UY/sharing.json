@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "Antaŭrigardo de QR-kodo",
   "sharing.advanced.qrAlt": "QR-kodo liganta al la enhavo",
   "sharing.advanced.download": "Elŝuti",
+  "sharing.advanced.download.none": "Neniuj dosieroj estas disponeblaj al vi por ĉi tiu rakonto.",
   "sharing.advanced.downloadQR": "Elŝuti QR-kodon",
   "sharing.advanced.downloadImage": "Elŝuti bildon",
   "sharing.advanced.copyLink": "Kopii ligilon",

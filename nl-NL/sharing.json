@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "QR Code Voorbeeld",
   "sharing.advanced.qrAlt": "QR Code koppelen aan inhoud",
   "sharing.advanced.download": "Downloaden",
+  "sharing.advanced.download.none": "Er zijn voor jou geen bestanden beschikbaar bij dit verhaal.",
   "sharing.advanced.downloadQR": "QR-code downloaden",
   "sharing.advanced.downloadImage": "Afbeelding downloaden",
   "sharing.advanced.copyLink": "Link kopiëren",

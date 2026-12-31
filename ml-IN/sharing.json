@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "QR കോഡ് പ്രിവ്യൂ",
   "sharing.advanced.qrAlt": "ഉള്ളടക്കത്തിലേക്ക് ലിങ്ക് ചെയ്യുന്ന QR കോഡ്",
   "sharing.advanced.download": "ഡൗൺലോഡ് ചെയ്യുക",
+  "sharing.advanced.download.none": "ഈ കഥയ്ക്ക് നിങ്ങൾക്ക് ഫയലുകളൊന്നും ലഭ്യമല്ല.",
   "sharing.advanced.downloadQR": "QR കോഡ് ഡൗൺലോഡ് ചെയ്യുക",
   "sharing.advanced.downloadImage": "ചിത്രം ഡൗൺലോഡ് ചെയ്യുക",
   "sharing.advanced.copyLink": "ലിങ്ക് പകർത്തുക",

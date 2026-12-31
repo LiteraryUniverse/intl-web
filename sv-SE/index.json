@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "Förhandsgranskning av QR-kod",
   "sharing.advanced.qrAlt": "QR-kod som länkar till innehåll",
   "sharing.advanced.download": "Nedladdningar",
+  "sharing.advanced.download.none": "Det finns inga filer tillgängliga för dig för den här berättelsen.",
   "sharing.advanced.downloadQR": "Ladda ner QR-kod",
   "sharing.advanced.downloadImage": "Ladda ner bild",
   "sharing.advanced.copyLink": "Kopiera länk",

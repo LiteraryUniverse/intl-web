@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "QR Kod Önizlemesi",
   "sharing.advanced.qrAlt": "İçeriğe bağlanan QR Kodu",
   "sharing.advanced.download": "İndir",
+  "sharing.advanced.download.none": "Bu hikâye için kullanabileceğiniz dosya yok.",
   "sharing.advanced.downloadQR": "QR Kodunu İndirin",
   "sharing.advanced.downloadImage": "Resmi İndir",
   "sharing.advanced.copyLink": "Bağlantıyı Kopyala",

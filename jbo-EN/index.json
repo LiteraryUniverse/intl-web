@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "lo purzga be lo sinxa pe la'o zoi. QR .zoi",
   "sharing.advanced.qrAlt": "lo sinxa pe la'o zoi. QR .zoi poi jorne lo se vreji",
   "sharing.advanced.download": "ko kibycpa",
+  "sharing.advanced.download.none": "no datnyvei cu se cpacu do fi le vi lisri",
   "sharing.advanced.downloadQR": "ko kibycpa lo sinxa pe la'o zoi. QR .zoi",
   "sharing.advanced.downloadImage": "ko kibycpa lo pixra",
   "sharing.advanced.copyLink": "ko fukpi lo judri",

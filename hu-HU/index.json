@@ -7467,6 +7467,7 @@
   "sharing.advanced.qrPreview": "QR-kód előnézet",
   "sharing.advanced.qrAlt": "QR-kód linkelés a tartalomhoz",
   "sharing.advanced.download": "Letöltés",
+  "sharing.advanced.download.none": "Ehhez a történethez nincs számodra elérhető fájl.",
   "sharing.advanced.downloadQR": "QR-kód letöltése",
   "sharing.advanced.downloadImage": "Kép letöltése",
   "sharing.advanced.copyLink": "Link másolása",

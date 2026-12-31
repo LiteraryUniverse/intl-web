@@ -33,6 +33,7 @@
   "sharing.advanced.qrPreview": "QR कोड पूर्वावलोकन",
   "sharing.advanced.qrAlt": "सामग्रीसँ जुड़ल QR कोड",
   "sharing.advanced.download": "डाउनलोड करू",
+  "sharing.advanced.download.none": "एहि कथाक लेल अहाँक लेल कोनो फाइल उपलब्ध नहि अछि।",
   "sharing.advanced.downloadQR": "QR कोड डाउनलोड करू",
   "sharing.advanced.downloadImage": "चित्र डाउनलोड करू",
   "sharing.advanced.copyLink": "लिंक कॉपी करू",
