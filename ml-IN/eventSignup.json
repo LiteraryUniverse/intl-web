@@ -24,5 +24,7 @@
 	"eventSignup.kiosk.thanksTitle": "സ്വാഗതം!",
 	"eventSignup.kiosk.thanksBody": "നിങ്ങളുടെ അക്കൗണ്ട് തയ്യാറാണ്. ദയവായി ടാബ്‌ലെറ്റ് ജീവനക്കാർക്ക് തിരികെ നൽകുക.",
 	"eventSignup.kiosk.resetNotice": "ടാബ്‌ലെറ്റ് സ്വയമേവ പുനഃസജ്ജമാകും.",
+	"eventSignup.bookSet.taken": "ഈ പുസ്തകങ്ങൾ നിങ്ങളുടെ ലൈബ്രറിയിലുണ്ട്. വായിക്കാനോ ഡൗൺലോഡ് ചെയ്യാനോ ഒന്ന് തുറക്കുക.",
+	"eventSignup.bookSet.full": "ഈ സെറ്റിന്റെ എല്ലാ പകർപ്പുകളും എടുത്തുകഴിഞ്ഞു.",
 	"eventSignup.previewNotice": "പ്രിവ്യൂ മോഡ് — ഈ ലാൻഡിംഗ് പേജിന്റെ അഡ്മിൻ-മാത്രം കാഴ്ച."
 }

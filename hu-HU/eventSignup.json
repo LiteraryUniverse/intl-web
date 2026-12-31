@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Üdv a fedélzeten!",
   "eventSignup.kiosk.thanksBody": "A fiókod elkészült. Kérjük, add vissza a táblagépet a munkatársaknak.",
   "eventSignup.kiosk.resetNotice": "A táblagép automatikusan alaphelyzetbe áll.",
+  "eventSignup.bookSet.taken": "Ezek a könyvek a könyvtáradban vannak. Nyiss meg egyet az olvasáshoz vagy a letöltéshez.",
+  "eventSignup.bookSet.full": "A készlet összes példánya elfogyott.",
   "eventSignup.previewNotice": "Előnézeti mód – ezt a nyitóoldalt csak az adminisztrátorok látják."
 }

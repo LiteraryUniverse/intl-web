@@ -24,5 +24,7 @@
 	"eventSignup.kiosk.thanksTitle": "स्वागत अछि!",
 	"eventSignup.kiosk.thanksBody": "अहाँक खाता तैयार अछि। कृपया टैबलेट कर्मचारीकेँ घुरा दिअ।",
 	"eventSignup.kiosk.resetNotice": "टैबलेट स्वतः रीसेट भऽ जायत।",
+	"eventSignup.bookSet.taken": "ई किताब सभ अहाँक लाइब्रेरीमे अछि। पढ़बाक वा डाउनलोड करबाक लेल एकटा खोलू।",
+	"eventSignup.bookSet.full": "एहि सेटक सभ प्रति लेल जा चुकल अछि।",
 	"eventSignup.previewNotice": "पूर्वावलोकन मोड — एहि लैंडिंग पृष्ठक केवल प्रशासक दृश्य।"
 }

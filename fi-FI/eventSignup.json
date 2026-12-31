@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Tervetuloa mukaan!",
   "eventSignup.kiosk.thanksBody": "Tilisi on valmis. Ojenna tabletti takaisin henkilökunnalle.",
   "eventSignup.kiosk.resetNotice": "Tabletti nollautuu automaattisesti.",
+  "eventSignup.bookSet.taken": "Nämä kirjat ovat kirjastossasi. Avaa jokin niistä lukeaksesi tai ladataksesi sen.",
+  "eventSignup.bookSet.full": "Kaikki tämän kokoelman kappaleet on jo otettu.",
   "eventSignup.previewNotice": "Esikatselutila — tämän laskeutumissivun näkymä vain ylläpitäjille."
 }

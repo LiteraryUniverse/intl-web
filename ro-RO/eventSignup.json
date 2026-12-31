@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Bun venit la bord!",
   "eventSignup.kiosk.thanksBody": "Contul tău este gata. Te rugăm să înapoiezi tableta personalului.",
   "eventSignup.kiosk.resetNotice": "Tableta se va reseta automat.",
+  "eventSignup.bookSet.taken": "Aceste cărți sunt în biblioteca ta. Deschide una pentru a o citi sau descărca.",
+  "eventSignup.bookSet.full": "Toate exemplarele acestui set au fost luate.",
   "eventSignup.previewNotice": "Mod de previzualizare — vizualizare a acestei pagini doar pentru administratori."
 }

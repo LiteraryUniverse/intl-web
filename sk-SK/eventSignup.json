@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Vitajte na palube!",
   "eventSignup.kiosk.thanksBody": "Váš účet je pripravený. Vráťte, prosím, tablet personálu.",
   "eventSignup.kiosk.resetNotice": "Tablet sa automaticky resetuje.",
+  "eventSignup.bookSet.taken": "Tieto knihy máte vo svojej knižnici. Otvorte niektorú z nich a čítajte alebo si ju stiahnite.",
+  "eventSignup.bookSet.full": "Všetky kópie tejto sady sú už rozobraté.",
   "eventSignup.previewNotice": "Režim náhľadu – zobrazenie tejto vstupnej stránky len pre administrátorov."
 }

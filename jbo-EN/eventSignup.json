@@ -24,5 +24,7 @@
 	"eventSignup.kiosk.thanksTitle": "fi'i do",
 	"eventSignup.kiosk.thanksBody": ".i lo do jaspu cu bredi .i ko xruti lo tanxe skami lo gunka",
 	"eventSignup.kiosk.resetNotice": ".i lo tanxe skami ba zmiku rapygau",
+	"eventSignup.bookSet.taken": "le vi cukta cu zvati le do ckusro .i ko kargau pa cukta mu'i le nu tcidu ja kibycpa",
+	"eventSignup.bookSet.full": "ro fukpi be le vi cuktyselcmi cu se cpacu",
 	"eventSignup.previewNotice": "lo tadji be lo nu purzga — lo jitro po'o cu viska lo vi papri"
 }

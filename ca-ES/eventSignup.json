@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Benvingut a bord!",
   "eventSignup.kiosk.thanksBody": "El teu compte està a punt. Torna la tauleta al personal.",
   "eventSignup.kiosk.resetNotice": "La tauleta es reiniciarà automàticament.",
+  "eventSignup.bookSet.taken": "Aquests llibres són a la teva biblioteca. Obre'n un per llegir-lo o baixar-lo.",
+  "eventSignup.bookSet.full": "S'han agafat totes les còpies d'aquest conjunt.",
   "eventSignup.previewNotice": "Mode de previsualització: vista d'aquesta pàgina només per a administradors."
 }

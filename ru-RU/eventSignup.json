@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Добро пожаловать на борт!",
   "eventSignup.kiosk.thanksBody": "Ваша учётная запись готова. Пожалуйста, верните планшет сотруднику.",
   "eventSignup.kiosk.resetNotice": "Планшет сбросится автоматически.",
+  "eventSignup.bookSet.taken": "Эти книги находятся в вашей библиотеке. Откройте любую, чтобы читать или скачать её.",
+  "eventSignup.bookSet.full": "Все экземпляры этого набора уже разобраны.",
   "eventSignup.previewNotice": "Режим предпросмотра — эту страницу видят только администраторы."
 }

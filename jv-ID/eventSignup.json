@@ -24,5 +24,7 @@
 	"eventSignup.kiosk.thanksTitle": "Sugeng rawuh!",
 	"eventSignup.kiosk.thanksBody": "Akun sampeyan wis siap. Mangga balekake tablet menyang petugas.",
 	"eventSignup.kiosk.resetNotice": "Tablet bakal direset kanthi otomatis.",
+	"eventSignup.bookSet.taken": "Buku-buku iki ana ing perpustakaan sampeyan. Bukak salah siji kanggo maca utawa ngundhuh.",
+	"eventSignup.bookSet.full": "Kabeh salinan set iki wis dijupuk.",
 	"eventSignup.previewNotice": "Mode pratinjau — tampilan kaca iki mung kanggo admin."
 }

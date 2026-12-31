@@ -24,5 +24,7 @@
 	"eventSignup.kiosk.thanksTitle": "Fáilte isteach!",
 	"eventSignup.kiosk.thanksBody": "Tá do chuntas réidh. Tabhair an táibléad ar ais don fhoireann.",
 	"eventSignup.kiosk.resetNotice": "Athshocrófar an táibléad go huathoibríoch.",
+	"eventSignup.bookSet.taken": "Tá na leabhair seo i do leabharlann. Oscail ceann acu chun é a léamh nó a íoslódáil.",
+	"eventSignup.bookSet.full": "Tá gach cóip den tacar seo tógtha.",
 	"eventSignup.previewNotice": "Mód réamhamhairc — radharc riarthóra amháin den leathanach tuirlingthe seo."
 }

@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Chào mừng bạn gia nhập!",
   "eventSignup.kiosk.thanksBody": "Tài khoản của bạn đã sẵn sàng. Vui lòng trả lại máy tính bảng cho nhân viên.",
   "eventSignup.kiosk.resetNotice": "Máy tính bảng sẽ tự động đặt lại.",
+  "eventSignup.bookSet.taken": "Những cuốn sách này đã có trong thư viện của bạn. Mở một cuốn để đọc hoặc tải xuống.",
+  "eventSignup.bookSet.full": "Tất cả các bản của bộ sách này đã được nhận hết.",
   "eventSignup.previewNotice": "Chế độ xem trước — chế độ xem trang đích này chỉ dành cho quản trị viên."
 }

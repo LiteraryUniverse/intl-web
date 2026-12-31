@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Aramıza hoş geldiniz!",
   "eventSignup.kiosk.thanksBody": "Hesabınız hazır. Lütfen tableti görevliye geri verin.",
   "eventSignup.kiosk.resetNotice": "Tablet otomatik olarak sıfırlanacak.",
+  "eventSignup.bookSet.taken": "Bu kitaplar kitaplığınızda. Okumak veya indirmek için birini açın.",
+  "eventSignup.bookSet.full": "Bu setin tüm kopyaları alındı.",
   "eventSignup.previewNotice": "Önizleme modu — bu açılış sayfasının yalnızca yöneticilere açık görünümü."
 }

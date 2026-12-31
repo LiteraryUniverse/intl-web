@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Maligayang pagsali!",
   "eventSignup.kiosk.thanksBody": "Handa na ang iyong account. Pakibalik ang tablet sa staff.",
   "eventSignup.kiosk.resetNotice": "Awtomatikong magre-reset ang tablet.",
+  "eventSignup.bookSet.taken": "Nasa library mo na ang mga aklat na ito. Buksan ang isa para basahin o i-download.",
+  "eventSignup.bookSet.full": "Nakuha na ang lahat ng kopya ng set na ito.",
   "eventSignup.previewNotice": "Preview mode — view ng landing na ito na para sa admin lamang."
 }

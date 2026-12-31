@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Welkom aan boord!",
   "eventSignup.kiosk.thanksBody": "Jou rekening is gereed. Gee asseblief die tablet terug aan die personeel.",
   "eventSignup.kiosk.resetNotice": "Die tablet sal outomaties terugstel.",
+  "eventSignup.bookSet.taken": "Hierdie boeke is in jou biblioteek. Maak een oop om dit te lees of af te laai.",
+  "eventSignup.bookSet.full": "Elke eksemplaar van hierdie stel is reeds geneem.",
   "eventSignup.previewNotice": "Voorskoumodus — aansig van hierdie landingsblad slegs vir administrateurs."
 }

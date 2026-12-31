@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Selamat datang!",
   "eventSignup.kiosk.thanksBody": "Akaun anda sudah sedia. Sila serahkan semula tablet kepada kakitangan.",
   "eventSignup.kiosk.resetNotice": "Tablet akan ditetapkan semula secara automatik.",
+  "eventSignup.bookSet.taken": "Buku-buku ini ada dalam perpustakaan anda. Buka salah satu untuk membaca atau memuat turunnya.",
+  "eventSignup.bookSet.full": "Semua salinan set ini telah diambil.",
   "eventSignup.previewNotice": "Mod pratonton — paparan halaman pendaratan ini untuk pentadbir sahaja."
 }

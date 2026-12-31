@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Välkommen ombord!",
   "eventSignup.kiosk.thanksBody": "Ditt konto är klart. Lämna tillbaka surfplattan till personalen.",
   "eventSignup.kiosk.resetNotice": "Surfplattan återställs automatiskt.",
+  "eventSignup.bookSet.taken": "De här böckerna finns i ditt bibliotek. Öppna en för att läsa eller ladda ner den.",
+  "eventSignup.bookSet.full": "Alla exemplar av den här samlingen är tagna.",
   "eventSignup.previewNotice": "Förhandsgranskningsläge – vy av den här landningssidan endast för administratörer."
 }

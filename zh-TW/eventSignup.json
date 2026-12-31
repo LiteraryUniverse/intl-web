@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "歡迎加入！",
   "eventSignup.kiosk.thanksBody": "您的帳戶已準備就緒。請將平板交還給工作人員。",
   "eventSignup.kiosk.resetNotice": "平板將自動重設。",
+  "eventSignup.bookSet.taken": "這些書已在你的書庫中。開啟任一本即可閱讀或下載。",
+  "eventSignup.bookSet.full": "這套書的名額已全數領完。",
   "eventSignup.previewNotice": "預覽模式——此到達頁面僅供管理員檢視。"
 }

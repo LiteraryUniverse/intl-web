@@ -24,5 +24,7 @@
 	"eventSignup.kiosk.thanksTitle": "స్వాగతం!",
 	"eventSignup.kiosk.thanksBody": "మీ ఖాతా సిద్ధంగా ఉంది. దయచేసి టాబ్లెట్‌ను సిబ్బందికి తిరిగి ఇవ్వండి.",
 	"eventSignup.kiosk.resetNotice": "టాబ్లెట్ స్వయంచాలకంగా రీసెట్ అవుతుంది.",
+	"eventSignup.bookSet.taken": "ఈ పుస్తకాలు మీ లైబ్రరీలో ఉన్నాయి. చదవడానికి లేదా డౌన్‌లోడ్ చేయడానికి ఒకదాన్ని తెరవండి.",
+	"eventSignup.bookSet.full": "ఈ సెట్ యొక్క అన్ని కాపీలు తీసుకోబడ్డాయి.",
 	"eventSignup.previewNotice": "ప్రివ్యూ మోడ్ — ఈ ల్యాండింగ్ పేజీ యొక్క అడ్మిన్-మాత్రమే వీక్షణ."
 }

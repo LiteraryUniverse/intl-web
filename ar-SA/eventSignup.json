@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "أهلًا بك معنا!",
   "eventSignup.kiosk.thanksBody": "حسابك جاهز. يُرجى إعادة الجهاز اللوحي إلى الموظفين.",
   "eventSignup.kiosk.resetNotice": "سيُعاد ضبط الجهاز اللوحي تلقائيًا.",
+  "eventSignup.bookSet.taken": "هذه الكتب موجودة في مكتبتك. افتح أحدها لقراءته أو تنزيله.",
+  "eventSignup.bookSet.full": "تم أخذ جميع نسخ هذه المجموعة.",
   "eventSignup.previewNotice": "وضع المعاينة — عرض لصفحة الهبوط هذه خاص بالمسؤولين."
 }

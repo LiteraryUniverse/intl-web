@@ -24,5 +24,7 @@
 	"eventSignup.kiosk.thanksTitle": "དགའ་བསུ་ཞུ།",
 	"eventSignup.kiosk.thanksBody": "ཁྱེད་ཀྱི་ཐོ་ཁོངས་གྲ་སྒྲིག་ཡོད། ལག་ཐེར་ལས་བྱེད་ལ་ཕྱིར་སྤྲོད་རོགས།",
 	"eventSignup.kiosk.resetNotice": "ལག་ཐེར་རང་འགུལ་གྱིས་བསྐྱར་སྒྲིག་བྱེད།",
+	"eventSignup.bookSet.taken": "དཔེ་དེབ་འདི་དག་ཁྱེད་ཀྱི་དཔེ་མཛོད་ནང་ཡོད། ཀློག་པའམ་ཕབ་ལེན་བྱེད་པར་གཅིག་ཁ་ཕྱེ།",
+	"eventSignup.bookSet.full": "ཚན་འདིའི་པར་གཞི་ཚང་མ་ལེན་ཟིན།",
 	"eventSignup.previewNotice": "སྔོན་ལྟའི་རྣམ་པ། ཤོག་ངོས་འདིའི་དོ་དམ་པ་ཁོ་ནའི་མཐོང་སྣང་།"
 }

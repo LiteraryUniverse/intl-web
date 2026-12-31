@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Velkommen om bord!",
   "eventSignup.kiosk.thanksBody": "Kontoen din er klar. Gi nettbrettet tilbake til de ansatte.",
   "eventSignup.kiosk.resetNotice": "Nettbrettet tilbakestilles automatisk.",
+  "eventSignup.bookSet.taken": "Disse bøkene ligger i biblioteket ditt. Åpne en for å lese eller laste den ned.",
+  "eventSignup.bookSet.full": "Alle eksemplarer av dette settet er tatt.",
   "eventSignup.previewNotice": "Forhåndsvisningsmodus — visning av denne landingssiden kun for administratorer."
 }

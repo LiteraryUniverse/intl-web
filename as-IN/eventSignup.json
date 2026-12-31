@@ -24,5 +24,7 @@
 	"eventSignup.kiosk.thanksTitle": "স্বাগতম!",
 	"eventSignup.kiosk.thanksBody": "আপোনাৰ একাউণ্ট সাজু। অনুগ্ৰহ কৰি টেবলেটটো কৰ্মচাৰীক ঘূৰাই দিয়ক।",
 	"eventSignup.kiosk.resetNotice": "টেবলেটটো স্বয়ংক্ৰিয়ভাৱে ৰিছেট হ'ব।",
+	"eventSignup.bookSet.taken": "এই কিতাপসমূহ আপোনাৰ লাইব্ৰেৰীত আছে। পঢ়িবলৈ বা ডাউনলোড কৰিবলৈ এখন খোলক।",
+	"eventSignup.bookSet.full": "এই ছেটৰ সকলো কপি লোৱা হৈছে।",
 	"eventSignup.previewNotice": "পূৰ্বদৰ্শন মোড — এই লেণ্ডিং পৃষ্ঠাৰ কেৱল প্ৰশাসকৰ বাবে দৃশ্য।"
 }

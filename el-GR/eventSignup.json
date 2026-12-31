@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Καλώς ήρθατε!",
   "eventSignup.kiosk.thanksBody": "Ο λογαριασμός σας είναι έτοιμος. Παρακαλούμε επιστρέψτε το tablet στο προσωπικό.",
   "eventSignup.kiosk.resetNotice": "Το tablet θα επανέλθει αυτόματα.",
+  "eventSignup.bookSet.taken": "Αυτά τα βιβλία βρίσκονται στη βιβλιοθήκη σου. Άνοιξε ένα για να το διαβάσεις ή να το κατεβάσεις.",
+  "eventSignup.bookSet.full": "Όλα τα αντίτυπα αυτού του σετ έχουν διατεθεί.",
   "eventSignup.previewNotice": "Λειτουργία προεπισκόπησης — προβολή αυτής της σελίδας υποδοχής μόνο για διαχειριστές."
 }

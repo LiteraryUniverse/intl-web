@@ -24,5 +24,7 @@
 	"eventSignup.kiosk.thanksTitle": "ਜੀ ਆਇਆਂ ਨੂੰ!",
 	"eventSignup.kiosk.thanksBody": "ਤੁਹਾਡਾ ਖਾਤਾ ਤਿਆਰ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਟੈਬਲੇਟ ਸਟਾਫ਼ ਨੂੰ ਵਾਪਸ ਕਰੋ।",
 	"eventSignup.kiosk.resetNotice": "ਟੈਬਲੇਟ ਆਪਣੇ ਆਪ ਰੀਸੈਟ ਹੋ ਜਾਵੇਗੀ।",
+	"eventSignup.bookSet.taken": "ਇਹ ਕਿਤਾਬਾਂ ਤੁਹਾਡੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਹਨ। ਪੜ੍ਹਨ ਜਾਂ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਇੱਕ ਖੋਲ੍ਹੋ।",
+	"eventSignup.bookSet.full": "ਇਸ ਸੈੱਟ ਦੀਆਂ ਸਾਰੀਆਂ ਕਾਪੀਆਂ ਲਈਆਂ ਜਾ ਚੁੱਕੀਆਂ ਹਨ।",
 	"eventSignup.previewNotice": "ਪ੍ਰੀਵਿਊ ਮੋਡ — ਇਸ ਲੈਂਡਿੰਗ ਪੰਨੇ ਦਾ ਸਿਰਫ਼-ਐਡਮਿਨ ਦ੍ਰਿਸ਼।"
 }

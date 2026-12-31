@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Sveiki prisijungę!",
   "eventSignup.kiosk.thanksBody": "Jūsų paskyra paruošta. Grąžinkite planšetę darbuotojams.",
   "eventSignup.kiosk.resetNotice": "Planšetė bus nustatyta iš naujo automatiškai.",
+  "eventSignup.bookSet.taken": "Šios knygos yra jūsų bibliotekoje. Atverkite kurią nors, kad skaitytumėte arba atsisiųstumėte.",
+  "eventSignup.bookSet.full": "Visos šio rinkinio kopijos jau paimtos.",
   "eventSignup.previewNotice": "Peržiūros režimas – šį nukreipimo puslapį mato tik administratoriai."
 }

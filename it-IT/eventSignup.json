@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Benvenuto a bordo!",
   "eventSignup.kiosk.thanksBody": "Il tuo account è pronto. Restituisci il tablet allo staff.",
   "eventSignup.kiosk.resetNotice": "Il tablet si reimposterà automaticamente.",
+  "eventSignup.bookSet.taken": "Questi libri sono nella tua libreria. Aprine uno per leggerlo o scaricarlo.",
+  "eventSignup.bookSet.full": "Tutte le copie di questa raccolta sono state prese.",
   "eventSignup.previewNotice": "Modalità anteprima — vista di questa pagina riservata agli amministratori."
 }

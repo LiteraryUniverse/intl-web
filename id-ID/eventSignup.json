@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Selamat bergabung!",
   "eventSignup.kiosk.thanksBody": "Akun Anda sudah siap. Mohon kembalikan tablet kepada staf.",
   "eventSignup.kiosk.resetNotice": "Tablet akan diatur ulang secara otomatis.",
+  "eventSignup.bookSet.taken": "Buku-buku ini ada di perpustakaan Anda. Buka salah satunya untuk membaca atau mengunduhnya.",
+  "eventSignup.bookSet.full": "Semua salinan set ini sudah diambil.",
   "eventSignup.previewNotice": "Mode pratinjau — tampilan halaman arahan ini khusus admin."
 }

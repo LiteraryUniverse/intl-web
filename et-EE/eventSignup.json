@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Tere tulemast pardale!",
   "eventSignup.kiosk.thanksBody": "Teie konto on valmis. Palun andke tahvelarvuti töötajale tagasi.",
   "eventSignup.kiosk.resetNotice": "Tahvelarvuti lähtestatakse automaatselt.",
+  "eventSignup.bookSet.taken": "Need raamatud on sinu raamatukogus. Ava mõni, et seda lugeda või alla laadida.",
+  "eventSignup.bookSet.full": "Kõik selle komplekti eksemplarid on võetud.",
   "eventSignup.previewNotice": "Eelvaaterežiim — selle maandumislehe vaade ainult administraatoritele."
 }

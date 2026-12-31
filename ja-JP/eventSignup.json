@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "ようこそ！",
   "eventSignup.kiosk.thanksBody": "アカウントの準備ができました。タブレットをスタッフにお返しください。",
   "eventSignup.kiosk.resetNotice": "タブレットは自動的にリセットされます。",
+  "eventSignup.bookSet.taken": "これらの本はあなたのライブラリにあります。開いて読むか、ダウンロードしてください。",
+  "eventSignup.bookSet.full": "このセットはすべて配布済みです。",
   "eventSignup.previewNotice": "プレビューモード — このランディングページの管理者専用表示です。"
 }

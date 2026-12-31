@@ -24,5 +24,7 @@
 	"eventSignup.kiosk.thanksTitle": "स्वागत छ!",
 	"eventSignup.kiosk.thanksBody": "तपाईंको खाता तयार छ। कृपया ट्याब्लेट कर्मचारीलाई फिर्ता दिनुहोस्।",
 	"eventSignup.kiosk.resetNotice": "ट्याब्लेट स्वतः रिसेट हुनेछ।",
+	"eventSignup.bookSet.taken": "यी पुस्तकहरू तपाईंको लाइब्रेरीमा छन्। पढ्न वा डाउनलोड गर्न एउटा खोल्नुहोस्।",
+	"eventSignup.bookSet.full": "यो सेटका सबै प्रतिहरू लिइसकिएका छन्।",
 	"eventSignup.previewNotice": "पूर्वावलोकन मोड — यो ल्यान्डिङ पृष्ठको प्रशासक-मात्र दृश्य।"
 }

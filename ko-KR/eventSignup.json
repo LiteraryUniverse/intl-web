@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "환영합니다!",
   "eventSignup.kiosk.thanksBody": "계정이 준비되었습니다. 태블릿을 직원에게 돌려주세요.",
   "eventSignup.kiosk.resetNotice": "태블릿은 자동으로 초기화됩니다.",
+  "eventSignup.bookSet.taken": "이 책들은 내 서재에 있습니다. 책을 열어 읽거나 다운로드하세요.",
+  "eventSignup.bookSet.full": "이 세트는 모두 소진되었습니다.",
   "eventSignup.previewNotice": "미리보기 모드 — 이 랜딩 페이지의 관리자 전용 보기입니다."
 }

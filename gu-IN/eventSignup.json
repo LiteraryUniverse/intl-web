@@ -24,5 +24,7 @@
 	"eventSignup.kiosk.thanksTitle": "આપનું સ્વાગત છે!",
 	"eventSignup.kiosk.thanksBody": "તમારું એકાઉન્ટ તૈયાર છે. કૃપા કરીને ટેબ્લેટ સ્ટાફને પાછું આપો.",
 	"eventSignup.kiosk.resetNotice": "ટેબ્લેટ આપમેળે રીસેટ થશે.",
+	"eventSignup.bookSet.taken": "આ પુસ્તકો તમારી લાઇબ્રેરીમાં છે. વાંચવા અથવા ડાઉનલોડ કરવા માટે એક ખોલો.",
+	"eventSignup.bookSet.full": "આ સેટની બધી નકલો લેવાઈ ગઈ છે.",
 	"eventSignup.previewNotice": "પૂર્વાવલોકન મોડ — આ લેન્ડિંગ પેજનું ફક્ત એડમિન માટેનું દૃશ્ય."
 }

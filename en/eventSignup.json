@@ -31,5 +31,8 @@
 	"eventSignup.kiosk.thanksBody": "Your account is ready. Please hand the tablet back to staff.",
 	"eventSignup.kiosk.resetNotice": "The tablet will reset automatically.",
 
+	"eventSignup.bookSet.taken": "These books are in your library. Open one to read or download it.",
+	"eventSignup.bookSet.full": "Every copy of this set has been taken.",
+
 	"eventSignup.previewNotice": "Preview mode — admin-only view of this landing."
 }

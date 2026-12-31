@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "ยินดีต้อนรับ!",
   "eventSignup.kiosk.thanksBody": "บัญชีของคุณพร้อมแล้ว โปรดส่งแท็บเล็ตคืนให้เจ้าหน้าที่",
   "eventSignup.kiosk.resetNotice": "แท็บเล็ตจะรีเซ็ตโดยอัตโนมัติ",
+  "eventSignup.bookSet.taken": "หนังสือเหล่านี้อยู่ในคลังของคุณแล้ว เปิดเล่มใดก็ได้เพื่ออ่านหรือดาวน์โหลด",
+  "eventSignup.bookSet.full": "สำเนาของชุดนี้ถูกรับไปหมดแล้ว",
   "eventSignup.previewNotice": "โหมดตัวอย่าง — มุมมองของหน้าแลนดิ้งนี้สำหรับผู้ดูแลระบบเท่านั้น"
 }

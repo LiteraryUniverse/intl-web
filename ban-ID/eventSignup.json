@@ -24,5 +24,7 @@
 	"eventSignup.kiosk.thanksTitle": "Rahajeng rauh!",
 	"eventSignup.kiosk.thanksBody": "Akun ragané sampun sayaga. Durusang waliang tablet ring staf.",
 	"eventSignup.kiosk.resetNotice": "Tablet pacang reset otomatis.",
+	"eventSignup.bookSet.taken": "Buku-buku puniki sampun wenten ring perpustakaan ragane. Buka silih tunggil mangda prasida kawacen utawi kaunduh.",
+	"eventSignup.bookSet.full": "Makasami salinan set puniki sampun kaambil.",
 	"eventSignup.previewNotice": "Mode pratinjau — tampilan wantah anggén admin saking kaca puniki."
 }

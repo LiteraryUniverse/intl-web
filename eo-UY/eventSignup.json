@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Bonvenon surŝipe!",
   "eventSignup.kiosk.thanksBody": "Via konto estas preta. Bonvolu redoni la tabulkomputilon al la dungitoj.",
   "eventSignup.kiosk.resetNotice": "La tabulkomputilo restarigos sin aŭtomate.",
+  "eventSignup.bookSet.taken": "Ĉi tiuj libroj estas en via biblioteko. Malfermu unu por legi aŭ elŝuti ĝin.",
+  "eventSignup.bookSet.full": "Ĉiuj ekzempleroj de ĉi tiu aro estas jam prenitaj.",
   "eventSignup.previewNotice": "Antaŭrigarda reĝimo — vido de ĉi tiu alteriĝa paĝo nur por administrantoj."
 }

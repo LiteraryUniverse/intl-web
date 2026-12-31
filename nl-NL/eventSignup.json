@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Welkom aan boord!",
   "eventSignup.kiosk.thanksBody": "Je account is klaar. Geef de tablet terug aan een medewerker.",
   "eventSignup.kiosk.resetNotice": "De tablet wordt automatisch gereset.",
+  "eventSignup.bookSet.taken": "Deze boeken staan in je bibliotheek. Open er een om het te lezen of te downloaden.",
+  "eventSignup.bookSet.full": "Alle exemplaren van deze set zijn vergeven.",
   "eventSignup.previewNotice": "Voorbeeldmodus — weergave van deze landingspagina alleen voor beheerders."
 }

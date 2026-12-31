@@ -24,5 +24,7 @@
 	"eventSignup.kiosk.thanksTitle": "សូមស្វាគមន៍!",
 	"eventSignup.kiosk.thanksBody": "គណនីរបស់អ្នករួចរាល់ហើយ។ សូមប្រគល់ថេប្លេតត្រឡប់ទៅបុគ្គលិកវិញ។",
 	"eventSignup.kiosk.resetNotice": "ថេប្លេតនឹងកំណត់ឡើងវិញដោយស្វ័យប្រវត្តិ។",
+	"eventSignup.bookSet.taken": "សៀវភៅទាំងនេះមាននៅក្នុងបណ្ណាល័យរបស់អ្នក។ បើកមួយក្បាលដើម្បីអាន ឬទាញយក។",
+	"eventSignup.bookSet.full": "ច្បាប់ចម្លងទាំងអស់នៃឈុតនេះត្រូវបានយកអស់ហើយ។",
 	"eventSignup.previewNotice": "របៀបមើលជាមុន — ទិដ្ឋភាពសម្រាប់តែអ្នកគ្រប់គ្រងនៃទំព័រនេះ។"
 }

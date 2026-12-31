@@ -24,5 +24,7 @@
 	"eventSignup.kiosk.thanksTitle": "ಸ್ವಾಗತ!",
 	"eventSignup.kiosk.thanksBody": "ನಿಮ್ಮ ಖಾತೆ ಸಿದ್ಧವಾಗಿದೆ. ದಯವಿಟ್ಟು ಟ್ಯಾಬ್ಲೆಟ್ ಅನ್ನು ಸಿಬ್ಬಂದಿಗೆ ಹಿಂತಿರುಗಿಸಿ.",
 	"eventSignup.kiosk.resetNotice": "ಟ್ಯಾಬ್ಲೆಟ್ ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಮರುಹೊಂದಿಸಲ್ಪಡುತ್ತದೆ.",
+	"eventSignup.bookSet.taken": "ಈ ಪುಸ್ತಕಗಳು ನಿಮ್ಮ ಲೈಬ್ರರಿಯಲ್ಲಿವೆ. ಓದಲು ಅಥವಾ ಡೌನ್‌ಲೋಡ್ ಮಾಡಲು ಒಂದನ್ನು ತೆರೆಯಿರಿ.",
+	"eventSignup.bookSet.full": "ಈ ಸೆಟ್‌ನ ಎಲ್ಲಾ ಪ್ರತಿಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಲಾಗಿದೆ.",
 	"eventSignup.previewNotice": "ಪೂರ್ವವೀಕ್ಷಣೆ ಮೋಡ್ — ಈ ಲ್ಯಾಂಡಿಂಗ್‌ನ ನಿರ್ವಾಹಕರಿಗೆ ಮಾತ್ರ ವೀಕ್ಷಣೆ."
 }

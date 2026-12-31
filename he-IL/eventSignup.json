@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "ברוך הבא!",
   "eventSignup.kiosk.thanksBody": "החשבון שלך מוכן. החזר בבקשה את הטאבלט לצוות.",
   "eventSignup.kiosk.resetNotice": "הטאבלט יתאפס אוטומטית.",
+  "eventSignup.bookSet.taken": "הספרים האלה נמצאים בספרייה שלך. פתחו אחד מהם כדי לקרוא או להוריד אותו.",
+  "eventSignup.bookSet.full": "כל העותקים של הסט הזה כבר נלקחו.",
   "eventSignup.previewNotice": "מצב תצוגה מקדימה — תצוגת עמוד הנחיתה למנהלים בלבד."
 }

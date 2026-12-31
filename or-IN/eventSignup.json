@@ -24,5 +24,7 @@
 	"eventSignup.kiosk.thanksTitle": "ସ୍ୱାଗତ!",
 	"eventSignup.kiosk.thanksBody": "ଆପଣଙ୍କ ଆକାଉଣ୍ଟ ପ୍ରସ୍ତୁତ। ଦୟାକରି ଟାବଲେଟ୍ କର୍ମଚାରୀଙ୍କୁ ଫେରାଇ ଦିଅନ୍ତୁ।",
 	"eventSignup.kiosk.resetNotice": "ଟାବଲେଟ୍ ସ୍ୱୟଂଚାଳିତ ଭାବେ ରିସେଟ୍ ହେବ।",
+	"eventSignup.bookSet.taken": "ଏହି ବହିଗୁଡ଼ିକ ଆପଣଙ୍କ ଲାଇବ୍ରେରୀରେ ଅଛି। ପଢ଼ିବା କିମ୍ବା ଡାଉନଲୋଡ୍ କରିବା ପାଇଁ ଗୋଟିଏ ଖୋଲନ୍ତୁ।",
+	"eventSignup.bookSet.full": "ଏହି ସେଟ୍‌ର ସମସ୍ତ କପି ନିଆଯାଇସାରିଛି।",
 	"eventSignup.previewNotice": "ପ୍ରିଭ୍ୟୁ ମୋଡ୍ — ଏହି ଲ୍ୟାଣ୍ଡିଂ ପୃଷ୍ଠାର କେବଳ-ଆଡମିନ୍ ଦୃଶ୍ୟ।"
 }

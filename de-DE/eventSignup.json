@@ -24,5 +24,7 @@
   "eventSignup.kiosk.thanksTitle": "Willkommen an Bord!",
   "eventSignup.kiosk.thanksBody": "Ihr Konto ist bereit. Bitte geben Sie das Tablet an das Personal zurück.",
   "eventSignup.kiosk.resetNotice": "Das Tablet wird automatisch zurückgesetzt.",
+  "eventSignup.bookSet.taken": "Diese Bücher sind in deiner Bibliothek. Öffne eines, um es zu lesen oder herunterzuladen.",
+  "eventSignup.bookSet.full": "Alle Exemplare dieses Sets sind vergeben.",
   "eventSignup.previewNotice": "Vorschaumodus — nur für Admins sichtbare Ansicht dieser Landingpage."
 }
