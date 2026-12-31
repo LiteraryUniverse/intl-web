@@ -49,5 +49,9 @@
   "universe.maps.interior": "Indendørs",
   "universe.maps.zoomIn": "Zoom ind",
   "universe.maps.zoomOut": "Zoom ud",
-  "universe.maps.placeHint": "Tryk på kortet, eller brug piletasterne og Enter for at placere en nål."
+  "universe.maps.placeHint": "Tryk på kortet, eller brug piletasterne og Enter for at placere en nål.",
+  "universe.worlds": "Interaktive verdener",
+  "universe.worlds.link": "Knyt en destination til et opslag i leksikonet.",
+  "universe.worlds.invalid": "Kontrollér HTTPS-adressen, atlas.json og de tilknyttede opslag.",
+  "universe.worlds.public": "Udgiv kun links til offentligt indhold uden spoilere."
 }

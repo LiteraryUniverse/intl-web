@@ -49,5 +49,9 @@
   "universe.maps.interior": "Interior",
   "universe.maps.zoomIn": "Apropa",
   "universe.maps.zoomOut": "Allunya",
-  "universe.maps.placeHint": "Toca el mapa o fes servir les fletxes i la tecla Retorn per posar-hi un marcador."
+  "universe.maps.placeHint": "Toca el mapa o fes servir les fletxes i la tecla Retorn per posar-hi un marcador.",
+  "universe.worlds": "Mons interactius",
+  "universe.worlds.link": "Enllaça una destinació amb una entrada de l’enciclopèdia.",
+  "universe.worlds.invalid": "Comprova l’adreça HTTPS, atlas.json i les entrades enllaçades.",
+  "universe.worlds.public": "Publica només enllaços a contingut públic sense espòilers."
 }

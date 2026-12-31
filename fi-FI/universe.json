@@ -49,5 +49,9 @@
   "universe.maps.interior": "Sisätila",
   "universe.maps.zoomIn": "Lähennä",
   "universe.maps.zoomOut": "Loitonna",
-  "universe.maps.placeHint": "Aseta merkki napauttamalla karttaa tai käyttämällä nuolinäppäimiä ja Enteriä."
+  "universe.maps.placeHint": "Aseta merkki napauttamalla karttaa tai käyttämällä nuolinäppäimiä ja Enteriä.",
+  "universe.worlds": "Vuorovaikutteiset maailmat",
+  "universe.worlds.link": "Yhdistä kohde tietosanakirjan artikkeliin.",
+  "universe.worlds.invalid": "Tarkista HTTPS-osoite, atlas.json ja linkitetyt artikkelit.",
+  "universe.worlds.public": "Julkaise linkkejä vain julkiseen sisältöön, joka ei paljasta juonta."
 }

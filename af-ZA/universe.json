@@ -49,5 +49,9 @@
   "universe.maps.interior": "Binnekant",
   "universe.maps.zoomIn": "Zoem in",
   "universe.maps.zoomOut": "Zoem uit",
-  "universe.maps.placeHint": "Tik op die kaart of gebruik die pyltjies en Enter om ’n speld te plaas."
+  "universe.maps.placeHint": "Tik op die kaart of gebruik die pyltjies en Enter om ’n speld te plaas.",
+  "universe.worlds": "Interaktiewe wêrelde",
+  "universe.worlds.link": "Koppel ’n bestemming aan ’n ensiklopedie-inskrywing.",
+  "universe.worlds.invalid": "Gaan die HTTPS-adres, atlas.json en gekoppelde inskrywings na.",
+  "universe.worlds.public": "Publiseer slegs skakels na openbare inhoud sonder storiebederwers."
 }

@@ -49,5 +49,9 @@
   "universe.maps.interior": "Interno",
   "universe.maps.zoomIn": "Ingrandisci",
   "universe.maps.zoomOut": "Riduci",
-  "universe.maps.placeHint": "Tocca la mappa o usa le frecce e il tasto Invio per posizionare un segnaposto."
+  "universe.maps.placeHint": "Tocca la mappa o usa le frecce e il tasto Invio per posizionare un segnaposto.",
+  "universe.worlds": "Mondi interattivi",
+  "universe.worlds.link": "Collega una destinazione a una voce dell’enciclopedia.",
+  "universe.worlds.invalid": "Controlla l’indirizzo HTTPS, atlas.json e le voci collegate.",
+  "universe.worlds.public": "Pubblica solo link a contenuti pubblici senza spoiler."
 }

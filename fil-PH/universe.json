@@ -49,5 +49,9 @@
   "universe.maps.interior": "Loob",
   "universe.maps.zoomIn": "Mag-zoom in",
   "universe.maps.zoomOut": "Mag-zoom out",
-  "universe.maps.placeHint": "I-tap ang mapa o gamitin ang mga arrow key at Enter para maglagay ng pin."
+  "universe.maps.placeHint": "I-tap ang mapa o gamitin ang mga arrow key at Enter para maglagay ng pin.",
+  "universe.worlds": "Mga interaktibong mundo",
+  "universe.worlds.link": "Iugnay ang isang destinasyon sa artikulo sa ensiklopedya.",
+  "universe.worlds.invalid": "Suriin ang HTTPS address, atlas.json at mga naka-link na artikulo.",
+  "universe.worlds.public": "Maglathala lang ng mga link sa pampublikong nilalamang walang spoiler."
 }

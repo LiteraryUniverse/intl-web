@@ -49,5 +49,9 @@
   "universe.maps.interior": "Innenraum",
   "universe.maps.zoomIn": "Vergrößern",
   "universe.maps.zoomOut": "Verkleinern",
-  "universe.maps.placeHint": "Tippe auf die Karte oder nutze die Pfeiltasten und die Eingabetaste, um eine Markierung zu setzen."
+  "universe.maps.placeHint": "Tippe auf die Karte oder nutze die Pfeiltasten und die Eingabetaste, um eine Markierung zu setzen.",
+  "universe.worlds": "Interaktive Welten",
+  "universe.worlds.link": "Verknüpfe ein Ziel mit einem Lexikoneintrag.",
+  "universe.worlds.invalid": "Überprüfe die HTTPS-Adresse, atlas.json und die verknüpften Einträge.",
+  "universe.worlds.public": "Veröffentliche nur Links zu öffentlichen Inhalten ohne Spoiler."
 }

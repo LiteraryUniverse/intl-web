@@ -49,5 +49,9 @@
   "universe.maps.interior": "Bagean njero",
   "universe.maps.zoomIn": "Gedhèkaké",
   "universe.maps.zoomOut": "Cilikaké",
-  "universe.maps.placeHint": "Tutul péta utawa gunakna tombol panah lan Enter kanggo masang tandha."
+  "universe.maps.placeHint": "Tutul péta utawa gunakna tombol panah lan Enter kanggo masang tandha.",
+  "universe.worlds": "Donya interaktif",
+  "universe.worlds.link": "Sambungaké panggonan tujuan karo éntri ènsiklopédia.",
+  "universe.worlds.invalid": "Priksa alamat HTTPS, atlas.json lan éntri sing kasambung.",
+  "universe.worlds.public": "Terbitaké mung pranala menyang kontèn umum tanpa bocoran crita."
 }

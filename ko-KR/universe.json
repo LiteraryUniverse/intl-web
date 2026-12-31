@@ -49,5 +49,9 @@
   "universe.maps.interior": "실내",
   "universe.maps.zoomIn": "확대",
   "universe.maps.zoomOut": "축소",
-  "universe.maps.placeHint": "지도를 탭하거나 방향키와 Enter 키를 사용하여 핀을 놓으세요."
+  "universe.maps.placeHint": "지도를 탭하거나 방향키와 Enter 키를 사용하여 핀을 놓으세요.",
+  "universe.worlds": "인터랙티브 세계",
+  "universe.worlds.link": "목적지를 백과사전 항목에 연결하세요.",
+  "universe.worlds.invalid": "HTTPS 주소, atlas.json 파일과 연결된 항목을 확인하세요.",
+  "universe.worlds.public": "스포일러가 없는 공개 콘텐츠의 링크만 게시하세요."
 }

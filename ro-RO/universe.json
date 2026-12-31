@@ -49,5 +49,9 @@
   "universe.maps.interior": "Interior",
   "universe.maps.zoomIn": "Mărește",
   "universe.maps.zoomOut": "Micșorează",
-  "universe.maps.placeHint": "Atinge harta sau folosește tastele săgeată și Enter pentru a plasa un marcaj."
+  "universe.maps.placeHint": "Atinge harta sau folosește tastele săgeată și Enter pentru a plasa un marcaj.",
+  "universe.worlds": "Lumi interactive",
+  "universe.worlds.link": "Asociază o destinație cu un articol din enciclopedie.",
+  "universe.worlds.invalid": "Verifică adresa HTTPS, fișierul atlas.json și articolele asociate.",
+  "universe.worlds.public": "Publică doar linkuri către conținut public fără spoilere."
 }

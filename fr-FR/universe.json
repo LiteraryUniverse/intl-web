@@ -49,5 +49,9 @@
   "universe.maps.interior": "Intérieur",
   "universe.maps.zoomIn": "Zoom avant",
   "universe.maps.zoomOut": "Zoom arrière",
-  "universe.maps.placeHint": "Touchez la carte ou utilisez les flèches et la touche Entrée pour placer un repère."
+  "universe.maps.placeHint": "Touchez la carte ou utilisez les flèches et la touche Entrée pour placer un repère.",
+  "universe.worlds": "Mondes interactifs",
+  "universe.worlds.link": "Associez une destination à un article de l’encyclopédie.",
+  "universe.worlds.invalid": "Vérifiez l’adresse HTTPS, le fichier atlas.json et les articles associés.",
+  "universe.worlds.public": "Publiez uniquement des liens vers des contenus publics sans divulgâchage."
 }

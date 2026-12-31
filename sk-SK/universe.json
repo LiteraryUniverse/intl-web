@@ -49,5 +49,9 @@
   "universe.maps.interior": "Interiér",
   "universe.maps.zoomIn": "Priblížiť",
   "universe.maps.zoomOut": "Oddialiť",
-  "universe.maps.placeHint": "Značku umiestnite ťuknutím na mapu alebo pomocou šípok a klávesu Enter."
+  "universe.maps.placeHint": "Značku umiestnite ťuknutím na mapu alebo pomocou šípok a klávesu Enter.",
+  "universe.worlds": "Interaktívne svety",
+  "universe.worlds.link": "Prepojte cieľové miesto s heslom v encyklopédii.",
+  "universe.worlds.invalid": "Skontrolujte adresu HTTPS, súbor atlas.json a prepojené heslá.",
+  "universe.worlds.public": "Zverejňujte iba odkazy na verejný obsah bez prezradenia deja."
 }

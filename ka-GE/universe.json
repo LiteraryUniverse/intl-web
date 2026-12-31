@@ -49,5 +49,9 @@
   "universe.maps.interior": "შიდა სივრცე",
   "universe.maps.zoomIn": "გადიდება",
   "universe.maps.zoomOut": "შემცირება",
-  "universe.maps.placeHint": "ნიშნულის დასამატებლად შეეხეთ რუკას ან გამოიყენეთ ისრები და Enter."
+  "universe.maps.placeHint": "ნიშნულის დასამატებლად შეეხეთ რუკას ან გამოიყენეთ ისრები და Enter.",
+  "universe.worlds": "ინტერაქტიული სამყაროები",
+  "universe.worlds.link": "დააკავშირეთ დანიშნულების ადგილი ენციკლოპედიის სტატიასთან.",
+  "universe.worlds.invalid": "შეამოწმეთ HTTPS მისამართი, atlas.json და დაკავშირებული სტატიები.",
+  "universe.worlds.public": "გამოაქვეყნეთ მხოლოდ საჯარო მასალის ბმულები სიუჟეტის გამჟღავნების გარეშე."
 }

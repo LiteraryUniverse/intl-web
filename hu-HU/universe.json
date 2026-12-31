@@ -49,5 +49,9 @@
   "universe.maps.interior": "Belső tér",
   "universe.maps.zoomIn": "Nagyítás",
   "universe.maps.zoomOut": "Kicsinyítés",
-  "universe.maps.placeHint": "Jelölő elhelyezéséhez koppints a térképre, vagy használd a nyílbillentyűket és az Entert."
+  "universe.maps.placeHint": "Jelölő elhelyezéséhez koppints a térképre, vagy használd a nyílbillentyűket és az Entert.",
+  "universe.worlds": "Interaktív világok",
+  "universe.worlds.link": "Kapcsolj egy célpontot egy enciklopédiabejegyzéshez.",
+  "universe.worlds.invalid": "Ellenőrizd a HTTPS-címet, az atlas.json fájlt és a kapcsolt bejegyzéseket.",
+  "universe.worlds.public": "Csak nyilvános, spoilermentes tartalomra mutató hivatkozásokat tegyél közzé."
 }

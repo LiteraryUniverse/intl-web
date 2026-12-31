@@ -49,5 +49,9 @@
   "universe.maps.interior": "Jero",
   "universe.maps.zoomIn": "Agengang",
   "universe.maps.zoomOut": "Alitang",
-  "universe.maps.placeHint": "Tekan petané utawi anggén tombol panah miwah Enter anggén masang tanda."
+  "universe.maps.placeHint": "Tekan petané utawi anggén tombol panah miwah Enter anggén masang tanda.",
+  "universe.worlds": "Jagat interaktif",
+  "universe.worlds.link": "Sambungang genah tujuan sareng éntri énsiklopédia.",
+  "universe.worlds.invalid": "Priksa alamat HTTPS, atlas.json miwah éntri sané kasambung.",
+  "universe.worlds.public": "Terbitang wantah pranala ring kontén umum sané nénten mabuka daging satua."
 }

@@ -49,5 +49,9 @@
   "universe.maps.interior": "Ruang dalaman",
   "universe.maps.zoomIn": "Zum masuk",
   "universe.maps.zoomOut": "Zum keluar",
-  "universe.maps.placeHint": "Ketik peta atau gunakan kekunci anak panah dan Enter untuk meletakkan pin."
+  "universe.maps.placeHint": "Ketik peta atau gunakan kekunci anak panah dan Enter untuk meletakkan pin.",
+  "universe.worlds": "Dunia interaktif",
+  "universe.worlds.link": "Pautkan destinasi kepada entri ensiklopedia.",
+  "universe.worlds.invalid": "Semak alamat HTTPS, atlas.json dan entri yang dipautkan.",
+  "universe.worlds.public": "Terbitkan pautan hanya kepada kandungan awam yang tidak membocorkan jalan cerita."
 }

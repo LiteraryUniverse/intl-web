@@ -49,5 +49,9 @@
   "universe.maps.interior": "आतील भाग",
   "universe.maps.zoomIn": "मोठे करा",
   "universe.maps.zoomOut": "लहान करा",
-  "universe.maps.placeHint": "पिन लावण्यासाठी नकाशावर टॅप करा किंवा बाणाच्या कळा आणि Enter वापरा."
+  "universe.maps.placeHint": "पिन लावण्यासाठी नकाशावर टॅप करा किंवा बाणाच्या कळा आणि Enter वापरा.",
+  "universe.worlds": "परस्परसंवादी जग",
+  "universe.worlds.link": "गंतव्यस्थान विश्वकोशातील नोंदीशी जोडा.",
+  "universe.worlds.invalid": "HTTPS पत्ता, atlas.json आणि जोडलेल्या नोंदी तपासा.",
+  "universe.worlds.public": "कथेचे रहस्य न उलगडणाऱ्या सार्वजनिक मजकुराचेच दुवे प्रकाशित करा."
 }

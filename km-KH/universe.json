@@ -49,5 +49,9 @@
   "universe.maps.interior": "ផ្នែកខាងក្នុង",
   "universe.maps.zoomIn": "ពង្រីក",
   "universe.maps.zoomOut": "បង្រួម",
-  "universe.maps.placeHint": "ប៉ះផែនទី ឬប្រើគ្រាប់ចុចព្រួញ និង Enter ដើម្បីដាក់ម្ជុលសម្គាល់។"
+  "universe.maps.placeHint": "ប៉ះផែនទី ឬប្រើគ្រាប់ចុចព្រួញ និង Enter ដើម្បីដាក់ម្ជុលសម្គាល់។",
+  "universe.worlds": "ពិភពអន្តរកម្ម",
+  "universe.worlds.link": "ភ្ជាប់គោលដៅទៅនឹងអត្ថបទក្នុងសព្វវចនាធិប្បាយ។",
+  "universe.worlds.invalid": "ពិនិត្យអាសយដ្ឋាន HTTPS ឯកសារ atlas.json និងអត្ថបទដែលបានភ្ជាប់។",
+  "universe.worlds.public": "ផ្សាយតែតំណទៅមាតិកាសាធារណៈដែលមិនបង្ហើបសាច់រឿង។"
 }

@@ -49,5 +49,9 @@
   "universe.maps.interior": "ภายในอาคาร",
   "universe.maps.zoomIn": "ซูมเข้า",
   "universe.maps.zoomOut": "ซูมออก",
-  "universe.maps.placeHint": "แตะแผนที่หรือใช้ปุ่มลูกศรและ Enter เพื่อปักหมุด"
+  "universe.maps.placeHint": "แตะแผนที่หรือใช้ปุ่มลูกศรและ Enter เพื่อปักหมุด",
+  "universe.worlds": "โลกแบบโต้ตอบ",
+  "universe.worlds.link": "เชื่อมโยงจุดหมายกับรายการในสารานุกรม",
+  "universe.worlds.invalid": "ตรวจสอบที่อยู่ HTTPS ไฟล์ atlas.json และรายการที่เชื่อมโยง",
+  "universe.worlds.public": "เผยแพร่เฉพาะลิงก์ไปยังเนื้อหาสาธารณะที่ไม่เปิดเผยเนื้อเรื่องสำคัญ"
 }

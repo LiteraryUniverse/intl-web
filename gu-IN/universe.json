@@ -49,5 +49,9 @@
   "universe.maps.interior": "અંદરનો ભાગ",
   "universe.maps.zoomIn": "મોટું કરો",
   "universe.maps.zoomOut": "નાનું કરો",
-  "universe.maps.placeHint": "પિન મૂકવા નકશા પર ટૅપ કરો અથવા તીર કી અને Enter વાપરો."
+  "universe.maps.placeHint": "પિન મૂકવા નકશા પર ટૅપ કરો અથવા તીર કી અને Enter વાપરો.",
+  "universe.worlds": "ઇન્ટરેક્ટિવ વિશ્વો",
+  "universe.worlds.link": "ગંતવ્યને જ્ઞાનકોશની નોંધ સાથે જોડો.",
+  "universe.worlds.invalid": "HTTPS સરનામું, atlas.json અને જોડાયેલી નોંધો તપાસો.",
+  "universe.worlds.public": "માત્ર વાર્તાનું રહસ્ય ન ખોલતી જાહેર સામગ્રીની લિંક્સ પ્રકાશિત કરો."
 }

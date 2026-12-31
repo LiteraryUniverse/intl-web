@@ -49,5 +49,9 @@
   "universe.maps.interior": "Interiör",
   "universe.maps.zoomIn": "Zooma in",
   "universe.maps.zoomOut": "Zooma ut",
-  "universe.maps.placeHint": "Tryck på kartan eller använd piltangenterna och Enter för att sätta ut en nål."
+  "universe.maps.placeHint": "Tryck på kartan eller använd piltangenterna och Enter för att sätta ut en nål.",
+  "universe.worlds": "Interaktiva världar",
+  "universe.worlds.link": "Koppla en destination till en artikel i uppslagsverket.",
+  "universe.worlds.invalid": "Kontrollera HTTPS-adressen, atlas.json och de länkade artiklarna.",
+  "universe.worlds.public": "Publicera bara länkar till offentligt innehåll utan avslöjanden om handlingen."
 }

@@ -49,5 +49,9 @@
   "universe.maps.interior": "Vidus",
   "universe.maps.zoomIn": "Priartinti",
   "universe.maps.zoomOut": "Atitolinti",
-  "universe.maps.placeHint": "Norėdami įsmeigti smeigtuką, palieskite žemėlapį arba naudokite rodyklių klavišus ir „Enter“."
+  "universe.maps.placeHint": "Norėdami įsmeigti smeigtuką, palieskite žemėlapį arba naudokite rodyklių klavišus ir „Enter“.",
+  "universe.worlds": "Interaktyvūs pasauliai",
+  "universe.worlds.link": "Susiekite paskirties vietą su enciklopedijos straipsniu.",
+  "universe.worlds.invalid": "Patikrinkite HTTPS adresą, atlas.json ir susietus straipsnius.",
+  "universe.worlds.public": "Skelbkite nuorodas tik į viešą turinį, kuris neatskleidžia siužeto."
 }

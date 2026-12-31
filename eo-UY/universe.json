@@ -49,5 +49,9 @@
   "universe.maps.interior": "Interno",
   "universe.maps.zoomIn": "Pligrandigi",
   "universe.maps.zoomOut": "Malpligrandigi",
-  "universe.maps.placeHint": "Tuŝu la mapon aŭ uzu la sagoklavojn kaj la enigan klavon por meti markilon."
+  "universe.maps.placeHint": "Tuŝu la mapon aŭ uzu la sagoklavojn kaj la enigan klavon por meti markilon.",
+  "universe.worlds": "Interagaj mondoj",
+  "universe.worlds.link": "Ligu celon al enciklopedia artikolo.",
+  "universe.worlds.invalid": "Kontrolu la HTTPS-adreson, atlas.json kaj la ligitajn artikolojn.",
+  "universe.worlds.public": "Publikigu ligilojn nur al publika enhavo sen intrigomalkaŝoj."
 }

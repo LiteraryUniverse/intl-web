@@ -49,5 +49,9 @@
   "universe.maps.interior": "屋内",
   "universe.maps.zoomIn": "拡大",
   "universe.maps.zoomOut": "縮小",
-  "universe.maps.placeHint": "地図をタップするか、矢印キーと Enter キーでピンを置きます。"
+  "universe.maps.placeHint": "地図をタップするか、矢印キーと Enter キーでピンを置きます。",
+  "universe.worlds": "インタラクティブな世界",
+  "universe.worlds.link": "移動先を百科事典の項目に関連付けます。",
+  "universe.worlds.invalid": "HTTPS アドレス、atlas.json、関連付けた項目を確認してください。",
+  "universe.worlds.public": "ネタバレのない一般公開コンテンツへのリンクのみ公開してください。"
 }

@@ -49,5 +49,9 @@
   "universe.maps.interior": "ནང་ཁུལ།",
   "universe.maps.zoomIn": "ཆེ་རུ་གཏོང་།",
   "universe.maps.zoomOut": "ཆུང་དུ་གཏོང་།",
-  "universe.maps.placeHint": "རྟགས་འགོད་པར་ས་ཁྲར་མནོན་པའམ་མདའ་རྟགས་ཀྱི་མཐེབ་དང་ Enter བཀོལ་རོགས།"
+  "universe.maps.placeHint": "རྟགས་འགོད་པར་ས་ཁྲར་མནོན་པའམ་མདའ་རྟགས་ཀྱི་མཐེབ་དང་ Enter བཀོལ་རོགས།",
+  "universe.worlds": "ཕན་ཚུན་འབྲེལ་བའི་འཇིག་རྟེན།",
+  "universe.worlds.link": "འགྲོ་ཡུལ་ཞིག་ཤེས་བྱ་ཀུན་བཏུས་ཀྱི་ཚན་པ་ཞིག་ལ་སྦྲེལ།",
+  "universe.worlds.invalid": "HTTPS ཁ་བྱང་དང་ atlas.json དེ་བཞིན་སྦྲེལ་བའི་ཚན་པ་རྣམས་ཞིབ་བཤེར་བྱོས།",
+  "universe.worlds.public": "གཏམ་རྒྱུད་ཀྱི་གསང་བ་མི་སྟོན་པའི་སྤྱི་སྤྱོད་ནང་དོན་གྱི་སྦྲེལ་ཐག་ཁོ་ན་སྤེལ།"
 }

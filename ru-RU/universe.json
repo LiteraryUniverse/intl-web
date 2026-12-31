@@ -49,5 +49,9 @@
   "universe.maps.interior": "Помещение",
   "universe.maps.zoomIn": "Приблизить",
   "universe.maps.zoomOut": "Отдалить",
-  "universe.maps.placeHint": "Коснитесь карты или используйте клавиши со стрелками и Enter, чтобы поставить метку."
+  "universe.maps.placeHint": "Коснитесь карты или используйте клавиши со стрелками и Enter, чтобы поставить метку.",
+  "universe.worlds": "Интерактивные миры",
+  "universe.worlds.link": "Свяжите место со статьёй энциклопедии.",
+  "universe.worlds.invalid": "Проверьте HTTPS-адрес, файл atlas.json и связанные статьи.",
+  "universe.worlds.public": "Публикуйте ссылки только на общедоступные материалы без спойлеров."
 }

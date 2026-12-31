@@ -49,5 +49,9 @@
   "universe.maps.interior": "ভিতৰভাগ",
   "universe.maps.zoomIn": "ডাঙৰ কৰক",
   "universe.maps.zoomOut": "সৰু কৰক",
-  "universe.maps.placeHint": "পিন দিবলৈ মানচিত্ৰত টিপক বা কাঁড় চিহ্নৰ কী আৰু Enter ব্যৱহাৰ কৰক।"
+  "universe.maps.placeHint": "পিন দিবলৈ মানচিত্ৰত টিপক বা কাঁড় চিহ্নৰ কী আৰু Enter ব্যৱহাৰ কৰক।",
+  "universe.worlds": "আন্তঃক্ৰিয়াশীল জগতসমূহ",
+  "universe.worlds.link": "এটা গন্তব্যস্থান বিশ্বকোষৰ প্ৰৱিষ্টিৰ সৈতে সংযোগ কৰক।",
+  "universe.worlds.invalid": "HTTPS ঠিকনা, atlas.json আৰু সংযুক্ত প্ৰৱিষ্টিসমূহ পৰীক্ষা কৰক।",
+  "universe.worlds.public": "কেৱল কাহিনীৰ ৰহস্য নোখোলা ৰাজহুৱা বিষয়বস্তুৰ লিংক প্ৰকাশ কৰক।"
 }

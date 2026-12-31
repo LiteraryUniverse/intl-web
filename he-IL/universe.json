@@ -49,5 +49,9 @@
   "universe.maps.interior": "חלל פנימי",
   "universe.maps.zoomIn": "הגדלה",
   "universe.maps.zoomOut": "הקטנה",
-  "universe.maps.placeHint": "כדי להציב סיכה יש להקיש על המפה או להשתמש במקשי החצים ובמקש Enter."
+  "universe.maps.placeHint": "כדי להציב סיכה יש להקיש על המפה או להשתמש במקשי החצים ובמקש Enter.",
+  "universe.worlds": "עולמות אינטראקטיביים",
+  "universe.worlds.link": "יש לקשר יעד לערך באנציקלופדיה.",
+  "universe.worlds.invalid": "יש לבדוק את כתובת ה־HTTPS, את atlas.json ואת הערכים המקושרים.",
+  "universe.worlds.public": "יש לפרסם רק קישורים לתוכן ציבורי ללא ספוילרים."
 }

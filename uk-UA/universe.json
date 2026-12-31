@@ -49,5 +49,9 @@
   "universe.maps.interior": "Приміщення",
   "universe.maps.zoomIn": "Наблизити",
   "universe.maps.zoomOut": "Віддалити",
-  "universe.maps.placeHint": "Щоб поставити позначку, торкніться карти або скористайтеся клавішами зі стрілками й Enter."
+  "universe.maps.placeHint": "Щоб поставити позначку, торкніться карти або скористайтеся клавішами зі стрілками й Enter.",
+  "universe.worlds": "Інтерактивні світи",
+  "universe.worlds.link": "Пов’яжіть місце зі статтею енциклопедії.",
+  "universe.worlds.invalid": "Перевірте HTTPS-адресу, файл atlas.json і пов’язані статті.",
+  "universe.worlds.public": "Публікуйте посилання лише на загальнодоступні матеріали без спойлерів."
 }

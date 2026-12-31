@@ -49,5 +49,9 @@
   "universe.maps.interior": "Siseruum",
   "universe.maps.zoomIn": "Suurenda",
   "universe.maps.zoomOut": "Vähenda",
-  "universe.maps.placeHint": "Märgise lisamiseks puuduta kaarti või kasuta nooleklahve ja sisestusklahvi."
+  "universe.maps.placeHint": "Märgise lisamiseks puuduta kaarti või kasuta nooleklahve ja sisestusklahvi.",
+  "universe.worlds": "Interaktiivsed maailmad",
+  "universe.worlds.link": "Seo sihtkoht entsüklopeedia artikliga.",
+  "universe.worlds.invalid": "Kontrolli HTTPS-aadressi, faili atlas.json ja seotud artikleid.",
+  "universe.worlds.public": "Avalda ainult linke avalikule sisule, mis ei reeda süžeed."
 }

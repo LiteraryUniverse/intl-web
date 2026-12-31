@@ -49,5 +49,9 @@
   "universe.maps.interior": "مساحة داخلية",
   "universe.maps.zoomIn": "تكبير",
   "universe.maps.zoomOut": "تصغير",
-  "universe.maps.placeHint": "اضغط على الخريطة أو استخدم مفاتيح الأسهم ومفتاح الإدخال لوضع دبوس."
+  "universe.maps.placeHint": "اضغط على الخريطة أو استخدم مفاتيح الأسهم ومفتاح الإدخال لوضع دبوس.",
+  "universe.worlds": "عوالم تفاعلية",
+  "universe.worlds.link": "اربط وجهة بمدخل في الموسوعة.",
+  "universe.worlds.invalid": "تحقق من عنوان HTTPS وملف atlas.json والمداخل المرتبطة.",
+  "universe.worlds.public": "انشر روابط لمحتوى عام لا يكشف أحداث القصة فقط."
 }

@@ -49,5 +49,9 @@
   "universe.maps.interior": "Interior",
   "universe.maps.zoomIn": "Perbesar",
   "universe.maps.zoomOut": "Perkecil",
-  "universe.maps.placeHint": "Ketuk peta atau gunakan tombol panah dan Enter untuk memasang pin."
+  "universe.maps.placeHint": "Ketuk peta atau gunakan tombol panah dan Enter untuk memasang pin.",
+  "universe.worlds": "Dunia interaktif",
+  "universe.worlds.link": "Tautkan tujuan ke entri ensiklopedia.",
+  "universe.worlds.invalid": "Periksa alamat HTTPS, atlas.json, dan entri tertaut.",
+  "universe.worlds.public": "Hanya terbitkan tautan ke konten publik tanpa bocoran cerita."
 }

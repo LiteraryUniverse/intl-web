@@ -49,5 +49,9 @@
   "universe.maps.interior": "ଭିତର ଭାଗ",
   "universe.maps.zoomIn": "ବଡ଼ କରନ୍ତୁ",
   "universe.maps.zoomOut": "ଛୋଟ କରନ୍ତୁ",
-  "universe.maps.placeHint": "ପିନ୍ ଲଗାଇବା ପାଇଁ ମାନଚିତ୍ରରେ ଟ୍ୟାପ୍ କରନ୍ତୁ କିମ୍ବା ତୀର କୀ ଓ Enter ବ୍ୟବହାର କରନ୍ତୁ।"
+  "universe.maps.placeHint": "ପିନ୍ ଲଗାଇବା ପାଇଁ ମାନଚିତ୍ରରେ ଟ୍ୟାପ୍ କରନ୍ତୁ କିମ୍ବା ତୀର କୀ ଓ Enter ବ୍ୟବହାର କରନ୍ତୁ।",
+  "universe.worlds": "ପାରସ୍ପରିକ ଜଗତ",
+  "universe.worlds.link": "ଗନ୍ତବ୍ୟସ୍ଥଳକୁ ବିଶ୍ୱକୋଷର ଏକ ପ୍ରବନ୍ଧ ସହ ଯୋଡ଼ନ୍ତୁ।",
+  "universe.worlds.invalid": "HTTPS ଠିକଣା, atlas.json ଏବଂ ସଂଯୁକ୍ତ ପ୍ରବନ୍ଧଗୁଡ଼ିକ ଯାଞ୍ଚ କରନ୍ତୁ।",
+  "universe.worlds.public": "କାହାଣୀର ରହସ୍ୟ ଖୋଲୁନଥିବା ସାର୍ବଜନୀନ ବିଷୟବସ୍ତୁର ଲିଙ୍କ୍ ମାତ୍ର ପ୍ରକାଶ କରନ୍ତୁ।"
 }

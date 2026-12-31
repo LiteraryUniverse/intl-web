@@ -49,5 +49,9 @@
   "universe.maps.interior": "Interior",
   "universe.maps.zoomIn": "Ampliar",
   "universe.maps.zoomOut": "Reduzir",
-  "universe.maps.placeHint": "Toque no mapa ou utilize as setas e a tecla Enter para colocar um marcador."
+  "universe.maps.placeHint": "Toque no mapa ou utilize as setas e a tecla Enter para colocar um marcador.",
+  "universe.worlds": "Mundos interativos",
+  "universe.worlds.link": "Associe um destino a uma entrada da enciclopédia.",
+  "universe.worlds.invalid": "Verifique o endereço HTTPS, o ficheiro atlas.json e as entradas associadas.",
+  "universe.worlds.public": "Publique apenas ligações para conteúdos públicos sem revelações do enredo."
 }

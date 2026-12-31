@@ -49,5 +49,9 @@
   "universe.maps.interior": "Wnętrze",
   "universe.maps.zoomIn": "Przybliż",
   "universe.maps.zoomOut": "Oddal",
-  "universe.maps.placeHint": "Dotknij mapy lub użyj klawiszy strzałek i klawisza Enter, aby umieścić pinezkę."
+  "universe.maps.placeHint": "Dotknij mapy lub użyj klawiszy strzałek i klawisza Enter, aby umieścić pinezkę.",
+  "universe.worlds": "Interaktywne światy",
+  "universe.worlds.link": "Połącz miejsce docelowe z hasłem w encyklopedii.",
+  "universe.worlds.invalid": "Sprawdź adres HTTPS, plik atlas.json i powiązane hasła.",
+  "universe.worlds.public": "Publikuj tylko odnośniki do publicznych treści bez spoilerów."
 }
