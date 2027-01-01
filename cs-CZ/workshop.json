@@ -540,7 +540,7 @@
   "workshop.monetization.purchaseModeArc": "Na oblouk",
   "workshop.monetization.purchaseModeBoth": "Obojí",
   "workshop.monetization.purchaseModeFull": "Celý příběh",
-  "workshop.monetization.purchaseModeHelp": "Vyberte si, jak si čtenáři mohou váš příběh koupit. Celý příběh prodává celý příběh. Per-arc umožňuje čtenářům koupit si jednotlivé příběhové oblouky. Obojí umožňuje obě možnosti.",
+  "workshop.monetization.purchaseModeHelp": "Vyberte si, jak si čtenáři mohou váš příběh koupit. Celý příběh prodává celý příběh. Na oblouk umožňuje čtenářům koupit si jednotlivé příběhové oblouky. Obojí umožňuje obě možnosti.",
   "workshop.monetization.purchaseModeLabel": "Režim nákupu",
   "workshop.monetization.saveArcPricing": "Uložit ceny oblouků",
   "workshop.monetization.saveError": "Chyba při ukládání nastavení cen",
