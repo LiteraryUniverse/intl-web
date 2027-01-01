@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} ei ole Integratsioonides nähtav. Ülevaataja kirjutas: {note}",
   "notification.appReview.subject": "Sinu rakenduse {name} ülevaatus",
   "notificationExtra.appReview.open": "Ava oma rakendus",
+  "notification.worldSubmission.subject": "Interaktiivne maailm ootab ülevaatamist",
+  "notification.worldSubmission.queue": "Administraator → Sisu → Interaktiivsed maailmad",
   "notification.worldReview.approved": "Manustatud kuvamine kinnitati",
   "notification.worldReview.rejected": "Manustatud kuvamise taotlus lükati tagasi",
   "notification.worldReview.revoked": "Manustatud kuvamise luba tühistati",

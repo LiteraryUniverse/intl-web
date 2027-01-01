@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} tidak disenaraikan dalam Integrasi. Penyemak menulis: {note}",
   "notification.appReview.subject": "Semakan aplikasi anda {name}",
   "notificationExtra.appReview.open": "Buka aplikasi anda",
+  "notification.worldSubmission.subject": "Dunia interaktif menunggu semakan",
+  "notification.worldSubmission.queue": "Pentadbir → Kandungan → Dunia interaktif",
   "notification.worldReview.approved": "Paparan terbenam diluluskan",
   "notification.worldReview.rejected": "Paparan terbenam ditolak",
   "notification.worldReview.revoked": "Kelulusan paparan terbenam ditarik balik",

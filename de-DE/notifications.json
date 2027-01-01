@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} ist nicht unter Integrationen gelistet. Die Prüfung ergab: {note}",
   "notification.appReview.subject": "Prüfung Ihrer App {name}",
   "notificationExtra.appReview.open": "Ihre App öffnen",
+  "notification.worldSubmission.subject": "Interaktive Welt wartet auf Prüfung",
+  "notification.worldSubmission.queue": "Admin → Inhalt → Interaktive Welten",
   "notification.worldReview.approved": "Eingebettete Anzeige genehmigt",
   "notification.worldReview.rejected": "Eingebettete Anzeige abgelehnt",
   "notification.worldReview.revoked": "Genehmigung für die eingebettete Anzeige widerrufen",

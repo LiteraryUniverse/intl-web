@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} Integrations ನಲ್ಲಿ ಪಟ್ಟಿಯಾಗಿಲ್ಲ. ಪರಿಶೀಲಕರು ಬರೆದಿದ್ದಾರೆ: {note}",
   "notification.appReview.subject": "ನಿಮ್ಮ ಆ್ಯಪ್ {name} ಪರಿಶೀಲನೆ",
   "notificationExtra.appReview.open": "ನಿಮ್ಮ ಆ್ಯಪ್ ತೆರೆಯಿರಿ",
+  "notification.worldSubmission.subject": "ಸಂವಾದಾತ್ಮಕ ಜಗತ್ತು ಪರಿಶೀಲನೆಗಾಗಿ ಕಾಯುತ್ತಿದೆ",
+  "notification.worldSubmission.queue": "ನಿರ್ವಾಹಕ → ವಿಷಯ → ಸಂವಾದಾತ್ಮಕ ಜಗತ್ತುಗಳು",
   "notification.worldReview.approved": "ಎಂಬೆಡ್ ಮಾಡಿ ತೋರಿಸಲು ಅನುಮತಿ ನೀಡಲಾಗಿದೆ",
   "notification.worldReview.rejected": "ಎಂಬೆಡ್ ಮಾಡಿ ತೋರಿಸುವ ವಿನಂತಿಯನ್ನು ತಿರಸ್ಕರಿಸಲಾಗಿದೆ",
   "notification.worldReview.revoked": "ಎಂಬೆಡ್ ಮಾಡಿ ತೋರಿಸುವ ಅನುಮತಿಯನ್ನು ಹಿಂಪಡೆಯಲಾಗಿದೆ",

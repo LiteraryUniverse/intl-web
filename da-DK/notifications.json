@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} vises ikke under Integrationer. Anmelderen skrev: {note}",
   "notification.appReview.subject": "Gennemgang af din app {name}",
   "notificationExtra.appReview.open": "Åbn din app",
+  "notification.worldSubmission.subject": "Interaktiv verden afventer gennemgang",
+  "notification.worldSubmission.queue": "Admin → Indhold → Interaktive verdener",
   "notification.worldReview.approved": "Indlejret visning godkendt",
   "notification.worldReview.rejected": "Indlejret visning afvist",
   "notification.worldReview.revoked": "Godkendelsen af indlejret visning er trukket tilbage",

@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} એકીકરણોમાં સૂચિબદ્ધ નથી. સમીક્ષકે લખ્યું: {note}",
   "notification.appReview.subject": "તમારી એપ {name}ની સમીક્ષા",
   "notificationExtra.appReview.open": "તમારી એપ ખોલો",
+  "notification.worldSubmission.subject": "ઇન્ટરેક્ટિવ વિશ્વ સમીક્ષાની રાહ જોઈ રહ્યું છે",
+  "notification.worldSubmission.queue": "એડમિન → સામગ્રી → ઇન્ટરેક્ટિવ વિશ્વો",
   "notification.worldReview.approved": "એમ્બેડ કરીને બતાવવાની મંજૂરી મળી",
   "notification.worldReview.rejected": "એમ્બેડ કરીને બતાવવાની વિનંતી નકારવામાં આવી",
   "notification.worldReview.revoked": "એમ્બેડ કરીને બતાવવાની મંજૂરી પાછી ખેંચી",

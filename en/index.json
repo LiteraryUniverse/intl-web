@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} is not listed in Integrations. The reviewer wrote: {note}",
   "notification.appReview.subject": "Review of your app {name}",
   "notificationExtra.appReview.open": "Open your app",
+  "notification.worldSubmission.subject": "Interactive world awaiting review",
+  "notification.worldSubmission.queue": "Admin → Content → Interactive worlds",
   "notification.worldReview.approved": "Embedded viewing approved",
   "notification.worldReview.rejected": "Embedded viewing rejected",
   "notification.worldReview.revoked": "Embedded viewing approval revoked",

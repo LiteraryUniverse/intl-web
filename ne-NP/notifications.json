@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} इन्टिग्रेसनहरूमा सूचीकृत छैन। समीक्षकले लेख्नुभयो: {note}",
   "notification.appReview.subject": "तपाईंको एप {name} को समीक्षा",
   "notificationExtra.appReview.open": "तपाईंको एप खोल्नुहोस्",
+  "notification.worldSubmission.subject": "अन्तरक्रियात्मक संसार समीक्षाको प्रतीक्षामा छ",
+  "notification.worldSubmission.queue": "प्रशासक → सामग्री → अन्तरक्रियात्मक संसारहरू",
   "notification.worldReview.approved": "एम्बेड गरेर देखाउने अनुमति दिइयो",
   "notification.worldReview.rejected": "एम्बेड गरेर देखाउने अनुरोध अस्वीकार गरियो",
   "notification.worldReview.revoked": "एम्बेड गरेर देखाउने अनुमति फिर्ता लिइयो",

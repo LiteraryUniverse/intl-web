@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} nerodoma Integracijose. Peržiūrėtojas rašė: {note}",
   "notification.appReview.subject": "Jūsų programėlės {name} peržiūra",
   "notificationExtra.appReview.open": "Atidaryti programėlę",
+  "notification.worldSubmission.subject": "Interaktyvus pasaulis laukia peržiūros",
+  "notification.worldSubmission.queue": "Administratorius → Turinys → Interaktyvūs pasauliai",
   "notification.worldReview.approved": "Įterptasis rodymas patvirtintas",
   "notification.worldReview.rejected": "Įterptojo rodymo prašymas atmestas",
   "notification.worldReview.revoked": "Įterptojo rodymo leidimas atšauktas",

@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} немає в розділі «Інтеграції». Коментар рецензента: {note}",
   "notification.appReview.subject": "Перевірка вашого застосунку {name}",
   "notificationExtra.appReview.open": "Відкрити застосунок",
+  "notification.worldSubmission.subject": "Інтерактивний світ очікує на перевірку",
+  "notification.worldSubmission.queue": "Адміністратор → Зміст → Інтерактивні світи",
   "notification.worldReview.approved": "Вбудований перегляд схвалено",
   "notification.worldReview.rejected": "Запит на вбудований перегляд відхилено",
   "notification.worldReview.revoked": "Дозвіл на вбудований перегляд відкликано",

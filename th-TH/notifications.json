@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} ไม่ได้แสดงอยู่ในการเชื่อมต่อ ผู้ตรวจสอบเขียนว่า: {note}",
   "notification.appReview.subject": "ผลการตรวจสอบแอป {name} ของคุณ",
   "notificationExtra.appReview.open": "เปิดแอปของคุณ",
+  "notification.worldSubmission.subject": "โลกแบบโต้ตอบกำลังรอการตรวจสอบ",
+  "notification.worldSubmission.queue": "ผู้ดูแลระบบ → เนื้อหา → โลกแบบโต้ตอบ",
   "notification.worldReview.approved": "อนุมัติการแสดงผลแบบฝังแล้ว",
   "notification.worldReview.rejected": "ปฏิเสธคำขอแสดงผลแบบฝังแล้ว",
   "notification.worldReview.revoked": "เพิกถอนการอนุมัติการแสดงผลแบบฝังแล้ว",

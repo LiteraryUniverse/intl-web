@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} Integrations मे सूचीबद्ध नहि अछि। समीक्षक लिखलनि: {note}",
   "notification.appReview.subject": "अहाँक ऐप {name}क समीक्षा",
   "notificationExtra.appReview.open": "अपन ऐप खोलू",
+  "notification.worldSubmission.subject": "इंटरैक्टिव दुनिया समीक्षाक प्रतीक्षामे अछि",
+  "notification.worldSubmission.queue": "प्रशासक → सामग्री → संवादात्मक संसार",
   "notification.worldReview.approved": "एम्बेड कऽ देखेबाक अनुमति भेटल",
   "notification.worldReview.rejected": "एम्बेड कऽ देखेबाक अनुरोध अस्वीकार भेल",
   "notification.worldReview.revoked": "एम्बेड कऽ देखेबाक अनुमति वापस लेल गेल",

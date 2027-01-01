@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "Hindi nakalista ang {name} sa Mga Integrasyon. Isinulat ng reviewer: {note}",
   "notification.appReview.subject": "Review ng iyong app na {name}",
   "notificationExtra.appReview.open": "Buksan ang iyong app",
+  "notification.worldSubmission.subject": "Naghihintay ng pagsusuri ang interaktibong mundo",
+  "notification.worldSubmission.queue": "Admin → Nilalaman → Mga interaktibong mundo",
   "notification.worldReview.approved": "Inaprubahan ang naka-embed na pagtingin",
   "notification.worldReview.rejected": "Tinanggihan ang naka-embed na pagtingin",
   "notification.worldReview.revoked": "Binawi ang pahintulot sa naka-embed na pagtingin",

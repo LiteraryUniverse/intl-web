@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} ইন্টিগ্রেশনে তালিকাভুক্ত নয়। পর্যালোচক লিখেছেন: {note}",
   "notification.appReview.subject": "আপনার অ্যাপ {name}-এর পর্যালোচনা",
   "notificationExtra.appReview.open": "আপনার অ্যাপ খুলুন",
+  "notification.worldSubmission.subject": "ইন্টার‌্যাক্টিভ জগৎ পর্যালোচনার অপেক্ষায়",
+  "notification.worldSubmission.queue": "অ্যাডমিন → বিষয়বস্তু → ইন্টার‌্যাকটিভ জগৎ",
   "notification.worldReview.approved": "এম্বেড করে দেখানোর অনুমোদন দেওয়া হয়েছে",
   "notification.worldReview.rejected": "এম্বেড করে দেখানোর অনুরোধ প্রত্যাখ্যান করা হয়েছে",
   "notification.worldReview.revoked": "এম্বেড করে দেখানোর অনুমোদন বাতিল করা হয়েছে",

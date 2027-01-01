@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} ഇന്റഗ്രേഷനുകളിൽ ലിസ്റ്റ് ചെയ്തിട്ടില്ല. റിവ്യൂവർ എഴുതിയത്: {note}",
   "notification.appReview.subject": "നിങ്ങളുടെ ആപ്പ് {name}-ന്റെ റിവ്യൂ",
   "notificationExtra.appReview.open": "നിങ്ങളുടെ ആപ്പ് തുറക്കുക",
+  "notification.worldSubmission.subject": "സംവേദനാത്മക ലോകം അവലോകനത്തിനായി കാത്തിരിക്കുന്നു",
+  "notification.worldSubmission.queue": "അഡ്മിൻ → ഉള്ളടക്കം → സംവേദനാത്മക ലോകങ്ങൾ",
   "notification.worldReview.approved": "എംബെഡ് ചെയ്‌ത് കാണിക്കാൻ അനുമതി ലഭിച്ചു",
   "notification.worldReview.rejected": "എംബെഡ് ചെയ്‌ത് കാണിക്കാനുള്ള അപേക്ഷ നിരസിച്ചു",
   "notification.worldReview.revoked": "എംബെഡ് ചെയ്‌ത് കാണിക്കാനുള്ള അനുമതി പിൻവലിച്ചു",

@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} មិន​ត្រូវ​បាន​ដាក់​ក្នុង Integrations ទេ។ អ្នក​ពិនិត្យ​បាន​សរសេរ៖ {note}",
   "notification.appReview.subject": "ការ​ពិនិត្យ​កម្មវិធី​របស់​អ្នក {name}",
   "notificationExtra.appReview.open": "បើក​កម្មវិធី​របស់​អ្នក",
+  "notification.worldSubmission.subject": "ពិភពអន្តរកម្មកំពុងរង់ចាំការពិនិត្យ",
+  "notification.worldSubmission.queue": "អ្នកគ្រប់គ្រង → មាតិកា → ពិភពអន្តរកម្ម",
   "notification.worldReview.approved": "ការបង្ហាញបង្កប់ត្រូវបានអនុម័ត",
   "notification.worldReview.rejected": "សំណើបង្ហាញបង្កប់ត្រូវបានបដិសេធ",
   "notification.worldReview.revoked": "ការអនុញ្ញាតឱ្យបង្ហាញបង្កប់ត្រូវបានដកហូត",

@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} na se liste la'o gy.Integrations.gy. .i le jdice cu ciska zoi gy.{note}.gy.",
   "notification.appReview.subject": "lo nu jdice le do samtci {name}",
   "notificationExtra.appReview.open": "kalri le do samtci",
+  "notification.worldSubmission.subject": "lo simxu te pilno munje cu denpa lo nu se cipra",
+  "notification.worldSubmission.queue": "jitro → selvau → le simxu te zgana munje",
   "notification.worldReview.approved": "lo nu jarco ne'i cu se curmi",
   "notification.worldReview.rejected": "lo nu jarco ne'i cu se tolcru",
   "notification.worldReview.revoked": "lo nu curmi lo nu jarco ne'i cu se sisti",

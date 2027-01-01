@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} is nie in Integrasies gelys nie. Die beoordelaar het geskryf: {note}",
   "notification.appReview.subject": "Beoordeling van jou toep {name}",
   "notificationExtra.appReview.open": "Maak jou toep oop",
+  "notification.worldSubmission.subject": "Interaktiewe wêreld wag op beoordeling",
+  "notification.worldSubmission.queue": "Admin → Inhoud → Interaktiewe wêrelde",
   "notification.worldReview.approved": "Ingebedde vertoning goedgekeur",
   "notification.worldReview.rejected": "Ingebedde vertoning afgekeur",
   "notification.worldReview.revoked": "Goedkeuring vir ingebedde vertoning teruggetrek",

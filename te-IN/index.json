@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} ఇంటిగ్రేషన్‌లులో జాబితా చేయబడలేదు. సమీక్షకులు రాశారు: {note}",
   "notification.appReview.subject": "మీ యాప్ {name} సమీక్ష",
   "notificationExtra.appReview.open": "మీ యాప్‌ను తెరవండి",
+  "notification.worldSubmission.subject": "ఇంటరాక్టివ్ ప్రపంచం సమీక్ష కోసం వేచి ఉంది",
+  "notification.worldSubmission.queue": "నిర్వాహకుడు → కంటెంట్ → పరస్పర చర్యల ప్రపంచాలు",
   "notification.worldReview.approved": "ఎంబెడ్ చేసి చూపించడానికి అనుమతి లభించింది",
   "notification.worldReview.rejected": "ఎంబెడ్ చేసి చూపించాలనే అభ్యర్థన తిరస్కరించబడింది",
   "notification.worldReview.revoked": "ఎంబెడ్ చేసి చూపించే అనుమతి ఉపసంహరించబడింది",

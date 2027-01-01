@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} visas inte under Integrationer. Granskaren skrev: {note}",
   "notification.appReview.subject": "Granskning av din app {name}",
   "notificationExtra.appReview.open": "Öppna din app",
+  "notification.worldSubmission.subject": "Interaktiv värld väntar på granskning",
+  "notification.worldSubmission.queue": "Admin → Innehåll → Interaktiva världar",
   "notification.worldReview.approved": "Inbäddad visning godkänd",
   "notification.worldReview.rejected": "Inbäddad visning nekad",
   "notification.worldReview.revoked": "Godkännandet av inbäddad visning har återkallats",

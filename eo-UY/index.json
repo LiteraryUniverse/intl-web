@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} ne aperas en Integriĝoj. La recenzanto skribis: {note}",
   "notification.appReview.subject": "Recenzo de via aplikaĵo {name}",
   "notificationExtra.appReview.open": "Malfermi vian aplikaĵon",
+  "notification.worldSubmission.subject": "Interaga mondo atendas kontrolon",
+  "notification.worldSubmission.queue": "Administristo → Enhavo → Interagaj mondoj",
   "notification.worldReview.approved": "Enigita montrado aprobita",
   "notification.worldReview.rejected": "Enigita montrado rifuzita",
   "notification.worldReview.revoked": "Aprobo de enigita montrado nuligita",

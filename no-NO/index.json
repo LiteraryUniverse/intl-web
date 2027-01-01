@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} er ikke oppført under Integrasjoner. Vurderingen sier: {note}",
   "notification.appReview.subject": "Vurdering av appen din {name}",
   "notificationExtra.appReview.open": "Åpne appen din",
+  "notification.worldSubmission.subject": "Interaktiv verden venter på gjennomgang",
+  "notification.worldSubmission.queue": "Admin → Innhold → Interaktive verdener",
   "notification.worldReview.approved": "Innebygd visning godkjent",
   "notification.worldReview.rejected": "Innebygd visning avslått",
   "notification.worldReview.revoked": "Godkjenningen for innebygd visning er trukket tilbake",

@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} staat niet bij Integraties. De beoordelaar schreef: {note}",
   "notification.appReview.subject": "Beoordeling van je app {name}",
   "notificationExtra.appReview.open": "Je app openen",
+  "notification.worldSubmission.subject": "Interactieve wereld wacht op beoordeling",
+  "notification.worldSubmission.queue": "Beheerder → Inhoud → Interactieve werelden",
   "notification.worldReview.approved": "Ingesloten weergave goedgekeurd",
   "notification.worldReview.rejected": "Ingesloten weergave afgewezen",
   "notification.worldReview.revoked": "Toestemming voor ingesloten weergave ingetrokken",

@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} غير مدرج في التكاملات. كتب المراجع: {note}",
   "notification.appReview.subject": "مراجعة تطبيقك {name}",
   "notificationExtra.appReview.open": "افتح تطبيقك",
+  "notification.worldSubmission.subject": "عالم تفاعلي بانتظار المراجعة",
+  "notification.worldSubmission.queue": "مدير → المحتوى → عوالم تفاعلية",
   "notification.worldReview.approved": "تمت الموافقة على العرض المضمّن",
   "notification.worldReview.rejected": "رُفض العرض المضمّن",
   "notification.worldReview.revoked": "أُلغيت الموافقة على العرض المضمّن",

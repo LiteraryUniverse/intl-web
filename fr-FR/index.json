@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} ne figure pas dans Intégrations. Commentaire de l'examinateur : {note}",
   "notification.appReview.subject": "Examen de votre application {name}",
   "notificationExtra.appReview.open": "Ouvrir votre application",
+  "notification.worldSubmission.subject": "Monde interactif en attente de vérification",
+  "notification.worldSubmission.queue": "Administrateur → Contenu → Mondes interactifs",
   "notification.worldReview.approved": "Affichage intégré approuvé",
   "notification.worldReview.rejected": "Affichage intégré refusé",
   "notification.worldReview.revoked": "Autorisation d’affichage intégré révoquée",

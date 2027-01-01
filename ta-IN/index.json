@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} ஒருங்கிணைப்புகளில் பட்டியலிடப்படவில்லை. மதிப்பாய்வாளர் எழுதியது: {note}",
   "notification.appReview.subject": "உங்கள் செயலி {name} மதிப்பாய்வு",
   "notificationExtra.appReview.open": "உங்கள் செயலியைத் திறக்கவும்",
+  "notification.worldSubmission.subject": "ஊடாடும் உலகம் மதிப்பாய்வுக்காகக் காத்திருக்கிறது",
+  "notification.worldSubmission.queue": "நிர்வாகி → உள்ளடக்கம் → ஊடாடும் உலகங்கள்",
   "notification.worldReview.approved": "உட்பொதித்துக் காட்ட அனுமதி வழங்கப்பட்டது",
   "notification.worldReview.rejected": "உட்பொதித்துக் காட்டும் கோரிக்கை நிராகரிக்கப்பட்டது",
   "notification.worldReview.revoked": "உட்பொதித்துக் காட்டும் அனுமதி திரும்பப் பெறப்பட்டது",

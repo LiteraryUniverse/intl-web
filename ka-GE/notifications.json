@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} ინტეგრაციებში განთავსებული არ არის. განმხილველმა დაწერა: {note}",
   "notification.appReview.subject": "თქვენი აპის {name} განხილვა",
   "notificationExtra.appReview.open": "გახსენით თქვენი აპი",
+  "notification.worldSubmission.subject": "ინტერაქტიული სამყარო განხილვას ელოდება",
+  "notification.worldSubmission.queue": "ადმინისტრატორი → შინაარსი → ინტერაქტიული სამყაროები",
   "notification.worldReview.approved": "ჩაშენებული ჩვენება დამტკიცდა",
   "notification.worldReview.rejected": "ჩაშენებული ჩვენების მოთხოვნა უარყოფილია",
   "notification.worldReview.revoked": "ჩაშენებული ჩვენების ნებართვა გაუქმდა",

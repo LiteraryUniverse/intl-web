@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} इंटिग्रेशनमध्ये सूचीबद्ध नाही. परीक्षकांनी लिहिले: {note}",
   "notification.appReview.subject": "तुमच्या ॲप {name} चे परीक्षण",
   "notificationExtra.appReview.open": "तुमचे ॲप उघडा",
+  "notification.worldSubmission.subject": "परस्परसंवादी जग पुनरावलोकनाच्या प्रतीक्षेत आहे",
+  "notification.worldSubmission.queue": "व्यवस्थापक → सामग्री → परस्परसंवादी जग",
   "notification.worldReview.approved": "एम्बेड करून दाखवण्यास मंजुरी मिळाली",
   "notification.worldReview.rejected": "एम्बेड करून दाखवण्याची विनंती नाकारली",
   "notification.worldReview.revoked": "एम्बेड करून दाखवण्याची मंजुरी मागे घेतली",

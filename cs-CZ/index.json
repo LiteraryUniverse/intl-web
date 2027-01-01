@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} v Integracích není. Recenzent napsal: {note}",
   "notification.appReview.subject": "Posouzení vaší aplikace {name}",
   "notificationExtra.appReview.open": "Otevřít aplikaci",
+  "notification.worldSubmission.subject": "Interaktivní svět čeká na posouzení",
+  "notification.worldSubmission.queue": "Administrátor → Obsah → Interaktivní světy",
   "notification.worldReview.approved": "Vložené zobrazení schváleno",
   "notification.worldReview.rejected": "Vložené zobrazení zamítnuto",
   "notification.worldReview.revoked": "Souhlas s vloženým zobrazením byl odvolán",

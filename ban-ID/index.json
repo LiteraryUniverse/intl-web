@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} nenten kadaftarang ring Integrations. Sang pamriksa nyurat: {note}",
   "notification.appReview.subject": "Pamriksan aplikasi ragane {name}",
   "notificationExtra.appReview.open": "Ungkab aplikasi ragane",
+  "notification.worldSubmission.subject": "Jagat interaktif ngantos pamariksaan",
+  "notification.worldSubmission.queue": "Admin → Daging → Jagat interaktif",
   "notification.worldReview.approved": "Tampilan sematan sampun kasujurin",
   "notification.worldReview.rejected": "Tampilan sematan katulak",
   "notification.worldReview.revoked": "Idin tampilan sematan sampun kacabut",

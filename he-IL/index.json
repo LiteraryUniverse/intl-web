@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} לא מופיעה באינטגרציות. הבודק כתב: {note}",
   "notification.appReview.subject": "בדיקת האפליקציה שלך {name}",
   "notificationExtra.appReview.open": "פתיחת האפליקציה שלך",
+  "notification.worldSubmission.subject": "עולם אינטראקטיבי ממתין לבדיקה",
+  "notification.worldSubmission.queue": "מנהל → תוכן → עולמות אינטראקטיביים",
   "notification.worldReview.approved": "התצוגה המוטמעת אושרה",
   "notification.worldReview.rejected": "הבקשה לתצוגה מוטמעת נדחתה",
   "notification.worldReview.revoked": "האישור לתצוגה מוטמעת בוטל",

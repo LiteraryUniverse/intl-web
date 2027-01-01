@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} nie jest widoczna w Integracjach. Recenzent napisał: {note}",
   "notification.appReview.subject": "Ocena Twojej aplikacji {name}",
   "notificationExtra.appReview.open": "Otwórz swoją aplikację",
+  "notification.worldSubmission.subject": "Interaktywny świat czeka na weryfikację",
+  "notification.worldSubmission.queue": "Administracja → Treść → Interaktywne światy",
   "notification.worldReview.approved": "Zatwierdzono wyświetlanie osadzone",
   "notification.worldReview.rejected": "Odrzucono prośbę o wyświetlanie osadzone",
   "notification.worldReview.revoked": "Cofnięto zgodę na wyświetlanie osadzone",

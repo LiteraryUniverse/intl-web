@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} Entegrasyonlar'da listelenmiyor. İnceleyicinin notu: {note}",
   "notification.appReview.subject": "{name} uygulamanızın incelemesi",
   "notificationExtra.appReview.open": "Uygulamanızı açın",
+  "notification.worldSubmission.subject": "Etkileşimli dünya inceleme bekliyor",
+  "notification.worldSubmission.queue": "Yönetici → İçerik → Etkileşimli dünyalar",
   "notification.worldReview.approved": "Gömülü görüntüleme onaylandı",
   "notification.worldReview.rejected": "Gömülü görüntüleme reddedildi",
   "notification.worldReview.revoked": "Gömülü görüntüleme onayı geri alındı",

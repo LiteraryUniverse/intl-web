@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} v Integráciách nie je. Posudzovateľ napísal: {note}",
   "notification.appReview.subject": "Posúdenie vašej aplikácie {name}",
   "notificationExtra.appReview.open": "Otvoriť aplikáciu",
+  "notification.worldSubmission.subject": "Interaktívny svet čaká na posúdenie",
+  "notification.worldSubmission.queue": "Správca → Obsah → Interaktívne svety",
   "notification.worldReview.approved": "Vložené zobrazenie schválené",
   "notification.worldReview.rejected": "Vložené zobrazenie zamietnuté",
   "notification.worldReview.revoked": "Súhlas s vloženým zobrazením bol odvolaný",

@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} ei näy Integraatioissa. Tarkastaja kirjoitti: {note}",
   "notification.appReview.subject": "Sovelluksesi {name} tarkastus",
   "notificationExtra.appReview.open": "Avaa sovelluksesi",
+  "notification.worldSubmission.subject": "Vuorovaikutteinen maailma odottaa tarkistusta",
+  "notification.worldSubmission.queue": "Ylläpitäjä → Sisältö → Vuorovaikutteiset maailmat",
   "notification.worldReview.approved": "Upotettu näkymä hyväksytty",
   "notification.worldReview.rejected": "Upotettu näkymä hylätty",
   "notification.worldReview.revoked": "Upotetun näkymän hyväksyntä peruttu",

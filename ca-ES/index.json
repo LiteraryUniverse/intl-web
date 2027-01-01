@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} no apareix a Integracions. El revisor ha escrit: {note}",
   "notification.appReview.subject": "Revisió de la teva aplicació {name}",
   "notificationExtra.appReview.open": "Obre la teva aplicació",
+  "notification.worldSubmission.subject": "Món interactiu pendent de revisió",
+  "notification.worldSubmission.queue": "Administració → Contingut → Mons interactius",
   "notification.worldReview.approved": "Visualització incrustada aprovada",
   "notification.worldReview.rejected": "Visualització incrustada rebutjada",
   "notification.worldReview.revoked": "S’ha revocat el permís de visualització incrustada",

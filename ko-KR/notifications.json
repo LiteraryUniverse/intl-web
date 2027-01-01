@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name}은(는) 연동에 등록되지 않았습니다. 검토자 의견: {note}",
   "notification.appReview.subject": "앱 {name} 검토 결과",
   "notificationExtra.appReview.open": "앱 열기",
+  "notification.worldSubmission.subject": "검토 대기 중인 인터랙티브 세계가 있습니다",
+  "notification.worldSubmission.queue": "관리자 → 콘텐츠 → 인터랙티브 세계",
   "notification.worldReview.approved": "삽입 보기가 승인되었습니다",
   "notification.worldReview.rejected": "삽입 보기가 거부되었습니다",
   "notification.worldReview.revoked": "삽입 보기 승인이 취소되었습니다",

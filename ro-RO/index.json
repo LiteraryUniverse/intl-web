@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} nu apare în Integrări. Evaluatorul a scris: {note}",
   "notification.appReview.subject": "Evaluarea aplicației tale {name}",
   "notificationExtra.appReview.open": "Deschide aplicația ta",
+  "notification.worldSubmission.subject": "Lume interactivă în așteptarea verificării",
+  "notification.worldSubmission.queue": "Admin → Conținut → Lumi interactive",
   "notification.worldReview.approved": "Afișarea încorporată a fost aprobată",
   "notification.worldReview.rejected": "Afișarea încorporată a fost respinsă",
   "notification.worldReview.revoked": "Aprobarea afișării încorporate a fost revocată",

@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} ora kadhaptar ing Integrations. Peninjau nulis: {note}",
   "notification.appReview.subject": "Tinjauan aplikasi panjenengan {name}",
   "notificationExtra.appReview.open": "Bukak aplikasi panjenengan",
+  "notification.worldSubmission.subject": "Donya interaktif ngenteni dipriksa",
+  "notification.worldSubmission.queue": "Admin → Konten → Donya interaktif",
   "notification.worldReview.approved": "Tampilan sematan disetujoni",
   "notification.worldReview.rejected": "Tampilan sematan ditolak",
   "notification.worldReview.revoked": "Idin tampilan sematan dicabut",

@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "Η εφαρμογή {name} δεν εμφανίζεται στις Ενσωματώσεις. Ο ελεγκτής έγραψε: {note}",
   "notification.appReview.subject": "Έλεγχος της εφαρμογής σας {name}",
   "notificationExtra.appReview.open": "Άνοιγμα της εφαρμογής σας",
+  "notification.worldSubmission.subject": "Διαδραστικός κόσμος σε αναμονή ελέγχου",
+  "notification.worldSubmission.queue": "Διαχείριση → Περιεχόμενο → Διαδραστικοί κόσμοι",
   "notification.worldReview.approved": "Εγκρίθηκε η ενσωματωμένη προβολή",
   "notification.worldReview.rejected": "Απορρίφθηκε η ενσωματωμένη προβολή",
   "notification.worldReview.revoked": "Ανακλήθηκε η έγκριση ενσωματωμένης προβολής",

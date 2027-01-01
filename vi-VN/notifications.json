@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} không có trong Tích hợp. Người duyệt ghi: {note}",
   "notification.appReview.subject": "Kết quả duyệt ứng dụng {name} của bạn",
   "notificationExtra.appReview.open": "Mở ứng dụng của bạn",
+  "notification.worldSubmission.subject": "Thế giới tương tác đang chờ xét duyệt",
+  "notification.worldSubmission.queue": "Quản trị viên → Nội dung → Thế giới tương tác",
   "notification.worldReview.approved": "Đã phê duyệt chế độ xem nhúng",
   "notification.worldReview.rejected": "Đã từ chối yêu cầu xem nhúng",
   "notification.worldReview.revoked": "Đã thu hồi quyền xem nhúng",

@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} não aparece em Integrações. O revisor escreveu: {note}",
   "notification.appReview.subject": "Revisão da sua aplicação {name}",
   "notificationExtra.appReview.open": "Abrir a sua aplicação",
+  "notification.worldSubmission.subject": "Mundo interativo a aguardar revisão",
+  "notification.worldSubmission.queue": "Administrador → Conteúdo → Mundos interativos",
   "notification.worldReview.approved": "Visualização incorporada aprovada",
   "notification.worldReview.rejected": "Visualização incorporada recusada",
   "notification.worldReview.revoked": "Autorização de visualização incorporada revogada",

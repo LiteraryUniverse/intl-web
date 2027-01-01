@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} tidak terdaftar di Integrasi. Peninjau menulis: {note}",
   "notification.appReview.subject": "Tinjauan aplikasi Anda {name}",
   "notificationExtra.appReview.open": "Buka aplikasi Anda",
+  "notification.worldSubmission.subject": "Dunia interaktif menunggu peninjauan",
+  "notification.worldSubmission.queue": "Admin → Konten → Dunia interaktif",
   "notification.worldReview.approved": "Tampilan tersemat disetujui",
   "notification.worldReview.rejected": "Tampilan tersemat ditolak",
   "notification.worldReview.revoked": "Persetujuan tampilan tersemat dicabut",

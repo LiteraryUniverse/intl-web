@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name} इंटीग्रेशन में सूचीबद्ध नहीं है। समीक्षक ने लिखा: {note}",
   "notification.appReview.subject": "आपके ऐप {name} की समीक्षा",
   "notificationExtra.appReview.open": "अपना ऐप खोलें",
+  "notification.worldSubmission.subject": "इंटरैक्टिव दुनिया समीक्षा के लिए तैयार है",
+  "notification.worldSubmission.queue": "व्यवस्थापक → सामग्री → इंटरैक्टिव दुनिया",
   "notification.worldReview.approved": "एम्बेड करके दिखाने की अनुमति मिली",
   "notification.worldReview.rejected": "एम्बेड करके दिखाने का अनुरोध अस्वीकार हुआ",
   "notification.worldReview.revoked": "एम्बेड करके दिखाने की अनुमति वापस ली गई",

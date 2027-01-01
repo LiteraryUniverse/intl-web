@@ -247,6 +247,8 @@
   "notification.appReview.rejected": "{name} 未列入「整合」。審核者留言：{note}",
   "notification.appReview.subject": "你的應用程式 {name} 的審核結果",
   "notificationExtra.appReview.open": "開啟你的應用程式",
+  "notification.worldSubmission.subject": "互動世界等待審核",
+  "notification.worldSubmission.queue": "管理員 → 內容 → 互動世界",
   "notification.worldReview.approved": "已核准嵌入式顯示",
   "notification.worldReview.rejected": "已拒絕嵌入式顯示申請",
   "notification.worldReview.revoked": "已撤銷嵌入式顯示許可",

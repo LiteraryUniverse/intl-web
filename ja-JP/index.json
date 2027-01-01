@@ -4823,6 +4823,8 @@
   "notification.appReview.rejected": "{name}は連携に掲載されていません。審査担当者のコメント：{note}",
   "notification.appReview.subject": "アプリ「{name}」の審査結果",
   "notificationExtra.appReview.open": "アプリを開く",
+  "notification.worldSubmission.subject": "審査待ちのインタラクティブワールドがあります",
+  "notification.worldSubmission.queue": "管理者 → 内容 → インタラクティブな世界",
   "notification.worldReview.approved": "埋め込み表示が承認されました",
   "notification.worldReview.rejected": "埋め込み表示が却下されました",
   "notification.worldReview.revoked": "埋め込み表示の承認が取り消されました",
