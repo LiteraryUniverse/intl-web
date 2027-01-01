@@ -36,6 +36,7 @@
 	"eventSignup.bookSet.get": "Get the books",
 	"eventSignup.bookSet.ready": "Your books are ready to download as EPUB. To come back to them later, enter the same e-mail address.",
 	"eventSignup.bookSet.returning": "Took this set before? Enter the e-mail address you used.",
+	"eventSignup.bookSet.inAccount": "These books are in your account. Log in to open them.",
 
 	"eventSignup.previewNotice": "Preview mode — admin-only view of this landing."
 }

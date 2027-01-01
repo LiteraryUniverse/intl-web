@@ -29,5 +29,6 @@
   "eventSignup.bookSet.get": "Hangi raamatud",
   "eventSignup.bookSet.ready": "Sinu raamatud on EPUB-vormingus allalaadimiseks valmis. Hiljem nende juurde naasmiseks sisesta sama e-posti aadress.",
   "eventSignup.bookSet.returning": "Kas oled selle komplekti juba varem võtnud? Sisesta e-posti aadress, mida kasutasid.",
+  "eventSignup.bookSet.inAccount": "Need raamatud on sinu kontol. Nende avamiseks logi sisse.",
   "eventSignup.previewNotice": "Eelvaaterežiim — selle maandumislehe vaade ainult administraatoritele."
 }

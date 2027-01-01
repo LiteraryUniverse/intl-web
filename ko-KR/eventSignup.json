@@ -29,5 +29,6 @@
   "eventSignup.bookSet.get": "책 받기",
   "eventSignup.bookSet.ready": "책을 EPUB으로 다운로드할 수 있습니다. 나중에 다시 오려면 같은 이메일 주소를 입력하세요.",
   "eventSignup.bookSet.returning": "이 세트를 이미 받으셨나요? 그때 사용한 이메일 주소를 입력하세요.",
+  "eventSignup.bookSet.inAccount": "이 책들은 계정에 있습니다. 열려면 로그인하세요.",
   "eventSignup.previewNotice": "미리보기 모드 — 이 랜딩 페이지의 관리자 전용 보기입니다."
 }

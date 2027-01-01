@@ -29,5 +29,6 @@
 	"eventSignup.bookSet.get": "Ambil bukune",
 	"eventSignup.bookSet.ready": "Buku-buku ragane sampun siap kaunduh dados EPUB. Mangda prasida mawali malih, ketik alamat e-mail sane pateh.",
 	"eventSignup.bookSet.returning": "Sampun naenin ngambil set puniki? Ketik alamat e-mail sane anggen ragane.",
+	"eventSignup.bookSet.inAccount": "Buku-buku puniki wenten ring akun ragane. Masuk mangda prasida ngungkab.",
 	"eventSignup.previewNotice": "Mode pratinjau — tampilan wantah anggén admin saking kaca puniki."
 }

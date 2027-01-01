@@ -29,5 +29,6 @@
 	"eventSignup.bookSet.get": "cpacu le cukta",
 	"eventSignup.bookSet.ready": "le do cukta cu bredi le nu kibycpa fi la'o zoi EPUB zoi .i ko samci'a le mintu ke samymri judri mu'i le nu xruti ba'o",
 	"eventSignup.bookSet.returning": "xu do pu cpacu le vi cuktyselcmi .i ko samci'a le samymri judri poi do pu pilno",
+	"eventSignup.bookSet.inAccount": "le vi cukta cu zvati le do jaspu .i ko zgana fi le nu co'a pilno kei mu'i le nu kalri",
 	"eventSignup.previewNotice": "lo tadji be lo nu purzga — lo jitro po'o cu viska lo vi papri"
 }

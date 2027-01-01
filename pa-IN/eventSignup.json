@@ -29,5 +29,6 @@
 	"eventSignup.bookSet.get": "ਕਿਤਾਬਾਂ ਲਓ",
 	"eventSignup.bookSet.ready": "ਤੁਹਾਡੀਆਂ ਕਿਤਾਬਾਂ EPUB ਵਜੋਂ ਡਾਊਨਲੋਡ ਲਈ ਤਿਆਰ ਹਨ। ਬਾਅਦ ਵਿੱਚ ਇਨ੍ਹਾਂ ਕੋਲ ਵਾਪਸ ਆਉਣ ਲਈ ਉਹੀ ਈ-ਮੇਲ ਪਤਾ ਭਰੋ।",
 	"eventSignup.bookSet.returning": "ਕੀ ਤੁਸੀਂ ਇਹ ਸੈੱਟ ਪਹਿਲਾਂ ਲਿਆ ਸੀ? ਜੋ ਈ-ਮੇਲ ਪਤਾ ਤੁਸੀਂ ਵਰਤਿਆ ਸੀ ਉਹ ਭਰੋ।",
+	"eventSignup.bookSet.inAccount": "ਇਹ ਕਿਤਾਬਾਂ ਤੁਹਾਡੇ ਖਾਤੇ ਵਿੱਚ ਹਨ। ਇਨ੍ਹਾਂ ਨੂੰ ਖੋਲ੍ਹਣ ਲਈ ਲੌਗ ਇਨ ਕਰੋ।",
 	"eventSignup.previewNotice": "ਪ੍ਰੀਵਿਊ ਮੋਡ — ਇਸ ਲੈਂਡਿੰਗ ਪੰਨੇ ਦਾ ਸਿਰਫ਼-ਐਡਮਿਨ ਦ੍ਰਿਸ਼।"
 }

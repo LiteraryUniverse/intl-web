@@ -29,5 +29,6 @@
   "eventSignup.bookSet.get": "Könyvek megszerzése",
   "eventSignup.bookSet.ready": "A könyveid EPUB formátumban letölthetők. Ha később visszatérnél hozzájuk, add meg ugyanazt az e-mail-címet.",
   "eventSignup.bookSet.returning": "Már megszerezted ezt a készletet? Add meg az akkor használt e-mail-címet.",
+  "eventSignup.bookSet.inAccount": "Ezek a könyvek a fiókodban vannak. Jelentkezz be a megnyitásukhoz.",
   "eventSignup.previewNotice": "Előnézeti mód – ezt a nyitóoldalt csak az adminisztrátorok látják."
 }

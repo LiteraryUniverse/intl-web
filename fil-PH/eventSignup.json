@@ -29,5 +29,6 @@
   "eventSignup.bookSet.get": "Kunin ang mga aklat",
   "eventSignup.bookSet.ready": "Handa nang i-download bilang EPUB ang mga aklat mo. Para balikan ang mga ito sa ibang pagkakataon, ilagay ang parehong e-mail address.",
   "eventSignup.bookSet.returning": "Nakuha mo na ba ang set na ito dati? Ilagay ang e-mail address na ginamit mo.",
+  "eventSignup.bookSet.inAccount": "Nasa account mo ang mga aklat na ito. Mag-log in para buksan ang mga ito.",
   "eventSignup.previewNotice": "Preview mode — view ng landing na ito na para sa admin lamang."
 }

@@ -29,5 +29,6 @@
   "eventSignup.bookSet.get": "Dapatkan bukunya",
   "eventSignup.bookSet.ready": "Buku-buku Anda siap diunduh sebagai EPUB. Untuk kembali lagi nanti, masukkan alamat e-mail yang sama.",
   "eventSignup.bookSet.returning": "Sudah pernah mengambil set ini? Masukkan alamat e-mail yang Anda gunakan.",
+  "eventSignup.bookSet.inAccount": "Buku-buku ini ada di akun Anda. Masuk untuk membukanya.",
   "eventSignup.previewNotice": "Mode pratinjau — tampilan halaman arahan ini khusus admin."
 }

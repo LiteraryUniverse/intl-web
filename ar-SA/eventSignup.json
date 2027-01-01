@@ -29,5 +29,6 @@
   "eventSignup.bookSet.get": "احصل على الكتب",
   "eventSignup.bookSet.ready": "كتبك جاهزة للتنزيل بصيغة EPUB. للعودة إليها لاحقًا، أدخل عنوان البريد الإلكتروني نفسه.",
   "eventSignup.bookSet.returning": "هل أخذت هذه المجموعة من قبل؟ أدخل عنوان البريد الإلكتروني الذي استخدمته.",
+  "eventSignup.bookSet.inAccount": "هذه الكتب موجودة في حسابك. سجّل الدخول لفتحها.",
   "eventSignup.previewNotice": "وضع المعاينة — عرض لصفحة الهبوط هذه خاص بالمسؤولين."
 }

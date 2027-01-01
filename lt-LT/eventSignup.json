@@ -29,5 +29,6 @@
   "eventSignup.bookSet.get": "Gauti knygas",
   "eventSignup.bookSet.ready": "Jūsų knygas galima atsisiųsti EPUB formatu. Norėdami vėliau prie jų grįžti, įveskite tą patį el. pašto adresą.",
   "eventSignup.bookSet.returning": "Šį rinkinį jau esate paėmę? Įveskite el. pašto adresą, kurį naudojote.",
+  "eventSignup.bookSet.inAccount": "Šios knygos yra jūsų paskyroje. Prisijunkite, kad jas atvertumėte.",
   "eventSignup.previewNotice": "Peržiūros režimas – šį nukreipimo puslapį mato tik administratoriai."
 }

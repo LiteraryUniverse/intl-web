@@ -29,5 +29,6 @@
   "eventSignup.bookSet.get": "Boeken ophalen",
   "eventSignup.bookSet.ready": "Je boeken staan klaar om als EPUB te downloaden. Vul hetzelfde e-mailadres in om er later naar terug te keren.",
   "eventSignup.bookSet.returning": "Heb je deze set al eerder opgehaald? Vul het e-mailadres in dat je toen gebruikte.",
+  "eventSignup.bookSet.inAccount": "Deze boeken staan in je account. Log in om ze te openen.",
   "eventSignup.previewNotice": "Voorbeeldmodus — weergave van deze landingspagina alleen voor beheerders."
 }

@@ -29,5 +29,6 @@
   "eventSignup.bookSet.get": "Aconsegueix els llibres",
   "eventSignup.bookSet.ready": "Els teus llibres ja es poden baixar en EPUB. Per tornar-hi més endavant, introdueix la mateixa adreça electrònica.",
   "eventSignup.bookSet.returning": "Ja havies agafat aquest conjunt? Introdueix l'adreça electrònica que vas fer servir.",
+  "eventSignup.bookSet.inAccount": "Aquests llibres són al teu compte. Inicia la sessió per obrir-los.",
   "eventSignup.previewNotice": "Mode de previsualització: vista d'aquesta pàgina només per a administradors."
 }

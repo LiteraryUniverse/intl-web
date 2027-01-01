@@ -29,5 +29,6 @@
   "eventSignup.bookSet.get": "Bücher holen",
   "eventSignup.bookSet.ready": "Deine Bücher stehen als EPUB zum Herunterladen bereit. Gib dieselbe E-Mail-Adresse ein, um später zu ihnen zurückzukehren.",
   "eventSignup.bookSet.returning": "Hast du dieses Set schon einmal geholt? Gib die E-Mail-Adresse ein, die du verwendet hast.",
+  "eventSignup.bookSet.inAccount": "Diese Bücher sind in deinem Konto. Melde dich an, um sie zu öffnen.",
   "eventSignup.previewNotice": "Vorschaumodus — nur für Admins sichtbare Ansicht dieser Landingpage."
 }

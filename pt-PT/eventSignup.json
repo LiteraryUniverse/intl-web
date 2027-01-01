@@ -29,5 +29,6 @@
   "eventSignup.bookSet.get": "Obter os livros",
   "eventSignup.bookSet.ready": "Os seus livros estão prontos para transferir em EPUB. Para voltar a eles mais tarde, introduza o mesmo endereço de e-mail.",
   "eventSignup.bookSet.returning": "Já obteve este conjunto? Introduza o endereço de e-mail que utilizou.",
+  "eventSignup.bookSet.inAccount": "Estes livros estão na sua conta. Inicie sessão para os abrir.",
   "eventSignup.previewNotice": "Modo de pré-visualização — vista desta página de destino apenas para administradores."
 }

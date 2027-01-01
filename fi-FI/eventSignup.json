@@ -29,5 +29,6 @@
   "eventSignup.bookSet.get": "Hae kirjat",
   "eventSignup.bookSet.ready": "Kirjasi ovat valmiina ladattaviksi EPUB-muodossa. Kun haluat palata niihin myöhemmin, anna sama sähköpostiosoite.",
   "eventSignup.bookSet.returning": "Oletko jo hakenut tämän kokoelman? Anna käyttämäsi sähköpostiosoite.",
+  "eventSignup.bookSet.inAccount": "Nämä kirjat ovat tililläsi. Kirjaudu sisään avataksesi ne.",
   "eventSignup.previewNotice": "Esikatselutila — tämän laskeutumissivun näkymä vain ylläpitäjille."
 }

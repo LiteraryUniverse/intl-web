@@ -29,5 +29,6 @@
   "eventSignup.bookSet.get": "קבלת הספרים",
   "eventSignup.bookSet.ready": "הספרים שלך מוכנים להורדה כ־EPUB. כדי לחזור אליהם בהמשך, הזינו את אותה כתובת דוא\"ל.",
   "eventSignup.bookSet.returning": "כבר לקחתם את הסט הזה? הזינו את כתובת הדוא\"ל שבה השתמשתם.",
+  "eventSignup.bookSet.inAccount": "הספרים האלה נמצאים בחשבון שלך. יש להתחבר כדי לפתוח אותם.",
   "eventSignup.previewNotice": "מצב תצוגה מקדימה — תצוגת עמוד הנחיתה למנהלים בלבד."
 }

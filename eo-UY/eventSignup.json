@@ -29,5 +29,6 @@
   "eventSignup.bookSet.get": "Ricevi la librojn",
   "eventSignup.bookSet.ready": "Viaj libroj estas pretaj por elŝuto kiel EPUB. Por reveni al ili poste, enigu la saman retpoŝtan adreson.",
   "eventSignup.bookSet.returning": "Ĉu vi jam prenis ĉi tiun aron? Enigu la retpoŝtan adreson, kiun vi uzis.",
+  "eventSignup.bookSet.inAccount": "Ĉi tiuj libroj estas en via konto. Ensalutu por malfermi ilin.",
   "eventSignup.previewNotice": "Antaŭrigarda reĝimo — vido de ĉi tiu alteriĝa paĝo nur por administrantoj."
 }

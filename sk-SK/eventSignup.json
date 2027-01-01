@@ -29,5 +29,6 @@
   "eventSignup.bookSet.get": "Získať knihy",
   "eventSignup.bookSet.ready": "Vaše knihy sú pripravené na stiahnutie vo formáte EPUB. Keď sa k nim budete chcieť vrátiť, zadajte rovnakú e-mailovú adresu.",
   "eventSignup.bookSet.returning": "Už ste si túto sadu vzali? Zadajte e-mailovú adresu, ktorú ste použili.",
+  "eventSignup.bookSet.inAccount": "Tieto knihy máte vo svojom účte. Prihláste sa a otvorte ich.",
   "eventSignup.previewNotice": "Režim náhľadu – zobrazenie tejto vstupnej stránky len pre administrátorov."
 }

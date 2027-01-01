@@ -29,5 +29,6 @@
 	"eventSignup.bookSet.get": "Jupuk bukune",
 	"eventSignup.bookSet.ready": "Buku-buku sampeyan wis siyap diundhuh dadi EPUB. Supaya bisa bali maneh mengko, lebokna alamat e-mail sing padha.",
 	"eventSignup.bookSet.returning": "Wis tau njupuk set iki? Lebokna alamat e-mail sing sampeyan gunakake.",
+	"eventSignup.bookSet.inAccount": "Buku-buku iki ana ing akun sampeyan. Mlebu kanggo mbukak.",
 	"eventSignup.previewNotice": "Mode pratinjau — tampilan kaca iki mung kanggo admin."
 }
