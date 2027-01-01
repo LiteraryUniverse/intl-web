@@ -33,6 +33,9 @@
 
 	"eventSignup.bookSet.taken": "These books are in your library. Open one to read or download it.",
 	"eventSignup.bookSet.full": "Every copy of this set has been taken.",
+	"eventSignup.bookSet.get": "Get the books",
+	"eventSignup.bookSet.ready": "Your books are ready to download as EPUB. To come back to them later, enter the same e-mail address.",
+	"eventSignup.bookSet.returning": "Took this set before? Enter the e-mail address you used.",
 
 	"eventSignup.previewNotice": "Preview mode — admin-only view of this landing."
 }

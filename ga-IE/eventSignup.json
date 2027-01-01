@@ -26,5 +26,8 @@
 	"eventSignup.kiosk.resetNotice": "Athshocrófar an táibléad go huathoibríoch.",
 	"eventSignup.bookSet.taken": "Tá na leabhair seo i do leabharlann. Oscail ceann acu chun é a léamh nó a íoslódáil.",
 	"eventSignup.bookSet.full": "Tá gach cóip den tacar seo tógtha.",
+	"eventSignup.bookSet.get": "Faigh na leabhair",
+	"eventSignup.bookSet.ready": "Tá do leabhair réidh le híoslódáil mar EPUB. Chun filleadh orthu níos déanaí, cuir isteach an seoladh ríomhphoist céanna.",
+	"eventSignup.bookSet.returning": "Ar thóg tú an tacar seo cheana? Cuir isteach an seoladh ríomhphoist a d'úsáid tú.",
 	"eventSignup.previewNotice": "Mód réamhamhairc — radharc riarthóra amháin den leathanach tuirlingthe seo."
 }

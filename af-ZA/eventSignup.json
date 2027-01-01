@@ -26,5 +26,8 @@
   "eventSignup.kiosk.resetNotice": "Die tablet sal outomaties terugstel.",
   "eventSignup.bookSet.taken": "Hierdie boeke is in jou biblioteek. Maak een oop om dit te lees of af te laai.",
   "eventSignup.bookSet.full": "Elke eksemplaar van hierdie stel is reeds geneem.",
+  "eventSignup.bookSet.get": "Kry die boeke",
+  "eventSignup.bookSet.ready": "Jou boeke is gereed om as EPUB af te laai. Om later daarna terug te keer, voer dieselfde e-posadres in.",
+  "eventSignup.bookSet.returning": "Het jy hierdie stel al voorheen geneem? Voer die e-posadres in wat jy gebruik het.",
   "eventSignup.previewNotice": "Voorskoumodus — aansig van hierdie landingsblad slegs vir administrateurs."
 }

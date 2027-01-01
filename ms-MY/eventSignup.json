@@ -26,5 +26,8 @@
   "eventSignup.kiosk.resetNotice": "Tablet akan ditetapkan semula secara automatik.",
   "eventSignup.bookSet.taken": "Buku-buku ini ada dalam perpustakaan anda. Buka salah satu untuk membaca atau memuat turunnya.",
   "eventSignup.bookSet.full": "Semua salinan set ini telah diambil.",
+  "eventSignup.bookSet.get": "Dapatkan buku",
+  "eventSignup.bookSet.ready": "Buku-buku anda sedia untuk dimuat turun sebagai EPUB. Untuk kembali kepadanya nanti, masukkan alamat e-mel yang sama.",
+  "eventSignup.bookSet.returning": "Pernah mengambil set ini? Masukkan alamat e-mel yang anda gunakan.",
   "eventSignup.previewNotice": "Mod pratonton — paparan halaman pendaratan ini untuk pentadbir sahaja."
 }

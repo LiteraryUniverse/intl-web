@@ -26,5 +26,8 @@
   "eventSignup.kiosk.resetNotice": "A táblagép automatikusan alaphelyzetbe áll.",
   "eventSignup.bookSet.taken": "Ezek a könyvek a könyvtáradban vannak. Nyiss meg egyet az olvasáshoz vagy a letöltéshez.",
   "eventSignup.bookSet.full": "A készlet összes példánya elfogyott.",
+  "eventSignup.bookSet.get": "Könyvek megszerzése",
+  "eventSignup.bookSet.ready": "A könyveid EPUB formátumban letölthetők. Ha később visszatérnél hozzájuk, add meg ugyanazt az e-mail-címet.",
+  "eventSignup.bookSet.returning": "Már megszerezted ezt a készletet? Add meg az akkor használt e-mail-címet.",
   "eventSignup.previewNotice": "Előnézeti mód – ezt a nyitóoldalt csak az adminisztrátorok látják."
 }

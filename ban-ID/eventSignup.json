@@ -26,5 +26,8 @@
 	"eventSignup.kiosk.resetNotice": "Tablet pacang reset otomatis.",
 	"eventSignup.bookSet.taken": "Buku-buku puniki sampun wenten ring perpustakaan ragane. Buka silih tunggil mangda prasida kawacen utawi kaunduh.",
 	"eventSignup.bookSet.full": "Makasami salinan set puniki sampun kaambil.",
+	"eventSignup.bookSet.get": "Ambil bukune",
+	"eventSignup.bookSet.ready": "Buku-buku ragane sampun siap kaunduh dados EPUB. Mangda prasida mawali malih, ketik alamat e-mail sane pateh.",
+	"eventSignup.bookSet.returning": "Sampun naenin ngambil set puniki? Ketik alamat e-mail sane anggen ragane.",
 	"eventSignup.previewNotice": "Mode pratinjau — tampilan wantah anggén admin saking kaca puniki."
 }

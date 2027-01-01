@@ -26,5 +26,8 @@
   "eventSignup.kiosk.resetNotice": "Tahvelarvuti lähtestatakse automaatselt.",
   "eventSignup.bookSet.taken": "Need raamatud on sinu raamatukogus. Ava mõni, et seda lugeda või alla laadida.",
   "eventSignup.bookSet.full": "Kõik selle komplekti eksemplarid on võetud.",
+  "eventSignup.bookSet.get": "Hangi raamatud",
+  "eventSignup.bookSet.ready": "Sinu raamatud on EPUB-vormingus allalaadimiseks valmis. Hiljem nende juurde naasmiseks sisesta sama e-posti aadress.",
+  "eventSignup.bookSet.returning": "Kas oled selle komplekti juba varem võtnud? Sisesta e-posti aadress, mida kasutasid.",
   "eventSignup.previewNotice": "Eelvaaterežiim — selle maandumislehe vaade ainult administraatoritele."
 }

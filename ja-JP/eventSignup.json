@@ -26,5 +26,8 @@
   "eventSignup.kiosk.resetNotice": "タブレットは自動的にリセットされます。",
   "eventSignup.bookSet.taken": "これらの本はあなたのライブラリにあります。開いて読むか、ダウンロードしてください。",
   "eventSignup.bookSet.full": "このセットはすべて配布済みです。",
+  "eventSignup.bookSet.get": "本を受け取る",
+  "eventSignup.bookSet.ready": "本を EPUB でダウンロードできます。あとでもう一度開くには、同じメールアドレスを入力してください。",
+  "eventSignup.bookSet.returning": "このセットをすでに受け取りましたか？そのときのメールアドレスを入力してください。",
   "eventSignup.previewNotice": "プレビューモード — このランディングページの管理者専用表示です。"
 }

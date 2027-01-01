@@ -26,5 +26,8 @@
   "eventSignup.kiosk.resetNotice": "Tablet zresetuje się automatycznie.",
   "eventSignup.bookSet.taken": "Te książki są w Twojej bibliotece. Otwórz jedną z nich, aby ją przeczytać lub pobrać.",
   "eventSignup.bookSet.full": "Wszystkie egzemplarze tego zestawu zostały już rozdane.",
+  "eventSignup.bookSet.get": "Odbierz książki",
+  "eventSignup.bookSet.ready": "Twoje książki są gotowe do pobrania w formacie EPUB. Aby wrócić do nich później, podaj ten sam adres e-mail.",
+  "eventSignup.bookSet.returning": "Masz już ten zestaw? Podaj adres e-mail, którego wtedy użyto.",
   "eventSignup.previewNotice": "Tryb podglądu — widok tej strony tylko dla administratorów."
 }

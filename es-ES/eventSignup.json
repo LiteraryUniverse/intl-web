@@ -26,5 +26,8 @@
   "eventSignup.kiosk.resetNotice": "La tableta se reiniciará automáticamente.",
   "eventSignup.bookSet.taken": "Estos libros están en tu biblioteca. Abre uno para leerlo o descargarlo.",
   "eventSignup.bookSet.full": "Ya se han repartido todas las copias de este conjunto.",
+  "eventSignup.bookSet.get": "Conseguir los libros",
+  "eventSignup.bookSet.ready": "Tus libros están listos para descargar en EPUB. Para volver a ellos más adelante, introduce la misma dirección de correo electrónico.",
+  "eventSignup.bookSet.returning": "¿Ya conseguiste este conjunto? Introduce la dirección de correo electrónico que usaste.",
   "eventSignup.previewNotice": "Modo de vista previa: vista de esta página solo para administradores."
 }

@@ -26,5 +26,8 @@
   "eventSignup.kiosk.resetNotice": "แท็บเล็ตจะรีเซ็ตโดยอัตโนมัติ",
   "eventSignup.bookSet.taken": "หนังสือเหล่านี้อยู่ในคลังของคุณแล้ว เปิดเล่มใดก็ได้เพื่ออ่านหรือดาวน์โหลด",
   "eventSignup.bookSet.full": "สำเนาของชุดนี้ถูกรับไปหมดแล้ว",
+  "eventSignup.bookSet.get": "รับหนังสือ",
+  "eventSignup.bookSet.ready": "หนังสือของคุณพร้อมให้ดาวน์โหลดเป็น EPUB แล้ว หากต้องการกลับมาอีกในภายหลัง ให้กรอกอีเมลเดิม",
+  "eventSignup.bookSet.returning": "เคยรับชุดนี้ไปแล้วใช่ไหม กรอกอีเมลที่คุณใช้",
   "eventSignup.previewNotice": "โหมดตัวอย่าง — มุมมองของหน้าแลนดิ้งนี้สำหรับผู้ดูแลระบบเท่านั้น"
 }

@@ -26,5 +26,8 @@
 	"eventSignup.kiosk.resetNotice": "टैबलेट स्वतः रीसेट भऽ जायत।",
 	"eventSignup.bookSet.taken": "ई किताब सभ अहाँक लाइब्रेरीमे अछि। पढ़बाक वा डाउनलोड करबाक लेल एकटा खोलू।",
 	"eventSignup.bookSet.full": "एहि सेटक सभ प्रति लेल जा चुकल अछि।",
+	"eventSignup.bookSet.get": "किताब सभ लिअ",
+	"eventSignup.bookSet.ready": "अहाँक किताब सभ EPUB रूपमे डाउनलोड लेल तैयार अछि। बादमे फेर एतय आबय लेल वएह ई-मेल पता दर्ज करू।",
+	"eventSignup.bookSet.returning": "की अहाँ ई सेट पहिने लेने छलहुँ? जे ई-मेल पता अहाँ प्रयोग कएने छलहुँ से दर्ज करू।",
 	"eventSignup.previewNotice": "पूर्वावलोकन मोड — एहि लैंडिंग पृष्ठक केवल प्रशासक दृश्य।"
 }

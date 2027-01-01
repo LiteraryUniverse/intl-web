@@ -26,5 +26,8 @@
   "eventSignup.kiosk.resetNotice": "Tablet se automaticky resetuje.",
   "eventSignup.bookSet.taken": "Tyto knihy máte ve své knihovně. Otevřete některou z nich a čtěte nebo si ji stáhněte.",
   "eventSignup.bookSet.full": "Všechny kopie této sady jsou už rozebrané.",
+  "eventSignup.bookSet.get": "Získat knihy",
+  "eventSignup.bookSet.ready": "Vaše knihy jsou připravené ke stažení ve formátu EPUB. Až se k nim budete chtít vrátit, zadejte stejnou e-mailovou adresu.",
+  "eventSignup.bookSet.returning": "Už jste si tuto sadu vzali? Zadejte e-mailovou adresu, kterou jste použili.",
   "eventSignup.previewNotice": "Režim náhledu — zobrazení této stránky pouze pro administrátory."
 }

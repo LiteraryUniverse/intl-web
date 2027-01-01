@@ -26,5 +26,8 @@
   "eventSignup.kiosk.resetNotice": "Das Tablet wird automatisch zurückgesetzt.",
   "eventSignup.bookSet.taken": "Diese Bücher sind in deiner Bibliothek. Öffne eines, um es zu lesen oder herunterzuladen.",
   "eventSignup.bookSet.full": "Alle Exemplare dieses Sets sind vergeben.",
+  "eventSignup.bookSet.get": "Bücher holen",
+  "eventSignup.bookSet.ready": "Deine Bücher stehen als EPUB zum Herunterladen bereit. Gib dieselbe E-Mail-Adresse ein, um später zu ihnen zurückzukehren.",
+  "eventSignup.bookSet.returning": "Hast du dieses Set schon einmal geholt? Gib die E-Mail-Adresse ein, die du verwendet hast.",
   "eventSignup.previewNotice": "Vorschaumodus — nur für Admins sichtbare Ansicht dieser Landingpage."
 }

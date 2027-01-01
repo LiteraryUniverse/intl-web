@@ -26,5 +26,8 @@
 	"eventSignup.kiosk.resetNotice": "ਟੈਬਲੇਟ ਆਪਣੇ ਆਪ ਰੀਸੈਟ ਹੋ ਜਾਵੇਗੀ।",
 	"eventSignup.bookSet.taken": "ਇਹ ਕਿਤਾਬਾਂ ਤੁਹਾਡੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਹਨ। ਪੜ੍ਹਨ ਜਾਂ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਇੱਕ ਖੋਲ੍ਹੋ।",
 	"eventSignup.bookSet.full": "ਇਸ ਸੈੱਟ ਦੀਆਂ ਸਾਰੀਆਂ ਕਾਪੀਆਂ ਲਈਆਂ ਜਾ ਚੁੱਕੀਆਂ ਹਨ।",
+	"eventSignup.bookSet.get": "ਕਿਤਾਬਾਂ ਲਓ",
+	"eventSignup.bookSet.ready": "ਤੁਹਾਡੀਆਂ ਕਿਤਾਬਾਂ EPUB ਵਜੋਂ ਡਾਊਨਲੋਡ ਲਈ ਤਿਆਰ ਹਨ। ਬਾਅਦ ਵਿੱਚ ਇਨ੍ਹਾਂ ਕੋਲ ਵਾਪਸ ਆਉਣ ਲਈ ਉਹੀ ਈ-ਮੇਲ ਪਤਾ ਭਰੋ।",
+	"eventSignup.bookSet.returning": "ਕੀ ਤੁਸੀਂ ਇਹ ਸੈੱਟ ਪਹਿਲਾਂ ਲਿਆ ਸੀ? ਜੋ ਈ-ਮੇਲ ਪਤਾ ਤੁਸੀਂ ਵਰਤਿਆ ਸੀ ਉਹ ਭਰੋ।",
 	"eventSignup.previewNotice": "ਪ੍ਰੀਵਿਊ ਮੋਡ — ਇਸ ਲੈਂਡਿੰਗ ਪੰਨੇ ਦਾ ਸਿਰਫ਼-ਐਡਮਿਨ ਦ੍ਰਿਸ਼।"
 }

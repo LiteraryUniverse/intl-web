@@ -26,5 +26,8 @@
   "eventSignup.kiosk.resetNotice": "سيُعاد ضبط الجهاز اللوحي تلقائيًا.",
   "eventSignup.bookSet.taken": "هذه الكتب موجودة في مكتبتك. افتح أحدها لقراءته أو تنزيله.",
   "eventSignup.bookSet.full": "تم أخذ جميع نسخ هذه المجموعة.",
+  "eventSignup.bookSet.get": "احصل على الكتب",
+  "eventSignup.bookSet.ready": "كتبك جاهزة للتنزيل بصيغة EPUB. للعودة إليها لاحقًا، أدخل عنوان البريد الإلكتروني نفسه.",
+  "eventSignup.bookSet.returning": "هل أخذت هذه المجموعة من قبل؟ أدخل عنوان البريد الإلكتروني الذي استخدمته.",
   "eventSignup.previewNotice": "وضع المعاينة — عرض لصفحة الهبوط هذه خاص بالمسؤولين."
 }

@@ -26,5 +26,8 @@
   "eventSignup.kiosk.resetNotice": "Tableta se va reseta automat.",
   "eventSignup.bookSet.taken": "Aceste cărți sunt în biblioteca ta. Deschide una pentru a o citi sau descărca.",
   "eventSignup.bookSet.full": "Toate exemplarele acestui set au fost luate.",
+  "eventSignup.bookSet.get": "Obține cărțile",
+  "eventSignup.bookSet.ready": "Cărțile tale sunt gata de descărcat în format EPUB. Ca să revii la ele mai târziu, introdu aceeași adresă de e-mail.",
+  "eventSignup.bookSet.returning": "Ai mai luat acest set? Introdu adresa de e-mail pe care ai folosit-o.",
   "eventSignup.previewNotice": "Mod de previzualizare — vizualizare a acestei pagini doar pentru administratori."
 }

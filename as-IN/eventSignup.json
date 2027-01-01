@@ -26,5 +26,8 @@
 	"eventSignup.kiosk.resetNotice": "টেবলেটটো স্বয়ংক্ৰিয়ভাৱে ৰিছেট হ'ব।",
 	"eventSignup.bookSet.taken": "এই কিতাপসমূহ আপোনাৰ লাইব্ৰেৰীত আছে। পঢ়িবলৈ বা ডাউনলোড কৰিবলৈ এখন খোলক।",
 	"eventSignup.bookSet.full": "এই ছেটৰ সকলো কপি লোৱা হৈছে।",
+	"eventSignup.bookSet.get": "কিতাপসমূহ লওক",
+	"eventSignup.bookSet.ready": "আপোনাৰ কিতাপসমূহ EPUB হিচাপে ডাউনলোড কৰিবলৈ সাজু। পিছত ইয়ালৈ উভতি আহিবলৈ একেটা ই-মেইল ঠিকনা দিয়ক।",
+	"eventSignup.bookSet.returning": "এই ছেটটো আগতে লৈছিল নেকি? আপুনি ব্যৱহাৰ কৰা ই-মেইল ঠিকনাটো দিয়ক।",
 	"eventSignup.previewNotice": "পূৰ্বদৰ্শন মোড — এই লেণ্ডিং পৃষ্ঠাৰ কেৱল প্ৰশাসকৰ বাবে দৃশ্য।"
 }
