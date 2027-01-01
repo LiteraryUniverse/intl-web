@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Yhdistä kohde tietosanakirjan artikkeliin.",
   "universe.worlds.invalid": "Tarkista HTTPS-osoite, atlas.json ja linkitetyt artikkelit.",
   "universe.worlds.public": "Julkaise linkkejä vain julkiseen sisältöön, joka ei paljasta juonta.",
+  "universe.worlds.revoked": "Lupa peruttu",
   "user.friend.request.add": "Lisää ystäville",
   "user.friend.requests": "Sinulla on {num, number} uusi ystävä {num, plural,\n    zero {pyyntö}\n    one {pyyntöä}\n    many {pyyntöä}\n    other {pyyntöä}\n  }",
   "user.friend.unfriend": "Poista ystävä",

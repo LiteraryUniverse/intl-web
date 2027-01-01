@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Skaitytojai šią svetainę gali atverti tik naujoje kortelėje.",
   "universe.worlds.link": "Susiekite paskirties vietą su enciklopedijos straipsniu.",
   "universe.worlds.invalid": "Patikrinkite HTTPS adresą, atlas.json ir susietus straipsnius.",
-  "universe.worlds.public": "Skelbkite nuorodas tik į viešą turinį, kuris neatskleidžia siužeto."
+  "universe.worlds.public": "Skelbkite nuorodas tik į viešą turinį, kuris neatskleidžia siužeto.",
+  "universe.worlds.revoked": "Leidimas atšauktas"
 }

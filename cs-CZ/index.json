@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Propojte cílové místo s heslem v encyklopedii.",
   "universe.worlds.invalid": "Zkontrolujte adresu HTTPS, soubor atlas.json a propojená hesla.",
   "universe.worlds.public": "Zveřejňujte pouze odkazy na veřejný obsah bez spoilerů.",
+  "universe.worlds.revoked": "Schválení zrušeno",
   "user.friend.request.add": "Přidat mezi přátele",
   "user.friend.requests": "Máte {num, number} {num, plural,\n    one {novou žádost}\n    few {nové žádosti}\n    other {nových žádostí}\n  } o přátelství",
   "user.friend.unfriend": "Odebrat z přátel",

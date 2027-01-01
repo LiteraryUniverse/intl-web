@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Sambungang genah tujuan sareng éntri énsiklopédia.",
   "universe.worlds.invalid": "Priksa alamat HTTPS, atlas.json miwah éntri sané kasambung.",
   "universe.worlds.public": "Terbitang wantah pranala ring kontén umum sané nénten mabuka daging satua.",
+  "universe.worlds.revoked": "Idin kacabut",
   "user.friend.request.add": "Tambahang dados sawitra",
   "user.friend.requests": "Ragané madué {num, number} {num, plural, other {panunasan masawitra}} anyar",
   "user.friend.unfriend": "Pegatang pasawitran",

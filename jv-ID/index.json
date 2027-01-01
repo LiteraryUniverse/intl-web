@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Sambungaké panggonan tujuan karo éntri ènsiklopédia.",
   "universe.worlds.invalid": "Priksa alamat HTTPS, atlas.json lan éntri sing kasambung.",
   "universe.worlds.public": "Terbitaké mung pranala menyang kontèn umum tanpa bocoran crita.",
+  "universe.worlds.revoked": "Idin dicabut",
   "user.friend.request.add": "Tambah dadi kanca",
   "user.friend.requests": "Sampeyan duwe {num, number} {num, plural, other {panjaluk}} kekancan anyar",
   "user.friend.unfriend": "Busak saka kanca",

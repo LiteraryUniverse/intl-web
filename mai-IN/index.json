@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "गन्तव्य केँ विश्वकोशक प्रविष्टि सँ जोड़ू।",
   "universe.worlds.invalid": "HTTPS पता, atlas.json आ जुड़ल प्रविष्टि जाँचू।",
   "universe.worlds.public": "मात्र ओहि सार्वजनिक सामग्रीक लिंक प्रकाशित करू जे कथाक भेद नहि खोलय।",
+  "universe.worlds.revoked": "अनुमति रद्द कएल गेल",
   "user.friend.request.add": "मित्र में जोड़ें",
   "user.friend.requests": "आपके पास {num, number} नये मित्र {num, plural,\n    zero {अनुरोध}\n    one {अनुरोध}\n    many {अनुरोध}\n    other {अनुरोध}\n  } हैं।",
   "user.friend.unfriend": "मित्रता तोड़ें",

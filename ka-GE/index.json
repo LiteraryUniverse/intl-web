@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "დააკავშირეთ დანიშნულების ადგილი ენციკლოპედიის სტატიასთან.",
   "universe.worlds.invalid": "შეამოწმეთ HTTPS მისამართი, atlas.json და დაკავშირებული სტატიები.",
   "universe.worlds.public": "გამოაქვეყნეთ მხოლოდ საჯარო მასალის ბმულები სიუჟეტის გამჟღავნების გარეშე.",
+  "universe.worlds.revoked": "ნებართვა გაუქმებულია",
   "user.friend.request.add": "მეგობრებში დამატება",
   "user.friend.requests": "გაქვთ {num, number} ახალი მეგობრის {num, plural,\n    zero {მოთხოვნა}\n    one {მოთხოვნები}\n    many {მოთხოვნა}\n    other {მოთხოვნები}\n  }",
   "user.friend.unfriend": "მეგობრობის წაშლა",

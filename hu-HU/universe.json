@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Az olvasók csak új lapon nyithatják meg az oldalt.",
   "universe.worlds.link": "Kapcsolj egy célpontot egy enciklopédiabejegyzéshez.",
   "universe.worlds.invalid": "Ellenőrizd a HTTPS-címet, az atlas.json fájlt és a kapcsolt bejegyzéseket.",
-  "universe.worlds.public": "Csak nyilvános, spoilermentes tartalomra mutató hivatkozásokat tegyél közzé."
+  "universe.worlds.public": "Csak nyilvános, spoilermentes tartalomra mutató hivatkozásokat tegyél közzé.",
+  "universe.worlds.revoked": "Visszavonva"
 }

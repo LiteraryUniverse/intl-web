@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "এটা গন্তব্যস্থান বিশ্বকোষৰ প্ৰৱিষ্টিৰ সৈতে সংযোগ কৰক।",
   "universe.worlds.invalid": "HTTPS ঠিকনা, atlas.json আৰু সংযুক্ত প্ৰৱিষ্টিসমূহ পৰীক্ষা কৰক।",
   "universe.worlds.public": "কেৱল কাহিনীৰ ৰহস্য নোখোলা ৰাজহুৱা বিষয়বস্তুৰ লিংক প্ৰকাশ কৰক।",
+  "universe.worlds.revoked": "অনুমতি বাতিল কৰা হৈছে",
   "user.friend.request.add": "মিত্ৰ সংযোজন কৰক",
   "user.friend.requests": "আপোনালোকে {num, number} নতুন বন্ধু {num, plural,\n    zero {অনুৰোধ}\n    one {অনুৰোধ}\n    many {অনুৰোধ}\n    other {অনুৰোধ}\n  }",
   "user.friend.unfriend": "মিত্ৰতা বিছাৰি পোৱা বন্ধ কৰক",

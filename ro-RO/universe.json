@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Cititorii pot deschide acest site doar într-o filă nouă.",
   "universe.worlds.link": "Asociază o destinație cu un articol din enciclopedie.",
   "universe.worlds.invalid": "Verifică adresa HTTPS, fișierul atlas.json și articolele asociate.",
-  "universe.worlds.public": "Publică doar linkuri către conținut public fără spoilere."
+  "universe.worlds.public": "Publică doar linkuri către conținut public fără spoilere.",
+  "universe.worlds.revoked": "Aprobare revocată"
 }

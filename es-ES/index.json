@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Vincula un destino a una entrada de la enciclopedia.",
   "universe.worlds.invalid": "Revisa la dirección HTTPS, atlas.json y las entradas vinculadas.",
   "universe.worlds.public": "Publica solo enlaces a contenido público sin destripes.",
+  "universe.worlds.revoked": "Revocada",
   "user.friend.request.add": "Añadir a amigos",
   "user.friend.requests": "Te han llegado {num, number} nuevos amigos {num, plural,\n    zero {peticiones}\n    one {petición}\n    many {peticiones}\n    other {petición}\n  }",
   "user.friend.unfriend": "Quitar de amigos",

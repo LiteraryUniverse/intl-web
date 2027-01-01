@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Połącz miejsce docelowe z hasłem w encyklopedii.",
   "universe.worlds.invalid": "Sprawdź adres HTTPS, plik atlas.json i powiązane hasła.",
   "universe.worlds.public": "Publikuj tylko odnośniki do publicznych treści bez spoilerów.",
+  "universe.worlds.revoked": "Zgoda cofnięta",
   "user.friend.request.add": "Dodaj do znajomych",
   "user.friend.requests": "Masz {num, number} nowe zaproszenie do znajomych {num, plural,\n    zero {}\n    one {zaproszenie}\n    many {}\n    other {zaproszenia}\n  }",
   "user.friend.unfriend": "Usuń ze znajomych",

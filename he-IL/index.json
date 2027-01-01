@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "יש לקשר יעד לערך באנציקלופדיה.",
   "universe.worlds.invalid": "יש לבדוק את כתובת ה־HTTPS, את atlas.json ואת הערכים המקושרים.",
   "universe.worlds.public": "יש לפרסם רק קישורים לתוכן ציבורי ללא ספוילרים.",
+  "universe.worlds.revoked": "האישור בוטל",
   "user.friend.request.add": "הוסף לחברים",
   "user.friend.requests": "יש לך {num, number} בקשת חברות חדשה {num, plural,\n    zero {}\n    one {בקשה}\n    many {בקשות}\n    other {בקשות}\n  }",
   "user.friend.unfriend": "הסר מחברים",

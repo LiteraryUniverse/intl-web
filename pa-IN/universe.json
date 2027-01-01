@@ -56,5 +56,6 @@
   "universe.worlds.outside": "ਪਾਠਕ ਇਸ ਸਾਈਟ ਨੂੰ ਸਿਰਫ਼ ਨਵੀਂ ਟੈਬ ਵਿੱਚ ਖੋਲ੍ਹ ਸਕਦੇ ਹਨ।",
   "universe.worlds.link": "ਮੰਜ਼ਿਲ ਨੂੰ ਵਿਸ਼ਵਕੋਸ਼ ਦੀ ਐਂਟਰੀ ਨਾਲ ਜੋੜੋ।",
   "universe.worlds.invalid": "HTTPS ਪਤਾ, atlas.json ਅਤੇ ਜੁੜੀਆਂ ਐਂਟਰੀਆਂ ਜਾਂਚੋ।",
-  "universe.worlds.public": "ਸਿਰਫ਼ ਉਸ ਜਨਤਕ ਸਮੱਗਰੀ ਦੇ ਲਿੰਕ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰੋ ਜੋ ਕਹਾਣੀ ਦਾ ਭੇਤ ਨਹੀਂ ਖੋਲ੍ਹਦੀ।"
+  "universe.worlds.public": "ਸਿਰਫ਼ ਉਸ ਜਨਤਕ ਸਮੱਗਰੀ ਦੇ ਲਿੰਕ ਪ੍ਰਕਾਸ਼ਿਤ ਕਰੋ ਜੋ ਕਹਾਣੀ ਦਾ ਭੇਤ ਨਹੀਂ ਖੋਲ੍ਹਦੀ।",
+  "universe.worlds.revoked": "ਮਨਜ਼ੂਰੀ ਵਾਪਸ ਲਈ ਗਈ"
 }

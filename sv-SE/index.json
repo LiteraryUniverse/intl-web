@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Koppla en destination till en artikel i uppslagsverket.",
   "universe.worlds.invalid": "Kontrollera HTTPS-adressen, atlas.json och de länkade artiklarna.",
   "universe.worlds.public": "Publicera bara länkar till offentligt innehåll utan avslöjanden om handlingen.",
+  "universe.worlds.revoked": "Återkallat",
   "user.friend.request.add": "Lägg till som vän",
   "user.friend.requests": "Du har {num, number} nya vänförfrågningar {num, plural,\n    zero {förfrågan}\n    one {förfrågningar}\n    many {förfrågningar}\n    other {förfrågningar}\n  }",
   "user.friend.unfriend": "Ta bort som vän",

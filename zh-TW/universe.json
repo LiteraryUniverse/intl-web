@@ -56,5 +56,6 @@
   "universe.worlds.outside": "讀者只能在新分頁中開啟這個網站。",
   "universe.worlds.link": "將目的地連結至百科全書條目。",
   "universe.worlds.invalid": "請檢查 HTTPS 網址、atlas.json 和已連結的條目。",
-  "universe.worlds.public": "只發布指向不含劇透的公開內容的連結。"
+  "universe.worlds.public": "只發布指向不含劇透的公開內容的連結。",
+  "universe.worlds.revoked": "已撤銷核准"
 }

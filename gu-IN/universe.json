@@ -56,5 +56,6 @@
   "universe.worlds.outside": "વાચકો આ સાઇટ ફક્ત નવી ટૅબમાં જ ખોલી શકે છે.",
   "universe.worlds.link": "ગંતવ્યને જ્ઞાનકોશની નોંધ સાથે જોડો.",
   "universe.worlds.invalid": "HTTPS સરનામું, atlas.json અને જોડાયેલી નોંધો તપાસો.",
-  "universe.worlds.public": "માત્ર વાર્તાનું રહસ્ય ન ખોલતી જાહેર સામગ્રીની લિંક્સ પ્રકાશિત કરો."
+  "universe.worlds.public": "માત્ર વાર્તાનું રહસ્ય ન ખોલતી જાહેર સામગ્રીની લિંક્સ પ્રકાશિત કરો.",
+  "universe.worlds.revoked": "મંજૂરી રદ કરી"
 }

@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Seo sihtkoht entsüklopeedia artikliga.",
   "universe.worlds.invalid": "Kontrolli HTTPS-aadressi, faili atlas.json ja seotud artikleid.",
   "universe.worlds.public": "Avalda ainult linke avalikule sisule, mis ei reeda süžeed.",
+  "universe.worlds.revoked": "Luba tühistatud",
   "user.friend.request.add": "Lisa sõprade hulka",
   "user.friend.requests": "Sul on {num, number} uus sõber {num, plural,\n    zero {taotlusi}\n    one {taotlus}\n    many {taotlust}\n    other {taotlust}\n  }",
   "user.friend.unfriend": "Eemalda sõber",

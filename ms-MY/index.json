@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Pautkan destinasi kepada entri ensiklopedia.",
   "universe.worlds.invalid": "Semak alamat HTTPS, atlas.json dan entri yang dipautkan.",
   "universe.worlds.public": "Terbitkan pautan hanya kepada kandungan awam yang tidak membocorkan jalan cerita.",
+  "universe.worlds.revoked": "Kebenaran ditarik balik",
   "user.friend.request.add": "Tambah ke rakan",
   "user.friend.requests": "Anda mempunyai {num, number} permintaan kawan {num, plural,\n    zero {permintaan}\n    one {permintaan}\n    many {permintaan}\n    other {permintaan}\n  }",
   "user.friend.unfriend": "Bukan rakan",

@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Verknüpfe ein Ziel mit einem Lexikoneintrag.",
   "universe.worlds.invalid": "Überprüfe die HTTPS-Adresse, atlas.json und die verknüpften Einträge.",
   "universe.worlds.public": "Veröffentliche nur Links zu öffentlichen Inhalten ohne Spoiler.",
+  "universe.worlds.revoked": "Widerrufen",
   "user.friend.request.add": "Zu Freunden hinzufügen",
   "user.friend.requests": "Sie haben {num, number} neuen Freund {num, plural,\n    one {Anfrage}\n    other {Anfragen}\n  }",
   "user.friend.unfriend": "Entfreunden",

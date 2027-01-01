@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Vincule um destino a um verbete da enciclopédia.",
   "universe.worlds.invalid": "Confira o endereço HTTPS, o arquivo atlas.json e os verbetes vinculados.",
   "universe.worlds.public": "Publique apenas links para conteúdo público sem spoilers.",
+  "universe.worlds.revoked": "Aprovação revogada",
   "user.friend.request.add": "Adicionar aos amigos",
   "user.friend.requests": "Você tem {num, number} novos pedidos de amizade {num, plural,\n    zero {}\n    one {pedido}\n    many {pedidos}\n    other {pedidos}\n  }",
   "user.friend.unfriend": "Desfazer Amizade",

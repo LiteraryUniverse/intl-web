@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Sa bagong tab lang mabubuksan ng mga mambabasa ang site na ito.",
   "universe.worlds.link": "Iugnay ang isang destinasyon sa artikulo sa ensiklopedya.",
   "universe.worlds.invalid": "Suriin ang HTTPS address, atlas.json at mga naka-link na artikulo.",
-  "universe.worlds.public": "Maglathala lang ng mga link sa pampublikong nilalamang walang spoiler."
+  "universe.worlds.public": "Maglathala lang ng mga link sa pampublikong nilalamang walang spoiler.",
+  "universe.worlds.revoked": "Binawi ang pahintulot"
 }

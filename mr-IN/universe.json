@@ -56,5 +56,6 @@
   "universe.worlds.outside": "वाचक ही साइट फक्त नवीन टॅबमध्ये उघडू शकतात.",
   "universe.worlds.link": "गंतव्यस्थान विश्वकोशातील नोंदीशी जोडा.",
   "universe.worlds.invalid": "HTTPS पत्ता, atlas.json आणि जोडलेल्या नोंदी तपासा.",
-  "universe.worlds.public": "कथेचे रहस्य न उलगडणाऱ्या सार्वजनिक मजकुराचेच दुवे प्रकाशित करा."
+  "universe.worlds.public": "कथेचे रहस्य न उलगडणाऱ्या सार्वजनिक मजकुराचेच दुवे प्रकाशित करा.",
+  "universe.worlds.revoked": "परवानगी रद्द केली"
 }

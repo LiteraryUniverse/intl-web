@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "ലക്ഷ്യസ്ഥാനം വിജ്ഞാനകോശത്തിലെ ലേഖനവുമായി ബന്ധിപ്പിക്കുക.",
   "universe.worlds.invalid": "HTTPS വിലാസം, atlas.json, ബന്ധിപ്പിച്ച ലേഖനങ്ങൾ എന്നിവ പരിശോധിക്കുക.",
   "universe.worlds.public": "കഥാരഹസ്യം വെളിപ്പെടുത്താത്ത പൊതു ഉള്ളടക്കത്തിലേക്കുള്ള ലിങ്കുകൾ മാത്രം പ്രസിദ്ധീകരിക്കുക.",
+  "universe.worlds.revoked": "അനുമതി പിൻവലിച്ചു",
   "user.friend.request.add": "സുഹൃത്തുക്കളിലേക്ക് ചേരുക",
   "user.friend.requests": "നിങ്ങൾക്ക് {num, number} പുതിയ സുഹൃത്ത് {num, plural,\n    zero {അഭ്യർത്ഥനകൾ ഉണ്ട്}\n    one {അഭ്യർത്ഥന}\n    many {അഭ്യർത്ഥനകൾ}\n    other {അഭ്യർത്ഥനകൾ}\n  }",
   "user.friend.unfriend": "സുഹൃത്തുക്കളെ ഒഴിവാക്കുക",

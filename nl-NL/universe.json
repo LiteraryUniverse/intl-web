@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Lezers kunnen deze site alleen in een nieuw tabblad openen.",
   "universe.worlds.link": "Koppel een bestemming aan een artikel in de encyclopedie.",
   "universe.worlds.invalid": "Controleer het HTTPS-adres, atlas.json en de gekoppelde artikelen.",
-  "universe.worlds.public": "Publiceer alleen links naar openbare inhoud zonder spoilers."
+  "universe.worlds.public": "Publiceer alleen links naar openbare inhoud zonder spoilers.",
+  "universe.worlds.revoked": "Ingetrokken"
 }

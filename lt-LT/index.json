@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Susiekite paskirties vietą su enciklopedijos straipsniu.",
   "universe.worlds.invalid": "Patikrinkite HTTPS adresą, atlas.json ir susietus straipsnius.",
   "universe.worlds.public": "Skelbkite nuorodas tik į viešą turinį, kuris neatskleidžia siužeto.",
+  "universe.worlds.revoked": "Leidimas atšauktas",
   "user.friend.request.add": "Pridėti prie draugų",
   "user.friend.requests": "Jūs turite {num, number} naują draugą {num, plural,\n    zero {užklausas}\n    one {užklausa}\n    many {užklausos}\n    other {užklausos}\n  }",
   "user.friend.unfriend": "Pašalinti iš draugų",

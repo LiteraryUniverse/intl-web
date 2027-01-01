@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Pembaca hanya boleh membuka laman ini dalam tab baharu.",
   "universe.worlds.link": "Pautkan destinasi kepada entri ensiklopedia.",
   "universe.worlds.invalid": "Semak alamat HTTPS, atlas.json dan entri yang dipautkan.",
-  "universe.worlds.public": "Terbitkan pautan hanya kepada kandungan awam yang tidak membocorkan jalan cerita."
+  "universe.worlds.public": "Terbitkan pautan hanya kepada kandungan awam yang tidak membocorkan jalan cerita.",
+  "universe.worlds.revoked": "Kebenaran ditarik balik"
 }

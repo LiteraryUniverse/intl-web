@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Os leitores só podem abrir este site em uma nova aba.",
   "universe.worlds.link": "Vincule um destino a um verbete da enciclopédia.",
   "universe.worlds.invalid": "Confira o endereço HTTPS, o arquivo atlas.json e os verbetes vinculados.",
-  "universe.worlds.public": "Publique apenas links para conteúdo público sem spoilers."
+  "universe.worlds.public": "Publique apenas links para conteúdo público sem spoilers.",
+  "universe.worlds.revoked": "Aprovação revogada"
 }

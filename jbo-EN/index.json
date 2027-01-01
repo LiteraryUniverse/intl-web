@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "ko jongau lo se klama lo selci be lo cukta be lo ro se djuno",
   "universe.worlds.invalid": "ko cipcta lo HTTPS judri e la'o gy. atlas.json .gy. e lo se jorne selci",
   "universe.worlds.public": "ko gubgau lo jonpoi be lo gubni noi na tolmipri lo lisri se nabmi ku'o po'o",
+  "universe.worlds.revoked": "lo nu curmi cu se sisti",
   "user.friend.request.add": "Citka la'o zoi.friends.zoi",
   "user.friend.requests": ".i do ponse {num, number} cnino {num, plural,\n    zero {cpedu be lo nu pendo}\n    one {cpedu be lo nu pendo}\n    many {cpedu be lo nu pendo}\n    other {cpedu be lo nu pendo}\n  }",
   "user.friend.unfriend": "Klaku",

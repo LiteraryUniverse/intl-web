@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Kapcsolj egy célpontot egy enciklopédiabejegyzéshez.",
   "universe.worlds.invalid": "Ellenőrizd a HTTPS-címet, az atlas.json fájlt és a kapcsolt bejegyzéseket.",
   "universe.worlds.public": "Csak nyilvános, spoilermentes tartalomra mutató hivatkozásokat tegyél közzé.",
+  "universe.worlds.revoked": "Visszavonva",
   "user.friend.request.add": "Hozzáadás barátokhoz",
   "user.friend.requests": "Van {num, number} új barát {num, plural,\n    zero {kérésed}\n    one {kérés}\n    many {kérések}\n    other {kérések}\n  }",
   "user.friend.unfriend": "Barátság megszüntetése",

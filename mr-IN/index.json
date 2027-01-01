@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "गंतव्यस्थान विश्वकोशातील नोंदीशी जोडा.",
   "universe.worlds.invalid": "HTTPS पत्ता, atlas.json आणि जोडलेल्या नोंदी तपासा.",
   "universe.worlds.public": "कथेचे रहस्य न उलगडणाऱ्या सार्वजनिक मजकुराचेच दुवे प्रकाशित करा.",
+  "universe.worlds.revoked": "परवानगी रद्द केली",
   "user.friend.request.add": "मित्रांमध्ये जोडा",
   "user.friend.requests": "तुम्हाला {num, number} नवीन मित्र {num, plural,\n    zero {विनंत्या}\n    one {विनंती}\n    many {विनंत्या}\n    other {विनंत्या}\n  } आहेत",
   "user.friend.unfriend": "मित्रत्व तोडा",

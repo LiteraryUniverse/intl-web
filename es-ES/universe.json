@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Los lectores solo pueden abrir este sitio en una pestaña nueva.",
   "universe.worlds.link": "Vincula un destino a una entrada de la enciclopedia.",
   "universe.worlds.invalid": "Revisa la dirección HTTPS, atlas.json y las entradas vinculadas.",
-  "universe.worlds.public": "Publica solo enlaces a contenido público sin destripes."
+  "universe.worlds.public": "Publica solo enlaces a contenido público sin destripes.",
+  "universe.worlds.revoked": "Revocada"
 }

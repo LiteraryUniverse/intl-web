@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Knytt et reisemål til en artikkel i leksikonet.",
   "universe.worlds.invalid": "Sjekk HTTPS-adressen, atlas.json og de tilknyttede artiklene.",
   "universe.worlds.public": "Publiser bare lenker til offentlig innhold uten spoilere.",
+  "universe.worlds.revoked": "Tilbakekalt",
   "user.friend.request.add": "Legg til som venn",
   "user.friend.requests": "Du har {num, number} nye venn {num, plural,\n    zero {forespørsler}\n    one {forespørsel}\n    many {forespørsler}\n    other {forespørsler}\n  }",
   "user.friend.unfriend": "Fjern som venn",

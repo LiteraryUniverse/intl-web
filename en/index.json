@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Link a destination to an encyclopedia entry.",
   "universe.worlds.invalid": "Check the HTTPS address, atlas.json and linked entries.",
   "universe.worlds.public": "Only publish links to public content without spoilers.",
+  "universe.worlds.revoked": "Revoked",
   "profile.contributions": "Contributions",
   "profile.contributions.empty": "No public contributions yet.",
   "profile.contributions.more": "Load more contributions",

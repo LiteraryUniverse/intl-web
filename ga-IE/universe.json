@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Ní féidir le léitheoirí an suíomh seo a oscailt ach i gcluaisín nua.",
   "universe.worlds.link": "Ceangail ceann scríbe le hiontráil sa chiclipéid.",
   "universe.worlds.invalid": "Seiceáil an seoladh HTTPS, atlas.json agus na hiontrálacha nasctha.",
-  "universe.worlds.public": "Ná foilsigh ach naisc chuig ábhar poiblí nach sceitheann sonraí an phlota."
+  "universe.worlds.public": "Ná foilsigh ach naisc chuig ábhar poiblí nach sceitheann sonraí an phlota.",
+  "universe.worlds.revoked": "Cúlghairthe"
 }

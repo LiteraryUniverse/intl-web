@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Sang pangwacen wantah prasida ngawitin situs puniki ring tab anyar.",
   "universe.worlds.link": "Sambungang genah tujuan sareng éntri énsiklopédia.",
   "universe.worlds.invalid": "Priksa alamat HTTPS, atlas.json miwah éntri sané kasambung.",
-  "universe.worlds.public": "Terbitang wantah pranala ring kontén umum sané nénten mabuka daging satua."
+  "universe.worlds.public": "Terbitang wantah pranala ring kontén umum sané nénten mabuka daging satua.",
+  "universe.worlds.revoked": "Idin kacabut"
 }

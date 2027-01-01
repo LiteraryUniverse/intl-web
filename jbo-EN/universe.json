@@ -56,5 +56,6 @@
   "universe.worlds.outside": "lo tcidu ka'e kalri gasnu le paetci bu'u lo cnino pagbu po'o",
   "universe.worlds.link": "ko jongau lo se klama lo selci be lo cukta be lo ro se djuno",
   "universe.worlds.invalid": "ko cipcta lo HTTPS judri e la'o gy. atlas.json .gy. e lo se jorne selci",
-  "universe.worlds.public": "ko gubgau lo jonpoi be lo gubni noi na tolmipri lo lisri se nabmi ku'o po'o"
+  "universe.worlds.public": "ko gubgau lo jonpoi be lo gubni noi na tolmipri lo lisri se nabmi ku'o po'o",
+  "universe.worlds.revoked": "lo nu curmi cu se sisti"
 }

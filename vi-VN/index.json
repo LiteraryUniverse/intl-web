@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Liên kết một điểm đến với mục trong bách khoa toàn thư.",
   "universe.worlds.invalid": "Kiểm tra địa chỉ HTTPS, tệp atlas.json và các mục đã liên kết.",
   "universe.worlds.public": "Chỉ đăng liên kết đến nội dung công khai không tiết lộ tình tiết truyện.",
+  "universe.worlds.revoked": "Đã thu hồi quyền",
   "user.friend.request.add": "Thêm vào bạn bè",
   "user.friend.requests": "Bạn có {num, number} yêu cầu kết bạn mới {num, plural,\n    zero {}\n    one {yêu cầu}\n    many {yêu cầu}\n    other {yêu cầu}\n  }",
   "user.friend.unfriend": "Hủy kết bạn",

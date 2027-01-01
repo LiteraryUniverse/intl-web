@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Пов’яжіть місце зі статтею енциклопедії.",
   "universe.worlds.invalid": "Перевірте HTTPS-адресу, файл atlas.json і пов’язані статті.",
   "universe.worlds.public": "Публікуйте посилання лише на загальнодоступні матеріали без спойлерів.",
+  "universe.worlds.revoked": "Дозвіл відкликано",
   "user.friend.request.add": "Додати в друзі",
   "user.friend.requests": "Ви маєте {num, number} нових {num, plural,\n    zero {запитів на дружбу}\n    one {запит на дружбу}\n    many {запитів на дружбу}\n    other {запитів на дружбу}\n  }",
   "user.friend.unfriend": "Видалити друга",

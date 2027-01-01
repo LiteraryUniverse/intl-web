@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Les lecteurs peuvent uniquement ouvrir ce site dans un nouvel onglet.",
   "universe.worlds.link": "Associez une destination à un article de l’encyclopédie.",
   "universe.worlds.invalid": "Vérifiez l’adresse HTTPS, le fichier atlas.json et les articles associés.",
-  "universe.worlds.public": "Publiez uniquement des liens vers des contenus publics sans divulgâchage."
+  "universe.worlds.public": "Publiez uniquement des liens vers des contenus publics sans divulgâchage.",
+  "universe.worlds.revoked": "Autorisation révoquée"
 }

@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Leser können diese Website nur in einem neuen Tab öffnen.",
   "universe.worlds.link": "Verknüpfe ein Ziel mit einem Lexikoneintrag.",
   "universe.worlds.invalid": "Überprüfe die HTTPS-Adresse, atlas.json und die verknüpften Einträge.",
-  "universe.worlds.public": "Veröffentliche nur Links zu öffentlichen Inhalten ohne Spoiler."
+  "universe.worlds.public": "Veröffentliche nur Links zu öffentlichen Inhalten ohne Spoiler.",
+  "universe.worlds.revoked": "Widerrufen"
 }

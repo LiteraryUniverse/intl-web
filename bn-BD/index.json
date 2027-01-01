@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "বিশ্বকোষের একটি ভুক্তির সঙ্গে গন্তব্য যুক্ত করুন।",
   "universe.worlds.invalid": "HTTPS ঠিকানা, atlas.json ও সংযুক্ত ভুক্তিগুলো পরীক্ষা করুন।",
   "universe.worlds.public": "শুধু এমন সর্বজনীন বিষয়ের লিংক প্রকাশ করুন যা গল্পের চমক ফাঁস করে না।",
+  "universe.worlds.revoked": "অনুমতি বাতিল হয়েছে",
   "user.friend.request.add": "বন্ধুদের যোগ দিন",
   "user.friend.requests": "আপনার {num, number} নতুন বন্ধু {num, plural,\n    zero {অনুরোধ আছে}\n    one {অনুরোধ}\n    many {অনুরোধগুলি}\n    other {অনুরোধ}\n  }",
   "user.friend.unfriend": "বন্ধুত্ব ভঙ্গ করুন",

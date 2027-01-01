@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Okurlar bu siteyi yalnızca yeni bir sekmede açabilir.",
   "universe.worlds.link": "Bir hedefi ansiklopedi maddesine bağlayın.",
   "universe.worlds.invalid": "HTTPS adresini, atlas.json dosyasını ve bağlantılı maddeleri kontrol edin.",
-  "universe.worlds.public": "Yalnızca hikâyenin sürprizlerini açıklamayan herkese açık içeriklerin bağlantılarını yayımlayın."
+  "universe.worlds.public": "Yalnızca hikâyenin sürprizlerini açıklamayan herkese açık içeriklerin bağlantılarını yayımlayın.",
+  "universe.worlds.revoked": "Onay iptal edildi"
 }

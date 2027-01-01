@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "ଗନ୍ତବ୍ୟସ୍ଥଳକୁ ବିଶ୍ୱକୋଷର ଏକ ପ୍ରବନ୍ଧ ସହ ଯୋଡ଼ନ୍ତୁ।",
   "universe.worlds.invalid": "HTTPS ଠିକଣା, atlas.json ଏବଂ ସଂଯୁକ୍ତ ପ୍ରବନ୍ଧଗୁଡ଼ିକ ଯାଞ୍ଚ କରନ୍ତୁ।",
   "universe.worlds.public": "କାହାଣୀର ରହସ୍ୟ ଖୋଲୁନଥିବା ସାର୍ବଜନୀନ ବିଷୟବସ୍ତୁର ଲିଙ୍କ୍ ମାତ୍ର ପ୍ରକାଶ କରନ୍ତୁ।",
+  "universe.worlds.revoked": "ଅନୁମତି ପ୍ରତ୍ୟାହାର କରାଯାଇଛି",
   "user.friend.request.add": "ସହପାଠୀକୁ ଯୋଡ଼ନ୍ତୁ",
   "user.friend.requests": "ଆପଣଙ୍କୁ {num, number} ନୂଆ ସହପାଠୀ {num, plural,\n    zero {ଅନୁରୋଧ ଅଛନ୍ତି}\n    one {ଅନୁରୋଧ}\n    many {ଅନୁରୋଧଗୁଡ଼ିକ}\n    other {ଅନୁରୋଧଗୁଡ଼ିକ}\n  }",
   "user.friend.unfriend": "ସହପାଠୀତ୍ୟ ଛେଡ଼ିବା",

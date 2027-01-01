@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Iugnay ang isang destinasyon sa artikulo sa ensiklopedya.",
   "universe.worlds.invalid": "Suriin ang HTTPS address, atlas.json at mga naka-link na artikulo.",
   "universe.worlds.public": "Maglathala lang ng mga link sa pampublikong nilalamang walang spoiler.",
+  "universe.worlds.revoked": "Binawi ang pahintulot",
   "user.friend.request.add": "Idagdag sa mga kaibigan",
   "user.friend.requests": "Mayroon kang {num, number} bagong kaibigan {num, plural,\n    zero {na mga kahilingan}\n    one {kahilingan}\n    many {mga kahilingan}\n    other {mga kahilingan}\n  }",
   "user.friend.unfriend": "Tanggalin sa mga kaibigan",

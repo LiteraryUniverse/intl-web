@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Lukijat voivat avata sivuston vain uudessa välilehdessä.",
   "universe.worlds.link": "Yhdistä kohde tietosanakirjan artikkeliin.",
   "universe.worlds.invalid": "Tarkista HTTPS-osoite, atlas.json ja linkitetyt artikkelit.",
-  "universe.worlds.public": "Julkaise linkkejä vain julkiseen sisältöön, joka ei paljasta juonta."
+  "universe.worlds.public": "Julkaise linkkejä vain julkiseen sisältöön, joka ei paljasta juonta.",
+  "universe.worlds.revoked": "Lupa peruttu"
 }

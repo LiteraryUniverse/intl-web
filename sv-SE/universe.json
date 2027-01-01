@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Läsare kan bara öppna webbplatsen i en ny flik.",
   "universe.worlds.link": "Koppla en destination till en artikel i uppslagsverket.",
   "universe.worlds.invalid": "Kontrollera HTTPS-adressen, atlas.json och de länkade artiklarna.",
-  "universe.worlds.public": "Publicera bara länkar till offentligt innehåll utan avslöjanden om handlingen."
+  "universe.worlds.public": "Publicera bara länkar till offentligt innehåll utan avslöjanden om handlingen.",
+  "universe.worlds.revoked": "Återkallat"
 }

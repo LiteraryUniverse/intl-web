@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Koppel ’n bestemming aan ’n ensiklopedie-inskrywing.",
   "universe.worlds.invalid": "Gaan die HTTPS-adres, atlas.json en gekoppelde inskrywings na.",
   "universe.worlds.public": "Publiseer slegs skakels na openbare inhoud sonder storiebederwers.",
+  "universe.worlds.revoked": "Herroep",
   "user.friend.request.add": "Voeg by vriende",
   "user.friend.requests": "Jy het {num, number} nuwe vriend {num, plural,\n    zero {versoeke}\n    one {versoek}\n    many {versoeke}\n    other {versoeke}\n  }",
   "user.friend.unfriend": "Verwyder vriend",

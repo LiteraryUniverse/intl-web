@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Prepojte cieľové miesto s heslom v encyklopédii.",
   "universe.worlds.invalid": "Skontrolujte adresu HTTPS, súbor atlas.json a prepojené heslá.",
   "universe.worlds.public": "Zverejňujte iba odkazy na verejný obsah bez prezradenia deja.",
+  "universe.worlds.revoked": "Schválenie zrušené",
   "user.friend.request.add": "Pridať medzi priateľov",
   "user.friend.requests": "Máte {num, number} {num, plural,\n    zero {nových žiadostí}\n    one {novú žiadosť}\n    few {nové žiadosti}\n    other {nových žiadostí}\n  } o priateľstvo",
   "user.friend.unfriend": "Zrušenie priateľstva",

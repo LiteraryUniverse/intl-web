@@ -56,5 +56,6 @@
   "universe.worlds.outside": "पाठक ई साइट केवल नव टैब मे खोलि सकैत छथि।",
   "universe.worlds.link": "गन्तव्य केँ विश्वकोशक प्रविष्टि सँ जोड़ू।",
   "universe.worlds.invalid": "HTTPS पता, atlas.json आ जुड़ल प्रविष्टि जाँचू।",
-  "universe.worlds.public": "मात्र ओहि सार्वजनिक सामग्रीक लिंक प्रकाशित करू जे कथाक भेद नहि खोलय।"
+  "universe.worlds.public": "मात्र ओहि सार्वजनिक सामग्रीक लिंक प्रकाशित करू जे कथाक भेद नहि खोलय।",
+  "universe.worlds.revoked": "अनुमति रद्द कएल गेल"
 }

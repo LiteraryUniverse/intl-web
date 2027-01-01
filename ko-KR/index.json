@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "목적지를 백과사전 항목에 연결하세요.",
   "universe.worlds.invalid": "HTTPS 주소, atlas.json 파일과 연결된 항목을 확인하세요.",
   "universe.worlds.public": "스포일러가 없는 공개 콘텐츠의 링크만 게시하세요.",
+  "universe.worlds.revoked": "승인 취소됨",
   "user.friend.request.add": "친구에 추가하기",
   "user.friend.requests": "당신은 {num, number} 개의 새로운 친구 {num, plural,\n    zero {요청}\n    one {요청}\n    many {요청}\n    other {요청}\n  }",
   "user.friend.unfriend": "친구 삭제",

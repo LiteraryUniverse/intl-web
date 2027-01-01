@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Lesers kan hierdie webwerf slegs in ’n nuwe oortjie oopmaak.",
   "universe.worlds.link": "Koppel ’n bestemming aan ’n ensiklopedie-inskrywing.",
   "universe.worlds.invalid": "Gaan die HTTPS-adres, atlas.json en gekoppelde inskrywings na.",
-  "universe.worlds.public": "Publiseer slegs skakels na openbare inhoud sonder storiebederwers."
+  "universe.worlds.public": "Publiseer slegs skakels na openbare inhoud sonder storiebederwers.",
+  "universe.worlds.revoked": "Herroep"
 }

@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "గమ్యస్థానాన్ని విజ్ఞాన సర్వస్వంలోని వ్యాసానికి అనుసంధానించండి.",
   "universe.worlds.invalid": "HTTPS చిరునామా, atlas.json మరియు అనుసంధానించిన వ్యాసాలను తనిఖీ చేయండి.",
   "universe.worlds.public": "కథలోని మలుపులను బయటపెట్టని బహిరంగ కంటెంట్ లింకులను మాత్రమే ప్రచురించండి.",
+  "universe.worlds.revoked": "అనుమతి ఉపసంహరించబడింది",
   "user.friend.request.add": "స్నేహంలో జోడించండి",
   "user.friend.requests": "మీకు {num, number} కొత్త స్నేహితుడు {num, plural,\n    zero {అభ్యర్థనలు}\n    one {అభ్యర్థన}\n    many {అభ్యర్థనలు}\n    other {అభ్యర్థనలు}\n  }",
   "user.friend.unfriend": "స్నేహితుడను తొలగించు",

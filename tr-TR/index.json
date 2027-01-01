@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Bir hedefi ansiklopedi maddesine bağlayın.",
   "universe.worlds.invalid": "HTTPS adresini, atlas.json dosyasını ve bağlantılı maddeleri kontrol edin.",
   "universe.worlds.public": "Yalnızca hikâyenin sürprizlerini açıklamayan herkese açık içeriklerin bağlantılarını yayımlayın.",
+  "universe.worlds.revoked": "Onay iptal edildi",
   "user.friend.request.add": "Arkadaşlara ekle",
   "user.friend.requests": "{num, number} yeni arkadaşlık {num, plural,\n    zero {isteğiniz}\n    one {isteğiniz}\n    many {isteğiniz}\n    other {isteğiniz}\n  } var.",
   "user.friend.unfriend": "Arkadaşlıktan çıkar",

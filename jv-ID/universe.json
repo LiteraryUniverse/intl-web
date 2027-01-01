@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Pamaca mung bisa mbukak situs iki ing tab anyar.",
   "universe.worlds.link": "Sambungaké panggonan tujuan karo éntri ènsiklopédia.",
   "universe.worlds.invalid": "Priksa alamat HTTPS, atlas.json lan éntri sing kasambung.",
-  "universe.worlds.public": "Terbitaké mung pranala menyang kontèn umum tanpa bocoran crita."
+  "universe.worlds.public": "Terbitaké mung pranala menyang kontèn umum tanpa bocoran crita.",
+  "universe.worlds.revoked": "Idin dicabut"
 }

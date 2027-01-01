@@ -7961,6 +7961,7 @@
   "universe.worlds.link": "Ceangail ceann scríbe le hiontráil sa chiclipéid.",
   "universe.worlds.invalid": "Seiceáil an seoladh HTTPS, atlas.json agus na hiontrálacha nasctha.",
   "universe.worlds.public": "Ná foilsigh ach naisc chuig ábhar poiblí nach sceitheann sonraí an phlota.",
+  "universe.worlds.revoked": "Cúlghairthe",
   "user.friend.request.add": "Cuir le cairde",
   "user.friend.requests": "Tá {num, number} iarratas nua cairde {num, plural,\n    zero {agat}\n    one {iarratas}\n    many {iarratas}\n    other {iarratas}\n  }",
   "user.friend.unfriend": "Cealaigh cairde",

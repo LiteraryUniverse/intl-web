@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Lugejad saavad seda saiti avada ainult uuel vahelehel.",
   "universe.worlds.link": "Seo sihtkoht entsüklopeedia artikliga.",
   "universe.worlds.invalid": "Kontrolli HTTPS-aadressi, faili atlas.json ja seotud artikleid.",
-  "universe.worlds.public": "Avalda ainult linke avalikule sisule, mis ei reeda süžeed."
+  "universe.worlds.public": "Avalda ainult linke avalikule sisule, mis ei reeda süžeed.",
+  "universe.worlds.revoked": "Luba tühistatud"
 }

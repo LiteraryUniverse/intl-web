@@ -56,5 +56,6 @@
   "universe.worlds.outside": "Čitatelia môžu túto stránku otvoriť len na novej karte.",
   "universe.worlds.link": "Prepojte cieľové miesto s heslom v encyklopédii.",
   "universe.worlds.invalid": "Skontrolujte adresu HTTPS, súbor atlas.json a prepojené heslá.",
-  "universe.worlds.public": "Zverejňujte iba odkazy na verejný obsah bez prezradenia deja."
+  "universe.worlds.public": "Zverejňujte iba odkazy na verejný obsah bez prezradenia deja.",
+  "universe.worlds.revoked": "Schválenie zrušené"
 }

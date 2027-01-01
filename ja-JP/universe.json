@@ -56,5 +56,6 @@
   "universe.worlds.outside": "読者は新しいタブでのみこのサイトを開けます。",
   "universe.worlds.link": "移動先を百科事典の項目に関連付けます。",
   "universe.worlds.invalid": "HTTPS アドレス、atlas.json、関連付けた項目を確認してください。",
-  "universe.worlds.public": "ネタバレのない一般公開コンテンツへのリンクのみ公開してください。"
+  "universe.worlds.public": "ネタバレのない一般公開コンテンツへのリンクのみ公開してください。",
+  "universe.worlds.revoked": "承認取り消し"
 }

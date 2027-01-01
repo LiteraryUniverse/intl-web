@@ -56,5 +56,6 @@
   "universe.worlds.outside": "لا يمكن للقرّاء فتح هذا الموقع إلا في علامة تبويب جديدة.",
   "universe.worlds.link": "اربط وجهة بمدخل في الموسوعة.",
   "universe.worlds.invalid": "تحقق من عنوان HTTPS وملف atlas.json والمداخل المرتبطة.",
-  "universe.worlds.public": "انشر روابط لمحتوى عام لا يكشف أحداث القصة فقط."
+  "universe.worlds.public": "انشر روابط لمحتوى عام لا يكشف أحداث القصة فقط.",
+  "universe.worlds.revoked": "أُلغي الإذن"
 }
