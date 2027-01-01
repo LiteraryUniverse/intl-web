@@ -26,9 +26,5 @@
   "eventSignup.kiosk.resetNotice": "Máy tính bảng sẽ tự động đặt lại.",
   "eventSignup.bookSet.taken": "Những cuốn sách này đã có trong thư viện của bạn. Mở một cuốn để đọc hoặc tải xuống.",
   "eventSignup.bookSet.full": "Tất cả các bản của bộ sách này đã được nhận hết.",
-  "eventSignup.bookSet.get": "Nhận sách",
-  "eventSignup.bookSet.ready": "Sách của bạn đã sẵn sàng để tải xuống dưới dạng EPUB. Để quay lại sau, hãy nhập cùng địa chỉ e-mail đó.",
-  "eventSignup.bookSet.returning": "Bạn đã nhận bộ sách này rồi? Hãy nhập địa chỉ e-mail bạn đã dùng.",
-  "eventSignup.bookSet.inAccount": "Những cuốn sách này đã có trong tài khoản của bạn. Hãy đăng nhập để mở.",
   "eventSignup.previewNotice": "Chế độ xem trước — chế độ xem trang đích này chỉ dành cho quản trị viên."
 }

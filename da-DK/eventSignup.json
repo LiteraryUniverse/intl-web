@@ -26,9 +26,5 @@
   "eventSignup.kiosk.resetNotice": "Tabletten nulstilles automatisk.",
   "eventSignup.bookSet.taken": "Disse bøger ligger i dit bibliotek. Åbn en for at læse eller downloade den.",
   "eventSignup.bookSet.full": "Alle eksemplarer af dette sæt er taget.",
-  "eventSignup.bookSet.get": "Få bøgerne",
-  "eventSignup.bookSet.ready": "Dine bøger er klar til download som EPUB. Indtast den samme e-mailadresse for at vende tilbage til dem senere.",
-  "eventSignup.bookSet.returning": "Har du taget dette sæt før? Indtast den e-mailadresse, du brugte.",
-  "eventSignup.bookSet.inAccount": "Disse bøger ligger på din konto. Log ind for at åbne dem.",
   "eventSignup.previewNotice": "Forhåndsvisning — denne landingsside vises kun for administratorer."
 }

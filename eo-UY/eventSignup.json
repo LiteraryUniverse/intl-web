@@ -26,9 +26,5 @@
   "eventSignup.kiosk.resetNotice": "La tabulkomputilo restarigos sin aŭtomate.",
   "eventSignup.bookSet.taken": "Ĉi tiuj libroj estas en via biblioteko. Malfermu unu por legi aŭ elŝuti ĝin.",
   "eventSignup.bookSet.full": "Ĉiuj ekzempleroj de ĉi tiu aro estas jam prenitaj.",
-  "eventSignup.bookSet.get": "Ricevi la librojn",
-  "eventSignup.bookSet.ready": "Viaj libroj estas pretaj por elŝuto kiel EPUB. Por reveni al ili poste, enigu la saman retpoŝtan adreson.",
-  "eventSignup.bookSet.returning": "Ĉu vi jam prenis ĉi tiun aron? Enigu la retpoŝtan adreson, kiun vi uzis.",
-  "eventSignup.bookSet.inAccount": "Ĉi tiuj libroj estas en via konto. Ensalutu por malfermi ilin.",
   "eventSignup.previewNotice": "Antaŭrigarda reĝimo — vido de ĉi tiu alteriĝa paĝo nur por administrantoj."
 }

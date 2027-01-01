@@ -26,9 +26,5 @@
   "eventSignup.kiosk.resetNotice": "Tablet otomatik olarak sıfırlanacak.",
   "eventSignup.bookSet.taken": "Bu kitaplar kitaplığınızda. Okumak veya indirmek için birini açın.",
   "eventSignup.bookSet.full": "Bu setin tüm kopyaları alındı.",
-  "eventSignup.bookSet.get": "Kitapları al",
-  "eventSignup.bookSet.ready": "Kitaplarınız EPUB olarak indirilmeye hazır. Daha sonra onlara dönmek için aynı e-posta adresini girin.",
-  "eventSignup.bookSet.returning": "Bu seti daha önce aldınız mı? Kullandığınız e-posta adresini girin.",
-  "eventSignup.bookSet.inAccount": "Bu kitaplar hesabınızda. Açmak için giriş yapın.",
   "eventSignup.previewNotice": "Önizleme modu — bu açılış sayfasının yalnızca yöneticilere açık görünümü."
 }

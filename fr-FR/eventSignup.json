@@ -26,9 +26,5 @@
   "eventSignup.kiosk.resetNotice": "La tablette se réinitialisera automatiquement.",
   "eventSignup.bookSet.taken": "Ces livres sont dans votre bibliothèque. Ouvrez-en un pour le lire ou le télécharger.",
   "eventSignup.bookSet.full": "Tous les exemplaires de cette collection ont été pris.",
-  "eventSignup.bookSet.get": "Obtenir les livres",
-  "eventSignup.bookSet.ready": "Vos livres sont prêts à être téléchargés au format EPUB. Pour y revenir plus tard, saisissez la même adresse e-mail.",
-  "eventSignup.bookSet.returning": "Vous avez déjà obtenu cette collection ? Saisissez l'adresse e-mail que vous avez utilisée.",
-  "eventSignup.bookSet.inAccount": "Ces livres sont dans votre compte. Connectez-vous pour les ouvrir.",
   "eventSignup.previewNotice": "Mode aperçu — vue de cette page réservée aux administrateurs."
 }

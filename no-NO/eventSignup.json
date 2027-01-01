@@ -26,9 +26,5 @@
   "eventSignup.kiosk.resetNotice": "Nettbrettet tilbakestilles automatisk.",
   "eventSignup.bookSet.taken": "Disse bøkene ligger i biblioteket ditt. Åpne en for å lese eller laste den ned.",
   "eventSignup.bookSet.full": "Alle eksemplarer av dette settet er tatt.",
-  "eventSignup.bookSet.get": "Hent bøkene",
-  "eventSignup.bookSet.ready": "Bøkene dine er klare til nedlasting som EPUB. Skriv inn den samme e-postadressen for å komme tilbake til dem senere.",
-  "eventSignup.bookSet.returning": "Har du hentet dette settet før? Skriv inn e-postadressen du brukte.",
-  "eventSignup.bookSet.inAccount": "Disse bøkene ligger i kontoen din. Logg inn for å åpne dem.",
   "eventSignup.previewNotice": "Forhåndsvisningsmodus — visning av denne landingssiden kun for administratorer."
 }

@@ -26,9 +26,5 @@
   "eventSignup.kiosk.resetNotice": "De tablet wordt automatisch gereset.",
   "eventSignup.bookSet.taken": "Deze boeken staan in je bibliotheek. Open er een om het te lezen of te downloaden.",
   "eventSignup.bookSet.full": "Alle exemplaren van deze set zijn vergeven.",
-  "eventSignup.bookSet.get": "Boeken ophalen",
-  "eventSignup.bookSet.ready": "Je boeken staan klaar om als EPUB te downloaden. Vul hetzelfde e-mailadres in om er later naar terug te keren.",
-  "eventSignup.bookSet.returning": "Heb je deze set al eerder opgehaald? Vul het e-mailadres in dat je toen gebruikte.",
-  "eventSignup.bookSet.inAccount": "Deze boeken staan in je account. Log in om ze te openen.",
   "eventSignup.previewNotice": "Voorbeeldmodus — weergave van deze landingspagina alleen voor beheerders."
 }

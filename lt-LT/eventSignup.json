@@ -26,9 +26,5 @@
   "eventSignup.kiosk.resetNotice": "Planšetė bus nustatyta iš naujo automatiškai.",
   "eventSignup.bookSet.taken": "Šios knygos yra jūsų bibliotekoje. Atverkite kurią nors, kad skaitytumėte arba atsisiųstumėte.",
   "eventSignup.bookSet.full": "Visos šio rinkinio kopijos jau paimtos.",
-  "eventSignup.bookSet.get": "Gauti knygas",
-  "eventSignup.bookSet.ready": "Jūsų knygas galima atsisiųsti EPUB formatu. Norėdami vėliau prie jų grįžti, įveskite tą patį el. pašto adresą.",
-  "eventSignup.bookSet.returning": "Šį rinkinį jau esate paėmę? Įveskite el. pašto adresą, kurį naudojote.",
-  "eventSignup.bookSet.inAccount": "Šios knygos yra jūsų paskyroje. Prisijunkite, kad jas atvertumėte.",
   "eventSignup.previewNotice": "Peržiūros režimas – šį nukreipimo puslapį mato tik administratoriai."
 }

@@ -26,9 +26,5 @@
   "eventSignup.kiosk.resetNotice": "Tablet akan diatur ulang secara otomatis.",
   "eventSignup.bookSet.taken": "Buku-buku ini ada di perpustakaan Anda. Buka salah satunya untuk membaca atau mengunduhnya.",
   "eventSignup.bookSet.full": "Semua salinan set ini sudah diambil.",
-  "eventSignup.bookSet.get": "Dapatkan bukunya",
-  "eventSignup.bookSet.ready": "Buku-buku Anda siap diunduh sebagai EPUB. Untuk kembali lagi nanti, masukkan alamat e-mail yang sama.",
-  "eventSignup.bookSet.returning": "Sudah pernah mengambil set ini? Masukkan alamat e-mail yang Anda gunakan.",
-  "eventSignup.bookSet.inAccount": "Buku-buku ini ada di akun Anda. Masuk untuk membukanya.",
   "eventSignup.previewNotice": "Mode pratinjau — tampilan halaman arahan ini khusus admin."
 }

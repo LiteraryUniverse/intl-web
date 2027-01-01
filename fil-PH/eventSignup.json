@@ -26,9 +26,5 @@
   "eventSignup.kiosk.resetNotice": "Awtomatikong magre-reset ang tablet.",
   "eventSignup.bookSet.taken": "Nasa library mo na ang mga aklat na ito. Buksan ang isa para basahin o i-download.",
   "eventSignup.bookSet.full": "Nakuha na ang lahat ng kopya ng set na ito.",
-  "eventSignup.bookSet.get": "Kunin ang mga aklat",
-  "eventSignup.bookSet.ready": "Handa nang i-download bilang EPUB ang mga aklat mo. Para balikan ang mga ito sa ibang pagkakataon, ilagay ang parehong e-mail address.",
-  "eventSignup.bookSet.returning": "Nakuha mo na ba ang set na ito dati? Ilagay ang e-mail address na ginamit mo.",
-  "eventSignup.bookSet.inAccount": "Nasa account mo ang mga aklat na ito. Mag-log in para buksan ang mga ito.",
   "eventSignup.previewNotice": "Preview mode — view ng landing na ito na para sa admin lamang."
 }

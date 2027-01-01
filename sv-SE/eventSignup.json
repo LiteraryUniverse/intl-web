@@ -26,9 +26,5 @@
   "eventSignup.kiosk.resetNotice": "Surfplattan återställs automatiskt.",
   "eventSignup.bookSet.taken": "De här böckerna finns i ditt bibliotek. Öppna en för att läsa eller ladda ner den.",
   "eventSignup.bookSet.full": "Alla exemplar av den här samlingen är tagna.",
-  "eventSignup.bookSet.get": "Hämta böckerna",
-  "eventSignup.bookSet.ready": "Dina böcker är klara att ladda ner som EPUB. Ange samma e-postadress för att komma tillbaka till dem senare.",
-  "eventSignup.bookSet.returning": "Har du hämtat den här samlingen förut? Ange e-postadressen du använde.",
-  "eventSignup.bookSet.inAccount": "De här böckerna finns i ditt konto. Logga in för att öppna dem.",
   "eventSignup.previewNotice": "Förhandsgranskningsläge – vy av den här landningssidan endast för administratörer."
 }
